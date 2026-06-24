@@ -1,0 +1,749 @@
+[
+  {
+    "text": "Earlier derivative lessons established the features of derivative instruments and markets and addressed both the benefits and risks associated with their use. Forward commitments and contingent claims were distinguished by their different payoff profiles and other characteristics. We now turn our attention to the pricing and valuation of these instruments. As a first step, we explore how the price of a forward commitment is related to the spot price of an underlying asset in a way that does not allow for arbitrage opportunities. Specifically, the strategy of replication shows that identical payoffs to a forward commitment can be achieved from spot market transactions combined with borrowing or lending at the risk-free rate. Finally, the second lesson demonstrates how costs or benefits associated with owning an underlying asset affect the forward commitment price.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ow costs or benefits associated with owning an underlying asset affect the forward commitment price.\n\n[Figure: Learning Module Overview]\n\n• Forward commitments are an alternative means of taking a long or short position in an underlying asset. A link between forward prices and spot prices exists to prevent investors from taking advantage of arbitrage opportunities across cash and derivative instruments.\n\n• A forward commitment may be replicated with a long or short spot position in the underlying asset and borrowing or lending at a risk-free rate. Investors can recreate a variety of positions by using appropriate combinations of spot, forward, and risk-free positions.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "a variety of positions by using appropriate combinations of spot, forward, and risk-free positions.\n\n• The risk-free rate provides a fundamental link between spot and forward prices for underlying assets with no additional costs or benefits of ownership.\n\n• The cost of carry is the net of the costs and benefits related to owning an underlying asset for a specific period and must be factored into the difference between the spot price and a forward price of a specific underlying asset.\n\n• The cost of carry may include costs, such as storage and insurance for physical commodities, or benefits of ownership, such as dividends for stocks and interest for bonds. Foreign exchange represents a special case in which the cost of carry is the interest rate differential between two currencies.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "a special case in which the cost of carry is the interest rate differential between two currencies.\n\n• Forward prices may be greater than or less than the underlying spot price, depending on the specific cost of carry associated with owning the underlying asset.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following statements correctly describes how to replicate a long forward position?\n\n• Sell a risk-free bond, and buy a cash market position in the underlying.\n\n• Buy a risk-free bond, and buy a cash market position in the underlying.\n\n• Buy a risk-free bond, and sell a cash market position in the underlying.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "e underlying.\n\n• Buy a risk-free bond, and sell a cash market position in the underlying.\n\nSolution:\n\nA is correct. Selling a risk-free bond provides the necessary cash to buy the underlying in the cash market. At the bond’s maturity, the underlying is sold at the future spot price, and the proceeds are used to pay off the bond. The profit on this transaction is dependent on the future spot price of the underlying compared to the underlying cash market price multiplied by one plus the risk-free rate, and this profit position is identical to that of a long forward position in the underlying. B is incorrect because buying the risk-free bond creates a need for cash in addition to buying the underlying in the cash market. C is incorrect because this combination would replicate a short forward position.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "n the cash market. C is incorrect because this combination would replicate a short forward position.\n\n• Which of the following is closest to the arbitrage profit available to an investor who is able to buy an asset for a spot price of GBP50 at t = 0 and simultaneously sell a six-month forward commitment on the same asset at a forward price of GBP52.50? The risk-free rate of interest is 4%, and the asset has no additional costs or benefits.\n\n• GBP0.99\n\n• GBP0.48\n\n• GBP1.51\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "s 4%, and the asset has no additional costs or benefits.\n\n• GBP0.99\n\n• GBP0.48\n\n• GBP1.51\n\nSolution:\n\nC is correct. The investor borrows at 4% for six months to buy the asset today for GBP50. After six months, the investor pays the lender S0(1 + r)T, or GBP50.99 [= GBP50(1.04)0.5] in principal and interest and delivers the asset to satisfy the forward commitment to sell at GBP52.50. The investor’s arbitrage profit is GBP1.51 (= GBP52.50 – GBP50.99). A is incorrect because this answer reflects the difference between the no-arbitrage forward price and the current spot price. B is incorrect because this answer reflects the difference between the forward price discounted back one year (rather than six months) and the current spot price.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "een the forward price discounted back one year (rather than six months) and the current spot price.\n\n• Which of the following statements correctly describes the relationship between a forward commitment price compared to the underlying spot price when the benefits of owning the underlying are greater than the costs of owning the underlying (including the opportunity interest costs)?\n\n• Forward commitment price > spot price.\n\n• Forward commitment price < spot price.\n\n• Forward commitment price = spot price.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "rice.\n\n• Forward commitment price < spot price.\n\n• Forward commitment price = spot price.\n\nSolution:\n\nB is correct. Greater benefits associated with the underlying will be associated with a higher spot price relative to the forward commitment price, and if these benefits are greater than the costs of owning the underlying, then the spot price will be greater than the forward commitment price. A is incorrect because this inequality would be true in the case of the costs exceeding the benefits. C is incorrect because an equality between the two prices describes the rare circumstance in which costs and benefits are exactly equal.\n\n• Which of the following statements best defines a convenience yield?",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "d benefits are exactly equal.\n\n• Which of the following statements best defines a convenience yield?\n\n• Convenience yield reflects the preference that market participants exhibit for buying forward contracts to avoid having to pay cash up front.\n\n• Convenience yield reflects the preference that market participants exhibit for buying in the spot market to avoid having to pay for storage.\n\n• Convenience yield reflects the preference that market participants exhibit for buying in the spot market for non-cash reasons, including low inventories in the underlying cash market. \n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ot market for non-cash reasons, including low inventories in the underlying cash market. \n\nSolution:\n\nC is correct. The convenience yield is a non-cash benefit associated with owning an underlying physical commodity that arises under certain economic conditions, including low inventories of the underlying. A is incorrect because the statement suggests convenience yield is a cost of owning the underlying. B is incorrect because the statement is contradictory in that it states that convenience yield causes market participants to prefer spot markets but incorrectly attributes this to a cost of owning the underlying.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how the concepts of arbitrage and replication are used in pricing derivatives\nAn earlier lesson on market efficiency established that market prices should not allow for the possibility of riskless profit or arbitrage in the absence of transaction costs. In its simplest form, an arbitrage opportunity arises if the “law of one price” does not hold, or an identical asset trades at the same time at different prices in different places.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "oes not hold, or an identical asset trades at the same time at different prices in different places.\n\nIn the case of a derivative contract whose value is derived from future cash flows associated with the price of an underlying asset, arbitrage opportunities arise either if two assets with identical future cash flows trade at different prices or if an asset with a known future price does not trade at the present value of its future price determined using an appropriate discount rate.\n\nThe first case of assets with identical future cash flows trading at different prices is illustrated in Exhibit 1.\n\n[Figure: Exhibit 1: Assets with Identical Future Cash Flows Trade at Different Prices]\n [Figure: This exhibit shows that assets with identical future cash flows can trade at different prices. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "e: This exhibit shows that assets with identical future cash flows can trade at different prices. ]\n\nExpand / Collapse Extended Descriptiont = 0, EUR99= S superscript A S sub 0 < than S superscript B S sub 0 = EUR99.15. Buy A at S superscript A S sub 0, sell B at S superscript B S sub 0. CF sub 0 = (S superscript B S sub 0 minus S superscript A S sub 0) = (EUR99.15 minus EUR99) + EUR0.15 greater than 0. t = T, S superscript A S sub T equals S superscript B S sub T = EUR100, Sell A for S superscript A S sub T buy B at S superscript B S sub T. CF sub T = (S superscript A S sub T minus S superscript B S sub T) = (EUR100 minus EUR100) = 0.For example, assume the two assets are zero-coupon bonds with identical features and the same issuer. Both bonds mature on the same future date with a payoff of par and have the same risk of default between now and the maturity date.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "uture date with a payoff of par and have the same risk of default between now and the maturity date.\n\n• Bond A has a price of EUR99 at time t = 0 (S0A = EUR99).\n\n• Bond B has a price of EUR99.15 at time t = 0 (S0B = EUR99.15).\n\n• Both bonds have an expected future price of EUR100 (STA = STB = EUR100).\n\nThis scenario represents an arbitrage opportunity for an investor.\n\n• At time t = 0, the investor can:\n\n• Sell Bond B short to receive proceeds of EUR99.15 and purchase Bond A for EUR99;\n\n• Realize a net cash inflow at t = 0 of EUR0.15.\n\n• At time t = T, when both bonds mature, the investor:\n\n• Receives EUR100 for Bond A and uses this to buy Bond B for EUR100 to cover the short position.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "r:\n\n• Receives EUR100 for Bond A and uses this to buy Bond B for EUR100 to cover the short position.\n\n• The offsetting cash flows at time T leave the investor with a riskless profit of the EUR0.15 price difference between Bonds A and B at time 0.\n\nOther investors taking note of this discrepancy will also seek to earn a riskless profit at time t = 0 by selling Bond B, driving its price down, and buying Bond A, driving its price up, until the prices converge. The arbitrage opportunity disappears once the bonds have the same price (S0A = S0B).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "rices converge. The arbitrage opportunity disappears once the bonds have the same price (S0A = S0B).\n\nA second type of derivative-related arbitrage opportunity arises when an asset with a known future price does not trade at the present value (PV) of its future price. An earlier time-value-of-money lesson distinguished between discrete and continuous compounding in calculating present versus future value. The future value of a single cash flow based on a discrete number of uniform periods follows the general formula in Equation 1:\n\nEquation 1 \n\nFVN = PV(1 + r)N,",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "number of uniform periods follows the general formula in Equation 1:\n\nEquation 1 \n\nFVN = PV(1 + r)N,\n\nwhere r is the stated interest rate per period and N is the number of compounding periods. Continuous compounding is the case in which the length of the uniform periods approaches zero, so the number of periods per year approaches infinity and is calculated using the natural logarithm, as shown in Equation 2:\n\nEquation 2 \n\nFVT = PVerT.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "y and is calculated using the natural logarithm, as shown in Equation 2:\n\nEquation 2 \n\nFVT = PVerT.\n\nWhile derivatives may be priced with either approach, for purposes of this and later lessons, we will use the discrete compounding method for individual underlying assets. However, for underlying assets that represent a portfolio, such as an equity, fixed-income, commodity, or credit index, or where the underlying involves foreign exchange where interest rates are denominated in two currencies, continuous compounding will be the preferred method. Ignoring additional costs or benefits associated with asset ownership, the appropriate discount rate, r, is the risk-free rate, as demonstrated in Example 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "et ownership, the appropriate discount rate, r, is the risk-free rate, as demonstrated in Example 1.\n\n[Figure: Example 1]\nSpot vs. Discounted Known Future Price of GoldIn an earlier lesson, Procam Investments entered into a contract to buy 100 ounces of gold at an agreed-upon price of USD1,792.13 per ounce in three months. In this example, Procam does the opposite trade, given a discrepancy between spot and discounted known future gold prices. Assume that today’s spot gold price (S0) is USD1,770 per ounce, and the annualized risk-free interest rate (r) is 2%. For purposes of this example, we assume that Procam can borrow at the risk-free rate and gold may be stored at no cost. Under these conditions, we demonstrate how Procam can generate a riskless profit:\n\n• At time t = 0:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "Under these conditions, we demonstrate how Procam can generate a riskless profit:\n\n• At time t = 0:\n\n• Procam borrows USD177,000 at 2.0% interest for three months and purchases 100 ounces of gold at today’s spot price.\n\n• Procam enters into a forward contract today to sell 100 ounces of gold at a price of USD1,792.13 per ounce in three months.\n\n [Figure: images/CFA0921-s02-R-EXM1-img01.png] \n• At time t = T (in three months):\n\n• Procam delivers 100 ounces of gold under the forward contract and receives USD179,213 (= 100 × USD1,792.13).\n\n• Procam repays the loan principal with interest:\n\nUSD177,878.44 = USD177,000(1.02)0.25.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "1,792.13).\n\n• Procam repays the loan principal with interest:\n\nUSD177,878.44 = USD177,000(1.02)0.25.\n\n• Procam’s riskless profit at time T is equal to the difference between the forward sale proceeds and the loan principal and interest: USD1,334.56 = USD179,213 – USD177,878.44.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "forward sale proceeds and the loan principal and interest: USD1,334.56 = USD179,213 – USD177,878.44.\n\nIn Example 1, the spot price of gold, S0, is below the present value of the known future price of gold in three months’ time (S0 < ST(1 + r) –T, since USD1,770 < USD1,783.28). Procam earns a riskless profit of USD13.35 per ounce by borrowing and purchasing gold in the cash market and simultaneously selling gold in the forward market at an agreed-upon price. We would expect that as other investors recognize and pursue this opportunity, the spot price will increase (and the forward price will fall) until the spot price is equal to the discounted value of the known future price (S0 = ST(1 + r)–T) to eliminate this arbitrage opportunity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "scounted value of the known future price (S0 = ST(1 + r)–T) to eliminate this arbitrage opportunity.\n\nThe two key arbitrage concepts used to price derivatives for an underlying with no additional cash flows may be summarized as follows:\n\n• Identical assets or assets with identical cash flows traded at the same time must have the same price (S0A = S0B).\n\n• Assets with a known future price must have a spot price that equals the future price discounted at the risk-free rate (S0 = ST(1 + r)–T).\n\nThese arbitrage conditions establish the relationship between spot prices, forward commitment prices, and the risk-free rate shown in Exhibit 2.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ationship between spot prices, forward commitment prices, and the risk-free rate shown in Exhibit 2.\n\n[Figure: Exhibit 2: Spot Prices, Forward Commitment Prices, and the Risk-Free Rate]\n [Figure: An increasing line rises from origin, reaches F sub 0 of T which is labeled on vertical line at T. Area under the increasing line is labeled r. This shows the case of r > 0 for an asset with no additional income or costs under discrete compounding.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "hows the case of r > 0 for an asset with no additional income or costs under discrete compounding.]\n\nExhibit 2 shows the case of r > 0 for an asset with no additional income or costs under discrete compounding. Note that for a given time T, the forward price will be higher relative to the spot price with a higher risk-free rate r. Also, for a given risk-free rate r, as T increases, the forward price will increase relative to the spot price. It is important to note that the relevant risk-free rate for most market participants is the repo rate, introduced in an earlier lesson, where borrowed funds are collateralized by highly liquid securities.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ntroduced in an earlier lesson, where borrowed funds are collateralized by highly liquid securities.\n\nRecall from an earlier lesson that a forward commitment has a symmetric payoff profile. That is, at time T, the transaction is settled on the basis of the difference between the forward price F0(T) and the underlying price of ST, or F0(T) – ST from the seller’s perspective, as in Exhibit 3.\n\n[Figure: Exhibit 3: Forward Commitment Seller Payoff Profile]\n [Figure: S sub T on x-axis with respect to payoff or profit on y-axis. A decreasing line, Profit, falls from second quadrant, reaches F sub 0 of T on x-axis and then falls to fourth quadrant. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "it, falls from second quadrant, reaches F sub 0 of T on x-axis and then falls to fourth quadrant. ]\n\nThe forward seller realizes a gain if the seller is able to deliver the underlying at a market value (ST) below the pre-agreed price, F0(T). In Example 1, Procam borrows to buy the underlying at a spot price below the present value of ST to lock in a riskless gain. So far, we have taken the forward price, F0(T), as given. In what follows, we demonstrate how no-arbitrage conditions may be used to establish the relationship between spot and forward prices by replicating or recreating an exact offsetting position for a forward commitment.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how the concepts of arbitrage and replication are used in pricing derivatives\nReplication is a strategy in which a derivative’s cash flow stream may be recreated using a combination of long or short positions in an underlying asset and borrowing or lending cash. In contrast to the earlier arbitrage examples, replication is typically used to mirror or offset a derivative position when the law of one price holds and no riskless arbitrage profit opportunities exist. For example, Exhibit 4 compares a long forward commitment to the alternative of borrowing funds at the risk-free rate, r, to buy the underlying asset at today’s spot price, S0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "of borrowing funds at the risk-free rate, r, to buy the underlying asset at today’s spot price, S0.\n\n[Figure: Exhibit 4: Forward Commitment Replication]\n [Figure:  At t = 0, Enter long forward contract F sub 0 of T, agree to buy at USD 1,792.13. CF sub 0 = 0. At t = T, Settle long forward contract, (S sub T minus F sub 0 of T).]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "USD 1,792.13. CF sub 0 = 0. At t = T, Settle long forward contract, (S sub T minus F sub 0 of T).]\n\nExpand / Collapse Extended Description t= 0, Borrow S sub 0 and purchase at spot, S sub 0. Borrow USD 1,783.28 today at t = 0, Buy at S sub 0 = USD 1,783.28. CF sub 0 = (USD 1783.28 minus USD 1783.28) = 0. t= T, Repay loan and sell at spot. CF sub T = (S sub T minus USD 1,792.13). Repay USD 1,792.13 (S sub 0(1 + r) to the power T) at t = T. See at spot S sub T, CF sub T = S sub T minus USD 1,792.13.\n[Figure: Example 2]\nReplication of a Forward CommitmentIn  Example 1, we reintroduced Procam Investments, which borrowed and purchased gold in the spot market and simultaneously sold gold in the forward market to earn a riskless profit. Here we change the assumption about today’s spot gold price (S0). Specifically, the spot gold price has risen to USD1,783.28 (= USD1,792.13(1.02)–0.25) to eliminate the earlier arbitrage opportunity when the spot price was USD1,770. Assume again that the risk-free interest rate (r) is 2% and gold can be stored at no cost.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "USD1,770. Assume again that the risk-free interest rate (r) is 2% and gold can be stored at no cost.\n\n• Long forward commitment (agree to buy at F0(T) at t = T)\n\n• Procam enters a forward commitment to buy 100 ounces of gold in three months at a forward price, F0(T), of USD1,792.13 per ounce.\n\n• If ST = USD1,900 per ounce,\n\n• Profit = USD10,787 = 100 × (USD1,900 – USD1,792.13).\n\n• If ST = USD1,700 per ounce,\n\n• Profit = –USD9,213 = 100 × (USD1,700 –USD1,792.13).\n\n• Borrow and purchase (borrow S0 and buy asset at S0 at t = 0):\n\n• Procam borrows USD178,328 at 2% and buys 100 ounces of gold at today’s spot price, S0.\n\n• Procam sells the gold in three months at spot price ST.\n\n• Procam repays the loan principal and interest: USD179,213 = USD178,328(1.02)0.25.\n\n• If ST = USD1,900,",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ocam repays the loan principal and interest: USD179,213 = USD178,328(1.02)0.25.\n\n• If ST = USD1,900,\n\n• Profit = USD10,787 = 100 × (USD1,900 – USD1,792.13).\n\n• If ST = USD1,700,\n\n• Profit = –USD9,213 = 100 × (USD1,700 – USD1,792.13).\n\nNote that the same profits are observed under Scenarios 1 and 2, which are equal to ST – F0(T). If we set the forward price, F0(T), equal to the future value of the spot rate using the risk-free rate (F0(T) = S0(1 + r)T), the no-arbitrage condition demonstrates that Procam generates the same cash flow at time T regardless of the direction of gold prices whether the company\n\n• enters into a long forward commitment settled at time T or\n\n• borrows at the risk-free rate, buys the underlying asset, and holds it until time T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "at time T or\n\n• borrows at the risk-free rate, buys the underlying asset, and holds it until time T.\n\nA separate but related form of replication pairing a long asset with a short forward is shown in Exhibit 5. The top half shows the profit/loss profile of the long asset, and the bottom half shows that of the short forward position. The long asset position produces a profit (loss) when ST > S0 (ST < S0). The short forward position produces a profit (loss) when ST < F0 (ST > F0).\n\n[Figure: Exhibit 5: Payoffs for Long Asset and Short Forward Positions]\n [Figure: 2 graphs. S sub T at x-axis and payoff or profit at y-axis for long cash position and short forward position. Profit rises in long cash position and falls in short forward position. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "d short forward position. Profit rises in long cash position and falls in short forward position. ]\n\nExpand / Collapse Extended DescriptionLong cash position; an increasing line, profit, rises from third quadrant, intersects x-axis at S sub 0 and rises to first quadrant. Short forward position, a decreasing line, profit, falls from second quadrant, intersects x-axis at F sub 0 of T and reaches fourth quadrant.In contrast to Example 2, these positions appear to offset one another. The following example evaluates the return generated by these combined positions.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ffset one another. The following example evaluates the return generated by these combined positions.\n\n[Figure: Example 3]\nRisk-Free Trade Replication: Long Asset, Short ForwardProcam Investments buys 100 ounces of gold at today’s spot price (S0) of USD1,783.28 and simultaneously enters a forward commitment to sell gold at the forward price, F0(T), of USD1,792.13. Again, we assume that gold can be stored at no cost, and here we solve for Procam’s rate of return.\n\n• At t = 0, Procam’s cash flow is –S0 = –USD178,328.\n\n• At t = T, Procam’s cash flow is F0(T) = USD179,213.\n\n• Solve for the rate of return on Procam’s strategy, as follows:\n\n• USD179,213 = USD178,328(1 + r)0.25.\n\n• r = 2.0%, which is equal to the risk-free rate.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "s follows:\n\n• USD179,213 = USD178,328(1 + r)0.25.\n\n• r = 2.0%, which is equal to the risk-free rate.\n\nThis example demonstrates that Procam can hedge its long gold cash position with a short derivative (i.e., selling the forward contract) and earn the risk-free rate of return as long as the no-arbitrage condition (F0(T) = S0(1 + r)T) holds. The combined return is shown in Exhibit 6. Note that if Procam borrows at the risk-free rate to purchase the underlying asset at S0, it will earn zero.\n\n[Figure: Exhibit 6: Combined Long Asset and Short Forward Profit]\n [Figure: A graph. S sub T at x-axis and payoff or profit at y-axis. A line parallel to x-axis is labeled, Profit = F sub 0 of T – S sub 0.  ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "yoff or profit at y-axis. A line parallel to x-axis is labeled, Profit = F sub 0 of T – S sub 0.  ]\n\nBecause the forward price is assumed to be greater than the spot price in this example and r is positive, the risk-free profit is a positive amount and is the same (i.e., risk free) regardless of the price of the underlying (i.e., ST). As we will see in the next lesson, there may be benefits or costs to owning an underlying asset that cause the risk-free return in Exhibit 6 to differ from F0(T) – S0 and possibly even be negative.\n\n[Figure: Question Set]\nArbitrage and Replication\n• Determine the correct answers to fill in the blanks: If the law of one price does not hold, a(n) _________ asset trades at the same time at _________ prices in different places.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ld, a(n) _________ asset trades at the same time at _________ prices in different places.\n\nSolution:\n\nIf the law of one price does not hold, a(n) identical asset trades at the same time at different prices in different places.\n\n• An investor observes that the spot price, S0, of an underlying asset with no additional costs or benefits exceeds its known future price discounted at the risk-free rate, ST(1 + r)–T. Describe and justify an arbitrage strategy that generates a riskless profit for the investor.\n\nSolution:\n\nSince the spot price of the underlying asset exceeds the known future price discounted at the risk-free rate (S0 > F0(T)(1 + r)–T), at t = 0, the investor:\n\n• Sells the underlying asset short in the spot market at S0\n\n• Simultaneously enters a long forward contract at F0(T)",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "lying asset short in the spot market at S0\n\n• Simultaneously enters a long forward contract at F0(T)\n\n• Lends S0 at the risk-free rate r to receive S0(1 + r)T at time T.\n\nAt time t = T, the investor:\n\n• Settles the long forward position and receives ST – F0(T)\n\n• Offsets the short underlying asset position at ST, and\n\n• Retains S0(1 + r)T – F0(T) as a riskless profit regardless of the underlying spot price at time T.\n\n• Formulate a replication strategy for a three-month short forward commitment for 1,000 shares of a non-dividend-paying stock.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "r a three-month short forward commitment for 1,000 shares of a non-dividend-paying stock.\n\nSolution:\n\nThe replication strategy for a three-month short forward commitment on a non-dividend-paying stock involves the short sale of 1,000 shares of stock at t = 0 and investment of proceeds at the risk-free rate, r. At time t = T, the short sale is covered at ST, and under the no-arbitrage condition of F0(T) = S0(1 + r)T, the return is equal to F0(T) – ST for both the short forward and the replication strategy.\n\n• Calculate the arbitrage profit if a spot asset with no additional costs or benefits trades at a spot price of 100, the three-month forward price for the underlying asset is 102, and the risk-free rate is 5%.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "three-month forward price for the underlying asset is 102, and the risk-free rate is 5%.\n\nSolution:\n\nThe forward price, F0(T) = S0(1 + r)T, at which no-arbitrage opportunities would exist is 101.23 (= 100(1.05)0.25). With an observed forward price of 102, the arbitrage opportunity would be to sell the forward contract and buy the underlying, borrowing at the risk-free rate to fund the purchase. The arbitrage profit is the difference between the observed forward price and the no-arbitrage forward price of 0.77 (= 102 – 101.23).\n\n• Describe the relationship between the spot and forward price for an underlying asset if the risk-free rate is negative.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "een the spot and forward price for an underlying asset if the risk-free rate is negative.\n\nSolution:\n\nThe relationship between the spot and forward rate for an asset with no additional costs or benefits of ownership other than the opportunity cost (risk-free rate) is equal to F0(T) = S0(1 + r)T. In a case where r < 0, (1 + r)T < 1 and therefore the forward price, F0(T), is below the spot price, S0, if the risk-free rate is negative.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the difference between the spot and expected future price of an underlying and the cost of carry associated with holding the underlying asset\nIn the prior lesson, replication was used to illustrate the basic relationship between entering into a spot transaction versus a forward commitment. The linkage between the spot price of an asset with no associated cash flows and a forward commitment on the same asset was shown to be the risk-free rate of interest, r. In this lesson, we discuss cost of carry as the net of the costs and benefits related to owning an underlying asset for a specific period.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ry as the net of the costs and benefits related to owning an underlying asset for a specific period.\n\nIn the forward commitment example from the prior lesson, where no costs or benefits were associated with the underlying asset, the following relationship between the spot and forward prices was established:\n\nEquation 3 \n\nF0(T) = S0(1 + r)T. \n\nThis relationship is shown under continuous compounding in Equation 4:\n\nEquation 4 \n\nF0(T) = S0erT. \n\nThe risk-free rate, r, denotes the opportunity cost of holding (“carrying”) the asset, whether or not the long investor borrows to finance the asset. This opportunity cost is present for all asset classes discussed below.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "orrows to finance the asset. This opportunity cost is present for all asset classes discussed below.\n\nEquations 3 and 4 represent the special case of an underlying asset with no additional associated cash flows. However, many assets have additional costs or benefits of ownership that must be reflected in the forward commitment price in order to prevent riskless arbitrage opportunities from arising between underlying spot and derivative prices. Exhibit 7 demonstrates the effect of costs and benefits (usually dividend or interest income) on the spot price, forward commitment price, and risk-free rate relationships.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "d or interest income) on the spot price, forward commitment price, and risk-free rate relationships.\n\n[Figure: Exhibit 7: Spot Prices, Forward Commitment Prices, and the Risk-Free Rate with Underlying\n               Asset Costs and Benefits]\n [Figure: A vertical line T at extreme right on x-axis and a point F sub 0 of T in the middle of the line T. A line from origin joins line T. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "on x-axis and a point F sub 0 of T in the middle of the line T. A line from origin joins line T. ]\n\nExpand / Collapse Extended DescriptionAn increasing line rises from origin, reaches a point F sub 0 of T which is labeled in center on vertical line T, at extreme right on x-axis in first quadrant. Area under the increasing line is labeled r. Cost is greater than Benefit above the point F sub 0 of T, and Benefit is greater than Cost below the point F sub 0 of T. If an underlying asset owner incurs costs in addition to the opportunity cost, she should expect to be compensated for these added costs through a higher forward price, F0+(T). Income or other benefits accrue to the underlying asset owner and therefore should reduce the forward price to F0–(T).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "nefits accrue to the underlying asset owner and therefore should reduce the forward price to F0–(T).\n\nFor underlying assets with ownership benefits or income (I) or costs (C) expressed as a known amount in present value terms at t = 0—shown as PV0()—the relationship between spot and forward prices in discrete compounding terms can be shown as\n\nEquation 5 \n\nF0(T) = [S0 – PV0(I) + PV0(C)](1 + r)T. \n\nIn other instances, the additional costs or benefits are expressed as a rate of return over the life of the contract. For income (i) and cost (c) expressed as rates of return, the relationship between spot and forward prices under continuous compounding is\n\nEquation 6 \n\nF0(T) = S0e(r+c–i)T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "between spot and forward prices under continuous compounding is\n\nEquation 6 \n\nF0(T) = S0e(r+c–i)T.\n\nWhether expressed as a known amount in present value terms or as a rate of return, the forward price must incorporate the net effect of all costs and benefits associated with owning the underlying asset, including the following.\n\n• Opportunity cost (risk-free interest rate, r): A positive risk-free rate causes a forward price to be greater than the underlying spot price, all else equal, and the higher the risk-free rate, the greater the positive difference between the two. This opportunity cost applies to any asset.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "te, the greater the positive difference between the two. This opportunity cost applies to any asset.\n\n• Other costs of ownership (C, c): Owners of some underlying assets, such as physical commodities, must incur storage, transportation, insurance, and/or spoilage costs. An owner entering a contract for future delivery will expect to be compensated for these costs, resulting in a forward price that is therefore greater than the underlying spot price, all else equal.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "sulting in a forward price that is therefore greater than the underlying spot price, all else equal.\n\n• Benefits of ownership (I, i): Alternatively, the owners of some underlying assets enjoy cash flow or other benefits associated with owning the underlying asset as opposed to a derivative on the asset. A counterparty entering a derivative contract for future delivery of an underlying asset forgoes these benefits and will therefore reduce the forward price by this amount. Stock dividends or bond coupons are examples of cash flow benefits.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "he forward price by this amount. Stock dividends or bond coupons are examples of cash flow benefits.\n\nExhibit 8 illustrates the relationship between forward and spot prices in the presence of costs and benefits. For example, when the opportunity cost and other costs of ownership exceed the benefits, the forward price will be above the underlying spot asset price.\n\n[Figure: Exhibit 8: Forward vs. Spot Price]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "rd price will be above the underlying spot asset price.\n\n[Figure: Exhibit 8: Forward vs. Spot Price]\n\n| Cost vs. Benefit | Forward vs. Spot Price |\n| --- | --- |\n| Opportunity and Other Cost > Benefit | F 0(T) > S 0 |\n| Opportunity and Other Cost < Benefit | F 0(T) < S 0 |\n| Opportunity and Other Cost = Benefit | F 0(T) = S 0 |\nEach underlying asset type has different costs and benefits, which may vary over time and across markets. For example, owners of some individual equity securities receive the benefit of regular stock dividends, as in Example 4, while others do not. For equity indexes, the benefit is usually expressed as a rate of return, as shown in Example 5.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ot. For equity indexes, the benefit is usually expressed as a rate of return, as shown in Example 5.\n\n[Figure: Example 4]\nHightest Equity Forward with DividendAssume Hightest Capital agrees to deliver 1,000 Unilever (UL) shares at an agreed-upon price to a financial intermediary in six months under a forward contract. Assume that UL has a spot price (S0) of EUR50 and pays no dividend (I = 0), and assume a risk-free rate (r) of 5%. We may use Equation 3 to solve for the forward price, F0(T), in six months:\n\nF0(T) = S0(1 + r)T.\n\nEUR51.23 = EUR50(1.05)0.5.\n\nNow assume instead that Unilever pays a quarterly dividend of EUR0.30, which occurs in exactly three months and again at time T, with other details unchanged. Use Equation 5 with PV0(C) = 0 to solve for F0(T) in six months:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "me T, with other details unchanged. Use Equation 5 with PV0(C) = 0 to solve for F0(T) in six months:\n\nF0(T) = [S0 – PV0(I)](1 + r)T.\n\nFirst, solve for the present value of the dividend per share, PV0(I), as follows:\n\nPV0(I) = EUR0.30(1.05)–0.25 + EUR0.30(1.05)–0.5.\n\nEUR0.5892 = 0.2964 + 0.2928.\n\nSubstitute PV0(I) = EUR0.5892 into Equation 5 to solve for F0(T):\n\nF0(T) = (EUR50 – EUR0.5892)(1.05)0.5\n\n= EUR50.6310.\n\nHightest’s forward contract for 1,000 UL shares would therefore be priced at EUR50,631.00 (= 1,000 × EUR50.6310). The opportunity cost of borrowing at the risk-free rate is EUR1.23 per share for six months and equals F0(T) – S0 when Unilever pays no dividend. A EUR0.30 quarterly dividend reduces the difference between the forward and spot price to approximately EUR0.63.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "arterly dividend reduces the difference between the forward and spot price to approximately EUR0.63.\n\n[Figure: Example 5]\nStock Index Futures with Dividend YieldThe Viswan Family Office (VFO) would like to enter into a three-month forward commitment contract to purchase the NIFTY 50 benchmark Indian stock market index traded on the National Stock Exchange. The spot NIFTY 50 index price is INR15,200, the index dividend yield is 2.2%, and the Indian rupee risk-free rate is 4%. Use Equation 6 (with c = 0) to solve for the forward price:\n\nF0(T) = S0e(r+c–i)T\n\n= 15,200e(0.04 – 0.022)0.25\n\n= INR15,268.55.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": ") to solve for the forward price:\n\nF0(T) = S0e(r+c–i)T\n\n= 15,200e(0.04 – 0.022)0.25\n\n= INR15,268.55.\n\nForeign exchange requires some adjustments to establish the no-arbitrage condition between spot and forward prices, as shown in the prior lesson. First, it is important to distinguish the “price” of the underlying asset, which for equities, fixed income, or commodities refers to units of currency for each asset—for example, one share of stock or the principal amount for a bond. In contrast, the foreign exchange rate is expressed as a spot rate (S0,f/d) specifying the number of units of a price currency (here denoted as f or foreign currency) in the numerator per single unit of a base currency (here shown as d or domestic currency) in the denominator. For example, for a USD/EUR spot rate (S0,f/d) of 1.20, the US dollar is the price currency (f), and the euro is the base currency (d), with USD1.20 equal to EUR1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "dollar is the price currency (f), and the euro is the base currency (d), with USD1.20 equal to EUR1.\n\nAn FX (foreign exchange) forward contract involves the sale of one currency and purchase of the other on a future date at a forward price (F0,f/d) agreed on at inception. A long FX forward position involves the purchase of the base currency and the sale of the price currency. For example, a long USD/EUR FX forward position is the sale of US dollars and purchase of euros at a forward rate.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "long USD/EUR FX forward position is the sale of US dollars and purchase of euros at a forward rate.\n\nIn the prior replication example, the derivative cash flow stream was recreated by combining a long or short position in an underlying asset and borrowing or lending cash. Here the foreign and domestic currency each has an opportunity cost—namely, the foreign risk-free rate (rf) and the domestic risk-free rate (rd), respectively.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ity cost—namely, the foreign risk-free rate (rf) and the domestic risk-free rate (rd), respectively.\n\n[Figure: Example 6]\nAUD/USD Foreign Exchange Forward ReplicationIn order to replicate one currency’s return in terms of the other for a given spot price today of S0,f/d, we may solve for a forward rate F0,f/d(T) using the earlier arbitrage concept that assets with a known future price must have a spot price (S0,f/d) equal to the future price discounted at the risk-free rate.\n\nAssume the current AUD/USD spot price is 1.3335. The Australian dollar is the price currency or foreign currency, and the US dollar is the base or domestic currency (AUD1.3335 = USD1). The six-month Australian dollar risk-free rate is 0.05%, and the six-month US dollar risk-free rate is 0.20%.\n\n• At time t = 0:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "llar risk-free rate is 0.05%, and the six-month US dollar risk-free rate is 0.20%.\n\n• At time t = 0:\n\n• Borrow USD1,000 at the 0.20% US dollar risk-free rate for six months.\n\n• Purchase AUD1,333.50 at the AUD/USD spot rate (S0,f/d = 1.3335).\n\n• Lend the AUD1,333.50 received at the 0.05% Australian dollar risk-free rate for six months.\n\n• At time t = T in six months:\n\n• Receive Australian dollar loan proceeds of 1,333.83 (= 1,333.50e(0.0005 × 0.5)).\n\n• Exchange Australian dollar proceeds for US dollars at ST,f/d to repay the US dollar loan.\n\n• Repay the US dollar loan (with interest) of 1,001 (= 1,000e(0.002 × 0.5)).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ay the US dollar loan.\n\n• Repay the US dollar loan (with interest) of 1,001 (= 1,000e(0.002 × 0.5)).\n\nIf the exchange in Step 5 at time T is at a spot price, ST,f/d, at which the Australian dollar loan proceeds (Step 4) exactly offset the US dollar loan (Step 6), no riskless arbitrage opportunity exists. Solve for ST,f/d by dividing the Australian dollars in Step 4 by the US dollars in Step 6:\n\nST,f/d = 1.3325 (= AUD1,333.83/USD1,001).\n\nThe following diagram summarizes the cash flows at time t = 0 and time T:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "(= AUD1,333.83/USD1,001).\n\nThe following diagram summarizes the cash flows at time t = 0 and time T:\n\n [Figure: images/CFA0921-s04-EXM6-img01.png] For the no-arbitrage condition to hold between the FX spot and forward price, the amount of Australian dollars necessary to purchase USD1 at time T (F0,f/d(T)) must have a spot price (S0,f/d) equal to the discounted future price. The relevant discount rate here involves the difference between the foreign and domestic risk-free rates, as shown in the following modified version of Equation 4:\n\nEquation 7 \n\nF0,f/d(T) = S0,f/de(rf–rd)T. \n\nSolve for F0,AUD/USD(T) in Example 6 as follows:\n\nF0,f/d(T) = 1.3325 (= 1.3335e(–0.0015 × 0.5)).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 63,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": ". \n\nSolve for F0,AUD/USD(T) in Example 6 as follows:\n\nF0,f/d(T) = 1.3325 (= 1.3335e(–0.0015 × 0.5)).\n\nFrom Equation 7, we see that it is the risk-free interest rate differential (rf – rd), rather than the absolute level of interest rates, that determines the spot versus forward FX price relationship. For example, in Example 6, the Australian dollar risk-free rate is 0.15% below the US dollar rate (rf – rd < 0). Borrowing at the higher US dollar rate and lending at the lower Australian dollar rate results in a no-arbitrage forward price at which fewer Australian dollars are required to purchase USD1 in the future, so the Australian dollar is said to trade at a premium in the forward market versus the US dollar. Exhibit 9 summarizes the relationship between forward and spot FX prices.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 64,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "rket versus the US dollar. Exhibit 9 summarizes the relationship between forward and spot FX prices.\n\n[Figure: Exhibit 9: FX Forward vs. Spot Price Relationship]\n\n| Interest Rate Differential | Forward vs. Spot Price | Foreign Currency Forward | FX Forward Premium/Discount |\n| --- | --- | --- | --- |\n| (rf – rd ) > 0 | F 0, f / d (T) > S 0, f / d | Discount | Premium |\n| (rf – rd ) < 0 | F 0, f / d (T) < S 0, f / d | Premium | Discount |\n| (rf – rd ) = 0 | F 0, f / d (T) = S 0, f / d | Neither a premium nor a discount | Neither a premium nor a discount |\nWe now examine this FX spot versus forward relationship in the case of the Montau AG example from an earlier lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 65,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "his FX spot versus forward relationship in the case of the Montau AG example from an earlier lesson.\n\n[Figure: Example 7]\nMontau AG’s FX Forward RateAn earlier lesson introduced Montau AG, a German capital goods producer. Montau signs a commercial contract with Jeon, Inc., a South Korean manufacturer, to deliver a laser cutting machine at a price of KRW650 million in 75 days. Montau faces a timing mismatch between domestic euro costs incurred and euro revenue realized upon the delivery of the machine and sale of South Korean won received in exchange for euros in the spot FX market. Montau enters a long KRW/EUR FX forward contract. That is, Montau agrees to sell South Korean won and purchase euros at a fixed price, F0(T), in 75 days to eliminate the KRW/EUR exchange rate mismatch arising from the export contract.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 66,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "F0(T), in 75 days to eliminate the KRW/EUR exchange rate mismatch arising from the export contract.\n\nIn this version of the Montau AG example, we use today’s spot exchange rate and the domestic (rd) and foreign (rf) risk-free rates to solve for the KRW/EUR forward rate. As seen in Equation 7, the difference between spot and forward FX rates involves the difference in risk-free rates. In the KRW/EUR case, the South Korean won is the price currency or foreign currency and rf is therefore the South Korean won interest rate. The euro is the base or domestic currency. We may therefore rewrite Equation 7 as follows:\n\nF0,KRW/EUR(T) = S0,KRW/EURe(rKRW–rEUR)T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 67,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "currency. We may therefore rewrite Equation 7 as follows:\n\nF0,KRW/EUR(T) = S0,KRW/EURe(rKRW–rEUR)T.\n\nAssume a spot KRW/EUR rate (S0) of 1,300 (that is, KRW1,300 = EUR1), a South Korean won risk-free rate of 0.75%, and a euro risk-free rate of –0.25% (rd). Calculate the KRW/EUR forward rate in 75 days consistent with no arbitrage.\n\nF0,KRW/EUR(T) = 1,300 × e(0.0075 + 0.0025) × (75/365).\n\nSolving for the KRW/EUR forward rate gives us F0(T) = 1,302.67. Notice that the 1% difference between South Korean won and euro interest rates leads to a forward price that is above the spot price (F0,f/d(T) > S0,f/d). That is, in six months’ time, more South Korean won will be required to purchase a euro, and the South Korean won is said to trade at a forward discount versus the euro.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 68,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "to purchase a euro, and the South Korean won is said to trade at a forward discount versus the euro.\n\nTo demonstrate the no-arbitrage condition between the forward and spot rates, assume that Montau converts the KRW650 million into euros at the 1,300 KRW/EUR spot rate to receive EUR500,000 (= KRW650,000,000/1,300) and invests this for 75 days at a continuously compounded rf = –0.25%:\n\nEUR499,743.22 = EUR500,000 × e[–0.0025 × (75/365)].\n\nAssume that Jeon Inc. invests the KRW650 million at the South Korean won risk-free rate (rd = 0.75%) for 75 days to receive\n\nKRW651,002,484.59 = KRW650,000,000 × e[0.0075 × (75/365)].\n\nAn arbitrage-free forward commitment price should therefore allow Montau to convert KRW651,002,484.59 into EUR499,743.22 after 75 days.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 69,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "t price should therefore allow Montau to convert KRW651,002,484.59 into EUR499,743.22 after 75 days.\n\nF0(T) = 651,002,484.59/499,743.22 = 1,302.67.\n\nThis confirms that the two prices (spot and forward exchange rates) are consistent with the risk-free interest rate differential in the two different currencies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 70,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "rates) are consistent with the risk-free interest rate differential in the two different currencies.\n\nIn contrast to securities or cash stored electronically, commodities usually involve known costs associated with the storage, insurance, transportation, and potential spoilage (in the case of soft commodities) of these physical assets. A non-cash benefit of holding a physical commodity versus a derivative is known as a convenience yield. In physical goods markets, economic conditions may arise that cause market participants to prefer to own the physical commodity. As a simple example, if crude oil inventories are very low, refineries may bid up the spot oil price so that forward prices do not fully reflect storage costs and interest rates. The following example illustrates the impact of these carry costs on the relationship between spot and forward commitment prices for a commodity, as well as the possibility of a convenience yield.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 71,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ot and forward commitment prices for a commodity, as well as the possibility of a convenience yield.\n\n[Figure: Example 8]\nProcam’s Gold Forward Contract with Storage CostsRecall from earlier examples that Procam borrowed and purchased gold in the spot market and simultaneously sold gold in the forward market for three months to earn a riskless profit. Under the assumption of a 2% risk-free rate, we demonstrated that the spot gold price (S0) would need to rise to USD1,783.28 (= USD1,792.13(1.02)–0.25) in order to eliminate the earlier arbitrage opportunity for a given USD1,792.13 forward price where gold may be stored at no cost.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 72,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "ier arbitrage opportunity for a given USD1,792.13 forward price where gold may be stored at no cost.\n\nGiven the spot price of USD1,783.28, how would the forward gold price change to satisfy the no-arbitrage condition if we were to introduce a USD2 per ounce cost of gold storage and insurance payable at the end of the contract?\n\nThe forward commitment price for a commodity with known storage cost amounts may be determined using Equation 5, where PV0(I) = 0:\n\nF0(T) = [S0 + PV0(C)](1 + r)T.\n\nFirst, solve for the present value of the storage cost per ounce PV0(C) as follows:\n\nPV0(C) = USD2(1.02)–0.25\n\n= USD1.99.\n\nSubstitute PV0(C) = USD1.99 into Equation 5 to solve for F0(T):\n\nF0(T) = (USD1,783.28 + USD1.99)(1.02)0.25\n\n= USD1,794.13.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 73,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "D1.99 into Equation 5 to solve for F0(T):\n\nF0(T) = (USD1,783.28 + USD1.99)(1.02)0.25\n\n= USD1,794.13.\n\nNote that the addition of storage and insurance costs increases the difference between the spot and forward price. Finally, note that a forward price, F0(T), significantly below the no-arbitrage price may indicate the presence of a convenience yield.\n\nThe additional costs and benefits of underlying asset ownership are summarized in Exhibit 10.\n\n[Figure: Exhibit 10: Cost of Carry for Underlying Assets]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 74,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "t ownership are summarized in Exhibit 10.\n\n[Figure: Exhibit 10: Cost of Carry for Underlying Assets]\n\n| Asset Class | Examples | Benefits (i) | Costs (r, c) |\n| --- | --- | --- | --- |\n| Asset without Cash Flows | Non-dividend-paying stock | None | Risk-free rate |\n| Equities | Dividend-paying stocks | Dividend | Risk-free rate |\n|  | Equity indexes | Dividend yield |  |\n| Foreign Exchange | Sovereign bonds (foreign) | None | Difference between foreign and domestic risk-free rates (rf – rd ) |\n|  | Market exchange rates |  |  |\n| Commodities | Soft and hard commodities | Convenience yield | Risk-free rate |\n|  | Commodity indexes |  | Storage cost |\n| Interest Rates | Sovereign bonds (domestic) | Interest income | Risk-free rate |\n|  | Market reference rates |  |  |\n| Credit | Single reference entity | Credit spread | Risk-free rate |\n|  | Credit indexes |  |  |\nInterest rates and credit have a term structure—that is, different prices or rates for different maturities. These forward contracts are addressed in a later lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 75,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "t prices or rates for different maturities. These forward contracts are addressed in a later lesson.\n\n[Figure: Question Set]\nCost of Carry\n• Describe the relationship between the spot and forward price for an underlying asset whose benefits exceed the opportunity and other costs of ownership.\n\nSolution:\n\nIf the benefits for an owner of an underlying asset exceed the opportunity and other costs of owning the underlying asset, the spot price will be greater than the forward price.\n\n• Identify which example corresponds to each of the following relationships between the spot and forward rate:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 76,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "which example corresponds to each of the following relationships between the spot and forward rate:\n\n| 1. F 0(T) > S 0 | A. A fixed-coupon bond priced at par whose coupon is above the risk-free rate |\n| --- | --- |\n| 2. F 0(T) < S 0 | B. A foreign currency forward where the foreign risk-free rate is greater than the domestic risk-free rate |\n| 3. Not enough information to determine the relationship between F 0(T) and S 0 | C. A commodity with a convenience yield as well as storage and insurance costs |\nSolution:\n\n1. B is correct. The FX forward rate is greater than the spot rate if the foreign risk-free rate is greater than the domestic risk-free rate.\n\n2. A is correct. A fixed-coupon bond priced at par has an income that exceeds the opportunity cost of the risk-free rate, so F0(T) < S0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 77,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "priced at par has an income that exceeds the opportunity cost of the risk-free rate, so F0(T) < S0.\n\n3. C is correct. We do not have enough information to fully evaluate the benefit (convenience yield) versus the cost (risk-free rate, storage, and insurance) of holding the physical commodity asset in this example.\n\n• Determine the correct answers to fill in the blanks: A positive risk-free rate causes a forward price to be _______ than the underlying spot price, all else equal, and the higher the risk-free rate, the _______ the difference between the two.\n\nSolution:\n\nA positive risk-free rate causes a forward price to be greater than the underlying spot price, all else equal, and the higher the risk-free rate, the greater the difference between the two.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 78,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "rice, all else equal, and the higher the risk-free rate, the greater the difference between the two.\n\n• An analyst observes that the current spot MXN/USD exchange rate is 19.50, the Mexican peso six-month risk free rate is 4%, and the six-month US dollar risk free rate is 0.25%. Describe the relationship between the MXN/USD spot and six-month forward rate, and justify your answer.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 79,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "elationship between the MXN/USD spot and six-month forward rate, and justify your answer.\n\nSolution:\n\nThe relationship between the MXN/USD FX spot and forward price depends on the risk-free interest rate differential between the Mexican peso and the US dollar (rf – rd > 0, since 3.75% = 4.0% – 0.25%). Since the Mexican peso rate is 3.75% above the US dollar rate, we would expect that borrowing at a higher Mexican peso rate and lending at a lower US dollar rate would result in a no-arbitrage forward price at which more Mexican pesos are required to purchase USD1 in the future, so the Mexican peso is said to trade at a discount in the forward market versus the US dollar (F0,MXN/USD(T) > S0,MXN/USD).\n\nWe can show this using Equation 7 for the case of MXN/USD as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 80,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "(F0,MXN/USD(T) > S0,MXN/USD).\n\nWe can show this using Equation 7 for the case of MXN/USD as follows:\n\nF0,MXN/USD(T) = S0,MXN/USDe(rMXN–rUSD)T.\n\nBased on the current S0,f/d of 19.50, rf = 4%, rd = 0.25%, and T of 0.5, we may solve for the no-arbitrage forward price, F0,f/d, as\n\nF0,MXN/USD(T) = 19.50e[(0.04 – 0.0025) × 0.5]\n\n= 19.8691.\n\n• Assume that new, stricter environmental regulations associated with oil storage and insurance cause the cost of these services to increase sharply. Describe the anticipated effect of these increased costs on the relationship between oil spot and forward commitment prices.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 81,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  },
+  {
+    "text": "these increased costs on the relationship between oil spot and forward commitment prices.\n\nSolution:\n\nOwners of physical commodities who must incur storage and insurance costs over time expect to be compensated by higher forward commitment prices for future delivery of the underlying assets. Assuming other factors are constant, higher storage and insurance costs therefore lead to higher forward commitment prices and a greater difference between spot and forward prices. As shown in Equation 5, an increase in C increases F0(T) for a given S0:\n\nEquation 8 \n\nF0(T) = [S0 – PV0(I) + PV0(C)] (1 + r)T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 82,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives"
+  }
+]

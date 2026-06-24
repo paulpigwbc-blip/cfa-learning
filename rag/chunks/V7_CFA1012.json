@@ -1,0 +1,560 @@
+[
+  {
+    "text": "Earlier lessons explained how the principle of no arbitrage and replication can be used to value and price derivatives. The put–call parity relationship linked put option, call option, underlying asset, and risk-free asset prices. This relationship was extended to forward contracts given the equivalence of an underlying asset position and a long forward contract plus a risk-free bond.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "n the equivalence of an underlying asset position and a long forward contract plus a risk-free bond.\n\nForward commitments can be priced without making assumptions about the underlying asset’s price in the future. However, the pricing of options and other contingent claims requires a model for the evolution of the underlying asset’s future price. The first lesson introduces the widely-used binomial model to value European put and call options. A simple one-period version is introduced, which may be extended to multiple periods and used to value more complex contingent claims. In the second lesson, we demonstrate the use of risk-neutral probabilities in derivatives pricing.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "te the use of risk-neutral probabilities in derivatives pricing.\n\n[Figure: Learning Module Overview]\n\n• The one-period binomial model values contingent claims, such as options, and assumes the underlying asset will either increase by Ru (up gross return) or decrease by Rd (down gross return) over a single period that corresponds to the expiration of the derivative contract.\n\n• The binomial model combines an option with the underlying asset to create a risk-free portfolio where the proportion of the option to the underlying security is determined by a hedge ratio.\n\n• The hedged portfolio must earn the prevailing risk-free rate of return; otherwise, riskless arbitrage profit opportunities would be available.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "ing risk-free rate of return; otherwise, riskless arbitrage profit opportunities would be available.\n\n• Valuing a derivative via risk-free hedging is equivalent to computing the discounted expected payoff of the option using risk-neutral probabilities rather than actual probabilities.\n\n• Neither the actual (real-world) probabilities of underlying price increases or decreases nor the expected return of the underlying are required to price an option.\n\n• The one-period binomial model can be extended to multiple periods as well to value more complex contingent claims.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "uestions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following statements most correctly describes the binomial model for valuing options? \n\n• The model uses the actual probabilities associated with stock price moves up or down.\n\n• The model assumes that a risk-free portfolio can be created by combining the option and the underlying according to a hedge ratio.\n\n• The model is similar to those used for valuing forward and futures contracts.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "e ratio.\n\n• The model is similar to those used for valuing forward and futures contracts.\n\nSolution:\n\nB is correct. Unlike forward commitments, contingent claims, such as options, require that we model the future price behavior of the underlying asset because unlike forwards and futures, options have asymmetric payoffs. By modeling the future price behavior, the option and its underlying asset can be combined into a risk-free portfolio. The cost of this portfolio, where the proportion of the option and the underlying asset is set by a hedge ratio, determines the no-arbitrage price of the option. A is incorrect because the actual probabilities of up and down price moves do not factor into the model. C is incorrect because options have asymmetric payoffs, so they must be modeled differently than symmetric-payoff instruments like forward and futures contracts.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "ey must be modeled differently than symmetric-payoff instruments like forward and futures contracts.\n\n• When using a one-period binomial model to price a call option, an increase in the actual probability of an upward move in the underlying asset will result in the call option price:\n\n• decreasing.\n\n• staying the same.\n\n• increasing.\n\nSolution:\n\nThe correct answer is B. The call option price will stay the same. The actual (real-world) probabilities of an up or a down price movement in a binomial model do not influence the (no-arbitrage) price of an option.\n\n• Identify which of the various factor changes has which effect on the no-arbitrage price of a put option based on the one-period binomial model:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "s has which effect on the no-arbitrage price of a put option based on the one-period binomial model:\n\n| 1. The probability of an upward price movement, q, increases. | A. Put option price remains the same |\n| --- | --- |\n| 2. The spread between the up and down factor, Ru − Rd , increases. | B. Put option price increases |\n| 3. The risk-neutral probability of price, π, increases. | C. Put option price decreases |\nSolution:\n\n1. The correct answer is A. The probability of an upward price movement, q, has no impact on value in the one-period binomial option pricing model. Thus, this change would not have any impact on the price of a put option, and the price of the put option would remain the same.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "have any impact on the price of a put option, and the price of the put option would remain the same.\n\n2. The correct answer is B. The spread between the up and down factor, Ru – Rd, increases the range of potential prices, which increases the likelihood that the option ends up in the money. Thus, this change would increase the price of a put option.\n\n3. The correct answer is C. The risk-neutral probability of price, π, captures the probability of the price of the underlying increasing. As π increases, the likelihood of the put option ending up in the money decreases.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "lying increasing. As π increases, the likelihood of the put option ending up in the money decreases.\n\n• A one-period binomial model assumes that the price of the underlying asset can change from $16.00 today to either $20.00 or $12.00 at the end of the period. If the risk-free rate of return over the period is 5%, which of the following choices is closest to the risk-neutral probability of a price increase?\n\n• 0.50\n\n• 0.60\n\n• 0.625\n\nSolution:\n\nB is correct. An increase from $16.00 to $20.00 or a decrease from $16.00 to $12.00 corresponds to:\n\nRu = $20.00/$16.00 = 1.25 and Rd = $12.00/$16.00 = 0.75.\n\nUsing the risk-neutral probability (π) of a price increase:\n\nπ = (1 + r – Rd)/(Ru – Rd)\n\n= (1 + 0.05 – 0.75)/(1.25 – 0.75) = 0.3/0.5 = 0.60.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how to value a derivative using a one-period binomial model\nThe law of one price states that if the payoffs from any two assets (or portfolio of assets) at a given future time are identical in all possible scenarios, then the value of these two assets must also be identical today. Forward commitments offer symmetric payoffs at a predetermined price in the future, the value of which are independent of the future price behavior of the underlying asset.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "the future, the value of which are independent of the future price behavior of the underlying asset.\n\nThe asymmetric payoff profile of options and other contingent claims makes valuation of these instruments more challenging. Assumptions about future prices are an important component in option valuation given the different payoffs under different scenarios whose likelihood changes over time. Option valuation therefore requires the specification of a model for the future (random) price behavior of the option’s underlying asset.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "he specification of a model for the future (random) price behavior of the option’s underlying asset.\n\nThe binomial model is a common tool used to determine the no-arbitrage value of an option. The simplicity of this model makes it attractive, as we only need to make an assumption about the magnitude of the potential upward and downward price changes of the underlying asset in a future time period.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how to value a derivative using a one-period binomial model\nThe binomial model builds on a simple idea: Over a given period of time, the asset’s price will either go up (u) to S1u > S0 or go down (d) to S1d < S0. We do not need to know the future price in advance, because it is determined by the outcome of a random variable. The movement from S0 to either S1u or S1d can be interpreted as the outcome of a Bernoulli trial.\n\nLet us denote q as the probability of an upward price movement and 1 − q as the probability of a downward price movement. With only two possible outcomes—the price either goes up or down—the sum of probabilities must equal 1. We will also find it useful to define the gross return from an up or a down price move as:\n\nEquation 1",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "will also find it useful to define the gross return from an up or a down price move as:\n\nEquation 1\n\nRu = S1u/S0> 1 \n\nEquation 2 \n\nRd = S1d/S0< 1 \n\nAt first glance, it would appear that knowing q is crucial in determining the value of an option on any underlying asset. However, knowing q is not required; only specifying the values of S1u and S1d is needed. The difference between S1u and S1d measures the “spread” of possible future price outcomes. Specifying S1u and S1d (or RuS0 and RdS0) determines the volatility of the underlying asset, an important factor in valuing options as shown earlier. Simply stated, the size of the up and down price movements should match the underlying asset volatility, as shown in Exhibit 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "the up and down price movements should match the underlying asset volatility, as shown in Exhibit 1.\n\n[Figure: Exhibit 1: Price Movement for the Underlying Asset]\n [Figure: Time from 0 to 1 on x-axis with respect to price movements. S sub 0 is the basic price parallel to x-axis. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "0 to 1 on x-axis with respect to price movements. S sub 0 is the basic price parallel to x-axis. ]\n\nExpand / Collapse Extended DescriptionFrom S sub 0, the line rises toward S sub 1 to the power u = R to the power u S sub 0 at t = 1 on x-axis. From S sub 0, the line falls toward S sub 1 to the power d = R to the power d S sub 0 at t = 1 on x-axis.Binomial models may be extended to multiple periods where the underlying asset price can move up or down in each period. This extension creates a binomial tree, a powerful way to model more realistic price dynamics. A simple one-period binomial model is sufficient to introduce the pricing methodology and the required steps in the option pricing procedure.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how to value a derivative using a one-period binomial model\nConsider a one-year European call option with an exercise price (X) of €100. The underlying spot price (S0) is €80. The one-period binomial model corresponds to the option’s time to expiration of one year.\n\nThe binomial model specifies the possible values of the underlying asset in one year, where the option value is a known function of the value of the underlying asset. Further, we assume that S1d < X < S1u (i.e., the exercise price of the option [X = €100] is between the value of the underlying in the two scenarios)—for example, setting S1d = €60 and S1u = €110. Then, Ru = 1.375 and Rd = 0.75. The value of the call option is as follows:\n\n• At t = 0, the call option value is c0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "and Rd = 0.75. The value of the call option is as follows:\n\n• At t = 0, the call option value is c0.\n\n• At t = 1, the call option value is either c1u (if the underlying price rises to S1u) or c1d (if the underlying price falls to S1d).\n\n• Up move to S1u: Call option ends up in-the-money\n\n $c_1^u = Max (0 , S_1^u − X) = Max (0 , € 110 − € 100) = € 10.$ \n\n• Down move to S1d:Call option expires out-of-the-money\n\n $c_1^d = Max (0 , S_1^d − X) = Max (0 , € 60 − € 100) = 0.$ \n\nExhibit 2 summarizes the one-period binomial model and the value of the underlying asset and call option.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "it 2 summarizes the one-period binomial model and the value of the underlying asset and call option.\n\n[Figure: Exhibit 2: One-Period Binomial Option Pricing]\n [Figure: Time from 0 to 1 on x-axis with respect to price movements for binomial option pricing. c sub 1 to the power u = Max (0, S to the power u sub 1 minus X) = EUR 10. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "nomial option pricing. c sub 1 to the power u = Max (0, S to the power u sub 1 minus X) = EUR 10. ]\n\nExpand / Collapse Extended Descriptionc sub 0 is call option unknown price parallel to x-axis. From c sub 0, the line rises toward S sub 1 to the power u greater than X at t = 1 on x-axis. From c sub 0, the line falls toward S sub 1 to the power d less X at t = 1 on x-axis.The only unknown value is c0, which may be determined using replication and no-arbitrage pricing. That is, the value of both the option and its underlying asset in each future scenario may be used to construct a risk-free portfolio. For example, assume that at t = 0 we sell the call option at a price of c0 and purchase h units of the underlying asset. Denoting the value of the portfolio as V, we have the following:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "se h units of the underlying asset. Denoting the value of the portfolio as V, we have the following:\n\nEquation 3 \n\nV0= hS0 – c0\n\nEquation 4 \n\nV1u = hS1u – c1u = h × Ru × S0 – Max(0, S1u – X) \n\nEquation 5 \n\nV1d = hS1d – c1d = h × Rd × S0 – Max(0, S1d – X) \n\nV0 represents the initial portfolio investment in the portfolio, and V1u and V1d represent the portfolio value if the underlying price moves up or down, respectively. We must choose h so that V1u = V1d (i.e., the portfolio value is the same in either scenario). The value of the combination, V1, will not change if the underlying asset price changes. For portfolio V0, the impacts of the changes are as follows:\n\n• Up move from S0 to S1u by Ru:\n\n• The asset value changes from €80 to €110 by 1.375, or 37.5%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "ws:\n\n• Up move from S0 to S1u by Ru:\n\n• The asset value changes from €80 to €110 by 1.375, or 37.5%.\n\n• The call option ends up in-the-money:\n\n $c_1^u = Max (0 , S_1^u − X) = Max (0 , € 110 − € 100) = € 10.$ \n\n• Total portfolio value: V1u = hS1u – c1u = €110 × h − €10.\n\n• Down move from S0 to S1d by Rd:\n\n• The asset value changes from €80 to €60 by 0.75, or –25%.\n\n• The call option expires out-of-the-money:\n\n $c_1^d = Max (0 , S_1^d − X) = Max (0 , € 60 − € 100) = 0.$ \n\n• Total portfolio value: V1d = hS1d – c1d = €60 × h.\n\nSince we create two portfolios at time t = 0 with identical payoffs at option expiry at time t = 1, we must solve for h, the ratio between the underlying asset, S0, and the call option, c0, such that V1u = V1d, or hS1u – c1u = hS1d – c1d. Solving for h* yields:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "S0, and the call option, c0, such that V1u = V1d, or hS1u – c1u = hS1d – c1d. Solving for h* yields:\n\nEquation 6 \n\n $h^* = (c_1^u − c_1^d)/(s_1^u − s_1^d)$  , \n\nwhere all quantities on the right-hand side are known at t = 0. Equation 6 gives us the hedge ratio of the option, or the proportion of the underlying that will offset the risk associated with an option. In our sold call option example,\n\n $h^* = (c_1^u − c_1^d)/(s_1^u − s_1^d) = (€ 10 − € 0)/(€ 110 − € 60) = (10)/(50) = 0.20.$ \n\nFor each call option unit sold, we buy 0.2 units of the underlying asset (or for each underlying asset unit, we must sell 5 call options to equate the portfolio values at t = 1). Consider the two scenarios as follows:\n\n• Up move from S0 to S1u by Ru:\n\n• Total portfolio value: V1u = hS1u – c1u",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "wo scenarios as follows:\n\n• Up move from S0 to S1u by Ru:\n\n• Total portfolio value: V1u = hS1u – c1u\n\n= €110 × 0.20 − €10 = €22 – 10 = €12.\n\n• Down move from S0 to S1d by Rd:\n\n• Total portfolio value V1d = hS1d – c1d = €60 × 0.20 = €12.\n\nThe portfolio values are the same, V1u = V1d, which has two implications:\n\n• We can use either portfolio to value the derivative, and\n\n• The return V1u / V0= V1d / V0 must equal one plus the risk-free rate.\n\nExhibit 3 summarizes these results.\n\n[Figure: Exhibit 3: Value of the Hedged Portfolio]\n [Figure: Time from 0 to 1 on x-axis with respect to value of hedged portfolio. v sub 0 = h times S sub 0 minus C sub 0 is call option unknown price parallel to x-axis. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "rtfolio. v sub 0 = h times S sub 0 minus C sub 0 is call option unknown price parallel to x-axis. ]\n\nExpand / Collapse Extended DescriptionFrom v sub 0, the line rises toward v sub 1 to the power u = h S sub 1 to the power u minus c sub 1 to the power u = EUR 12 at T = 1 on x axis. From v sub 0, the line falls toward v sub 1 to the power d = h S sub 1 to the power d minus c sub 1 to the power d = EUR 12 at T = 1 on x-axis.This hedging approach is not specific to call options and can be used for any derivative contract whose value is entirely determined by the underlying asset’s value at t = 1.\n\nTo prevent arbitrage, the portfolio value at t = 1,\n\n $V_1 = h × R^u S_0 − c_1^u = h × R^d S_0 − c_1^d ,$ \n\nshould be discounted at the risk-free rate so that:\n\n $h S_0 − c_0 = (V_1)/(1 + r) .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "− c_1^d ,$ \n\nshould be discounted at the risk-free rate so that:\n\n $h S_0 − c_0 = (V_1)/(1 + r) .$\n\nBased on no-arbitrage pricing and the certain portfolio payoff, V1, the value of the call option may be shown as:\n\nEquation 7 \n\n $c_0 = h × S_0 − V_1 (1 + r)^− 1 .$ \n\nSubstituting the information from the previous example, we already established that V1 = €12. For an annual risk-free rate of 5%:\n\nc0 = h × S0 − V1(1 + r)−1\n\n=0.2 × €80 − €12 (1.05)−1 = €16 − €11.43 = €4.57.\n\nThe call option price c0 is therefore €4.57. We may confirm an investor in the hedge portfolio would earn the risk-free rate (r) of 5% by comparing the initial portfolio value V0 with the portfolio value after one period of V1 (recalling that V1u = V1d) equal to €12:\n\nV0 = h × S0 – c0\n\nV0 = €11.43 = €16 - €4.57\n\nEquation 8",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "1 (recalling that V1u = V1d) equal to €12:\n\nV0 = h × S0 – c0\n\nV0 = €11.43 = €16 - €4.57\n\nEquation 8\n\nV1 = V0(1 + r)\n\nV1 = €12 = €11.43 (1 + 0.5)\n\n[Figure: Example 1]\nHightest CapitalHightest Capital believes that a particular non-dividend-paying stock is currently trading at $50 and is considering the sale of a one-year European call option at an exercise price of $55. Answer the following questions:\n\n• If the stock price is expected to either go up or down by 20% over the next year, what price should Hightest expect to receive for the sold call option? Assume a risk-free rate of 5%.\n\n• How would the call option price change if the stock price were expected to either go up or down by 40% over the next year?",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "ion price change if the stock price were expected to either go up or down by 40% over the next year?\n\n• If Hightest had a more optimistic outlook on the future stock price (i.e., they estimated a higher probability of the option ending up in-the-money), how would the expected call option price change?\n\n• What would be the price of a one-year put option at an exercise price of $55 if the stock price were expected to change by 20%? 40%?",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "Denote the initial price of the underlying stock as S0= $50 and the exercise price of the call option as X = $55. If the stock price moves up or down by 20%, then:\n\n $S_1^u = R^u S_0 = 1.2 × $ 50 = $ 60.$ \n\n $S_1^d = R^d S_0 = 0.8 × $ 50 = $ 40.$ \n\nThe price will either move up to $60 or down to $40. Given that the payoff of a call option at expiry is Max(0, ST − X):\n\n $c_1^u = Max (0 , S_1^u − X) = Max (0 , $ 60 − $ 55) = $ 5.$ \n\n $c_1^d = Max (0 , S_1^d − X) = Max (0 , $ 40 − $ 55) = $ 0.$ \n\nThe call option value is $5 if the underlying stock increases in price by 20% and zero if it decreases by 20%. The hedge ratio of the option is:\n\n $h^* = ((c_1^u − c_1^d))/((S_1^u − S_1^d)) = ($ 5.00 − $ 0)/($ 60.00 − $ 40.00) = ($ 5.00)/($ 20.00) = 0.25.$",
+    "sectionPath": "Learning Outcome > Solution to 1:",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "_1^u − c_1^d))/((S_1^u − S_1^d)) = ($ 5.00 − $ 0)/($ 60.00 − $ 40.00) = ($ 5.00)/($ 20.00) = 0.25.$\n\nTo create a risk-free portfolio, we can sell a call option and purchase 0.25 units of the underlying asset today. At maturity, the hedged portfolio value is:\n\n $V_1 = V_1^u = h^* S_1^u − c_1^u = 0.25 × $ 60.00 − $ 5.00 = $ 10.00.$ \n\n $V_1 = V_1^d = h^* S_1^d − c_1^d = 0.25 × $ 40.00 − $ 0.00 = $ 10.00.$ \n\nWe can use either V1u or V1d to compute the certain value, V1, and the present value of the hedged position today is:\n\nV0 = V1(1 + r)−1 = $10.00 × 1.05−1 = $9.52.\n\nThe call option value is:\n\nc0 = h*S0 − V0 = 0.25 × $50.00 − $9.52 = $12.50 − $9.52 = $2.98.",
+    "sectionPath": "Learning Outcome > Solution to 1:",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "$9.52.\n\nThe call option value is:\n\nc0 = h*S0 − V0 = 0.25 × $50.00 − $9.52 = $12.50 − $9.52 = $2.98.\n\nThe no-arbitrage price of the call option should be $2.98. If not, then investors would be able to construct a synthetic risk-free asset using the option and its underlying asset with a higher return than the risk-free rate.",
+    "sectionPath": "Learning Outcome > Solution to 1:",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "k-free asset using the option and its underlying asset with a higher return than the risk-free rate.\n\nNote that the hedge ratio (0.25 units in this example) is positive in this case since the derivative is sold and the underlying is purchased. A negative hedge ratio implies that both the derivative and the underlying are purchased or sold to create the hedge. Also, while the hedge ratio is usually expressed as a fraction of an underlying unit, option contracts are usually traded in larger size, allowing a round number of underlying assets to be purchased or sold as a hedge. It is important that the ratio (4:1 in this case) of options to underlying units is maintained in the portfolio.",
+    "sectionPath": "Learning Outcome > Solution to 1:",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "If the stock price changes by 40%, then the call option payoff at expiry is:\n\n $c_1^u = Max (0 , S_1^u − X) = Max (0 , $ 70 − $ 55) = $ 15.$ \n\n $c_1^d = Max (0 , S_1^d − X) = Max (0 , $ 30 − $ 55) = 0.$ \n\nThe hedge ratio of the option is:\n\n $h^* = ((c_1^u − c_1^d))/((S_1^u − S_1^d)) = ($ 15 − $ 0)/($ 70 − $ 30) = ($ 15)/($ 40) = 0.375.$ \n\nAt maturity, the perfectly hedged portfolio is worth:\n\n $V_1 = V_1^u = h^* S_1^u − c_1^u = 0.375 × $ 70 − $ 15 = $ 11.25.$ \n\n $V_1 = V_1^d = h^* S_1^d − c_1^d = 0.375 × $ 30 − $ 0 = $ 11.25.$ \n\nThe present value of the hedged position at t = 0 is:\n\nV0 = V1(1 + r)−1 = $11.25 × 1.05−1 = $10.71.\n\nThen, the call option price at t = 0 is:\n\nc0 = h*S0 − V0 = 0.375 × $50 − $10.71 = $18.75 − $10.71 = $8.04.",
+    "sectionPath": "Learning Outcome > Solution to 2:",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "the call option price at t = 0 is:\n\nc0 = h*S0 − V0 = 0.375 × $50 − $10.71 = $18.75 − $10.71 = $8.04.\n\nA higher expected price change indicates higher volatility. An increase in the range of future price changes increases the value of the call option.",
+    "sectionPath": "Learning Outcome > Solution to 2:",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "Since the actual probabilities of an up or a down move in the underlying asset do not affect the no-arbitrage value of the option, the option price that Hightest may charge should not change. Hightest can offset the risk of selling the call by purchasing h* units of the underlying asset, so any directional views on the stock price do not affect the hedge position.",
+    "sectionPath": "Learning Outcome > Solution to 3:",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "Using put–call parity, c0 − p0 = S0 − X(1 + r)−T, and rearranging terms to solve for the put price, when the stock price changes by 20% and the call option price is $2.98, the result can be calculated as:\n\np0 = c0 − S0 + X(1 + r)−T = $2.98 − $50 + $55(1 + 0.05)−1 = $5.36.\n\nWhen the underlying stock price changes by 40% and the call option price is $8.04, the put option price is:\n\np0 = c0 − S0 + X(1 + r)−T = $8.04 − $50 + $55(1 + 0.05)−1 = $10.42.\n\n[Figure: Question Set]\nBinomial Valuation of Options\n• Determine the correct answers to fill in the blanks: To price a contingent claim, such as an option, a model for the __________ of the underlying asset is needed due to the ___________ nature of the contract’s payoff.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "of the underlying asset is needed due to the ___________ nature of the contract’s payoff.\n\nSolution:\n\nTo price a contingent claim, such as an option, a model for the future price behavior of the underlying asset is needed due to the asymmetric nature of the contract’s payoff.\n\n• Describe the main difference between pricing a contingent claim and pricing a forward commitment.\n\nSolution:\n\nThe symmetric nature of a forward commitment’s payoff (i.e., the obligation to transact at maturity) allows the commitment to be perfectly replicated without the need to model the future price behavior of the underlying asset. However, the asymmetric nature of a contingent claim’s payoff (i.e., the right but not the obligation to transact at maturity) does require the future price behavior to be modeled.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "ut not the obligation to transact at maturity) does require the future price behavior to be modeled.\n\n• If a one-period binomial model is used to price an at-the-money put option, which of the following statements is most accurate? The option will be:\n\n• in-the-money if the price moves up.\n\n• out-of-the-money if the price moves up.\n\n• at-the-money if the price moves up or down.\n\nSolution:\n\nThe correct answer is B; the option will be out-of-the-money if the price moves up. An at-the-money put option has an exercise price equal to the underlying asset price. Therefore, a price decrease will result in the put option moving in the money, and a price increase will result in the put option moving out of the money.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "ion moving in the money, and a price increase will result in the put option moving out of the money.\n\n• Explain how increasing the up gross return, Ru, and/or decreasing the down gross return, Rd, in a one-period binomial model would influence the price of a call and a put option.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "Rd, in a one-period binomial model would influence the price of a call and a put option.\n\nSolution:\n\nIn a one-period binomial model, the volatility of the underlying asset is represented by the spread between the up gross return, Ru, and the down gross return, Rd. Therefore, if either the up gross return increases or the down gross return decreases (or both), the price of the underlying asset at maturity will be more volatile. If all else remains equal, then the price of both call and put options will increase when the underlying asset is expected to have a higher volatility over the life of the option.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "rease when the underlying asset is expected to have a higher volatility over the life of the option.\n\n• A put option on a non-dividend-paying stock has an exercise price, X, of £21 and six months left to maturity. The current stock price, S0, is £20, and an investor believes that the stock’s price in six months’ time will be either 10% higher or 10% lower.\n\n• Describe how the investor can construct a perfectly hedged portfolio using the put option and its underlying stock.\n\n• What will the value of the hedged portfolio be in the scenario that the stock price rises and the scenario that the stock price falls (assume a risk-free rate is 4%)?\n\n• What is the no-arbitrage price of the put option?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "lls (assume a risk-free rate is 4%)?\n\n• What is the no-arbitrage price of the put option?\n\nSolution:\n\na. Denote the initial price of the underlying stock as S0= £20.00 and the exercise price of the put option as X = £21.00. If the stock price moves up by 10%, then:\n\n $S_1^u = R^u S_0 = 1.1 × £ 20.00 = £ 22.00.$ \n\nIf the stock price moves down by 10%, then\n\n $S_1^d = R^d S_0 = 0.9 × £ 20.00 = £ 18.00.$ \n\nGiven that the payoff of a put option at expiry is Max(0, X − ST):\n\n $p_1^u = Max (0 , X − S_1^u) = Max (0 , £ 21.00 − £ 22.00) = £ 0.$ \n\n $p_1^d = Max (0 , X − S_1^d) = Max (0 , £ 21.00 − £ 18.00) = £ 3.00.$ \n\nThe put option will be worth £3.00 if the underlying stock decreases in price by 10% and worthless if it increases by 10%. The hedge ratio of the option is:",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "ck decreases in price by 10% and worthless if it increases by 10%. The hedge ratio of the option is:\n\n $h^* = ((p_1^u − p_1^d))/((S_1^u − S_1^d)) = (£ 0 − £ 3)/(£ 22 − £ 18) = (£ 3)/(£ 4) = − 0.75.$ \n\nSo, to create a risk-free portfolio, we can buy the put option and buy 0.75 units of the underlying asset.\n\nb. At maturity, the value of the perfectly hedged portfolio is:\n\n $V_1 = V_1^u = h^* S_1^u + p_1^u = 0.75 × £ 22 + £ 0 = £ 16.50.$ \n\n $V_1 = V_1^d = h^* S_1^d + p_1^d = 0.75 × £ 18 + £ 3.00 = £ 16.50.$ \n\nWe can use either V1u or V1d to compute the certain value, V1, and the present value of the hedged position today is:\n\nV0 = V1(1 + r)−1 = £16.50 × 1.04−0.5 = £16.18.\n\nc. The price of the put option is:\n\np0 = V0 − h*S0− = £16.18 − 0.75 × £20 = £16.18 − £15 = £1.18.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": ".\n\nc. The price of the put option is:\n\np0 = V0 − h*S0− = £16.18 − 0.75 × £20 = £16.18 − £15 = £1.18.\n\nThe no-arbitrage price of the put option should be £1.18.\n\n• Determine the correct answers to fill in the blanks: When the _______________ applies, the rate of return on all (real or synthetic) risk-free assets should equal the __________.\n\nSolution:\n\nWhen the law of one price applies, the rate of return on all (real or synthetic) risk-free assets should equal the risk-free rate.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the concept of risk neutrality in derivatives pricing\nAs shown in the prior lesson, an option’s value is not affected by actual (real-world) probabilities of underlying price increases or decreases. This realization contributed to the growing use of options as it became easier to agree on a given option’s value. As we will see in this lesson, only the expected volatility—that is, gross returns Ru and Rd introduced earlier—and not the expected return are required to price an option.\n\nWe may generalize the relationship between an option’s value and that of the hedge portfolios from Equation 5 of the prior lesson using the example of a call option c0 as follows:\n\nEquation 9 \n\n $c_0 = ((π c_1^u + (1 − π) c_1^d))/((1 + r)^T) .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "le of a call option c0 as follows:\n\nEquation 9 \n\n $c_0 = ((π c_1^u + (1 − π) c_1^d))/((1 + r)^T) .$\n\nThe value of the call option today, c0, is computed as the expected value of the option at expiration, c1u and c1d, discounted at the risk-free rate, r. This shows the derivative’s value as similar to any other asset in that it equals the present value of expected future cash flows. In this case, these cash flows are weighted by assumed probabilities that are consistent with risk-neutral returns on the underlying.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "e weighted by assumed probabilities that are consistent with risk-neutral returns on the underlying.\n\nThe risk-neutral probability (π) is the computed probability used in binomial option pricing by which the discounted weighted sum of expected values of the underlying, S1u = RuS0 and S1d = RdS0, equal the current option price. Specifically, this probability is computed using the risk-free rate and assumed up gross return and down gross return of the underlying as in Equation 7.\n\nEquation 10 \n\n $π = (1 + r − R^d)/(R^u − R^d) .$ \n\nMore specifically, π, is the risk-neutral probability of an increase in the underlying price to S1u = RuS0, and (1 − π) is that of a decrease, S1d = RdS0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "of an increase in the underlying price to S1u = RuS0, and (1 − π) is that of a decrease, S1d = RdS0.\n\nSubstituting the details from our earlier example, where RuS0= €110, RdS0= €60, S0= €80, and X = €100, Ru = 1.375 and Rd = 0.75 and assuming an annual risk-free rate of 5%:\n\n $π = (1 + r − R^d)/(R^u − R^d) = (1 + 0.05 − 0.75)/(1.375 − 0.75) = 0.48.$ \n\n $c_0 = ((π c_1^u + (1 − π) c_1^d))/((1 + r)^T)$ \n\n=[0.48 × Max(0, €110 − €100) + 0.52 × Max(0, €60 − €100)]/1.05\n\n= €4.80/1.05 = €4.57, which matches our earlier result from the prior lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "(0, €60 − €100)]/1.05\n\n= €4.80/1.05 = €4.57, which matches our earlier result from the prior lesson.\n\nIn Equation 7, the risk-neutral probabilities are determined solely by the up and down gross returns, Ru and Rd, representing underlying asset volatility and the risk-free rate used to calculate the present value of future cash flows. This no-arbitrage derivative value established separately from investor views on risk is referred to as risk-neutral pricing.\n\nThe use of risk-neutral pricing goes well beyond the simple one-period binomial tree and may be applied to any model that uses future underlying asset price movements, as we will see later in the curriculum.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "any model that uses future underlying asset price movements, as we will see later in the curriculum.\n\n[Figure: Example 2]\nHightest Capital (revisited)Revisiting  Example 1 and the European call option sold by Hightest Capital, we can now explore the option price using risk-neutral pricing. Answer the following questions:\n\n• What is the risk-neutral probability of an up move and a down move in the one-period binomial model described in  Example 1?\n\n• Demonstrate how this risk-neutral probability can be used to arrive at the no-arbitrage price of the call option.\n\n• What would be the value of a European put option on the same stock with the same exercise price and expiration date?",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "e value of a European put option on the same stock with the same exercise price and expiration date?\n\n• Confirm that the call option price computed in question 2 and the put option price computed in question 3 both satisfy the put–call parity relationship.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "The risk-neutral probability of an up move, denoted π, is:\n\n $π = (1 + r − R^d)/(R^u − R^d) = (1 + 0.05 − 0.8)/(1.2 − 0.8) = 0.625.$ \n\nThe risk-neutral probability of a down move is therefore:\n\n1 – π = 1 – 0.625 = 0.375.",
+    "sectionPath": "Learning Outcome > Solution to 1:",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "The call option price today is given by the (risk-neutral) expected value of the option payoff at maturity, discounted at the risk-free rate, r. In Equation 6:\n\n $c_0 = ((π c_1^u + (1 − π) c_1^d))/((1 + r)^T)$ \n\n=[0.625 × Max(0, $60 − $55) + 0.375 × Max (0, $40 − $55)]/1.05\n\n $= ($ 3.125)/(1.05) = $ 2.98$ \n\nwhich matches the value in  Example 1.",
+    "sectionPath": "Learning Outcome > Solution to 2:",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "Since Equation 6 is valid for any European option, the put option value with an exercise price of $55 is:\n\n $p_0 = ((π p_1^u + (1 − π) p_1^d))/((1 + r)^T)$ \n\n=[0.625 × Max(0, $55 − $60) + 0.375 × Max (0, $55 − $40)]/1.05\n\n= $5.625/1.05 = $5.36.\n\nNote that we have used the same risk-neutral probability π as in Questions 1 and 2, since these values are a function of the binomial model for the underlying asset for a given asset volatility and risk-free rate, not the specific option being priced.",
+    "sectionPath": "Learning Outcome > Solution to 3:",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "European call and put options with the same exercise price and maturity date must satisfy put–call parity as defined by:\n\nS0 + p0 = c0 + X(1 + r)−T = $50 + $5.36 = $2.98 + $55 × 1.05−1 = $55.36,\n\nwhich confirms the relationship.\n\n[Figure: Question Set]\nHedging and Risk Neutrality\n• Which of the following factors influences the value of an option price when using a binomial model?\n\n• The risk-free rate of return\n\n• The level of investors’ risk aversion\n\n• The probability of an upward price move\n\nSolution:",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "eturn\n\n• The level of investors’ risk aversion\n\n• The probability of an upward price move\n\nSolution:\n\nThe correct answer is A, the risk-free rate of return. The value of an option is determined by its risk-neutral expectation discounted at the risk-free rate. In a one-period binomial model, the risk-neutral probabilities are determined only by the risk-free rate over the life of the option and the underlying asset’s volatility (as measured by the up and down gross returns, Ru and Rd). Because of the ability to construct a perfect hedge of the option using the underlying asset, an option’s price is independent of investors’ risk aversion and the probability of the underlying price moving up (or down).",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "pendent of investors’ risk aversion and the probability of the underlying price moving up (or down).\n\n• If the underlying asset price in a one-period binomial model can increase by 15% or decrease by 10% over the period and the prevailing risk-free rate over the period is 4%, what is the risk-neutral probability of an asset pricing decrease?\n\nSolution:\n\nIf the underlying asset price in a one-period binomial model can increase by 15%, then the up gross return is Ru = 1.15. Similarly, if the price can decrease by 10%, then the down gross return is Rd = 0.9.\n\nThe risk-neutral probability of an upward price move is:\n\n $π = (1 + r − R^d)/(R^u − R^d) = (1 + 0.04 − 0.9)/(1.15 − 0.9) = 0.56.$ \n\nThe risk-neutral probability of a downward price move is 1 – 0.56 = 0.44.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "9)/(1.15 − 0.9) = 0.56.$ \n\nThe risk-neutral probability of a downward price move is 1 – 0.56 = 0.44.\n\n• Which of the following best describes the risk-neutral pricing interpretation of the one-period binomial option pricing formula?\n\n• The real-world expected payoff discounted at the risk-free rate\n\n• The risk-neutral expected payoff discounted at the risk-free rate\n\n• The risk-neutral expected payoff discounted at a risk-adjusted rate\n\nSolution:\n\nThe correct answer is B, the risk-neutral expected payoff discounted at the risk-free rate. The risk-neutral pricing interpretation of the option pricing formula states that the value of an option today is its risk-neutral expected value at maturity, discounted at the risk-free rate.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "of an option today is its risk-neutral expected value at maturity, discounted at the risk-free rate.\n\n• Determine the correct answers to fill in the blanks: If a call option is trading at a higher price than that implied from the binomial model, investors can earn a return in excess of the risk-free rate by ________ at the risk-free rate, __________ the call, and _________ the underlying.\n\nSolution:\n\nIf a call option is trading at a higher price than that implied from the binomial model, investors can earn a return in excess of the risk-free rate by borrowing at the risk-free rate, selling the call, and buying the underlying.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "the risk-free rate by borrowing at the risk-free rate, selling the call, and buying the underlying.\n\nA synthetic risk-free asset can be created by this strategy that earns a return higher than the risk-free rate. Selling the over-priced call will provide a higher cash inflow than is required to generate the risk-free rate of return.\n\n• A stock’s price is currently ¥8,000. At the end of one month when its options expire, the stock price is either up by 5% or down by 15%. If the risk-free rate is –0.20% for the period, what is the value of a put option with a strike price of ¥7,950?\n\n• ¥333.67\n\n• ¥299.60\n\n• ¥236.93\n\nSolution:\n\nThe correct answer is B, ¥299.60. Using risk-neutral pricing, we can determine the risk-neutral probability as:",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  },
+  {
+    "text": "answer is B, ¥299.60. Using risk-neutral pricing, we can determine the risk-neutral probability as:\n\n $π = (1 + r − R^d)/(R^u − R^d) = (1 − 0.002 − 0.85)/(1.05 − 0.85) = 0.74.$ \n\nThe risk-neutral probability of a down move is therefore 1 – π = 1 – 0.74 = 0.26. The value of a put option with an exercise price of ¥7,950 is:\n\n $p_0 = ((π p_1^u + (1 − π) p_1^d))/((1 + r)^T)$ \n\n=[0.74 × Max(0, ¥7,950 − ¥8,400) + 0.26 × Max(0, ¥7,950 − ¥6,800)]/(1 − 0.002)\n\n=[0.26 × ¥1,150]/0.998 = ¥299.60.",
+    "sectionPath": "Learning Outcome > Solution to 4:",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model"
+  }
+]

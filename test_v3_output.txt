@@ -1,0 +1,364 @@
+=== TABLES (Markdown) ===
+
+--- Table 1 ---
+| Year | Return (%) |
+| --- | --- |
+| Year 1 | 19.5 |
+| Year 2 | −1. |
+| Year 3 | 919. |
+| Year 4 | 735. |
+| Year 5 | 0 |
+
+
+--- Table 2 ---
+| Year | Purchase Price (euros per unit) |
+| --- | --- |
+| Year 1 | 62.00 |
+| Year 2 | 76.00 |
+
+
+--- Table 3 ---
+| Year | Purchase Price (euros per unit) |
+| --- | --- |
+| Year 3 | 84.00 |
+| Year 4 | 90.00 |
+
+
+--- Table 4 ---
+| Year of Investment | Assets under Management at the Beginning of each year | Return during Year of Investment |
+| --- | --- | --- |
+| 1 | USD1,000 | 15% |
+| 2 | USD4,000 | 14% |
+| 3 | USD45,000 | −4% |
+
+
+--- Table 5 ---
+| ETF | Time Since Inception | Return Since Inception (%) |
+| --- | --- | --- |
+| 1 | 125 days | 4.25 |
+| 2 | 8 weeks | 1.95 |
+| 3 | 16 months | 17.18 |
+
+
+--- Table 6 ---
+| Gross return | 8.46% |
+| --- | --- |
+| Trading expenses | 1.10% |
+| Managerial and administrative expenses | 1.60% |
+
+
+--- Table 7 ---
+| Year | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| Balance from previous year | 0 | USD1,150 | USD4,560 |
+| New investment | USD1,000 | USD2,850 | USD40,440 |
+| Net balance at the beginning of year | USD1,000 | USD4,000 | USD45,000 |
+| Investment return for the year | 15% | 14% | −4% |
+| Investment gain (loss) | USD150 | USD560 | −USD1,800 |
+| Balance at the end of year | USD1,150 | USD4,560 | USD43,200 |
+
+
+--- Table 8 ---
+| Cash flows (in thousands) | t = 0 | t = 1 | t = 2 | t = 3 |
+| --- | --- | --- | --- | --- |
+| Opportunity 1 | −500 | 195 | 195 | 195 |
+| Opportunity 2 | −500 | 225 | 195 | 160.008 |
+
+
+--- Table 9 ---
+| Bin | Cumulative Percentage of Sample (%) | Market Capitalization (euro billions) |  | Number of Observations |
+| --- | --- | --- | --- | --- |
+|  |  | Lower Bound | Upper Bound |  |
+| 1 | 5 | 0.28 | 15.45 | 5 |
+| 2 | 10 | 15.45 | 21.22 | 5 |
+| 3 | 15 | 21.22 | 29.37 | 5 |
+| 4 | 20 | 29.37 | 32.57 | 5 |
+| 5 | 25 | 32.57 | 34.72 | 5 |
+| 6 | 30 | 34.72 | 37.58 | 5 |
+| 7 | 35 | 37.58 | 39.90 | 5 |
+| 8 | 40 | 39.90 | 41.57 | 5 |
+| 9 | 45 | 41.57 | 44.86 | 5 |
+| 10 | 50 | 44.86 | 46.88 | 5 |
+| 11 | 55 | 46.88 | 49.40 | 5 |
+| 12 | 60 | 49.40 | 51.27 | 5 |
+| 13 | 65 | 51.27 | 53.58 | 5 |
+| 14 | 70 | 53.58 | 56.66 | 5 |
+| 15 | 75 | 56.66 | 58.34 | 5 |
+| 16 | 80 | 58.34 | 63.10 | 5 |
+| 17 | 85 | 63.10 | 67.06 | 5 |
+| 18 | 90 | 67.06 | 73.00 | 5 |
+| 19 | 95 | 73.00 | 81.62 | 5 |
+| 20 | 100 | 81.62 | 96.85 | 5 |
+
+
+--- Table 10 ---
+| Year 1 | 15.25% |  | Year 6 | 30.79% |
+| --- | --- | --- | --- | --- |
+| Year 2 | 10.02% |  | Year 7 | 12.34% |
+| Year 3 | 20.65% |  | Year 8 | −5.02% |
+| Year 4 | 9.57% |  | Year 9 | 16.54% |
+| Year 5 | −40.33% |  | Year 10 | 27.37% |
+
+
+--- Table 11 ---
+| Year | Return |
+| --- | --- |
+| 1 | 4.5% |
+| 2 | 6.0% |
+| 3 | 1.5% |
+| 4 | −2.0% |
+| 5 | 0.0% |
+| 6 | 4.5% |
+| 7 | 3.5% |
+| 8 | 2.5% |
+| 9 | 5.5% |
+| 10 | 4.0% |
+
+
+--- Table 12 ---
+| Sector | Mean Monthly Return (%) | Standard Deviation of Return (%) |
+| --- | --- | --- |
+| Utilities (UTIL) | 2.10 | 1.23 |
+| Materials (MATR) | 1.25 | 1.35 |
+| Industrials (INDU) | 3.01 | 1.52 |
+
+
+--- Table 13 ---
+| Year | Return | Deviation from Mean | Deviation Squared |
+| --- | --- | --- | --- |
+| 1 | 4.5% | 0.0150 | 0.000225 |
+| 2 | 6.0% | 0.0300 | 0.000900 |
+| 3 | 1.5% | −0.0150 | 0.000225 |
+| 4 | −2.0% | −0.0500 | 0.002500 |
+| 5 | 0.0% | −0.0300 | 0.000900 |
+| 6 | 4.5% | 0.0150 | 0.000225 |
+| 7 | 3.5% | 0.0050 | 0.000025 |
+| 8 | 2.5% | −0.0050 | 0.000025 |
+| 9 | 5.5% | 0.0250 | 0.000625 |
+
+
+--- Table 14 ---
+| Year | Return | Deviation from Mean | Deviation Squared |
+| --- | --- | --- | --- |
+| 10 | 4.0% | 0.0100 | 0.000100 |
+| Mean | 3.0% |  |  |
+| Sum |  |  | 0.005750 |
+
+
+--- Table 15 ---
+| Year | Return | Deviation Squared below Target of 2% |
+| --- | --- | --- |
+| 1 | 4.5% |  |
+| 2 | 6.0% |  |
+| 3 | 1.5% | 0.000025 |
+| 4 | −2.0% | 0.001600 |
+| 5 | 0.0% | 0.000400 |
+| 6 | 4.5% |  |
+| 7 | 3.5% |  |
+| 8 | 2.5% |  |
+| 9 | 5.5% |  |
+| 10 | 4.0% |  |
+| Sum |  | 0.002025 |
+
+
+--- Table 16 ---
+| Scenario | Probability of Scenario (%) | Amount Recovered (USD) | Probability of Amount (%) |
+| --- | --- | --- | --- |
+| 1 | 40 | 50,000 | 60 |
+|  |  | 30,000 | 40 |
+| 2 | 60 | 80,000 | 90 |
+|  |  | 60,000 | 10 |
+
+
+--- Table 17 ---
+| Probability | Sales (USD, millions) |
+| --- | --- |
+| 0.05 | 70 |
+| 0.70 | 40 |
+| 0.25 | 25 |
+
+
+--- Table 18 ---
+|  | R = 30% DI | R = 25% DI | R = 15% DI |
+| --- | --- | --- | --- |
+| R = 25% FI | 0.25 |  |  |
+| R = 15% FI |  | 0.50 |  |
+| R = 10% FI |  |  | 0.25 |
+
+
+--- Table 19 ---
+| Date | Closing Price (euros) |
+| --- | --- |
+| 1 August | 112 |
+| 8 August | 160 |
+| 15 August | 120 |
+
+
+--- Table 20 ---
+|  | Coefficients | Standard Error | t-Stat. |
+| --- | --- | --- | --- |
+| Intercept | 5.767264 | 0.445229 | 12.95348 |
+| SHIFT | −5.13912 | 0.629649 | −8.16188 |
+
+
+--- Table 21 ---
+| Regression Statistics |  |  |
+| --- | --- | --- |
+| R2 | 0.7436 |  |
+| Standard error | 0.0213 |  |
+| Observations | 24 |  |
+
+
+--- Table 22 ---
+| Source | df | Sum of Squares | Mean Square | F | p-Value |
+| --- | --- | --- | --- | --- | --- |
+| Regression | 1 | 0.029 | 0.029000 | 63.81 | 0 |
+| Residual | 22 | 0.010 | 0.000455 |  |  |
+| Total | 23 | 0.040 |  |  |  |
+
+
+--- Table 23 ---
+|  | Coefficients | Standard Error | t-Statistic | p-Value |
+| --- | --- | --- | --- | --- |
+| Intercept | 0.077 | 0.007 | 11.328 | 0 |
+| Net income to sales (%) | 0.826 | 0.103 | 7.988 | 0 |
+
+
+--- Table 24 ---
+|  | Stellar Common Stock Monthly Return | Lagged Monthly Change |  |
+| --- | --- | --- | --- |
+|  |  | CPIENG | PPICEM |
+| Mean | 0.0123 | 0.0023 | 0.0042 |
+| Standard deviation | 0.0717 | 0.0160 | 0.0534 |
+| Covariance, Stellar vs. CPIENG | −0.00017 |  |  |
+
+
+--- Table 25 ---
+|  | Stellar Common Stock Monthly Return | Lagged Monthly Change |  |
+| --- | --- | --- | --- |
+|  |  | CPIENG | PPICEM |
+| Covariance, Stellar vs. PPICEM | −0.00048 |  |  |
+| Covariance, CPIENG vs. PPICEM | 0.00044 |  |  |
+| Correlation, Stellar vs. CPIENG | −0.1452 |  |  |
+
+
+--- Table 26 ---
+| Regression Statistics |  |  |
+| --- | --- | --- |
+| R2 | 0.0211 |  |
+| Standard error of the estimate | 0.0710 |  |
+| Observations | 248 |  |
+
+
+--- Table 27 ---
+|  | Coefficients | Standard Error | t-Statistic |
+| --- | --- | --- | --- |
+| Intercept | 0.0138 | 0.0046 | 3.0275 |
+| CPIENG (%) | −0.6486 | 0.2818 | −2.3014 |
+
+
+--- Table 28 ---
+| Statistic | Debt Ratio (X) i |  | Short Interest Ratio (Y) i |
+| --- | --- | --- | --- |
+| Sum | 19.8550 |  | 192.3000 |
+| Sum of squared deviations from the mean | n _ n _  ∑  (X  − X ) 2 = 2.2225  ∑  (Y  −  Y ) 2 = 412.2042. i i i=1 i=1 |  |  |
+| Sum of cross-products of devia- tions from the mean | n _ _ ∑  (X  −  X )(Y  −  Y ) = − 9.2430. i=1 i i |  |  |
+
+
+--- Table 29 ---
+| ANOVA | Degrees of Freedom (df) | Sum of Squares | Mean Square |
+| --- | --- | --- | --- |
+| Regression | 1 | 38.4404 | 38.4404 |
+| Residual | 48 | 373.7638 | 7.7867 |
+| Total | 49 | 412.2042 |  |
+| Regression Statistics |  |  |  |
+| R2 | 0.0933 |  |  |
+| Standard error of estimate | 2.7905 |  |  |
+| Observations | 50 |  |  |
+
+
+--- Table 30 ---
+|  | Coefficients | Standard Error | t-Statistic |
+| --- | --- | --- | --- |
+| Intercept | 5.4975 | 0.8416 | 6.5322 |
+| Debt ratio (%) | −4.1589 | 1.8718 | −2.2219 |
+
+
+--- Table 31 ---
+| Regression Statistics |  |  |  |
+| --- | --- | --- | --- |
+| R2 | 0.9859 |  |  |
+| Standard error of estimate | 0.0009 |  |  |
+| Observations | 60 |  |  |
+
+
+--- Table 32 ---
+|  | Coefficients | Standard Error | t-Statistic |
+| --- | --- | --- | --- |
+| Intercept | 0.0001 | 0.0002 | 0.5000 |
+| US CPI consensus forecast | 0.9830 | 0.0155 | 63.4194 |
+
+
+--- Table 33 ---
+|  | Oil Return (X) i | Amtex Return (Y) i | Cross-Product (X i  −  X_ )(Y i  −  Y_ ) | Predicted Amtex Return ( Yˆ  i) | Regression Residual (Y i  −  Yˆ  i) | Squared Residual 2 (Y i  −  Yˆ  i)  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Month 1 | −0.032000 | 0.033145 | −0.000388 | 0.002011 | −0.031134 | 0.000969 |
+| ⁝ | ⁝ | ⁝ | ⁝ | ⁝ | ⁝ | ⁝ |
+| Month 36 | 0.028636 | 0.062334 | 0.002663 | 0.016282 | −0.046053 | 0.002121 |
+| Sum |  |  | 0.085598 |  |  | 0.071475 |
+| Average | −0.018056 | 0.005293 |  |  |  |  |
+
+
+--- Table 34 ---
+|  | Coefficient | Standard Error |
+| --- | --- | --- |
+| Intercept | 0.0095 | 0.0078 |
+| Oil return | 0.2354 | 0.0760 |
+
+
+--- Table 35 ---
+| Source | df | Sum of Squares | Mean Square | F | p-Value |
+| --- | --- | --- | --- | --- | --- |
+| Regression | 1 | 102.9152 | 102.9152 | 1,486.7079 | 0.0000 |
+| Residual | 32 | 2.2152 | 0.0692 |  |  |
+| Total | 33 | 105.1303 |  |  |  |
+
+
+--- Table 36 ---
+|  | Coefficients | Standard Error | t- Statistic | p-Value |  |
+| --- | --- | --- | --- | --- | --- |
+| Intercept | 0.5987 | 0.0561 | 10.6749 | 0.0000 |  |
+| FATO | 0.2951 | 0.0077 | 38.5579 | 0.0000 |  |
+
+
+=== SAMPLE FORMULA LINES (raw) ===
+'ously compounded rate of return, r_1,T for the stock from t = 0 to t = 1 is closest to:'
+'3.\t A is correct. The geometric mean return for Fund Y is calculated as follows:\t R _G = [(1 + 0.195) × (1 − 0.019) × (1 + 0.197) × (1 + 0.350) × (1 +'
+'influence of outliers. It is calculated as follows:\t X _H\u2005= 4/[(1/62.00) + (1/76.00) + (1/84.00) + (1/90.00)] = EUR76.48.'
+'CF_0 = –USD1,000, CF_1 = –USD2,850, CF_2 = –USD40,440, CF_3 = +USD43,200.'
+'CF_0 = − 1, 000'
+'CF_1 = − 2, 850'
+'CF_2 = − 40, 440'
+'CF_3 = + 43, 200 .'
+'_ (1\u2005+\u2005IRRCF^0 )_0 \u2005+\u2005 _(1\u2005+\u2005IRRCF^1 )_1 \u2005+\u2005 _(1\u2005+\u2005IRRCF^2 )_2 \u2005+\u2005 _(1\u2005+\u2005CF IRR^3 )_3'
+'=\u2005 _− 1, 0001 \u2005+\u2005 _( 1\u2005+\u2005IRR− 2, 850)_1 \u2005+\u2005 _( − 40, 4401\u2005+\u2005IRR)_2 \u2005+\u2005 _( 1\u2005+\u2005IRR43, 200)_3 = 0'
+'R_TW =^3√ _(1.15)(1.14 )(0.96) \u2005−\u20051 = 7.97%.'
+'CF_0 = −10'
+'CF_1 = −100'
+'CF_2 = +120.31'
+'_ − 10_ \t(11\u2005+\u2005IRR \u2005+\u2005 CF _(^01\u2005+\u2005IRR )− 100^0 \u2005+\u2005 _( 1\u2005+\u2005IRR)_1 \u2005+\u2005 CF _(^1 1\u2005+\u2005IRR 120.31)^1 \u2005+\u2005 _(1\u2005+\u2005IRR)_2 = 0 CF^2 ) .^2'
+'R_TW =^2√ _(1.14)(1.08) \u2005−\u20051 = 10.96%.'
+'ETF 1 annualized return = (1.0425^365/125) – 1 = 12.92%'
+'ETF 2 annualized return = (1.0195^52/8) − 1 = 13.37%'
+'ETF 3 annualized return = (1.1718^12/16) – 1 = 12.63%'
+'9.\t ln(A is correct. The continuously compounded return from S_1/S_0) = ln(186.75/208.25) = –0.10897 = –10.90%. t = 0 to t = 1 is r0,1 ='
+'R_L = R_p \u2005+\u2005 _VV_E^B ( R_p \u2005−\u2005r_D)'
+'=\u2005 10% \u2005+\u2005 _USDUSD20 5 million million ( 10%\u2005−\u2005 6%)'
+'R_L = R_p \u2005+\u2005 _VV_E^B ( R_p \u2005−\u2005r_D)'
+'R_L = 6.86% + _EUREUR2, 500 7, 500 ( 6.86 % − 6%)'
+'R_L \u2005= 6.86% + 0.33\u2005×\u20050.86% = 7.15%.'
+'95.39 = _1.0585.35 \u2005+\u2005 _1.058 5.35_2 \u2005+\u2005 _1.058 5.35_3 \u2005+\u2005 _1.058 5.35_4 \u2005+\u2005… + _1.058 5.35_14 \u2005+\u2005 _1.058 5.35_15 \u2005+\u2005 _1.058 105.35_16 .'
+'A =\u2005$70, 424 = _0.4% 1\u2005−\u2005((NZD3, 750, 0001\u2005+\u20050.4% )_−60 ).'
+'P Vt \u2005= _2.400.08\u2005−\u20050.03(1\u2005+\u20050.03 ) \u2005= _2.4720.05 = 49.44.'
+'In 1 year: D_1 = CAD2.64 (=2.40×1.10)'
+'In 2 years: D_2 = CAD2.90 (=2.40×1.10^2)'

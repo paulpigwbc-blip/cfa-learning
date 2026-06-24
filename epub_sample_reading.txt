@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?><!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xi="http://www.w3.org/2001/XInclude" lang="en" id="CFA2401-R-s01-R-1">
+   <head>
+      <meta http-equiv="default-style" content="application/xhtml+xml; charset=utf-8" />
+      <title>Rates and Returns</title>
+      <link rel="stylesheet" type="text/css" href="core-epub.css" />
+      <link rel="stylesheet" type="text/css" href="CFAProgram.css" />
+      <link rel="stylesheet" type="text/css" href="kindle.css" />
+   </head>
+   <body>
+      
+      
+      <article xmlns:epub="http://www.idpf.org/2007/ops" epub:type="chapter" id="CFA2401-R-s01-R-1a">
+         
+         
+         
+         
+         <h1 id="CFA2401-R-s01-R-1-h1"><span class="h1-label">1. </span>Introduction</h1>
+         
+         <p id="CFA2401-R-s01-R-1-p1">Interest rates are a critical concept in finance. In some cases, we assume a particular
+            interest rate and in others, the interest rate remains the unknown quantity to determine.
+            Although the pre-reads have covered the mechanics of time value of money problems,
+            here we first illustrate the underlying economic concepts by explaining the meaning
+            and interpretation of interest rates and then calculate, interpret, and compare different
+            return measures.</p>
+         
+         <figure class="overview" id="CFA2401-R-s01-B-1-a">
+            <figcaption class="overview-caption">
+               
+               <h4>Learning Module Overview</h4>
+               </figcaption>
+            
+            
+            <ul id="CFA2401-R-s01-L1">
+               
+               <li>
+                  
+                  <p>An interest rate, <em>r</em>, can have three interpretations: (1) a required rate of return, (2) a discount rate,
+                     or (3) an opportunity cost. An interest rate reflects the relationship between differently
+                     dated cash flows.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>An interest rate can be viewed as the sum of the real risk-free interest rate and
+                     a set of premiums that compensate lenders for bearing distinct types of risk: an inflation
+                     premium, a default risk premium, a liquidity premium, and a maturity premium.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>The nominal risk-free interest rate is approximated as the sum of the real risk-free
+                     interest rate and the inflation premium.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>A financial asset&#x2019;s total return consists of two components: an income yield consisting
+                     of cash dividends or interest payments, and a return reflecting the capital gain or
+                     loss resulting from changes in the price of the financial asset.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>A holding period return, <em>R</em>, is the return that an investor earns for a single, specified period of time (e.g.,
+                     one day, one month, five years).</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>Multiperiod returns may be calculated across several holding periods using different
+                     return measures (e.g., arithmetic mean, geometric mean, harmonic mean, trimmed mean,
+                     winsorized mean). Each return computation has special applications for evaluating
+                     investments.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>The choice of which of the various alternative measurements of mean to use for a given
+                     dataset depends on considerations such as the presence of extreme outliers, outliers
+                     that we want to include, whether there is a symmetric distribution, and compounding.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>A money-weighted return reflects the actual return earned on an investment after accounting
+                     for the value and timing of cash flows relating to the investment.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>A time-weighted return measures the compound rate of growth of one unit of currency
+                     invested in a portfolio during a stated measurement period. Unlike a money-weighted
+                     return, a time-weighted return is not sensitive to the timing and amount of cashflows
+                     and is the preferred performance measure for evaluating portfolio managers because
+                     cash withdrawals or additions to the portfolio are generally outside of the control
+                     of the portfolio manager.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>Interest may be paid or received more frequently than annually. The periodic interest
+                     rate and the corresponding number of compounding periods (e.g., quarterly, monthly,
+                     daily) should be adjusted to compute present and future values.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>Annualizing periodic returns allows investors to compare different investments across
+                     different holding periods to better evaluate and compare their relative performance.
+                     With the number of compounding periods per year approaching infinity, the interest
+                     is compound continuously.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>Gross return, return prior to deduction of managerial and administrative expenses
+                     (those expenses not directly related to return generation), is an appropriate measure
+                     to evaluate the comparative performance of an asset manager.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>Net return, which is equal to the gross return less managerial and administrative
+                     expenses, is a better return measure of what an investor actually earned.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>The after-tax nominal return is computed as the total return minus any allowance for
+                     taxes on dividends, interest, and realized gains.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>Real returns are particularly useful in comparing returns across time periods because
+                     inflation rates may vary over time and are particularly useful for comparing investments
+                     across time periods and performance between different asset classes with different
+                     taxation.</p>
+                  </li>
+               
+               <li>
+                  
+                  <p>Leveraging a portfolio, via borrowing or futures, can amplify the portfolio&#x2019;s gains
+                     or losses.</p>
+                  </li>
+               </ul>
+            </figure>
+         
+         
+         </article>
+      
+      
+      
+      
+      
+      <article xmlns:epub="http://www.idpf.org/2007/ops" epub:type="chapter" id="CFA2401-R-s02-R-1a">
+         
+         
+         
+         
+         <h1 id="CFA2401-R-s02-R-1-h1"><span class="h1-label">2. </span>Interest Rates and Time Value of Money</h1>
+         <section epub:type="subchapter" id

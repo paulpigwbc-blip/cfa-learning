@@ -1,0 +1,6023 @@
+[
+    {
+        "type": "text",
+        "text": "PRACTICE PROBLEMS",
+        "text_level": 2,
+        "bbox": [
+            151,
+            98,
+            447,
+            121
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. With respect to trading costs, liquidity is least likely to impact the: <sup>A.</sup> stock price. <sup>B.</sup> bid–ask spreads. <sup>C.</sup> brokerage commissions.",
+        "bbox": [
+            132,
+            146,
+            612,
+            241
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. Evidence of risk aversion is best illustrated by a risk–return relationship that is: <sup>A.</sup> negative. <sup>B.</sup> neutral. <sup>C.</sup> positive.",
+        "bbox": [
+            130,
+            257,
+            697,
+            353
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3. With respect to risk-averse investors, a risk-free asset will generate a numerical utility that is: <sup>A.</sup> the same for all individuals. <sup>B.</sup> positive for risk-averse investors. <sup>C.</sup> equal to zero for risk seeking investors.",
+        "bbox": [
+            130,
+            367,
+            700,
+            478
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4. With respect to utility theory, the most risk-averse investor will have an indiference curve with the: <sup>A.</sup> most convexity. <sup>B.</sup> smallest intercept value. <sup>C.</sup> greatest slope coeficient.",
+        "bbox": [
+            130,
+            492,
+            705,
+            604
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5. With respect to an investor’s utility function expressed as: $U = E ( r ) - { \\frac { 1 } { 2 } } A \\sigma ^ { 2 } ;$ which of the following values for the measure for risk aversion has the least amount of risk aversion? <sup>A.</sup> −4. B. 0. C. 4.",
+        "bbox": [
+            130,
+            618,
+            683,
+            750
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The following information relates to questions 6-7",
+        "text_level": 2,
+        "bbox": [
+            130,
+            791,
+            676,
+            835
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A financial planner has created the following data to illustrate the application of utility theory to portfolio selection:",
+        "bbox": [
+            155,
+            851,
+            705,
+            883
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "Practice Problems",
+        "bbox": [
+            133,
+            33,
+            251,
+            48
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "51",
+        "bbox": [
+            921,
+            33,
+            941,
+            47
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part I",
+        "bbox": [
+            276,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/48add8b1714c81e719096274312dbdf28fdac3fa650d19ef9236e63ed0921687.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Investment</td><td>Expected Return (%)</td><td>Expected Standard Deviation (%)</td></tr><tr><td>1</td><td>18</td><td>2</td></tr><tr><td>2</td><td>19</td><td>8</td></tr><tr><td>3</td><td>20</td><td>15</td></tr><tr><td>4</td><td>18</td><td>30</td></tr></table>",
+        "bbox": [
+            279,
+            89,
+            861,
+            210
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6. A risk-neutral investor is most likely to choose: <sup>A.</sup> Investment 1. <sup>B.</sup> Investment 2. <sup>C.</sup> Investment 3.",
+        "bbox": [
+            277,
+            233,
+            627,
+            326
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "7. If an investor’s utility function is expressed as $U = E ( r ) - { \\frac { 1 } { 2 } } A \\sigma ^ { 2 }$ and the measure for risk aversion has a value of −2, the risk-seeking investor is most likely to choose: <sup>A.</sup> Investment 2. <sup>B.</sup> Investment 3. <sup>C.</sup> Investment 4.",
+        "bbox": [
+            277,
+            342,
+            859,
+            485
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8. If an investor’s utility function is expressed as $U = E ( r ) - { \\frac { 1 } { 2 } } A \\sigma ^ { 2 }$ and the measure for risk aversion has a value of 2, the risk-averse investor is most likely to choose: <sup>A.</sup> Investment 1. <sup>B.</sup> Investment 2. <sup>C.</sup> Investment 3.",
+        "bbox": [
+            277,
+            501,
+            856,
+            618
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9. If an investor’s utility function is expressed as $U = E ( r ) - { \\frac { 1 } { 2 } } A \\sigma ^ { 2 }$ and the measure for risk aversion has a value of 4, the risk-averse investor is most likely to choose: <sup>A.</sup> Investment 1. <sup>B.</sup> Investment 2. <sup>C.</sup> Investment 3.",
+        "bbox": [
+            277,
+            633,
+            857,
+            750
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "10. With respect to the mean–variance portfolio theory, the capital allocation line, CAL, is the combination of the risk-free asset and a portfolio of all: <sup>A.</sup> risky assets. <sup>B.</sup> equity securities. <sup>C.</sup> feasible investments.",
+        "bbox": [
+            281,
+            766,
+            844,
+            876
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "11. Two individual investors with diferent levels of risk aversion will have optimal portfolios that are: <sup>A.</sup> below the capital allocation line.",
+        "bbox": [
+            279,
+            892,
+            841,
+            946
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "52",
+        "bbox": [
+            55,
+            33,
+            75,
+            47
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 1",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            31,
+            253,
+            49
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> on the capital allocation line. <sup>C.</sup> above the capital allocation line.",
+        "bbox": [
+            156,
+            86,
+            410,
+            131
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "12. With respect to capital market theory, which of the following asset characteristics is least likely to impact the variance of an investor’s equally weighted portfolio? <sup>A.</sup> Return on the asset. <sup>B.</sup> Standard deviation of the asset. <sup>C.</sup> Covariances of the asset with the other assets in the portfolio.",
+        "bbox": [
+            133,
+            148,
+            717,
+            259
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "13. A portfolio manager creates the following portfolio:",
+        "bbox": [
+            133,
+            273,
+            514,
+            289
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/39dcf0f70dace2916e27b3c530a3d901e4342aaa1fdfc340ecd57eaae4349d70.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Security</td><td>Security Weight (%)</td><td>Expected Standard Deviation (%)</td></tr><tr><td>1</td><td>30</td><td>20</td></tr><tr><td>2</td><td>70</td><td>12</td></tr></table>",
+        "bbox": [
+            192,
+            296,
+            653,
+            394
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "If the correlation of returns between the two securities is 0.40, the expected standard deviation of the portfolio is closest to: <sup>A.</sup> 10.7%. <sup>B.</sup> 11.3%. <sup>C.</sup> 12.1%.",
+        "bbox": [
+            155,
+            406,
+            710,
+            517
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "14. A portfolio manager creates the following portfolio:",
+        "bbox": [
+            133,
+            532,
+            514,
+            549
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/360d3016fa65177a899118e32a0633bd7f86a86343ebba5117a408f498099ddb.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Security</td><td>Security Weight (%)</td><td>Expected Standard Deviation (%)</td></tr><tr><td>1</td><td>30</td><td>20</td></tr><tr><td>2</td><td>70</td><td>12</td></tr></table>",
+        "bbox": [
+            192,
+            555,
+            653,
+            653
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "If the covariance of returns between the two securities is −0.0240, the expected standard deviation of the portfolio is closest to: <sup>A.</sup> 2.4%. <sup>B.</sup> 7.5%. <sup>C.</sup> 9.2%.",
+        "bbox": [
+            155,
+            664,
+            697,
+            776
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The following information relates to questions 15-16",
+        "text_level": 2,
+        "bbox": [
+            133,
+            814,
+            676,
+            860
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A portfolio manager creates the following portfolio:",
+        "bbox": [
+            156,
+            876,
+            514,
+            893
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "53",
+        "bbox": [
+            921,
+            33,
+            942,
+            48
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/763cfce017e003fe2807b582b6493bb13f3b87caace2fd6d8bd1eadcebc213a7.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Security</td><td>Security Weight (%)</td><td>Expected Standard Deviation (%)</td></tr><tr><td>1</td><td>30</td><td>20</td></tr><tr><td>2</td><td>70</td><td>12</td></tr></table>",
+        "bbox": [
+            341,
+            88,
+            802,
+            174
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "15. If the standard deviation of the portfolio is 14.40%, the correlation between the two securities is equal to: <sup>A.</sup> -1.0. <sup>B.</sup> 0.0. <sup>C.</sup> 1.0.",
+        "bbox": [
+            281,
+            195,
+            846,
+            306
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "16. If the standard deviation of the portfolio is 14.40%, the covariance between the two securities is equal to: <sup>A.</sup> 0.0006. <sup>B.</sup> 0.0240. <sup>C.</sup> 1.0000.",
+        "bbox": [
+            281,
+            321,
+            852,
+            436
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The following information relates to questions 17-19",
+        "text_level": 2,
+        "bbox": [
+            279,
+            482,
+            823,
+            528
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/0115d93d859e277d8bceb46f62b2a36cd2c4d01a123c001061a71e2350aab132.jpg",
+        "table_caption": [
+            "A portfolio manager creates the following portfolio:"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Security</td><td>Expected Annual Return (%)</td><td>Expected Standard Deviation (%)</td></tr><tr><td>1</td><td>16</td><td>20</td></tr><tr><td>2</td><td>12</td><td>20</td></tr></table>",
+        "bbox": [
+            279,
+            567,
+            859,
+            634
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "17. If the portfolio of the two securities has an expected return of 15%, the proportion invested in Security 1 is: <sup>A.</sup> 25%. <sup>B.</sup> 50%. <sup>C.</sup> 75%.",
+        "bbox": [
+            281,
+            657,
+            846,
+            767
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "18. If the correlation of returns between the two securities is −0.15, the expected standard deviation of an equal-weighted portfolio is closest to: <sup>A.</sup> 13.04%. <sup>B.</sup> 13.60%. <sup>C.</sup> 13.87%.",
+        "bbox": [
+            281,
+            782,
+            831,
+            893
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "19. If the two securities are uncorrelated, the expected standard deviation of an",
+        "bbox": [
+            279,
+            908,
+            823,
+            925
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "54",
+        "bbox": [
+            55,
+            33,
+            75,
+            47
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            276,
+            15,
+            720,
+            33
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 1",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "Portfolio Risk and Return: Part I",
+        "bbox": [
+            656,
+            31,
+            864,
+            49
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            31,
+            251,
+            49
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            15,
+            720,
+            33
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "equal-weighted portfolio is closest to: <sup>A.</sup> 14.00%. <sup>B.</sup> 14.14%. <sup>C.</sup> 20.00%.",
+        "bbox": [
+            155,
+            86,
+            416,
+            182
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The following information relates to questions 20-21",
+        "text_level": 2,
+        "bbox": [
+            132,
+            233,
+            676,
+            279
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "An analyst has made the following return projections for each of three possible outcomes with an equal likelihood of occurrence:",
+        "bbox": [
+            156,
+            293,
+            697,
+            326
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/44cf3db59632600477325db43d339b46c9ca6844f0daa26b64cf853c6c59ba5c.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Asset</td><td>Outcome 1 (%)</td><td>Outcome 2 (%)</td><td>Outcome 3 (%)</td><td>Expected Return (%)</td></tr><tr><td>1</td><td>12</td><td>0</td><td>6</td><td>6</td></tr><tr><td>2</td><td>12</td><td>6</td><td>0</td><td>6</td></tr><tr><td>3</td><td>0</td><td>6</td><td>12</td><td>6</td></tr></table>",
+        "bbox": [
+            133,
+            333,
+            715,
+            432
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "20. If the analyst constructs two-asset portfolios that are equally-weighted, which pair of assets has the lowest expected standard deviation? <sup>A.</sup> Asset 1 and Asset 2. <sup>B.</sup> Asset 1 and Asset 3. <sup>C.</sup> Asset 2 and Asset 3.",
+        "bbox": [
+            132,
+            455,
+            689,
+            565
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "21. If the analyst constructs two-asset portfolios that are equally weighted, which pair of assets provides the least amount of risk reduction? <sup>A.</sup> Asset 1 and Asset 2. <sup>B.</sup> Asset 1 and Asset 3. <sup>C.</sup> Asset 2 and Asset 3.",
+        "bbox": [
+            133,
+            581,
+            692,
+            699
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "22. As the number of assets in an equally-weighted portfolio increases, the contribution of each individual asset’s variance to the volatility of the portfolio: <sup>A.</sup> increases. <sup>B.</sup> decreases. <sup>C.</sup> remains the same.",
+        "bbox": [
+            132,
+            719,
+            712,
+            828
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "23. With respect to an equally weighted portfolio made up of a large number of as sets, which of the following contributes the most to the volatility of the portfolio? <sup>A.</sup> Average variance of the individual assets. <sup>B.</sup> Standard deviation of the individual assets.",
+        "bbox": [
+            133,
+            845,
+            712,
+            927
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "55",
+        "bbox": [
+            921,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> Average covariance between all pairs of assets.",
+        "bbox": [
+            303,
+            86,
+            655,
+            103
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "24. The correlation between assets in a two-asset portfolio increases during a market decline. If there is no change in the proportion of each asset held in the portfolio or the expected standard deviation of the individual assets, the volatility of the portfolio is most likely to: <sup>A.</sup> increase. <sup>B.</sup> decrease. <sup>C.</sup> remain the same.",
+        "bbox": [
+            279,
+            120,
+            861,
+            260
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "25. Which of the following statements is least accurate? The eficient frontier is the set of all attainable risky assets with the: <sup>A.</sup> highest expected return for a given level of risk. <sup>B.</sup> lowest amount of risk for a given level of return. <sup>C.</sup> highest expected return relative to the risk-free rate.",
+        "bbox": [
+            279,
+            277,
+            848,
+            386
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "26. The portfolio on the minimum-variance frontier with the lowest standard deviation is: <sup>A.</sup> unattainable. <sup>B.</sup> the optimal risky portfolio. <sup>C.</sup> the global minimum-variance portfolio.",
+        "bbox": [
+            279,
+            403,
+            854,
+            513
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "27. The set of portfolios on the minimum-variance frontier that dominates all sets of portfolios below the global minimum-variance portfolio is the: <sup>A.</sup> capital allocation line. <sup>B.</sup> Markowitz eficient frontier. <sup>C.</sup> set of optimal risky portfolios.",
+        "bbox": [
+            277,
+            528,
+            859,
+            639
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "28. The dominant capital allocation line is the combination of the risk-free asset and the: <sup>A.</sup> optimal risky portfolio. <sup>B.</sup> levered portfolio of risky assets. <sup>C.</sup> global minimum-variance portfolio.",
+        "bbox": [
+            279,
+            653,
+            856,
+            763
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "29. Compared to the eficient frontier of risky assets, the dominant capital allocation line has higher rates of return for levels of risk greater than the optimal risky portfolio because of the investor’s ability to: <sup>A.</sup> lend at the risk-free rate. <sup>B.</sup> borrow at the risk-free rate. <sup>C.</sup> purchase the risk-free asset.",
+        "bbox": [
+            279,
+            781,
+            857,
+            905
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "30. With respect to the mean–variance theory, the optimal portfolio is determined",
+        "bbox": [
+            279,
+            920,
+            844,
+            937
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "56",
+        "bbox": [
+            55,
+            33,
+            75,
+            47
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 1",
+        "bbox": [
+            130,
+            33,
+            254,
+            49
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part I",
+        "bbox": [
+            276,
+            16,
+            864,
+            49
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            253,
+            49
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "by each individual investor’s:",
+        "bbox": [
+            155,
+            86,
+            359,
+            104
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> risk-free rate.",
+        "bbox": [
+            156,
+            109,
+            282,
+            125
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> borrowing rate.",
+        "bbox": [
+            156,
+            137,
+            295,
+            153
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> risk preference.",
+        "bbox": [
+            156,
+            164,
+            295,
+            181
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "57",
+        "bbox": [
+            921,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "SOLUTIONS",
+        "text_level": 2,
+        "bbox": [
+            299,
+            97,
+            464,
+            122
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "1. C is correct. Brokerage commissions are negotiated with the brokerage firm. A security’s liquidity impacts the operational eficiency of trading costs. Specifically, liquidity impacts the bid–ask spread and can impact the stock price (if the ability to sell the stock is impaired by the uncertainty associated with being able to sell the stock).",
+        "bbox": [
+            277,
+            146,
+            862,
+            224
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "2. C is correct. Historical data over long periods of time indicate that there exists a positive risk–return relationship, which is a reflection of an investor’s risk aversion.",
+        "bbox": [
+            277,
+            236,
+            843,
+            283
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "3. A is correct. A risk-free asset has a variance of zero and is not dependent on whether the investor is risk neutral, risk seeking or risk averse. That is, given that the utility function of an investment is expressed as $U = E ( r ) - { \\frac { 1 } { 2 } } A \\sigma ^ { 2 } ;$ , where A is the measure of risk aversion, then the sign of A is irrelevant if the variance is zero (like that of a risk-free asset).",
+        "bbox": [
+            279,
+            293,
+            862,
+            380
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "4. C is correct. The most risk-averse investor has the indiference curve with the greatest slope.",
+        "bbox": [
+            277,
+            390,
+            836,
+            422
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "5. A is correct. A negative value in the given utility function indicates that the investor is a risk seeker.",
+        "bbox": [
+            277,
+            432,
+            862,
+            466
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "6. C is correct. Investment 3 has the highest rate of return. Risk is irrelevant to a risk-neutral investor, who would have a measure of risk aversion equal to 0. Given the utility function, the risk-neutral investor would obtain the greatest amount of utility from Investment 3.",
+        "bbox": [
+            277,
+            477,
+            864,
+            541
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "table",
+        "img_path": "images/046fb08290f97797680ee211e72c0b57af783f296ec379101ea2f1ddd05f8468.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Investment</td><td>Expected Return (%)</td><td>Expected Standard Deviation (%)</td><td>Utility A = 0</td></tr><tr><td>1</td><td>18</td><td>2</td><td>0.1800</td></tr><tr><td>2</td><td>19</td><td>8</td><td>0.1900</td></tr><tr><td>3</td><td>20</td><td>15</td><td>0.2000</td></tr><tr><td>4</td><td>18</td><td>30</td><td>0.1800</td></tr></table>",
+        "bbox": [
+            279,
+            545,
+            861,
+            667
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "7. C is correct. Investment 4 provides the highest utility value (0.2700) for a risk-seeking investor, who has a measure of risk aversion equal to −2.",
+        "bbox": [
+            279,
+            688,
+            805,
+            722
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "table",
+        "img_path": "images/653986104a5e26ee636e1dcfb32e2d95dcedc5b2aa43eb9bbd423bd4550cf582.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Investment</td><td>Expected Return (%)</td><td>Expected Standard Deviation (%)</td><td>Utility A = -2</td></tr><tr><td>1</td><td>18</td><td>2</td><td>0.1804</td></tr><tr><td>2</td><td>19</td><td>8</td><td>0.1964</td></tr><tr><td>3</td><td>20</td><td>15</td><td>0.2225</td></tr><tr><td>4</td><td>18</td><td>30</td><td>0.2700</td></tr></table>",
+        "bbox": [
+            279,
+            726,
+            861,
+            846
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "8. B is correct. Investment 2 provides the highest utility value (0.1836) for a risk-averse investor who has a measure of risk aversion equal to 2.",
+        "bbox": [
+            277,
+            869,
+            803,
+            902
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part I",
+        "bbox": [
+            276,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "58",
+        "bbox": [
+            55,
+            33,
+            75,
+            47
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 1",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            15,
+            720,
+            34
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Solutions",
+        "text_level": 2,
+        "bbox": [
+            132,
+            31,
+            197,
+            49
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/e2c3959f2e1e769453bc4cab5e1423f53344d57971a334adc9a4f7dff56360fe.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Investment</td><td>Expected Return (%)</td><td>Expected Standard Deviation (%)</td><td>Utility A = 2</td></tr><tr><td>1</td><td>18</td><td>2</td><td>0.1796</td></tr><tr><td>2</td><td>19</td><td>8</td><td>0.1836</td></tr><tr><td>3</td><td>20</td><td>15</td><td>0.1775</td></tr><tr><td>4</td><td>18</td><td>30</td><td>0.0900</td></tr></table>",
+        "bbox": [
+            133,
+            88,
+            714,
+            210
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "9. A is correct. Investment 1 provides the highest utility value (0.1792) for a risk-averse investor who has a measure of risk aversion equal to 4.",
+        "bbox": [
+            132,
+            233,
+            658,
+            265
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/74eb7b09be235b465e95c970a52b09d8e9d5131e80e4936deaf6331ef1b81b0b.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Investment</td><td>Expected Return (%)</td><td>Expected Standard Deviation (%)</td><td>Utility A = 4</td></tr><tr><td>1</td><td>18</td><td>2</td><td>0.1792</td></tr><tr><td>2</td><td>19</td><td>8</td><td>0.1772</td></tr><tr><td>3</td><td>20</td><td>15</td><td>0.1550</td></tr><tr><td>4</td><td>18</td><td>30</td><td>0.0000</td></tr></table>",
+        "bbox": [
+            133,
+            270,
+            714,
+            390
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "10. A is correct. The CAL is the combination of the risk-free asset with zero risk and the portfolio of all risky assets that provides for the set of feasible investments. Allowing for borrowing at the risk-free rate and investing in the portfolio of all risky assets provides for attainable portfolios that dominate risky assets below the CAL.",
+        "bbox": [
+            133,
+            413,
+            715,
+            491
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "11. B is correct. The CAL represents the set of all feasible investments. Each investor’s indiference curve determines the optimal combination of the risk-free asset and the portfolio of all risky assets, which must lie on the CAL.",
+        "bbox": [
+            133,
+            503,
+            714,
+            551
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "12. A is correct. The asset’s returns are not used to calculate the portfolio’s variance [only the assets’ weights, standard deviations (or variances), and covariances (or correlations) are used].",
+        "bbox": [
+            133,
+            561,
+            705,
+            610
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "13. C is correct.",
+        "bbox": [
+            133,
+            621,
+            245,
+            637
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & \\sigma_ {p o r t} = \\sqrt {w _ {1} ^ {2} \\sigma_ {1} ^ {2} + w _ {2} ^ {2} \\sigma_ {2} ^ {2} + 2 w _ {1} w _ {2} \\rho_ {1 , 2} \\sigma_ {1} \\sigma_ {2}} \\\\ & = \\sqrt {(0 . 3) ^ {2} (2 0 \\%) ^ {2} + (0 . 7) ^ {2} (1 2 \\%) ^ {2} + 2 (0 . 3) (0 . 7) (0 . 4 0) (2 0 \\%) (1 2 \\%)} \\\\ & = (0. 3 6 0 0 \\% + 0. 7 0 5 6 \\% + 0. 4 0 3 2 \\%) ^ {0. 5} = (1. 4 6 8 8 \\%) ^ {0. 5} = 1 2. 1 1 \\% \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            140,
+            646,
+            609,
+            708
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "14. A is correct.",
+        "bbox": [
+            133,
+            724,
+            245,
+            739
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{aligned} \\sigma_{port} & = \\sqrt{w_1^2\\sigma_1^2 + w_2^2\\sigma_2^2 + 2w_1w_2Cov(R_1R_2)} \\\\ & = \\sqrt{(0.3)^2(20\\%)^2 + (0.7)^2(12\\%)^2 + 2(0.3)(0.7)(-0.0240)} \\\\ & = (0.3600\\% + 0.7056\\% - 1.008\\%)^{0.5} = (0.0576\\%)^{0.5} = 2.40\\% \\end{aligned}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            143,
+            749,
+            586,
+            810
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "15. C is correct. A portfolio standard deviation of 14.40% is the weighted average, which is possible only if the correlation between the securities is equal to 1.0.",
+        "bbox": [
+            133,
+            826,
+            689,
+            859
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "16. B is correct. A portfolio standard deviation of 14.40% is the weighted average, which is possible only if the correlation between the securities is equal to 1.0. If the correlation coeficient is equal to 1.0, then the covariance must equal 0.0240, calculated as: $\\mathrm { C o v } ( R _ { 1 } , R _ { 2 } ) = \\rho _ { 1 2 } \\sigma _ { 1 } \\sigma _ { 2 } = ( 1 . 0 ) ( 2 0 \\% ) ( 1 2 \\% ) = 2 . 4 0 \\% = 0 . 0 2 4 0$",
+        "bbox": [
+            133,
+            869,
+            707,
+            933
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "59",
+        "bbox": [
+            921,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "17. C is correct.",
+        "bbox": [
+            279,
+            86,
+            393,
+            103
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\nR _ {p} = w _ {1} \\times R _ {1} + (1 - w _ {1}) \\times R _ {2}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            302,
+            109,
+            517,
+            130
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\nR _ {p} = w _ {1} \\times 16 \\% + (1 - w _ {1}) \\times 12 \\%\n$$",
+        "text_format": "latex",
+        "bbox": [
+            300,
+            130,
+            540,
+            150
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n15 \\% = 0.75(16\\%) + 0.25(12\\%)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            299,
+            151,
+            526,
+            168
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "18. A is correct.",
+        "bbox": [
+            281,
+            183,
+            393,
+            199
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} \\sigma_ {p o r t} & = \\sqrt {w _ {1} ^ {2} \\sigma_ {1} ^ {2} + w _ {2} ^ {2} \\sigma_ {2} ^ {2} + 2 w _ {1} w _ {2} \\rho_ {1 , 2} \\sigma_ {1} \\sigma_ {2}} \\\\ & = \\sqrt {(0 . 5) ^ {2} (2 0 \\%) ^ {2} + (0 . 5) ^ {2} (2 0 \\%) ^ {2} + 2 (0 . 5) (0 . 5) (- 0 . 1 5) (2 0 \\%) (2 0 \\%)} \\\\ & = (1. 0 0 0 0 \\% + 1. 0 0 0 0 \\% - 0. 3 0 0 0 \\%) ^ {0. 5} = (1. 7 0 0 0 \\%) ^ {0. 5} = 1 3. 0 4 \\% \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            208,
+            750,
+            272
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "19. B is correct.",
+        "bbox": [
+            281,
+            286,
+            390,
+            302
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{r l} & {\\sigma_ {p o r t} = \\sqrt {w _ {1} ^ {2} \\sigma_ {1} ^ {2} + w _ {2} ^ {2} \\sigma_ {2} ^ {2} + 2 w _ {1} w _ {2} \\rho_ {1 , 2} \\sigma_ {1} \\sigma_ {2}}} \\\\ & {= \\sqrt {(0 . 5) ^ {2} (2 0 \\%) ^ {2} + (0 . 5) ^ {2} (2 0 \\%) ^ {2} + 2 (0 . 5) (0 . 5) (0 . 0 0) (2 0 \\%) (2 0 \\%)}} \\\\ & {= (1. 0 0 0 0 \\% + 1. 0 0 0 0 \\% - 0. 0 0 0 0 \\%) ^ {0. 5} = (2. 0 0 0 0 \\%) ^ {0. 5} = 1 4. 1 4 \\%} \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            287,
+            311,
+            751,
+            374
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "20. C is correct. An equally weighted portfolio of Asset 2 and Asset 3 will have the lowest portfolio standard deviation, because for each outcome, the portfolio has the same expected return (they are perfectly negatively correlated).",
+        "bbox": [
+            279,
+            388,
+            854,
+            436
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "21. A is correct. An equally weighted portfolio of Asset 1 and Asset 2 has the highest level of volatility of the three pairs. All three pairs have the same expected return; however, the portfolio of Asset 1 and Asset 2 provides the least amount of risk reduction.",
+        "bbox": [
+            279,
+            446,
+            862,
+            509
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "22. B is correct. The contribution of each individual asset’s variance (or standard deviation) to the portfolio’s volatility decreases as the number of assets in the equally weighted portfolio increases. The contribution of the co-movement measures between the assets increases (i.e., covariance and correlation) as the number of assets in the equally weighted portfolio increases. The following equation for the variance of an equally weighted portfolio illustrates these points: $\\sigma _ { p } ^ { \\dot { 2 } } = \\frac { \\overline { { \\sigma } } ^ { 2 } } { N } + \\frac { N - 1 } { N } \\overline { { C O V } } = \\frac { \\overline { { \\sigma } } ^ { 2 } } { N } + \\frac { N \\dot { - } 1 } { N } \\overline { { \\rho } } \\overline { { \\sigma } } ^ { 2 } .$",
+        "bbox": [
+            279,
+            521,
+            862,
+            637
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "23. C is correct. The co-movement measures between the assets increases (i.e., covariance and correlation) as the number of assets in the equally weighted portfolio increases. The contribution of each individual asset’s variance (or standard deviation) to the portfolio’s volatility decreases as the number of assets in the equally weighted portfolio increases. The following equation for the variance of an equally weighted portfolio illustrates these points:",
+        "bbox": [
+            279,
+            644,
+            851,
+            738
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\sigma_ {p} ^ {2} = \\frac {\\overline {{\\sigma}} ^ {2}}{N} + \\frac {N - 1}{N} \\overline {{C O V}} = \\frac {\\overline {{\\sigma}} ^ {2}}{N} + \\frac {N - 1}{N} \\overline {{\\rho}} \\overline {{\\sigma}} ^ {2}.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            744,
+            583,
+            771
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "24. A is correct. Higher correlations will produce less diversification benefits provided that the other components of the portfolio standard deviation do not change (i.e., the weights and standard deviations of the individual assets).",
+        "bbox": [
+            279,
+            786,
+            857,
+            835
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "25. C is correct. The eficient frontier does not account for the risk-free rate. The eficient frontier is the set of all attainable risky assets with the highest expected return for a given level of risk or the lowest amount of risk for a given level of return.",
+        "bbox": [
+            279,
+            845,
+            852,
+            908
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "26. C is correct. The global minimum-variance portfolio is the portfolio on the minimum-variance frontier with the lowest standard deviation. Although",
+        "bbox": [
+            279,
+            919,
+            820,
+            952
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "60",
+        "bbox": [
+            55,
+            33,
+            75,
+            47
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 1",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part I",
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Solutions",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            197,
+            49
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "the portfolio is attainable, when the risk-free asset is considered, the global minimum-variance portfolio is not the optimal risky portfolio.",
+        "bbox": [
+            156,
+            86,
+            671,
+            120
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "27. B is correct. The Markowitz eficient frontier has higher rates of return for a given level of risk. With respect to the minimum-variance portfolio, the Markowitz eficient frontier is the set of portfolios above the global minimum-variance portfolio that dominates the portfolios below the global minimum-variance portfolio.",
+        "bbox": [
+            132,
+            130,
+            712,
+            194
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "28. A is correct. The use of leverage and the combination of a risk-free asset and the optimal risky asset will dominate the eficient frontier of risky assets (the Markowitz eficient frontier).",
+        "bbox": [
+            133,
+            204,
+            707,
+            252
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "29. B is correct. The CAL dominates the eficient frontier at all points except for the optimal risky portfolio. The ability of the investor to purchase additional amounts of the optimal risky portfolio by borrowing (i.e., buying on margin) at the risk-free rate makes higher rates of return for levels of risk greater than the optimal risky asset possible.",
+        "bbox": [
+            132,
+            263,
+            699,
+            342
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "30. C is correct. Each individual investor’s optimal mix of the risk-free asset and the optimal risky asset is determined by the investor’s risk preference.",
+        "bbox": [
+            132,
+            352,
+            705,
+            386
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "61",
+        "bbox": [
+            921,
+            33,
+            941,
+            48
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            15,
+            720,
+            34
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "PRACTICE PROBLEMS",
+        "text_level": 2,
+        "bbox": [
+            151,
+            98,
+            447,
+            121
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "1. The line depicting the total risk and expected return of portfolio combinations of a risk-free asset and any risky asset is the: <sup>A.</sup> security market line. <sup>B.</sup> capital allocation line. <sup>C.</sup> security characteristic line.",
+        "bbox": [
+            130,
+            146,
+            714,
+            257
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "2. The portfolio of a risk-free asset and a risky asset has a better risk-return tradeof than investing in only one asset type because the correlation between the risk-free asset and the risky asset is equal to: <sup>A.</sup> −1.0. <sup>B.</sup> 0.0. <sup>C.</sup> 1.0.",
+        "bbox": [
+            130,
+            272,
+            714,
+            398
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "3. With respect to capital market theory, an investor’s optimal portfolio is the combination of a risk-free asset and a risky asset with the highest: <sup>A.</sup> expected return. <sup>B.</sup> indiference curve. <sup>C.</sup> capital allocation line slope.",
+        "bbox": [
+            130,
+            413,
+            709,
+            524
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "4. Highly risk-averse investors will most likely invest the majority of their wealth in: <sup>A.</sup> risky assets. <sup>B.</sup> risk-free assets. <sup>C.</sup> the optimal risky portfolio.",
+        "bbox": [
+            130,
+            538,
+            709,
+            634
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "5. The capital market line (CML) is the graph of the risk and return of portfolio combinations consisting of the risk-free asset and: <sup>A.</sup> any risky portfolio. <sup>B.</sup> the market portfolio. <sup>C.</sup> the leveraged portfolio.",
+        "bbox": [
+            130,
+            650,
+            683,
+            759
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "6. Which of the following statements most accurately defines the market portfolio in capital market theory? The market portfolio consists of all: <sup>A.</sup> risky assets. <sup>B.</sup> tradable assets. <sup>C.</sup> investable assets.",
+        "bbox": [
+            130,
+            776,
+            700,
+            885
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "7. With respect to capital market theory, the optimal risky portfolio: <sup>A.</sup> is the market portfolio.",
+        "bbox": [
+            132,
+            902,
+            607,
+            939
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "Practice Problems",
+        "bbox": [
+            133,
+            33,
+            251,
+            48
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "111",
+        "bbox": [
+            915,
+            33,
+            941,
+            48
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> has the highest expected return. <sup>C.</sup> has the lowest expected variance.",
+        "bbox": [
+            303,
+            86,
+            563,
+            131
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "8. Relative to portfolios on the CML, any portfolio that plots above the CML is considered: <sup>A.</sup> inferior. <sup>B.</sup> ineficient. <sup>C.</sup> unachievable.",
+        "bbox": [
+            279,
+            148,
+            828,
+            257
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "9. A portfolio on the capital market line with returns greater than the returns on the market portfolio represents a(n): <sup>A.</sup> lending portfolio. <sup>B.</sup> borrowing portfolio. <sup>C.</sup> unachievable portfolio.",
+        "bbox": [
+            277,
+            273,
+            864,
+            383
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "10. With respect to the capital market line, a portfolio on the CML with returns less than the returns on the market portfolio represents a(n): <sup>A.</sup> lending portfolio. <sup>B.</sup> borrowing portfolio. <sup>C.</sup> unachievable portfolio.",
+        "bbox": [
+            281,
+            399,
+            854,
+            509
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "11. Which of the following types of risk is most likely avoided by forming a diversified portfolio? <sup>A.</sup> Total risk. <sup>B.</sup> Systematic risk. <sup>C.</sup> Nonsystematic risk.",
+        "bbox": [
+            279,
+            524,
+            844,
+            634
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "12. Which of the following events is most likely an example of nonsystematic risk? <sup>A.</sup> A decline in interest rates. <sup>B.</sup> The resignation of chief executive oficer. <sup>C.</sup> An increase in the value of the US dollar.",
+        "bbox": [
+            281,
+            651,
+            841,
+            745
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "13. With respect to the pricing of risk in capital market theory, which of the following statements is most accurate? <sup>A.</sup> All risk is priced. <sup>B.</sup> Systematic risk is priced. <sup>C.</sup> Nonsystematic risk is priced.",
+        "bbox": [
+            279,
+            761,
+            849,
+            871
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "14. The sum of an asset’s systematic variance and its nonsystematic variance of returns is equal to the asset’s: <sup>A.</sup> beta.",
+        "bbox": [
+            281,
+            887,
+            843,
+            939
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "112",
+        "bbox": [
+            55,
+            33,
+            83,
+            47
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 2",
+        "bbox": [
+            130,
+            33,
+            254,
+            49
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part II",
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> total risk.",
+        "bbox": [
+            156,
+            86,
+            254,
+            103
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> total variance.",
+        "bbox": [
+            156,
+            114,
+            285,
+            130
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "The following information relates to questions 15-17",
+        "text_level": 1,
+        "bbox": [
+            133,
+            171,
+            676,
+            217
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "An analyst gathers the following information:",
+        "bbox": [
+            156,
+            233,
+            470,
+            249
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "table",
+        "img_path": "images/34102ea57dfdc06b6e717fc2d038a56be9a29aef98541345cb95296ae325b898.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Security</td><td>Expected Annual Return (%)</td><td>Expected Standard Deviation (%)</td><td>Correlation between Security and the Market</td></tr><tr><td>Security 1</td><td>11</td><td>25</td><td>0.6</td></tr><tr><td>Security 2</td><td>11</td><td>20</td><td>0.7</td></tr><tr><td>Security 3</td><td>14</td><td>20</td><td>0.8</td></tr><tr><td>Market</td><td>10</td><td>15</td><td>1.0</td></tr></table>",
+        "bbox": [
+            133,
+            255,
+            714,
+            390
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "15. Which security has the highest total risk? <sup>A.</sup> Security 1. <sup>B.</sup> Security 2. <sup>C.</sup> Security 3.",
+        "bbox": [
+            133,
+            430,
+            441,
+            524
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "16. Which security has the highest beta measure? <sup>A.</sup> Security 1. <sup>B.</sup> Security 2. <sup>C.</sup> Security 3.",
+        "bbox": [
+            133,
+            541,
+            472,
+            636
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "17. Which security has the least amount of market risk? <sup>A.</sup> Security 1. <sup>B.</sup> Security 2. <sup>C.</sup> Security 3.",
+        "bbox": [
+            133,
+            651,
+            517,
+            749
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "18. With respect to return-generating models, the intercept term of the market model is the asset's estimated: <sup>A.</sup> beta. <sup>B.</sup> alpha. <sup>C.</sup> variance.",
+        "bbox": [
+            133,
+            773,
+            714,
+            883
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "19. With respect to return-generating models, the slope term of the market model is",
+        "bbox": [
+            133,
+            900,
+            710,
+            916
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "Practice Problems",
+        "bbox": [
+            133,
+            33,
+            253,
+            48
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "113",
+        "bbox": [
+            915,
+            33,
+            942,
+            48
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "an estimate of the asset’s: <sup>A.</sup> total risk. <sup>B.</sup> systematic risk. <sup>C.</sup> nonsystematic risk.",
+        "bbox": [
+            302,
+            88,
+            480,
+            182
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "20. With respect to return-generating models, which of the following statements is most accurate? Return-generating models are used to directly estimate the: <sup>A.</sup> expected return of a security. <sup>B.</sup> weights of securities in a portfolio. <sup>C.</sup> parameters of the capital market line.",
+        "bbox": [
+            279,
+            197,
+            848,
+            307
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "21. With respect to capital market theory, the average beta of all assets in the market is: <sup>A.</sup> less than 1.0. <sup>B.</sup> equal to 1.0. <sup>C.</sup> greater than 1.0.",
+        "bbox": [
+            279,
+            324,
+            857,
+            434
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "22. With respect to the capital asset pricing model, the primary determinant of expected return of an individual asset is the: <sup>A.</sup> asset’s beta. <sup>B.</sup> market risk premium. <sup>C.</sup> asset’s standard deviation.",
+        "bbox": [
+            279,
+            449,
+            846,
+            559
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "23. With respect to the capital asset pricing model, which of the following values of beta for an asset is most likely to have an expected return for the asset that is less than the risk-free rate? <sup>A.</sup> −0.5 <sup>B.</sup> 0.0 <sup>C.</sup> 0.5",
+        "bbox": [
+            279,
+            575,
+            856,
+            699
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "24. With respect to the capital asset pricing model, the market risk premium is: <sup>A.</sup> less than the excess market return. <sup>B.</sup> equal to the excess market return. <sup>C.</sup> greater than the excess market return.",
+        "bbox": [
+            279,
+            716,
+            823,
+            810
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "25. The graph of the capital asset pricing model is the: <sup>A.</sup> capital market line. <sup>B.</sup> security market line. <sup>C.</sup> security characteristic line.",
+        "bbox": [
+            279,
+            827,
+            651,
+            920
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "114",
+        "bbox": [
+            55,
+            33,
+            83,
+            47
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 2",
+        "bbox": [
+            130,
+            33,
+            254,
+            49
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part II",
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            253,
+            49
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "26. With respect to capital market theory, correctly priced individual assets can be plotted on the:",
+        "bbox": [
+            132,
+            86,
+            697,
+            118
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> capital market line.",
+        "bbox": [
+            156,
+            125,
+            320,
+            141
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> security market line.",
+        "bbox": [
+            156,
+            151,
+            330,
+            168
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> capital allocation line.",
+        "bbox": [
+            156,
+            178,
+            339,
+            196
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "The following information relates to questions 27-30",
+        "text_level": 2,
+        "bbox": [
+            130,
+            237,
+            674,
+            283
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "An analyst gathers the following information:",
+        "bbox": [
+            156,
+            298,
+            470,
+            314
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "table",
+        "img_path": "images/eda49cc6b42f71f04fbee6641dd160751979856184145cb0174bbc6be30b88d7.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Security</td><td>Expected Standard Deviation (%)</td><td>Beta</td></tr><tr><td>Security 1</td><td>25</td><td>1.50</td></tr><tr><td>Security 2</td><td>15</td><td>1.40</td></tr><tr><td>Security 3</td><td>20</td><td>1.60</td></tr></table>",
+        "bbox": [
+            192,
+            320,
+            653,
+            422
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "27. With respect to the capital asset pricing model, if the expected market risk premium is 6% and the risk-free rate is 3%, the expected return for Security 1 is closest to: <sup>A.</sup> 9.0%. <sup>B.</sup> 12.0%. <sup>C.</sup> 13.5%.",
+        "bbox": [
+            132,
+            462,
+            700,
+            588
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "28. With respect to the capital asset pricing model, if expected return for Security 2 is equal to 11.4% and the risk-free rate is 3%, the expected return for the market is closest to: <sup>A.</sup> 8.4%. <sup>B.</sup> 9.0%. <sup>C.</sup> 10.3%.",
+        "bbox": [
+            132,
+            602,
+            705,
+            729
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "29. With respect to the capital asset pricing model, if the expected market risk premium is 6% the security with the highest expected return is: <sup>A.</sup> Security 1. <sup>B.</sup> Security 2. <sup>C.</sup> Security 3.",
+        "bbox": [
+            133,
+            745,
+            702,
+            856
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "30. With respect to the capital asset pricing model, a decline in the expected market return will have the greatest impact on the expected return of: <sup>A.</sup> Security 1.",
+        "bbox": [
+            132,
+            869,
+            707,
+            925
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "page_number",
+        "text": "115",
+        "bbox": [
+            915,
+            33,
+            942,
+            48
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part II <sup>B.</sup> Security 2. <sup>C.</sup> Security 3.",
+        "bbox": [
+            274,
+            15,
+            864,
+            143
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "31. With respect to capital market theory, which of the following statements best describes the efect of the homogeneity assumption? Because all investors have the same economic expectations of future cash flows for all assets, investors will invest in: <sup>A.</sup> the same optimal risky portfolio. <sup>B.</sup> the Standard and Poor’s 500 Index. <sup>C.</sup> assets with the same amount of risk.",
+        "bbox": [
+            279,
+            159,
+            854,
+            301
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "32. With respect to capital market theory, which of the following assumptions allows for the existence of the market portfolio? All investors: <sup>A.</sup> are price takers. <sup>B.</sup> have homogeneous expectations. <sup>C.</sup> plan for the same, single holding period.",
+        "bbox": [
+            279,
+            315,
+            859,
+            427
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "33. Three equity fund managers have performance records summarized in the following table:",
+        "bbox": [
+            279,
+            440,
+            841,
+            473
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "table",
+        "img_path": "images/813956a3792fcb395fd8bfbdbf3004319ef11fd8a8266c0aec7183923d2ab8a6.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td></td><td>Mean Annual Return (%)</td><td>Standard Deviation of Return (%)</td></tr><tr><td>Manager 1</td><td>14.38</td><td>10.53</td></tr><tr><td>Manager 2</td><td>9.25</td><td>6.35</td></tr><tr><td>Manager 3</td><td>13.10</td><td>8.23</td></tr></table>",
+        "bbox": [
+            279,
+            478,
+            861,
+            581
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Given a risk-free rate of return of 2.60%, which manager performed best based on the Sharpe ratio? <sup>A.</sup> Manager 1 <sup>B.</sup> Manager 2 <sup>C.</sup> Manager 3",
+        "bbox": [
+            300,
+            593,
+            862,
+            704
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "34. Which of the following performance measures is consistent with the CAPM? A. M<sup>2</sup>. <sup>B.</sup> Sharpe ratio. <sup>C.</sup> Jensen’s alpha.",
+        "bbox": [
+            279,
+            719,
+            833,
+            814
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "35. Which of the following performance measures does not require the measure to be compared to another value? <sup>A.</sup> Sharpe ratio. <sup>B.</sup> Treynor ratio. <sup>C.</sup> Jensen’s alpha.",
+        "bbox": [
+            277,
+            828,
+            846,
+            941
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "page_number",
+        "text": "116",
+        "bbox": [
+            55,
+            33,
+            83,
+            48
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 2",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            253,
+            48
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "36. Which of the following performance measures is most appropriate for an investor who is not fully diversified? A. M<sup>2</sup>. <sup>B.</sup> Treynor ratio. <sup>C.</sup> Jensen’s alpha.",
+        "bbox": [
+            132,
+            88,
+            715,
+            197
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "37. The slope of the security characteristic line is an asset’s: <sup>A.</sup> beta. <sup>B.</sup> excess return. <sup>C.</sup> risk premium.",
+        "bbox": [
+            132,
+            213,
+            539,
+            307
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "38. Analysts who have estimated returns of an asset to be greater than the expected returns generated by the capital asset pricing model should consider the asset to be: <sup>A.</sup> overvalued. <sup>B.</sup> undervalued. <sup>C.</sup> properly valued.",
+        "bbox": [
+            132,
+            324,
+            707,
+            449
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "39. The intercept of the best fit line formed by plotting the excess returns of a manager’s portfolio on the excess returns of the market is best described as Jensen’s: <sup>A.</sup> beta. <sup>B.</sup> ratio. <sup>C.</sup> alpha.",
+        "bbox": [
+            132,
+            464,
+            715,
+            575
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "40. Portfolio managers who are maximizing risk-adjusted returns will seek to invest more in securities with: <sup>A.</sup> lower values of Jensen’s alpha. <sup>B.</sup> values of Jensen’s alpha equal to 0. <sup>C.</sup> higher values of Jensen’s alpha.",
+        "bbox": [
+            130,
+            591,
+            705,
+            699
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "41. Portfolio managers, who are maximizing risk-adjusted returns, will seek to invest less in securities with: <sup>A.</sup> lower values for nonsystematic variance. <sup>B.</sup> values of nonsystematic variance equal to 0. <sup>C.</sup> higher values for nonsystematic variance.",
+        "bbox": [
+            132,
+            717,
+            712,
+            826
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "page_number",
+        "text": "117",
+        "bbox": [
+            915,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "SOLUTIONS",
+        "text_level": 2,
+        "bbox": [
+            299,
+            97,
+            464,
+            122
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "1. B is correct. A capital allocation line (CAL) plots the expected return and total risk of combinations of the risk-free asset and a risky asset (or a portfolio of risky assets).",
+        "bbox": [
+            277,
+            146,
+            859,
+            192
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "2. B is correct. A portfolio of the risk-free asset and a risky asset or a portfolio of risky assets can result in a better risk-return tradeof than an investment in only one type of an asset, because the risk-free asset has zero correlation with the risky asset.",
+        "bbox": [
+            277,
+            205,
+            852,
+            268
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "3. B is correct. Investors will have diferent optimal portfolios depending on their indiference curves. The optimal portfolio for each investor is the one with highest utility; that is, where the CAL is tangent to the individual investor’s highest possible indiference curve.",
+        "bbox": [
+            277,
+            279,
+            854,
+            342
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "4. B is correct. Although the optimal risky portfolio is the market portfolio, highly risk-averse investors choose to invest most of their wealth in the risk-free asset.",
+        "bbox": [
+            279,
+            353,
+            849,
+            386
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "5. B is correct. Although the capital allocation line includes all possible combinations of the risk-free asset and any risky portfolio, the capital market line is a special case of the capital allocation line, which uses the market portfolio as the optimal risky portfolio.",
+        "bbox": [
+            277,
+            397,
+            849,
+            459
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "6. A is correct. The market includes all risky assets, or anything that has value; however, not all assets are tradable, and not all tradable assets are investable.",
+        "bbox": [
+            277,
+            471,
+            862,
+            504
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "7. A is correct. The optimal risky portfolio is the market portfolio. Capital market theory assumes that investors have homogeneous expectations, which means that all investors analyze securities in the same way and are rational. That is, investors use the same probability distributions, use the same inputs for future cash flows, and arrive at the same valuations. Because their valuations of all assets are identical, all investors will invest in the same optimal risky portfolio (i.e., the market portfolio).",
+        "bbox": [
+            279,
+            514,
+            862,
+            624
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "8. C is correct. Theoretically, any point above the CML is not achievable and any point below the CML is dominated by and inferior to any point on the CML.",
+        "bbox": [
+            277,
+            634,
+            841,
+            667
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "9. B is correct. As one moves further to the right of point M on the capital market line, an increasing amount of borrowed money is being invested in the market portfolio. This means that there is negative investment in the risk-free asset, which is referred to as a leveraged position in the risky portfolio.",
+        "bbox": [
+            277,
+            678,
+            849,
+            742
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "10. A is correct. The combinations of the risk-free asset and the market portfolio on the CML where returns are less than the returns on the market portfolio are termed ‘lending’ portfolios.",
+        "bbox": [
+            279,
+            752,
+            849,
+            800
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "11. C is correct. Investors are capable of avoiding nonsystematic risk by forming a portfolio of assets that are not highly correlated with one another, thereby reducing total risk and being exposed only to systematic risk.",
+        "bbox": [
+            279,
+            810,
+            859,
+            859
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "12. B is correct. Nonsystematic risk is specific to a firm, whereas systematic risk afects the entire economy.",
+        "bbox": [
+            279,
+            869,
+            826,
+            902
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "13. B is correct. Only systematic risk is priced. Investors do not receive any return for accepting nonsystematic or diversifiable risk.",
+        "bbox": [
+            279,
+            913,
+            864,
+            946
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "page_number",
+        "text": "118",
+        "bbox": [
+            55,
+            33,
+            83,
+            48
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 2",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part II",
+        "bbox": [
+            276,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Solutions",
+        "text_level": 2,
+        "bbox": [
+            132,
+            31,
+            199,
+            49
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "14. C is correct. The sum of systematic variance and nonsystematic variance equals the total variance of the asset. References to total risk as the sum of systematic risk and nonsystematic risk refer to variance, not to risk.",
+        "bbox": [
+            133,
+            86,
+            702,
+            134
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "15. A is correct. Security 1 has the highest total risk = 0.25 compared to Security 2 and Security 3 with a total risk of 0.20.",
+        "bbox": [
+            133,
+            146,
+            697,
+            177
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "16. C is correct. Security 3 has the highest beta value;",
+        "bbox": [
+            133,
+            189,
+            501,
+            205
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n1. 0 7 = \\frac {\\rho_ {3 , m} \\sigma_ {3}}{\\sigma_ {m}} = \\frac {(0 . 8 0) (20 \\%)}{15 \\%}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            156,
+            213,
+            356,
+            238
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "compared to Security 1 and Security 2 with beta values of 1.00 and 0.93, respectively.",
+        "bbox": [
+            156,
+            245,
+            651,
+            277
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "17. B is correct. Security 2 has the lowest beta value;",
+        "bbox": [
+            133,
+            288,
+            493,
+            303
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "equation",
+        "text": "$$\n0.93 = \\frac{\\rho_{2,m}\\sigma_ {2}}{\\sigma_{m}} = \\frac{(0.70)(20\\%)}{15\\%}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            156,
+            312,
+            356,
+            337
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "compared to Security 1 and 3 with beta values of 1.00 and 1.07, respectively.",
+        "bbox": [
+            156,
+            344,
+            678,
+            361
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "18. B is correct. In the market model, $R _ { i } = \\alpha _ { i } + \\beta _ { i } R _ { m } + e _ { i } ,$ the intercept, $\\alpha _ { i }$ and slope coeficient, $\\beta _ { i } ,$ are estimated using historical security and market returns.",
+        "bbox": [
+            133,
+            372,
+            704,
+            404
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "19. B is correct. In the market model, $R _ { i } = \\alpha _ { i } + \\beta _ { i } R _ { m } + e _ { i } ,$ the slope coeficient, $\\beta _ { i } ,$ is an estimate of the asset’s systematic or market risk.",
+        "bbox": [
+            132,
+            415,
+            700,
+            446
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "20. A is correct. In the market model, $R _ { i } = \\alpha _ { i } + \\beta _ { i } R _ { m } + e _ { i } ,$ the intercept, $\\alpha _ { i }$ and slope coeficient, $\\beta _ { i } ,$ are estimated using historical security and market returns. These parameter estimates then are used to predict firm-specific returns that a security may earn in a future period.",
+        "bbox": [
+            130,
+            459,
+            710,
+            522
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "21. B is correct. The average beta of all assets in the market, by definition, is equal to 1.0.",
+        "bbox": [
+            130,
+            533,
+            710,
+            564
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "22. A is correct. The CAPM shows that the primary determinant of expected return for an individual asset is its beta, or how well the asset correlates with the market.",
+        "bbox": [
+            130,
+            575,
+            715,
+            609
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "23. A is correct. If an asset’s beta is negative, the required return will be less than the risk-free rate in the CAPM. When combined with a positive market return, the asset reduces the risk of the overall portfolio, which makes the asset very valu able. Insurance is an example of a negative beta asset.",
+        "bbox": [
+            130,
+            620,
+            710,
+            683
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "24. B is correct. In the CAPM, the market risk premium is the diference between the return on the market and the risk-free rate, which is the same as the return in excess of the market return.",
+        "bbox": [
+            132,
+            694,
+            714,
+            740
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "25. B is correct. The security market line (SML) is a graphical representation of the capital asset pricing model, with beta risk on the x-axis and expected return on the y-axis.",
+        "bbox": [
+            132,
+            752,
+            700,
+            799
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "26. B is correct. The security market line applies to any security, eficient or not. The CAL and the CML use the total risk of the asset (or portfolio of assets) rather than its systematic risk, which is the only risk that is priced.",
+        "bbox": [
+            130,
+            810,
+            707,
+            859
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "27. B is correct. The expected return of Security 1, using the CAPM, is $1 2 . 0 \\% = 3 \\% \\ +$ 1.5(6%); $E ( R _ { i } ) = R _ { f } + \\beta _ { i } [ E ( R _ { m } ) - R _ { f } ]$",
+        "bbox": [
+            132,
+            869,
+            707,
+            902
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "28. B is correct. The expected risk premium for Security 2 is 8.4%, (11.4% − 3%), indicates that the expected market risk premium is 6%; therefore, since the risk-free rate is 3% the expected rate of return for the market is 9%. That is, using the CAPM, $E ( R _ { i } ) = \\bar { R } _ { f } + \\beta _ { i } [ E ( R _ { m } ) - R _ { f } ] , 1 1 . 4 \\% = 3 \\% + 1 . 4 ( \\mathrm { X } \\% )$ , where $\\mathrm { X \\% } = ( 1 1 . 4 \\% -$ $3 \\% ) / 1 . 4 = 6 . 0 \\% =$ market risk premium.",
+        "bbox": [
+            130,
+            913,
+            715,
+            945
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "page_number",
+        "text": "119",
+        "bbox": [
+            915,
+            33,
+            942,
+            48
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            302,
+            86,
+            848,
+            134
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "29. C is correct. Security 3 has the highest beta; thus, regardless of the value for the risk-free rate, Security 3 will have the highest expected return:",
+        "bbox": [
+            277,
+            145,
+            849,
+            178
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "text": "$$\nE (R _ {i}) = R _ {f} + \\beta_ {i} [ E (R _ {m}) - R _ {f} ]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            183,
+            491,
+            203
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "30. C is correct. Security 3 has the highest beta; thus, regardless of the risk-free rate the expected return of Security 3 will be most sensitive to a change in the expected market return.",
+        "bbox": [
+            279,
+            218,
+            859,
+            265
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "31. A is correct. The homogeneity assumption refers to all investors having the same economic expectation of future cash flows. If all investors have the same expectations, then all investors should invest in the same optimal risky portfolio, therefore implying the existence of only one optimal portfolio (i.e., the market portfolio).",
+        "bbox": [
+            277,
+            275,
+            857,
+            355
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "32. B is correct. The homogeneous expectations assumption means that all investors analyze securities in the same way and are rational. That is, they use the same probability distributions, use the same inputs for future cash flows, and arrive at the same valuations. Because their valuation of all assets is identical, they will generate the same optimal risky portfolio, which is the market portfolio.",
+        "bbox": [
+            279,
+            365,
+            856,
+            445
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "<sub>33.</sub> <sub>C</sub> <sub>is</sub> <sub>correct.</sub> <sub>The</sub> <sub>Sharpe</sub> <sub>ratio</sub> <sub>(</sub>ˆ<sub>SR)</sub> <sub>is</sub> <sub>the</sub> <sub>mean</sub> <sub>excess</sub> <sub>portfolio</sub> <sub>return</sub> <sub>per</sub> <sub>unit</sub> of risk, where a higher Sharpe ratio indicates better performance:\\_",
+        "bbox": [
+            277,
+            455,
+            851,
+            494
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\widehat {S R} _ {1} = \\frac {\\overline {{{R}}} _ {p} - \\overline {{{R}}} _ {f}}{\\hat {\\sigma} _ {p}} = \\frac {1 4 . 3 8 - 2 . 6 0}{1 0 . 5 3} = 1. 1 2\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            500,
+            563,
+            533
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\widehat {S R} _ {2} = \\frac {\\overline {{R}} _ {p} - \\overline {{R}} _ {f}}{\\widehat {\\sigma} _ {p}} = \\frac {9 . 2 5 - 2 . 6 0}{6 . 3 5} = 1. 0 5\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            547,
+            558,
+            579
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\widehat {S R} _ {3} = \\frac {\\overline {{{R}}} _ {p} - \\overline {{{R}}} _ {f}}{\\widehat {\\sigma} _ {p}} = \\frac {1 3 . 1 0 - 2 . 6 0}{8 . 2 3} = 1. 2 8\n$$",
+        "text_format": "latex",
+        "bbox": [
+            303,
+            592,
+            563,
+            625
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "34. C is correct. Jensen’s alpha adjusts for systematic risk, and $M ^ { 2 }$ and the Sharpe Ratio adjust for total risk.",
+        "bbox": [
+            279,
+            643,
+            834,
+            675
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "35. C is correct. The sign of Jensen’s alpha indicates whether or not the portfolio has outperformed the market. If alpha is positive, the portfolio has outperformed the market; if alpha is negative, the portfolio has underperformed the market.",
+        "bbox": [
+            279,
+            685,
+            859,
+            734
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "36. A is the correct. $M ^ { 2 }$ adjusts for risk using standard deviation $( \\mathrm { i . e . , }$ total risk).",
+        "bbox": [
+            277,
+            745,
+            825,
+            762
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "37. A is correct. The security characteristic line is a plot of the excess return of the security on the excess return of the market. In such a graph, Jensen’s alpha is the intercept and the beta is the slope.",
+        "bbox": [
+            279,
+            773,
+            854,
+            821
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "38. B is correct. If the estimated return of an asset is above the SML (the expected return), the asset has a lower level of risk relative to the amount of expected return and would be a good choice for investment (i.e., undervalued).",
+        "bbox": [
+            279,
+            832,
+            862,
+            879
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "39. C is correct. This is because of the plot of the excess return of the security on the excess return of the market. In such a graph, Jensen’s alpha is the intercept and the beta is the slope.",
+        "bbox": [
+            279,
+            890,
+            857,
+            938
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "page_number",
+        "text": "120",
+        "bbox": [
+            55,
+            33,
+            83,
+            47
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 2",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Risk and Return: Part II",
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "Solutions",
+        "text_level": 2,
+        "bbox": [
+            133,
+            31,
+            197,
+            49
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "40. C is correct. Since managers are concerned with maximizing risk-adjusted returns, securities with a higher value of Jensen’s alpha, $\\alpha _ { i } ,$ should have a higher weight.",
+        "bbox": [
+            133,
+            86,
+            702,
+            135
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "41. C is correct. Since managers are concerned with maximizing risk-adjusted returns, securities with greater nonsystematic risk should be given less weight in the portfolio.",
+        "bbox": [
+            133,
+            145,
+            707,
+            192
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "page_number",
+        "text": "121",
+        "bbox": [
+            915,
+            33,
+            941,
+            48
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            15,
+            720,
+            34
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "PRACTICE PROBLEMS",
+        "text_level": 2,
+        "bbox": [
+            299,
+            97,
+            594,
+            121
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "1. Investors should use a portfolio approach to: <sup>A.</sup> reduce risk. <sup>B.</sup> monitor risk. <sup>C.</sup> eliminate risk.",
+        "bbox": [
+            279,
+            146,
+            612,
+            240
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "2. Which of the following is the best reason for an investor to be concerned with the composition of a portfolio? <sup>A.</sup> Risk reduction. <sup>B.</sup> Downside risk protection. <sup>C.</sup> Avoidance of investment disasters.",
+        "bbox": [
+            277,
+            257,
+            862,
+            367
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "3. With respect to the formation of portfolios, which of the following statements is most accurate? <sup>A.</sup> Portfolios afect risk less than returns. <sup>B.</sup> Portfolios afect risk more than returns. <sup>C.</sup> Portfolios afect risk and returns equally.",
+        "bbox": [
+            279,
+            383,
+            854,
+            492
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "4. With respect to the portfolio management process, the asset allocation is determined in the: <sup>A.</sup> planning step. <sup>B.</sup> feedback step. <sup>C.</sup> execution step.",
+        "bbox": [
+            277,
+            509,
+            849,
+            619
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "5. The planning step of the portfolio management process is least likely to include an assessment of the client’s <sup>A.</sup> securities. <sup>B.</sup> constraints. <sup>C.</sup> risk tolerance.",
+        "bbox": [
+            277,
+            634,
+            848,
+            744
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "6. With respect to the portfolio management process, the rebalancing of a portfolio’s composition is most likely to occur in the: <sup>A.</sup> planning step. <sup>B.</sup> feedback step. <sup>C.</sup> execution step.",
+        "bbox": [
+            277,
+            759,
+            846,
+            869
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "7. An analyst gathers the following information for the asset allocations of three",
+        "bbox": [
+            279,
+            886,
+            834,
+            902
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "page_number",
+        "text": "156",
+        "bbox": [
+            55,
+            33,
+            83,
+            47
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 3",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Management: An Overview",
+        "bbox": [
+            274,
+            16,
+            864,
+            49
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            251,
+            48
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "portfolios:",
+        "bbox": [
+            156,
+            88,
+            233,
+            103
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "table",
+        "img_path": "images/73495e2fc010d5e2f0993f3058ed524e5a4935ab318496bfa3a92ceb07ac2b29.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Portfolio</td><td>Fixed Income (%)</td><td>Equity (%)</td><td>Alternative Assets (%)</td></tr><tr><td>1</td><td>25</td><td>60</td><td>15</td></tr><tr><td>2</td><td>60</td><td>25</td><td>15</td></tr><tr><td>3</td><td>15</td><td>60</td><td>25</td></tr></table>",
+        "bbox": [
+            135,
+            109,
+            715,
+            197
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "Which of the portfolios is most likely appropriate for a client who has a high degree of risk tolerance? <sup>A.</sup> Portfolio 1. <sup>B.</sup> Portfolio 2. <sup>C.</sup> Portfolio 3.",
+        "bbox": [
+            153,
+            209,
+            678,
+            319
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "8. Which of the following institutions will on average have the greatest need for liquidity? <sup>A.</sup> Banks. <sup>B.</sup> Investment companies. <sup>C.</sup> Non-life insurance companies.",
+        "bbox": [
+            130,
+            335,
+            684,
+            445
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "9. Which of the following institutional investors will most likely have the longest time horizon? <sup>A.</sup> Defined benefit plan. <sup>B.</sup> University endowment. <sup>C.</sup> Life insurance company.",
+        "bbox": [
+            130,
+            461,
+            689,
+            570
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "10. A defined benefit plan with a large number of retirees is likely to have a high need for: <sup>A.</sup> income. <sup>B.</sup> liquidity. <sup>C.</sup> insurance.",
+        "bbox": [
+            133,
+            587,
+            715,
+            696
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "11. Which of the following institutional investors is most likely to manage investments in mutual funds? <sup>A.</sup> Insurance companies. <sup>B.</sup> Investment companies. <sup>C.</sup> University endowments.",
+        "bbox": [
+            133,
+            713,
+            684,
+            822
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "12. Which of the following investment products is most likely to trade at their net asset value per share? <sup>A.</sup> Exchange traded funds. <sup>B.</sup> Open-end mutual funds. <sup>C.</sup> Closed-end mutual funds.",
+        "bbox": [
+            133,
+            837,
+            691,
+            948
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            276,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "page_number",
+        "text": "157",
+        "bbox": [
+            915,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Management: An Overview",
+        "text_level": 2,
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "13. Which of the following financial products is least likely to have a capital gain distribution? <sup>A.</sup> Exchange traded funds. <sup>B.</sup> Open-end mutual funds. <sup>C.</sup> Closed-end mutual funds.",
+        "bbox": [
+            281,
+            86,
+            828,
+            196
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "14. Which of the following forms of pooled investments is subject to the least amount of regulation? <sup>A.</sup> Hedge funds. <sup>B.</sup> Exchange traded funds. <sup>C.</sup> Closed-end mutual funds.",
+        "bbox": [
+            279,
+            213,
+            812,
+            321
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "15. Which of the following pooled investments is most likely characterized by a few large investments? <sup>A.</sup> Hedge funds. <sup>B.</sup> Buyout funds. <sup>C.</sup> Venture capital funds.",
+        "bbox": [
+            279,
+            339,
+            849,
+            448
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "page_number",
+        "text": "158",
+        "bbox": [
+            55,
+            33,
+            83,
+            47
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 3",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "SOLUTIONS",
+        "text_level": 2,
+        "bbox": [
+            151,
+            97,
+            316,
+            121
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "1. A is correct. Combining assets into a portfolio should reduce the portfolio’s volatility. Specifically, “individuals and institutions should hold portfolios to reduce risk.” As illustrated in the reading, however, risk reduction may not be as great during a period of dramatic economic change.",
+        "bbox": [
+            130,
+            146,
+            707,
+            210
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "2. A is correct. Combining assets into a portfolio should reduce the portfolio’s volatility. The portfolio approach does not necessarily provide downside protection or guarantee that the portfolio always will avoid losses.",
+        "bbox": [
+            130,
+            220,
+            718,
+            269
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "3. B is correct. As illustrated in the reading, portfolios reduce risk more than they increase returns.",
+        "bbox": [
+            130,
+            279,
+            700,
+            310
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "4. C is correct. The client’s objectives and constraints are established in the investment policy statement and are used to determine the client’s target asset allocation, which occurs in the execution step of the portfolio management process.",
+        "bbox": [
+            130,
+            323,
+            704,
+            371
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "5. A is correct. Securities are analyzed in the execution step. In the planning step, a client’s objectives and constraints are used to develop the investment policy statement.",
+        "bbox": [
+            132,
+            381,
+            699,
+            427
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "6. B is correct. Portfolio monitoring and rebalancing occurs in the feedback step of the portfolio management process.",
+        "bbox": [
+            130,
+            440,
+            709,
+            473
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "7. C is correct. Portfolio 3 has the same equity exposure as Portfolio 1 and has a higher exposure to alternative assets, which have greater volatility (as discussed in the section of the reading comparing the endowments from Yale University and the University of Virginia).",
+        "bbox": [
+            130,
+            484,
+            702,
+            547
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "8. A is correct. The excess reserves invested by banks need to be relatively liquid. Although investment companies and non-life insurance companies have high liquidity needs, the liquidity need for banks is on average the greatest.",
+        "bbox": [
+            130,
+            558,
+            692,
+            606
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "9. B is correct. Most foundations and endowments are established with the intent of having perpetual lives. Although defined benefit plans and life insurance companies have portfolios with a long time horizon, they are not perpetual.",
+        "bbox": [
+            130,
+            616,
+            718,
+            665
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "10. A is correct. Income is necessary to meet the cash flow obligation to retirees. Although defined benefit plans have a need for income, the need for liquidity typically is quite low. A retiree may need life insurance; however, a defined benefit plan does not need insurance.",
+        "bbox": [
+            132,
+            675,
+            717,
+            739
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "11. B is correct. Investment companies manage investments in mutual funds. Although endowments and insurance companies may own mutual funds, they do not issue or redeem shares of mutual funds.",
+        "bbox": [
+            133,
+            749,
+            700,
+            796
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "12. B is correct. Open-end funds trade at their net asset value per share, whereas closed-end funds and exchange traded funds can trade at a premium or a discount.",
+        "bbox": [
+            133,
+            808,
+            678,
+            855
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "13. A is correct. Exchange traded funds do not have capital gain distributions. If an investor sells shares of an ETF (or open-end mutual fund or closed-end mutual fund), the investor may have a capital gain or loss on the shares sold; however, the gain (or loss) from the sale is not a distribution.",
+        "bbox": [
+            133,
+            867,
+            718,
+            929
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "header",
+        "text": "Solutions",
+        "bbox": [
+            133,
+            33,
+            197,
+            48
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "page_number",
+        "text": "159",
+        "bbox": [
+            915,
+            33,
+            942,
+            48
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "page_number",
+        "text": "160",
+        "bbox": [
+            55,
+            33,
+            83,
+            48
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 3",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Portfolio Management: An Overview",
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "14. A is correct. Hedge funds are currently exempt from the reporting requirements of a typical public investment company.",
+        "bbox": [
+            279,
+            86,
+            854,
+            120
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "15. B is correct. Buyout funds or private equity firms make only a few large investments in private companies with the intent of selling the restructured companies in three to five years. Venture capital funds also have a short time horizon; however, these funds consist of many small investments in companies with the expectation that only a few will have a large payof (and that most will fail).",
+        "bbox": [
+            279,
+            130,
+            844,
+            210
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "header",
+        "text": "需要更多cfafrm免费资料免费直播课免费微信学习交流群可以添加微信：jk4589jk同时也可以提供系统性的全套课程和答疑服务",
+        "bbox": [
+            413,
+            318,
+            736,
+            339
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "PRACTICE PROBLEMS",
+        "text_level": 2,
+        "bbox": [
+            300,
+            98,
+            594,
+            121
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "1. Which of the following is least important as a reason for a written investment policy statement (IPS)?",
+        "bbox": [
+            279,
+            146,
+            838,
+            178
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> The IPS may be required by regulation.",
+        "bbox": [
+            303,
+            183,
+            604,
+            201
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> Having a written IPS is part of best practice for a portfolio manager.",
+        "bbox": [
+            303,
+            212,
+            803,
+            229
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> Having a written IPS ensures the client’s risk and return objectives can be achieved.",
+        "bbox": [
+            303,
+            238,
+            843,
+            270
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "2. Which of the following best describes the underlying rationale for a written investment policy statement (IPS)?",
+        "bbox": [
+            277,
+            288,
+            844,
+            319
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> A written IPS communicates a plan for trying to achieve investment success.",
+        "bbox": [
+            303,
+            326,
+            864,
+            343
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> A written IPS provides investment managers with a ready defense against client lawsuits.",
+        "bbox": [
+            303,
+            353,
+            841,
+            385
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> A written IPS allows investment managers to instruct clients about the proper use and purpose of investments.",
+        "bbox": [
+            303,
+            397,
+            823,
+            430
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "3. A written investment policy statement (IPS) is most likely to succeed if: <sup>A.</sup> it is created by a software program to assure consistent quality. <sup>B.</sup> it is a collaborative efort of the client and the portfolio manager. <sup>C.</sup> it reflects the investment philosophy of the portfolio manager.",
+        "bbox": [
+            277,
+            446,
+            792,
+            542
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "4. The section of the investment policy statement (IPS) that provides information about how policy may be executed, including restrictions and exclusions, is best described as the: <sup>A.</sup> Investment Objectives. <sup>B.</sup> Investment Guidelines. <sup>C.</sup> Statement of Duties and Responsibilities.",
+        "bbox": [
+            279,
+            556,
+            851,
+            681
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "5. Which of the following is least likely to be placed in the appendices to an investment policy statement (IPS)? <sup>A.</sup> Rebalancing Policy. <sup>B.</sup> Strategic Asset Allocation. <sup>C.</sup> Statement of Duties and Responsibilities.",
+        "bbox": [
+            279,
+            697,
+            852,
+            808
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "6. Which of the following typical topics in an investment policy statement (IPS) is most closely linked to the client’s “distinctive needs”?",
+        "bbox": [
+            279,
+            823,
+            846,
+            855
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> Procedures.",
+        "bbox": [
+            303,
+            862,
+            413,
+            876
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> Investment Guidelines.",
+        "bbox": [
+            303,
+            888,
+            490,
+            904
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> Statement of Duties and Responsibilities.",
+        "bbox": [
+            303,
+            916,
+            614,
+            932
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "page_number",
+        "text": "198",
+        "bbox": [
+            55,
+            33,
+            83,
+            47
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 4",
+        "bbox": [
+            130,
+            33,
+            254,
+            49
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Basics of Portfolio Planning and Construction",
+        "bbox": [
+            276,
+            16,
+            864,
+            49
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            251,
+            48
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "7. An investment policy statement that includes a return objective of outperforming the FTSE 100 by 120 basis points is best characterized as having a(n): <sup>A.</sup> relative return objective. <sup>B.</sup> absolute return objective. <sup>C.</sup> arbitrage-based return objective.",
+        "bbox": [
+            132,
+            88,
+            717,
+            197
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "8. Risk assessment questionnaires for investment management clients are most useful in measuring: <sup>A.</sup> value at risk. <sup>B.</sup> ability to take risk. <sup>C.</sup> willingness to take risk.",
+        "bbox": [
+            132,
+            214,
+            681,
+            321
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "9. Which of the following is best characterized as a relative risk objective? <sup>A.</sup> Value at risk for the fund will not exceed US\\$3 million. <sup>B.</sup> The fund will not underperform the DAX by more than 250 basis points. <sup>C.</sup> The fund will not lose more than €2.5 million in the coming 12-month period.",
+        "bbox": [
+            130,
+            339,
+            691,
+            449
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "10. In preparing an investment policy statement, which of the following is most dificult to quantify? <sup>A.</sup> Time horizon. <sup>B.</sup> Ability to accept risk. <sup>C.</sup> Willingness to accept risk.",
+        "bbox": [
+            133,
+            466,
+            710,
+            575
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "11. A client who is a 34-year old widow with two healthy young children (aged 5 and 7) has asked you to help her form an investment policy statement. She has been employed as an administrative assistant in a bureau of her national government for the previous 12 years. She has two primary financial goals—her retirement and providing for the college education of her children. This client’s time horizon is best described as being: <sup>A.</sup> long term. <sup>B.</sup> short term. <sup>C.</sup> medium term.",
+        "bbox": [
+            133,
+            591,
+            712,
+            761
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "12. The timing of payouts for property and casualty insurers is unpredictable (“lumpy”) in comparison with the timing of payouts for life insurance companies. Therefore, in general, property and casualty insurers have: <sup>A.</sup> lower liquidity needs than life insurance companies. <sup>B.</sup> greater liquidity needs than life insurance companies. <sup>C.</sup> a higher return objective than life insurance companies.",
+        "bbox": [
+            133,
+            777,
+            712,
+            902
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "13. A client who is a director of a publicly listed corporation is required by law to refrain from trading that company’s stock at certain points of the year when disclosure of financial results are pending. In preparing a written investment policy statement (IPS) for this client, this restriction on trading:",
+        "bbox": [
+            133,
+            919,
+            705,
+            951
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            276,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "page_number",
+        "text": "199",
+        "bbox": [
+            915,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            303,
+            86,
+            854,
+            118
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> is irrelevant to the IPS.",
+        "bbox": [
+            303,
+            125,
+            493,
+            140
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> should be included in the IPS.",
+        "bbox": [
+            303,
+            151,
+            542,
+            168
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> makes it illegal for the portfolio manager to work with this client.",
+        "bbox": [
+            303,
+            180,
+            785,
+            196
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "14. After interviewing a client in order to prepare a written investment policy statement (IPS), you have established the following:",
+        "bbox": [
+            279,
+            213,
+            851,
+            245
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client has earnings that vary dramatically between £30,000 and £70,000 (pre-tax) depending on weather patterns in Britain.",
+        "bbox": [
+            305,
+            255,
+            857,
+            287
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ In three of the previous five years, the after-tax income of the client has been less than £20,000.",
+        "bbox": [
+            305,
+            289,
+            830,
+            321
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client’s mother is dependent on her son (the client) for approximately £9,000 per year support.",
+        "bbox": [
+            305,
+            326,
+            844,
+            358
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client’s own subsistence needs are approximately £12,000 per year.",
+        "bbox": [
+            305,
+            362,
+            821,
+            378
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client has more than 10 years’ experience trading investments including commodity futures, stock options, and selling stock short.",
+        "bbox": [
+            305,
+            381,
+            859,
+            413
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client’s responses to a standard risk assessment questionnaire suggest he has above average risk tolerance.",
+        "bbox": [
+            305,
+            418,
+            844,
+            449
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "The client is best described as having a:",
+        "bbox": [
+            303,
+            455,
+            576,
+            472
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> low ability to take risk, but a high willingness to take risk.",
+        "bbox": [
+            303,
+            478,
+            732,
+            495
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> high ability to take risk, but a low willingness to take risk.",
+        "bbox": [
+            303,
+            505,
+            732,
+            523
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> high ability to take risk and a high willingness to take risk.",
+        "bbox": [
+            303,
+            533,
+            735,
+            550
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "15. After interviewing a client in order to prepare a written investment policy statement (IPS), you have established the following:",
+        "bbox": [
+            279,
+            567,
+            851,
+            598
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client has earnings that have exceeded €120,000 (pre-tax) each year for the past five years.",
+        "bbox": [
+            305,
+            607,
+            854,
+            639
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ She has no dependents.",
+        "bbox": [
+            305,
+            644,
+            498,
+            660
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client’s subsistence needs are approximately €45,000 per year.",
+        "bbox": [
+            305,
+            664,
+            787,
+            680
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client states that she feels uncomfortable with her lack of understanding of securities markets.",
+        "bbox": [
+            305,
+            684,
+            862,
+            715
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ All of the client’s current savings are invested in short-term securities guaranteed by an agency of her national government.",
+        "bbox": [
+            305,
+            719,
+            854,
+            752
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "■ The client’s responses to a standard risk assessment questionnaire suggest she has low risk tolerance.",
+        "bbox": [
+            305,
+            754,
+            844,
+            787
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "The client is best described as having a:",
+        "bbox": [
+            303,
+            794,
+            576,
+            810
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> low ability to take risk, but a high willingness to take risk.",
+        "bbox": [
+            303,
+            816,
+            732,
+            833
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> high ability to take risk, but a low willingness to take risk.",
+        "bbox": [
+            303,
+            844,
+            732,
+            860
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> high ability to take risk and a high willingness to take risk.",
+        "bbox": [
+            303,
+            871,
+            735,
+            888
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "16. Returns on asset classes are best described as being a function of:",
+        "bbox": [
+            279,
+            904,
+            751,
+            920
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> the failure of arbitrage.",
+        "bbox": [
+            303,
+            927,
+            493,
+            943
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "page_number",
+        "text": "200",
+        "bbox": [
+            55,
+            33,
+            83,
+            47
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 4",
+        "bbox": [
+            130,
+            33,
+            254,
+            49
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            251,
+            48
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> exposure to the idiosyncratic risks of those asset classes.",
+        "bbox": [
+            156,
+            88,
+            576,
+            103
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> exposure to sets of systematic factors relevant to those asset classes.",
+        "bbox": [
+            156,
+            114,
+            656,
+            131
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "table",
+        "img_path": "images/b53a09de55589e1e059dcd55118f6a35ff212299d532e3b65a865a6e416a363a.jpg",
+        "table_caption": [
+            "17. Consider the pairwise correlations of monthly returns of the following asset classes:"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td></td><td>Brazilian Equities</td><td>East Asian Equities</td><td>European Equities</td><td>US Equities</td></tr><tr><td>Brazilian equities</td><td>1.00</td><td>0.70</td><td>0.85</td><td>0.76</td></tr><tr><td>East Asian equities</td><td>0.70</td><td>1.00</td><td>0.91</td><td>0.88</td></tr><tr><td>European equities</td><td>0.85</td><td>0.91</td><td>1.00</td><td>0.90</td></tr><tr><td>US equities</td><td>0.76</td><td>0.88</td><td>0.90</td><td>1.00</td></tr></table>",
+        "bbox": [
+            133,
+            185,
+            714,
+            306
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "Based solely on the information in the above table, which equity asset class is most sharply distinguished from US equities? <sup>A.</sup> Brazilian equities. <sup>B.</sup> European equities. <sup>C.</sup> East Asian equities.",
+        "bbox": [
+            155,
+            319,
+            686,
+            427
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "18. In defining asset classes as part of the strategic asset allocation decision, pairwise correlations within asset classes should generally be: <sup>A.</sup> equal to correlations among asset classes. <sup>B.</sup> lower than correlations among asset classes. <sup>C.</sup> higher than correlations among asset classes.",
+        "bbox": [
+            133,
+            445,
+            712,
+            554
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "19. Tactical asset allocation is best described as: <sup>A.</sup> attempts to exploit arbitrage possibilities among asset classes. <sup>B.</sup> the decision to deliberately deviate from the policy portfolio. <sup>C.</sup> selecting asset classes with the desired exposures to sources of systematic risk in an investment portfolio.",
+        "bbox": [
+            133,
+            570,
+            694,
+            680
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            276,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "page_number",
+        "text": "201",
+        "bbox": [
+            913,
+            33,
+            941,
+            48
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "SOLUTIONS",
+        "text_level": 2,
+        "bbox": [
+            299,
+            97,
+            464,
+            122
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "1. C is correct. Depending on circumstances, a written IPS or its equivalent may be required by law or regulation and a written IPS is certainly consistent with best practices. The mere fact that a written IPS is prepared for a client, however, does not ensure that risk and return objectives will in fact be achieved.",
+        "bbox": [
+            277,
+            146,
+            857,
+            210
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "2. A is correct. A written IPS is best seen as a communication instrument allowing clients and portfolio managers to mutually establish investment objectives and constraints.",
+        "bbox": [
+            277,
+            220,
+            854,
+            268
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "3. B is correct. A written IPS, to be successful, must incorporate a full understanding of the client’s situation and requirements. As stated in the reading, “The IPS will be developed following a fact finding discussion with the client.”",
+        "bbox": [
+            277,
+            279,
+            852,
+            328
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "4. B is correct. The major components of an IPS are listed in Section 2 of the reading. Investment Guidelines are described as the section that provides information about how policy may be executed, including restrictions on the permissible use of leverage and derivatives and on specific types of assets excluded from investment, if any. Statement of Duties and Responsibilities “detail[s] the duties and responsibilities of the client, the custodian of the client’s assets, the investment managers, and so forth.” Investment Objectives is “a section explaining the client’s objectives in investing.”",
+        "bbox": [
+            279,
+            338,
+            861,
+            463
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "5. C is correct. The major components of an IPS are listed in Section 2 of the reading. Strategic Asset Allocation (also known as the policy portfolio) and Rebalancing Policy are often included as appendices to the IPS. The Statement of Duties and Responsibilities, however, is an integral part of the IPS and is unlikely to be placed in an appendix.",
+        "bbox": [
+            277,
+            473,
+            861,
+            553
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "6. B is correct. According to the reading, “The sections of an IPS that are most closely linked to the client’s distinctive needs are those dealing with investment objectives and constraints.” Investment Guidelines “[provide] information about how policy may be executed, including investment constraints.” Procedures “[detail] the steps to be taken to keep the IPS current and the procedures to follow to respond to various contingencies.” Statement of Duties and Responsibilities “detail[s] the duties and responsibilities of the client, the custodian of the client’s assets, the investment managers, and so forth.”",
+        "bbox": [
+            279,
+            563,
+            857,
+            688
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "7. A is correct. Because the return objective specifies a target return relative to the FTSE 100 Index, the objective is best described as a relative return objective.",
+        "bbox": [
+            279,
+            698,
+            852,
+            731
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "8. C is correct. Risk attitude is a subjective factor and measuring risk attitude is dificult. Oftentimes, investment managers use psychometric questionnaires, such as those developed by Grable and Joo (2004), to assess a client’s willingness to take risk.",
+        "bbox": [
+            277,
+            742,
+            854,
+            805
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "9. B is correct. The reference to the DAX marks this response as a relative risk objective. Value at risk establishes a minimum value of loss expected during a specified time period at a given level of probability. A statement of maximum allowed absolute loss (€2.5 million) is an absolute risk objective.",
+        "bbox": [
+            277,
+            816,
+            836,
+            879
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "10. C is correct. Measuring willingness to take risk (risk tolerance, risk aversion) is an exercise in applied psychology. Instruments attempting to measure risk attitudes exist, but they are clearly less objective than measurements of ability to take risk.",
+        "bbox": [
+            279,
+            890,
+            864,
+            938
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "page_number",
+        "text": "202",
+        "bbox": [
+            55,
+            33,
+            83,
+            48
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 4",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Basics of Portfolio Planning and Construction",
+        "bbox": [
+            274,
+            16,
+            864,
+            49
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "Solutions",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            199,
+            49
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "Ability to take risk is based on relatively objective traits such as expected income, time horizon, and existing wealth relative to liabilities.",
+        "bbox": [
+            155,
+            86,
+            714,
+            118
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "11. A is correct. The client’s financial objectives are long term. Her stable employment indicates that her immediate liquidity needs are modest. The children will not go to college until 10 or more years later. Her time horizon is best described as being long term.",
+        "bbox": [
+            133,
+            130,
+            707,
+            194
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "12. B is correct. The unpredictable nature of property and casualty (P&C) claims forces P&C insurers to allocate a substantial proportion of their investments into liquid, short maturity assets. This need for liquidity also forces P&C companies to accept investments with relatively low expected returns. Liquidity is of less concern to life insurance companies given the greater predictability of life insurance payouts.",
+        "bbox": [
+            133,
+            205,
+            717,
+            298
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "13. B is correct. When a client has a restriction in trading, such as this obligation to refrain from trading, the IPS “should note this constraint so that the portfolio manager does not inadvertently trade the stock on the client’s behalf.”",
+        "bbox": [
+            133,
+            309,
+            705,
+            358
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "14. A is correct. The volatility of the client’s income and the significant support needs for his mother and himself suggest that the client has a low ability to take risk. The client’s trading experience and his responses to the risk assessment questionnaire indicate that the client has an above average willingness to take risk.",
+        "bbox": [
+            133,
+            367,
+            717,
+            432
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "15. B is correct. On the one hand, the client has a stable, high income and no dependents. On the other hand, she exhibits above average risk aversion. Her ability to take risk is high, but her willingness to take risk is low.",
+        "bbox": [
+            133,
+            441,
+            710,
+            490
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "16. C is correct. Strategic asset allocation depends on several principles. As stated in the reading, “One principle is that a portfolio’s systematic risk accounts for most of its change in value over the long run.” A second principle is that, “the returns to groups of like assets… predictably reflect exposures to certain sets of systematic factors.” This latter principle establishes that returns on asset classes primarily reflect the systematic risks of the classes.",
+        "bbox": [
+            133,
+            501,
+            715,
+            593
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "17. A is correct. The correlation between US equities and Brazilian equities is 0.76. The correlations between US equities and East Asian equities and the correlation between US equities and European equities both exceed 0.76. Lower correlations indicate a greater degree of separation between asset classes. Therefore, using solely the data given in the table, returns on Brazilian equities are most sharply distinguished from returns on US equities.",
+        "bbox": [
+            133,
+            605,
+            712,
+            699
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "18. C is correct. As the reading states, “an asset class should contain homogeneous assets… paired correlations of securities would be high within an asset class, but should be lower versus securities in other asset classes.”",
+        "bbox": [
+            132,
+            710,
+            710,
+            758
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "19. B is correct. Tactical asset allocation allows actual asset allocation to deviate from that of the strategic asset allocation (policy portfolio) of the IPS. Tactical asset allocation attempts to take advantage of temporary dislocations from the market conditions and assumptions that drove the policy portfolio decision.",
+        "bbox": [
+            133,
+            768,
+            717,
+            833
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "page_number",
+        "text": "203",
+        "bbox": [
+            913,
+            33,
+            942,
+            48
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            15,
+            720,
+            34
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "PRACTICE PROBLEMS",
+        "text_level": 2,
+        "bbox": [
+            151,
+            98,
+            447,
+            121
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "1. Under-diversified portfolios are not a potential implication of which of the following behavioral biases? <sup>A.</sup> Representativeness <sup>B.</sup> Illusion of control <sup>C.</sup> Confirmation",
+        "bbox": [
+            132,
+            146,
+            694,
+            256
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "2. The advice “Don’t confuse brains with a bull market” is aimed at mitigating which of the following behavioral biases? <sup>A.</sup> Self-control <sup>B.</sup> Conservatism <sup>C.</sup> Overconfidence",
+        "bbox": [
+            130,
+            272,
+            714,
+            381
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "3. Status quo bias is least similar to which of the following behavioral biases? <sup>A.</sup> Endowment <sup>B.</sup> Regret aversion <sup>C.</sup> Confirmation",
+        "bbox": [
+            132,
+            398,
+            665,
+            492
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "4. Which strategy would best mitigate or prevent endowment bias? <sup>A.</sup> Actively seeking out information that challenges existing beliefs <sup>B.</sup> When new information is presented, asking “How does this information change my forecast?” <sup>C.</sup> Asking “Would you buy this security today at the current price?”",
+        "bbox": [
+            130,
+            509,
+            684,
+            620
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "5. Jun Park, CFA, works at a hedge fund. Most of Park’s colleagues are also CFA charterholders. At an event with recent university graduates, Park comments, “Most CFA charterholders work at hedge funds.” Park’s remark exhibits which behavioral bias? <sup>A.</sup> Availability <sup>B.</sup> Conservatism <sup>C.</sup> Framing",
+        "bbox": [
+            132,
+            634,
+            691,
+            776
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "6. In the 1980s, Japan was viewed by many FMPs as the model economy. Although its growth began to decelerate sharply by 1990, it was not until the mid to late 1990s that FMPs’ GDP forecasts were consistently achieved. By taking several years to adapt their forecasts to the lower growth environment, FMPs exhibited which behavioral bias? <sup>A.</sup> Mental accounting <sup>B.</sup> Overconfidence <sup>C.</sup> Conservatism",
+        "bbox": [
+            130,
+            791,
+            705,
+            947
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "header",
+        "text": "Practice Problems",
+        "bbox": [
+            133,
+            33,
+            251,
+            48
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "page_number",
+        "text": "235",
+        "bbox": [
+            913,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 36
+    },
+    {
+        "type": "text",
+        "text": "The following information relates to questions 7-10",
+        "text_level": 2,
+        "bbox": [
+            277,
+            86,
+            823,
+            132
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "Caitríona Daosri is a portfolio manager for an international bank, where she advises high-net-worth clients. Daosri is meeting with a new client, Estêvão Kai, a 40-year-old surgeon with €4 million across various accounts and a salary of €500,000 per annum. Kai explains to Daosri that he has four accounts at four diferent banks, each with specific sources and uses of funds, as shown in the following table:",
+        "bbox": [
+            302,
+            148,
+            848,
+            242
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "table",
+        "img_path": "images/ed27272cbbc840d1d0867c3f5102c587402e7c73ce1020cb76d7445b321fb62f.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>Bank Account</td><td>Source of Deposits</td><td>Use of Funds</td></tr><tr><td>1</td><td>Salary</td><td>Living expenses</td></tr><tr><td>2</td><td>Bonus</td><td>Charitable gifts</td></tr><tr><td>3</td><td>Portfolio interest</td><td>Savings for retirement</td></tr><tr><td>4</td><td>Portfolio dividends</td><td>Mother’s living expenses</td></tr></table>",
+        "bbox": [
+            279,
+            247,
+            862,
+            353
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "7. Based on the description of how Kai manages his finances as outlined in Exhibit 1, Kai most likely exhibits the behavioral bias of: <sup>A.</sup> endowment. <sup>B.</sup> mental accounting. <sup>C.</sup> framing.",
+        "bbox": [
+            277,
+            376,
+            852,
+            487
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "8. Which of the following is a likely consequence of Kai’s approach to managing his finances? <sup>A.</sup> Concentrated portfolio positions <sup>B.</sup> Forgone opportunities to reduce risk by combining assets with low correlations <sup>C.</sup> Excessive trading",
+        "bbox": [
+            277,
+            501,
+            857,
+            629
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "9. Which strategy should Daosri use or recommend to Kai? <sup>A.</sup> Keep written records of investment decisions.",
+        "bbox": [
+            277,
+            643,
+            696,
+            683
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> Ask questions such as, “Is the decision the result of focusing on a net gain or net loss position?”",
+        "bbox": [
+            303,
+            693,
+            864,
+            726
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> Aggregate all accounts and portfolios into a single spreadsheet.",
+        "bbox": [
+            303,
+            736,
+            769,
+            754
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "10. Which of the following individual behavioral biases is most strongly associated with market bubbles? <sup>A.</sup> Overconfidence <sup>B.</sup> Representativeness <sup>C.</sup> Framing",
+        "bbox": [
+            279,
+            768,
+            849,
+            885
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "11. The halo efect, which may be evident in FMP’s assessments of a company with a",
+        "bbox": [
+            279,
+            906,
+            857,
+            924
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "page_number",
+        "text": "236",
+        "bbox": [
+            53,
+            33,
+            84,
+            48
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 5",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. The Behavioral Biases of Individuals",
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 37
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            253,
+            48
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "history of high revenue growth, is a form of which behavioral bias? <sup>A.</sup> Endowment <sup>B.</sup> Representativeness <sup>C.</sup> Regret aversion",
+        "bbox": [
+            155,
+            86,
+            614,
+            181
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "12. All of the following are reasons that an apparent deviation from the eficient market hypothesis might not be anomalous except: <sup>A.</sup> The abnormal returns represent compensation for exposure to risk. <sup>B.</sup> Changing the asset pricing model makes the deviation to disappear. <sup>C.</sup> The deviation is well known or documented.",
+        "bbox": [
+            133,
+            197,
+            714,
+            307
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "13. Investment managers incentivized or accountable for short-term performance by current and prospective clients is a potentially rational explanation for which of the following? <sup>A.</sup> Home bias <sup>B.</sup> Bubbles <sup>C.</sup> Value stocks outperforming growth stocks",
+        "bbox": [
+            133,
+            324,
+            712,
+            449
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "14. Momentum, can be partly explained by the following behavioral biases except: <sup>A.</sup> availability. <sup>B.</sup> home bias. <sup>C.</sup> regret.",
+        "bbox": [
+            133,
+            464,
+            694,
+            559
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "15. All of the following are reasons that the historical outperformance of value stocks versus growth stocks may not be anomalous except:",
+        "bbox": [
+            133,
+            575,
+            715,
+            607
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "<sup>A.</sup> Abnormal returns represent compensation for risk exposures, such as the heightened risk of value stocks to sufer distress during downturns.",
+        "bbox": [
+            155,
+            613,
+            694,
+            644
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> Companies with strong historical growth rates are viewed as good investments, with higher expected returns than risk characteristics merit.",
+        "bbox": [
+            156,
+            656,
+            694,
+            689
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "<sup>C.</sup> The deviation disappears by incorporating a three-factor asset pricing model.",
+        "bbox": [
+            156,
+            699,
+            669,
+            730
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "page_number",
+        "text": "237",
+        "bbox": [
+            913,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 38
+    },
+    {
+        "type": "text",
+        "text": "SOLUTIONS",
+        "text_level": 2,
+        "bbox": [
+            299,
+            97,
+            464,
+            122
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "1. A is correct. Under-diversified portfolios are a consequence of both illusion of control and confirmation biases. Researchers have found that some investors prefer to invest in companies that they feel they have control over, such as the companies they work for, leading them to hold concentrated positions. Confirmation bias may lead to FMPs ignoring negative news, paying attention only to information confirming that a company is a good investment, which may result in large positions. Representativeness bias is not typically associated with under-diversified portfolios.",
+        "bbox": [
+            277,
+            146,
+            849,
+            270
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "2. C is correct. This advice is specifically aimed at reducing self-attribution bias, a form of overconfidence bias. This bias may result in FMPs taking credit for investment success, as well as assigning responsibility to others for investment failures, when in reality the investment results reflect exogenous market forces.",
+        "bbox": [
+            277,
+            282,
+            848,
+            346
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "3. C is correct. Both endowment bias and regret-aversion bias often result in indecision or inertia—a typical outcome of status quo bias, in which people prefer to not make changes even when changes are warranted.",
+        "bbox": [
+            277,
+            356,
+            854,
+            404
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "4. C is correct. Endowment bias refers to people attributing additional, unwarranted value to things they possess versus things they do not. This bias is evident in FMPs that systematically and materially overvalue securities in their portfolio versus securities not in their portfolio. The question “Would you buy this security today at the current price?” turns the investor’s attention to assessing the reasonableness of the current price as a buy price rather than solely as a selling price.",
+        "bbox": [
+            277,
+            415,
+            864,
+            510
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "5. A is correct. Park is extrapolating his observation based on a narrow range of experience (working at a hedge fund that employs many CFA charterholders) to the entire population of CFA charterholders. Using a narrow range of experience is a form of availability bias.",
+        "bbox": [
+            277,
+            519,
+            859,
+            582
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "6. C is correct. Conservatism bias results in maintain or only slowly updating views and forecasts despite the presence of new information. FMPs in the 1990s were reluctant to update forecasts, despite materially diferent new information for several years.",
+        "bbox": [
+            277,
+            593,
+            857,
+            656
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "7. B is correct. Kai has segregated money into four diferent accounts based on the sources and uses of his funds. Although intuitively appealing, this approach is irrational because money is fungible across the four accounts. Nothing is stopping Kai from collapsing them into a single “account” with a holistic portfolio strategy.",
+        "bbox": [
+            277,
+            667,
+            859,
+            731
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "8. B is correct. The most common consequence of mental accounting is neglecting opportunities to reduce risk by combining assets with low correlations, because each account’s asset allocation is examined discretely. Ofsetting positions across accounts, or an overall ineficient allocation with respect to risk, can lead to suboptimal aggregate performance.",
+        "bbox": [
+            277,
+            742,
+            857,
+            821
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "9. C is correct. Aggregating mental accounts is a logical strategy to combat mental accounting. It is the opposite of disaggregating money into separate accounts.",
+        "bbox": [
+            277,
+            831,
+            852,
+            864
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "10. A is correct. The overconfidence and excessive trading that contribute to a bubble are linked to self-attribution bias, a form of overconfidence. In a rising market, sales of stocks from a portfolio will typically be profitable, even if winners are being sold too soon, and FMPs will attribute profits and strong performance to",
+        "bbox": [
+            279,
+            874,
+            864,
+            939
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "page_number",
+        "text": "238",
+        "bbox": [
+            55,
+            33,
+            83,
+            48
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 5",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. The Behavioral Biases of Individuals",
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 39
+    },
+    {
+        "type": "text",
+        "text": "Solutions",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            197,
+            49
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "their investment acumen and subsequently underestimate risks.",
+        "bbox": [
+            156,
+            86,
+            596,
+            104
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "11. B is correct. Representativeness refers to the tendency to adopt a view or forecast based on individual information or a small sample, as well to use simple classifications. The halo efect is an example of representativeness, because FMPs extend an overall favorable evaluation to an investment (e.g., a “good company”) based on one or few characteristics (e.g., a “visionary CEO”).",
+        "bbox": [
+            133,
+            114,
+            717,
+            194
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "12. C is correct. Bubbles and crashes are well-known and well-documented phenomena yet represent market anomalies.",
+        "bbox": [
+            133,
+            205,
+            715,
+            237
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "13. B is correct. Investment managers’ incentives—or perhaps more accurately, their perception of their incentives—for short-term performance were named as considerations in the technology and real estate bubbles. Not participating in the bubble presented certain FMPs with commercial or career risk.",
+        "bbox": [
+            133,
+            249,
+            712,
+            312
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "14. B is correct. Home bias refers to FMPs preferentially investing in domestic securities, likely reflecting perceived relative informational advantages, a greater feeling of comfort with the access to company executives that proximity brings (either personal or through a local brokerage), or a psychological desire to invest in a local community. Momentum, on the other hand, has been documented in a range of markets around the world, in a time-dependent manner, and reflects some FMPs’ availability bias, manifested as a belief that stocks will continue to rise because recently they have only risen, as well as regret aversion by those who invest in past winners because they regret not investing in them in the past.",
+        "bbox": [
+            133,
+            321,
+            714,
+            463
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "15. B is correct. This choice describes the halo efect, which does ofer a behavioral explanation for the poor performance of growth stocks versus value stocks. Growth stocks are mispriced relative to their risk characteristics, because FMPs focusing on just a few properties, such as a high historical revenue growth rate, while neglecting other characteristics.",
+        "bbox": [
+            133,
+            473,
+            704,
+            551
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "page_number",
+        "text": "239",
+        "bbox": [
+            913,
+            33,
+            942,
+            48
+        ],
+        "page_idx": 40
+    },
+    {
+        "type": "text",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            15,
+            720,
+            34
+        ],
+        "page_idx": 41
+    },
+    {
+        "type": "text",
+        "text": "PRACTICE PROBLEMS",
+        "text_level": 2,
+        "bbox": [
+            151,
+            98,
+            447,
+            121
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "1. Risk management in the case of individuals is best described as concerned with: <sup>A.</sup> hedging risk exposures. <sup>B.</sup> maximizing utility while bearing a tolerable level of risk. <sup>C.</sup> maximizing utility while avoiding exposure to undesirable risks.",
+        "bbox": [
+            132,
+            146,
+            702,
+            241
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "2. Which of the following may be controlled by an investor? <sup>A.</sup> Risk <sup>B.</sup> Raw returns <sup>C.</sup> Risk-adjusted returns",
+        "bbox": [
+            130,
+            257,
+            553,
+            351
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "3. The process of risk management includes: <sup>A.</sup> minimizing risk. <sup>B.</sup> maximizing returns. <sup>C.</sup> defining and measuring risks being taken.",
+        "bbox": [
+            132,
+            367,
+            475,
+            462
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "4. The factors a risk management framework should address include all of the following except: <sup>A.</sup> communications. <sup>B.</sup> policies and processes. <sup>C.</sup> names of responsible individuals.",
+        "bbox": [
+            130,
+            478,
+            699,
+            588
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "5. Which of the following best describes activities that are supported by a risk management infrastructure? <sup>A.</sup> Risk tolerance, budgeting, and reporting <sup>B.</sup> Risk tolerance, measurement, and monitoring <sup>C.</sup> Risk identification, measurement, and monitoring",
+        "bbox": [
+            130,
+            604,
+            710,
+            713
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "6. Risk governance: <sup>A.</sup> aligns risk management activities with the goals of the overall enterprise. <sup>B.</sup> defines the qualitative assessment and evaluation of potential sources of risk in an organization. <sup>C.</sup> delegates responsibility for risk management to all levels of the organization’s hierarchy.",
+        "bbox": [
+            130,
+            730,
+            712,
+            856
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "7. Efective risk governance in an enterprise provides guidance on all of the following except: <sup>A.</sup> unacceptable risks.",
+        "bbox": [
+            132,
+            872,
+            707,
+            925
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "header",
+        "text": "Practice Problems",
+        "bbox": [
+            133,
+            33,
+            251,
+            48
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "page_number",
+        "text": "287",
+        "bbox": [
+            913,
+            33,
+            941,
+            47
+        ],
+        "page_idx": 42
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> worst losses that may be tolerated. <sup>C.</sup> specific methods to mitigate risk for each subsidiary in the enterprise.",
+        "bbox": [
+            303,
+            86,
+            818,
+            131
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "8. A firm’s risk management committee would be expected to do all of the following except: <sup>A.</sup> approving the governing body’s proposed risk policies. <sup>B.</sup> deliberating the governing body’s risk policies at the operational level. <sup>C.</sup> providing top decision-makers with a forum for considering risk management issues.",
+        "bbox": [
+            277,
+            148,
+            861,
+            273
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "9. Once an enterprise’s risk tolerance is determined, the role of risk management is to: <sup>A.</sup> analyze risk drivers. <sup>B.</sup> align risk exposures with risk appetite. <sup>C.</sup> identify the extent to which the enterprise is willing to fail in meeting its objectives.",
+        "bbox": [
+            277,
+            289,
+            854,
+            415
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "10. Which factor should most afect a company’s ability to tolerate risk? <sup>A.</sup> A stable market environment <sup>B.</sup> The beliefs of the individual board members <sup>C.</sup> The ability to dynamically respond to adverse events",
+        "bbox": [
+            281,
+            431,
+            769,
+            524
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "11. Which of the following is the correct sequence of events for risk governance and management that focuses on the entire enterprise? Establishing: <sup>A.</sup> risk tolerance, then risk budgeting, and then risk exposures. <sup>B.</sup> risk exposures, then risk tolerance, and then risk budgeting. <sup>C.</sup> risk budgeting, then risk exposures, and then risk tolerance.",
+        "bbox": [
+            281,
+            542,
+            854,
+            651
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "12. Risk budgeting includes all of the following except: <sup>A.</sup> determining the target return. <sup>B.</sup> quantifying tolerable risk by specific metrics. <sup>C.</sup> allocating a portfolio by some risk characteristics of the investments.",
+        "bbox": [
+            281,
+            667,
+            808,
+            761
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "13. A benefit of risk budgeting is that it: <sup>A.</sup> considers risk tradeofs. <sup>B.</sup> establishes a firm’s risk tolerance. <sup>C.</sup> reduces uncertainty facing the firm.",
+        "bbox": [
+            279,
+            777,
+            581,
+            872
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "14. Which of the following risks is best described as a financial risk? <sup>A.</sup> Credit",
+        "bbox": [
+            281,
+            888,
+            745,
+            925
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "page_number",
+        "text": "288",
+        "bbox": [
+            55,
+            33,
+            83,
+            47
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 6",
+        "bbox": [
+            130,
+            33,
+            254,
+            48
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Introduction to Risk Management",
+        "bbox": [
+            276,
+            16,
+            864,
+            49
+        ],
+        "page_idx": 43
+    },
+    {
+        "type": "text",
+        "text": "Practice Problems",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            251,
+            48
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "text",
+        "text": "<sup>B.</sup> Solvency <sup>C.</sup> Operational",
+        "bbox": [
+            156,
+            88,
+            271,
+            130
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "text",
+        "text": "15. Liquidity risk is most associated with: <sup>A.</sup> the probability of default. <sup>B.</sup> a widening bid–ask spread. <sup>C.</sup> a poorly functioning market.",
+        "bbox": [
+            133,
+            149,
+            416,
+            242
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "text",
+        "text": "16. An example of a non-financial risk is: <sup>A.</sup> market risk. <sup>B.</sup> liquidity risk. <sup>C.</sup> settlement risk.",
+        "bbox": [
+            133,
+            259,
+            416,
+            352
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "text",
+        "text": "17. If a company has a one-day 5% Value at Risk of \\$1 million, this means: <sup>A.</sup> 5% of the time the firm is expected to lose at least \\$1 million in one day. <sup>B.</sup> 95% of the time the firm is expected to lose at least \\$1 million in one day. <sup>C.</sup> 5% of the time the firm is expected to lose no more than \\$1 million in one day.",
+        "bbox": [
+            133,
+            370,
+            697,
+            478
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "text",
+        "text": "18. An organization choosing to accept a risk exposure may: <sup>A.</sup> buy insurance. <sup>B.</sup> enter into a derivative contract. <sup>C.</sup> establish a reserve fund to cover losses.",
+        "bbox": [
+            133,
+            496,
+            547,
+            588
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "text",
+        "text": "19. The choice of risk-modification method is based on: <sup>A.</sup> minimizing risk at the lowest cost. <sup>B.</sup> maximizing returns at the lowest cost. <sup>C.</sup> weighing costs versus benefits in light of the organization’s risk tolerance.",
+        "bbox": [
+            135,
+            606,
+            702,
+            699
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            31
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "page_number",
+        "text": "289",
+        "bbox": [
+            913,
+            33,
+            942,
+            47
+        ],
+        "page_idx": 44
+    },
+    {
+        "type": "text",
+        "text": "SOLUTIONS",
+        "text_level": 2,
+        "bbox": [
+            299,
+            97,
+            464,
+            122
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "1. B is correct. For individuals, risk management concerns maximizing utility while taking risk consistent with individual’s level of risk tolerance.",
+        "bbox": [
+            277,
+            146,
+            857,
+            180
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "2. A is correct. Many decision makers focus on return, which is not something that is easily controlled, as opposed to risk, or exposure to risk, which may actually be managed or controlled",
+        "bbox": [
+            277,
+            190,
+            861,
+            238
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "3. C is correct. Risks need to be defined and measured so as to be consistent with the organization’s chosen level of risk tolerance and target for returns or other outcomes.",
+        "bbox": [
+            279,
+            247,
+            844,
+            296
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "4. C is correct. While risk infrastructure, which a risk management framework must address, refers to the people and systems required to track risk exposures, there is no requirement to actually name the responsible individuals.",
+        "bbox": [
+            279,
+            307,
+            864,
+            356
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "5. C is correct. Risk infrastructure refers to the people and systems required to track risk exposures and perform most of the quantitative risk analysis to allow an assessment of the organization’s risk profile. The risk management infrastructure identifies, measures, and monitors risks (among other things).",
+        "bbox": [
+            277,
+            366,
+            862,
+            430
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "6. A is correct. Risk governance is the top-down process that defines risk tolerance, provides risk oversight and guidance to align risk with enterprise goals.",
+        "bbox": [
+            279,
+            440,
+            857,
+            473
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "7. C is correct. Risk governance is not about specifying methods to mitigate risk at the business line level. Rather, it is about establishing an appropriate level of risk for the entire enterprise. Specifics of dealing with risk fall under risk management and the risk infrastructure framework.",
+        "bbox": [
+            279,
+            484,
+            864,
+            547
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "8. A is correct. The risk management committee is a part of the risk governance structure at the operational level—as such, it does not approve the governing body’s policies.",
+        "bbox": [
+            279,
+            558,
+            834,
+            606
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "9. B is correct. When risk tolerance has been determined, the risk framework should be geared toward measuring, managing, and complying with the risk tolerance, or aligning risk exposure with risk tolerance. The risk tolerance decision begins by looking at what shortfalls within an organization would cause it to fail to achieve some critical goals and what are the organization’s risk drivers.",
+        "bbox": [
+            277,
+            616,
+            854,
+            696
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "10. C is correct. If a company has the ability to adapt quickly to adverse events may allow for a higher risk tolerance. There are other factors, such as beliefs of board members and a stable market environment, which may but should not afect risk tolerance.",
+        "bbox": [
+            281,
+            706,
+            857,
+            768
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "11. A is correct. In establishing a risk management system, determining risk tolerance must happen before specific risks can be accepted or reduced. Risk tolerance defines the appetite for risk. Risk budgeting determine how or where the risk is taken and quantifies the tolerable risk by specific metrics. Risk exposures can then be measured and compared against the acceptable risk.",
+        "bbox": [
+            279,
+            780,
+            849,
+            859
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "12. A is correct. Risk budgeting does not include determining the target return. Risk budgeting quantifies and allocates the tolerable risk by specific metrics.",
+        "bbox": [
+            279,
+            869,
+            857,
+            902
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "13. A is correct. The process of risk budgeting forces the firm to consider risk tradeofs. As a result, the firm should choose to invest where the return per unit",
+        "bbox": [
+            279,
+            913,
+            854,
+            945
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "page_number",
+        "text": "290",
+        "bbox": [
+            55,
+            33,
+            83,
+            48
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "header",
+        "text": "Learning Module 6",
+        "bbox": [
+            130,
+            31,
+            254,
+            49
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution. Introduction to Risk Management",
+        "bbox": [
+            274,
+            15,
+            864,
+            49
+        ],
+        "page_idx": 45
+    },
+    {
+        "type": "text",
+        "text": "Solutions",
+        "text_level": 2,
+        "bbox": [
+            133,
+            33,
+            197,
+            49
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "of risk is the highest.",
+        "bbox": [
+            156,
+            86,
+            303,
+            104
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "14. A is correct. A financial risk originates from the financial markets. Credit risk is one of three financial risks identified in the reading: Credit risk is the chance of loss due to an outside party defaulting on an obligation. Solvency risk depends at least in part on factors internal to the organization and operational risk is an internal risk arising from the people and processes within the organization.",
+        "bbox": [
+            133,
+            114,
+            702,
+            194
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "15. B is correct. Liquidity risk is also called transaction cost risk. When the bid–ask spread widens, purchase and sale transactions become increasingly costly. The risk arises from the uncertainty of the spread.",
+        "bbox": [
+            133,
+            205,
+            704,
+            252
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "16. C is correct. Settlement risk is related to default risk but deals with the timing of payments rather than the risk of default.",
+        "bbox": [
+            133,
+            263,
+            707,
+            296
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "17. A is correct. The VaR measure indicates the probability of a loss of at least a certain level in a time period.",
+        "bbox": [
+            133,
+            307,
+            705,
+            339
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "18. C is correct. Risk acceptance is similar to self-insurance. An organization choosing to self-insure may set up a reserve fund to cover losses. Buying insurance is a form of risk transfer and using derivatives is a form of risk-shifting, not risk acceptance.",
+        "bbox": [
+            133,
+            349,
+            705,
+            413
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "text",
+        "text": "19. C is correct. Among the risk-modification methods of risk avoidance, risk acceptance, risk transfer, and risk shifting none has a clear advantage. One must weigh benefits and costs in light of the firm’s risk tolerance when choosing the method to use.",
+        "bbox": [
+            133,
+            424,
+            710,
+            486
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "header",
+        "text": "© CFA Institute. For candidate use only. Not for distribution.",
+        "bbox": [
+            274,
+            16,
+            720,
+            33
+        ],
+        "page_idx": 46
+    },
+    {
+        "type": "page_number",
+        "text": "291",
+        "bbox": [
+            913,
+            33,
+            941,
+            48
+        ],
+        "page_idx": 46
+    }
+]

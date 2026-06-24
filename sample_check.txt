@@ -1,0 +1,149 @@
+============================================================
+Module 1 (Rates and Returns) - Question 1
+============================================================
+
+QUESTION:
+The nominal risk-free rate is best described as the sum of the real risk-free rate
+and a premium for:
+A.
+maturity.
+B.
+liquidity.
+C.
+expected inflation.
+
+SOLUTION:
+C is correct. The nominal risk-free rate is approximated as the sum of the real
+risk-free interest rate and an inflation premium.
+
+============================================================
+Module 1 (Rates and Returns) - Question 4
+============================================================
+
+QUESTION:
+A portfolio manager invests EUR5,000 annually in a security for four years at the
+following prices:
+Exhibit 1: Five-Year Purchase Prices
+Year
+Purchase Price (euros per unit)
+Year 1
+62.00
+Year 2
+76.00
+Year
+Purchase Price (euros per unit)
+Year 3
+84.00
+Year 4
+90.00
+The average price is best represented as the:
+A.	 harmonic mean of EUR76.48.
+B.	 geometric mean of EUR77.26.
+C.	 arithmetic average of EUR78.00.
+
+SOLUTION:
+A is correct. The harmonic mean is appropriate for determining the average price
+per unit as it gives equal weight to each data point and reduces the potential
+influence of outliers. It is calculated as follows:
+_
+​
+X ​ H​ = ​4/[(1/62.00) + (1/76.00) + (1/84.00) + (1/90.00)] = EUR76.48.
+
+============================================================
+Module 4 (Probability Trees and Conditional Expectations) - Question 1
+============================================================
+
+QUESTION:
+An analyst developed two scenarios with respect to the recovery of USD100,000
+principal from defaulted loans:
+Probability of
+Amount Recovered
+Probability of Amount
+Scenario
+Scenario (%)
+(USD)
+(%)
+50,000
+30,000
+80,000
+60,000
+The amount of the expected recovery is closest to which of the following?
+A.	 USD36,400.
+B.	 USD55,000.
+C.	 USD63,600.
+
+SOLUTION:
+C is correct. If Scenario 1 occurs, the expected recovery is 60% (USD50,000)
++ 40% (USD30,000) = USD42,000, and if Scenario 2 occurs, the expected re-
+covery is 90% (USD80,000) + 10% (USD60,000) = USD78,000. Weighting by
+the probability of each scenario, the expected recovery is 40% (USD42,000) +
+60% (USD78,000) = USD63,600. Alternatively, first calculating the probability
+of each amount occurring, the expected recovery is (40%)(60%)(USD50,000) +
+(40%)(40%)(USD30,000) + (60%)(90%)(USD80,000) + (60%)(10%)(USD60,000) =
+USD63,600.
+
+============================================================
+Module 5 (Portfolio Mathematics) - Question 1
+============================================================
+
+QUESTION:
+An analyst produces the following joint probability function for a foreign index
+(FI) and a domestic index (DI).
+RDI = 30%
+RDI = 25%
+RDI = 15%
+0.25
+RFI = 25%
+0.50
+RFI = 15%
+0.25
+RFI = 10%
+The covariance of returns on the foreign index and the returns on the domestic
+index is closest to:
+A.	 26.39.
+B.	 26.56.
+C.	 28.12.
+
+SOLUTION:
+B is correct. The covariance is 26.56, calculated as follows. First, expected returns
+are
+E(RFI) = (0.25 × 25) + (0.50 × 15) + (0.25 × 10)
+= 6.25 + 7.50 + 2.50 = 16.25 and
+E(RDI) = (0.25 × 30) + (0.50 × 25) + (0.25 × 15)
+= 7.50 + 12.50 + 3.75 = 23.75.
+Covariance is
+Cov(RFI,RDI) = ​∑ i​ ​ ​∑ j​ ​ P​(​RFI​  ,i​, ​RDI​  ,j​)​(​RFI​  ,i​ − E ​RFI​  ​)​(​RDI​  ,j​ − E ​RDI​  ​)​
+= 0.25[(25 – 16.25)(30 – 23.75)] + 0.50[(15 – 16.25)(25 – 23.75)] +
+0.25[(10 – 16.25)(15 – 23.75)]
+= 13.67 + (–0.78) + 13.67 = 26.56.
+
+============================================================
+Module 10 (Simple Linear Regression) - Question 1
+============================================================
+
+QUESTION:
+The predicted value of the company’s ROE if its GO is 10 percent is closest to:
+A.	 1.8 percent.
+B.	 15.8 percent.
+C.	 22.0 percent.
+
+SOLUTION:
+C is correct. The predicted value of ROE = 4 + (1.8 × 10) = 22.
+
+============================================================
+Module 11 (Introduction to Big Data Techniques) - Question 1
+============================================================
+
+QUESTION:
+A characteristic of Big Data is that:
+A.
+it involves formats with diverse structures.
+B.
+one of its traditional sources is business processes.
+C.
+real-time communication of it is uncommon due to vast content.
+
+SOLUTION:
+A is correct. Big Data is collected from many different sources and is in a variety
+of formats, including structured data (e.g., SQL tables), semistructured data (e.g.,
+HTML code), and unstructured data (e.g., video messages).

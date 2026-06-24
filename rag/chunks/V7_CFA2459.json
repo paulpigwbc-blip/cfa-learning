@@ -1,0 +1,776 @@
+[
+  {
+    "text": "Earlier lessons described how derivatives expand the set of opportunities available to market participants to create or modify exposure or to hedge the price of an underlying. This learning module describes the benefits and risks of using derivatives and compares their use among issuers and investors.\n\n[Figure: Learning Module Overview]\n\n• Derivatives allow market participants to allocate, manage, or trade exposure without exchanging an underlying in the cash market.\n\n• Derivatives also offer greater operational and market efficiency than cash markets and allow users to create exposures unavailable in cash markets.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "market efficiency than cash markets and allow users to create exposures unavailable in cash markets.\n\n• Derivative instruments can involve risks such as a high degree of implicit leverage and less transparency in some cases than cash instruments, as well as basis, liquidity, and counterparty credit risks. Excessive risk taking in the past by market participants through the use of derivatives has contributed to market destabilization and systemic risk.\n\n• Issuers typically use derivative instruments to offset or hedge market-based underlying exposures that impact their assets, liabilities, and earnings.\n\n• Issuers usually seek hedge accounting treatment for derivatives to minimize income statement and cash flow volatility.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ek hedge accounting treatment for derivatives to minimize income statement and cash flow volatility.\n\n• Investors use derivatives to modify investment portfolio cash flows, replicate investment strategy returns in cash markets, and/or create exposures unavailable to cash market participants.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following statements does not describe a likely operational advantage of a futures market transaction as compared to a cash market transaction?\n\n• It is easier to take a short position in the futures market than in the cash market.\n\n• There is greater liquidity in the futures market than in the cash market.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "han in the cash market.\n\n• There is greater liquidity in the futures market than in the cash market.\n\n• Cash requirements to buy in the cash market are lower than margin requirements to buy in the futures market.\n\nSolution:\n\nC is correct. The opposite is true: Margin requirements of a futures contract are typically only a small percentage of the cash requirement to buy the same amount of underlying in the cash market. A and B are both incorrect because both of these statements describe operational advantages of futures markets over cash markets.\n\n• Identify which derivative risk fits each of the following statements:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "markets over cash markets.\n\n• Identify which derivative risk fits each of the following statements:\n\n| A. Basis risk | 1. Potential divergence between the cash flow timing of a derivative versus an underlying or hedged transaction |\n| --- | --- |\n| B. Liquidity risk | 2. Potential divergence between the expected value of a derivative versus an underlying or hedged transaction |\n| C. Counterparty credit risk | 3. Potential for a derivatives contract participant to fail to meet their obligations under an agreement |\nSolution\n\n• B is correct. Liquidity risk is the potential divergence between the cash flow timing of a derivative versus an underlying or hedged transaction.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "divergence between the cash flow timing of a derivative versus an underlying or hedged transaction.\n\n• A is correct. Basis risk is the potential divergence between the expected value of a derivative versus an underlying or hedged transaction.\n\n• C is correct. Counterparty credit risk is the potential for a derivatives contract participant to fail to meet their obligations under an agreement.\n\n• Identify which benefit of derivatives use fits each of the following examples:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "der an agreement.\n\n• Identify which benefit of derivatives use fits each of the following examples:\n\n| A. Price discovery function | 1. Equity market participants monitor index futures prior to the market open for an indication of the direction of cash market prices in early trading. |\n| --- | --- |\n| B. Operational advantages | 2. An issuer may wish to lock in its future debt costs in advance of the maturity of an outstanding debt issuance. |\n| C. Ability to allocate, transfer, and manage risk | 3. Futures contracts in physical commodities eliminate the need to directly transport, insure, and store a physical asset in order to take a position in its underlying price. |\nSolution",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": ", insure, and store a physical asset in order to take a position in its underlying price. |\nSolution\n\n• A is correct. Equity market participants monitoring index futures prior to the market open for an indication of the direction of cash market prices in early trading is an example of the derivatives price discovery function.\n\n• C is correct. An issuer locking in its future debt costs in advance of the maturity of an outstanding debt issuance is an example of the ability to allocate, transfer, and manage risk.\n\n• B is correct. Futures contracts in physical commodities eliminating the need to directly transport, insure, and store a physical asset in order to take a position in its underlying price is an example of the operational advantages of a derivative.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "take a position in its underlying price is an example of the operational advantages of a derivative.\n\n• Which of the following hedge accounting designations is appropriate for categorizing a corporate issuer’s use of an interest swap converting a floating-rate debt into a fixed-rate debt?\n\n• Fair value hedge\n\n• Cash flow hedge\n\n• Net investment hedge\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "bt into a fixed-rate debt?\n\n• Fair value hedge\n\n• Cash flow hedge\n\n• Net investment hedge\n\nSolution:\n\nB is correct. Cash flow hedge treatment is appropriate for instances in which a variable cash flow is converted to a fixed cash flow through the use of a derivative. A is incorrect because a fair value hedge is appropriate accounting treatment for derivative contracts that offset fluctuations in the fair value of the underlying. C is incorrect because a net investment hedge offsets the foreign currency risk of the value of a foreign subsidiary.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe benefits and risks of derivative instruments\nEarlier lessons demonstrated how market participants use derivative instruments as an alternative to cash markets to hedge or offset commercial risk as well as create or modify exposure to the price of an underlying. We now take a more detailed look at these and other benefits of the use of derivatives, while also considering several risks unique to derivative instruments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ts of the use of derivatives, while also considering several risks unique to derivative instruments.\n\nDerivative instruments provide users the opportunity to allocate, transfer, and/or manage risk without trading an underlying. Cash or spot market prices for financial instruments and commercial goods and services are a critical source of information for the decision to buy or sell. However, in many instances, issuers and investors face a timing difference between an economic decision and the ability to transact in a cash market.\n\nFor example, issuers face the following timing differences when making operational and financing decisions:\n\n• A manufacturer may need to order commodity inputs for its production process in advance of receiving finished-goods orders.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "to order commodity inputs for its production process in advance of receiving finished-goods orders.\n\n• A retailer may await a shipment of goods priced in a foreign currency before selling domestic currency to make payment.\n\n• An issuer may wish to lock in its future debt costs in advance of the maturity of an outstanding debt issuance.\n\nInvestors may face similar timing issues when making portfolio decisions that are separate from cash market transactions, as in the following cases:\n\n• An investor may seek to capitalize on a market view but lack the necessary cash on hand to transact in the spot market.\n\n• In anticipation of a future stock dividend, debt coupon, or principal repayment, an investor may decide today how it will reinvest the proceeds in the future.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "r principal repayment, an investor may decide today how it will reinvest the proceeds in the future.\n\nThe ability to buy or sell a derivative instrument today at a pre-agreed price at a future date can bridge the timing gap between an economic decision and the ability to transact in underlying price risk under these scenarios. The use of forward commitments or contingent claims to allocate or transfer risk across time and among market participants able and willing to accept those exposures is a consistent theme in derivative markets. Example 1 builds on an earlier illustration of how an issuer may benefit from the use of a derivative associated with a commercial contract.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "Recall Montau AG, the German capital goods producer introduced earlier, which signs a commercial contract with Jeon, Inc., a Korean manufacturer, to deliver a laser cutting machine at a price of KRW650,000,000 in 75 days. Montau has fixed domestic currency (EUR) costs and therefore faces a timing mismatch between EUR costs incurred and EUR revenue realized upon the delivery of the machine and sale of KRW received in exchange for EUR in the spot FX market.\n\nDescribe Montau’s currency exposure and how an FX forward contract may be used to mitigate its FX price risk.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk Transfer of an Export Contract",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ontau’s currency exposure and how an FX forward contract may be used to mitigate its FX price risk.\n\nMontau will receive KRW in 75 days, which it must sell to cover its EUR costs. This exposes the firm to KRW/EUR exchange rate changes for 75 days. Specifically, if the KRW depreciates versus the EUR, Montau will be able to purchase fewer EUR than expected with the KRW proceeds, resulting in a loss due to the FX timing mismatch. Montau’s exposure profile due to the mismatch is as follows:",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk Transfer of an Export Contract",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "n a loss due to the FX timing mismatch. Montau’s exposure profile due to the mismatch is as follows:\n\n [Figure: A payoff or profit versus K R W or E U R sub t features a single line with positive y-intercept and a negative slope, labeled, Export contract exposure.] In order to mitigate its export contract exposure, Montau enters an FX forward to sell KRW and purchase EUR at a fixed price [F0(T)] in 75 days to eliminate the KRW/EUR exchange rate mismatch arising from the export contract. The FX forward payoff and profit profile is as follows:",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk Transfer of an Export Contract",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "e mismatch arising from the export contract. The FX forward payoff and profit profile is as follows:\n\n [Figure: Graph depicting the relationship between payoff/profit and K R W/ E U R exchange rate over time. It features a single line with a negative y-intercept and a positive slope, indicating  increasing profit as the K R W/ E U R exchange rate rises.] The FX forward payoff and profit profile offsets Montau’s export contract exposure as a hedge, as shown in the following combined diagram:",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk Transfer of an Export Contract",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "le offsets Montau’s export contract exposure as a hedge, as shown in the following combined diagram:\n\n [Figure: A payoff slash profit versus K R W slash E U R sub t graph showing 2 lines intersecting at a point on x-axis marked as F sub 0 (T). ] The ability to trade and/or manage risk using derivatives extends to the creation of exposure profiles, which are unavailable in cash markets. The following example combines a long cash position with a sold derivative to increase an investor’s expected return, based on a specific market view.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk Transfer of an Export Contract",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "South China Sprintwyck Investments (SCSI) has a Chinese equity portfolio that has outperformed in the first half of the year due to an overweight position in health care industry shares. SCSI holds a long position in the Shenzhen China Securities Index (CSI) 300 Health Care Index (CSI 300) traded on the China Financial Futures Exchange (CFFEX). SCSI’s CIO expects volatility in the CSI 300 to decline and the CSI 300 price at year-end to be at or slightly above the current spot price. Rather than sell the CSI 300 position today in the cash market, she decides to sell a CSI 300 call option at an exercise price 5% above the current spot market price for the remaining six months of the year.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "t an exercise price 5% above the current spot market price for the remaining six months of the year.\n\nDescribe the difference in SCSI’s CSI 300 payoff profile between 1.) the long cash position and 2.) the sold call option plus long cash position (referred to as a covered call strategy) at the end of the year. \n\n• SCSI’s long cash position will rise or fall in value as the CSI 300 spot price changes until the end of the year.\n\n [Figure: A payoff slash profit to S sub t graph showing a straight line with negative y intercept and positive slope labelled Long C S I 300 position.] The difference between 1.) and 2.) is the sale of a CSI 300 call option. SCSI sells the call and receives an upfront premium. SCSI assumes unlimited downside risk as the CSI 300 price rises above the exercise price:",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "t premium. SCSI assumes unlimited downside risk as the CSI 300 price rises above the exercise price:\n\n [Figure: Spot price on x axis with respect to pay off or Profit on y axis.  Profit and pay off lines that start from first quadrant falls to fourth quadrant. ] Expand / Collapse Extended DescriptionS sub T, is line parallel to x axis, starting from c sub 0 on y axis falls to fourth quadrant, labeled Sold C S I 300 call option. Profit is labeled till horizontal portion. The point from which S sub T falls down is X and when it touches the x axis is, X + C sub 0. Another line, pay off, overlaps x axis and then falls in fourth quadrant, before the S sub T line.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "Another line, pay off, overlaps x axis and then falls in fourth quadrant, before the S sub T line.\n\n• The combination of the long CSI 300 cash position and the short CSI 300 call option results in the profit profile represented by the solid line below:",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "and the short CSI 300 call option results in the profit profile represented by the solid line below:\n\n [Figure: Spot price on x axis with respect to pay off or Profit on y axis illustrates covered call, Long C S I 300 position + sold C S I 300 call option. ] Expand / Collapse Extended DescriptionA dotted line starts from a point on y axis, become parallel to x axis, falls to fourth quadrant from point X on x axis. A dashed line rises from fourth quadrant, reach the point x = X in first quadrant, which is the falling point of dotted line, and then rises further. A solid line labeled, covered call, Long C S I 300 position + sold C S I 300 call option, rises from fourth quadrant reaches above the intersection point of two earlier lines and then become horizontal to x axis. The covered call strategy payoff may be described as follows:",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "and then become horizontal to x axis. The covered call strategy payoff may be described as follows:\n\n• CSI 300 appreciates by less than 5%: The call option expires unexercised. SCSI’s profit equals the long CSI 300 position plus the call premium.\n\n• CSI 300 appreciates by more than 5%: The call option is exercised. SCSI must pay the option buyer an amount equal to the gain on its long CSI 300 position above the exercise price. The option payoff is said to be “covered” by the long cash position. SCSI retains the call premium.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "The option payoff is said to be “covered” by the long cash position. SCSI retains the call premium.\n\nDerivative instrument prices serve a price discovery function beyond the underlying cash or spot market. For example, futures prices are often seen as revealing information about the direction of cash markets in the future, although they cannot be strictly considered an unbiased forecast of future spot prices.\n\nMarket participants often use futures prices to gauge the direction of cash markets in the future in the following ways:\n\n• Equity market participants frequently monitor equity index futures prices prior to the stock market open for an indication of the direction of cash market prices in early trading.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "to the stock market open for an indication of the direction of cash market prices in early trading.\n\n• Analysts often use interest rate futures markets to extract investor expectations of a central bank benchmark interest rate increase or decrease at a future meeting.\n\n• Commodity futures prices are a gauge of supply and demand dynamics between producers, consumers, and investors across maturities.\n\nExample 3 provides a case of supply and demand effects on futures prices.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "estors across maturities.\n\nExample 3 provides a case of supply and demand effects on futures prices.\n\n[Figure: Example 3]\nNegative Oil Futures Prices in 2020In April 2020, the West Texas Intermediate (WTI) crude oil futures price fell below zero for the first time ever. The New York Mercantile Exchange (NYMEX) WTI crude oil futures contract has an underlying of 1,000 barrels of crude oil delivered to Cushing, Oklahoma, where energy companies store nearly 80 million barrels of oil. Widespread lockdowns in the wake of the COVID-19 pandemic caused demand to plummet, while producers could not cut oil production quickly enough in anticipation of the severe decline. Oil inventory in Cushing skyrocketed as a result.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ckly enough in anticipation of the severe decline. Oil inventory in Cushing skyrocketed as a result.\n\n[Figure: NYMEX Oil Futures Price (USD per contract), January–June 2020]\n [Figure: The N Y M E X Oil future prices in U S D per contract between January 2020 to June 2020. The demand plummets steeply between April 2020 and May 2020. However, the prices started to follow an increasing trend from May 2020 onwards.] \n\nSource: Bloomberg.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "wever, the prices started to follow an increasing trend from May 2020 onwards.] \n\nSource: Bloomberg.\n\nAs the May futures contract approached expiration in late April 2020, investors assuming the financial risk of oil prices were surprised as oil refiners avoided physical delivery of oil upon contract settlement due to a sharp rise in storage costs. This forced the May futures price sharply lower, to a closing price of −USD37.63 on 20 April 2020. Oil producers and refiners used this futures pricing information to adjust supply more quickly and reduce pressure on storage facilities.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "futures pricing information to adjust supply more quickly and reduce pressure on storage facilities.\n\nThe price discovery function of derivatives extends to contingent claims. As we will see in a later lesson, option prices reflect several characteristics of the underlying, including the expected price risk of the underlying, known as implied volatility. The implied volatility of an option may be derived from its current price and other option features and provides a measure of the general level of uncertainty in the price of the underlying.\n\nDerivative transactions offer a number of operational advantages to cash or spot markets in many instances.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ive transactions offer a number of operational advantages to cash or spot markets in many instances.\n\n• Transaction Costs: Commodity derivatives eliminate the need to transport, insure, and store a physical asset in order to take a position in its underlying price.\n\n• Increased Liquidity: Derivative markets typically have greater liquidity as a result of the reduced capital required to trade derivatives versus an equivalent cash position in an underlying.\n\n• Upfront Cash Requirements: Initial futures margin requirements and option premiums are low relative to the cost of a cash market purchase.",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ures margin requirements and option premiums are low relative to the cost of a cash market purchase.\n\n• Short Positions: In the absence of a liquid derivative market, taking a short position involves the costly process of locating a cash owner willing to lend the underlying for a period sufficient to facilitate a short sale.\n\nExample 4 contrasts the cash outlay of a spot trade with a futures contract based on transaction details familiar from an earlier lesson.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > Covered Call Option Strategy",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "In an earlier example, Procam Investments enters a futures contract to buy 100 ounces of gold at a futures price [f0(T)] of USD1,792.13 per ounce that expires in three months and must post USD4,950 in initial margin as required by the exchange. The spot gold price (S0) at the time Procam enters the futures contract is USD1,770 per ounce. Assume that Procam is able to borrow funds from a financial intermediary at a rate of 5% per year. Contrast the expected opportunity cost of the initial margin for the three-month futures contract with a cash purchase of 100 ounces of gold for the same three-month period.",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "e-month futures contract with a cash purchase of 100 ounces of gold for the same three-month period.\n\n [Figure: A flow chart diagram that explains the process of futures contract purchase for settlement at time T. The diagram shows how Procam investments can use a financial intermediary to buy gold futures contracts and hedge against price fluctuations.] \n• Procam borrows the USD4,950 initial margin from a financial intermediary at 5% for three months.\n\nOpportunity (interest) cost of the initial margin:\n\n= (USD4,950 × .05)/4 = USD61.88\n\n• Procam borrows USD177,000 (USD1,770 × 100 ounces) for the spot gold purchase from a financial intermediary at 5% for three months.\n\nOpportunity (interest) cost of the cash gold purchase price:\n\n= (USD177,000 × .05)/4 = USD2,212.50",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "Opportunity (interest) cost of the cash gold purchase price:\n\n= (USD177,000 × .05)/4 = USD2,212.50\n\nProcam gains exposure to the underlying price of 100 ounces of gold in the futures market at a fraction of the spot market cost. This comparison ignores three points about the futures contract and spot gold transactions:\n\n• Procam’s margin requirements change as the futures price fluctuates between t = 0 and t = T. Specifically, Procam faces margin calls if a lower futures price causes its margin account balance to fall below the maintenance margin. However, as the underlying price is usually bounded by zero, it is unlikely that Procam’s borrowing cost for margin will exceed that of the spot cash purchase.",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": ", it is unlikely that Procam’s borrowing cost for margin will exceed that of the spot cash purchase.\n\n• Procam’s spot gold purchase involves physical gold. It must therefore cover the cost of delivery, storage, and insurance for three months.",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "hysical gold. It must therefore cover the cost of delivery, storage, and insurance for three months.\n\n• The spot gold purchase takes place at a price of S0 = USD1,770 per ounce, while the pre-agreed futures price [f0(T)] = USD1,792.13 per ounce. At time T in three months, both the futures contract and the spot purchase result in a long position for Procam at a price of ST. The expected cost and return for these two transactions should therefore be equal, but the prices agreed at t = 0 are not. In a later lesson, we will explore the relationship between the spot gold price (S0) and the gold futures price [f0(T)] and the effect of both borrowing and storage costs.",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ld price (S0) and the gold futures price [f0(T)] and the effect of both borrowing and storage costs.\n\nThe operational efficiency of derivative markets also leads to greater market efficiency. When prices deviate from fundamental values, derivative markets offer less costly ways to exploit the mispricing. As noted earlier, less capital is required, transaction costs are lower, and short selling is easier. As a result of these market features, fundamental value is often reflected in derivative markets before it is restored in the underlying cash market. The existence of derivative markets therefore often causes financial markets in general to function more effectively. Exhibit 1 summarizes derivative market benefits for market participants.",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "function more effectively. Exhibit 1 summarizes derivative market benefits for market participants.\n\n[Figure: Exhibit 1: Benefits of Derivative Instruments]\n\n| Purpose | Description |\n| --- | --- |\n| Risk Allocation, Transfer, and Management | Allocate, trade, and/or manage underlying exposure without trading the underlyingCreate exposures unavailable in cash markets |\n| Information Discovery | Deliver information regarding expected price in the future and information regarding expected risk of underlying |\n| Operational Advantages | Reduced cash outlay, lower transaction costs versus the underlying, increased liquidity and ability to “short” |\n| Market Efficiency | Less costly to exploit arbitrage opportunities or mispricing |",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ty to “short” |\n| Market Efficiency | Less costly to exploit arbitrage opportunities or mispricing |\n\n[Figure: Question Set]\nDerivative Benefits\n• Describe a scenario in which an issuer faces a timing difference between an economic decision and an ability to transact in cash markets to manage price risk. \n\nSolution:\n\nAn issuer may need to 1.) order commodity inputs for its production process in advance of receiving finished-goods orders, 2.) await a shipment of goods in a foreign currency before selling domestic currency to make payment, or 3.) lock in its future debt costs in advance of the maturity of an outstanding debt issuance.",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "nt, or 3.) lock in its future debt costs in advance of the maturity of an outstanding debt issuance.\n\n• Determine the correct answers to fill in the blanks: Derivative markets typically have greater _________ than the underlying spot markets, a result of the reduced _______ required to trade derivatives versus an equivalent cash position in an underlying. \n\nSolution: \n\nDerivative markets typically have greater liquidity than the underlying spot markets, a result of the reduced capital required to trade derivatives versus an equivalent cash position in an underlying.\n\n• Identify the proper derivative market benefits that correspond to the following statements:",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ing.\n\n• Identify the proper derivative market benefits that correspond to the following statements:\n\n| A. Price discovery function | 1. Futures margin requirements are quite low versus the cost of a cash market purchase. |\n| --- | --- |\n| B. Operational advantages | 2. The ability to buy or sell a derivative today eliminates the timing mismatch between an economic decision and the ability to transact. |\n| C. Risk transfer | 3. Investors track an equity index futures price to gauge sentiment before the market opens. |\nSolution: \n\n• The correct answer is B. The low level of futures margin requirements versus the cost of a cash market purchase is an example of the operational advantage of using derivatives.",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "the cost of a cash market purchase is an example of the operational advantage of using derivatives.\n\n• The correct answer is C. The ability to buy or sell a derivative contract today eliminates the timing mismatch between an economic decision and the ability to transact, which is an example of the risk transfer function of derivatives.\n\n• The correct answer is A. Investors use derivatives in a price discovery function when tracking an equity index futures price to gauge sentiment before the market opens.",
+    "sectionPath": "Learning Outcome > Purchase of Spot Gold versus a Gold Futures Contract",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe benefits and risks of derivative instruments\nWhile derivatives offer benefits such as the ability to efficiently hedge, allocate, and/or transfer risk as well as greater operational and market efficiency, the greater complexity of derivative instruments and positions also gives rise to greater potential risks associated with their use.\n\nThe greater operational efficiency of derivative strategies that limit an investor’s initial cash outlay translates to a high degree of implicit leverage versus a similar cash market position. To illustrate this effect, we return to an earlier example to measure and compare the leverage between a futures contract and a cash market purchase with and without the use of borrowing.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "In  Example 4, we compared a spot purchase and a three-month futures contract purchase of 100 ounces of gold by Procam Investments.\n\n• Procam’s spot market purchase at S0 = USD1,770 per ounce results in a purchase price of USD177,000 (USD1,770 × 100) paid in cash.\n\n• Procam’s three-month futures contract purchase at f0(T) = USD1,792.13 per ounce results in a purchase price of USD179,213 (USD1,792.13 × 100). This purchase requires a USD4,950 initial margin deposit at the exchange.\n\nIn three months, the spot gold price (ST) is USD1,780.50 per ounce, and both the long cash position and the long futures contract position are valued at USD178,050 (USD1,780.50 × 100). We divide the value change by the initial cash outlay for each transaction to compare implicit leverages:",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "vide the value change by the initial cash outlay for each transaction to compare implicit leverages:\n\n• Spot value change: 0.593% gain [(USD178,050 − USD177,000)/ USD177,000].\n\n• Futures value change: 23.5% loss [(USD178,050 − USD179,213)/ USD4,950].\n\nNote the large order-of-magnitude difference between the cash and futures transactions. As mentioned earlier, we will explore the relationship between borrowing costs, gold storage costs (ignored in this example), the spot gold price (S0), and the gold futures price [f0(T)] in a later lesson.\n\nImplicit leverage is further magnified in an extreme case where only borrowed funds are used to enter the cash and futures transactions, as in  Example 4:\n\n• Spot value change versus borrowing cost: 47.5% gain [(USD178,050 − USD177,000)/ USD2,212.50].",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "4:\n\n• Spot value change versus borrowing cost: 47.5% gain [(USD178,050 − USD177,000)/ USD2,212.50].\n\n• Futures value change versus borrowing cost: 1,879% loss [(USD178,050 − USD179,213)/ USD61.88].\n\nThis example emphasizes a very important point about derivatives: their inherent leverage magnifies the realized returns and risks and contributes to the severity of derivative-related losses.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "gnifies the realized returns and risks and contributes to the severity of derivative-related losses.\n\nProcam gains exposure to USD177,000 in underlying gold price risk with just USD61.88, implying a leverage ratio of 2,860. Procam benefits from this high leverage as gold prices rise, but its losses are rapidly magnified as gold prices decline. For example, as the futures price falls from USD179,213 to USD178,050, the modest −0.649% gold price change translates to a loss of USD1,163. Procam’s actual loss on this transaction is both the interest payment (USD61.88) and the loss on the trade (USD1,163), for a total loss of USD1,224.88, nearly 20 times (USD1,224.88/ USD61.88) the cost of financing.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "63), for a total loss of USD1,224.88, nearly 20 times (USD1,224.88/ USD61.88) the cost of financing.\n\nThe same principle holds for non-linear derivatives such as sold options, where an option seller may face unlimited downside risk as underlying price changes make it more favorable for an option buyer to exercise for a gain far in excess of the premium paid.\n\nLeverage in derivatives creates significant exposures for the counterparties involved. These risks are mitigated through a combination of trading and exposure risk management, daily marking to market, the use of collateral arrangements, transaction and exposure limits, and centralized counterparties.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "the use of collateral arrangements, transaction and exposure limits, and centralized counterparties.\n\nDerivatives offer the flexibility to create exposures beyond cash markets, which can add significant portfolio complexity and involve risks that are not well understood by stakeholders. This risk increases when a combination of derivatives and/or embedded derivatives is involved. For example, structured notes are a broad category of securities that incorporate the features of debt instruments and one or more embedded derivatives designed to achieve a particular issuer or investor objective. For instance, structured notes designed to create a derivative-based payoff profile for individual investors may involve greater cost, lower liquidity, and less transparency than an equivalent stand-alone derivative instrument.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "r cost, lower liquidity, and less transparency than an equivalent stand-alone derivative instrument.\n\nDerivative users hedging commercial or financial exposure usually assume that a derivative will be highly effective in offsetting the price risk of an underlying. However, in some instances, the expected value of a derivative differs unexpectedly from that of the underlying, in what is known as basis risk. Basis risk may arise if a derivative instrument references a price or index that is similar to, but does not exactly match, an underlying exposure such as a different market reference rate or an issuer CDS spread versus that of an actual bond. Basis risk is affected by supply and demand dynamics in derivative markets, among other factors.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "nd. Basis risk is affected by supply and demand dynamics in derivative markets, among other factors.\n\nA related risk that can arise for both hedgers and risk takers is liquidity risk, or a divergence in the cash flow timing of a derivative versus that of an underlying transaction. The daily settlement of gains and losses in the futures market can give rise to liquidity risk. If an investor or issuer using a futures contract to hedge an underlying transaction is unable to meet a margin call due to a lack of funds, the counterparty’s position is closed out and the investor or issuer must cover any losses on the derivative trade.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "y’s position is closed out and the investor or issuer must cover any losses on the derivative trade.\n\nCounterparty credit risk is of critical importance to derivative market participants. Unlike loan and bond markets, where credit exposures are predictably based on notional outstanding plus accrued interest, daily swings in the price of an underlying, among other factors affecting derivative prices, require more frequent exposure monitoring and management. Counterparty credit exposure varies by the derivative type and market in which a derivative is transacted. Exhibit 2 contrasts the counterparty credit risk of a contingent claim with that of a forward commitment, using the example of a purchased call option and a long forward position.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "t of a forward commitment, using the example of a purchased call option and a long forward position.\n\n[Figure: Exhibit 2: Counterparty Credit Risk of an Option versus a Forward]\n [Figure: The counterparty credit risk of a contingent claim for a purchased call option. Seller faces no counterparty credit risk to buyer once premium is paid. Buyer faces counterparty credit risk of seller.]  [Figure: A graph of a payoff or profit function showing the payoff or profit of a long call option. The x-axis shows the stock price at expiration and the y-axis shows the payoff or profit.] As for market type, the daily settlement of MTM gains and losses, which characterizes exchange-traded derivatives, substantially reduces counterparty credit risk. Exchanges reserve the right to increase margin requirements or require intraday margining for highly volatile or concentrated positions. In over-the-counter (OTC) markets, credit terms privately arranged between counterparties vary from uncollateralized exposure to terms similar to futures margining for one or both counterparties using collateral.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ized exposure to terms similar to futures margining for one or both counterparties using collateral.\n\nBroader derivatives use among market participants has increased the focus of financial market supervisory authorities on the potential market-wide impact, or systemic risk, associated with these instruments. Regulators continue to specifically focus on the impact of financial innovation and financial conditions to ensure financial stability as they monitor risk taking and leverage among derivative market participants. Market reforms such as the central clearing mandate for swaps between financial intermediaries and a central counterparty (CCP), outlined earlier, include margin provisions similar to futures in order to standardize and reduce counterparty credit risk.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "de margin provisions similar to futures in order to standardize and reduce counterparty credit risk.\n\nExhibit 3 summarizes the key risks associated with derivative instruments and markets.\n\n[Figure: Exhibit 3: Risks of Derivative Instruments]",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "iated with derivative instruments and markets.\n\n[Figure: Exhibit 3: Risks of Derivative Instruments]\n\n| Risk | Description |\n| --- | --- |\n| Greater Potential for Speculative Use | High degree of implicit leverage for some derivative strategies may increase the likelihood of financial distress. |\n| Lack of Transparency | Derivatives add portfolio complexity and may create an exposure profile that is not well understood by stakeholders. |\n| Basis Risk | Potential divergence between the expected value of a derivative instrument versus an underlying or hedged transaction |\n| Liquidity Risk | Potential divergence between the cash flow timing of a derivative instrument versus an underlying or hedged transaction |\n| Counterparty Credit Risk | Derivative instruments often give rise to counterparty credit exposure, resulting from differences in the current price versus the expected future settlement price. |\n| Destabilization and Systemic Risk | Excessive risk taking and use of leverage in derivative markets may contribute to market stress, as in the 2008 financial crisis. |",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "f leverage in derivative markets may contribute to market stress, as in the 2008 financial crisis. |\n\n[Figure: Question Set]\nDerivative Risks\n• Determine the correct answers to fill in the blanks: The _______ operational efficiency of derivative strategies that limit an investor’s initial cash outlay translates to a ____ degree of implicit leverage versus a similar cash market position. \n\nSolution:\n\nThe greater operational efficiency of derivative strategies that limit an investor’s initial cash outlay translates to a high degree of implicit leverage versus a similar cash market position.\n\n• Describe the counterparty credit risk faced by the seller of a call option. \n\nSolution:",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "position.\n\n• Describe the counterparty credit risk faced by the seller of a call option. \n\nSolution:\n\nThe seller of a call option receives an upfront premium in exchange for the obligation to sell the underlying asset at the exercise price if the option is exercised. Once the seller of a call option receives the premium from the option buyer, it has no further counterparty credit risk to the option buyer.\n\n• Match these derivative market risks to the following statements:",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "redit risk to the option buyer.\n\n• Match these derivative market risks to the following statements:\n\n| A. Liquidity risk | 1. The risk that excessive risk taking and use of leverage in derivative markets contribute to market stress |\n| --- | --- |\n| B. Basis risk | 2. The risk of a divergence in the cash flow timing of a derivative versus that of an underlying transaction |\n| C. Systemic risk | 3. The risk that the expected value of a derivative differs unexpectedly from that of the underlying |\nSolution:\n\n• The correct answer is C. Systemic risk involves excessive risk taking and use of leverage in derivative markets that contribute to market stress.\n\n• The correct answer is A. Liquidity risk is the divergence in the cash flow timing of a derivative versus that of an underlying transaction.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "is the divergence in the cash flow timing of a derivative versus that of an underlying transaction.\n\n• The correct answer is B. Basis risk involves the risk that the expected value of a derivative differs unexpectedly from that of an underlying.",
+    "sectionPath": "Learning Outcome > Implicit Leverage of Spot versus Futures Purchases",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare the use of derivatives among issuers and investors\nIssuers, investors, and financial intermediaries use derivative instruments to increase, decrease, or modify exposure to an underlying to meet their financial objectives. Financial analysts must gain a deeper understanding of the various uses of derivatives among market participants in order to interpret and replicate the wide range of strategies encountered in practice.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "rticipants in order to interpret and replicate the wide range of strategies encountered in practice.\n\nNon-financial corporate issuers often face risks to their assets, liabilities, and earnings as a result of changes in the price of an underlying. For example, a corporate issuer that uses a traded commodity in its operations will face greater earnings volatility due to input price changes. The additional earnings volatility has the potential to increase the corporate issuer’s cost of borrowing as well as to create difficulties for investors to estimate its future corporate earnings. The impact of foreign exchange volatility on corporate issuer earnings is illustrated by extending an earlier example.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 63,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "Recall from  Example 1 that Montau AG will deliver a laser cutting machine for KRW650,000,000 in 75 days and has hedged its FX exposure by agreeing to sell the KRW it will receive and purchase EUR upon delivery in an over-the-counter FX forward with a financial intermediary.\n\nMontau agrees to a KRW/EUR forward exchange rate [F0(T)] of 1,350 (i.e., 1,350 KRW = 1 EUR), at which it will sell 650,000,000 KRW and receive 481,481 EUR (650,000,000/1,350) in 75 days. The production manager estimates the machine’s cost to be €430,000. Montau’s Treasury manager compiles the following profit margin scenarios at different KRW/EUR spot rates (ST):",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 64,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "reasury manager compiles the following profit margin scenarios at different KRW/EUR spot rates (ST):\n\n| Spot KRW/EUR (sT) | Unhedged EUR Proceeds | Unhedged Profit Margin | Hedged EUR Proceeds | Hedged Profit Margin |\n| --- | --- | --- | --- | --- |\n| 1,525 | €426,230 | −1% | €481,481 | 11% |\n| 1,400 | €464,286 | 7% | €481,481 | 11% |\n| 1,280 | €507,813 | 15% | €481,481 | 11% |\n| 1,225 | €530,612 | 19% | €481,481 | 11% |\n [Figure: A graph of profit in EUR against the K R W slash E U R exchange rate showing the effect of a forward contract. The x-axis shows the K R W slash E U R exchange rate and the y-axis shows the profit in E U R.] Expand / Collapse Extended DescriptionThe graph has a horizontal red line at E U R 51,481, which is the profit from selling 100 million KRW at the forward rate F sub 0 (T). The graph has a vertical white line at F sub 0 (T), which is the forward rate agreed upon at time 0 for delivery at time T. The graph has a horizontal white line at 0, which is the break-even point. The graph shows that the forward contract locks in the profit at E U R 51,481 regardless of the exchange rate at time T.If Montau does not hedge its KRW/EUR exposure, its profit margin will fluctuate based on the KRW/EUR spot rate when the machine is delivered. A weaker KRW versus EUR results in a lower profit margin, while KRW appreciation results in a higher profit margin.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 65,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "rsus EUR results in a lower profit margin, while KRW appreciation results in a higher profit margin.\n\nExample 6 illustrates one of the most common derivative strategies used by corporate issuers. The FX forward payoff offsets Montau’s income statement and cash flow volatility due to currency changes.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 66,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "X forward payoff offsets Montau’s income statement and cash flow volatility due to currency changes.\n\nDerivatives accounting has evolved from off-balance-sheet treatment to the reporting of these instruments on the balance sheet at their fair market value. This change aligns the recognition of derivative gains and losses with their designated risk management purpose, increasing transparency and disclosure of derivatives use. Many corporate issuers also establish risk management policies governing the objectives, guidelines, risk limits, and internal approval processes associated with derivatives use.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 67,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "bjectives, guidelines, risk limits, and internal approval processes associated with derivatives use.\n\nDerivatives accounting standards specify that any derivative purchased or sold must be marked to market through the income statement via earnings unless it is embedded in an asset or liability or qualifies for hedge accounting. Hedge accounting allows an issuer to offset a hedging instrument (usually a derivative) against a hedged transaction or balance sheet item to reduce financial statement volatility. Categorizing derivatives by hedge designation type sheds further light on both their intent and their expected financial statement impact, to the benefit of financial analysts and stakeholders.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 68,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "nd their expected financial statement impact, to the benefit of financial analysts and stakeholders.\n\nFor example, derivatives designated as absorbing the variable cash flow of a floating-rate asset or liability such as foreign exchange, interest rates, or commodities are referred to as cash flow hedges. Cash flow hedges may be either forward commitments or contingent claims. For instance, the FX forward in Example 6 is a cash flow hedge that offsets the variability of Montau’s functional currency (EUR) proceeds from its commercial transaction in KRW. A swap to a fixed rate for a floating-rate debt liability is another example of a cash flow hedge.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 69,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": ". A swap to a fixed rate for a floating-rate debt liability is another example of a cash flow hedge.\n\nA fair value hedge designation applies when a derivative is deemed to offset the fluctuation in fair value of an asset or liability. For example, an issuer might convert a fixed-rate bond issuance to a floating-rate obligation by entering into an interest rate swap to receive a fixed rate and pay a market reference rate through the bond’s maturity. Alternatively, a commodities producer might sell its inventory forward in anticipation of lower future prices.\n\nNet investment hedges occur when either a foreign currency bond or a derivative such as an FX swap or forward is used to offset the exchange rate risk of the equity of a foreign operation. Exhibit 4 summarizes these hedge designations.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 70,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "hange rate risk of the equity of a foreign operation. Exhibit 4 summarizes these hedge designations.\n\n[Figure: Exhibit 4: Hedge Accounting Designation Types]",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 71,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "ibit 4 summarizes these hedge designations.\n\n[Figure: Exhibit 4: Hedge Accounting Designation Types]\n\n| Hedge Type | Description | Examples |\n| --- | --- | --- |\n| Cash Flow | Absorbs variable cash flow of floating-rate asset or liability (forecasted transaction) | Interest rate swap to a fixed rate for floating-rate debtFX forward to hedge forecasted sales |\n| Fair Value | Offsets fluctuation in fair value of an asset or liability | Interest rate swap to a floating rate for fixed-rate debtCommodity future to hedge inventory |\n| Net Investment | Designated as offsetting the FX risk of the equity of a foreign operation | Currency swapCurrency forward |\nHedge accounting treatment for derivatives is highly desirable for corporate issuers, as it allows them to recognize derivative gains and losses at the same time as the associated underlying hedged transaction. Derivative mark-to-market changes are held within an equity account (Other Comprehensive Income) and released at the same time the underlying hedged transaction is recognized in earnings.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 72,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "e Income) and released at the same time the underlying hedged transaction is recognized in earnings.\n\nIn order to qualify for this treatment, the dates, notional amounts, and other contract features of a derivative must closely match those of the underlying transaction. For this reason, issuers are far more likely to use OTC markets to create customized hedges to meet their specific needs. For example, Montau AG would face earnings volatility from the derivative position if it were to use a standardized two-month foreign exchange futures contract rather than the 75-day over-the-counter FX forward contract with a financial intermediary, as in Example 6.\n\n[Figure: Question Set]\nIssuer Use of Derivatives\n• Describe hedge accounting treatment. \n\nSolution:",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 73,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "[Figure: Question Set]\nIssuer Use of Derivatives\n• Describe hedge accounting treatment. \n\nSolution:\n\nHedge accounting allows an issuer to offset a hedging instrument (usually a derivative) against a hedged transaction or balance sheet item to reduce financial statement volatility.\n\n• Match these hedge designation types to the following statements: \n\n| A. Cash flow hedge | 1. A derivative used to offset the fluctuation in fair value of an asset or liability |\n| --- | --- |\n| B. Fair value hedge | 2. A derivative designated as absorbing the variable cash flow of a floating-rate asset or liability |\n| C. Net investment hedge | 3. A derivative designated as offsetting the foreign exchange risk of the equity of a foreign operation |\nSolution:",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 74,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "designated as offsetting the foreign exchange risk of the equity of a foreign operation |\nSolution:\n\n• The correct answer is B. A fair value hedge is a derivative used to offset the fluctuation in fair value of an asset or liability.\n\n• The correct answer is A. A cash flow hedge is a derivative designated as absorbing the variable cash flow of a floating-rate asset or liability.\n\n• The correct answer is C. A net investment hedge is a derivative designated as offsetting the foreign exchange risk of the equity of a foreign operation.\n\n• Describe an example of a fair value hedge an issuer might use. \n\nSolution:",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 75,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "f a foreign operation.\n\n• Describe an example of a fair value hedge an issuer might use. \n\nSolution:\n\nAn issuer might convert a fixed-rate bond issuance to a floating-rate obligation by entering into an interest rate swap to receive a fixed rate and pay a market reference rate through the bond’s maturity. Alternatively, a commodities producer might sell its inventory forward in anticipation of lower cash prices in the future.",
+    "sectionPath": "Learning Outcome > Foreign Exchange Risk and Earnings Volatility",
+    "chunkIndex": 76,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare the use of derivatives among issuers and investors\nIssuers predominantly use derivatives to offset or hedge market-based underlying exposures incidental to their commercial operations and financing activities. In contrast, investors use derivatives to replicate a cash market strategy, hedge a fund’s value against adverse movements in underlyings, or modify or add exposures using derivatives, which in some cases are unavailable in cash markets.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 77,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": ", or modify or add exposures using derivatives, which in some cases are unavailable in cash markets.\n\nThe greater liquidity and reduced capital required to trade derivatives may lead an investor to replicate a desired position using a derivative rather than cash. Alternatively, derivative hedges enable investors to isolate certain underlying exposures in the investment process while retaining a position in others. One example is the use of FX hedges when investing overseas in order to minimize the volatility of return due to currency fluctuations. Finally, the flexibility to take short positions or to increase or otherwise modify exposure using derivatives beyond cash alternatives is an attractive feature for portfolio managers targeting excess returns by using a variety of strategies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 78,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "attractive feature for portfolio managers targeting excess returns by using a variety of strategies.\n\nAn investment fund’s prospectus typically specifies which derivative instruments may be used within a fund and for which purpose.\n\nSeveral examples in earlier lessons illustrated the use of derivatives from an investor perspective using both forward commitments and contingent claims.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 79,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "• Recall an earlier example in which Procam Investments purchased a three-month gold forward or futures contract. The derivatives contract increased Procam’s exposure to the underlying price of gold in the future with no initial cash outlay and no requirement to take immediate delivery of the physical asset, as in the case of a cash purchase.\n\n• In the example of Fyleton Investments, the fund entered into a GBP interest rate swap to increase the duration of its assets with no initial cash outlay.",
+    "sectionPath": "Learning Outcome > Forward Commitments",
+    "chunkIndex": 80,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "• One example had Hightest Capital purchasing a call option to benefit from an expected increase in a health care stock index price above the exercise in exchange for an upfront premium.\n\n• The SCSI long equity and short call (or covered call) example created an exposure profile under which SCSI realized a higher return than in its original long cash position if the underlying index price at the end of the year was stable to slightly higher, in accordance with the CIO’s view.",
+    "sectionPath": "Learning Outcome > Contingent Claims",
+    "chunkIndex": 81,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "index price at the end of the year was stable to slightly higher, in accordance with the CIO’s view.\n\nIn these and other instances throughout the curriculum, we find investors to be less focused than issuers on hedge accounting treatment, as an investment fund’s derivative position is typically marked to market each day and included in the daily net asset value (NAV) of the portfolio or fund. This also explains why investors tend to transact more frequently in standardized and highly liquid exchange-traded derivative markets than do issuers.\n\n[Figure: Question Set]\nInvestor Use of Derivatives\n• Determine the correct answer to complete the following sentence: An investment fund’s __________ typically specifies which derivative instruments may be used within a fund and for which purpose.",
+    "sectionPath": "Learning Outcome > Contingent Claims",
+    "chunkIndex": 82,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "_ typically specifies which derivative instruments may be used within a fund and for which purpose.\n\nSolution:\n\nAn investment fund’s prospectus typically specifies which derivative instruments may be used within a fund and for which purpose.\n\n• Describe two purposes of investor derivatives use within a fund. \n\nSolution:\n\nThe purpose of investor derivatives use within a fund is usually to modify the fund’s exposure to increase the return of the fund under specific market conditions and/or to offset or hedge the fund’s value against adverse movements in underlyings, such as exchange rates, interest rates, and securities markets.\n\n• Match these derivative market participants to the following statements:",
+    "sectionPath": "Learning Outcome > Contingent Claims",
+    "chunkIndex": 83,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "and securities markets.\n\n• Match these derivative market participants to the following statements:\n\n| A. Investors | 1. They use derivatives to offset or hedge market-based underlying exposures incidental to their commercial operations and financing activities. |\n| --- | --- |\n| B. Both issuers and investors | 2. They tend to transact more frequently in exchange-traded derivative markets. |\n| C. Issuers | 3. They use derivatives to change their exposure to an underlying asset price without transacting in the cash market. |\nSolution:\n\n• The correct answer is C. Issuers use derivatives to offset or hedge market-based underlying exposures incidental to their commercial operations and financing activities.",
+    "sectionPath": "Learning Outcome > Contingent Claims",
+    "chunkIndex": 84,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  },
+  {
+    "text": "arket-based underlying exposures incidental to their commercial operations and financing activities.\n\n• The correct answer is A. Investors tend to transact more frequently in exchange-traded derivative markets.\n\n• The correct answer is B. Both issuers and investors use derivatives to change their exposure to an underlying asset price without transacting in the cash market.",
+    "sectionPath": "Learning Outcome > Contingent Claims",
+    "chunkIndex": 85,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses"
+  }
+]

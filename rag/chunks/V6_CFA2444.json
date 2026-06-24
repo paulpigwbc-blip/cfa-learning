@@ -1,0 +1,1181 @@
+[
+  {
+    "text": "Credit analysis plays a critical role in fixed-income markets. Proper evaluation and pricing of credit risk facilitates the efficient allocation of capital. This is a dynamic process as credit risk components are continuously re-evaluated and fixed-income instruments repriced according to market conditions. This learning module covers the basic principles of credit analysis. First, we introduce the concepts of credit risk and expected loss and interpret what credit ratings mean. We compare bond issuer creditworthiness within a given industry as well as across industries, and we explore how financial markets price credit risk. This lesson focuses primarily on the analysis of credit risk, while subsequent lessons discuss credit analysis of sovereign and non-sovereign government issuers as well as corporate debt",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "discuss credit analysis of sovereign and non-sovereign government issuers as well as corporate debt\n\n[Figure: Learning Module Overview]\n\n• Credit risk is the risk of economic loss resulting from borrower failure to make full and timely payments of interest and principal. The key components of credit risk are the probability of default and the loss given default, and their product is expected loss.\n\n• Chief sources of credit risk include adverse macroeconomic conditions, a financing mismatch between resources and obligations, and issuer-specific factors in corporate and sovereign debt markets.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ween resources and obligations, and issuer-specific factors in corporate and sovereign debt markets.\n\n• Nearly every bond issue in developed debt markets carries credit ratings classifying creditworthiness. Credit ratings enable comparisons of the credit risk of debt issues and issuers within and across industries.\n\n• Bonds or issuers with an investment-grade (IG) credit rating pose the lowest risk of default and are rated Baa3 by Moody’s and BBB– or higher by S&P and Fitch. In contrast, non-investment-grade or high-yield (HY) bonds or issuers are rated BB+ or lower by S&P/Fitch and Ba1 or less by Moody’s and represent substantial to very high credit risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "or lower by S&P/Fitch and Ba1 or less by Moody’s and represent substantial to very high credit risk.\n\n• Pitfalls of relying solely on credit ratings in making investment decisions include that rating agency decisions may lag market pricing of credit risk, overlook key financial risks, and/or involve miscalculations or unforeseen changes not fully captured in a rating agency’s forward-looking analysis.\n\n• The premium, or yield spread, at which corporate bonds trade relative to default risk-free assets widens when credit risk rises and narrows if credit risk falls.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "relative to default risk-free assets widens when credit risk rises and narrows if credit risk falls.\n\n• Credit spread changes affect holding period returns via two primary factors: a) the basis point spread change and b) the sensitivity of price to yield as reflected by end-of-period modified duration and convexity. Spread narrowing increases holding period returns.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Credit risk is:\n\n• activated upon a borrower’s default.\n\n• the spread an investor receives above the risk-free rate.\n\n• experienced in several ways by lenders.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "an investor receives above the risk-free rate.\n\n• experienced in several ways by lenders.\n\nSolution:\n\nThe correct answer is C. Lenders are impacted by credit risk in several ways, including failure to receive principal and interest payments in a timely manner, the inability to sell collateral at a market price sufficient to meet an issuer’s obligations in the case of secured debt, or the potential incurrence of legal or other costs to collect debt. A is incorrect because while a borrower default initiates a realized loss, expected loss exists prior to the occurrence of any actual loss. B is incorrect because it refers to the credit spread, which compensates investors for assuming credit risk.\n\n• A EUR500,000 loan has the following characteristics:\n\n• Probability of default 5%",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ng credit risk.\n\n• A EUR500,000 loan has the following characteristics:\n\n• Probability of default 5%\n\n• Recovery rate 90%\n\n• Expected exposure EUR400,000\n\nThe expected loss for this loan is:\n\n• EUR1,500\n\n• EUR2,000\n\n• EUR20,000\n\nSolution:\n\nThe correct answer is B. We solve for expected loss (EL) as follows:\n\nEL = POD × LGD = POD × EE × (1 – RR).\n\nSince probability of default (POD) is 5%, expected exposure (EE) is EUR400,000, and the recovery rate (RR) is 90%:\n\nEL = EUR2,000 = 0.05 × (400,000) × (1 – 0.9).\n\nA is incorrect as it fails to reduce the expected exposure by the collateral, while C is incorrect as it simply multiplies EE and POD.\n\n• Credit ratings are:\n\n• developed on behalf of investors.\n\n• a symbol-based measure of the potential default risk of a bond issue or issuer.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "alf of investors.\n\n• a symbol-based measure of the potential default risk of a bond issue or issuer.\n\n• measures of credit risk that are used to determine bond market pricing.\n\nSolution:\n\nThe correct answer is B: Credit ratings are a symbol-based measure of the potential default risk of a bond issue or issuer. A is incorrect because credit ratings are developed on behalf of the issuer. C is incorrect because credit ratings are not used to determine bond prices.\n\n• Which of the following statements best describes risks that are difficult to capture in credit ratings?\n\n• Environmental risks are captured by ESG ratings rather than credit ratings.\n\n• Debt-financed acquisitions are usually captured in credit ratings.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "gs rather than credit ratings.\n\n• Debt-financed acquisitions are usually captured in credit ratings.\n\n• Split ratings demonstrate that credit rating agencies may view complex risks very differently.\n\nSolution:\n\nThe correct answer is C. A is incorrect as environmental risks may affect credit ratings. B is incorrect since debt-financed acquisitions are difficult to anticipate.\n\n• Determine the correct answers to fill in the blanks: Spreads are __________ at or near the top of the credit cycle, when market participants perceive credit risk to be at its lowest; they are __________ at or near the bottom of the credit cycle, when financial markets believe credit risk has reached its peak.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "tom of the credit cycle, when financial markets believe credit risk has reached its peak.\n\nSolution:\n\nSpreads are narrowest (or lowest) at or near the top of the credit cycle, when market participants perceive credit risk to be at its lowest; they are widest (or highest) at or near the bottom of the credit cycle, when financial markets believe credit risk has reached its peak.\n\n• A portfolio manager assessing a downside case believes that HY bond spreads will rise 100 bps in a recession. If an observed HY bond has modified duration of 4.5 and reported convexity of 0.23, the expected change in the HY bond’s price under this scenario would be closest to:\n\n• 4.5%.\n\n• 4.385%.\n\n• 4.615%.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "e HY bond’s price under this scenario would be closest to:\n\n• 4.5%.\n\n• 4.385%.\n\n• 4.615%.\n\nSolution:\n\nThe correct answer is B. Bond price changes based upon modified duration, convexity, and the spread change are calculated as follows:\n\n%∆PVFull = −(AnnModDur × ∆Spread) + ½AnnConvexity × (∆Spread)2.\n\nWith AnnModDur = 4.5 and reported convexity of 0.23, rescaling convexity to 23 and substituting values to solve for spread results in\n\n∆PVFull = − (4.5 × 1.00%) + ½ (23) × (1.00%)2\n\n∆PVFull = −4.385%.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe credit risk and its components, probability of default and loss given default\nFixed-income investors face credit risk, a form of performance risk in a contractual relationship. A borrower that fails to meet its promised interest and/or principal payment obligations under a bond or loan contract is said to be in default. A fixed-income investor seeks compensation for the expected economic loss under a potential borrower default over the life of the contract known as credit risk.\n\nCredit risk depends upon specific factors related to the borrower itself as well as general economic conditions and is subject to change over the life of the contract. Credit risk exposes the lender or investor to potential losses and underperformance.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "f the contract. Credit risk exposes the lender or investor to potential losses and underperformance.\n\nTraditionally, many analysts evaluated creditworthiness based on what are often called the “Cs of credit analysis,” as shown in Exhibit 1:\n\n[Figure: Exhibit 1: The Cs of Credit Analysis]\n [Figure: When considering credit factors from a top-down perspective, macroeconomic factors such as overall economic conditions, industry trends, and market conditions can influence credit-worthiness.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "erall economic conditions, industry trends, and market conditions can influence credit-worthiness.]\n\nExpand / Collapse Extended DescriptionOn the other hand, bottom-up factors focus on the specific financial health and performance of the borrower, including their financial statements, credit history, and ability to generate cash flows. Both top-down and bottom-up factors are important in assessing credit risk and making informed credit decisions.Five of these criteria—capacity, capital, collateral, covenants, and character—are related to the specific bottom-up factors applicable to an individual borrower. Capacity refers to the ability of the borrower to make its debt payments on time. Capital addresses other company resources available that reduce reliance on debt. Collateral refers to the quality and value of the assets supporting the issuer’s indebtedness, while covenants are the legal terms of debt agreements that an issuer must comply with. Character refers to the quality of management and the willingness of repay indebtedness.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "omply with. Character refers to the quality of management and the willingness of repay indebtedness.\n\nWhile capacity and capital are generally quantitative metrics based on financial statements, collateral, covenants, and character are largely qualitative measures that analysts assess based on historical company performance, credit relationships and the reputation of current management.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ed on historical company performance, credit relationships and the reputation of current management.\n\nThe remaining three criteria—conditions, country, and currency—involve general top-down factors that apply to all borrowers to a greater or lesser extent. Conditions refers to the general economic, competitive, and business environment faced by all borrowers that may affect their ability to service or refinance debt. Country involves the geopolitical environment as well as the legal and political system faced by all issuers in a jurisdiction that may affect debt payment. Currency affects issuers whose cash flows are affected by exchange rate changes or who borrow in a currency outside of their jurisdiction, such as sovereign issuers with foreign currency debt.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "w in a currency outside of their jurisdiction, such as sovereign issuers with foreign currency debt.\n\nA borrower’s inability to make timely payments may be due to several underlying and contributing factors, but it ultimately results from a lack of sufficient cash available to make a current debt payment. Lenders, as fixed-income investors, are impacted by credit risk. They may lose some or all of the principal and interest due, suffering a capital loss or income shortfall. This disruption to their cash flows may impact their own ability to repay debt, and payment delays as well as increased legal and collection costs may further reduce their income and margins.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Changes in credit risk due to issuer-based or overall economic conditions are affected by the source of repayment, which differs among issuer types. Exhibit 2 shows the main sources of repayment for corporate and sovereign bonds.\n\n[Figure: Exhibit 2: Sovereign and Corporate Bond Sources of Repayment]\n [Figure: Operating cash flows and collateral cash flows are important considerations when investing in secured corporate bonds.]",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "and collateral cash flows are important considerations when investing in secured corporate bonds.]\n\nExpand / Collapse Extended DescriptionThese cash flows can provide a source of repayment for bond-holders in case of default. Analyzing the strength and stability of these cash flows is crucial in assessing the risk and potential return of a bond investment. Assessing the stability and growth potential of tax revenue can help investors make informed decisions about bond investments.A corporation may not generate sufficient cash flow from its operations, financing activities, and investments to make timely payments on its debt, increasing the risk of default. Similarly, a sovereign borrower may not generate sufficient revenue through taxes, incomes, and fees to make timely payments.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "rrower may not generate sufficient revenue through taxes, incomes, and fees to make timely payments.\n\nBorrowers that lack the resources to meet debt obligations as they come due are often described as illiquid. An illiquid borrower is unable to raise the necessary funds to fulfill a debt obligation. They may not be able to tap credit lines, sell assets, or otherwise raise funding to make a timely debt payment. That is different from an insolvent borrower whose assets are worth less than its liabilities. An illiquid borrower just does not have, or is unable to secure, the liquidity needed to make timely payment.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "id borrower just does not have, or is unable to secure, the liquidity needed to make timely payment.\n\nCredit risk analysis focuses on understanding how a borrower generates cash, how and when cash is used, and what events and risks may impede the borrower’s ability to repay the debt. In earlier lessons, we encountered unsecured debt, where the primary source of repayment is the cash flow generated by the business. In the case of secured debt, the primary source of repayment remains the firm’s cash flows, but it is also supported by collateral pledged by the company. The following example involves an investor considering an unsecured bond versus a secured bond.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "The hypothetical car manufacturer Bright Wheel Automotive (BRWA) is an investment-grade (IG) issuer with ready access to unsecured debt, while Vivivyu Inc. (VIVU) is a hypothetical high-yield (HY) issuer that borrows on a secured basis. Let us compare 3.2% senior unsecured and unsubordinated BRWA notes to 6.5% secured unsubordinated VIVU notes. Consider BRWA’s debt profile:\n\n[Figure: BRWA Corporation Debt Profile]\n [Figure: Years on x axis; debt outstanding or availability on y axis. Maximum, Unsecured 364 day facility followed by unsecured 3 year revolving credit facility, 3.2% B R W A 5 year notes, 3.95% B R W A 15 year notes, 0.12% B R W A 150 day commercial paper.]",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "y, 3.2% B R W A 5 year notes, 3.95% B R W A 15 year notes, 0.12% B R W A 150 day commercial paper.]\n\nIf BRWA fails to make an interest or principal payment on the note, BRWA is in default. Since its bonds are unsecured and unsubordinated obligations with pari passu and cross-default language in its bond indenture, failure to repay unsecured indebtedness means that all its debt obligations are in default and investors must rely on BRWA’s general asset pool to satisfy their obligations, as shown below.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "t and investors must rely on BRWA’s general asset pool to satisfy their obligations, as shown below.\n\n [Figure: Top, Unsecured claims include, 0.12% B R W A 150 day commercial paper, unsecured 364 day facility, unsecured 3 year revolver, 3.2% B R W A 5 year notes, 3.95% B R W A 15 year notes, other secured claims, followed by B R W A general assets on bottom.] As an HY issuer, on the other hand, VIVU is limited to secured debt market access, as shown in its debt profile.\n\n[Figure: VIVU Debt Profile]\n [Figure: Years to maturity on x axis and debt outstanding or availability on y axis. Highest, secured 2 year credit facility followed by 6.5% V I V U seven year callable notes, five year term loan A M R R + 200 b p, secured working capital facility. ]",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ven year callable notes, five year term loan A M R R + 200 b p, secured working capital facility. ]\n\nNote: MRR stands for market reference rate.\n\nVIVU’s failure to make timely payments due on the note will also result in default. The pari passu clause and cross-default language in its bond indenture with other unsecured indebtedness also sends all VIVU debt obligations into default. While all of VIVU’s debt investors have access to any unpledged assets, specific pledged assets serve as a secondary source of repayment for specific debt, as shown below.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "specific pledged assets serve as a secondary source of repayment for specific debt, as shown below.\n\n [Figure: The illustration represents the relationships between various financial components, emphasizing the connection between \"V I V U Unpledged Assets\" and \"Secured Claims (Pari Passu).] In this example, VIVU’s secured claims include its working capital facility secured by short-term assets (in this case inventory), while its long-term secured debt including the callable notes are backed by a claim to specific long-term assets pledged. As a secondary source of repayment, only when the value of the pledged assets falls below the total amount of pari passu secured debt will VIVU noteholders begin to suffer a credit loss.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "low the total amount of pari passu secured debt will VIVU noteholders begin to suffer a credit loss.\n\nWhile the likelihood of default for investment-grade borrowers, such as BRWA, is typically well below that of a high-yield issuer such as VIVU, the investor’s loss in the event of a default for secured debt is usually lower than unsecured debt due to the secondary source of repayment for secured bonds.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ebt is usually lower than unsecured debt due to the secondary source of repayment for secured bonds.\n\nWe encountered the Government of Romania’s EUR1.95 billion 30-year debt issue in an earlier lesson. For a sovereign government, the right to tax economic activity within its borders means that the sources of repayment are the personal and corporate income taxes, sales taxes, and other revenue generated by the government. In the specific case of Romania’s EUR-denominated debt, the government’s ability to generate reserve currency cash flows based upon its institutional and economic profile, use of monetary and fiscal policy, and exchange rate regime are additional considerations.\n\nThe main borrower types and their primary sources of repayment and credit risk are listed in Exhibit 3.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "main borrower types and their primary sources of repayment and credit risk are listed in Exhibit 3.\n\n[Figure: Exhibit 3: Borrower Types, Sources of Repayment, and Sources of Credit Risk]",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "in Exhibit 3.\n\n[Figure: Exhibit 3: Borrower Types, Sources of Repayment, and Sources of Credit Risk]\n\n| Borrower Type | Primary Source of Cash Flow Generation | Secondary Source of Cash Flow Generation | Sources of Credit Risk |\n| --- | --- | --- | --- |\n| Corporate | Business operations Investment and financing activities | Asset sales Divestitures Additional debt issuance Equity issuance | Economic contraction Strategic shifts in the business and market environment Increased competition Reduced pricing power Shrinking operating margins, increased losses Excessive debt service needs |\n| Sovereign or public entity | Corporate and personal income taxes, sales tax and VAT revenue, capital gains and wealth-based taxes Tariffs, fees, and other government revenue | Newly issued debt Sale of public assets, privatization | Economic contraction Political uncertainty Excessive debt service needs Expansionary economic policies Budget deficits Tax cuts Limited ability to collect taxes |\nWhile many factors affect the primary and secondary sources of repayment for different fixed-income issuers, investors seek to measure and compare credit risk among different borrowers for similar maturities as well as across maturities for the same borrower.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "among different borrowers for similar maturities as well as across maturities for the same borrower.\n\nFor example, consider the comparison of BRWA and VIVU notes in Example 1. If we set aside both the VIVU maturity difference and call feature (which the issuer may exercise any time from year three through maturity in year seven) by assuming a similar expected maturity to the BRWA bond for the time being, compare the 6.5% VIVU debt coupon to the 3.2% fixed rate of the BRWA bond. How can we assess whether the additional 3.3% (= 6.5% − 3.2%) in interest adequately compensates an investor for the additional risk? We turn to measures of credit risk, which help answer this question in the next section.",
+    "sectionPath": "Learning Outcome > 2.1. Sources of Credit Risk > Risk Comparison of BRWA and VIVU Notes",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Fixed-income investors face credit risk, or the risk that an issuer does not make promised interest and principal payments. This probability-weighted shortfall known as the expected loss (EL) for a given period has two components, as shown in Exhibit 4.\n\n[Figure: Exhibit 4: Components of Credit Risk]\n [Figure: Fixed-income investors face credit risk. This is a probability-weighted shortfall known as the Expected Loss. The E L has two components. The first component is the probability of default P O D and second component is the Loss Given Default L G D.]",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "omponent is the probability of default P O D and second component is the Loss Given Default L G D.]\n\nExpand / Collapse Extended DescriptionThe P O D is the likelihood that an issuer fails to make full and timely payments of principal and interest. The L G D is the investor's loss in an event of default. The recovery rate R R is the percentage of loss recovered in default. The expected exposure E E is the size of the claim at the time of default.The first is known as the probability of default (POD), which is the likelihood that an issuer fails to make full and timely payments of principal and interest. The probability of default is typically an annualized measure.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "y payments of principal and interest. The probability of default is typically an annualized measure.\n\nThe second component is the loss given default (LGD), or the investor’s loss conditional on an issuer event of default. The loss given default combines the severity of loss under a default scenario with the amount of the investor’s claim at the time of default. The recovery rate (RR) represents the percentage of an outstanding debt claim recovered when an issuer defaults, while the loss severity of (1 − RR) represents the unrecovered portion of the claim. The size of the investor’s claim at the time of default is known as the expected exposure (EE) or exposure at default (EAD). This is the amount an investor may expect to lose in the case of default, which is usually equal to the loan or bond face value plus accrued interest less the current market value of available collateral. In most instances, in the event of default, bondholders will usually recover some proportion of their investment.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "nces, in the event of default, bondholders will usually recover some proportion of their investment.\n\nThe expected loss is shown in Equation 1:\n\nEquation 1 \n\nEL = POD × LGD,\n\nwhere LGD = EE × (1 – RR).\n\nThe LGD can be expressed either in currency terms (e.g., EUR450,000) or as a percentage of principal (e.g., 45%). The latter form of expression is more useful for analysis since it allows comparison across borrowers and investments of different sizes.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "useful for analysis since it allows comparison across borrowers and investments of different sizes.\n\nOne way to interpret the expected loss on a fixed-income security for a given period is to compare it to the compensation an investor expects for taking on the credit risk of a borrower over that period, which is the credit spread. Recall from an earlier lesson that the G-spread is equal to yield spread in basis points over an actual or interpolated government bond. This approximation may be expressed as follows:\n\nEquation 2 \n\nCredit Spread ≈ POD × LGD.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "nment bond. This approximation may be expressed as follows:\n\nEquation 2 \n\nCredit Spread ≈ POD × LGD.\n\nTherefore, we can say that the investor is fairly compensated if the expected loss is equal to the credit spread for a given period. The following example uses this information to assess the expected loss versus compensation for the BRWA and VIVU bonds from Example 1.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Recall from Example 1 that Bright Wheel Automotive (BRWA) issued an unsecured five-year bond with a 3.2% fixed coupon. The yield-to-maturity difference between BRWA’s five-year bond and the comparable US Treasury bond is 90 bps (= 3.2% – 2.3%), which reflects BRWA’s credit spread over Treasuries, known as the G-spread. Vivivyu Inc. (VIVU) issued a 6.5% fixed-rate bond, which the issuer has the right to call at a fixed price any time from three years from the issuance date until final maturity in seven years.\n\n• Assuming the BRWA bond has a probability of default of 1% and a loss given default of 80%, estimate whether BRWA bond investors are adequately compensated for assuming BRWA credit risk.\n\nSolution:\n\nUsing Equation 1, we may solve for BRWA’s expected loss in percentage terms as follows:",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Solution:\n\nUsing Equation 1, we may solve for BRWA’s expected loss in percentage terms as follows:\n\nEL = POD × LGD, or 0.8% = [0.01 × 80%].\n\nGiven BRWA’s credit spread of 0.9%, we may conclude based upon the approximation in Equation 2 that BRWA investors are fairly compensated for assuming the credit risk since:\n\nCredit Spread > POD × LGD.\n\nInvestors earn a 90 bps spread per year and have an expected loss of 80 bps per year.\n\n• If we assume that VIVU has issued a five-year non-callable bond, as in the case of BRWA, with a probability of default of 6% and a loss given default of 50%, compare investor compensation for assuming the credit risk of the 6.5% VIVU debt coupon to that of the 3.2% fixed rate of the BRWA bond.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "credit risk of the 6.5% VIVU debt coupon to that of the 3.2% fixed rate of the BRWA bond.\n\nSolution:\n\nUsing Equation 1, we may solve for VIVU’s expected loss in percentage terms as follows:\n\nEL = POD × LGD, or 3.0% = [0.06 × 50%].\n\nWe may calculate VIVU’s five-year credit spread by subtracting its 6.5% coupon from the 2.3% five-year US Treasury to solve for a G-spread of 4.2%. Based upon the approximation in Equation 2, we may conclude that VIVU investors are fairly compensated for assuming the credit risk since:\n\nCredit Spread > POD × LGD.\n\nInvestors earn a 420 bps per year spread and have an expected loss of 300 bps per year.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "POD × LGD.\n\nInvestors earn a 420 bps per year spread and have an expected loss of 300 bps per year.\n\n• How would the determination of the spread as well as investor’s view of the risk versus compensation for the VIVU bond change from Question 2 if we consider the VIVU bond’s actual maturity and call feature with the original 6.5% coupon?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "consider the VIVU bond’s actual maturity and call feature with the original 6.5% coupon?\n\nSolution:\n\nVIVU investors face both call risk and greater maturity risk on the original bond terms versus a five-year, non-callable bond. As described in earlier lessons, bonds callable at a fixed price prior to maturity are advantageous to issuers and disadvantageous to investors, so investors expect to be compensated via a higher yield versus a similar non-callable bond given the uncertain maturity and limited price appreciation known as call risk. This option-adjusted yield is the required market discount rate for which the bond’s price is adjusted for the value of the embedded option. Investors would also expect to be compensated for a longer time to maturity with a higher credit spread.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "stors would also expect to be compensated for a longer time to maturity with a higher credit spread.\n\nWe may further consider the drivers of expected loss for BRWA’s unsecured investment-grade debt as compared to VIVU’s secured high-yield debt in Example 2. The POD is driven by an issuer’s ability to service debt based on both qualitative and quantitative factors, including:\n\n• Profitability: Stable, predictable cash flows and profits;\n\n• Coverage: Sufficient cash flows/profits to make debt payments; and\n\n• Leverage: Relative reliance on debt financing.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ient cash flows/profits to make debt payments; and\n\n• Leverage: Relative reliance on debt financing.\n\nHigher profitability (as measured, for example, by EBIT margin) and higher coverage (EBIT to interest expense) coupled with lower leverage (debt to earnings or cash flow ratios, such as debt/EBITDA or cash flow to net debt) are associated with lower POD and higher credit quality. While financial ratios are one of several factors used to assess credit risk, and their relative level by rating category varies widely across industries and over time, Exhibit 5 provides a generic example of these relationships.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "widely across industries and over time, Exhibit 5 provides a generic example of these relationships.\n\n[Figure: Exhibit 5: Key Financial Ratios for Corporate Credit Risk and Ratings]\n [Figure: Key financial ratios for corporate credit risk and ratings are the E B I T Margin, the debt to E B I T D A, the cash flow to  net debt, and the E B I T to interest expense.]",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Margin, the debt to E B I T D A, the cash flow to  net debt, and the E B I T to interest expense.]\n\nExpand / Collapse Extended DescriptionThe changes in E B I T margin, E B I T to interest expense, debt to E B I T D A, and cash flow to net debt ratios over time impacts the credit ratings as well as the credit spreads. E B I T Margin, A a a on top followed by A a, A, B a a, B a, B, C a a, C a. Debt to E B I T D A, C a on top followed by, C a a, B, B a, B a a, A, A a, A a a.As Exhibit 5 shows, changes in profitability (EBIT margin), coverage (EBIT to interest expense), and leverage (debt/EBITDA and cash flow to net debt) ratios over time may result in ratings upgrades or downgrades as well as changing credit spreads. The LGD for a given exposure, on the other hand, is largely a function of the nature and seniority of a creditor’s claim in a default scenario, as shown in Exhibit 6:",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "tion of the nature and seniority of a creditor’s claim in a default scenario, as shown in Exhibit 6:\n\n[Figure: Exhibit 6: Seniority and LGD]\n [Figure: The L G D for a credit exposure depends upon the nature and the seniority of the claim made by a creditor in a default scenario.]",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "e depends upon the nature and the seniority of the claim made by a creditor in a default scenario.]\n\nExpand / Collapse Extended DescriptionSeniority level from highest ranking to lowest ranking. For loans with high L G D and low ranking, there is a greater risk of expected losses leading to unsecured debt. For loans with low L G D and high ranking, the debts are generally less risky and secure. For investors in unsecured investment-grade bonds or loans with a high LGD, the greatest risk of expected loss arises due to a rise in POD. On the other hand, high-yield investors expecting a greater likelihood of default seek to minimize EL by seeking covenant restrictions and/or security to lower LGD.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "o minimize EL by seeking covenant restrictions and/or security to lower LGD.\n\n[Figure: Question Set]\n\n• Determine the correct answers to fill in the blanks: The two components of credit risk are the _________________, typically measured over a 12-month horizon, and the _________________, which together with the recovery rate determine the _________________.\n\nSolution:\n\nThe two components of credit risk are the probability of default, typically measured over a 12-month horizon, and the exposure at default (or expected exposure), which together with the recovery rate determine the loss given default.\n\n• Which of the following statements best describes the difference between unsecured and secured debt obligations in the event of issuer default?",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "cribes the difference between unsecured and secured debt obligations in the event of issuer default?\n\n• Unsecured debtholders only have access to issuer cash flows, while secured debtholders only have access to specific pledged assets.\n\n• Both unsecured and secured debtholders have access to unpledged assets, while only secured debtholders have access to specific pledged assets as a secondary repayment source.\n\n• Only unsecured debtholders have access to pledged assets, while only secured debtholders have access to specific pledged assets.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "to pledged assets, while only secured debtholders have access to specific pledged assets.\n\nSolution:\n\nB is correct. While all debtholders receive interest and principal payments from issuer cash flows, in an event of default both unsecured and secured debtholders have access to unpledged assets, while only secured debtholders have access to specific pledged assets as an additional repayment source.\n\n• Which of the following factors are associated with a lower probability of default and higher credit quality for a corporate issuer?\n\n• Higher profitability, higher coverage, and higher leverage\n\n• Higher profitability, lower coverage, and lower leverage\n\n• Higher profitability, higher coverage, and lower leverage\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "coverage, and lower leverage\n\n• Higher profitability, higher coverage, and lower leverage\n\nSolution:\n\nC is correct. Higher profitability, higher coverage, and lower leverage are associated with a lower probability of default and higher credit quality for a corporate issuer.\n\n• A bond investor analyzing Broadvue Corporation’s unsecured debt estimates a POD of 2% and an LGD of 80%. Using this information to approximate the annual credit spread and observing an actual credit spread of 200 bps per year, which of the following statements is correct?\n\n• An investor would be fairly compensated for assuming Broadvue’s credit risk.\n\n• An investor would be less than fairly compensated for assuming Broadvue’s credit risk.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "edit risk.\n\n• An investor would be less than fairly compensated for assuming Broadvue’s credit risk.\n\n• An investor would be more than fairly compensated for assuming Broadvue’s credit risk.\n\nSolution:\n\nC is correct. Since POD × LGD = 1.60% and the credit spread is 2.00%, Credit Spread > POD × LGD and the investor would expect to be more than fairly compensated for assuming Broadvue’s credit risk.",
+    "sectionPath": "Learning Outcome > 2.2. Measuring Credit Risk > Comparing Expected Loss and Credit Spreads",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the uses of ratings from credit rating agencies and their limitations\nThe three major credit rating agencies—Moody’s Investors Service (“Moody’s”), Standard & Poor’s (“S&P”), and Fitch Ratings (“Fitch”)—play a central role in the credit markets. The rating agencies independently assess issuer credit risk on a forward-looking basis using quantitative and qualitative analysis. For most outstanding corporate and sovereign bonds, at least two of the agencies provide credit ratings, a symbol-based measure of the potential risk of default of a particular bond or issuer of debt.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ngs, a symbol-based measure of the potential risk of default of a particular bond or issuer of debt.\n\nMany bond investors use credit ratings to provide direct and easy comparability of the relative creditworthiness of all bond issuers, within and across industries and bond types, although there is some debate about ratings comparability across the types of bonds. Changes in credit ratings provide a broad overview of changing credit market conditions. In individual bond or issuer cases, they may trigger covenants, changes to debt pricing for step-up bonds, or other contractual clauses. Credit migration risk, or downgrade risk, is the risk that a bond issuer’s creditworthiness deteriorates, or migrates to a lower rating, leading investors to believe the risk of default is higher. Credit ratings are also widely used to satisfy regulatory, statutory, and contractual requirements.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Credit ratings are also widely used to satisfy regulatory, statutory, and contractual requirements.\n\nRatings are issued on behalf of the issuer. To issue a rating, the rating agencies often meet with the issuer and in some cases receive access to material non-public information, such as financial projections unavailable to public investors. Rating agencies monitor the ongoing performance of debt issuers once a rating is issued, adjusting ratings higher as credit risk decreases or lower if a default is deemed more likely. In addition, credit agencies may issue a positive or negative outlook as creditworthiness improves or deteriorates but a rating change is not yet warranted.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ative outlook as creditworthiness improves or deteriorates but a rating change is not yet warranted.\n\nA rating agency’s forward-looking analysis may overlook or underestimate key financial risks. For example, rating agencies were widely criticized for contributing to the Global Financial Crisis of 2008–2009 given what came to be seen as overly optimistic ratings on subprime mortgage-backed securities following the sharp decline in housing prices. This led to regulatory attempts to reduce the dominant role of the major credit rating agencies. As a result of these new rules, regulations, and legislation, credit rating agencies have become more transparent and reduced their conflicts of interest. Additional credit rating agencies have emerged both globally and locally. Some credit rating agencies are well-established in their home markets but are less well-known globally, such as Dominion Bond Rating Service (DBRS) in Canada and Japan Credit Rating Agency (JCR) in Japan. The market dominance of the largest credit rating agencies and the prevalence of the “issuer pay” model, however, remain largely intact and unchallenged.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "The three major global credit rating agencies use similar, symbol-based ratings that assess a bond issue’s risk of default and the potential loss the investor may suffer. Exhibit 7 compares their long-term rating scale ranked from highest to lowest. These are ratings for bonds with a maturity exceeding one year. Ratings on short-term debt follow a similar logic but are not shown here.\n\n[Figure: Exhibit 7: Long-Term Rating Matrix: Investment Grade vs. Non-Investment Grade]",
+    "sectionPath": "Learning Outcome > 3.1. Credit Ratings",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "|  |  | Moody’s | S&P | Fitch | Rating Grade Description |\n| --- | --- | --- | --- | --- | --- |\n| Investment Grade | High-Quality Grade | Aaa | AAA | AAA | Highest credit quality, lowest level of credit risk |\n| Aa1 | AA+ | AA+ | Very high credit quality with very low level of credit risk |\n| Aa2 | AA | AA |  |\n| Aa3 | AA– | AA– |  |\n| Upper-Medium Grade | A1 | A+ | A+ | High credit quality with low level of credit risk |\n| A2 | A | A |\n| A3 | A– | A– |\n| Low-Medium Grade | Baa1 | BBB+ | BBB+ | Good credit quality with moderate level of credit risk |\n| Baa2 | BBB | BBB |\n| Baa3 | BBB– | BBB– |\n|  |  |  |  |  |  |\n| Non-Investment Grade (“Junk” or “High Yield”) | Low Grade or Speculative Grade | Ba1 | BB+ | BB+ | Speculative with substantial credit risk |\n| Ba2 | BB | BB |  |\n| Ba3 | BB– | BB– |  |\n| B1 | B+ | B+ | Highly speculative with high credit risk |\n| B2 | B | B |  |\n| B3 | B– | B– |\n| Caa1 | CCC+ |  | Substantial credit risk with default as a real possibility |\n| Caa2 | CCC | CCC |\n| Caa3 | CCC– |  |\n| Ca | CC | CC | Very high levels of credit risk with default either occurring or about to occur |\n| Ca | C | C | Default or default-like process has begun |\n| Default | C | D | D | In default (entered bankruptcy filings, administration, receivership, liquidation, or other formal winding-up procedure) with little prospect for recovery of principal or interest |\nAaa or AAA rated bonds are triple-A and are “of the highest quality, subject to the lowest level of credit risk.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Ratings",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ated bonds are triple-A and are “of the highest quality, subject to the lowest level of credit risk.” Bonds rated Baa3/BBB– or higher are called “investment grade. ” Bonds rated Ba1 or lower by Moody’s and BB+ or lower by S&P and Fitch, respectively, are considered speculative credit and increasingly higher default risk.  These types of bonds are also referenced as: “low grade,” “speculative grade,” “non-investment grade,” “below investment grade,” “high yield,” and more colloquially to specifically emphasize their inherent riskiness, “junk bonds. ” The D rating is reserved for securities that are already in default in S&P’s and Fitch’s scales.  For Moody’s, bonds rated C are likely, but not necessarily, in default.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Ratings",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "n S&P’s and Fitch’s scales.  For Moody’s, bonds rated C are likely, but not necessarily, in default. Issuers of bonds rated investment grade are generally more consistently able to issue debt and can borrow at lower interest rates than those rated below investment grade.\n\nIn comparison to high-yield bonds, investment-grade bonds have a lower risk profile, are less negatively affected by adverse economic and market conditions, and are more appropriate for institutional portfolios that face quality restrictions.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Ratings",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "While credit rating agencies perform a useful market function by classifying bonds based upon relative credit risk, market participants usually conduct their own analysis rather than exclusively relying on ratings when choosing investments. Sole reliance on credit ratings in making investment decisions includes pitfalls, such as the potential for rating agency decisions to lag market pricing of credit risk, overlook relevant financial risks, or involve miscalculations or unforeseen changes not fully captured in a rating agency’s forward-looking analysis. It is important for investors to perform their own research and draw their own conclusions regarding the credit risk of a given debt issue or issuer, particularly for investors in high-yield bonds or bonds that face a potential downgrade.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "• Bond prices and credit spreads often move faster than rating agencies change their ratings (or ratings outlook) in response to changes in perceived creditworthiness. Credit spreads change daily, whereas bond ratings, appropriately, change less frequently. Even over long time periods, however, credit ratings may lag changes in bond prices. Moreover, particularly for certain speculative-grade credits, two bonds with similar ratings may trade at very different credit spreads. This may result from the fact that credit ratings seek primarily to assess the expected loss, whereas for distressed debt, pricing is focused more on default timing and expected recovery rates.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Credit ratings tend to be sticky and lag market pricing of credit risk.",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "whereas for distressed debt, pricing is focused more on default timing and expected recovery rates.\n\n• While ratings outlooks suggesting a possible future upgrade or downgrade are more closely aligned with market conditions, bond investors who wait for rating changes before making buy and sell decisions may underperform other investors who make portfolio decisions in advance of rating agency changes.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Credit ratings tend to be sticky and lag market pricing of credit risk.",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "• Examples include litigation risk, environmental risk, and natural disasters. Leveraged transactions, such as debt-financed acquisitions (i.e., changes in the capital structure through large stock buybacks), are often difficult to anticipate and thus to capture in credit ratings. Rating agencies may view complex risks very differently, resulting in divergent or split ratings between the agencies. For example, when WeWork Inc., a US-based real estate private start-up company with an asset light business model and negative cash flow, issued unsecured debt for the first time in 2018, it was rated BB– by Fitch, B+ by S&P, and Caa1 by Moody’s.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Some risks are difficult to capture in credit ratings.",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "• As mentioned earlier, credit rating agency analyses failed to anticipate the sharp decline in housing prices that led to the default of highly rated subprime mortgage bonds during the Global Financial Crisis of 2008–2009. Historical examples of complex accounting fraud that supported high issuer credit ratings for companies that subsequently defaulted, include Enron and WorldCom in the United States and Wirecard AG in Germany.\n\nExample 3 highlights these considerations using the example of Wirecard AG.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Ratings may involve miscalculations or unforeseen changes not fully captured in a rating agency’s forward-looking analysis.",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Wirecard AG is a German payments firm that issued unsecured debt in 2019 and was subsequently declared insolvent in June 2020 due to complex accounting fraud described in detail later in the curriculum. The price of Wirecard’s bonds from issuance until insolvency is shown below:\n\n[Figure: Wirecard 0.5% Coupon 2024 Maturity Bond Price (% of Par)]\n [Figure: A screenshot of line chart. Months from September 20 19 to June 20 20 on x axis, data from 10 to 100 on right y axis. A line curve is stable at 100 on start, falls to 85 in October 20 19, is stabilized between 85 to 82 till June 20 20, falls to 20.] \n\nSource: Bloomberg.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Wirecard AG Ratings and Bond Prices",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "in October 20 19, is stabilized between 85 to 82 till June 20 20, falls to 20.] \n\nSource: Bloomberg.\n\nMoody’s initiated its coverage of Wirecard AG by issuing a Baa3 long-term issuer rating in August 2019. The company’s debut public bond offering of EUR500 million in five-year senior unsecured debt with a fixed annual coupon of 0.5% was priced just below par in early September 2019.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Wirecard AG Ratings and Bond Prices",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "unsecured debt with a fixed annual coupon of 0.5% was priced just below par in early September 2019.\n\nOn 15 October 2019, Wirecard’s bond price fell below 85% of par following a Financial Times report alleging fraud and false accounting practices at the company. While Wirecard denied the claims and subsequently hired an independent auditor, doubts remained among debt and equity investors. Despite changes at the company’s supervisory board and reports of a strategic investment from Japanese investment firm Softbank, the release of a critical independent audit in April 2020, delays in reporting audited financial results, and other irregularities contributed to ongoing investor concerns.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Wirecard AG Ratings and Bond Prices",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "orting audited financial results, and other irregularities contributed to ongoing investor concerns.\n\nWith Wirecard AG’s bonds trading at a price near 80, Moody’s placed the company on review for downgrade on 2 June 2020, citing these concerns but retaining an IG issuer rating. Two weeks later, Wirecard AG bond prices plunged to 40 as claims of fraud and missing cash balances were confirmed in mid-June. On 19 June 2020, Moody’s downgraded the issuer to a sub-investment-grade B3 rating with a negative outlook and withdrew its credit rating altogether three days later, citing insufficient information to support the maintenance of a rating. The company filed for insolvency on 25 June 2020, and its bond price fell to below 20% of par value.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Wirecard AG Ratings and Bond Prices",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "The company filed for insolvency on 25 June 2020, and its bond price fell to below 20% of par value.\n\nInvestors who bought and held Wirecard AG bonds until 19 June 2020 solely on the basis of its IG credit rating suffered a substantial loss. The Wirecard example highlights the challenges faced by credit rating agencies in evaluating expected loss and adjusting credit ratings given a rapidly evolving series of events.\n\n[Figure: Question Set]\n\n• Which of the following choices properly ranks ratings from the three major credit rating agencies from the lowest to highest credit risk?\n\n• B1, Ba2, Baa3\n\n• BBB+, Ba3, B–\n\n• Baa1, BB, Baa3\n\nSolution:\n\nB is correct.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Wirecard AG Ratings and Bond Prices",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "o highest credit risk?\n\n• B1, Ba2, Baa3\n\n• BBB+, Ba3, B–\n\n• Baa1, BB, Baa3\n\nSolution:\n\nB is correct.\n\n• Determine the correct answers to fill in the blanks: In comparison to high-yield bonds, investment-grade bonds have a __________ risk profile and are __________ negatively affected by adverse economic and market conditions.\n\nSolution:\n\nIn comparison to high-yield bonds, investment-grade bonds have a lower risk profile and are less negatively affected by adverse economic and market conditions.\n\n• Which of the following statements most accurately characterizes best practices for the use of credit ratings among analysts?\n\n• Analysts can generally rely on credit ratings and ratings outlooks to predict the market price of credit risk.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Wirecard AG Ratings and Bond Prices",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "an generally rely on credit ratings and ratings outlooks to predict the market price of credit risk.\n\n• Analysts must incorporate credit ratings into their analysis to meet regulatory requirements.\n\n• Analysts should conduct their own credit analysis, as sole reliance on credit ratings to make investment decisions has several pitfalls.\n\nSolution:\n\nC is correct. A is incorrect since credit ratings tend to lag rather than predict the market price of credit risk.\n\n• Which of the following statements best describes the relationship between credit ratings and market pricing of credit risk?\n\n• Credit ratings primarily seek to assess expected loss, while market pricing of credit risk for investment-grade bonds is primarily focused on default timing and expected recovery rates.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Wirecard AG Ratings and Bond Prices",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "risk for investment-grade bonds is primarily focused on default timing and expected recovery rates.\n\n• Credit rating outlooks tend to be more closely aligned with market conditions than credit ratings.\n\n• Credit ratings usually capture the market pricing of credit risk associated with debt-financed acquisitions.\n\nSolution:\n\nThe correct answer is B. A is incorrect, as while credit ratings primarily seek to assess expected loss, the market pricing of credit risk for distressed bonds is primarily focused on default timing and expected recovery rates.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Rating Considerations > Wirecard AG Ratings and Bond Prices",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe macroeconomic, market, and issuer-specific factors that influence the level and volatility of yield spreads\nCorporate bonds and other “credit-risky” debt instruments typically trade at a yield premium, or spread, to bonds that have been considered “default-risk free,” such as US Treasury bonds or German government bonds. Credit spreads, expressed in basis points, widen based on issuer-specific factors, such as a decline in creditworthiness, sometimes referred to as credit migration or downgrade risk, or market-based factors, such as a greater risk aversion during periods of financial distress. Credit spread risk is the risk of greater expected loss due to changes in credit conditions as a result of macroeconomic, market, and/or issuer-related factors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Changing macroeconomic conditions and changes in the credit cycle often go in lockstep: As the business cycle improves, credit spreads narrow and investors are willing to assume more credit risk. A deteriorating credit cycle will cause credit spreads to widen. Spreads are narrowest at or near the top of the credit cycle, when market participants perceive credit risk to be at its lowest; they are widest at or near the bottom of the credit cycle, when financial markets believe credit risk has reached its peak. Beyond the higher coupons typically offered by high-yield bonds to compensate for their greater risk, reasons for investing in HY bonds include the following:",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "bonds to compensate for their greater risk, reasons for investing in HY bonds include the following:\n\n• Portfolio diversification – HY bonds often have lower correlation with IG bonds and default risk-free interest rates. Their inclusion in a fixed-income portfolio may therefore increase diversification and risk-adjusted return.\n\n• Capital appreciation – Economic recovery, or improved issuer-specific performance, often has a more sizeable positive impact on HY than IG bond prices. In addition to improved cash flow, other issuer-specific events that may drive capital appreciation include rating upgrades, mergers or acquisitions, or favorable management changes.",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ital appreciation include rating upgrades, mergers or acquisitions, or favorable management changes.\n\n• Equity-like return with lower volatility – While HY bond and equity prices tend to fluctuate in a similar way over the economic cycle, HY bond returns typically exhibit more stability given their larger income component versus stocks. Some empirical studies suggest that HY bonds offer a more attractive risk–return profile than equities over the long term. They may also be preferable for yield-seeking investors with a limited ability to assume equity volatility.",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "y also be preferable for yield-seeking investors with a limited ability to assume equity volatility.\n\nCredit ratings estimate expected loss by considering not only the POD but also the LGD, establishing a clear relationship between credit ratings and bond yields. The relationship between credit ratings and composite bond yields of different ratings and maturities are shown in Exhibit 8.\n\n[Figure: Exhibit 8: U.S. Composite Bond Yields by Rating and Tenor]\n [Figure: images/CFA2444-R-s04-EXH8.png] \n\nSource: Bloomberg as of 23 September 2022.",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ing and Tenor]\n [Figure: images/CFA2444-R-s04-EXH8.png] \n\nSource: Bloomberg as of 23 September 2022.\n\nExhibit 8 shows three important relationships. First, the higher the credit rating, the lower the yield for a given maturity. Investors require less compensation for the risk of higher rated bonds with lower default risk. Second, in general, the longer the maturity, the higher the yield, as default risk tends to rise for longer maturities. Third, the yield spread difference between IG bond ratings is generally narrower than the difference between IG and HY.",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "read difference between IG bond ratings is generally narrower than the difference between IG and HY.\n\nOver the cycle, HY bond spreads are more susceptible to widening under adverse market conditions when investors tend to sell riskier assets and buy default risk-free assets, known as a “flight to quality.” In addition, HY bonds may face liquidity risk, which also widens bid–offer spreads in times of financial stress. The benefits and considerations of adding HY bonds to a portfolio are addressed in Example 4.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "A pension fund manager made the economic forecasts for the following year:\n\n|  | Last Year (Actual) | This Year (Forecast) |\n| --- | --- | --- |\n| Economic growth | 2.5% | 3.2% |\n| Long-term interest rate | 1.5% | 2.0% |\n| High-yield default rate | 3.3% | 2.1%(Historical low) |\n| Financial market volatility | 16.5% | 20.0% |\nDespite improving economic and market conditions, financial market volatility is expected to increase.\n\n• Describe the benefits and considerations of adding high-yield bonds to the investment portfolio under this scenario.\n\nSolution:\n\nBenefits: Investing in high-yield bonds should improve the risk-adjusted return of the overall portfolio in an expected environment of:\n\n• accelerating economic growth,\n\n• rising interest rates, and",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors > Benefits and Considerations of High-Yield Bond Investments",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "tfolio in an expected environment of:\n\n• accelerating economic growth,\n\n• rising interest rates, and\n\n• falling HY default risk to a historical low.\n\nConsiderations: The additional market risk arising from higher expected market volatility may temper the diversification benefit. In times of heightened volatility, HY bonds may also be exposed to market liquidity risk when cash is needed from the portfolio (for example, to meet regular pension payments).",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors > Benefits and Considerations of High-Yield Bond Investments",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "quidity risk when cash is needed from the portfolio (for example, to meet regular pension payments).\n\nExhibit 9 presents a stylized view of these credit spread curve level and shape changes for investment-grade (IG) and high-yield (HY) issuers over the economic cycle moving clockwise across the four scenarios shown. The spread change in spread for IG bonds is narrower than that for HY bonds. HY bonds are more sensitive to changing macroeconomic and credit conditions.\n\n[Figure: Exhibit 9: Credit Spread Curves over the Economic Cycle]\n [Figure: images/CFA2444-R-s04-EXH9.png]",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors > Benefits and Considerations of High-Yield Bond Investments",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": ": Exhibit 9: Credit Spread Curves over the Economic Cycle]\n [Figure: images/CFA2444-R-s04-EXH9.png]\n\nThere may be other systematic reasons why spreads change. Corporate bonds trade primarily over the counter using broker–dealers who must commit their own capital for market-making purposes. Tighter financial regulations increase the cost of holding capital for trading in credit-risky bonds, particularly for large global banks that are the most dominant market participants. Funding stresses also naturally translate into wider credit spreads. The availability of funding is related to overall macroeconomic and credit cycle conditions but may also be driven by market sentiment, such as the willingness to take on risk. Additionally, in periods of heavy new issue supply, credit spreads will widen if there is insufficient demand. In periods of high demand for bonds, spreads will move tighter.",
+    "sectionPath": "Learning Outcome > 4.1. Macroeconomic Factors > Benefits and Considerations of High-Yield Bond Investments",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "For the most liquid bonds with the lowest default risk, such as developed market sovereign debt, the yield for a given maturity is a combination of real interest rates plus an expected inflation rate premium. The yield spread on corporate bonds includes an additional risk premium that compensates investors for credit and liquidity risks as well as the potential tax impact of investing in a specific bond. Changes in any of these components will alter the yield, price, and return on the bond. The total yield spread over the government benchmark bond captures these risk components.",
+    "sectionPath": "Learning Outcome > 4.2. Market Factors",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "the bond. The total yield spread over the government benchmark bond captures these risk components.\n\nMarket liquidity risk refers to the transaction costs associated with selling a bond. This is the risk that the price at which investors can actually transact may differ from the price indicated in the market through bid–ask spreads. The ability and willingness of broker–dealers to make markets, as reflected in the bid–ask spread, is an important determinant of market liquidity and associated risks to transact in the market.",
+    "sectionPath": "Learning Outcome > 4.2. Market Factors",
+    "chunkIndex": 87,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ead, is an important determinant of market liquidity and associated risks to transact in the market.\n\nTwo main issuer-specific factors affect market liquidity risk. First, issuer size, or more specifically the aggregate value of publicly traded debt an issuer has outstanding, is an important liquidity factor. Second, the issuer’s credit quality is critical. In general, the less debt an issuer has outstanding and the less frequently its debt trades, the higher the market liquidity risk and the bid–ask spread. The lower the credit quality of an issuer, the higher the market liquidity risk. To compensate investors for the risk that there may not be sufficient market liquidity for them to buy or sell bonds in the quantity they desire, the spread or yield premium on corporate bonds includes both a market liquidity and a credit risk component.",
+    "sectionPath": "Learning Outcome > 4.2. Market Factors",
+    "chunkIndex": 88,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ad or yield premium on corporate bonds includes both a market liquidity and a credit risk component.\n\nTypically, a bond that trades more frequently and with higher volume provides investors more opportunity to purchase or sell the security and thus has less liquidity risk. The difference between the bid (or purchase) and the offer (or sale) price depends on the type of bond, the size of the transaction, and the time of execution, among other factors. For instance, the most liquid government bonds often trade at a fraction of a basis point between the purchase and sale prices, while less liquid corporate bonds can have a much wider difference between the bid and offer prices.",
+    "sectionPath": "Learning Outcome > 4.2. Market Factors",
+    "chunkIndex": 89,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "while less liquid corporate bonds can have a much wider difference between the bid and offer prices.\n\nDuring times of financial stress or crisis, market liquidity can decline sharply, causing bond prices to fall and yield spreads on corporate and other spread-based debt to widen significantly. In most crises, not only does credit deterioration result in wider bid–ask spreads, but it also may cause spillover effects from one fixed-income market segment to others. For example, risk aversion among HY bond investors may lead to significant spread widening among lower rated IG bonds as well.",
+    "sectionPath": "Learning Outcome > 4.2. Market Factors",
+    "chunkIndex": 90,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Beyond macroeconomic and market factors, the expected financial performance of individual issuers has a significant effect on both the level and volatility of yields and yield spreads.",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors",
+    "chunkIndex": 91,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "idual issuers has a significant effect on both the level and volatility of yields and yield spreads.\n\nIn particular, factors common to all issuers include debt coverage and leverage. Debt coverage refers to the sufficiency of a borrower’s resources or cash flows to make necessary interest and principal payments, while leverage measures a borrower’s relative reliance on debt versus other sources of financing. The source of repayment and use of proceeds differ among issuer types. Corporate issuers typically invest in long-term assets and repay debt from operating cash flow, while sovereign borrowers conduct fiscal policy and provide public goods while collecting tax revenue as a primary source of repayment. These factors are evaluated in detail for sovereign and non-sovereign government as well as corporate issuers in later lessons.",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors",
+    "chunkIndex": 92,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "in detail for sovereign and non-sovereign government as well as corporate issuers in later lessons.\n\nInvestors often evaluate the yield and yield spread of a specific issuer’s bond using a comparison to bonds within the same credit rating category, within the same sector due to similar performance drivers, or to companies with a similar business model or other common features. Example 5 illustrates the use of such a comparison to allow an investor to distinguish between macroeconomic and issuer-specific factors.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors",
+    "chunkIndex": 93,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "WeWork is a US-based real estate company that leases commercial properties to provide co-working spaces for firms and individuals. The company enjoyed a meteoric rise during its first several years of existence as a rapidly expanding office space lessee financed by private equity capital. Despite its asset light business model and negative cash flow, WeWork issued debt in April 2018, a privately placed USD700 million seven-year senior unsecured bond with a fixed coupon of 7.875% priced at par and rated Caa1 by Moody’s, B+ by S&P, and BB– by Fitch. The following diagram shows the relationship between the average five-year yield of corporate bonds with high credit risk with a similar maturity and WeWork’s bond yield following the issuance.",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors > WeWork Yields versus B-Rated Corporates",
+    "chunkIndex": 94,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "bonds with high credit risk with a similar maturity and WeWork’s bond yield following the issuance.\n\n[Figure: WeWork 7.875% 2025 Bond Yield versus Five-Year B Corporate Yield]\n [Figure: images/CFA2444-R-s04-Fa.png] \n\nSource: Bloomberg, Normalized Yields with April 2018 = 100.\n\nWe see that B-rated corporate bond yields fluctuated between 75% and 150% of their April 2018 levels over the period, but WeWork’s bond yield exhibited far greater volatility, reaching a yield nearly five times that of April 2018 in early 2020. While a detailed analysis is beyond the scope of this example, three noteworthy issuer-specific events may be used to explain the relative yield relationship over the period:",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors > WeWork Yields versus B-Rated Corporates",
+    "chunkIndex": 95,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "orthy issuer-specific events may be used to explain the relative yield relationship over the period:\n\nWeWork’s Failed IPO (September 2019): The failure of WeWork’s widely anticipated IPO was caused by weak governance and inflated growth and earnings expectations, which resulted in a company valuation of USD50 billion. As the failure increased WeWork’s relative reliance on existing debt versus anticipated new equity, its bond yield nearly doubled, while average B-rated corporate bond yields fell in a favorable macroeconomic environment through 2019.",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors > WeWork Yields versus B-Rated Corporates",
+    "chunkIndex": 96,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "le average B-rated corporate bond yields fell in a favorable macroeconomic environment through 2019.\n\nCOVID-19 Pandemic (March 2020): Economic shutdowns and work-from-home policies had a disproportionately negative effect on WeWork’s co-working business model and expected cash flows as compared to other HY issuers. The company’s bonds traded at distressed prices as low as 35% of par value and were downgraded to CCC+ (negative outlook) by S&P, the only credit rating agency that had retained a B rating for WeWork to date.",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors > WeWork Yields versus B-Rated Corporates",
+    "chunkIndex": 97,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "tive outlook) by S&P, the only credit rating agency that had retained a B rating for WeWork to date.\n\nRecovery and WeWork’s IPO (October 2021): The decline in WeWork’s bond yields was disproportionately large in 2021 as compared to B-rated corporate yields as the economy reopened and employees returned to work. This improved outlook allowed the company to revisit its plans to issue equity at a more realistic valuation. News of a possible second IPO attempt in mid-2021 caused WeWork bond yields to decline. Its bonds traded at a premium when the IPO was completed via a combination with special purpose acquisition company (SPAC) BowX, which valued WeWork at USD9 billion and raised USD1.3 billion in cash. WeWork’s reduced reliance on debt and improved cash flow caused its bond yields to trade close to those of B-rated bonds, despite its lower rating.",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors > WeWork Yields versus B-Rated Corporates",
+    "chunkIndex": 98,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "cash flow caused its bond yields to trade close to those of B-rated bonds, despite its lower rating.\n\nThis simplified WeWork example ignores duration differences and compares bonds across sectors within a ratings category rather than within the commercial real estate sector or among comparable asset light, negative cash companies, such as Uber. Later fixed-income lessons will introduce greater detail in comparing issuer-specific, macroeconomic, and market factors.",
+    "sectionPath": "Learning Outcome > 4.3. Issuer-Specific Factors > WeWork Yields versus B-Rated Corporates",
+    "chunkIndex": 99,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "In an earlier module, we explained how bond duration and convexity are used to approximate a bond’s price change given a change in yield-to-maturity. We now address the source of the yield-to-maturity change. Since the yield-to-maturity on a corporate bond consists of a government benchmark yield and a spread, a change in the bond’s yield-to-maturity can originate in either component or a combination of the two. The key point is that for an option-free fixed-rate bond, the same duration and convexity statistics that apply for a change in benchmark yield also apply for a change in spread.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes",
+    "chunkIndex": 100,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "d convexity statistics that apply for a change in benchmark yield also apply for a change in spread.\n\nImportantly, the modified duration and convexity measures give an approximate change in the full price of a bond for a change in yield-to-maturity, regardless of the source of the change. However, changes in the yield-to-maturity components do not occur in isolation. In practice, the analyst is concerned with the interaction between benchmark yield and spread changes, between changes in expected inflation and the expected real rate, and between changes in credit and liquidity risk. For example, a “flight to quality” described earlier can cause government benchmark yields to fall as credit spreads widen and liquidity declines for bonds of low credit-quality issuers.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes",
+    "chunkIndex": 101,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "elds to fall as credit spreads widen and liquidity declines for bonds of low credit-quality issuers.\n\nExample 6 shows the risk/return components of a bond via a hypothetical spread decomposition.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes",
+    "chunkIndex": 102,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "In 2019, the Government of Romania issued its first-ever 4.625% 30-year Eurobond, which was priced at a spread of 411.4 bps over the 1.25% Federal Republic of Germany bond maturing 15 August 2048. The initial yield spread indicated the combined credit and liquidity risk of the bond. The 4.625% Romania bond subsequently traded in a wide price range, reflecting the prevailing market assessment of its credit risk and yield spread as well as the benchmark German yield, as shown in the chart below:\n\n [Figure: images/CFA2444-R-s04-Fb.png] \n\nSource: Bloomberg.\n\nSuppose that two years after issuance, the bond was traded at 122.25/125.75 (bid/offer). This meant that a buyer would have to pay the offer price of 125.75 for the bond and a seller would receive the bid price of 122.25.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 103,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ve to pay the offer price of 125.75 for the bond and a seller would receive the bid price of 122.25.\n\nBond mid-market price = (122.25 + 125.75)/2 = 124.00.\n\nWith 28 years remaining to maturity, the Romanian bond yield based on its mid-market price is equivalent to 3.2988%:\n\n $124.00 = ∑_n = 1^28 (4.625)/((1 + r)^n) + (100)/((1 + r)^28)$ \n\n $r ≈ 3.2988 %$  .\n\nAssume we observe a Federal Republic of Germany benchmark bund yield of 0.2350% on the same day. The current spread of the Romania bond may be shown as:\n\n= 3.2988% − 0.2350%\n\n= 3.0638% or 306.38 bps.\n\nTo further break down this spread, we can compute the liquidity spread using the bid/offer prices. At the offer price, the yield is equivalent to 3.2396%:\n\n $125.25 = ∑_n = 1^28 (4.625)/((1 + r)^n) + (100)/((1 + r)^28)$ \n\n $r ≈ 3.2396 %$  .",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 104,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "nt to 3.2396%:\n\n $125.25 = ∑_n = 1^28 (4.625)/((1 + r)^n) + (100)/((1 + r)^28)$ \n\n $r ≈ 3.2396 %$  .\n\nAt the bid price, the yield is equivalent to 3.3588%:\n\n $122.75 = ∑_n = 1^28 (4.625)/((1 + r)^n) + (100)/((1 + r)^28)$ \n\n $r ≈ 3.3588 %$  .\n\nTherefore: Liquidity spread = 3.3588% − 3.2396% = 0.1192% or 11.92 bps.\n\nCredit spread = 306.38 bps − 11.92 bps = 294.46 bps.\n\nThese “building blocks” of the Romania bond yield are summarized below:",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 105,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "s − 11.92 bps = 294.46 bps.\n\nThese “building blocks” of the Romania bond yield are summarized below:\n\n [Figure: Decomposition of the bond yield into distinct components: benchmark yield, liquid spread, and credit spread. The precise measurement of each component provides insights into the factors contributing to the overall bond yield.] While IG debt investors are less likely to be impacted by default, they are more focused on spread risk—that is, the effect on prices and returns from changes in spreads. The price impact from spread changes is driven by two main factors: (1) the modified duration of the bond and (2) the magnitude of the spread change. The effect on return to the bondholder depends on the holding period used to calculate the return.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 106,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": ". The effect on return to the bondholder depends on the holding period used to calculate the return.\n\nIn the case of a small, instantaneous change in yield spread, the price impact can be approximated, as shown in Equation 3, by\n\nEquation 3 \n\n%∆PVFull = −AnnModDur × ∆Spread,\n\nwhere AnnModDur is the annualized modified duration and PVFull is the bond’s full price. Note that lower (higher) spreads have a positive (negative) impact on bond prices and thus returns.\n\nFor larger spread changes, the effect of convexity needs to be incorporated into the approximation, as seen in Equation 4:\n\nEquation 4 \n\n%∆PVFull = −(AnnModDur × ∆Spread) + ½AnnConvexity × (∆Spread)2,",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 107,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "as seen in Equation 4:\n\nEquation 4 \n\n%∆PVFull = −(AnnModDur × ∆Spread) + ½AnnConvexity × (∆Spread)2,\n\nwhere AnnConvexity is annualized convexity. Care is required to ensure convexity is properly scaled to be consistent with how the spread change is expressed. For option-free bonds, convexity should be scaled so it has the same order of magnitude as duration squared and the spread change is expressed as a decimal. For example, if a bond has duration of 5.0 and reported convexity of 0.235, then first re-scale convexity to 23.5, and then apply the formula. For a 1% increase in spread, the result would be\n\n%∆PVFull = (−5.0 × 0.01) + ½ × 23.5 × (0.01)2 = −0.048825 or −4.8825%.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 108,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "spread, the result would be\n\n%∆PVFull = (−5.0 × 0.01) + ½ × 23.5 × (0.01)2 = −0.048825 or −4.8825%.\n\nThe price impact of instantaneous spread changes is illustrated in Exhibit 10 using the two semiannual coupon BRWA bonds with a price of par highlighted in the preceding lessons:\n\n[Figure: Exhibit 10: Price Impact of Instantaneous Spread Changes]",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 109,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "ighted in the preceding lessons:\n\n[Figure: Exhibit 10: Price Impact of Instantaneous Spread Changes]\n\n| Tenor and Coupon | Settlement | Maturity | Modified Duration | Convexity |\n| --- | --- | --- | --- | --- |\n| 5-year, 3.20% | 15 October 2025 | 15 October 2030 | 4.58676 | 24.23895 |\n| 10-year, 6.20% | 15 October 2025 | 15 October 2035 | 7.29085 | 68.74440 |\nFrom the initial spread, in increments of 50 bps and for both wider and narrower spreads, the new price and actual return for each spread change are calculated. Moreover, the estimated returns without and then with the convexity term are presented. As shown, the approximation using only duration is reasonably accurate for small spread changes, but for larger changes, the convexity term generally provides a meaningful improvement, as in Exhibit 11.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 110,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "or larger changes, the convexity term generally provides a meaningful improvement, as in Exhibit 11.\n\n[Figure: Exhibit 11: Price Impact of Duration & Convexity for Given Spread Change]\n\n| 5-Year BRWA Bond | Scenarios |\n| --- | --- |\n| Spread (bps) | −100 | −50 | 0 | 50 | 100 |\n| Spread over 5-year UST (bps) | 0 | 50 | 100 | 150 | 200 |\n| Bond yield | 2.20% | 2.70% | 3.20% | 3.70% | 4.20% |\n| Actual bond price | 104.71 | 102.32 | 100.00 | 97.73 | 95.53 |\n| Actual return | 4.71% | 2.32% | — | −2.26% | −4.46% |\n| Approx. return: duration only | 4.58% | 2.29% | — | −2.29% | −4.59% |\n| Approx. return: duration & convexity | 4.70% | 2.32% | — | −2.26% | −4.46% |",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 111,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "— | −2.29% | −4.59% |\n| Approx. return: duration & convexity | 4.70% | 2.32% | — | −2.26% | −4.46% |\n\n| 10-Year BRWA Bond | Scenarios |\n| --- | --- |\n| Spread (bps) | −100 | −50 | 0 | 50 | 100 |\n| Spread over 10-Year UST (bps) | 100 | 150 | 200 | 250 | 300 |\n| Bond yield | 5.20% | 5.70% | 6.20% | 6.70% | 7.20% |\n| Actual bond price | 107.72 | 103.77 | 100.00 | 96.39 | 92.95 |\n| Actual return | 7.72% | 3.77% | — | −3.60% | −7.04% |\n| Approx return: duration only | 7.29% | 3.64% | — | −3.64% | −7.29% |\n| Approx return: duration & convexity | 7.63% | 3.73% | — | −3.55% | −6.94% |\n(Note: Assume 5-year UST: 2.20%, 10-year UST: 4.20% on the bond settlement date.)",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 112,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "−3.55% | −6.94% |\n(Note: Assume 5-year UST: 2.20%, 10-year UST: 4.20% on the bond settlement date.)\n\nNote the price change for a given spread change is higher for the longer-duration bond than for the shorter-duration bond. As with yield changes, longer-duration corporate bonds have “higher spread sensitivity,” meaning their prices, and returns, are more volatile with respect to spread changes.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 113,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "d sensitivity,” meaning their prices, and returns, are more volatile with respect to spread changes.\n\nAdditionally, investors must be compensated for greater uncertainty about an issuer’s future creditworthiness in longer-dated bonds. An investor might be confident in assessing issuer default risk in the near term; however, investor uncertainty grows over time due to factors that are increasingly difficult to forecast (e.g., poor management strategy or execution, technological obsolescence, natural or man-made disasters, corporate leveraging events).",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 114,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "execution, technological obsolescence, natural or man-made disasters, corporate leveraging events).\n\nExample 7 shows the impact on price of a bond due to changes in credit quality or liquidity. Here we apply the methodology from an earlier lesson to approximate modified duration and convexity. We estimated the modified duration by increasing and decreasing the yield-to-maturity by the same amount (ΔYield) to calculate corresponding bond prices PV+ and PV_ for a given initial price (PV0), as shown in Equation 5:\n\nEquation 5 \n\n $Annualized ModDur ≈ ((P V_−) − (P V_+))/(2 × (Δ Yield) × (P V_0))$  .",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 115,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "in Equation 5:\n\nEquation 5 \n\n $Annualized ModDur ≈ ((P V_−) − (P V_+))/(2 × (Δ Yield) × (P V_0))$  .\n\nThis approximate annualized modified duration (or ApproxModDur) includes the frequency of coupon payments and the periodicity of the yield-to-maturity in the bond price calculations. Recall that approximate annualized convexity (ApproxCon) uses similar inputs and may be calculated as follows.\n\nEquation 6 \n\n $ApproxCon = ((P V_−) + (P V_+) − [2 × (P V_0)])/((Δ Yield)^2 × (P V_0))$  .\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Decomposition of a Romanian Eurobond Yield",
+    "chunkIndex": 116,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "Show the price impact on the 4.625% 30-year Romania Eurobond versus a new shorter-term Romania bond (details below) if the spread changes due to changes in credit quality and/or liquidity. Show estimated price and return changes (using modified duration and convexity), approximate modified duration and convexity versus actual price changes and returns (using the Excel PRICE function), and discuss the results.\n\nOn 13 July 2021, Romania issued another EUR2 billion 1.75% Eurobond:\n\n• Coupon: 1.75% (annual)\n\n• Priced at 99.95% of par\n\n• Yield: 1.756%\n\n• Maturity date: 13 July 2030\n\n• Settlement date: 13 July 2021\n\n• Benchmark 10-year German bund yield: –0.292%\n\n(Note: ApproxModDur: 8.2600; ApproxCon: 79.2963.)",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Bond Price Sensitivity to Spread Changes",
+    "chunkIndex": 117,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "1\n\n• Benchmark 10-year German bund yield: –0.292%\n\n(Note: ApproxModDur: 8.2600; ApproxCon: 79.2963.)\n\nThe modified duration and convexity of this bond are computed using the approximation shown above. The spread sensitivity to changes in credit quality and/or bond liquidity on the settlement date are listed in the table below:",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Bond Price Sensitivity to Spread Changes",
+    "chunkIndex": 118,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "hanges in credit quality and/or bond liquidity on the settlement date are listed in the table below:\n\n| 2030 Bond | Scenarios |\n| --- | --- |\n| Spread change (bps) | –100 | –50 | 0 | 50 | 100 |\n| Spread (bps) | 105 | 155 | 205 | 255 | 305 |\n| Yield | 0.7561% | 1.2561% | 1.7561% | 2.2561% | 2.7561% |\n| Actual clean price | 108.617 | 104.179 | 99.950 | 95.919 | 92.077 |\n| Actual return | 8.67% | 4.23% | 0.00% | –4.03% | –7.88% |\n| Estimated price: ApproxModDur & ApproxCon | 108.602 | 104.177 | 99.950 | 95.921 | 92.090 |\n| Estimated return: ApproxModDur & ApproxCon | 8.66% | 4.23% | 0.00% | –4.03% | –7.86% |\nIn contrast, the 4.625% 30-year Eurobond has greater spread sensitivity as reflected by its higher modified duration and convexity:\n\n• Coupon: 4.625% (annual)\n\n• Traded at 125.13% of par",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Bond Price Sensitivity to Spread Changes",
+    "chunkIndex": 119,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "y its higher modified duration and convexity:\n\n• Coupon: 4.625% (annual)\n\n• Traded at 125.13% of par\n\n• Yield: 3.2373%\n\n• Maturity date: 3 April 2049\n\n• Settlement date: 13 July 2021\n\n• Benchmark 30-year German bund yield: 0.206%\n\n(Note: ApproxModDur: 17.2569; ApproxCon: 389.1376.)",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Bond Price Sensitivity to Spread Changes",
+    "chunkIndex": 120,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "• Benchmark 30-year German bund yield: 0.206%\n\n(Note: ApproxModDur: 17.2569; ApproxCon: 389.1376.)\n\n| 2049 Bond | Scenarios |\n| --- | --- |\n| Spread change (bps) | –100 | –50 | 0 | 50 | 100 |\n| Spread (bps) | 203 | 253 | 303 | 353 | 403 |\n| Yield | 2.2373% | 2.7373% | 3.2373% | 3.7373% | 4.2373% |\n| Actual clean price | 148.923 | 136.332 | 125.130 | 115.147 | 106.236 |\n| Actual return | 19.01% | 8.95% | 0.00% | –7.98% | –15.10% |\n| Estimated price: ApproxModDur & ApproxCon | 149.158 | 136.535 | 125.130 | 114.942 | 105.971 |\n| Estimated return: ApproxModDur & ApproxCon | 19.20% | 9.11% | 0.00% | –8.14% | –15.31% |\nThere are two main observations from the tables above:",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Bond Price Sensitivity to Spread Changes",
+    "chunkIndex": 121,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "| 19.20% | 9.11% | 0.00% | –8.14% | –15.31% |\nThere are two main observations from the tables above:\n\n• The estimated price changes and returns using modified duration and convexity are quite close to actual price changes and returns, especially for the shorter-duration 2030 bond. The longer a bond’s duration, the greater the discrepancy between estimated and actual price changes.\n\n• The 2049 bond is far more sensitive to spread changes than the 2030 bond. The longer the duration, the more sensitive a bond’s price is to changes in credit quality and bond liquidity.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Bond Price Sensitivity to Spread Changes",
+    "chunkIndex": 122,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "the duration, the more sensitive a bond’s price is to changes in credit quality and bond liquidity.\n\n [Figure: A line graph showing the relationship between spread change and price change for two bonds with different maturity dates. Green line represents the bond with a maturity date in 2049 and The blue line represents the bond with a maturity date in 2030.] Expand / Collapse Extended DescriptionThe relationship between price change and spread change can vary. When the price of a bond changes, it can affect the spread, which represents the difference between the bid and ask prices. If the price increases, the spread may narrow, and if the price decreases, the spread may widen. The specific relationship between price change and spread change depends on various factors and market conditions.Taking on more default risk in fixed income offers higher potential return but at the cost of higher volatility and less certainty of earning that return. The lower the credit quality, the higher the quoted yield. The realized yield, or return, will almost always differ because of changes in interest rates, coupon re-investment rates, holding period changes, and the credit-related risks discussed earlier. Additionally, the volatility of returns will vary by rating. Example 8 shows the impact on bond prices due to a credit downgrade.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Bond Price Sensitivity to Spread Changes",
+    "chunkIndex": 123,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "of returns will vary by rating. Example 8 shows the impact on bond prices due to a credit downgrade.\n\n[Figure: Example 8]",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Bond Price Sensitivity to Spread Changes",
+    "chunkIndex": 124,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "The 3.2% BRWA senior unsecured five-year note was originally offered with few covenants. Suppose that BRWA is downgraded by one notch by the rating agencies due to rising technological and environmental risk and BRWA’s focus on the legacy technology of internal combustion engines. Based on the current market environment, the differences in credit spread in the same industry due to the one-notch lower rating, applicable to the 2030 and 2035 bond tenors, are observed to be 1.0% and 2.2%, respectively.\n\nAssume that when the rating downgrade happens:\n\n|  | Modified Duration | Convexity |\n| --- | --- | --- |\n| 3.20% 2030s | 3.82250 | 20.22640 |\n| 6.20% 2035s | 6.57882 | 58.43082 |\nUsing Equation 3, the price impact on the 3.20% BRWA 2030 bond can be estimated as:",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Changes in BRWA Bond Price Following a Credit Downgrade",
+    "chunkIndex": 125,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "882 | 58.43082 |\nUsing Equation 3, the price impact on the 3.20% BRWA 2030 bond can be estimated as:\n\n%∆PVFull = −(AnnModDur × ∆Spread) + ½AnnConvexity × (∆Spread)2\n\n= −(3.82250 × 0.01) + ½(20.2264) × (0.01)2\n\n= −0.037214 or −3.7214%.\n\nFor the 6.20% BRWA 2035 bond, the price impact is estimated as:\n\n%∆PVFull = −(6.57882×0.022) + ½(58.43082) × (0.0220)2\n\n= −0.130594 or −13.0594%.\n\nAs in the earlier examples, the negative price impact on the longer-duration bond is expected to be much larger due to credit migration.\n\n[Figure: Question Set]\n\n• Which of the following statements best describes the relative performance of HY bonds over the economic cycle?\n\n• HY bonds often have lower correlation with IG bonds and default risk-free interest rates.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Changes in BRWA Bond Price Following a Credit Downgrade",
+    "chunkIndex": 126,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "cycle?\n\n• HY bonds often have lower correlation with IG bonds and default risk-free interest rates.\n\n• HY bond and equity prices tend to fluctuate similarly over the economic cycle, but HY bond returns exhibit more stability given their smaller income component versus stocks.\n\n• Economic recovery or improved issuer-specific performance often has a similar positive impact on HY and IG bond prices.\n\nSolution:\n\nA is correct. B is incorrect since HY exhibit more stability due to a higher income component versus stocks. C is incorrect since economic recovery or improved issuer-specific performance usually has a greater positive impact on HY versus IG bond prices.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Changes in BRWA Bond Price Following a Credit Downgrade",
+    "chunkIndex": 127,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "roved issuer-specific performance usually has a greater positive impact on HY versus IG bond prices.\n\n• A bond investor observes a bid/offer quote for a 5-year French government zero-coupon bond of 93.75/93.775. The bond’s liquidity spread is closest to:\n\n• 25 bps.\n\n• 5 bps.\n\n• 0.54 bps.\n\nSolution:\n\nC is correct. We first calculate the respective bid and offer yields as follows:\n\nBid yield:  $93.75 = (100)/((1 + r)^5)$ \n\nrbid = 1.2991%\n\nOffer yield:  $93.7755 = (100)/((1 + r)^5)$ \n\nroffer = 1.2937%\n\nThe liquidity spread of 0.54 bps (0.0054%) is equal to the difference in the bid yield and the offer yield (= 1.2991% − 1.2937%).",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Changes in BRWA Bond Price Following a Credit Downgrade",
+    "chunkIndex": 128,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "bps (0.0054%) is equal to the difference in the bid yield and the offer yield (= 1.2991% − 1.2937%).\n\n• Determine the correct answers to fill in the blanks: The longer a bond's duration, the __________ the discrepancy between estimated and actual price changes and the __________ sensitive a bond's price is to changes in credit quality and bond liquidity.\n\nSolution:\n\nThe longer a bond's duration, the greater the discrepancy between estimated and actual price changes and the more sensitive the bond's price is to changes in credit quality and bond liquidity.\n\n• For a bond with a modified duration of 4 and a convexity of 0.25, which of the following changes in credit spread would result in a price decrease closest to 7.5%?\n\n• 1% decrease\n\n• 1% increase\n\n• 2% increase\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Changes in BRWA Bond Price Following a Credit Downgrade",
+    "chunkIndex": 129,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  },
+  {
+    "text": "result in a price decrease closest to 7.5%?\n\n• 1% decrease\n\n• 1% increase\n\n• 2% increase\n\nSolution:\n\nThe correct answer is C, as shown by solving for ∆Spread in Equation 4:\n\n%∆PVFull = −(AnnModDur × ∆Spread) + ½AnnConvexity × (∆Spread)2\n\n− (4 × 0.02) + ½(25) × (0.02)2 = –0.075 or –7.5%.\n\nThe spread change is inversely related to the price effect, with a spread increase leading to a fall in bond price. Note that since duration was 4, we had to rescale the convexity from 0.25 to 25.",
+    "sectionPath": "Learning Outcome > 4.4. The Price Impact of Spread Changes > Changes in BRWA Bond Price Following a Credit Downgrade",
+    "chunkIndex": 130,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk"
+  }
+]

@@ -1,0 +1,893 @@
+[
+  {
+    "text": "A typical economy’s output of goods and services fluctuates around its long-term path. We now turn our attention to those recurring, cyclical fluctuations in economic output. Some of the factors that influence short-term changes in the economy—such as changes in population, technology, and capital—are the same as those that affect long-term sustainable economic growth. But forces that cause shifts in aggregate demand and aggregate supply curves—such as expectations, political developments, natural disasters, and fiscal and monetary policy decisions—also influence economies, particularly in the short run.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "s, and fiscal and monetary policy decisions—also influence economies, particularly in the short run.\n\nWe first describe a typical business cycle and its phases. While each cycle is different, analysts and investors need to be familiar with the typical cycle phases and what they mean for the expectations and decisions of businesses and households that influence the performance of sectors and companies. These behaviors also affect financial conditions and risk appetite, thus affecting the setting of expectations and choices of portfolio exposures to different investment sectors or styles.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "etting of expectations and choices of portfolio exposures to different investment sectors or styles.\n\nIn the lessons that follow, we describe credit cycles, introduce several theories of business cycles, and explain how different economic schools of thought interpret the business cycle and their recommendations with respect to it. We also discuss variables that demonstrate predictable relationships with the economy, focusing on those whose movements have value in predicting the future course of the economy. We then proceed to explain measures and features of unemployment and inflation.\n\n[Figure: Learning Module Overview]\n\n• Business cycles are recurrent expansions and contractions in economic activity affecting broad segments of the economy.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "recurrent expansions and contractions in economic activity affecting broad segments of the economy.\n\n• Classical cycle refers to fluctuations in the level of economic activity (e.g., measured by GDP in volume terms).\n\n• Growth cycle refers to fluctuations in economic activity around the long-term potential or trend growth level.\n\n• Growth rate cycle refers to fluctuations in the growth rate of economic activity (e.g., GDP growth rate).\n\n• The overall business cycle can be split into four phases: recovery, expansion, slowdown, and contraction.\n\n• In the recovery phase of the business cycle, the economy is going through the “trough” of the cycle, where actual output is at its lowest level relative to potential output.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "the “trough” of the cycle, where actual output is at its lowest level relative to potential output.\n\n• In the expansion phase of the business cycle, output increases, and the rate of growth is above average. Actual output rises above potential output, and the economy enters the so-called boom phase.\n\n• In the slowdown phase of the business cycle, output reaches its highest level relative to potential output (i.e., the largest positive output gap). The growth rate begins to slow relative to potential output growth, and the positive output gap begins to narrow.\n\n• In the contraction phase of the business cycle, actual economic output falls below potential economic output.\n\n• Credit cycles describe the changing availability—and pricing—of credit.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "otential economic output.\n\n• Credit cycles describe the changing availability—and pricing—of credit.\n\n• Strong peaks in credit cycles are closely associated with subsequent systemic banking crises.\n\n• Economic indicators are variables that provide information on the state of the overall economy.\n\n• Leading economic indicators have turning points that usually precede those of the overall economy.\n\n• Coincident economic indicators have turning points that usually are close to those of the overall economy.\n\n• Lagging economic indicators have turning points that take place later than those of the overall economy.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ing economic indicators have turning points that take place later than those of the overall economy.\n\n• A diffusion index reflects the proportion of a composite index of leading, lagging and coincident indicators that are moving in a pattern consistent with the overall index. Analysts often rely on these diffusion indexes to provide a measure of the breadth of the change in a composite index.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the business cycle and its phases\nBusiness cycles are recurrent expansions and contractions in economic activity affecting broad segments of the economy. In their 1946 book “Measuring Business Cycles”, Burns and Mitchell define the business cycle as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "heir 1946 book “Measuring Business Cycles”, Burns and Mitchell define the business cycle as follows:\n\nBusiness cycles are a type of fluctuation found in the aggregate economic activity of nations that organize their work mainly in business enterprises: a cycle consists of expansions occurring at about the same time in many economic activities, followed by similarly general recessions, contractions, and revivals which merge into the expansion phase of the next cycle; this sequence of events is recurrent but not periodic; in duration, business cycles vary from more than one year to 10 or 12 years.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "rrent but not periodic; in duration, business cycles vary from more than one year to 10 or 12 years.\n\nThis definition is rich with important insight. First, business cycles are typical of economies that rely mainly on business enterprises—therefore, not agrarian societies or centrally planned economies. Second, a cycle has an expected sequence of phases, alternating between expansion and contraction, or upswings and downturns. Third, such phases occur at about the same time throughout the economy. Finally, cycles are recurrent; they happen again and again over time but not in a periodic way; they do not all have the exact same intensity and duration. Exhibit 1 provides an illustration of the pattern of economic growth rate in developed markets.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ion. Exhibit 1 provides an illustration of the pattern of economic growth rate in developed markets.\n\n[Figure: Exhibit 1: Fluctuations of Growth in OECD Countries over Time]\n [Figure: Depiction of economic growth fluctuations over decades from 1965 to 2021, revealing quarterly variations in G D P growth rates. Offers insights into historical economic trends and cycles. The lowest point being negative 4 percent in 2008.] \n\nNote: The Organisation for Economic Co-Operation and Development (OECD) includes more than 30 large member countries.\n\nSource: OECD.Stat (https://stats.oecd.org), year-over-year change in quarterly GDP in OECD countries.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ource: OECD.Stat (https://stats.oecd.org), year-over-year change in quarterly GDP in OECD countries.\n\nBurns and Mitchell’s definition remains helpful. History never repeats itself in quite the same way, but it certainly does offer patterns that can be used when analyzing the present and forecasting the future. Business cycle analysis is a wide-ranging topic with conflicting perspectives held by industry participants.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Business cycles are recurring sequences of alternating upswings and downturns. The business cycle can be broken into phases in various ways. The most obvious way is to divide it into two primary segments: the expansion, or the upswing, and the contraction, or the downturn, with two key turning points, or peaks and troughs (see Exhibit 2 and Exhibit 3). These two periods are fairly easy to identify in retrospect. Subdividing the cycle more finely, however, becomes ambiguous, even in retrospect, because it requires identifying more nuanced changes, such as acceleration or deceleration of growth without a change in its direction. It thus is useful to divide the cycle into several phases distinguished through both economic and financial market characteristics. Our focus is on economic characteristics of the different phases, but we also will highlight their implication for the behavior of different segments of the financial markets.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle",
+    "chunkIndex": 12,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "so will highlight their implication for the behavior of different segments of the financial markets.\n\nThe timing of these periods will depend on the type of cycle. Before moving on to the description of the four distinct phases to which we will refer in the subsequent sections, we first explain the different cycle concepts that analysts should be aware of given the range of different opinions, interpretations, and descriptions that practitioners use.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle",
+    "chunkIndex": 13,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "• Classical cycle refers to fluctuations in the level of economic activity (e.g., measured by GDP in volume terms). The contraction phases between peaks and troughs are often short, whereas expansion phases are much longer. Exhibit 2 shows the classical cycle of economic activity. In practice, the classical cycle is not used extensively by academics and practitioners because it does not easily allow the breakdown of movements in GDP between short-term fluctuations and long-run trends. In addition, an absolute decline in activity between peaks and troughs does not occur frequently.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.1. Types of Cycles",
+    "chunkIndex": 14,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "s. In addition, an absolute decline in activity between peaks and troughs does not occur frequently.\n\n[Figure: Exhibit 2: Classical Cycle]\n [Figure: Classical cycle depicting fluctuations in the level of economic activity is shown. The contraction phases are the portions between the peaks and troughs. The contraction phases are short, and the expansion phases are longer.]",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.1. Types of Cycles",
+    "chunkIndex": 15,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ween the peaks and troughs. The contraction phases are short, and the expansion phases are longer.]\n\n• Growth cycle refers to fluctuations in economic activity around the long-term potential or trend growth level. The focus is on how much actual economic activity is below or above trend growth in economic activity. The dashed “wave” in the lower part of Exhibit 3 captures the fluctuation of actual activity from trend growth activity. Exhibit 3 shows “gaps” between actual and trend output. The growth cycle definition comes closest to how mainstream economists think: It dissects overall economic activity into a part driven by long-run trends and a part reflecting short-run fluctuations. Compared with the classical view of business cycles, peaks generally are reached earlier and troughs later in time. The time periods below and above trend growth are of similar length.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.1. Types of Cycles",
+    "chunkIndex": 16,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "lier and troughs later in time. The time periods below and above trend growth are of similar length.\n\n[Figure: Exhibit 3: Classical and Growth Cycles]\n [Figure: Graph depicting economic output, potential output, and growth cycle. The left vertical axis represents an index ranging from 0 to 115 for both actual and potential output, while the right vertical axis represents percentage deviation.]",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.1. Types of Cycles",
+    "chunkIndex": 17,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "r both actual and potential output, while the right vertical axis represents percentage deviation.]\n\n• Growth rate cycle refers to fluctuations in the growth rate of economic activity (e.g., GDP growth rate). Peaks and troughs are mostly recognized earlier than when using the other two definitions (see Exhibit 4). One advantage of this approach is that it is not necessary to first estimate a long-run growth path. Nevertheless, economists often refer to economic growth being above or below potential growth rate, reflecting upswings or downturns.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.1. Types of Cycles",
+    "chunkIndex": 18,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "fer to economic growth being above or below potential growth rate, reflecting upswings or downturns.\n\n[Figure: Exhibit 4: Classical, Growth, and Growth Rate Cycles]\n [Figure: Relationship between potential output, growth rate, and its cycle in classical cycle model. The graph has labels and markers to indicate the phases and turning points of the cycle. It used different colors, styles to distinguish the three variables.] \n\nNotes: The vertical lines indicate troughs and peaks when using either the classical, growth, or growth rate cycle definition of a business cycle. The growth cycle reflects the percentage deviation of output relative to its trend. The growth rates in the growth rate cycle are calculated as annualized month-over-month growth rates.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.1. Types of Cycles",
+    "chunkIndex": 19,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "In practice, the definitions of a business cycle are used interchangeably, which often causes confusion regarding how one labels the phases and their timing. The classical cycle definition is rarely used. In line with how most economists and practitioners view the cycle, we will generally be using the growth cycle concept in which business cycles can be thought of as fluctuations around potential output (the trend in potential output is shown as the upward sloping dotted line in Exhibit 3).",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.2. Practical Issues",
+    "chunkIndex": 20,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The overall business cycle can be split into four phases:\n\nRecovery: The economy is going through the “trough” of the cycle, where actual output is at its lowest level relative to potential output. Economic activity, including consumer and business spending, is below potential but is starting to increase, closing the negative output gap.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.3. Four Phases of the Cycle",
+    "chunkIndex": 21,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "business spending, is below potential but is starting to increase, closing the negative output gap.\n\nExpansion: The recovery gathers pace, output increases, and the rate of growth is above average. Actual output rises above potential output, and the economy enters the so-called boom phase. Consumers increase spending, and companies increase production, employment, and investment. Prices and interest rates may start increasing. As the expansion continues, the economy may start to experience shortages in factors of production. Overinvestment in productive capacity may lead companies to reduce further investment spending.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.3. Four Phases of the Cycle",
+    "chunkIndex": 22,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ion. Overinvestment in productive capacity may lead companies to reduce further investment spending.\n\nSlowdown: Output of the economy reaches its highest level relative to potential output (largest positive output gap). The growth rate begins to slow relative to potential output growth, and the positive output gap begins to narrow. Consumers remain optimistic about the economy, but companies may rely on overtime rather than using new hires to meet demand. Inflation slows at some point, and price levels may decrease.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.3. Four Phases of the Cycle",
+    "chunkIndex": 23,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "r than using new hires to meet demand. Inflation slows at some point, and price levels may decrease.\n\nContraction: Actual economic output falls below potential economic output. Consumer and business confidence declines. Companies reduce costs by eliminating overtime and reducing employment. The economy may experience declines in absolute economic activity; a recession; or if the fall in activity is particularly large, a depression. If the decline is moderate, this phase tends to be shorter than the expansion phase.\n\nExhibit 5 provides a summary of the key characteristics of each phase and describes how several important economic variables evolve through the course of a business cycle.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.3. Four Phases of the Cycle",
+    "chunkIndex": 24,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "nd describes how several important economic variables evolve through the course of a business cycle.\n\n[Figure: Exhibit 5: Business Cycle Phase Characteristics]\n [Figure: Graph shows Gap between Actual G D P and Trend G D P  with intervals. Depicts economic performance relative to long-term trend across different phases. Fluctuations in the growth rate of economic activity are shown. ]",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.3. Four Phases of the Cycle",
+    "chunkIndex": 25,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Expand / Collapse Extended DescriptionFour phases of a business are represented: In recovery phase, the economy is going through the trough of the cycle.  In the expansion phase, the recovery gathers momentum and economic activity rises above potential.  In the slowdown phase, the economic activity is above potential but starts to decrease.  In the contraction phase, the economic activity falls below potential. \n| Phase | Recovery | Expansion | Slowdown | Contraction |\n| --- | --- | --- | --- | --- |\n| Description | Economy going through a trough.  Negative output gap starts to narrow.  | Economy enjoying an upswing.  Positive output gap opens.  | Economy going through a peak.  Positive output gap starts to narrow.  | Economy weakens and may go into a recession.  Negative output gap opens.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.3. Four Phases of the Cycle",
+    "chunkIndex": 26,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ut gap starts to narrow.  | Economy weakens and may go into a recession.  Negative output gap opens. |\n| Activity levels: consumers and businesses | Activity levels are below potential but start to increase.  | Activity measures show above-average growth rates.  | Activity measures are above average but decelerating.  Moving to below-average rates of growth.  | Activity measures are below potential.  Growth is lower than normal.  |\n| Employment | Layoffs slow.  Businesses rely on overtime before moving to hiring.  Unemployment remains higher than average.  | Businesses move from using overtime and temporary employees to hiring.  Unemployment rate stabilizes and starts falling.  | Business continue hiring but at a slower pace.  Unemployment rate continues to fall but at decreasing rates.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.3. Four Phases of the Cycle",
+    "chunkIndex": 27,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "continue hiring but at a slower pace.  Unemployment rate continues to fall but at decreasing rates. | Businesses first cut hours, eliminate overtime, and freeze hiring, followed by outright layoffs.  Unemployment rate starts to rise.  |\n| Inflation | Inflation remains moderate.  | Inflation picks up modestly.  | Inflation further accelerates.  | Inflation decelerates but with a lag.",
+    "sectionPath": "Learning Outcome > 2.1. Phases of the Business Cycle > 2.1.3. Four Phases of the Cycle",
+    "chunkIndex": 28,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The behavior of businesses and households is key to the cycle and frequently incorporates leads and lags relative to what are established as turning points. For example, at the beginning of an expansion phase, companies may want to fully use their existing workforce and wait to hire new employees until they are sure that the economy is indeed growing. However, gradually all economic variables are going to revert toward their normal range of values (e.g., GDP growth will be close to potential, or average, growth).",
+    "sectionPath": "Learning Outcome > 2.2. Leads and Lags in Business and Consumer Decision Making",
+    "chunkIndex": 29,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Many economic variables and sectors of the economy have distinctive cyclical patterns. Knowledge of these patterns can offer insight into likely cyclical directions overall, or it can be particularly applicable to an investment strategy that requires more specific rather than general cyclical insights for investment success.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior",
+    "chunkIndex": 30,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "When asset markets expect the end of a recession and the beginning of an expansion phase, risky assets will be repriced upward. When an expansion is expected, the markets will start incorporating higher profit expectations into the prices of corporate bonds and stocks. Typically, equity markets will hit a trough about three to six months before the economy bottoms out and well before the economic indicators turn up. Indeed, as we will see later, the equity market is classified as a leading indicator of the economy.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.1. Recovery Phase",
+    "chunkIndex": 31,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "When an economy’s expansion is well-established, a later part of an expansion, referred to as a “boom,” often follows. The boom is an expansionary phase characterized by economic growth “testing the limits” of the economy, strong confidence, profit, and credit growth. For example, companies may expand so much that they have difficulty finding qualified workers and will compete with other prospective employers by raising wages and continuing to expand capacity, relying on strong cash flows and borrowing. The government or central bank may step in if it is concerned about the economy overheating.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.2. Expansion Phase",
+    "chunkIndex": 32,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "During the boom, the riskiest assets will often have substantial price increases. Safe assets, such as government bonds that were more highly prized during recession, may have lower prices and thus higher yields. In addition, investors may fear higher inflation, which also contributes to higher nominal yields.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.3. Slowdown Phase",
+    "chunkIndex": 33,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "During contraction, investors place relatively high values on such safer assets as government securities and shares of companies with steady (or growing) positive cash flows, such as utilities and producers of staple goods. Such preferences reflect the fact that the marginal utility of a safe income stream increases in periods when employment is insecure or declining.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.4. Contraction Phase",
+    "chunkIndex": 34,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ginal utility of a safe income stream increases in periods when employment is insecure or declining.\n\n[Figure: When Do Recessions Begin and End?]\nA simple and commonly referred to rule is the following: A recession has started when a country or region experiences two consecutive quarters of negative real GDP growth. Real GDP growth is a measure of the “real” or “inflation-adjusted” growth of the overall economy. This rule can be misleading because it does not indicate a recession if real GDP growth is negative in one quarter, slightly positive the next quarter, and again negative in the next quarter. Many analysts question this result. This issue is why some countries have statistical and economic committees that apply the principles stated by Burns and Mitchell to several macroeconomic variables—not just real GDP growth—as a basis to identify business cycle peaks and troughs. The National Bureau of Economic Research (NBER) is an organization that dates business cycles in the United States. Interestingly, the economists and statisticians on NBER’s Business Cycle Dating Committee analyze numerous time series of data focusing on employment, industrial production, and sales. Because the data are available with a delay (preliminary data releases can be revised even several years after the period they refer to), it also means that the Committee’s determinations may take place well after the business cycle turning points have occurred. As we will see later in the reading, practical indicators may help economists understand in advance if a cyclical turning point is about to happen.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.4. Contraction Phase",
+    "chunkIndex": 35,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "indicators may help economists understand in advance if a cyclical turning point is about to happen.\n\n• Which of the following rules is most likely to be used to determine whether the economy is in a recession?\n\n• The central bank has run out of foreign reserves.\n\n• Real GDP has two consecutive quarters of negative growth.\n\n• Economic activity experiences a significant decline in two business sectors.\n\nSolution:\n\nB is correct. GDP is a measure of economic activity for the whole economy. Changes in foreign reserves or a limited number of sectors may not have a material impact on the whole economy.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.4. Contraction Phase",
+    "chunkIndex": 36,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "foreign reserves or a limited number of sectors may not have a material impact on the whole economy.\n\n• Suppose you are interested in forecasting earnings growth for a company active in a country where no official business cycle dating committee (such as the NBER) exists. The variables you are most likely to consider to identify peaks and troughs of a country’s business cycle are:\n\n• inflation, interest rates, and unemployment.\n\n• stock market values and money supply.\n\n• unemployment, GDP growth, industrial production, and inflation.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.4. Contraction Phase",
+    "chunkIndex": 37,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "lues and money supply.\n\n• unemployment, GDP growth, industrial production, and inflation.\n\nSolution:\n\nC is correct. Unemployment, GDP growth, industrial production, and inflation are measures of economic activity. The discount rate, the monetary base, and stock market indexes are not direct measures of economic activities. The first two are determined by monetary policy, which react to economic activities, whereas the stock market indexes tend to be forward looking or leading indicators of the economy.\n\n[Figure: Question Set]\n\n• The characteristic business cycle patterns of trough, expansion, peak, and contraction are:\n\n• periodic.\n\n• recurrent.\n\n• of similar duration.\n\nSolution:\n\nB is correct. The stages of the business cycle occur repeatedly over time.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.4. Contraction Phase",
+    "chunkIndex": 38,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "lar duration.\n\nSolution:\n\nB is correct. The stages of the business cycle occur repeatedly over time.\n\n• During the contraction phase of a business cycle, it is most likely that:\n\n• inflation indicators are stable.\n\n• aggregate economic activity relative to potential output is decreasing.\n\n• investor preference for government securities declines.\n\nSolution:\n\nB is correct. The net trend during contraction is negative.\n\n• An economic peak is most closely associated with:\n\n• accelerating inflation.\n\n• stable unemployment.\n\n• declining capital spending.\n\nSolution:\n\nA is correct. Inflation is rising at peaks.",
+    "sectionPath": "Learning Outcome > 2.3. Market Conditions and Investor Behavior > 2.3.4. Contraction Phase",
+    "chunkIndex": 39,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe credit cycles\nWhereas business cycles mostly use GDP as a measure of economic activity, a body of literature has emerged in which cyclical developments of financial variables are analyzed separately. This is most commonly done in terms of credit and property prices. Credit cycles describe the changing availability—and pricing—of credit. They describe growth in private sector credit (availability and usage of loans), which is essential for business investments and household purchases of real estate. Therefore, they are connected to real economic activity captured by business cycles that describe fluctuations in real GDP.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "nected to real economic activity captured by business cycles that describe fluctuations in real GDP.\n\nWhen the economy is strong or improving, the willingness of lenders to extend credit, and on favorable terms, is high. Conversely, when the economy is weak or weakening, lenders pull back, or “tighten” credit, by making it less available and more expensive. This frequently contributes to the decline of such asset values as real estate, causing further economic weakness and higher defaults. This is because of the importance of credit in the financing of construction and the purchase of property. Credit cycles are a subset of a wider family of so-called financial cycles, a topic that goes beyond the scope of our coverage.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Financial factors were for a long time not prominent on the radar screens of macroeconomists. Monetary and financial phenomena were largely seen as a veil that could be ignored when trying to understand the economy. But loose private sector credit is considered to have contributed to several financial crises, such as the Latam crisis of the 1980s; the Mexican, Brazilian, and Russian crises of the 1990s; the Asian crisis of 1997–1998; and the Global Financial Crisis of 2008–2009. Expansive credit conditions often lead to asset price and real estate bubbles that burst when capital market outflows and drawdowns occur mostly because of weaker fundamentals.",
+    "sectionPath": "Learning Outcome > 3.1. Applications of Credit Cycles",
+    "chunkIndex": 42,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "s that burst when capital market outflows and drawdowns occur mostly because of weaker fundamentals.\n\nIt is recognized that in a world with financial frictions, business cycles can be amplified, with deeper recessions and more extensive expansions because of changes in access to external financing. In line with this belief, it is found that the duration and magnitude of recessions and recoveries are often shaped by linkages between business and credit cycles. In particular, recessions accompanied by financial disruption episodes (notably, house and equity price busts), tend to be longer and deeper. Recoveries combined with rapid growth in credit, risk-taking, and house prices tend to be stronger.",
+    "sectionPath": "Learning Outcome > 3.1. Applications of Credit Cycles",
+    "chunkIndex": 43,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Recoveries combined with rapid growth in credit, risk-taking, and house prices tend to be stronger.\n\nFinancial variables tend to co-vary closely with each other and can often help explain the size of an economic expansion or contraction, but they are not always synchronized with the traditional business cycle. Credit cycles tend to be longer, deeper, and sharper than business cycles. Although the length of a business cycle varies from peak to trough, the average length of a credit cycle is mostly found to be longer than that of the business cycle. Exhibit 6 illustrates how credit cycles can be visualized.",
+    "sectionPath": "Learning Outcome > 3.1. Applications of Credit Cycles",
+    "chunkIndex": 44,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "e longer than that of the business cycle. Exhibit 6 illustrates how credit cycles can be visualized.\n\n[Figure: Visualizing Financial Cycles]\nIn an October 2019 working paper titled “Predicting Recessions: Financial Cycle versus Term Spread,” the Bank for International Settlements (BIS) provided a visual presentation of credit cycles, which is reproduced in Exhibit 6. It shows that such cycles tend to boom before recessions.\n\n[Figure: Exhibit 6: BIS Visualization of Financial Cycles]\n [Figure: A visual representation of credit cycles showing that credit cycles of the U S A and U K  tend to boom before recessions such as the credit to G D P ratio and real house prices.]",
+    "sectionPath": "Learning Outcome > 3.1. Applications of Credit Cycles",
+    "chunkIndex": 45,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "A and U K  tend to boom before recessions such as the credit to G D P ratio and real house prices.]\n\nNotes: Credit cycles are measured by a (composite) proxy calculated from variables that include credit-to-GDP ratio and real house prices. The axis on the right shows the year-on-year change in the proxy.\n\nSource: Bank for International Settlement (BIS) Material (available on the BIS website: www.bis.org).",
+    "sectionPath": "Learning Outcome > 3.1. Applications of Credit Cycles",
+    "chunkIndex": 46,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Investors pay attention to the stage in the credit cycle because (1) it helps them understand developments in the housing and construction markets; (2) it helps them assess the extent of business cycle expansions as well as contractions, particularly the severity of a recession if it coincides with the contraction phase of the credit cycle; and (3) it helps them better anticipate policy makers’ actions. Whereas monetary and fiscal policy traditionally concentrate on reducing the volatility of business cycles, macroprudential stabilization policies that aim to dampen financial booms have gained importance. This is further stressed by findings that strong peaks in credit cycles are closely associated with subsequent systemic banking crises.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 3.2. Consequences for Policy",
+    "chunkIndex": 47,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "redit cycles are closely associated with subsequent systemic banking crises.\n\n[Figure: Question Set]\n\n• A senior portfolio manager at Carnara Asset Management explains her analysis of business cycles to a junior analyst. She makes two statements:\n\n• Statement 1\n\nBusiness cycles measure activity by GDP, whereas credit cycles combine a range of financial variables, such as the amount of and pricing of credit.\n\n• Statement 2\n\nCredit cycles and business cycles are unrelated and serve different purposes.\n\n• Only Statement 1 is true.\n\n• Only Statement 2 is true.\n\n• Both statements are true.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Consequences for Policy",
+    "chunkIndex": 48,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "s.\n\n• Only Statement 1 is true.\n\n• Only Statement 2 is true.\n\n• Both statements are true.\n\nSolution:\n\nA is correct. Only Statement 1 is true. Statement 2 is not true because researchers have found linkages between financial and business cycles that help explain the magnitude of business cycle expansions and contractions depending on the state of the credit cycle.\n\n• With which sector of the economy would analysts most commonly associate credit cycles?\n\n• Exports\n\n• Construction and purchases of property\n\n• Food retail\n\nSolution:\n\nB is correct. Credit cycles are associated with availability of credit, which is important in the financing of construction and the purchase of property.\n\n• The reason analysts follow developments in the availability of credit is that:",
+    "sectionPath": "Learning Outcome > 3.2. Consequences for Policy",
+    "chunkIndex": 49,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "chase of property.\n\n• The reason analysts follow developments in the availability of credit is that:\n\n• loose private sector credit may contribute to the extent of asset price and real estate bubbles and subsequent crises.\n\n• loose credit helps reduce the extent of asset price and real estate bubbles.\n\n• credit cycles are of same length and depth as business cycles.\n\nSolution:\n\nA is correct. Studies have shown that loose credit conditions contribute to the extent of asset price and real estate bubbles that tend to be followed by crises.",
+    "sectionPath": "Learning Outcome > 3.2. Consequences for Policy",
+    "chunkIndex": 50,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe how resource use, consumer and business activity, housing sector activity, and external trade sector activity vary over the business cycle and describe their measurement using economic indicators\nThis lesson provides a broad overview of how the use of resources needed to produce goods and services typically evolves during a business cycle. We start by focusing on circumstances of firms and explore some of the links between fluctuations in inventory, employment, and investment in physical capital with economic fluctuations.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The pattern of hiring and employment is shown in Exhibit 7 . When the economy enters contraction, companies reduce costs and eliminate overtime. They may try to retain workers rather than reduce employment only to increase it later. Finding and training new workers is costly, and it may be more cost efficient to keep workers on the payroll even if they are not fully utilized. Companies may also benefit from an implicit bond of loyalty between a company and its workers, boosting productivity in the process. In prolonged contractions, companies will start reducing costs more aggressively—terminating consultants, advertising campaigns, and workers beyond the strict minimum. Capacity utilization will be low, and few companies will invest in new equipment. Companies will try to liquidate their inventories of unsold products. In addition, banks will be reluctant to lend because bankruptcy risks are perceived to be higher, adding to the weakness in the economy.",
+    "sectionPath": "Learning Outcome > 4.1. The Workforce and Company Costs",
+    "chunkIndex": 52,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "to lend because bankruptcy risks are perceived to be higher, adding to the weakness in the economy.\n\nDecreases in aggregate demand are likely to depress wages or wage growth as well as prices of inputs and capital goods. After a while, all of these input prices will be relatively low. In addition, interest rates may be cut to try to revive the economy.\n\nAs prices and interest rates decrease, consumers and companies may begin to purchase more and aggregate demand may begin to rise. This stage is the turning point of the business cycle: Aggregate demand starts to increase and economic activity increases.",
+    "sectionPath": "Learning Outcome > 4.1. The Workforce and Company Costs",
+    "chunkIndex": 53,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "[Figure: Exhibit 7: Business Cycle Phases—Levels of Employment]\n [Figure: A line graph showing the gap between actual GDP and trend GDP over time, with labels for the peak, trough and stages of the business cycle. ] Expand / Collapse Extended DescriptionFour phases of a business are represented: In recovery phase, the economy is going through the trough of the cycle.  In the expansion phase, the recovery gathers momentum and economic activity rises above potential.  In the slowdown phase, the economic activity is above potential but starts to decrease.  In the contraction phase, the economic activity falls below potential.",
+    "sectionPath": "Learning Outcome > 4.1. The Workforce and Company Costs",
+    "chunkIndex": 54,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "tial but starts to decrease.  In the contraction phase, the economic activity falls below potential.\n| Phase | Recovery | Expansion | Slowdown | Contraction |\n| --- | --- | --- | --- | --- |\n| Description of activity levels | Economy starts at trough and output below potential.  Activity picks up, and gap starts to close.  | Economy enjoys an upswing, with activity measures showing above-average growth rates.  | Economy at peak.  Activity above average but decelerating.  The economy may experience shortages of factors of production as demand may exceed supply.  | Economy goes into a contraction, (recession, if severe).  Activity measures are below potential.  Growth is lower than normal.  |\n| Employment | Layoffs slow.  Businesses rely on overtime before moving to hiring.",
+    "sectionPath": "Learning Outcome > 4.1. The Workforce and Company Costs",
+    "chunkIndex": 55,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "r than normal.  |\n| Employment | Layoffs slow.  Businesses rely on overtime before moving to hiring. Unemployment remains higher than average.  | Businesses move from using overtime and temporary employees to hiring.  Unemployment rate stabilizes and starts falling.  | Businesses continue hiring but at a slower pace.  Unemployment rate continues to fall but at slowly decreasing rates.  | Businesses first cut hours, eliminate overtime, and freeze hiring, followed by outright layoffs.  Unemployment rate starts to rise.",
+    "sectionPath": "Learning Outcome > 4.1. The Workforce and Company Costs",
+    "chunkIndex": 56,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Capital spending—spending on tangible goods, such as property, plant, and equipment—typically fluctuates with the business cycle. Because business profits and cash flows are sensitive to changes in economic activity, capital spending is also highly sensitive to changes in economic activity. In fact, investment is one of the most procyclical and volatile components of GDP. Company spending decisions are driven by business conditions, expectations, and levels of capacity utilization, all of which fluctuate over the cycle. With regard to efficiency, firms will run “lean production” to generate maximum output with the fewest number of workers at the end of contractions. Exhibit 8 provides a description of capital spending over the cycle. Note that new orders statistics include orders that will be delivered over several years. For example, it is common for airlines to order 40 airplanes to be delivered over five years. Where relevant, analysts use “core” orders that exclude defense and aircrafts for a better understanding of the economy’s trend.",
+    "sectionPath": "Learning Outcome > 4.2. Fluctuations in Capital Spending",
+    "chunkIndex": 57,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "“core” orders that exclude defense and aircrafts for a better understanding of the economy’s trend.\n\n[Figure: Exhibit 8: Capital Spending during the Economic Cycle]",
+    "sectionPath": "Learning Outcome > 4.2. Fluctuations in Capital Spending",
+    "chunkIndex": 58,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "| Phase of the Cycle | Business conditions and expectations | Capital spending | Examples |\n| --- | --- | --- | --- |\n| Recovery | Excess capacity during trough, low utilization, little need for capacity expansion.  Interest rates tend to be low—supporting investment.  | Low but increasing as companies start to enjoy better conditions.  Capex focus on efficiency rather than capacity.  Upturn most pronounced in orders for light producer equipment.  Typically, the orders initially reinstated are for equipment with a high rate of obsolescence, such as software, systems, and technological hardware.  | Software, systems, and hardware (high rates of obsolescence) orders placed or re-instated first.  |\n| Expansion | Companies enjoy favorable conditions.",
+    "sectionPath": "Learning Outcome > 4.2. Fluctuations in Capital Spending",
+    "chunkIndex": 59,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "lescence) orders placed or re-instated first.  |\n| Expansion | Companies enjoy favorable conditions. Capacity utilization increases from low levels.  Over time, productive capacity may begin to limit ability to respond to demand.  Growth in earnings and cash flow gives businesses the financial ability to increase investment spending.  | Customer orders and capacity utilization increase.  Companies start to focus on capacity expansion.  The composition of the economy’s capacity may not be optimal for the current structure of demand, necessitating spending on new types of equipment.  Orders precede actual shipments, so orders for capital equipment are a widely watched indicator of the future direction of capital spending.  | Heavy and complex equipment, warehouses, and factories.",
+    "sectionPath": "Learning Outcome > 4.2. Fluctuations in Capital Spending",
+    "chunkIndex": 60,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "the future direction of capital spending.  | Heavy and complex equipment, warehouses, and factories. A company may need warehouse space in locations different from where existing facilities are located.  |\n| Slowdown | Business conditions at peak, with healthy cash flow.  Interest rates tend to be higher—aimed at reducing overheating and encouraging investment slowdown.  | New orders intended to increase capacity may be an early indicator of the late stage of the expansion phase.  Companies continue to place new orders as they operate at or near capacity.  | Fiber-optic overinvestment in the late 1990s that peaked with the “technology, media, telecoms bubble. ” |\n| Contraction | Companies experience fall in demand, profits, and cash flows.",
+    "sectionPath": "Learning Outcome > 4.2. Fluctuations in Capital Spending",
+    "chunkIndex": 61,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": ", telecoms bubble. ” |\n| Contraction | Companies experience fall in demand, profits, and cash flows. | New orders halted, and some existing orders canceled (no need to expand).  Initial cutbacks may be sharp and exaggerate the economy’s downturn.  As the general cyclical bust matures, cutbacks in spending on heavy equipment further intensify the contraction.  Maintenance scaled back.  | Technology and light equipment with short lead times get cut first.  Cuts in construction and heavy equipment follow.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 4.2. Fluctuations in Capital Spending",
+    "chunkIndex": 62,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "• Levels of capacity utilization are one of the factors that determine companies’ aggregate need for additional capital expenditure. Which of the following is another factor that affects the capital expenditure decision?\n\n• The rate of unemployment\n\n• The composition of the economy’s capacity in relation to how it can satisfy demand\n\n• The ability to reinstate orders canceled during the contraction stage\n\nSolution:\n\nB is correct. The composition of the current productive capacity may not be optimal of the current structure of demand. C is incorrect because the ability to re-instate canceled orders is a matter that is relevant once the decision to increase capital expenditure is made.\n\n• Orders for technology and light equipment decline before construction projects in a contraction because:",
+    "sectionPath": "Learning Outcome > 4.2. Fluctuations in Capital Spending > Capital Spending",
+    "chunkIndex": 63,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "rs for technology and light equipment decline before construction projects in a contraction because:\n\n• businesses are uncertain about cyclical directions.\n\n• equipment orders are easier to cancel than large construction projects.\n\n• businesses value light equipment less than structures and heavy machinery.\n\nSolution:\n\nB is correct. Because it usually takes much longer to plan and complete large construction projects than it takes to plan and complete equipment orders, construction projects may be less influenced by business cycles.",
+    "sectionPath": "Learning Outcome > 4.2. Fluctuations in Capital Spending > Capital Spending",
+    "chunkIndex": 64,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The aggregate size of inventories is small relative to the size of the economy, but their accumulation and cutbacks by businesses can occur with substantial speed and frequency. Changing inventories reflect differences between the growth (or decline) in sales and the growth (or decline) in production. A key indicator in this area is the inventory–sales ratio that measures the inventories available for sale to the level of sales. Analysts pay attention to inventories to gauge the position of the economy in the cycle. Exhibit 9 shows how production, sales, and inventories typically move through the phases of a cycle.\n\n[Figure: Exhibit 9: Inventories throughout the Cycle]",
+    "sectionPath": "Learning Outcome > 4.3. Fluctuations in Inventory Levels",
+    "chunkIndex": 65,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "typically move through the phases of a cycle.\n\n[Figure: Exhibit 9: Inventories throughout the Cycle]\n\n| Phase of the Cycle | Recovery | Expansion | Slowdown | Contraction |\n| --- | --- | --- | --- | --- |\n| Sales and production | Decline in sales slows. Sales subsequently recover. Production upturn follows but lags behind sales growth. Over time, production approaches normal levels as excess inventories from the downturn are cleared. | Sales increase. Production rises fast to keep up with sales growth and to replenish inventories of finished products. This increases the demand for intermediate products. “Inventory rebuilding or restocking stage.” | Sales slow faster than production; inventories increase. Economic slowdown leads to production cutbacks and order cancellations. | Businesses produce at rates below the sales volumes necessary to dispose of unwanted inventories. |\n| Inventory–sales ratio | Begins to fall as sales recovery outpaces production. | Ratio stable. | Ratio increases. Signals weakening economy. | Ratio begins to fall back to normal. |",
+    "sectionPath": "Learning Outcome > 4.3. Fluctuations in Inventory Levels",
+    "chunkIndex": 66,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Ratio stable. | Ratio increases. Signals weakening economy. | Ratio begins to fall back to normal. |\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 4.3. Fluctuations in Inventory Levels",
+    "chunkIndex": 67,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "• Although a small part of the overall economy, changes in inventories can influence economic growth measures significantly because they:\n\n• reflect general business sentiment.\n\n• tend to move forcefully up or down.\n\n• determine the availability of goods for sale.\n\nSolution:\n\nB is correct. Inventory levels can fluctuate dramatically over the business cycle.\n\n• Inventories tend to rise when:\n\n• inventory–sales ratios are low.\n\n• inventory–sales ratios are high.\n\n• economic activity begins to rebound.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.3. Fluctuations in Inventory Levels > Inventory Fluctuation",
+    "chunkIndex": 68,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "tios are low.\n\n• inventory–sales ratios are high.\n\n• economic activity begins to rebound.\n\nSolution:\n\nA is correct. When the economy starts to recover, sales of inventories can outpace production, which results in low inventory–sales ratios. Companies then need to accumulate more inventories to restore the ratio to normal level. C is incorrect because in the early stages of a recovery, inventories are likely to fall as sales increase faster than production.\n\n• Inventories will often fall early in a recovery because:\n\n• businesses need profit.\n\n• sales outstrip production.\n\n• businesses ramp up production because of increased economic activity.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.3. Fluctuations in Inventory Levels > Inventory Fluctuation",
+    "chunkIndex": 69,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "trip production.\n\n• businesses ramp up production because of increased economic activity.\n\nSolution:\n\nB is correct. The companies are slow to increase production in the early recovery phase because they first want to confirm the recession is over. Increasing output also takes time after the downsizing during the recession.\n\n• In a recession, companies are most likely to adjust their stock of physical capital by:\n\n• selling it at fire sale prices.\n\n• not maintaining equipment.\n\n• quickly canceling orders for new construction equipment.\n\nB is correct. Physical capital adjustments to downturns come through aging of equipment plus lack of maintenance.\n\n• The inventory–sales ratio is most likely to be rising:\n\n• as a contraction unfolds.\n\n• partially into a recovery.",
+    "sectionPath": "Learning Outcome > 4.3. Fluctuations in Inventory Levels > Inventory Fluctuation",
+    "chunkIndex": 70,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "–sales ratio is most likely to be rising:\n\n• as a contraction unfolds.\n\n• partially into a recovery.\n\n• near the top of an economic cycle.\n\nC is correct. Near the top of a cycle, sales begin to slow before production is cut, leading to an increase in inventories relative to sales.",
+    "sectionPath": "Learning Outcome > 4.3. Fluctuations in Inventory Levels > Inventory Fluctuation",
+    "chunkIndex": 71,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Economic indicators are variables that provide information on the state of the overall economy. They are statistics or data readings that reflect economic circumstances of a country, group of countries, region, or sector. Economic indicators are used by policy makers and analysts to understand and assess the existing condition of the economy and its position in the cycle. They also can be used to help predict or confirm the turning points in the cycle. Such knowledge allows analysts to better predict the financial and market performance of stocks and bonds of issuers operating in different sectors of the economy with different sensitivity to the economic cycle.",
+    "sectionPath": "Learning Outcome > 4.4. Economic Indicators",
+    "chunkIndex": 72,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Economic indicators are often classified according to whether they lag, lead, or coincide with changes in an economy’s growth.\n\n• Leading economic indicators have turning points that usually precede those of the overall economy. They are believed to have value for predicting the economy’s future state, usually near term.\n\n• Coincident economic indicators have turning points that are usually close to those of the overall economy. They are believed to have value for identifying the economy’s present state.\n\n• Lagging economic indicators have turning points that take place later than those of the overall economy. They are believed to have value in identifying the economy’s past condition and only change after a trend has been established.",
+    "sectionPath": "Learning Outcome > 4.5. Types of Indicators",
+    "chunkIndex": 73,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "alue in identifying the economy’s past condition and only change after a trend has been established.\n\nExhibit 10 provides an illustration of several leading, lagging, and coincident indicators. The leading indicators observed at a point in time labeled as time “1” indicate the direction of the of the activity (output) at a future point in time, such as time “2.” The lagging indicators, released around time “3,” refer to and help confirm what the state of the economy was at time “2.”\n\n[Figure: Exhibit 10: Types of Economic Indicators]\n [Figure: Level of economic activity versus time graph. The x-axis depicts 3 different times 1,2 and 3. The level of economic activity is indicated on the y-axis. Types of economic indicators are leading, lagging and coincident indicators.]",
+    "sectionPath": "Learning Outcome > 4.5. Types of Indicators",
+    "chunkIndex": 74,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "icated on the y-axis. Types of economic indicators are leading, lagging and coincident indicators.]\n\n* Leading indicators will be explored in the subsequent section.",
+    "sectionPath": "Learning Outcome > 4.5. Types of Indicators",
+    "chunkIndex": 75,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "An economic indicator either consists of a single variable, like industrial production or the total value of outstanding building permits, or can be a composite of different variables that all tend to move together. The latter are regularly labeled composite indicators. Traditionally, most composite indicators to measure the cyclical state of the economy consist of up to a dozen handpicked variables published by organizations like the OECD or national research institutes. The exact variables combined into these composites vary from one economy to the other. In each case, however, they bring together various economic and financial measures that have displayed a consistently leading, coincident, or lagging relationship to that economy’s general cycle.",
+    "sectionPath": "Learning Outcome > 4.6. Composite Indicators",
+    "chunkIndex": 76,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The Conference Board, a US industry research organization, publishes a composite leading indicator known as The Conference Board Leading Economic Index (LEI), which consists of 10 component parts (it uses the classical business cycle as the underlying concept). Exhibit 11 presents the 10 components used in the LEI. In addition to naming the indicators, it offers a general description of why each measure is leading the business cycle.\n\n[Figure: Exhibit 11: Index of Leading Economic Indicators, United States]\n [Figure: The index is a diffusion index that measures the percentage of components that are rising in a period, how it is survey based, and how it aggregates the information from six leading indices that reflect the strength of the manufacturing sector.]",
+    "sectionPath": "Learning Outcome > 4.7. Leading Indicators",
+    "chunkIndex": 77,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Exhibit 12 shows a simplified process that an analyst could use to identify business cycle phases. The conclusions then can be used to make investment decisions—for example, to decide in what sectors companies are likely to see improving or deteriorating cash flows, which could affect the investment performance of the equity and debt securities issued by the companies. Note that the order of the steps does not have to follow this particular sequence.\n\n[Figure: Exhibit 12: Use of Statistics to Identify Business Cycle Phase]\n\n• Step 1\n\n• Data release: Analyst notes an increase in the reported level of consumer instalment debt to income.\n\n• Analysis: The above indicator normally lags cyclical upturns.\n\n• Possible conclusion: Initial evidence that an upturn has been underway.\n\n• Step 2",
+    "sectionPath": "Learning Outcome > 4.8. Using Economic Indicators",
+    "chunkIndex": 78,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "clical upturns.\n\n• Possible conclusion: Initial evidence that an upturn has been underway.\n\n• Step 2\n\n• Data release: Industrial Production Index and non-farm payrolls (employees on non-agricultural payrolls) are moving higher.\n\n• Analysis: These coincident indicators suggest activity is picking up.\n\n• Possible conclusion: Further evidence that expansion is underway.\n\n• Step 3\n\n• Observation: Equity market index has been trending higher. Equity index is a leading indicator. Analyst checks the aggregate LEI Index.\n\n• Analysis: If the aggregate LEI is moving higher too, evidence suggests that recovery is underway. Confirmation that output is moving higher.\n\nOr\n\n• If aggregate LEI is not moving higher, analyst cannot draw conclusions about recovery.",
+    "sectionPath": "Learning Outcome > 4.8. Using Economic Indicators",
+    "chunkIndex": 79,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "For about 30 countries and several aggregates, such as the EU and G–7, the OECD calculates OECD Composite Leading Indicator (CLI), which gauges the state of the business cycle in the economy using the growth cycle concept. One of the interesting features of OECD CLI is that the underlying methodology is consistent across several countries. Therefore, it can be compared more easily to see how each region is faring. Exhibit 13 shows the eight components of CLI used by the OECD. As is usually the case with leading indicators, some data are based on surveys whereas others are based on reported market or economic data.",
+    "sectionPath": "Learning Outcome > 4.9. Other Composite Leading Indicators",
+    "chunkIndex": 80,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "cators, some data are based on surveys whereas others are based on reported market or economic data.\n\n[Figure: Exhibit 13: OECD Euro Area CLI Components]\n [Figure: The illustration showcases the 8 key components used by the OECD to construct the Composite Leading Indicator for the Euro Area.]",
+    "sectionPath": "Learning Outcome > 4.9. Other Composite Leading Indicators",
+    "chunkIndex": 81,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "8 key components used by the OECD to construct the Composite Leading Indicator for the Euro Area.]\n\nExpand / Collapse Extended DescriptionThe components include both survey-based indices, such as the Manufacturing P M I and Business Activity Expectations Index, as well as indicators derived from economic surveys, including Economic Sentiment, Residential Building Permits, Capital Goods Orders, Euro Stoxx Equity Index, M2 Money Supply, and the Interest Rate Spread.The parallels that can be drawn between many of these components and those used in the United States are clear, but the Euro area includes a services component in its business activity measures that the United States lacks. Additionally, the Euro area forgoes many of the overtime and employment gauges that the United States includes. The OECD CLI for Japan is again similar, but it does include labor market indicators (unlike the Euro area) and it adds a measure of business failures not included in the other two.",
+    "sectionPath": "Learning Outcome > 4.9. Other Composite Leading Indicators",
+    "chunkIndex": 82,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ors (unlike the Euro area) and it adds a measure of business failures not included in the other two.\n\n[Figure: Germany: The ifo Survey]\nThe German ifo survey is a widely used index capturing business climate in Germany and is published monthly. Exhibit 14 shows how the index moved ahead of quarterly-reported year-over-year changes in German GDP. It also shows an uptick in 2018 despite the GDP growth downturn. These indicators are useful, but they are not foolproof.\n\n[Figure: Exhibit 14: Business Climate Survey and GDP]\n [Figure: Graph displaying the relationship between G D P and the I F O index from 2007 to 2021. The x-axis represents years. The left vertical axis is presented in percentages (Y O Y growth), while the right vertical axis is depicted in an index format.]",
+    "sectionPath": "Learning Outcome > 4.9. Other Composite Leading Indicators",
+    "chunkIndex": 83,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ented in percentages (Y O Y growth), while the right vertical axis is depicted in an index format.]\n\nExpand / Collapse Extended DescriptionThe I F O index is represented as a line, showing its trend over the years. Notably, its lowest point is observed around 2020, indicating a significant decline. The G D P is presented as bars, with its lowest value occurring between 2008 and 2009 due to the financial crisis. The highest G D P value, reaching 6 percent, is evident between 2010 and 2011, reflecting a period of robust growth.Sources: The ifo Institute and the Federal Statistical Office of Germany.",
+    "sectionPath": "Learning Outcome > 4.9. Other Composite Leading Indicators",
+    "chunkIndex": 84,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The composite indicators for region- or country-specific business cycles often make use of economic tendency surveys. These monthly or quarterly surveys carried out by central banks, research institutes, statistical offices, and trade associations are conducted among either businesses, consumers, or experts. The mostly qualitative questions posed are often on the state of their finances, level of activity, and confidence in the future.",
+    "sectionPath": "Learning Outcome > 4.10. Surveys",
+    "chunkIndex": 85,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "ons posed are often on the state of their finances, level of activity, and confidence in the future.\n\nCIRET (a forum for leading economists and institutions that conducts and analyzes business and consumer survey data), the United Nations, the OECD, and the European Commission operate at different regional levels to harmonize and exchange knowledge regarding these business tendency and consumer surveys. The Directorate-General for Economic and Financial Affairs (DG ECFIN) publishes fully harmonized results for different sectors of the EU member and applicant economies. The Bank of Japan carries out similar surveys and releases the findings in what is called the “Tankan Report.” These diverse sources multiply within and across economies. Over the past decade, so-called purchasing managers indexes along similar lines, albeit with often much smaller survey samples, have been introduced in a wide range of countries and regions, including Europe and China.",
+    "sectionPath": "Learning Outcome > 4.10. Surveys",
+    "chunkIndex": 86,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "samples, have been introduced in a wide range of countries and regions, including Europe and China.\n\nThese economic tendency surveys are often aggregated into or are a part of composite indicators. IHS Markit publishes a global Purchasing Managers’ Index (PMI) indicator using results of its national business surveys (see Exhibit 13). A global consumer confidence indicator is published by The Conference Board. Some other institutions collect national survey data and calculate supranational results. For example, the OECD publishes a business confidence indicator and a consumer confidence indicator for the OECD aggregate in its report “Main Economic Indicators.” In addition, the European Commission calculates various survey-based indicators for the EU, reflecting the situation in Europe. Based on economic tendency surveys and using the growth rate cycle concept, the Swiss Economic Institute (Konjunkturforschungsstelle or KOF) and Fundação Getúlio Vargas (FGV), based in Rio de Janeiro, Brazil, publish a coincident and a leading indicator for the world economy called the Global Economic Barometers. These barometers incorporate hundreds of survey variables from around the world.",
+    "sectionPath": "Learning Outcome > 4.10. Surveys",
+    "chunkIndex": 87,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "The vast increase in this information and academic developments regarding the use of big(ger) data have in recent years increased the number of variables that go into these composite indicators. For instance, using a statistical technique called principal components analysis, the Federal Reserve Bank of Chicago computes the Chicago Fed National Activity Index (CFNAI) using 85 monthly macroeconomic series. These series cover industrial production, personal income, capital utilization, employment by sectors, housing starts, retail sales, and so on. Principal components analysis extracts the underlying trend that is common to most of these variables, thus distilling the essence of the US business cycle. Similarly, the Bank of Italy in conjunction with the Centre for Economic Policy Research (CEPR) produces the EuroCOIN statistic, which is also based on principal component analysis. More than 100 macroeconomic series are included in EuroCOIN. EuroCOIN also includes data derived from surveys, interest rates, and other financial variables.",
+    "sectionPath": "Learning Outcome > 4.11. The Use of Big Data in Economic Indicators",
+    "chunkIndex": 88,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Policy makers and market practitioners use real-time monitoring of economic and financial variables to continuously assess current conditions. To overcome the publication delays (e.g., GDP numbers are published with a substantial delay) and forecast the “present,” they make use of a large variety of data—such as financial market transactions, data from the usage of the large amounts of timely internet searches, and electronic payment data—to provide estimates for key low-frequency (monthly or quarterly) economic indicators. This process produces a nowcast, which is an estimate of the current state, and we refer to the process of producing such an estimate as nowcasting. It can be applied to various macroeconomic variables of interest, such as GDP growth, inflation, or unemployment.",
+    "sectionPath": "Learning Outcome > 4.12. Nowcasting",
+    "chunkIndex": 89,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "Nowcasts are produced by a number of entities in investment banking and asset management for their internal or client use, but they are also published by institutions, such as the Atlanta Fed (the Federal Reserve Bank of Atlanta, one of the 12 Federal Reserve Banks in the United States). According to the Atlanta Fed, “GDPNow” is “best viewed as a running estimate of real GDP growth based on available data for the current measured quarter.” The objective is to forecast GDP for the current quarter (which will not be released until after quarter-end) in real time based on data as they are released throughout the quarter. To do this, the Atlanta Fed attempts to use the same methodology and data as will be used by the US Bureau of Economic Analysis (BEA) to estimate GDP, replacing data that have not yet been released with forecasts based on the data already observed. As the quarter progresses, more of the actual data will have been observed. GDPNow should, at least on average, converge to what will be released by the BEA as their “advance” estimate of quarterly GDP about four weeks after quarter-end.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 90,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "released by the BEA as their “advance” estimate of quarterly GDP about four weeks after quarter-end.\n\n[Figure: Diffusion Index of Economic Indicators]\nIn the United States, The Conference Board also compiles a monthly diffusion index of the leading, lagging, and coincident indicators. The diffusion index reflects the proportion of the index’s components that are moving in a pattern consistent with the overall index. Analysts often rely on these diffusion indexes to provide a measure of the breadth of the change in a composite index.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 91,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "y on these diffusion indexes to provide a measure of the breadth of the change in a composite index.\n\nFor example, The Conference Board tracks the growth of each of the 10 constituents of its LEI, assigning a value of 1.0 to each indicator that rises by more than 0.05 percent during the monthly measurement period, a value of 0.5 for each component indicator that changes by less than 0.05 percent, and a value of 0 for each component indicator that falls by more than 0.05 percent. These assigned values, which of course differ in other indexes in other countries, are then summed and divided by 10 (the number of components). To make the overall measure resemble the more familiar indexes, the Board multiplies the result by 100.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 92,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "make the overall measure resemble the more familiar indexes, the Board multiplies the result by 100.\n\nA simple numerical example will help explain. Say, for ease of exposition, the indicator has only four component parts: stock prices, money growth, orders, and consumer confidence. In one month, stock prices rise 2.0 percent, money growth rises 1.0 percent, orders are flat, and consumer confidence falls by 0.6 percent. Using The Conference Board’s assigned values, these would contribute respectively: 1.0 + 1.0 + 0.5 + 0 to create a numerator of 2.5. When divided by four (the number of components) and multiplied by 100, it generates an indicator of 62.5 for that month.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 93,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "(the number of components) and multiplied by 100, it generates an indicator of 62.5 for that month.\n\nAssume that the following month stock prices fall 0.8 percent, money grows by 0.5 percent, orders pick up 0.5 percent, and consumer confidence grows 3.5 percent. Applying the appropriate values, the components would add to 0 + 1.0 + 1.0 + 1.0 = 3.0. Divided by the number of components and multiplied by 100, it yields an index value of 75. The 20.0 percent increase in the index value means more components of the composite index are rising. Given this result, an analyst can be more confident that the higher composite index value actually represents broader movements in the economy. In general, a diffusion index does not reflect outliers in any component (like a straight arithmetic mean would do) but instead tries to capture the overall change common to all components.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 94,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "arithmetic mean would do) but instead tries to capture the overall change common to all components.\n\n[Figure: Question Set]\n\n• Leading, lagging, and coincident indicators are:\n\n• the same worldwide.\n\n• based on historical cyclical observations.\n\n• based on Keynesian or Monetarist theory.\n\nSolution:\n\nB is correct. The recognition of economic indicators is based on empirical observations for an economy.\n\n• A diffusion index:\n\n• measures growth.\n\n• reflects the consensus change in economic indicators.\n\n• is roughly analogous to the indexes used to measure industrial production.\n\nSolution:\n\nB is correct. The diffusion indexes are constructed to reflect the common trends embedded in the movements of all the indicators included in such an index.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 95,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "reflect the common trends embedded in the movements of all the indicators included in such an index.\n\n• In the morning business news, a financial analyst, Kevin Durbin, learned that average hourly earnings had increased last month. The most appropriate action for Durbin is to:\n\n• call his clients to inform them of a good trading opportunity today.\n\n• examine other leading indicators to see any confirmation of a possible turning point for the economy.\n\n• use the news in his research report as a confirmation for his belief that the economy has recovered from a recession.\n\nSolution:\n\nB is correct. Financial analysts need to synthesize the information from various indicators in order to gather a reliable reading of the economic trends.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 96,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "he information from various indicators in order to gather a reliable reading of the economic trends.\n\n• The following table shows the trends in various economic indicators in the two most recent quarters:\n\n| Economic Indicator | Trend |\n| --- | --- |\n| Interest rate spread between long-term government bonds and overnight borrowing rate | Narrowing |\n| New orders for capital goods | Declining |\n| Residential building permits | Declining |\n| Employees on non-agricultural payrolls | Turned from rising to falling |\n| Manufacturing and trade sales | Stable |\n| Average duration of unemployment | Small decline |\n| Change in unit labor costs | Rising |\nGiven the information, this economy is most likely experiencing a:\n\n• continuing recession.\n\n• peak in the business cycle.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 97,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  },
+  {
+    "text": "this economy is most likely experiencing a:\n\n• continuing recession.\n\n• peak in the business cycle.\n\n• strong recovery out of a trough.\n\nSolution:\n\nB is correct. The first three indicators are leading indicators, and all of them are indicating an impending recession, which means the economy has reached the peak in this cycle. Non-agricultural payrolls and manufacturing and trade sales are coincident indicators. The trends in these two variables further indicate that the economy may begin to decline. The trends in the last two indicators—both lagging indicators—indicate that the economy may either continue to grow or it may be close to a peak. Aggregating the signals given by all three groups of economic indicators, it appears the economy may be near the peak of a business cycle.",
+    "sectionPath": "Learning Outcome > 4.13. GDPNow",
+    "chunkIndex": 98,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles"
+  }
+]

@@ -1,0 +1,1136 @@
+[
+  {
+    "text": "Prior Learning Modules have shown the funding technique of securitization can be backed by diverse types of assets, including loans and receivables as well as residential or commercial mortgages. A unifying principle in all asset-backed security (ABS) structures is that their underlying cash flows can be reconfigured into various tranches, each with its particular payment pattern to investors and associated risks. The advantage of this targeted partitioning includes a reduction in the variability of cash flows and the reallocation of risks, such as default and early repayment across specific tranches, with associated returns. Overall, ABS securitization provides risk transfer, flexibility to issuers and investors, and efficiency of capital allocation.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "to issuers and investors, and efficiency of capital allocation.\n\n[Figure: Learning Module Overview]\n\n• Covered bonds are issued by financial institutions as senior debt obligations. Backed by a segregated pool of assets typically consisting of commercial or residential mortgages, or public sector assets, these assets remain on the issuer’s balance sheet.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "r residential mortgages, or public sector assets, these assets remain on the issuer’s balance sheet.\n\n• Non-mortgage ABS are securitizations that remove the pool of assets from the original issuer’s balance sheet. They are generally collateralized by non-amortizing loans, such as credit card receivables, that retain their original loan value during a specific period of their life before the stated maturity date, known as the lockout or revolving period. During this time, principal that is repaid is reinvested to replenish the collateral pool.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "g period. During this time, principal that is repaid is reinvested to replenish the collateral pool.\n\n• Collateralized debt obligation (CDO) is a generic term describing securitization backed by diversified collateral pools of non-mortgage debt (such as bonds or loans) that redistribute segmented cash flows to investors. The CDO’s tranches receive the cash flows according to an order of priority, with senior claims having lower bond-like payouts and junior claims receiving potentially higher but more variable returns.\n\n• The most common CDO structure is a collateralized loan obligation (CLO) and is subject to uniquely complex non-linear risks in cases of collateral defaults.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "bligation (CLO) and is subject to uniquely complex non-linear risks in cases of collateral defaults.\n\n• Credit tranching, which involves creating distinct senior and subordinated bond classes (“tranches”), offers credit protection for the more senior bond classes in a securitization. Senior bond classes are paid from the underlying asset pool before subordinated tranches; subordinated bond classes absorb any cash flow losses resulting from defaults in the asset pool before senior tranches.\n\n• Creating a set of bond classes allows investors to choose the level of risk, expected maturity, and the associated returns they prefer. Each bond class created in a securitization is typically rated based on both the quality of the underlying collateral and the seniority of the class.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "pically rated based on both the quality of the underlying collateral and the seniority of the class.\n\n[Figure: Learning Module Self-Assessment]\n\n• Which of the following types of descriptive information is typically excluded from an ABS term sheet?\n\n• Conditions for early amortization\n\n• Market values of the tranche notes\n\n• Aggregate amount of collateral pool assets\n\nSolution:\n\nThe correct answer is B. The term sheet typically provides the face value of the tranche notes at the time of the transaction, not their market value. Both A and C are incorrect as these items are typically included in the term sheet.\n\n• After the lockout period for ABS with non-amortizing collateral, how are the cash flows for loan repayments directed?",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "period for ABS with non-amortizing collateral, how are the cash flows for loan repayments directed?\n\n• All of the principal is reinvested to acquire additional loans.\n\n• Part of the principal is reinvested if the collateral pool is depleted.\n\n• No principal is reinvested, and all is distributed to different tranches.\n\nSolution:\n\nThe correct answer is C. When the lockout period is over and the amortization period starts, any principal that is repaid will not be reinvested in new loans but will be distributed to the different tranches.\n\n• The prevailing CDO structure is the:\n\n• CLO.\n\n• CMO.\n\n• Structured finance CDO.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "nches.\n\n• The prevailing CDO structure is the:\n\n• CLO.\n\n• CMO.\n\n• Structured finance CDO.\n\nSolution:\n\nThe correct answer is A. Collateralized loan obligations (CLOs) have a collateral pool composed of loans. B is incorrect because while similar, CMOs are based on mortgages. C is incorrect because it is based on a portfolio of other CDOs.\n\n• Which of the following statements about CLOs is accurate?\n\n• The CLO replicates the firm’s capital structure.\n\n• Purchases of a CLO’s collateral are funded by issuing equity.\n\n• A CLO’s junior tranche earns a potentially higher yield than comparable corporate bonds.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "A CLO’s junior tranche earns a potentially higher yield than comparable corporate bonds.\n\nSolution:\n\nThe correct answer is A. Fundamentally, a CLO replicates the capital structure of the firm. B is incorrect because CLO collateral purchases rely on funds obtained from the issuance of debt. C is incorrect because it is the senior of mezzanine tranches that earn a potentially higher yield than comparable corporate bonds.\n\n• Which of the following aspects of their transaction structures is most likely shared by solar ABS, CLOs, and covered bonds?\n\n• A pre-funding period\n\n• An unstable collateral pool\n\n• A diversity of default exposures\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "• A pre-funding period\n\n• An unstable collateral pool\n\n• A diversity of default exposures\n\nSolution:\n\nThe correct answer is B. All these ABS lack a stable initial asset pool and require ongoing collateral management. A is incorrect because a pre-funding period is used by solar ABS post transaction to acquire additional qualifying assets that meet certain eligibility criteria. C is incorrect because covered bonds have only one bond class with its associated default exposure in its cover pool.\n\n• Which internal credit enhancement involves creating bond classes that differ in how they share any losses resulting from defaults in the collateral pool?\n\n• Subordination\n\n• Overcollateralization\n\n• Cash collateral accounts\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "he collateral pool?\n\n• Subordination\n\n• Overcollateralization\n\n• Cash collateral accounts\n\nSolution:\n\nThe correct answer is A. Subordination or credit tranching in the securitization transaction involves creating more than one bond class or tranche, and the bond classes differ in how they share any losses resulting from defaults in the collateral pool. B is incorrect because overcollateralization is an internal credit enhancement in which the collateral underlying the transaction is larger than the face value of the issued bonds, so that even if defaults are in the pool, the transaction has sufficient cushion to continue paying principal and interest payments on the bonds. C is incorrect because it is a type of external, not internal, credit enhancement.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "nts on the bonds. C is incorrect because it is a type of external, not internal, credit enhancement.\n\n• Which of the following statements about covered bonds is incorrect?\n\n• The LTV on the mortgages included in the transactions must meet certain standards to be eligible for inclusion in the pool.\n\n• Covered bond transactions typically involve collateral underlying the transaction that is less than the face value of the issued bonds.\n\n• Redemption regimes exist to align the covered bond’s cash flows with the original maturity schedule in the event of default of a covered bond’s sponsor.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "with the original maturity schedule in the event of default of a covered bond’s sponsor.\n\nSolution:\n\nThe correct answer is B. Covered bond transactions typically involve collateral underlying the transaction, which exceeds the face value of the issued bonds referred to as overcollateralization. A is incorrect because it is a correct statement. The loan to value (LTV) on the mortgages included in the transactions must meet certain standards to be eligible for inclusion in the pool. If a mortgage fails to meet the LTV criteria, it is replaced with another mortgage that meets the criteria. C is incorrect because it is a correct statement. Redemption regimes exist to align the covered bond’s cash flows as closely as possible with the original maturity schedule in the event of default of a covered bond’s financial sponsor.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "e with the original maturity schedule in the event of default of a covered bond’s financial sponsor.\n\n• Which of the following bonds experiences a bond default and accelerated bond payments if payments are not made according to the original schedule?\n\n• Soft-bullet covered bonds\n\n• Hard-bullet covered bonds\n\n• Conditional pass-through covered bonds\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "llet covered bonds\n\n• Hard-bullet covered bonds\n\n• Conditional pass-through covered bonds\n\nSolution:\n\nThe correct answer is B. For hard-bullet covered bonds, if payments do not occur according to the original schedule, a bond default is triggered and bond payments are accelerated. A is incorrect because soft-bullet covered bonds delay the bond default and payment acceleration of bond cash flows until a new final maturity date, which is usually up to a year after the original maturity date. C is incorrect because conditional pass-through covered bonds convert to pass-through securities after the original maturity date if all bond payments have not been made.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe characteristics and risks of covered bonds and how they differ from other asset-backed securities\nCovered bonds, which we touched on in earlier readings, are senior debt obligations issued by a financial institution and backed by a segregated pool of assets that typically consist of commercial or residential mortgages, or public sector assets. Covered bonds that are backed by ships and commercial aircraft have also been issued.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "sector assets. Covered bonds that are backed by ships and commercial aircraft have also been issued.\n\nThe covered bond (or Pfandbrief in German) originated over 250 years ago in Prussia and has been adopted by issuers in Europe, Asia, and Australia. Each country or jurisdiction specifies eligible collateral and structures permissible in the covered bond market, and the European Union is taking steps to harmonize these elements among its member states. Exhibit 1 provides a typical structure for a covered bond transaction.\n\n[Figure: Exhibit 1: Covered Bond Transaction Structure]\n [Figure: In the context of covered bonds, the issuer is the entity that issues the bonds and has the obligation to repay the investors.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "nds, the issuer is the entity that issues the bonds and has the obligation to repay the investors.]\n\nExpand / Collapse Extended DescriptionThe cover pool refers to the specific assets that are used as collateral to secure the bonds. Covered bond investors are the individuals who invest in these bonds, expecting regular interest payments and the return of their principal. An asset monitor oversees the quality and performance of the assets in the cover pool to ensure the safety and stability of the covered bonds.Covered bonds are similar to ABS. However, the loans remain on the issuer’s balance sheet and are ringfenced into a separate cover pool. The investors in the covered bonds have dual recourse in case of bankruptcy: first on the ringfenced loans in the cover pool that underlie the covered bond transaction, and second on the unencumbered assets of the issuing institution.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "rlie the covered bond transaction, and second on the unencumbered assets of the issuing institution.\n\nCovered bond transactions financing environmental remediation projects and investments in renewable energy production and infrastructure are increasingly popular. The cover pools for these green covered bonds are largely made up of mortgages to green buildings, which can be identified through various green building certification standards.\n\nTypical covered bond terms issued by Commercial Finance Partners are found in Exhibit 2. The mortgages underlying the transaction remain on its balance sheet.\n\n[Figure: Exhibit 2: Covered Bond Term Sheet]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "nderlying the transaction remain on its balance sheet.\n\n[Figure: Exhibit 2: Covered Bond Term Sheet]\n\n| Issue of EUR30 Million 2.00% Prospectus Summary |\n| --- |\n| Issuer: | Commercial Finance Partners AG |\n| Issue Size: | EUR30,000,000 |\n| Tranche Size: | EUR30,000,000 |\n| Interest Rate: | 2.00%, payable annually on June 30. |\n| Settlement Date: | [T + 3 Business Days] |\n| Maturity Date: | [Twenty Years from Settlement Date] |\n| The Collateral: | Security in a pool of prime, fully amortizing mortgages. |\n| LTV Cut-off: | 80% |\n| Format: | Soft bullet |\nCovered bonds usually consist of one bond class per cover pool. Another important feature lies in the dynamic nature of the cover pool. The assets in the pool are monitored by a third party for performance and adherence to underwriting standards. Moreover, the covered bond issuer must replace any prepaid or non-performing assets (i.e., assets that do not generate the promised cash flows) to ensure sufficient cash flows until the maturity of the covered bond.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ate the promised cash flows) to ensure sufficient cash flows until the maturity of the covered bond.\n\nCovered bonds offer two additional tools to mitigate the risks of investors. First, covered bond transactions typically involve collateral underlying the transaction which exceeds the face value of the issued bonds, referred to as overcollateralization. For instance, Germany requires that all covered loan collateral pools are overcollateralized by at least 2% of the economic value of the outstanding covered bonds and some German issuers voluntarily overcollateralize their covered bond issues. Second, the loan to value (LTV) on the mortgages included in the transactions must meet certain standards to be eligible for inclusion in the pool. If a mortgage fails to meet the LTV criteria, it is replaced with another mortgage that meets the criteria.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "rtgage fails to meet the LTV criteria, it is replaced with another mortgage that meets the criteria.\n\nRedemption regimes exist to align the covered bond’s cash flows as closely as possible with the original maturity schedule in the event of default of a covered bond’s financial sponsor. For example, in the case of hard-bullet covered bonds, if payments do not occur according to the original schedule, a bond default is triggered and bond payments are accelerated. Soft-bullet covered bonds delay the bond default and payment acceleration of bond cash flows until a new final maturity date, which is usually up to a year after the original maturity date. Conditional pass-through covered bonds, in contrast, convert to pass-through securities after the original maturity date if all bond payments have not yet been made.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ass-through securities after the original maturity date if all bond payments have not yet been made.\n\nCovered bonds have remained a relatively stable and reliable source of funding over time because of their dual recourse nature, strict eligibility criteria, dynamic cover pool, and redemption regimes in the event of sponsor default. As a result, covered bonds usually carry lower credit risks and offer lower yields than otherwise similar ABS.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "“Ultimately, covered bonds and ABS are complements, not substitutes. ABS are a vehicle for packaging and selling exposure to private credit risk, with the promise of the higher returns that holding such risk entails. Covered bonds are a means for banks to raise long-term funding at a lower cost than if they issued unsecured debt. The assets underlying a covered bond simply enhance the issuer’s promise to pay back the loan and are not intended to offer exposure to the underlying pool of assets. “These differences between the two instruments are reflected in their payment structure: ABS typically pay floating interest rates and pass through any early payments; covered bonds typically pay a fixed interest rate and mature on a fixed date, like any other type of bond.",
+    "sectionPath": "Learning Outcome > Comparing Covered Bonds and ABS at Banks",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "d bonds typically pay a fixed interest rate and mature on a fixed date, like any other type of bond.\n\n“Although there may be disadvantages to banks selling the loans that they originate, there are also advantages. Securitization increases the financial system’s capacity to lend in a way that covered bonds do not. By moving loans off the originating bank’s balance sheet, securitization reduces the amount of capital (reserves) that the bank must hold to back its loans. As a result, banks can make more loans with the same amount of capital. Covered bonds, which keep the loans on the banks’ balance sheets, do not offer this benefit.”",
+    "sectionPath": "Learning Outcome > Comparing Covered Bonds and ABS at Banks",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "pital. Covered bonds, which keep the loans on the banks’ balance sheets, do not offer this benefit.”\n\nSource: Brett W. Fawley and Luciana Juvenal, “Coming to America: Covered Bonds?” Federal Reserve Bank of St. Louis Economic Synopses 20 (July 2012). https://research.stlouisfed.org/publications/economic-synopses/2012/07/27/coming-to-america-covered-bonds/.\n\n[Figure: Question Set]\n\n• Determine whether the following statement is true or false, and explain your reasoning.\n\nIn covered bond transactions, loans in the cover pool stay on the issuer’s balance sheet.\n\nSolution:\n\nTrue. While covered bonds are similar to ABS, the loans composing the covered bond collateral remain on the issuer’s balance sheet and are ringfenced into a separate cover pool.",
+    "sectionPath": "Learning Outcome > Comparing Covered Bonds and ABS at Banks",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "bond collateral remain on the issuer’s balance sheet and are ringfenced into a separate cover pool.\n\n• Determine the correct answers to fill in the blanks: To further _______ investor risks, covered bond transactions are typically _______ to some _______ percentage of their cover pool’s economic value.\n\nSolution:\n\nTo further reduce investor risks, covered bond transactions are typically overcollateralized to some greater percentage of their cover pool’s economic value.\n\n• Identify the covered bond type that corresponds to its correct characteristic:\n\n• New form with payment lapse\n\n• Quickest triggering of defaults\n\n• New maturity date with payment lapse\n\n| A. Hard-bullet |  |\n| --- | --- |\n| B. Soft-bullet |  |\n| C. Conditional pass-through |  |\n\nSolution:",
+    "sectionPath": "Learning Outcome > Comparing Covered Bonds and ABS at Banks",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": ". Hard-bullet |  |\n| --- | --- |\n| B. Soft-bullet |  |\n| C. Conditional pass-through |  |\n\nSolution:\n\n| A. Hard-bullet | ii. Quickest triggering of defaults |\n| --- | --- |\n| B. Soft-bullet | iii. New maturity date with payment lapse |\n| C. Conditional pass-through | i. New form with payment lapse |\n\n• ii is correct. With hard-bullet bonds, if payments do not occur according to the original schedule, a bond default is triggered and bond payments are accelerated.\n\n• iii is correct. Soft-bullet bonds delay the bond default and payment acceleration of bond cash flows until a new final maturity date, which is usually up to a year after the original maturity date.",
+    "sectionPath": "Learning Outcome > Comparing Covered Bonds and ABS at Banks",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ows until a new final maturity date, which is usually up to a year after the original maturity date.\n\n• i is correct. Conditional pass-through bonds convert to pass-through securities after the original maturity date if all bond payments have not yet been made.\n\n• Which of the following statements about covered bonds is correct?\n\n• Covered bonds have a single recourse nature.\n\n• Covered bonds have lower credit risk and offer lower yields than otherwise similar ABS.\n\n• Covered bonds are removed from the issuer’s balance sheet and are ringfenced into a separate cover pool.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Comparing Covered Bonds and ABS at Banks",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "re removed from the issuer’s balance sheet and are ringfenced into a separate cover pool.\n\nSolution:\n\nThe correct answer is B. Covered bonds have remained a relatively stable and reliable source of funding over time because of their dual recourse nature, strict eligibility criteria, dynamic cover pool, and redemption regimes in the event of sponsor default. As a result, covered bonds usually carry lower credit risks and offer lower yields than otherwise similar ABS.",
+    "sectionPath": "Learning Outcome > Comparing Covered Bonds and ABS at Banks",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "t, covered bonds usually carry lower credit risks and offer lower yields than otherwise similar ABS.\n\nA is incorrect because covered bonds have a dual recourse nature. The investors in the covered bonds have dual recourse in case of bankruptcy: first on the ringfenced loans in the cover pool that underlie the covered bond transaction, and second on the unencumbered assets of the issuing institution. C is incorrect because the loans remain on the issuer’s balance sheet and are ringfenced into a separate cover pool.",
+    "sectionPath": "Learning Outcome > Comparing Covered Bonds and ABS at Banks",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe typical credit enhancement structures used in securitizations\nA simple securitization transaction may involve the sale of only one class of ABS: Let us call this class Bond Class A. Returning to the Bright Wheel Automotive (BRWA) and Car Loan Trust (CLT) hypothetical example, CLT may raise EUR1,000 million by issuing 1,000,000 certificates for ABS Bond Class A with a par value of EUR1,000 per certificate. Thus, each certificate holder is entitled to 1/1,000,000 of the payments from the collateral, after payment of servicing and other administrative fees. In this case, the investors will be exposed directly to the default risk of the assets of the pool as well as other risks that impact the payments to the pool. There are different credit enhancement approaches the SPE can pursue to mitigate the impact of these risks on the investors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "it enhancement approaches the SPE can pursue to mitigate the impact of these risks on the investors.\n\nThese are achieved by creating securitization structures with multiple classes of ABS debt issued.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "Most securitization structures involve multiple different tranches where each of the tranches plays a different role; often, one tranche assumes risk from other tranches. Credit risk is a core risk that securitization structures seek to mitigate through credit enhancement, a type of financial support that absorbs losses from defaults on the underlying loans. Three main types of internal credit enhancements are widely used in securitization transactions:",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ns. Three main types of internal credit enhancements are widely used in securitization transactions:\n\nAs introduced in Lesson 1 on covered bonds, overcollateralization involves a provision that a bond’s collateral value exceeds the face value of the issued bonds. Even if there are defaults in the pool, the transaction has sufficient cushion to continue paying principal and interest payments on the bonds. Revisiting our previous example of the notes issued by Car Loan Trust, if the value of the loans and leases underlying the EUR1,000 million securitization is EUR1,200 million, there is EUR200 million overcollateralization. If the car loans perform poorly, let’s say 10% default, there is still EUR1,080 million collateral to cover losses from other defaults. This additional cushion makes both the senior and subordinated tranches more attractive to potential investors.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "onal cushion makes both the senior and subordinated tranches more attractive to potential investors.\n\nExcess spread is the difference between the coupon on the underlying collateral and the coupon paid on the securities. For example, if the average loan in the CLT example generates 8% but the securities issued from the pool earn 6%, then the excess spread of 2% can absorb collateral shortfall or be used to build up reserves.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "rn 6%, then the excess spread of 2% can absorb collateral shortfall or be used to build up reserves.\n\nSubordination or credit tranching in the securitizationtransaction involves creating more than one bond class or tranche, and the bond classes differ in how they share any losses resulting from defaults in the collateral pool. The bond classes are classified as senior bond classes or subordinated bond classes; this structure is also referred to as a senior/subordinated structure. The subordinated bond classes are sometimes called “non-senior bond classes” or “junior bond classes.” Since all investors in a securitization are paid from the same underlying cash flow pool, the tranching dictates the order of payments made to investors and the order in which losses are absorbed by the investors.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "the order of payments made to investors and the order in which losses are absorbed by the investors.\n\nThere are also external credit enhancements, such as financial guarantees by banks or insurance companies, letters of credit, and cash collateral accounts, which we do not cover here.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "In November 2013, SolarCity, a predecessor organization of Tesla Energy, issued the first-ever US public solar ABS (SOCTY 2013-1) backed by USD54.425 million of bundled cash payments. This ABS allowed SolarCity to access a relatively cheap source of funding. Normal monthly payments by customers purchasing solar power from SolarCity generated the income stream used to pay ABS investors. The collateral comprised 5,033 photovoltaic (PV) systems located across 14 states, 143 counties, and 53 utility service territories. The bonds had a weighted average life of 7.05 years and a BBB+ credit rating from S&P, and they provided a 4.8% annual return to investors through 2026. The investment-grade rating meant pension funds and other regulated investment vehicles could own the ABS.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement > Overcollateralization",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "vestment-grade rating meant pension funds and other regulated investment vehicles could own the ABS.\n\nThe ABS were overcollateralized versus the face value of the bonds, which meant that the ABS buyers received more collateral in case of default than the USD54.425 million purchase value. This overcollateralization was one of the reasons that the ABS received an investment-grade credit rating (BBB+ by S&P). The overcollateralization was also significant in facilitating the offering’s 4.8% interest rate, which was a low cost of capital for solar developers. The 4.8% interest rate was only about 0.50% higher than the 30-year fixed-rate mortgage at that time. Lastly, the high amount of overcollateralization was required given that this was the first publicly known solar ABS, and investors needed to be comfortable in purchasing a new structured finance product.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement > Overcollateralization",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "wn solar ABS, and investors needed to be comfortable in purchasing a new structured finance product.\n\nSolarCity’s 10-K for the fiscal year ending 31 December 2014 describes the assets backing these securities, as follows:",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement > Overcollateralization",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "r the fiscal year ending 31 December 2014 describes the assets backing these securities, as follows:\n\nIn November 2013, we pooled and transferred qualifying solar energy systems and the associated customer contracts into a special purpose entity, or SPE, and issued $54.4 million in aggregate principal of Solar Asset-backed Notes, Series 2013-1, backed by these solar assets to certain investors. The SPE is wholly owned by us and is consolidated in our financial statements. Accordingly, we did not recognize a gain or loss on the transfer of these solar assets. As of December 31, 2014, these solar assets had a carrying value of $143.9 million and are included under solar energy systems, leased and to be leased — net, in our consolidated balance sheets.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement > Overcollateralization",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "luded under solar energy systems, leased and to be leased — net, in our consolidated balance sheets.\n\nThus, collateral for these ABS was worth approximately 2.7 times the value of the ABS themselves, calculated as follows:\n\nTotal collateral USD143.9 million/Total value of ABS USD54.4 million\n\n= 2.66 times.\n\nSolar ABS securities such as this one can offer an attractive risk/reward profile for fixed-income investors. The securities are typically well-structured, with high levels of collateralization and credit enhancement, relatively low risk of default, and an attractive spread.",
+    "sectionPath": "Learning Outcome > 3.1. Credit Enhancement > Overcollateralization",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "Subordination functions as credit protection for the more senior bond classes; that is, losses are realized by the subordinated bond classes before any losses are realized by the senior bond classes. This type of protection is also commonly referred to as a “waterfall” structure because of the cascading flow of payments between bond classes in the event of default, as shown in Exhibit 3.\n\n[Figure: Exhibit 3: Waterfall and Capital Structure]\n [Figure: In A B S, different tranches represent different levels of risk and priority for receiving cash flows from the underlying assets. Tranche A typically has the highest priority and lower risk, while Tranche D has the lowest priority and higher risk.]",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "has the highest priority and lower risk, while Tranche D has the lowest priority and higher risk.]\n\nLet’s revisit the BRWA securitization from an earlier module. In this case, CLT, the SPE, acquired the pool of car loans from BRWA. Assume that CLT then issues four bond classes with a total par value of EUR1,000 million: Bond Class A, the senior tranche, with a par value of EUR825 million; Bond Class B, the mezzanine tranche, with a par value of EUR100 million; Bond Class C, the junior tranche, with a par value of EUR50 million; and Bond Class D, a junior tranche that is subordinated to all the other bond classes and has a value of EUR25 million. In this structure, the four bond classes determine the capital structure of the securitization transaction.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "structure, the four bond classes determine the capital structure of the securitization transaction.\n\nIn the securitization structure shown in Exhibit 4, there is a prioritization of payments that determines the timing of interest and principal cash flows to the different tranches. The most senior investor tranche, with the highest ranking in the capital structure, Class A, receives principal payments first, carries the lowest risk, and offers the lowest return. The mezzanine tranche, Class B, assumes a slightly higher degree of risk but offers higher returns. Class D absorbs losses first and has the highest risk, with potentially the highest yield. The lowest tranche is sometimes referred to as the “equity” tranche because of the residual nature of its claims to cash flows from the asset pool.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "the “equity” tranche because of the residual nature of its claims to cash flows from the asset pool.\n\nThe four tranches carry different yields and degrees of risk, and they are impacted differently in case of default. The specific terms and conditions are outlined in Exhibit 4. This structure is typical of securitizations.\n\n[Figure: Exhibit 4: Overview of Notes Issued by Car Loan Trust – Brief Summary of Terms]",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "| Four-Year Asset-Backed Notes Issued by CLT |\n| --- |\n| Issuer: | Car Loan Trust (CLT) |\n| Tranches: | Tranche A Notes |  |\n|  | Face value: | EUR825 million |\n|  | Interest rate: | MRR + 0. 50% |\n|  | Credit enhancement features: | Subordination of the Class B Notes, the Class C Notes, and the Class D Notes |\n|  | Tranche B Notes |  |\n|  | Face value: | EUR100 million |\n|  | Interest rate: | MRR + 1. 50% |\n|  | Credit enhancement features: | Subordination of the Class C Notes and the Class D Notes |\n|  | Tranche C Notes |  |\n|  | Face value: | EUR50 million |\n|  | Interest rate: | MRR + 2.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "Notes |\n|  | Tranche C Notes |  |\n|  | Face value: | EUR50 million |\n|  | Interest rate: | MRR + 2.50% |\n|  | Credit enhancement features: | Subordination of the Class D Notes |\n|  | Tranche D Notes |  |\n|  | Face value: | EUR25 million |\n|  | Interest rate: | Variable (higher spread than Tranche C) |\n|  | Credit enhancement features: | None |\n| Status and Ranking of Payments: | The Class A Notes are senior to the Class B, C, & D Notes. The Class B Notes are senior to the Class C & D Notes and junior to the Class A Notes. The Class C Notes are senior to the Class D Notes and junior to the Class A & B Notes. The Class D Notes are junior to the Class A, B, & C Notes.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "otes and junior to the Class A & B Notes. The Class D Notes are junior to the Class A, B, & C Notes. |\n| Interest Payment: | Monthly commencing 30 days from [Settlement Date] to be paid each month, with final payment on [Maturity Date] |\n| Seniority: | The Notes are secured obligations of CLT |\n| Business Days: | Frankfurt |\nThis senior/subordinated structure is an example of credit tranching.  The most junior tranche, Class D, will absorb all losses up to EUR25 million.  Should the credit losses exceed that threshold, Bond Class C will absorb all losses beyond the first EUR25 million, up to an additional EUR50 million.  Consequently, Bond Class B will absorb losses beyond EUR75 million and up to an additional EUR100 million.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "uently, Bond Class B will absorb losses beyond EUR75 million and up to an additional EUR100 million. Thus, if defaults in the CLT pool do not exceed EUR175 million, Bond Class A will be fully repaid its EUR825 million.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "in the CLT pool do not exceed EUR175 million, Bond Class A will be fully repaid its EUR825 million.\n\nFor example, if the total loss on the collateral in CLT is EUR70 million, then Class D Notes absorb the first EUR25 million of losses and are wiped out, and the Class D investors lose their investment. Then Bond Class C absorbs an additional EUR45 million of losses, and the Class C investors are repaid only the remaining EUR5 million. However, both Bond Class A and B continue to receive payments from the pool as agreed: They do not realize any loss in this scenario. Clearly, Bond Class A realizes a loss only if the total loss on the collateral exceeds EUR175 million and all the more junior tranches are wiped out.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "total loss on the collateral exceeds EUR175 million and all the more junior tranches are wiped out.\n\nThis waterfall structure redistributes the credit risk associated with the collateral. The creation of a set of bond classes allows investors to choose the level of risk that they prefer to bear and receive a return accordingly. Moreover, by adjusting the features of the various tranches, investors can pick an appropriate combination of maturity, risk, and return characteristics.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "Similarly, if market reference rate (MRR) is 4.0%, an investor who purchased the following ABS issued by CLT would receive the following interest payments in the order shown.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ed the following ABS issued by CLT would receive the following interest payments in the order shown.\n\n| Investor’s Initial CLT ABS Purchases | Interest Paid If No Defaults in the CLT Pool | Interest Paid If Defaults in the CLT Pool Are EUR20 Million | Interest Paid If Defaults in the CLT Pool Are EUR90 Million |\n| --- | --- | --- | --- |\n| Class A Notes | EUR0 million |  |  |  |\n| Class B Notes | EUR3 million | EUR165 thousand | EUR165 thousand | EUR140 thousand |\n| Class C Notes | EUR2 million | EUR130 thousand | EUR130 thousand | EUR0 thousand |\n| Class D Notes | EUR0 million |  |  |  |\n| Total | EUR5 million | EUR295 thousand | EUR295 thousand | EUR140 thousand |\nRisk ratings are assigned to each bond class created in the securitization, and these ratings depend on both the quality of the collateral and the seniority of the class. The risk ratings reflect the credit risk of the pool of securitized loans or receivables as well as the priority of how they absorb losses. In our example, the two subordinated classes would be considered risker than the senior class and would carry a much higher credit spread, with the Class D bonds carrying a higher spread than the Class C bonds. Depending on the structure of the securitization, each bond class in the transaction receives a risk rating that reflects its credit risk, and some of the bond classes may have a better credit rating than the company that is seeking to raise funds because of collateralization or credit enhancement.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "than the company that is seeking to raise funds because of collateralization or credit enhancement.\n\n[Figure: Question Set]\n\n• Determine the correct answers to complete the following sentences:\n\nIt is common for securitizations to include a form of internal credit enhancement called ______________, also referred to as ______________. In such a structure, there is more than one bond class, and the bond classes differ as to how they will share any losses resulting from defaults of the borrowers whose loans are in the collateral.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "re any losses resulting from defaults of the borrowers whose loans are in the collateral.\n\nSolution:\n\nIt is common for securitizations to include a form of internal credit enhancement called subordination, also referred to as credit tranching. In such a structure, there is more than one bond class, and the bond classes differ as to how they will share any losses resulting from defaults of the borrowers whose loans are in the collateral.\n\nFor Questions 2 and 3, please refer to the additional information below regarding the ABS issued by Ahbaling Trust.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "and 3, please refer to the additional information below regarding the ABS issued by Ahbaling Trust.\n\n| Bond Class | Par Value (SGD millions) | Interest Rate | When Principal Is Repaid If No Prepayments in the Pool | Credit Enhancement Features |\n| --- | --- | --- | --- | --- |\n| A (senior) | 280 | MRR + 1.0% | One year, per ABS terms | Subordination of the Class B and the Class C Notes |\n| B (subordinated) | 60 | MRR + 2.0% | Two years, per ABS terms | Subordination of the Class C Notes |\n| C (subordinated) | 60 | MRR + 4.0% | Three years, per ABS terms | None |\n| Total | 400 |  |  |  |\n\n• Calculate the value for each of the three bond classes if SGD140 million of the securitized receivables backing the ABS default.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ee bond classes if SGD140 million of the securitized receivables backing the ABS default.\n\nSolution:\n\n| Bond Class | Initial Value (SGD millions) | After Default (SGD millions) |\n| --- | --- | --- |\n| A (senior) | 280 | 260 |\n| B (subordinated) | 60 | 0 |\n| C (subordinated) | 60 | 0 |\nThe rules for the distribution of losses are as follows. All losses on the collateral are absorbed by Bond Class C before any losses are realized by Bond Class B and then Bond Class A. Consequently, if the losses on the collateral are SGD140 million, then the entire SGD60 million par value of Bond Class C is lost, as is the entire SGD60 million par value of Bond Class B. Bond Class A loses SGD20 million of its original SGD280 million par value.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ar value of Bond Class B. Bond Class A loses SGD20 million of its original SGD280 million par value.\n\n• Identify the new maturity dates for the three bond classes if economic conditions worsen, driving up interest rates in year three.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "hree bond classes if economic conditions worsen, driving up interest rates in year three.\n\nSolution:\n\n| Bond Class | When Principal Is Repaid If No Prepayments in the ABS Pool | When Principal Is Repaid If Interest Rates Increase, Causing Some Borrowers to Slow Their Payments |\n| --- | --- | --- |\n| A (senior) | One year, per ABS terms | One year, per ABS terms |\n| B (subordinated) | Two years, per ABS terms | Two years, per ABS terms |\n| C (subordinated) | Three years, per ABS terms | Potentially more than three years |\nIf an increase in interest rates results in financial distress for borrowers, some of them may slow down the speed of their payments. Since this takes place in year three, Class A and Class B bondholders already would have been repaid their principal. Only Class C bondholders would be impacted in this instance.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "would have been repaid their principal. Only Class C bondholders would be impacted in this instance.\n\n• Determine the correct answers to complete the following sentences:",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "be impacted in this instance.\n\n• Determine the correct answers to complete the following sentences:\n\nThere are three main types of internal credit enhancements that are widely used in securitization transactions. _______________ is a provision that the collateral underlying the transaction is larger than the face value of the issued bonds, providing a cushion for continued payments even with defaults in the pool. Excess spread is the difference between the coupon on the underlying collateral and the coupon paid on the securities, which can absorb collateral shortfall or build up reserves. With _______________ or _______________, the securitization transaction involves creating more than one bond class or tranche, and the bond classes differ in how they share any losses resulting from defaults in the collateral pool. The ___________ determines the order of payments made to investors and the order losses are absorbed by the investors.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "termines the order of payments made to investors and the order losses are absorbed by the investors.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "e order of payments made to investors and the order losses are absorbed by the investors.\n\nSolution:\n\nThere are three main types of internal credit enhancements that are widely used in securitization transactions. Overcollateralization is a provision that the collateral underlying the transaction is larger than the face value of the issued bonds, providing a cushion for continued payments even with defaults in the pool. Excess spread is the difference between the coupon on the underlying collateral and the coupon paid on the securities, which can absorb collateral shortfall or build up reserves. With subordination or credit tranching, the securitization transaction involves creating more than one bond class or tranche, and the bond classes differ in how they share any losses resulting from defaults in the collateral pool. The tranching determines the order of payments made to investors, and the order losses are absorbed by the investors.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ermines the order of payments made to investors, and the order losses are absorbed by the investors.\n\n• Which of the following statements about credit tranching is incorrect?\n\n• The waterfall structure redistributes the credit risk associated with the underlying collateral.\n\n• Some of the bond classes may have a better credit rating than the company that is seeking to raise funds.\n\n• Risk ratings are based on the market risk of the pool of securitized loans or receivables as well as the priority of how they absorb losses.\n\nSolution:\n\nThe correct answer is C. Risk ratings are based on the credit risk (not market risk) of the pool of securitized loans or receivables as well as the priority of how they absorb losses.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": ") of the pool of securitized loans or receivables as well as the priority of how they absorb losses.\n\nA is incorrect because it is a correct statement. The waterfall structure redistributes the credit risk associated with the collateral. The creation of a set of bond classes allows investors to choose the level of risk that they prefer to bear and receive return accordingly. B is incorrect because it is a correct statement. Each bond class in the transaction receives a risk rating that reflects its credit risk, and some of the bond classes may exhibit a better credit rating than the company that is seeking to raise funds because of collateralization or credit enhancement.",
+    "sectionPath": "Learning Outcome > 3.2. Credit Tranching > Waterfall Calculation for ABS of Car Loan Trust",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe types and characteristics of non-mortgage asset-backed securities, including the cash flows and risks of each type\nAs we have seen earlier, non-mortgage assets, such as auto loans, have been used as collateral in securitization. Securitizations can also involve credit card receivables, personal loans, receivables, and commercial loans.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "zations can also involve credit card receivables, personal loans, receivables, and commercial loans.\n\nABS can be categorized whether the collateral is amortizing or non-amortizing. Traditional residential mortgages and auto loans are examples of amortizing loans, where the periodic payments include both principal and interest. In amortizing ABS, as the loans are paid off, the investors receive the scheduled principal repayments, and any prepayments will be distributed to the bond classes based on the payment rule. Over time as loans mature, the number of loans and their total value shrinks.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "d on the payment rule. Over time as loans mature, the number of loans and their total value shrinks.\n\nIn contrast, non-amortizing loans, such as credit card debt, do not involve scheduled principal repayments. For a non-amortizing collateral pool, the situation is different. Over time, some of these loans will be repaid before the stated maturity date of the ABS. If the loans are paid off during the lockout or revolving period, then the principal repaid is reinvested to acquire additional loans with a principal equal to the principal repaid. This reinvestment during the lockout period replenishes the collateral pool. At the end of the lockout period, the amortization period starts, and any principal that is repaid will not be reinvested in new loans but will be distributed to the ABS holders.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "cipal that is repaid will not be reinvested in new loans but will be distributed to the ABS holders.\n\nA large variety of assets can be securitized as non-mortgage ABS. This module focuses on a credit card receivable ABS and a residential solar ABS.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "Credit cards, issued by banks, credit card companies, retailers, and travel and entertainment companies, provide a convenient way to pay and extend credit. When a purchase is made on a credit card, the issuer of the credit card (the lender) extends credit to the cardholder (the borrower). The cardholder agrees to repay the amount borrowed plus any applicable finance charges. From the lender’s perspective, the borrowed amount is a receivable. These receivables can be pooled and used as the underlying collateral for credit card receivable ABS.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "hese receivables can be pooled and used as the underlying collateral for credit card receivable ABS.\n\nA term sheet for a typical credit card ABS can be found in Exhibit 5. In this particular securitization, Commercial Finance Partners AG (CFP), a European bank, pools credit card receivables denominated in CHF. Credit card issuers, such as CFP, benefit from credit card securitization. First, it removes the credit card receivables from their balance sheet, which provides both capital efficiency and reduces the cost of funding. Second, it reduces the cost of default risk from credit card debt. Third, it generates additional fee income.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "t reduces the cost of default risk from credit card debt. Third, it generates additional fee income.\n\nThis particular ABS has a 3-year revolving period when the pool uses balance repayments to purchase new credit card receivables, and this is followed by a 6-year amortization period.\n\n[Figure: Exhibit 5: Credit Card ABS Term Sheet Summary]",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "| Nine-Year Credit Card-Backed Notes Issued by Commercial Finance Partners AG Prospectus Summary |\n| --- |\n| Issuer: | Commercial Finance Partners AG |\n| Issue Size: | CHF900,000,000 |\n| Maturity Date: | [Nine Years from Settlement Date] |\n| Revolving Period | [Starts on the Settlement Date and Ends Three Years from Settlement Date] |\n| Amortization Period: | [Starts Three Years and One Business Day After the Settlement Date and Ends Nine Years from Settlement Date] |\n| The Collateral: | Portfolio comprises credit card loan receivables originated in, and to individuals in, Switzerland.  Aggregate receivables are CHF925 million, with an average principal balance of CHF2,300, with a weighted average interest rate of 12%.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "illion, with an average principal balance of CHF2,300, with a weighted average interest rate of 12%. |\n| Tranches | Tranche A Notes |  |\n|  | Face value: | EUR400 million |\n|  | Interest rate: | 7. 00% |\n|  | Credit enhancement features: | Subordination of the Class B, C, & D Notes |\n|  | Tranche B Notes |  |\n|  | Face value: | EUR300 million |\n|  | Interest rate: | 8. 00% |\n|  | Credit enhancement features: | Subordination of the Class C & D Notes |\n|  | Tranche C Notes |  |\n|  | Face value: | EUR150 million |\n|  | Interest rate: | 10.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "& D Notes |\n|  | Tranche C Notes |  |\n|  | Face value: | EUR150 million |\n|  | Interest rate: | 10.50% |\n|  | Credit enhancement features: | Subordination of the Class D Notes |\n|  | Tranche D Notes |  |\n|  | Face value: | EUR50 million |\n|  | Interest rate: | Variable |\n|  | Credit enhancement features: | None |\n| Interest Payment: | Monthly commencing 30 days from [Settlement Date] to be paid each month, with final payment on [Maturity Date] |\nFor a pool of credit card receivables, the cash flows consist of finance charges collected, fees, and principal repayments.  Finance charges collected are the periodic interest rate the lender charges the borrower on the unpaid balance on the credit card.  That interest rate may be fixed or floating.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "the borrower on the unpaid balance on the credit card.  That interest rate may be fixed or floating. Typically, the floating rate is capped: There is an upper limit of how much the lender can charge the borrower.  The fees the lender collects from the borrower include late payment fees and any annual membership fees.\n\nAs credit cards are non-amortizing loans, during the revolving period––in this case the first 3 years of the structure––the security holders receive only payments from the finance charges and fees the lender collects. The impact of the revolving period and the amortization period on the cash flows that noteholders receive from ABS that securitizes receivables are depicted in Exhibit 6.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "cash flows that noteholders receive from ABS that securitizes receivables are depicted in Exhibit 6.\n\n[Figure: Exhibit 6: Cash Flows from a Credit Card ABS]\n [Figure: Finance charges and fees are additional costs associated with borrowing money or using financial services. Principal repayments refer to the repayment of the original amount borrowed]",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ng financial services. Principal repayments refer to the repayment of the original amount borrowed]\n\nSome provisions in credit card receivable ABS may require early principal amortization if specific events occur. Such provisions are referred to as early amortization or rapid amortization provisions and are included to safeguard the credit quality of the issue, particularly during the revolving period. If the repayments during the revolving periods are not sufficient to replenish the pool, or if the defaults significantly alter the pool, the economics of the transaction may no longer be there. This triggers a rapid amortization clause that accelerates and alters principal cash flows. Noteholders will receive their investments earlier, which they can then reallocate to other investments offering more attractive risk/return characteristics. These rapid amortization clauses can be particularly beneficial to investors during periods when there are growing uncertainties about the macroeconomic environment.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "o investors during periods when there are growing uncertainties about the macroeconomic environment.\n\nMoreover, credit card ABS typically combine various sources of credit enhancements to support the various tranches. ABS structures normally provide credit enhancements through subordination. For instance, in the CFP example, there are four tranches in addition to the overcollateralization (CHF25 million), the rapid amortization provision, and other tools to support investor appetite for an appropriate risk/return trade-off. In this particular case, losses from the pool have to exceed CHF75 million, or 8.33% of the face value of the ABS issue, before holders of the Tranche C Notes are impacted by the collateral losses.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "For credit card receivable ABS, the collateral is a pool of non-amortizing loans. During the lockout period, the cash proceeds from principal repayments are reinvested in additional credit card receivables. During this period, there is no prepayment risk and potential default risk is generally limited or is absorbed by credit enhancements. When the lockout period is over, principal repayments are used to pay off the outstanding principal on the ABS.\n\nFor auto loan-backed securities, the collateral is a pool of amortizing loans and occasionally leases. Security holders receive regular principal repayments. As a result, the outstanding principal balance declines over time. Additionally, the investors in the pool are exposed to both prepayment and default risk from the inception of the pool.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS > Contrasting Non-Mortgage ABS: Credit Card Receivable ABS vs. Auto Loan ABS",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "nvestors in the pool are exposed to both prepayment and default risk from the inception of the pool.\n\nUS credit card ABS ratings performed strongly through both the Global Financial Crisis of 2008–09 (GFC) and the COVID-19 pandemic: Less than 2% of related ratings were downgraded during the GFC, and none were downgraded during the pandemic’s onset in 2020. ABS performance is supported by the consistent quality of securitized assets and structural features that protect against weaker performance resulting from a stressed environment.\n\nSource: Fitch Ratings, “US Auto, Credit Card ABS Performed Well Through Crises,” Fitch Wire (7 April 2021). https://www.fitchratings.com/research/structured-finance/us-auto-credit-card-abs-performed-well-through-crises-07-04-2021.",
+    "sectionPath": "Learning Outcome > 4.1. Credit Card Receivable ABS > Contrasting Non-Mortgage ABS: Credit Card Receivable ABS vs. Auto Loan ABS",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "With an increasing number of homeowners installing solar energy systems and other home energy efficiency improvements, many specialty finance companies have begun to offer specialized home improvement financing options: solar loans or solar leases. Solar loans allow consumers to borrow the cost of purchasing and the system from an installer. Solar leases involve renting the solar equipment directly from a solar company.",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "m from an installer. Solar leases involve renting the solar equipment directly from a solar company.\n\nSwitching to solar energy not only improves environmental sustainability, but it also reduces overall household utility and electricity expenses. The economics are straightforward: The utility cost savings from switching to solar energy are expected to typically exceed the costs of investing in solar energy systems. Institutional investors have become interested in purchasing solar ABS as these structures offer the opportunity to contribute to sustainability while generating attractive risk-adjusted yields.",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "er the opportunity to contribute to sustainability while generating attractive risk-adjusted yields.\n\nAl-Shims Enterprises decides to securitize its solar energy systems loans via its financing subsidiary using a solar ABS. The solar ABS issues EUR300 million notes secured by 10,000 sustainable, residential, home improvement loans with a face value of EUR320 million. The average loan balance of the home improvement loans is EUR32,500, paying a weighted average rate of 7.5% with a weighted average maturity of 17 years. All loans are amortizing. The net proceeds of the offering will be allocated, in whole or in part, to the purchase and installation of residential solar energy systems, which are eligible green projects.",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "he purchase and installation of residential solar energy systems, which are eligible green projects.\n\nFrom Al-Shims’ perspective, the securitization transaction removes receivables from its balance sheet, increases capital efficiency, and generates fee income.\n\nAn additional feature of the solar ABS transaction is that the proceeds are directed to financing green or environmentally friendly projects. Because solar loans facilitate environmentally sustainable benefits through the installation of a renewable and efficient energy source, they may qualify as green bonds. For institutional investors looking for environmental, social, and governance (ESG) or climate finance investment alternatives, solar ABS can offer an attractive investment alternative.",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS",
+    "chunkIndex": 87,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "r climate finance investment alternatives, solar ABS can offer an attractive investment alternative.\n\nThe precise legal structure of the solar ABS transaction and its collateral depend on the jurisdiction. Normally, ABS are collateralized by the underlying debt: mortgages, loans, or receivables. The loans can be further collateralized by a lien pledged on the installed systems, on the property itself, or both. When the solar energy system loans are structured as residential home improvement loans, the solar ABS effectively securitizes a subordinated (junior) mortgage on the property.",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS",
+    "chunkIndex": 88,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ement loans, the solar ABS effectively securitizes a subordinated (junior) mortgage on the property.\n\nThat is why solar ABS investors look for this type of debt: Usually, solar loan borrowers are prime borrowers that own their homes and have good payment records. Additionally, solar ABS investors are typically protected through overcollateralization, subordination, and excess spreads. Collectively, these features further reduce the default risk in these securitizations.\n\nFinally, many solar ABS contain a pre-funding period, which allows the trust to acquire during a certain period of time after the close of the transaction additional qualifying transactions that meet certain eligibility criteria.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS",
+    "chunkIndex": 89,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "Solar ABS can offer an attractive risk/reward profile for fixed income investors. The securities are typically well-structured, with high levels of collateralization and credit enhancement, relatively low risk of default, and an attractive spread. Solar ABS are collateralized by the underlying PV systems, with credit enhancement consisting of (i) overcollateralization, (ii) subordinate bonds, (iii) general reserve account, (iv) inverter replacement reserve account, and (v) excess spread. Additionally, to date, all solar ABS transactions through 2019 have been comprised of pools of consumers with weighted-average FICO consumer credit scores above 700.a",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 90,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "e been comprised of pools of consumers with weighted-average FICO consumer credit scores above 700.a\n\nSolar lease or loan payments often displace a consumer’s former energy payment thus losses in this sector will likely remain low. Defaulting on a solar loan is unlikely to reduce a consumer’s overall payment obligation as they need to purchase energy in some form, and defaulting on a solar loan could revert them to paying higher monthly energy expenses. While this asset class has not been through a full credit cycle (the first solar ABS was issued in November 2013 by SolarCity), a combination of a higher credit quality consumer and the desire for a budget-saving power source may reduce the risk of default/loss on the underlying loan/lease payment.a",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 91,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "udget-saving power source may reduce the risk of default/loss on the underlying loan/lease payment.a\n\nWith a focus on combatting climate change, consumers and utilities are continuing to shift away from traditional fossil fuels and are moving towards renewable energy sources such as solar, wind, and geothermal. Unlike coal, petroleum, and other fossil fuels, solar power contributes to a more sustainable environment as a clean, carbon-free form of green energy. Solar ABS directly supports a sustainable future by offering solar energy providers a term funding source. Solar loan/lease payments primarily displace the homeowner’s former energy bill, with the average system generally sized to provide more than 90% of the home’s current usage.a",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 92,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "bill, with the average system generally sized to provide more than 90% of the home’s current usage.a\n\nSolar ABS may offer opportunities for institutions to accomplish dual investment goals of furthering sustainability as part of their ESG initiatives and generating incremental yield.b\n\na Institutional Investor, “Solar ABS: A Growing Sector Offered Sunny Side Up” (17 September 2019). https://www.institutionalinvestor.com/article/b1h4mybwwjy5p7/Solar-ABS-A-Growing-Sector-Offered-Sunny-Side-Up.",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 93,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "w.institutionalinvestor.com/article/b1h4mybwwjy5p7/Solar-ABS-A-Growing-Sector-Offered-Sunny-Side-Up.\n\nb Tim Zawacki, “Solar Securitizations Present Yield, ESG Play for Institutional Investors,” S&P Global Market Intelligence (16 December 2020).https://www.spglobal.com/marketintelligence/en/news-insights/latest-news-headlines/solar-securitizations-present-yield-esg-play-for-institutional-investors-61756315.\n\n[Figure: Question Set]\n\n• Determine the correct answers to fill in the blanks: During the ___________ of a credit card receivable ABS, the security holders receive only ________________________________.\n\nSolution:\n\nDuring the revolving period of a credit card receivable ABS, the security holders receive only payments from the finance charges and fees the lender collects.",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 94,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "S, the security holders receive only payments from the finance charges and fees the lender collects.\n\n• Describe institutional investor motivations for investing in solar ABS.\n\nSolution:\n\nInstitutional investors have become interested in purchasing solar ABS as these structures offer the opportunity to contribute to sustainability while generating attractive risk-adjusted yields. Solar loans have clear environmentally sustainable benefits through the installation of renewable energy and energy efficiency, which can make them appropriate for investors seeking ESG or climate finance investment alternatives.\n\n• Explain the potential investment advantage from including a pre-funding period into the structure of a solar ABS.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 95,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "vestment advantage from including a pre-funding period into the structure of a solar ABS.\n\nSolution:\n\nA Solar ABS that includes a pre-funding period allows its underlying trust to acquire during a certain period of time after the close of the transaction additional qualifying transactions that meet certain eligibility criteria for sustainable investment. This enhances the overall environmental benefit. In addition, there is a direct investor benefit due to diversification benefits from a broader pool.\n\n• Describe a similarity of solar ABS and green covered bonds.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 96,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "efits from a broader pool.\n\n• Describe a similarity of solar ABS and green covered bonds.\n\nSolution:\n\nBoth types of securities are popular means of financing environmental investments in infrastructure. Solar ABS have clear environmentally sustainable benefits through the installation of renewable energy and energy efficiency. The cover pool for green covered bonds are largely made up of mortgages to green buildings, identified through various green building certification standards.\n\n• Which of the following statements about credit card securitization is correct?\n\n• Additional fee income is generated for the issuer.\n\n• The credit card receivables are kept on the issuer’s balance sheet.\n\n• The cost of default risk from credit card debt to the issuer increases.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 97,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "balance sheet.\n\n• The cost of default risk from credit card debt to the issuer increases.\n\nSolution:\n\nThe correct answer is A. Credit card securitization generates additional fee income for the issuer. B is incorrect because the credit card receivables are removed from the issuer’s balance sheet, which provides both capital efficiency and reduces the cost of funding. C is incorrect because the cost of default risk from credit card debt is reduced.",
+    "sectionPath": "Learning Outcome > 4.2. Solar ABS > Potential Investment Strengths of Solar ABS",
+    "chunkIndex": 98,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe collateralized debt obligations, including their cash flows and risks\nCollateralized debt obligations (CDOs) issue securities backed by a diversified pool of one or more debt obligations. CDOs can be backed by a broad range of debt. CDOs backed by corporate and emerging market bonds are collateralized bond obligations (CBOs); those backed by leveraged bank loans are collateralized loan obligations (CLOs); those backed by other CDOs are structured finance CDOs; and those backed by a portfolio of credit default swaps for other structured securities are synthetic CDOs. The prevailing CDO structure is the CLO structure, where the collateral pool is made up of leveraged bank loans.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 99,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ng CDO structure is the CLO structure, where the collateral pool is made up of leveraged bank loans.\n\nExhibit 7 summarizes features of CDOs, covered bonds, mortgage-backed securities (MBS), and non-mortgage ABS:\n\n[Figure: Exhibit 7: Overview of CDOs and Other Securitized Products]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 100,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "|  | Covered Bonds | CDO | MBS | Non-Mortgage ABS |\n| --- | --- | --- | --- | --- |\n| Collateral | Commercial or residential mortgages, or public sector assets | Leveraged bank loans (CLOs) | Commercial and residential mortgage loans | Credit card receivables (non-amortizing) and Solar lease/loan payments |\n| Impact on Issuer Balance Sheet | Collateral remains on the balance sheet and ringfenced into a separate cover pool | Collateral removed from balance sheet | Collateral removed from balance sheet | Collateral removed from balance sheet |\n| Number of Bond Classes | One bond class with its associated default exposure in its cover pool | Typically several | Typically several | Typically several |\n| Collateral Pool | Unstable with ongoing collateral management | Unstable with ongoing collateral management | Stable | Unstable with ongoing collateral management; a pre-funding period is used by solar ABS post-transaction |\n| Recourse | Dual recourse nature: first on the ringfenced loans in the cover pool and second on the unencumbered assets of the issuing institution | Single recourse nature | Single recourse nature | Single recourse nature |\nSimilar to the ABS structures discussed earlier, the CDO structures redistribute the cash flows the underlying collateral pool generates and redistribute them to the tranches.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 101,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ibute the cash flows the underlying collateral pool generates and redistribute them to the tranches. For the majority of CDOs, the collateral pools are not static, so there is a need for a collateral manager that buys and sells debt obligations for and from the CDO’s collateral pool to generate sufficient cash flows to meet the obligations to the CDO bondholders.  Otherwise, the steps and the structure of the securitization process are largely the same.  The structure of a generic CDO transaction is shown in Exhibit 8.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 102,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ion process are largely the same.  The structure of a generic CDO transaction is shown in Exhibit 8.\n\n[Figure: Exhibit 8: The Structure of a Generic CDO Transaction]\n [Figure: Principal, interest, and prepayments are components of asset-backed securities (A B S). The special purpose entity (S P E) manages the underlying collateral pool, and covered bond investors are involved in the issuance of covered bonds.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 103,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "erlying collateral pool, and covered bond investors are involved in the issuance of covered bonds.]\n\nThe proceeds to pay the CDO bond classes can come from interest payments from collateral assets, maturing of collateral assets, and sale of collateral assets. The basic economics of these CDO transactions is to ensure that the return on the collateral pool is higher than the funding costs, the aggregate cost of the bond classes issued to finance the transaction. Holders of senior and mezzanine bonds earn fixed returns, while the equity tranche holders and the CDO manager earn more equity-like returns. Essentially, a CDO is a leveraged transaction, where equity tranche holders use borrowed funds (the bond classes issued) to generate a return above the funding cost.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 104,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "he holders use borrowed funds (the bond classes issued) to generate a return above the funding cost.\n\nThe CDO market has changed significantly since the 2003–2007 period. The collateral today is primarily leveraged bank loans (i.e., CLOs), while during the 2003–2007 period, it consisted of a wide range of products, including different types of real estate debt and commercial mortgage-backed securities (CMBS). While subsequent regulatory and legal changes made arranging and investing in CDOs less attractive, the underlying securitization framework remains similar today. It can be best explored through CLOs, collateralized by senior secured bank loans creating a diversified portfolio of company loans.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 105,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "The capital structure of a generic CLO transaction is shown in Exhibit 9. The funds to purchase the collateral assets for a CLO are obtained from the issuance of debt obligations. These tranches include senior, mezzanine, and subordinated/junior/equity tranches.\n\nInvestors in senior or mezzanine bond classes earn a potentially higher yield than comparable corporate bonds offer, or they gain exposure to debt products that they may not otherwise be able to acquire. Investors in equity tranches take on equity-like risks with the potential to earn returns comparable to equities. Moreover, the residual tranche plays a key role in whether a CLO is viable or not; the CLO structure has to offer competitive returns for this tranche.\n\nCLOs come in multiple flavors. These are the most common:",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 106,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "fer competitive returns for this tranche.\n\nCLOs come in multiple flavors. These are the most common:\n\n• Cash Flow CLOs, where the cash flows from interest payments and principal repayments are redistributed across the tranches. This is the most common CLO structure.\n\n• Market Value CLOs, where the value accruing to the tranches depends on the market value of the portfolio.\n\n• Synthetic CLOs, where the collateral pool is created synthetically through credit derivatives.\n\n[Figure: Exhibit 9: The Capital Structure of a Generic CLO Transaction]\n [Figure: Equity represents ownership in a company. C L O collateral refers to the assets that back a collateralized loan obligation, while C L O debt represents the bonds or notes issued by the C L O.]",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 107,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ollateralized loan obligation, while C L O debt represents the bonds or notes issued by the C L O.]\n\nThe ability of the manager to make the interest payments and principal repayments depends on collateral performance. The collateral manager must continually meet various performance tests and collateral limits for the underlying collateral. If the manager fails pre-specified tests, a provision is triggered that requires the payoff of the principal to the senior bond class until the tests are met. This process effectively deleverages the CLO because the cheapest funding source for the CLO, the senior bond class, is reduced.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 108,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "everages the CLO because the cheapest funding source for the CLO, the senior bond class, is reduced.\n\nA typical feature of CLO transactions is that the collateral portfolio is not finalized until after the transaction closes. While the collateral manager acquires most of the loans before the transaction closes, there is a subsequent ramp-up period when additional assets are added to the collateral pool. After this period, the manager may replace loans in the portfolio as long as the new asset meets the portfolio selection criteria. The final phase of the CLO lifecycle is when the underlying loans mature and the collateral manager uses the proceeds to pay off the tranches according to the order of payments. Recourse is typically limited to the collateral pool, with minimal recourse to the original issuers.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 109,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "Recourse is typically limited to the collateral pool, with minimal recourse to the original issuers.\n\nThe cash flow waterfall, in connection with performance-based tests, provides varying degrees of protection to the CLO’s debt tranches. The most senior and highest-rated AAA tranche has the lowest yield but enjoys the highest claim on the cash flow distributions and is the most loss-remote. Mezzanine tranches pay higher coupons but are more exposed to loss and have lower ratings. The most junior tranche, equity, is the riskiest, is not rated, and does not have a set coupon. Instead, the equity tranche represents a claim on all excess cash flows once the obligations for each debt tranche have been met.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 110,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "epresents a claim on all excess cash flows once the obligations for each debt tranche have been met.\n\nCLOs face a series of coverage tests to help ensure the cash flows generated by the underlying bank loan collateral meet the distribution obligations in the various CLO tranches. One such test is an overcollateralization test, which helps to keep the principal value of a CLO’s underlying bank loan pool above the total principal value of the notes issued by the various CLO debt tranches as long as the CLO debt remains outstanding. If the principal value declines below the overcollateralization test trigger value, cash will be diverted away from equity and junior CLO debt tranches toward senior debt tranche investors.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 111,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "will be diverted away from equity and junior CLO debt tranches toward senior debt tranche investors.\n\nConsider a hypothetical CLO created with USD700 million of principal promised to the owners of its various debt tranches. To meet this USD700 million obligation, investors and rating agencies may require that the CLO manager use the capital raised from the CLO’s debt and equity issuance to purchase USD840 million of bank loans. This would result in an overcollateralization ratio of 1.20.\n\nEach CLO debt tranche has its own targeted overcollateralization ratio. The overcollateralization ratios for each tranche act as covenants and, when tripped, redirect cash flows to purchase additional bank loan collateral or repay the senior-most CLO debt tranche.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 112,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ct cash flows to purchase additional bank loan collateral or repay the senior-most CLO debt tranche.\n\nCLOs are also subject to a variety of other tests that act in concert in an effort to help protect debt investors from loss. Examples of these tests include a measurement of the industry diversification in the underlying collateral pool of bank loans and the CLO’s exposure to non-senior secured loans. Other tests consider the diversity of borrowers underlying each CLO and set single obligor limits. There are also limitations on the amount of CCC-rated debt that can be included in the underlying collateral pool, which help contain negative credit drift.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 113,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "bt that can be included in the underlying collateral pool, which help contain negative credit drift.\n\nFor CLO transactions, the role of the collateral manager is key. The skill the manager displays in selecting, managing, and exchanging assets in the pool directly impacts the performance of the CLO. In a way, the collateral manager acts as an active bond portfolio manager by determining the asset mix and the risk and exposures in the collateral pool.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure",
+    "chunkIndex": 114,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "Institutional investors, such as banks, insurance companies, hedge funds, mutual funds, and pension plans, are the primary buyers in the CLO market. Each of these investors targets different CLO tranches. Due to regulations, many banks almost exclusively buy the AAA-rated tranche. Other investors, such as hedge funds and endowments, may be more speculative and thus take more risk to earn higher returns. Current CLO structures are typically simpler than the CDO structures that played a pivotal role in the GFC. Structured finance CDOs, which are made up of other CDOs, are no longer common, and even synthetic CLOs that use derivatives are less prevalent.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 115,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "f other CDOs, are no longer common, and even synthetic CLOs that use derivatives are less prevalent.\n\nAfter the GFC, the underlying asset quality of CLOs has received more scrutiny than was previously common. This is a reflection of the need to understand the unique characteristics of the complex asset pool in a CLO.\n\n[Figure: Question Set]\n\n• Describe how a CDO is distinguished from a CMO by the function of the CDO’s collateral manager.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 116,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "be how a CDO is distinguished from a CMO by the function of the CDO’s collateral manager.\n\nSolution:\n\nWhile CDOs are similar to CMOs in that both issue securities backed by a diversified pool of one or more debt obligations, CDO collateral pools usually are not static. Their volatility generates a need for a collateral managerthat buys and sells debt obligations for and from the CDO’s collateral pool to generate sufficient cash flows to meet the obligations to the CDO bondholders.\n\n• Identify the CLO type that corresponds to its correct characteristic:\n\n• Relies on OTC contracts\n\n• Most common CLO structure\n\n• Sizes of tranches have greatest variability\n\n| A. Cash flow CLO |  |\n| --- | --- |\n| B. Market value CLO |  |\n| C. Synthetic CLO |  |\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 117,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "| A. Cash flow CLO |  |\n| --- | --- |\n| B. Market value CLO |  |\n| C. Synthetic CLO |  |\n\nSolution:\n\n| A. Cash flow CLO | ii. Most common CLO structure |\n| --- | --- |\n| B. Market value CLO | iii. Sizes of tranches have greatest variability |\n| C. Synthetic CLO | i. Relies on OTC contracts |\n\n• ii is correct. Cash flow CLOs are the most common CLO structure.\n\n• iii. is correct. For market value CLOs, the value accruing to the tranches depends on the market value of the portfolio and thus cannot be stated with certainty.\n\n• i is correct. The collateral pool of synthetic CLOs are created synthetically through credit derivatives, which are financial contracts traded OTC.\n\n• Explain why a CDO’s equity tranche holders are most likely to earn the highest returns when the CDO works as designed.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 118,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "s equity tranche holders are most likely to earn the highest returns when the CDO works as designed.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 119,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "anche holders are most likely to earn the highest returns when the CDO works as designed.\n\nSolution:\n\nThe basic economics of CDO transactions is to ensure the return on the collateral pool is higher than the funding costs, the aggregate cost of the bond classes issued to finance the transaction. Holders of senior and mezzanine tranches earn fixed returns, while the equity tranche holders and the CDO manager earn more equity-like returns. The equity tranche represents a claim on all excess cash flows once the obligations for each debt tranche have been met, so it is the riskiest tranche and should earn the highest return. Essentially, a CDO is a leveraged transaction, where equity tranche holders use borrowed funds (the bond classes issued) to generate a return above the funding cost.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 120,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "he holders use borrowed funds (the bond classes issued) to generate a return above the funding cost.\n\n• Describe the effect of collateral performance test failure on a CLO’s financial structure.\n\nSolution:\n\nIn making interest and principal payments, a CLO collateral manager must continually meet various performance tests and collateral limits for the underlying collateral. Upon a test failure, a provision is triggered requiring payoff of the principal to the senior bond class until the tests are met. This effectively deleverages the CLO because the cheapest funding source for the CLO, the senior bond class, is reduced.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 121,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "everages the CLO because the cheapest funding source for the CLO, the senior bond class, is reduced.\n\n• In certain CLOs, the motivation is to capture a spread between the potential collateral return and the funding cost. An additional risk of this type of securitization relative to an investment in an asset-backed security is:\n\n• the default risk on the collateral assets.\n\n• the risk that the CLO manager will fail to earn a return sufficient to pay off the investors in the senior and the mezzanine tranches.\n\n• the risk due to the mismatch between the collateral making fixed-rate payments and the bond classes making floating-rate payments.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 122,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "collateral making fixed-rate payments and the bond classes making floating-rate payments.\n\nSolution:\n\nB is correct. In addition to the risks associated with investments in ABS, such as the default risk on the collateral assets (answer A) and the risk due to the potential mismatch between the collateral making fixed-rate payments and the bond classes making floating-rate payments (answer C), investors in CLOs face the risk that the CLO manager will fail to earn a return sufficient to pay off the investors in the senior and the mezzanine tranches. With an ABS, the cash flows from the collateral are used to pay off the holders of the bond classes without the active management of the collateral—that is, without a manager altering the composition of the debt obligations in the pool that is backing the securitization. In contrast, in a CLO, the manager buys and sells debt obligations with the dual purpose of not only paying off the holders of the bond classes but also generating an attractive/competitive return for the equity tranche and for the manager.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 123,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "ses but also generating an attractive/competitive return for the equity tranche and for the manager.\n\n• Which of the following statements about collateralized loan obligations (CLOs) is incorrect?\n\n• Recourse is limited to the collateral pool, with minimal recourse to the original issuers.\n\n• Investors in senior or mezzanine bond classes typically earn a lower yield than comparable corporate bonds.\n\n• After the ramp-up period, the collateral manager may replace loans in the portfolio as long as the new asset meets the portfolio selection criteria.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 124,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  },
+  {
+    "text": "e loans in the portfolio as long as the new asset meets the portfolio selection criteria.\n\nSolution:\n\nThe correct answer is B. Investors in senior or mezzanine bond classes earn a potentially higher yield than comparable corporate bonds offer. A is incorrect because it is a correct statement. Recourse is limited to the collateral pool, with minimal recourse to the original issuers. C is incorrect because it is a correct statement. The collateral manager acquires most of the loans before the transaction closes. In the subsequent ramp-up period, additional assets are added to the collateral pool. After this ramp-up period, the manager may replace loans in the portfolio as long as the new asset meets the portfolio selection criteria.",
+    "sectionPath": "Learning Outcome > 5.1. Generic CLO Structure > CLOs and Systematic Risk",
+    "chunkIndex": 125,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features"
+  }
+]

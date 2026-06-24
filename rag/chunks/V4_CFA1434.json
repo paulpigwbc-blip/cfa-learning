@@ -1,0 +1,1694 @@
+[
+  {
+    "text": "Financial statement modeling is a key step in the process of valuing companies and the securities they have issued. We begin our discussion with an overview of developing a revenue forecast. We then describe the general approach to forecasting each of the financial statements and demonstrate the construction of a financial statement model, including forecasted income statements, balance sheets, and statements of cash flows. Then, we describe key behavioral biases that can influence the modeling process and strategies to mitigate them. We then turn to several important topics on the effects of micro- and macroeconomic conditions on financial statement models: the impact of competitive factors on prices and costs, the effects of inflation and deflation, technological developments, and long-term forecasting considerations.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ts of inflation and deflation, technological developments, and long-term forecasting considerations.\n\nMost of the examples and exhibits used throughout the reading can be downloaded as a Microsoft Excel workbook. Each worksheet in the workbook is labeled with the corresponding example or exhibit number in the text.\n\n[Figure: Learning Module Overview]\n\n• A financial statement model is the starting point for most valuation models, and valuation estimates can be made based on a variety of metrics, including free cash flow, EPS, EBITDA, and EBIT.\n\n• Some balance sheet line items, such as retained earnings, flow directly from the income statement, whereas accounts receivable, accounts payable, and inventory are very closely linked to income statement projections.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "receivable, accounts payable, and inventory are very closely linked to income statement projections.\n\n• Working capital accounts are modeled by projecting working capital ratios (e.g., days of inventory, days sales outstanding, days payable outstanding) which are combined with the sales and cost of sales forecast to produce projected working capital accounts on the balance sheet.\n\n• Five key behavioral biases that influence analyst forecasts are overconfidence, illusion of control, conservatism, representativeness, and confirmation bias.\n\n• Illusion of control, a bias linked to overconfidence, is a tendency to overestimate the ability to control what cannot be controlled and to take ultimately fruitless actions in pursuit of control.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "to control what cannot be controlled and to take ultimately fruitless actions in pursuit of control.\n\n• A common manifestation of confirmation bias among investment analysts is to structure the research process in pursuit of only positive news or certain criteria, or with a narrow scope.\n\n• Competitive factors affect a company’s ability to negotiate lower input prices with suppliers and to raise prices for products and services. Porter’s five forces framework can be used as a basis for identifying such factors.\n\n• Porter’s five forces are Threat of substitutes, Rivalry, Bargaining power of suppliers, Bargaining power of buyers, and Threat of new entrants.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "tes, Rivalry, Bargaining power of suppliers, Bargaining power of buyers, and Threat of new entrants.\n\n• Return on invested capital, ROIC, defined as net operating profit less adjusted taxes divided by the difference between operating assets and operating liabilities, is an after-tax measure of profitability. High and persistent levels of ROIC are often associated with having a competitive advantage.\n\n• Inflation and deflation can significantly affect the accuracy of forecasts for a company’s future revenue, profit, and cash flow.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ignificantly affect the accuracy of forecasts for a company’s future revenue, profit, and cash flow.\n\n• Forecasting revenue for a company faced with inflation in input costs requires an understanding of the price elasticity of the products, the different rates of cost inflation in the countries where the company is active, and the likely inflation in costs relevant to a company’s individual product categories.\n\n• Faced with rising input prices, a company might decide to preserve its margins by passing on the costs to its customers, or it might decide to accept some margin reduction to increase its market share.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "s to its customers, or it might decide to accept some margin reduction to increase its market share.\n\n• The choice of the forecast time horizon can be influenced by certain factors, including the investment strategy for which the security is being considered, the cyclicality of the industry, company-specific factors, and the analyst’s employer’s preferences.\n\n• Normalized earnings are the expected level of mid-cycle earnings for a company in the absence of any unusual or temporary factors that affect profitability.\n\n• One of the greatest challenges facing the analyst is anticipating inflection points, such as from economic disruption, regulation, and technology, when the future will look significantly different from the recent past.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ demonstrate the development of a sales-based pro forma company model\nIn this module, we apply the principles covered in earlier modules in Financial Statement Analysis and Corporate Issuers in a demonstration of building a financial statement model. The subject company is the Rémy Cointreau Group (Rémy), a French company that primarily sells spirits. After providing a brief overview of the company, we will focus primarily on the mechanics of constructing pro forma income statements, statements of cash flows, and balance sheets. Data sources for this example include the company’s fiscal year ended 31 March 2021 and 2020 annual reports, the company’s interim reports, and corresponding investor presentations for additional information on the underlying results of the respective divisions. While forecasts are described in some detail here, later modules in company analysis in the Equity topic area will discuss forecasting in much greater detail.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Rémy, whose reporting year ends 31 March, operates and reports three business segments:\n\n• Cognac. This division, composed primarily of Rémy Martin brand cognac, represented approximately 73 percent of FY2021 (year-end 31 March 2021) revenue and 94 percent of total current operating profit. Current operating profit is a non-IFRS measure reported by Rémy equal to IFRS operating profit excluding items related to discontinued brands or items deemed infrequent or immaterial, such as impairment or litigation provisions.\n\n• Liqueurs & Spirits. A diverse portfolio of spirits brands, the main brands in this segment are Cointreau, Metaxa, St-Rémy, Mount Gay, Bruichladdich, and The Botanist. The segment represented approximately 25 percent of FY2021 revenue and 14 percent of current operating profits.",
+    "sectionPath": "Learning Outcome > 2.1. Company Overview",
+    "chunkIndex": 9,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "represented approximately 25 percent of FY2021 revenue and 14 percent of current operating profits.\n\n• Partner Brands. This segment includes other companies’ brands that are marketed through Rémy’s distribution network. They represented approximately 3 percent of FY2021 revenue and just under 0 percent of current operating profit, earning a slight operating loss in FY2021 of –EUR0.8 million. This division’s importance has declined significantly over time as the company discontinued distribution (“partner brand”) contracts.",
+    "sectionPath": "Learning Outcome > 2.1. Company Overview",
+    "chunkIndex": 10,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "clined significantly over time as the company discontinued distribution (“partner brand”) contracts.\n\nSegment financial information is summarized in Exhibit 1. As shown, the company’s largest business segment is also its most profitable: The Cognac segment earned a current operating profit margin of approximately 30 percent (= EUR221 million/EUR735 million) in fiscal year 2021. Exhibits are in the downloadable Microsoft Excel workbook in a single worksheet titled “Rémy.” We strongly recommend following along with the Excel workbook and exploring the model construction in detail.\n\n[Figure: Exhibit 1: Analysis of Rémy’s Turnover and Operating Profit]",
+    "sectionPath": "Learning Outcome > 2.1. Company Overview",
+    "chunkIndex": 11,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "model construction in detail.\n\n[Figure: Exhibit 1: Analysis of Rémy’s Turnover and Operating Profit]\n\n| Revenue (euro millions) | FY2019 | FY2020 | FY2021 |\n| --- | --- | --- | --- |\n| Cognac | 774 | 736 | 735 |\n| Liqueurs and spirits | 264 | 262 | 248 |\n| Partner brands | 87 | 28 | 27 |\n| Total revenues | 1,126 | 1,025 | 1,010 |\n|  |  |  |  |\n| Current Operating Profit (euro millions) |  |  |  |\n| Cognac | 236 | 200 | 221 |\n| Liqueurs and spirits | 39 | 38 | 33 |\n| Partner brands | 5 | –2 | –1 |\n| Holding/Corporate-level costs | –15 | –20 | –17 |\n| Total current operating profit | 264 | 215 | 236 |\n|  |  |  |  |\n| Current Operating Profit Margins |  |  |\n| Cognac | 30.4% | 27.1% | 30.1% |\n| Liqueurs and spirits | 14.7% | 14.3% | 13.3% |\n| Partner brands | 5.6% | –6.2% | –3.0% |\n| Holding/Corporate-level costs (percent of total revenue) | –1.3% | –2.0% | –1.7% |\n| Total current operating margin | 23.5% | 21.0% | 23.4% |\nConstruction of pro forma income statements, as Exhibit 2 illustrates, is composed of four forecasting steps: revenue, COGS, other operating expenses, and, finally, non-operating items.",
+    "sectionPath": "Learning Outcome > 2.1. Company Overview",
+    "chunkIndex": 12,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "four forecasting steps: revenue, COGS, other operating expenses, and, finally, non-operating items.\n\n[Figure: Exhibit 2: Income Statement Forecast Process]\n [Figure: A process. Revenue forecast followed by operating expense forecast further followed by proforma EBIT forecast, non-operating expense forecast, and pro forma income statement forecast.] \n\nExpand / Collapse Extended DescriptionOperating expense forecast include COGS forecast and SG and A forecast. Non-operating expense forecast includes interest expense forecast, income tax expense forecast and shares outstanding forecast. A two sided arrow shows interconnection between proforma EBIT forecast and segment forecast check.",
+    "sectionPath": "Learning Outcome > 2.1. Company Overview",
+    "chunkIndex": 13,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "For each segment, the change in revenue is driven by volume, price, and foreign currency estimates that are based on historical trends as adjusted for expected deviations from trend. Price changes refer not only to price changes for a single product but also to changes in mix, which are defined as changes resulting from selling varying quantities of higher- and lower-priced products. Changes in revenue attributable to volume or price/mix are organic growth and are shown separately from the impact of acquisitions and divestitures (scope change) and foreign exchange (forex impact in the model).",
+    "sectionPath": "Learning Outcome > 2.2. Revenue Forecast",
+    "chunkIndex": 14,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ct of acquisitions and divestitures (scope change) and foreign exchange (forex impact in the model).\n\nIn the Cognac segment, historical volume growth is usually in the 4 to –6 percent range. For future years, volume growth is expected to remain robust but slower than the 9.1 percent achieved in 2021 as the global recovery from the COVID-19 pandemic and associated recession fades (volumes were down 10.1 percent in FY2020). The growing number of affluent Asian consumers will likely keep demand high, while developed market consumption is likely to be rather flat. In the model, the assumption is for 7 percent volume growth in 2022, declining to 6 percent in 2023 and 2024.",
+    "sectionPath": "Learning Outcome > 2.2. Revenue Forecast",
+    "chunkIndex": 15,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "del, the assumption is for 7 percent volume growth in 2022, declining to 6 percent in 2023 and 2024.\n\nPrice/mix contributed approximately 6.0 percent, 2.6 percent, and –5.4 percent to the Cognac segment revenue growth in FY2019, FY2020, and FY2021, respectively. Although the impact of price/mix on revenue growth has fluctuated in recent years, price/mix will likely remain a relatively significant contributor to revenue growth in the future given the favorable structure of the industry and the company’s efforts to increase the share of revenues accounted for by what it calls “exceptional spirits” (those that cost more than USD50 per bottle and are seeing a 10 percent annual demand growth). A 4 percent price/mix contribution to revenue growth is assumed in 2022, with the trend maintained into 2023 and 2024. The combined projections for 2022 of 7 percent volume growth and 4 percent price/mix impact results in overall organic revenue growth of 11.3 percent, calculated as [(1 + 0.07) × (1 + 0.04)] – 1.",
+    "sectionPath": "Learning Outcome > 2.2. Revenue Forecast",
+    "chunkIndex": 16,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ults in overall organic revenue growth of 11.3 percent, calculated as [(1 + 0.07) × (1 + 0.04)] – 1.\n\nIn addition to the impact of volume and price/mix, Rémy’s revenues are affected by movements in exchange rates. Company disclosures indicate that more than 70 percent of revenues are realized outside the eurozone, whereas most of Rémy’s production occurs within the eurozone. The model forecasts no foreign currency impact on revenue in the 2022–24 forecast period.\n\nExhibit 3 summarizes historical and projected information for the Cognac segment’s revenue.\n\n[Figure: Exhibit 3: Historical and Projected Information for Cognac Segment Revenue]",
+    "sectionPath": "Learning Outcome > 2.2. Revenue Forecast",
+    "chunkIndex": 17,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ent’s revenue.\n\n[Figure: Exhibit 3: Historical and Projected Information for Cognac Segment Revenue]\n\n|  | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Cognac Segment Revenues (euro millions) | 760 | 774 | 736 | 735 | 818 | 902 | 994 |\n| YoY% | 7.4% | 1.9% | –5.0% | –0.1% | 11.3% | 10.2% | 10.2% |\n| Volume growth (%) | 6.0% | 5.9% | –10.1% | 9.1% | 7.0% | 6.0% | 6.0% |\n| Price/mix (%) | 7.2% | 6.0% | 2.6% | –5.4% | 4.0% | 4.0% | 4.0% |\n| Organic growth (%) | 13.6% | 12.3% | –7.8% | 3.2% | 11.3% | 10.2% | 10.2% |\n| Forex impact and scope change (%) | −5.8% | −4.0% | 2.5% | –3.8% | 0.0% | 0.0% | 0.0% |\n| Effect of IFRS 15 adoption | 0.0% | –6.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |\n| YoY% | 7.8% | 2.3% | –5.3% | –0.6% | 11.3% | 10.2% | 10.2% |\nA similar analysis can be performed to project revenue for the other segments. Then, the amounts can be summed to derive projected consolidated revenue.",
+    "sectionPath": "Learning Outcome > 2.2. Revenue Forecast",
+    "chunkIndex": 18,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Rémy’s gross margin has remained roughly flat from FY2018 (67.5 percent) to FY2021 (67.3 percent) as total sales have decreased modestly. Going forward, we project gross margin to increase by 100 bps in each of the next three years based on increasing total revenues, particularly from price/mix, which is strongly accretive to gross margin (see the previous section on “Revenue Forecast”). Management has set a FY2030 objective of a 72.0 percent gross margin, largely in line with our forecasts. Should revenue growth prove more (less) robust than our forecast, we expect more (less) gross margin accretion.",
+    "sectionPath": "Learning Outcome > 2.3. COGS",
+    "chunkIndex": 19,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Distribution costs increased significantly over time, from 26.1 percent of revenue in FY2009 (not shown in the exhibits) to 38 percent in FY2018, and thereafter decreasing to 33.8 percent in FY2021. In particular, the setup of Rémy’s distribution network in Asia increased the cost base. Rémy is very committed to its brand building and is also diversifying geographically. We estimate modest increases in distribution costs as a percentage of revenue, of 20 bps per year. Administrative costs as a percentage of revenue have increased from 8.1 percent to 10.1 percent as revenues have fallen, owing to the COVID-19 pandemic. However, the growth in absolute euro amounts has been modest, with costs of approximately EUR100 million in FY2019–FY2021. We expect 1 percent growth in administrative costs per year through FY2024E.",
+    "sectionPath": "Learning Outcome > 2.4. SG&A Expenses and Other Operating Expenses",
+    "chunkIndex": 20,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "llion in FY2019–FY2021. We expect 1 percent growth in administrative costs per year through FY2024E.\n\nOther operating expenses (income), composed primarily of provisions for impairments of intangible assets, restructurings, and divestiture gains, has fluctuated from –EUR2 million to EUR20 million from FY2018 to FY2021. Because we do not anticipate any transactions that would result in other operating expenses or income, we forecast zero for this line in the model.\n\nExhibit 4 provides a consolidated income statement for Rémy through the EBIT and EBIT margin line.\n\n[Figure: Exhibit 4: Consolidated Historical and Projected Income Statement (Operating) for\n                  Rémy Cointreau Group (euro millions, unless noted)]",
+    "sectionPath": "Learning Outcome > 2.4. SG&A Expenses and Other Operating Expenses",
+    "chunkIndex": 21,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "come Statement (Operating) for\n                  Rémy Cointreau Group (euro millions, unless noted)]\n\n|  | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Sales | 1,127 | 1,126 | 1,025 | 1,010 | 1,095 | 1,181 | 1,275 |\n| Cost of sales | 366 | 415 | 348 | 330 | 347 | 362 | 379 |\n| Gross profit | 761 | 711 | 677 | 680 | 748 | 819 | 897 |\n| Gross margin | 67.5% | 63.1% | 66.1% | 67.3% | 68.3% | 69.3% | 70.3% |\n| Change in gross margin | 0.8% | –4.4% | 2.9% | 1.3% | 1.0% | 1.0% | 1.0% |\n| Distribution costs | 433 | 346 | 355 | 342 | 373 | 404 | 439 |\n| Distribution costs as percent of sales | 38.4% | 30.7% | 34.6% | 33.8% | 34.0% | 34.2% | 34.4% |\n| Administrative expenses | 92 | 101 | 107 | 103 | 104 | 105 | 106 |\n| Administrative expenses as % of sales | 8.1% | 8.9% | 10.4% | 10.1% | 9.5% | 8.9% | 8.3% |\n| Other operating expenses (income) | 13 | –2 | 20 | 0 | 0 | 0 | 0 |\n| EBIT | 223 | 266 | 196 | 236 | 272 | 310 | 352 |\n| EBIT margin | 19.8% | 23.6% | 19.1% | 23.3% | 24.8% | 26.2% | 27.6% |",
+    "sectionPath": "Learning Outcome > 2.4. SG&A Expenses and Other Operating Expenses",
+    "chunkIndex": 22,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "In this section, we alternatively estimate operating profit and margin using a segment approach. Rémy discloses current operating profit for each of its segments as well as an operating cost at the corporate or holding company level. Recall that current operating profit is a non-IFRS measure that excludes certain items. These certain items are disclosed on Rémy’s income statement as “Other operating expenses (income).” Therefore, the sum of the segment current operating profit equals consolidated EBIT before other operating expenses (income).",
+    "sectionPath": "Learning Outcome > 2.5. Operating Profit by Segment",
+    "chunkIndex": 23,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "segment current operating profit equals consolidated EBIT before other operating expenses (income).\n\nFor the Cognac segment, the forecast of higher revenue growth, based partially on strong price/mix growth, assumes an improving product mix that will also result in a higher gross margin. But the benefit to gross margin will be somewhat mitigated by higher distribution costs. Thus, the expectation is that the Cognac segment’s operating margin will increase to 33.4 percent by FY2024. As a benchmark, this forecast can be compared with the financial results reported by Hennessy (part of LVMH), another cognac brand. That company’s operating margin in its Wine & Spirits segment in FY2017–2019 was 30–32 percent, though that business has a significantly higher mix of lower-priced products with lower gross margins.",
+    "sectionPath": "Learning Outcome > 2.5. Operating Profit by Segment",
+    "chunkIndex": 24,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ough that business has a significantly higher mix of lower-priced products with lower gross margins.\n\nFor the other segments, there is not much upside. In the Liqueurs & Spirits division, we assume operating margin to increase modestly to 13.6 percent. In total, Rémy Cointreau Group’s consolidated operating margin is forecast to improve from 23.4 percent in FY2021 to 27.6 percent in FY2024, largely because of growth and margin improvement in the Cognac segment, the most profitable division, and leverage from that sales growth on corporate-level costs.",
+    "sectionPath": "Learning Outcome > 2.5. Operating Profit by Segment",
+    "chunkIndex": 25,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "segment, the most profitable division, and leverage from that sales growth on corporate-level costs.\n\nWhile a segment approach like Exhibit 5 can be used instead of a consolidated approach to forecasting revenue and operating profit, it is also commonly used as a “check” on the consolidated forecasts. This analysis revealed, for example, that the model relies significantly on margin improvement in the Cognac segment.\n\n[Figure: Exhibit 5: Historical and Projected Operating Profit by Segment for Rémy Cointreau\n                  Group]",
+    "sectionPath": "Learning Outcome > 2.5. Operating Profit by Segment",
+    "chunkIndex": 26,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "5: Historical and Projected Operating Profit by Segment for Rémy Cointreau\n                  Group]\n\n| Revenue (euro millions) | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Cognac | 760 | 774 | 736 | 735 | 818 | 902 | 994 |\n| Liqueurs and spirits | 267 | 264 | 262 | 248 | 251 | 253 | 256 |\n| Partner brands | 100 | 87 | 28 | 27 | 26 | 26 | 26 |\n| Total revenues | 1,127 | 1,126 | 1,025 | 1,010 | 1,095 | 1,181 | 1,275 |\n|  |  |  |  |  |  |  |  |",
+    "sectionPath": "Learning Outcome > 2.5. Operating Profit by Segment",
+    "chunkIndex": 27,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "| Total revenues | 1,127 | 1,126 | 1,025 | 1,010 | 1,095 | 1,181 | 1,275 |\n|  |  |  |  |  |  |  |  |\n\n| Current Operating Profit (euro millions) | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Cognac | 204 | 236 | 200 | 221 | 255 | 291 | 332 |\n| Liqueurs and spirits | 43 | 39 | 38 | 33 | 34 | 34 | 35 |\n| Partner brands | 5 | 5 | –2 | –1 | –1 | –1 | –1 |\n| Holding/Corporate-level costs | –16 | –15 | –20 | –17 | –16 | –15 | –14 |\n| Total current operating profit | 237 | 264 | 215 | 236 | 271 | 309 | 352 |\n|  |  |  |  |  |  |  |  |",
+    "sectionPath": "Learning Outcome > 2.5. Operating Profit by Segment",
+    "chunkIndex": 28,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Total current operating profit | 237 | 264 | 215 | 236 | 271 | 309 | 352 |\n|  |  |  |  |  |  |  |  |\n\n| Current Operating Profit Margins | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Cognac | 26.9% | 30.4% | 27.1% | 30.1% | 31.2% | 32.3% | 33.4% |\n| Liqueurs and spirits | 16.0% | 14.7% | 14.3% | 13.3% | 13.4% | 13.5% | 13.6% |\n| Partner brands | 5.3% | 5.6% | –6.2% | –3.0% | –3.0% | –3.0% | –3.0% |\n| Holding/Corporate-level costs | –1.4% | –1.3% | –2.0% | –1.7% | –1.5% | –1.3% | –1.1% |\n| Total current operating profit | 21.0% | 23.5% | 21.0% | 23.4% | 24.8% | 26.2% | 27.6% |",
+    "sectionPath": "Learning Outcome > 2.5. Operating Profit by Segment",
+    "chunkIndex": 29,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Three types of non-operating line items are included in the model: finance expenses (i.e., interest expenses), income taxes, and shares outstanding.\n\nNet finance cost on Rémy’s income statement is interest expense on debt less interest income earned on cash and investments. Forecasting net finance cost, therefore, requires estimating the debt and cash positions and interest rates paid and earned.",
+    "sectionPath": "Learning Outcome > 2.6. Non-Operating Items",
+    "chunkIndex": 30,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "cost, therefore, requires estimating the debt and cash positions and interest rates paid and earned.\n\nCompanies pay a fixed or variable interest rate on debt. If the interest rate is variable, the rate is typically determined by a market reference rate plus a credit spread. As shown in Exhibit 6, Rémy’s interest expenses are fixed and calculated as 1.7 percent incurred on gross debt at the beginning of the period (EUR720 million at end of FY2020). Other financial expenses are assumed to be zero. Gross debt and the interest rate paid on it are estimated to remain flat from the year ended FY2021 level",
+    "sectionPath": "Learning Outcome > 2.6. Non-Operating Items",
+    "chunkIndex": 31,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "debt and the interest rate paid on it are estimated to remain flat from the year ended FY2021 level\n\nAlthough interest income is typically forecasted after forecasting the cash position from the forecasted statement of cash flows, in this case we have simply estimated EUR0 in interest income through the model period; in each of FY2018–FY2021, annual interest income was EUR0, EUR0, EUR0.1, and EUR0.2 million, respectively, because Rémy maintains its liquidity in assets with zero or very low yields. For companies that own liquid assets with higher interest rates, or in higher interest rate environments, interest income should be forecast in the same manner as interest expense: forecasted cash and investments multiplied by a forecasted interest rate.",
+    "sectionPath": "Learning Outcome > 2.6. Non-Operating Items",
+    "chunkIndex": 32,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "anner as interest expense: forecasted cash and investments multiplied by a forecasted interest rate.\n\n[Figure: Exhibit 6: \n                  Debt Position and Financial Costs and Income for Rémy (EUR millions, unless noted)]",
+    "sectionPath": "Learning Outcome > 2.6. Non-Operating Items",
+    "chunkIndex": 33,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Debt Position and Financial Costs and Income for Rémy (EUR millions, unless noted)]\n\n|  | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Long-term financial debt | 397 | 424 | 452 | 424 | 424 | 424 | 424 |\n| Short-term financial debt and accrued interest | 73 | 98 | 268 | 92 | 92 | 92 | 92 |\n| Gross debt | 470 | 522 | 720 | 515 | 515 | 515 | 515 |\n| Interest expense | 14.5 | 13.7 | 12.9 | 12.1 | 8.7 | 8.7 | 8.7 |\n| Interest rate (on beginning balance) |  | 2.9% | 2.5% | 1.7% | 1.7% | 1.7% | 1.7% |\n| Interest income | 0.0 | 0.0 | 0.1 | 0.2 | 0.0 | 0.0 | 0.0 |\n| Net finance cost | 14.5 | 13.7 | 12.8 | 11.9 | 8.7 | 8.7 | 8.7 |",
+    "sectionPath": "Learning Outcome > 2.6. Non-Operating Items",
+    "chunkIndex": 34,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The French statutory corporate income tax rate at the time of analysis is 32 percent. Rémy Cointreau Group’s effective tax rate has, over the longer run, been close to the statutory rate. Therefore, an estimated 32 percent effective tax rate is used in the forecast period. Rémy has no material minority interests in any of its subsidiaries.",
+    "sectionPath": "Learning Outcome > 2.7. Corporate Income Tax Forecast",
+    "chunkIndex": 35,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Shares outstanding to compute earnings per share (EPS) on the income statement are disclosed in two ways, both weighted averages throughout the fiscal year: basic and diluted. Basic shares outstanding includes common equity securities outstanding, while diluted shares outstanding is a type of what-if analysis; it is basic shares outstanding plus the number of shares from the exercise or conversion of in-the-money instruments, less an assumed repurchase of those if-issued shares.",
+    "sectionPath": "Learning Outcome > 2.8. Shares Outstanding",
+    "chunkIndex": 36,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ise or conversion of in-the-money instruments, less an assumed repurchase of those if-issued shares.\n\nTypically, the two major factors that affect shares outstanding over time are share issuance related to equity-based compensation of employees (increases shares outstanding) and share repurchases (decreases shares outstanding). Less common but sometimes significant transactions that also affect shares outstanding include acquisitions financed with stock, secondary issuance, and conversions of preferred stock or other instruments to common stock.",
+    "sectionPath": "Learning Outcome > 2.8. Shares Outstanding",
+    "chunkIndex": 37,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "stock, secondary issuance, and conversions of preferred stock or other instruments to common stock.\n\nExhibit 7 shows beginning and ending basic shares outstanding for the past six fiscal years as well as the annual net amount of share repurchases and issuance, which were gathered from the statements of stockholders’ equity and notes to financial statements. Additionally, the basic and diluted shares outstanding on the income statement used to calculate basic and diluted EPS (weighted averages) are shown and differed by approximately 2.6 million shares in each of the past five years.\n\n[Figure: Exhibit 7: \n                  Shares Outstanding for Rémy (euro millions, unless noted)]",
+    "sectionPath": "Learning Outcome > 2.8. Shares Outstanding",
+    "chunkIndex": 38,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": ".\n\n[Figure: Exhibit 7: \n                  Shares Outstanding for Rémy (euro millions, unless noted)]\n\n|  | FY2016 | FY2017 | FY2018 | FY2019 | FY2020 | FY2021 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Beginning basic shares outstanding | 48.6 | 48.6 | 49.6 | 50.0 | 49.8 | 49.8 |\n| Share repurchases | –0.0 | 0.0 | –0.3 | –1.0 | –0.0 | 0.0 |\n| Share issuance | 0.0 | 1.0 | 0.7 | 0.8 | 0.1 | 0.4 |\n|  |  |  |  |  |  |  |\n| Ending basic shares outstanding | 48.6 | 49.6 | 50.0 | 49.8 | 49.8 | 50.3 |\n|  |  |  |  |  |  |  |\n| Weighted average basic shares | 48.6 | 49.1 | 49.8 | 50.1 | 49.8 | 50.1 |\n| Dilutive securities | 0.1 | 2.7 | 2.6 | 2.6 | 2.6 | 2.6 |\n| Weighted average diluted shares | 48.7 | 51.8 | 52.4 | 52.7 | 52.4 | 53.1 |\nAs evident in Exhibit 7, shares outstanding for Rémy have not changed materially in six years because the company does not pay significant share-based compensation nor has it repurchased shares. Additionally, management has not disclosed an intention to repurchase shares in the near term. Therefore, the model assumes that weighted average basic and diluted shares outstanding on the income statement remain flat at the FY2021 level.",
+    "sectionPath": "Learning Outcome > 2.8. Shares Outstanding",
+    "chunkIndex": 39,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Now with the forecast components in place, a consolidated pro forma income statement can be constructed, as shown in Exhibit 8. Although not presented on the face of the income statement as disclosed by the company, the calculation of EBITDA is shown after EBIT by adding depreciation and amortization expense from the statement of cash flows. It is not linked to other quantities on the income statement but merely shown as a useful profitability measure.\n\n[Figure: Exhibit 8: Consolidated Historical and Projected Income Statement for Rémy Cointreau\n                  Group (euro millions, unless noted)]",
+    "sectionPath": "Learning Outcome > 2.9. Pro Forma Income Statement",
+    "chunkIndex": 40,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "|  | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Sales | 1,127 | 1,126 | 1,025 | 1,010 | 1,095 | 1,181 | 1,275 |\n| Cost of sales | 366 | 415 | 348 | 330 | 347 | 362 | 379 |\n| Gross profit | 761 | 711 | 677 | 680 | 748 | 819 | 897 |\n| Gross margin | 67. 5% | 63. 1% | 66. 1% | 67. 3% | 68. 3% | 69. 3% | 70. 3% |\n| Change in gross margin | 0. 8% | –4. 4% | 2. 9% | 1. 3% | 1. 0% | 1. 0% | 1. 0% |\n|  |  |  |  |  |  |  |  |\n| Distribution costs | 433 | 346 | 355 | 342 | 373 | 404 | 439 |\n| Distribution costs as percent of sales | 38. 4% | 30. 7% | 34. 6% | 33. 8% | 34. 0% | 34. 2% | 34.",
+    "sectionPath": "Learning Outcome > 2.9. Pro Forma Income Statement",
+    "chunkIndex": 41,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "| Distribution costs as percent of sales | 38. 4% | 30. 7% | 34. 6% | 33. 8% | 34. 0% | 34. 2% | 34.4% |\n|  |  |  |  |  |  |  |  |\n| Administrative expenses | 92 | 101 | 107 | 103 | 104 | 105 | 106 |\n| Administrative expenses as percent of sales | 8. 1% | 8. 9% | 10. 4% | 10. 1% | 9. 5% | 8. 9% | 8. 3% |\n|  |  |  |  |  |  |  |  |\n| Other operating expenses (income) | 13 | –2 | 20 | 0 | 0 | 0 | 0 |\n| EBIT | 223 | 266 | 196 | 236 | 272 | 310 | 352 |\n| EBIT margin | 19. 8% | 23. 6% | 19. 1% | 23. 3% | 24. 8% | 26. 2% | 27. 6% |\n|  |  |  |  |  |  |  |  |\n| Depreciation and amortization (add-back) | 22 | 30 | 33 | 34 |  |  |  |\n| Depreciation and amortization as percent of sales | 1. 9% | 2. 7% | 3. 3% | 3.",
+    "sectionPath": "Learning Outcome > 2.9. Pro Forma Income Statement",
+    "chunkIndex": 42,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "33 | 34 |  |  |  |\n| Depreciation and amortization as percent of sales | 1. 9% | 2. 7% | 3. 3% | 3.4% |  |  |  |\n|  |  |  |  |  |  |  |  |\n| EBITDA | 245 | 296 | 229 | 270 |  |  |  |\n| EBITDA margin | 21. 7% | 26. 3% | 22. 3% | 26. 7% |  |  |  |\n|  |  |  |  |  |  |  |  |\n| Net finance costs | 15 | 14 | 13 | 12 | 9 | 9 | 9 |\n| Other financial expenses | 8 | 19 | 15 | 3 | 0 | 0 | 0 |\n| Total financial expenses | 22 | 33 | 28 | 15 | 9 | 9 | 9 |\n| Profit before tax | 201 | 233 | 167 | 221 | 263 | 301 | 344 |\n| Income tax | 54 | 68 | 61 | 78 | 84 | 96 | 110 |\n| Effective tax rate | 26. 6% | 29. 0% | 36. 4% | 35. 1% | 32. 0% | 32. 0% | 32.",
+    "sectionPath": "Learning Outcome > 2.9. Pro Forma Income Statement",
+    "chunkIndex": 43,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "8 | 84 | 96 | 110 |\n| Effective tax rate | 26. 6% | 29. 0% | 36. 4% | 35. 1% | 32. 0% | 32. 0% | 32.0% |\n| Income from associates | 1 | –7 | 0 | 1 | 0 | 0 | 0 |\n| Profit from continuing operations | 148 | 159 | 107 | 144 | 179 | 205 | 234 |\n| Profit from discontinued operations | 0 | 0 | 6 | 0 | 0 | 0 | 0 |\n| Net profit for the year | 148 | 159 | 113 | 144 | 179 | 205 | 234 |\n| YoY% |  | 8% | –29% | 27% | 24% | 14% | 14% |\n|  |  |  |  |  |  |  |  |\n| EPS basic continuing operations | 2. 97 | 3. 18 | 2. 14 | 2. 88 | 3. 58 | 4. 09 | 4. 67 |\n| EPS diluted continuing operations | 2. 82 | 3. 02 | 2. 04 | 2. 74 | 3. 40 | 3. 89 | 4. 44 |\n|  |  |  |  |  |  |  |  |\n| EPS basic total | 2. 97 | 3. 18 | 2. 27 | 2. 88 | 3. 58 | 4. 09 | 4. 67 |\n| EPS diluted total | 2. 82 | 3. 02 | 2. 16 | 2. 74 | 3.",
+    "sectionPath": "Learning Outcome > 2.9. Pro Forma Income Statement",
+    "chunkIndex": 44,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "8 | 2. 27 | 2. 88 | 3. 58 | 4. 09 | 4. 67 |\n| EPS diluted total | 2. 82 | 3. 02 | 2. 16 | 2. 74 | 3.40 | 3. 89 | 4. 44 |\n|  |  |  |  |  |  |  |  |\n| Average number of shares, basic (millions) | 49. 8 | 50. 1 | 49. 8 | 50. 1 | 50. 1 | 50. 1 | 50. 1 |\n| Average number of shares, diluted (millions) | 52. 4 | 52. 7 | 52. 4 | 52. 6 | 52. 6 | 52. 6 | 52.",
+    "sectionPath": "Learning Outcome > 2.9. Pro Forma Income Statement",
+    "chunkIndex": 45,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The forecast statements of cash flows begin with forecasted net income and other amounts from the forecast income statement, and then typically require estimates for capital expenditures, depreciation and amortization, working capital, share-based compensation, dividends, and share repurchases. Once the forecasted income statements and statements of cash flows are completed, forecasting the balance sheet is largely a matter of properly linking the spreadsheet, as illustrated in Exhibit 9.\n\n[Figure: Exhibit 9: Statement of Cash Flows Projection Process]\n [Figure: A categorization. A, Cash flows from operating activities. B, Cash flows from investing activities. C, Cash flows from financing activities.]",
+    "sectionPath": "Learning Outcome > 2.10. Pro Forma Statement of Cash Flows",
+    "chunkIndex": 46,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ting activities. B, Cash flows from investing activities. C, Cash flows from financing activities.]\n\nExpand / Collapse Extended DescriptionDetails. A, Cash flows from operating activities include net income (income statement), shared based compensation, working capital, depreciation and amortization. B, Cash flows from investing activities include Capex. C, Cash flows from financing activities include share repurchase and issuance, dividends, and debt issuance and repayment.",
+    "sectionPath": "Learning Outcome > 2.10. Pro Forma Statement of Cash Flows",
+    "chunkIndex": 47,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Capital investment, or capex, as a percentage of revenue was 5.3 percent in FY2021. Given the healthy volume growth prospects, we expect capex to remain at a modestly above historical average level of 5.0 percent of sales through FY2024. With Rémy’s growing fixed asset base, it is logical that depreciation will increase. The model assumes that depreciation and amortization (D&A) is equal to 4.2 percent of prior year fixed assets, the average of the past three years. The breakdowns of capex and D&A are shown in Exhibit 10.\n\n[Figure: Exhibit 10: Capex, D&A Breakdowns]",
+    "sectionPath": "Learning Outcome > 2.11. Capital Investments and Depreciation Forecasts",
+    "chunkIndex": 48,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "he breakdowns of capex and D&A are shown in Exhibit 10.\n\n[Figure: Exhibit 10: Capex, D&A Breakdowns]\n\n|  | 2018 | 2019 | 2020 | 2021 | 2022E | 2023E | 2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| D&A (euro millions) | 22 | 30 | 33 | 34 | 36 | 36 | 37 |\n| As percent of prior year fixed assets |  | 4.0% | 4.3% | 4.2% | 4.2% | 4.2% | 4.2% |\n|  |  |  |  |  |  |  |  |\n| Capex, PP&E, and intangibles (euro millions) | 34 | 45 | 65 | 54 | 55 | 59 | 64 |\n| Capex as % of sales | 3.0% | 4.0% | 6.3% | 5.3% | 5.0% | 5.0% | 5.0% |\n|  |  |  |  |  |  |  |  |\n| Capex/D&A ratio | 1.6 | 1.5 | 1.9 | 1.6 | 1.5 | 1.6 | 1.7 |",
+    "sectionPath": "Learning Outcome > 2.11. Capital Investments and Depreciation Forecasts",
+    "chunkIndex": 49,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "We have assumed that working capital ratios will remain similar to what the company experienced in the FY2018–21 period. In Exhibit 11, we include only the relevant balance sheet items related to revenues and costs (i.e., inventories, accounts receivable, and accounts payable) and keep the other items constant. Rémy Cointreau Group had positive net working capital of 105 percent of its sales in fiscal year 2021. The largest working capital component is inventory because much of Rémy’s cognac requires years of aging. Inventory days on hand in FY2021 was 1,493, which reflects an approximate 300-day increase owing to the volume slowdown during the COVID-19 pandemic. Inventory days are partially mitigated by extended payment terms to suppliers; days payable outstanding has averaged around 500 days since FY2018.",
+    "sectionPath": "Learning Outcome > 2.12. Working Capital Forecasts",
+    "chunkIndex": 50,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "nded payment terms to suppliers; days payable outstanding has averaged around 500 days since FY2018.\n\nWe model the working capital accounts by projecting working capital ratios (days of inventory, days sales outstanding, days payable outstanding) which are combined with the sales and cost of sales forecast to produce projected working capital accounts on the balance sheet. We expect inventory days to decline through FY2024 as the inventory increase that occurred during the COVID-19 pandemic is worked through, days sales outstanding to remain at FY2021 levels, and for model days payable outstanding to decline back to an average level, again reflecting a normalization after the COVID-19 pandemic. As a result of the decrease in inventory days, the model projects a net positive contribution from working capital to the reconciliation of net income to cash flows from operations on the statement of cash flows, which is in stark contrast to prior years’ negative contribution.",
+    "sectionPath": "Learning Outcome > 2.12. Working Capital Forecasts",
+    "chunkIndex": 51,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ns on the statement of cash flows, which is in stark contrast to prior years’ negative contribution.\n\n[Figure: Exhibit 11: Working Capital Development for Rémy]",
+    "sectionPath": "Learning Outcome > 2.12. Working Capital Forecasts",
+    "chunkIndex": 52,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "t to prior years’ negative contribution.\n\n[Figure: Exhibit 11: Working Capital Development for Rémy]\n\n|  | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Inventories (euro millions) | 1,170 | 1,246 | 1,364 | 1,493 | 1,426 | 1,340 | 1,245 |\n| Accounts receivable | 210 | 271 | 199 | 158 | 171 | 185 | 200 |\n| Accounts payable | 517 | 544 | 534 | 586 | 597 | 604 | 610 |\n| Working capital, net | 863 | 973 | 1,029 | 1,065 | 1,000 | 922 | 835 |\n| Percent of sales | 77% | 86% | 100% | 105% | 91% | 78% | 65% |\n| Change in working capital |  | –110 | –56 | –36 | 64 | 79 | 87 |\n|  |  |  |  |  |  |  |  |\n| Days inventories on hand | 1,166 | 1,095 | 1,431 | 1,650 | 1,500 | 1,350 | 1,200 |\n| Days sales outstanding | 68 | 88 | 71 | 57 | 57 | 57 | 57 |\n| Days payable outstanding | 515 | 478 | 561 | 648 | 628 | 608 | 588 |",
+    "sectionPath": "Learning Outcome > 2.12. Working Capital Forecasts",
+    "chunkIndex": 53,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "With net income, D&A, change in working capital, capex, and debt estimates already in place, the cash flow statement shown in Exhibit 12 is almost automatically generated by linking the relevant lines on a spreadsheet. The three significant items left to forecast are share-based compensation, share repurchases or issuance, and dividends. Going forward, the model assumes flat share-based compensation, no share repurchases or issuance, and dividends paid equal to the FY2021 level through FY2024. Lines labeled “other” are aggregated and zeroed out going forward because they are immaterial, difficult to forecast, or both.\n\n[Figure: Exhibit 12: Projected Statement of Cash Flows for Rémy (euro millions)]",
+    "sectionPath": "Learning Outcome > 2.13. Forecasted Cash Flow Statement",
+    "chunkIndex": 54,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "forecast, or both.\n\n[Figure: Exhibit 12: Projected Statement of Cash Flows for Rémy (euro millions)]\n\n|  | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Net income (loss) | 148 | 159 | 113 | 144 | 179 | 205 | 234 |\n| D&A | 22 | 30 | 33 | 34 | 36 | 36 | 37 |\n| Share-based compensation | 3 | 3 | 4 | 2 | 2 | 2 | 2 |\n| Investment in working capital | –7 | –162 | –72 | –13 | 64 | 79 | 87 |\n| Other non-cash amounts | 20 | 22 | 3 | 10 | 0 | 0 | 0 |\n| Cash flows from operations | 185 | 53 | 81 | 177 | 281 | 322 | 360 |\n|  |  |  |  |  |  |  |  |\n| Capex (PP&E and intangibles) | –34 | –45 | –65 | –54 | –55 | –59 | –64 |\n| Other investing activities | 2 | 92 | 12 | 62 | 0 | 0 | 0 |\n| Cash flows from investments | –32 | 47 | –53 | 8 | –55 | –59 | –64 |\n|  |  |  |  |  |  |  |  |\n| Debt issuance (repayment) | 0 | 11 | 196 | –246 | 0 | 0 | 0 |\n| Share issuance (repurchases) | –27 | –104 | –2 | 2 | 0 | 0 | 0 |\n| Dividends paid | –25 | –9 | –132 | –10 | –10 | –10 | –10 |\n| Cash flows from financing | –52 | –102 | 62 | –253 | –10 | –10 | –10 |\n|  |  |  |  |  |  |  |  |\n| FX translation effects | 8 | –6 | 1 | –1 | 0 | 0 | 0 |\n| Net change in cash | 109 | –8 | 91 | –68 | 217 | 254 | 287 |\n|  |  |  |  |  |  |  |  |\n| Cash and equivalents, beginning | 78 | 187 | 179 | 269 | 201 | 418 | 671 |\n| Cash and equivalents, end | 187 | 179 | 269 | 201 | 418 | 671 | 958 |",
+    "sectionPath": "Learning Outcome > 2.13. Forecasted Cash Flow Statement",
+    "chunkIndex": 55,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The forecasted balance sheet is given in Exhibit 13 and is based on the combination of the projected income statement (Exhibit 8), the projected statement of cash flows (Exhibit 12), and the historical starting balance sheet. The balance sheet items that were not specifically discussed are held constant, which preserves the accounting identity. For ease of presentation, the stockholders’ equity lines (e.g., common stock, additional paid in capital, retained earnings, treasury shares, accumulated other comprehensive income) are aggregated. For each forecast period, common stockholders’ equity is the prior year value plus net income and share-based compensation less dividends.",
+    "sectionPath": "Learning Outcome > 2.14. Forecasted Balance Sheet",
+    "chunkIndex": 56,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "holders’ equity is the prior year value plus net income and share-based compensation less dividends.\n\nIf each of the discussed lines is linked properly—and other lines are held constant from FY2021—the forecasted balance sheet should balance each year. Consult the Rémy worksheet in the downloadable Microsoft Excel workbook for greater detail.\n\n[Figure: Exhibit 13: Projected Balance Sheet for Rémy (euro millions)]",
+    "sectionPath": "Learning Outcome > 2.14. Forecasted Balance Sheet",
+    "chunkIndex": 57,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "workbook for greater detail.\n\n[Figure: Exhibit 13: Projected Balance Sheet for Rémy (euro millions)]\n\n|  | FY2018 | FY2019 | FY2020 | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Cash and equivalents | 186.8 | 178.6 | 269.4 | 201.0 | 418 | 671 | 958 |\n| Accounts receivable | 210 | 271 | 199 | 158 | 171 | 185 | 200 |\n| Inventories | 1,170 | 1,246 | 1,364 | 1,493 | 1,426 | 1,340 | 1,245 |\n| Other current assets | 16 | 5 | 16 | 10 | 10 | 10 | 10 |\n| Total current assets | 1,583 | 1,700 | 1,848 | 1,861 | 2,025 | 2,206 | 2,412 |\n|  |  |  |  |  |  |  |  |\n| PP&E, intangibles, goodwill, net | 752 | 785 | 808 | 845 | 864 | 887 | 913 |\n| Investment in associates | 20 | 1 | 1 | 2 | 2 | 2 | 2 |\n| Other non-current assets | 186 | 139 | 131 | 73 | 73 | 73 | 73 |\n| Total assets | 2,542 | 2,625 | 2,789 | 2,781 | 2,964 | 3,168 | 3,400 |\n|  |  |  |  |  |  |  |  |\n| Short-term/current debt | 73 | 98 | 268 | 92 | 92 | 92 | 92 |\n| Accounts payable | 517 | 544 | 534 | 586 | 597 | 604 | 610 |\n| Other current liabilities and accrued expenses | 26 | 31 | 39 | 42 | 42 | 42 | 42 |\n| Total current liabilities | 616 | 673 | 842 | 720 | 731 | 737 | 744 |\n|  |  |  |  |  |  |  |  |\n| Long-term/non-current debt | 397 | 424 | 452 | 424 | 424 | 424 | 424 |\n| Other non-current liabilities | 121 | 102 | 92 | 88 | 88 | 88 | 88 |\n|  |  |  |  |  |  |  |  |\n| Total common equity | 1,407 | 1,425 | 1,403 | 1,548 | 1,720 | 1,918 | 2,144 |\n| NCI (Non-Controlling Interest) | 1 | 1 | 1 | 1 | 1 | 1 | 1 |\n| Total equity and liabilities | 2,542 | 2,625 | 2,789 | 2,781 | 2,964 | 3,168 | 3,400 |",
+    "sectionPath": "Learning Outcome > 2.14. Forecasted Balance Sheet",
+    "chunkIndex": 58,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "A financial statement model is the starting point for most valuation models. Valuation estimates can be made based on a variety of metrics, including free cash flow, EPS, EBITDA, and EBIT. The company-specific inputs needed to build a discounted cash flow (DCF) to the firm model (to estimate enterprise value) are shown in Exhibit 14. All the variables are sourced from the forecasted income statements and statements of cash flows.\n\n[Figure: Exhibit 14: \n                  Calculating Free Cash Flow to the Firm as Basis for a DCF Valuation Model (euro millions)]",
+    "sectionPath": "Learning Outcome > 2.15. Valuation Model Inputs",
+    "chunkIndex": 59,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Calculating Free Cash Flow to the Firm as Basis for a DCF Valuation Model (euro millions)]\n\n|  | FY2021 | FY2022E | FY2023E | FY2024E |\n| --- | --- | --- | --- | --- |\n| EBIT | 236 | 272 | 310 | 352 |\n| Taxes (32% tax rate) | –75 | –87 | –99 | –113 |\n| After-tax EBIT | 160 | 185 | 211 | 240 |\n| D&A | 34 | 36 | 36 | 37 |\n| Change in working capital | –13 | 64 | 79 | 87 |\n| Capital expenditures | –54 | –55 | –59 | –64 |\n| Free cash flow to the firm | 127 | 230 | 267 | 300 |",
+    "sectionPath": "Learning Outcome > 2.15. Valuation Model Inputs",
+    "chunkIndex": 60,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how behavioral factors affect analyst forecasts and recommend remedial actions for analyst biases\nStudies have shown that experts in many fields persistently make forecasting errors arising from behavioral biases, and investment analysts’ models of financial statements are in no way immune. To improve forecasts and the investment decisions based on them, analysts must be aware of the impact of biases and potential remedies for them. Five key behavioral biases that influence analyst forecasts are overconfidence, illusion of control, conservatism, representativeness, and confirmation bias.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Overconfidence bias occurs when people demonstrate unwarranted faith in their own abilities. Studies have identified that 90 percent confidence intervals for forecasts, which should leave only 10 percent error rates, turn out to be wrong as much as 40 percent of the time (Russo and Schoemaker 1992). Studies have also suggested that individuals are more confident when making contrarian predictions that counter the consensus. That is, overconfidence arises more frequently when forecasting what others do not expect (Dunning, Griffin, Milojkovic, and Ross 1990).",
+    "sectionPath": "Learning Outcome > 3.1. Overconfidence in Forecasting",
+    "chunkIndex": 62,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "frequently when forecasting what others do not expect (Dunning, Griffin, Milojkovic, and Ross 1990).\n\nTo mitigate overconfidence bias, analysts should record and share their forecasts and review them regularly, identifying both the correct and incorrect forecasts they have made. Given the wide range of outcomes for most financial variables, an analyst will likely find that they have been wrong as much or more often than they have been right. The goal is to recognize that forecast error rates are high, so mitigating actions that widen the confidence interval of forecasts should be taken. One such action is scenario analysis. By asking, “Where could I be wrong and by how much?,” an analyst can generate different forecast scenarios.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 3.1. Overconfidence in Forecasting",
+    "chunkIndex": 63,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "In the prior lesson, a financial statement model was constructed for Rémy Cointreau Group that includes only one set of forecasted numbers, or one scenario. Creating several more scenarios is an important modeling step because the range of outcomes for the most important variable is wider than a single point.\n\nThree important variables in the forecast of free cash flow are organic sales growth in the Cognac segment, EBIT margin, and net working capital as a percentage of sales. A benefit of the spreadsheet-driven model is that the forecasts can be easily modified to calculate different free cash flow estimates. The base case inputs and forecast for 2024E free cash flow to the firm, as well as figures for two different scenarios, are shown in Exhibit 15.",
+    "sectionPath": "Learning Outcome > 3.1. Overconfidence in Forecasting > Mitigating Overconfidence: Scenario Analysis for Rémy",
+    "chunkIndex": 64,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "free cash flow to the firm, as well as figures for two different scenarios, are shown in Exhibit 15.\n\nAlternative Scenario 1 assumes that the Cognac segment’s organic growth remains the same as its FY2021 rate, an EBIT margin of 23.6 percent, where it was before the COVID-19 pandemic, and working capital of 86 percent of sales, also the pre-pandemic level from FY2019. Alternative Scenario 2 assumes the same Cognac segment organic growth rate as the base case but an EBIT margin of 25.0 percent and working capital of 90 percent of sales. This scenario reflects strong growth but a high level of reinvestment in sales and marketing costs and aged cognac inventory to support that growth.",
+    "sectionPath": "Learning Outcome > 3.1. Overconfidence in Forecasting > Mitigating Overconfidence: Scenario Analysis for Rémy",
+    "chunkIndex": 65,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "level of reinvestment in sales and marketing costs and aged cognac inventory to support that growth.\n\nAs Exhibit 15 demonstrates, there is a wide range of free cash flow estimates for 2022E–2024E because of a wide range of reasonable inputs for key variables.\n\n[Figure: Exhibit 15: Calculating Free Cash Flow to the Firm as Basis for a DCF Valuation Model\n                        (euro millions)]",
+    "sectionPath": "Learning Outcome > 3.1. Overconfidence in Forecasting > Mitigating Overconfidence: Scenario Analysis for Rémy",
+    "chunkIndex": 66,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ee Cash Flow to the Firm as Basis for a DCF Valuation Model\n                        (euro millions)]\n\n| Base Case | 2022E | 2023E | 2024E |\n| --- | --- | --- | --- |\n| Cognac segment organic growth | 11.3% | 10.2% | 10.2% |\n| EBIT margin | 24.8% | 26.2% | 27.6% |\n| Working capital as percent of sales | 91% | 78% | 65% |\n| Free cash flow to the firm est. | 230 | 267 | 300 |\n| Alternative Scenario 1 | 2022E | 2023E | 2024E |\n| Cognac segment organic growth | 4.0% | 4.0% | 4.0% |\n| EBIT margin | 23.6% | 23.6% | 23.6% |\n| Working capital as percent of sales | 86% | 86% | 86% |\n| Free cash flow to the firm est. | 318 | 133 | 129 |\n| Alternative Scenario 2 | 2022E | 2023E | 2024E |\n| Cognac segment organic growth | 11.3% | 10.2% | 10.2% |\n| EBIT margin | 25.0% | 25.0% | 25.0% |\n| Working capital as percent of sales | 90% | 90% | 90% |\n| Free cash flow to the firm est. | 240 | 109 | 105 |",
+    "sectionPath": "Learning Outcome > 3.1. Overconfidence in Forecasting > Mitigating Overconfidence: Scenario Analysis for Rémy",
+    "chunkIndex": 67,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "A bias often linked to overconfidence, illusion of control is a tendency to overestimate the ability to control what cannot be controlled and to take ultimately fruitless actions in pursuit of control. This bias often manifests in analysts’ beliefs that forecasts can be rendered more accurate in two ways: by acquiring more information and opinions from experts and by creating more granular and complex models. Although additional information and complexity in model specification can improve forecasting accuracy, there are diminishing marginal returns. The amount of material information available for an investment is finite and adding immaterial information will mislead. Complex models tend to be overfitted to historical data sets which do not prove robust in a range of environments that include never-before-seen outliers. Excessive breadth of data and model complexity can also conceal assumptions and make updating forecasts upon the receipt of new information difficult. Finally, analysts face significant opportunity costs; additional hours modeling one company could mean that the analyst will examine fewer opportunities in total.",
+    "sectionPath": "Learning Outcome > 3.2. Illusion of Control",
+    "chunkIndex": 68,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "al hours modeling one company could mean that the analyst will examine fewer opportunities in total.\n\nBeyond awareness of the bias and the recognition that uncertainty is an inherent characteristic in investments, illusion of control can be mitigated by restricting modeling variables to those that are regularly disclosed by the company, focusing on the most important or impactful variables, and speaking only with those who are likely to have unique or significant perspectives.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 3.2. Illusion of Control",
+    "chunkIndex": 69,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Rémy Cointreau Group regularly reports revenues by segment and by geographic region (Europe/Middle East/Africa, the Americas, and Asia Pacific). It does not disclose segment revenue by geographic region (e.g., the Cognac segment revenue in the Asia Pacific region), nor does it disclose revenue by sales channel, such as retailers versus bars and restaurants, travel retail, and so on. In its quarterly earnings calls, however, the company often makes numerous references to segment growth rates in specific regions and growth rates of specific channels, even though the actual numbers are not disclosed. Such a practice is common, especially during the COVID-19 pandemic because large sales channel shifts occurred: travel retail in most regions experienced declines >90 percent, sales shifted from bars and restaurants to retailers for at-home consumption, and different geographies were affected by the pandemic at different times.",
+    "sectionPath": "Learning Outcome > 3.2. Illusion of Control > Illusion of Control: How Much Model Complexity?",
+    "chunkIndex": 70,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "for at-home consumption, and different geographies were affected by the pandemic at different times.\n\nAn analyst might be tempted to collect all these growth rates and other anecdotal figures that management discloses on its earnings calls and, perhaps by combining them with third-party estimates of sales, to build an extensive revenue model for Rémy in which each segment is broken out into geographic regions and sales channels.",
+    "sectionPath": "Learning Outcome > 3.2. Illusion of Control > Illusion of Control: How Much Model Complexity?",
+    "chunkIndex": 71,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "venue model for Rémy in which each segment is broken out into geographic regions and sales channels.\n\nAlthough such an endeavor might be useful to set expectations and to monitor over time, building the revenue forecast in this way would introduce several problems and probably not materially improve accuracy. First, because the data used in the model are not regularly disclosed, there is no way to check actuals versus estimates. Second, model construction would take dozens of hours. Finally, and perhaps most importantly, whether the constituent small parts of such a model would be accurate is unclear, which would not make the consolidated revenue forecast any more accurate than a simpler model.",
+    "sectionPath": "Learning Outcome > 3.2. Illusion of Control > Illusion of Control: How Much Model Complexity?",
+    "chunkIndex": 72,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Conservatism bias is a bias in which people maintain their prior views or forecasts by inadequately incorporating new information. This often happens in forecasting when an analyst does not update their forecasting after receiving conflicting information, such as disappointing earnings results or a competitor action. Although the most common form of conservatism is the reluctance to incorporate new negative information into a forecast, analysts could also fail to adequately incorporate positive information and thus have estimates that are too low. A different name for conservatism bias in this context is anchoring and adjustment, referring to an analyst using their prior estimates as an “anchor” that is subsequently adjusted. Although nothing is wrong with modifying a previous forecast, the previous forecast or anchor tends to exert significant influence; in other words, the adjustment is too small, and the updated forecast is too close to the previous forecast.",
+    "sectionPath": "Learning Outcome > 3.3. Conservatism Bias",
+    "chunkIndex": 73,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "words, the adjustment is too small, and the updated forecast is too close to the previous forecast.\n\nConservatism bias can be mitigated by reviews of forecasts and models by an investment team at a regular interval, such as each quarter, and by creating flexible models with fewer variables, to make changing assumptions easier. Because conservatism bias is related to overconfidence and the illusion of control, mitigating those biases can also serve to mitigate conservatism.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.3. Conservatism Bias",
+    "chunkIndex": 74,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The base case forecasts in the Rémy Cointreau Group model call for organic revenue growth of 11.3 percent and net income growth of 24 percent in FY2022E over FY2021. However, during the earnings call for the fourth quarter of FY2021, Rémy management gave the following guidance for FY2022:\n\n• “Fiscal year 2022 will be a strong year of growth and investment, and we are on track to achieve our 2030 [objectives of a 72% gross margin and 33% operating margin].”\n\n• “Being ahead of [our] 2030 strategic plan and given the favorable environment, [we] have decided to revise up [our] strategic investments [in sales and marketing] to support brands through the recovery and boost their medium-term growth potential by developing brand awareness and attractiveness.”",
+    "sectionPath": "Learning Outcome > 3.3. Conservatism Bias > Conservatism Bias: Rémy Management Guidance for FY2022",
+    "chunkIndex": 75,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "very and boost their medium-term growth potential by developing brand awareness and attractiveness.”\n\n• Fiscal year 2022 will have “top-line and bottom-line growth in the mid-teens in organic terms.”\n\nBased on these comments, your colleague suggests revising the Rémy model slightly by reducing the operating margin forecast to reduce net income growth from 24 percent to 20 percent.\n\nWhat behavioral bias does your colleague’s suggestion exhibit, and what research or steps should be taken, if any, with respect to revising the Rémy model? Explain your answer.\n\nSolution:\n\nYour colleague is exhibiting conservatism bias or anchoring and adjustment; they are anchored to the prior forecast of 24 percent net income growth and not fully considering management’s guidance on profitability.",
+    "sectionPath": "Learning Outcome > 3.3. Conservatism Bias > Conservatism Bias: Rémy Management Guidance for FY2022",
+    "chunkIndex": 76,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "st of 24 percent net income growth and not fully considering management’s guidance on profitability.\n\nChanging the model to follow the guidance without further consideration is not necessarily appropriate because results can and often do under- or outperform guidance. However, in this case, management guidance differs quite significantly from the FY2022E forecast on both sales growth and net income growth. As a first step, management’s credibility should be assessed by examining the company’s performance against management guidance in the past. Second, the guidance should be considered as a scenario in the scenario analysis, and the investment implications of that scenario should be examined; for example, if the company will in fact increase sales and profits at a mid-teens rate in FY2022, does that result in an investment decision? Finally, the performance of, and guidance provided by, other alcohol and spirits companies should be compared to these figures as a check for reasonableness.",
+    "sectionPath": "Learning Outcome > 3.3. Conservatism Bias > Conservatism Bias: Rémy Management Guidance for FY2022",
+    "chunkIndex": 77,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Representativeness bias refers to the tendency to classify information based on past experiences and known classifications. New information might resemble or seem representative of familiar elements already classified but can in fact be very different and is better viewed from a different perspective. In these instances, the classification reflex can deceive, producing an incorrect understanding that biases all future thinking about the information. Base-rate neglect is a common form of representativeness bias in forecasting. In base-rate neglect, a phenomenon’s rate of incidence in a larger population, or characteristics of a larger class to which a specific member belongs—its base rate—is neglected in favor of situation- or member-specific information. Considering the base rate is sometimes known as the “outside view,” while the situation-specific is known as the “inside view.”",
+    "sectionPath": "Learning Outcome > 3.4. Representativeness Bias",
+    "chunkIndex": 78,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "s sometimes known as the “outside view,” while the situation-specific is known as the “inside view.”\n\nFor example, an analyst is modeling operating costs and margins for a biopharmaceutical company. The “inside view” approach would consider company-specific factors such as the types of drugs the company sells, the number of salespeople needed in each geographic region for each drug, and so on. The “outside view” approach would view the company as a member of the “biopharmaceuticals” industry, of which there are many others, and use industry or sector averages for gross margin, R&D expense as percentage of sales, and so on in the model.",
+    "sectionPath": "Learning Outcome > 3.4. Representativeness Bias",
+    "chunkIndex": 79,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "try or sector averages for gross margin, R&D expense as percentage of sales, and so on in the model.\n\nNeither the outside nor inside view is superior; what makes for a superior forecast is considering both. One way of doing so is by starting with the base rate but determining which factors make the target company different from the base rate or class average and what the implications of those differences are, if any. For example, the analyst modeling the biopharmaceuticals company might start with industry averages in the model but change some of the variables to account for factors such as royalties versus product sales revenues, geographic composition of revenues, and whether the company is likely to face patent expirations on its products over the forecast period.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 3.4. Representativeness Bias",
+    "chunkIndex": 80,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "While constructing the Rémy model in the prior lesson, little attention was given to comparable companies or to the broader industry to which Rémy belongs. In other words, the model was constructed primarily with the “inside view.” In this example, Rémy is put in the context of six other spirits-focused alcohol companies: Brown-Forman Corporation, Pernod Ricard SA, Davide Campari-Milano N.V., Diageo plc, Becle S.A.B de C.V. (Cuervo), and the Wine & Spirits segment of LVMH (LVMH W&S) for the five most recently reported fiscal years at the time of analysis. The variable used for the industry comparison is the five-year average of EBIT margin because it is a key model input, and the profitability of an individual company is strongly influenced by industry profitability. Many of these peer companies are significantly larger by revenue than Rémy, which is useful because we have modeled Rémy becoming larger over time. The analysis for Exhibit 16 is included in the Exhibit 16 worksheet in the downloadable Microsoft Excel workbook.",
+    "sectionPath": "Learning Outcome > 3.4. Representativeness Bias > Considering Base Rates for Rémy",
+    "chunkIndex": 81,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "for Exhibit 16 is included in the Exhibit 16 worksheet in the downloadable Microsoft Excel workbook.\n\n[Figure: Exhibit 16: \n                        EBIT Margin Comparison of Spirits Companies, Last Five Reported Fiscal Years (euro millions)]",
+    "sectionPath": "Learning Outcome > 3.4. Representativeness Bias > Considering Base Rates for Rémy",
+    "chunkIndex": 82,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "EBIT Margin Comparison of Spirits Companies, Last Five Reported Fiscal Years (euro millions)]\n\n| EBIT margin | MRY-4 | MRY-3 | MRY-2 | MRY-1 | Most Recent Year (MRY) |\n| --- | --- | --- | --- | --- | --- |\n| Rémy | 20% | 20% | 24% | 19% | 23% |\n|  |  |  |  |  |  |\n| Brown Forman | 34% | 32% | 34% | 32% | 34% |\n| Pernod | 24% | 25% | 26% | 26% | 12% |\n| Campari | 22% | 26% | 25% | 25% | 17% |\n| Diageo | 27% | 30% | 30% | 31% | 18% |\n| Cuervo | 23% | 26% | 20% | 18% | 20% |\n| LVMH W&S | 31% | 31% | 32% | 31% | 29% |\n| Peer average (ex Rémy) | 27% | 28% | 28% | 27% | 22% |\n| Peer five-year average (ex Rémy) | 26% |  |  |  |  |\nEvaluate the base case forecasts in the Rémy model as well as Rémy’s management’s FY2030 objective of a 33 percent operating margin considering the analysis in Exhibit 16.",
+    "sectionPath": "Learning Outcome > 3.4. Representativeness Bias > Considering Base Rates for Rémy",
+    "chunkIndex": 83,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "nagement’s FY2030 objective of a 33 percent operating margin considering the analysis in Exhibit 16.\n\nSolution:\n\nThe base case forecasts in the Rémy model are for EBIT margins of 24.8 percent, 26.2 percent, and 27.6 percent in FY2022E, FY2023E, and FY2024E, respectively. The most recently reported fiscal year(s) for most of the peer companies include the effect of deleveraging from sales declines associated with the COVID-19 pandemic. Aside from that, the base case forecasts are close to the peer average and by that measure appear reasonable, though they are substantially higher than the past five years of profitability for Rémy itself.",
+    "sectionPath": "Learning Outcome > 3.4. Representativeness Bias > Considering Base Rates for Rémy",
+    "chunkIndex": 84,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ble, though they are substantially higher than the past five years of profitability for Rémy itself.\n\nRémy management’s objective of 33 percent operating margin in 2030 appears high relative to those of its peers; only one company, Brown Forman, has achieved that level of profitability, on annual revenues ~3.0× that of Rémy. Industry-leading growth and profitability of Rémy’s Cognac segment will be required to meet this objective.",
+    "sectionPath": "Learning Outcome > 3.4. Representativeness Bias > Considering Base Rates for Rémy",
+    "chunkIndex": 85,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Confirmation bias is the tendency to look for and notice what confirms prior beliefs and to ignore or undervalue whatever contradicts them. A common manifestation of this bias among investment analysts is to structure the research process in pursuit of only positive news or certain criteria, or with a narrow scope. For example, an analyst might research a particular company but conduct only cursory research on its competitors and companies that offer substitute products. An analyst who has a positive view on a company might speak only to other analysts who share that view and the company’s management, all of whom will likely tell the analyst what they want to hear and already know. Confirmation bias is closely related to overconfidence and representativeness biases.",
+    "sectionPath": "Learning Outcome > 3.5. Confirmation Bias",
+    "chunkIndex": 86,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "already know. Confirmation bias is closely related to overconfidence and representativeness biases.\n\nThe extent to which company management can be excessively optimistic is shown in Exhibit 17, which analyzes the annual report of a major European bank for 2007, published mere months before it entered bankruptcy and was nationalized.",
+    "sectionPath": "Learning Outcome > 3.5. Confirmation Bias",
+    "chunkIndex": 87,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "jor European bank for 2007, published mere months before it entered bankruptcy and was nationalized.\n\nSpeaking with management is valuable given their role and should not be excluded from the research process, but analysts must be aware of management’s inherent bias and seek differing perspectives, especially when examining a company with significant controversy. Two approaches to mitigating confirmation bias in the forecasting process are to speak to or read research from analysts with a negative opinion on the security under scrutiny and to seek perspectives from colleagues who are not economically or psychologically invested in the subject security.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 3.5. Confirmation Bias",
+    "chunkIndex": 88,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Consider this text analysis of the chairman’s statement and business review in the 2007 annual report of a major European bank published in 2008, a few months before the bank was rescued by the government.\n\n[Figure: Exhibit 17: Text Analysis]\n\n| Occurrences of … |\n| --- |\n| Negative words | Positive words |\n| Disappoint/disappointed | 0 | Good | 55 |\n| Bad/badly | 0 | Excellent | 12 |\n| Poor | 0 | Success/successful | 35 |\n| Weaker/weakening | 7 | Improvement | 23 |\n| Slowdown | 6 | Strong/stronger/strongly | 78 |",
+    "sectionPath": "Learning Outcome > 3.5. Confirmation Bias > Management Optimism",
+    "chunkIndex": 89,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how the competitive position of a company based on a Porter’s five forces analysis affects prices and costs\nOne of the tools that analysts can use to think about how competition will affect financial results is Michael Porter’s widely used “five forces” framework (see Porter 1980) introduced in earlier learning modules.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 90,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The cognac segment is Rémy Cointreau Group’s most important business segment, accounting for over 90 percent of total operating profit. An important feature of the cognac market is that supply is limited and demand is growing. Supply is limited because the production of cognac, like that of champagne, is highly regulated, in this case through The Bureau National Interprofessionnel du Cognac. By regulation, cognac can be produced only in a limited geographic area, in and around the town of Cognac in southwest France. Furthermore, within the region, production volume is capped each year. Approximately 98 percent of production is exported. The cognac market is highly concentrated, with the top four players controlling 78 percent of world volume and 84 percent of global value. Rémy’s market share is approximately 16 percent and 18 percent of global volume and value, respectively (The Spirits Business, June 2018). Demand for cognac has been growing because of increasing demand from Asia, particularly China and Singapore, more than offsetting a weakening European market. The global spirits market has grown more than 5 percent annually during the 2000–17 period (Source: IWSR drinks market analysis). Simultaneously, Rémy has also seen a product mix improvement because consumers increasingly prefer superior quality and more expensive cognac. Exhibit 18 summarizes Porter’s five forces analysis of the cognac industry.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview",
+    "chunkIndex": 91,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "d more expensive cognac. Exhibit 18 summarizes Porter’s five forces analysis of the cognac industry.\n\n[Figure: Exhibit 18: Porter’s Five Forces Analysis of the Cognac Industry]",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview",
+    "chunkIndex": 92,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "of the cognac industry.\n\n[Figure: Exhibit 18: Porter’s Five Forces Analysis of the Cognac Industry]\n\n| Force | Degree | Factors to Consider |\n| --- | --- | --- |\n| Threat of substitutes | Low | Cognac consumers show brand loyalty and do not easily shift to other beverages or high-end spirits. |\n| Rivalry | Low | The market is consolidated, with four players controlling 78 percent of the world market in volume and 84 percent of global value. Only the European market is fragmented, with less than half of the market controlled by the top four. |\n| Bargaining power of suppliers | Low/medium | A large number of small independent vineyards supply inputs. Most of the distillation is carried out by a large body of independent distillers that sell to the big houses. |\n| Bargaining power of buyers | Low | Premium beverages are sold primarily to wine and spirits retail outlets that do not coordinate purchasing. Premium beverages are consumed primarily in small and fragmented on-premises outlets (restaurants, etc.). |\n| Threat of new entrants | Low | Producers have long-term contracts with suppliers in the Cognac area. Barriers to entry are high. Building brands is difficult because they must have heritage/pedigree. A large capital investment is required to build an inventory with “aged” cognac and set up a distribution network. |\nIn summary, the cognac market, Rémy’s largest and most profitable operating segment, exhibits a favorable profitability profile. In addition to limited supply and growing demand, the industry faces a generally favorable situation with respect to substitutes, rivalry, suppliers, buyers, and potential new entrants.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview",
+    "chunkIndex": 93,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "rable situation with respect to substitutes, rivalry, suppliers, buyers, and potential new entrants.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview",
+    "chunkIndex": 94,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The competitive structure a company faces can vary among countries, with implications for modeling revenue growth, profit margins, capital expenditures, and return on investments. For example, Anheuser-Busch (AB) InBev, the largest global brewer, operates in many countries, two of which are the United Kingdom and Brazil, the world’s third largest beer market. AB InBev’s competitive position and prospects in the highly consolidated and growing Brazilian market are much more favorable than in the fragmented and declining UK market.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 95,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "and growing Brazilian market are much more favorable than in the fragmented and declining UK market.\n\nThe Brazilian beer market is divided among four players. AmBev (AB InBev’s subsidiary in Brazil, of which it owns a 61.9 percent stake) is the dominant brewer with an estimated 65 percent market share in 2018 versus 20 percent for Heineken and 12 percent for Petropolis, Brazil’s largest privately owned brewing group. Helped by its dominant market position and strong distribution network, AmBev was able to report an EBITDA margin of nearly 50.4 percent in 2018 (ri.ambev.com.br), the highest in the global beer industry. The industry participants focus less on price competition and more on expanding distribution and “premiumization” (i.e., selling more expensive beers.) Although the 2015–18 time period saw challenging trading conditions due to subdued consumer demand, causing years of decline in the market by volume, Brazil is still considered a promising market. In this environment, an analyst would likely forecast solid revenue growth for AmBev. Exhibit 19 presents an analysis of the Brazilian beer market using Porter’s five forces framework. Most of the competitive forces represent a low threat to profitability (consistent with AmBev’s historical profitability), implying that analysts would most likely forecast continued above-average profitability.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 96,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "itability), implying that analysts would most likely forecast continued above-average profitability.\n\n[Figure: Exhibit 19: Analysis of the Brazilian Beer Market Using Porter’s Five Forces]",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 97,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "| Force | Degree | Factors to Consider |\n| --- | --- | --- |\n| Threat of substitutes | Medium | Beer consumers do not easily shift to other beverages, but such alternatives as wine and spirits are available.  Unlike in many other countries, the range of beers is relatively limited.  |\n| Rivalry | Low | AmBev dominates the market with a 65% market share.  Its economies of scale in production and distribution yield significant cost advantages relative to competition.  Price competition is limited because of AmBev’s cost advantages and because of typically increasing beer volumes.  |\n| Bargaining power of suppliers | Low | The primary inputs (water, hops, barley, and packaging) are basically commodities.  |\n| Bargaining power of buyers | Low | Beer is mostly consumed in bars and restaurants.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 98,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ommodities.  |\n| Bargaining power of buyers | Low | Beer is mostly consumed in bars and restaurants. The owners of these outlets represent a large and highly fragmented group of beer buyers.  The supermarket industry in Brazil is relatively fragmented, and supermarkets are less likely to offer alternatives, such as private labels.  |\n| Threat of new entrants | Low | New entrants face relatively high barriers to entry because of the high costs of building a brewery, establishing a national distribution network, and establishing a nationally known brand name.  |\nThe UK beer market is also divided among four players, but the competitive structure is totally different than in Brazil.  The market is more fragmented, with smaller market shares held by the largest players.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 99,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "n in Brazil.  The market is more fragmented, with smaller market shares held by the largest players. Heineken, MolsonCoors, AB InBev, and Carlsberg had market shares of 24 percent (adbrands. net), 18 percent, 18 percent (www. ab-inbev. com), and 11 percent (carlsberggroup. com), respectively, in 2018.  Consequently, the British market has no dominant brewer.  Given the high fixed costs of a brewery, declining volumes of UK beer consumption, and the highly consolidated customer base, which provides the clients with substantial purchasing power (particularly in the retail channels), price competition is usually intense.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 100,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "antial purchasing power (particularly in the retail channels), price competition is usually intense. A gradual switch from drinking beer in pubs and restaurants (“on-trade”) to consumption at home (“off-trade”) is making brewers even more exposed to the bargaining power of the dominant retail supermarket (grocers) chains.  Increasing taxes on beer and rents faced by pub landlords add to the burden faced by the industry, leading to a steady decline of Britain’s pub industry.  Profitability has been lower than the beer industry’s global average; operating margins are believed to be less than 10 percent.  In this kind of environment, analysts would most likely forecast only very cautious revenue growth, if any.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 101,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "kind of environment, analysts would most likely forecast only very cautious revenue growth, if any. Exhibit 20 presents an analysis of the UK beer market using Porter’s five forces framework.\n\n[Figure: Exhibit 20: Analysis of the UK Beer Market Using Porter’s Five Forces]",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 102,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "e forces framework.\n\n[Figure: Exhibit 20: Analysis of the UK Beer Market Using Porter’s Five Forces]\n\n| Force | Degree | Factors to Consider |\n| --- | --- | --- |\n| Threat of substitutes | Medium | Beer consumers do not easily shift to other beverages, but such alternatives as wine, spirits, and cider are available. |\n| Rivalry | High | The market is relatively fragmented with no dominant market leader and large numbers of small breweries. Declining beer volumes make price wars more likely. Brand loyalty is less developed because of the extensive range of alternative beers. |\n| Bargaining power of suppliers | Low | The primary inputs (water, hops, barley, and packaging) are basically commodities. |\n| Bargaining power of buyers | High | The large supermarket chains that dominate the grocery sector have significant bargaining power. Large pub chains in the “on-trade” business (where beer is sold in pubs and restaurants) also have strong bargaining power. |\n| Threat of new entrants | Low | Barriers to entry are relatively high because of the high costs of building a brewery, establishing a national distribution network (particularly given the history of brewers owning pubs and bars), and establishing a nationally known brand. Because the United Kingdom consists of islands, companies with breweries in other countries face higher transportation costs than existing participants. |\nThere is a distinction between Porter’s five forces and other factors that can affect profitability, such as government regulation and taxes:",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 103,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ive forces and other factors that can affect profitability, such as government regulation and taxes:\n\nIndustry structure, as manifested in the strength of the five competitive forces, determines the industry’s long-run profit potential because it determines how the economic value created by the industry is divided. Government is not best understood as a sixth force because government involvement is neither inherently good nor bad for industry profitability. The best way to understand the influence of government on competition is to analyze how specific government policies affect the five competitive forces. (Porter 2008, page 10)\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > Analysis of Anheuser-Busch InBev Using Porter’s Five Forces",
+    "chunkIndex": 104,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "In 20X2, EuroAlco was the beer market leader in Eurolandia (a fictional country) with 35 percent market share. The other four large brewers held 15 percent, 15 percent, 10 percent, and 7 percent share, respectively. The Eurolandia market is considered a growth market. It historically had high overall alcohol consumption but a relatively low per capita consumption of beer, a product that is attracting interest from the growing, younger population and is further supported by increasing disposable incomes.\n\nAt the start of year 20X1, the Eurolandia government, in its fight to curb alcohol consumption, tripled the excise duty (a special tax) on beer from EUR0.3 per liter to EUR0.9 and announced that excise duty will further increase by EUR0.1 per liter.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 105,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "EUR0.3 per liter to EUR0.9 and announced that excise duty will further increase by EUR0.1 per liter.\n\nIn the following year, 20X2, EuroAlco made efforts to strengthen the position of the more expensive brands in its portfolio. These efforts led to a 20 percent increase in selling costs. Similar to most consumer staple companies, EuroAlco experienced higher production costs. Poor grain harvests put price pressure on buyers of almost all feedstocks, and rising oil prices resulted in higher packaging costs. In 20X2, competing companies were much more cautious with A&P spending than EuroAlco.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 106,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ckaging costs. In 20X2, competing companies were much more cautious with A&P spending than EuroAlco.\n\nTwo analysts research EuroAlco at the start of year 20X3. In making their EuroAlco forecasts, both analysts use market data and the published annual report from EuroAlco (see Exhibit 21 and/or the Example 7 worksheet in the downloadable Microsoft Excel workbook). Based on the published data, they consider a number of scenarios and reach different conclusions.\n\n[Figure: Exhibit 21: EuroAlco Key Financial and Operational Data]",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 107,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "and reach different conclusions.\n\n[Figure: Exhibit 21: EuroAlco Key Financial and Operational Data]\n\n| € millions | 20X2 | 20X1 | 20X0 | % change |\n| --- | --- | --- | --- | --- |\n| 20X2/20X1 | 20X1/20X0 |\n| Retailer gross sales | 11,504 | 10,248 | 9,180 | 12% | 12% |\n| Excise duty | 2,900 | 2,520 | 900 | 15% | 180% |\n| As % of retail revenues | 25% | 25% | 10% |  |  |\n| Value-Added-Tax, VAT (20%) | 1,434 | 1,288 | 1,380 | 11% | –7% |\n| Retailer net sales | 7,170 | 6,440 | 6,900 | 11% | –7% |\n| Typical retailer profit | 935 | 840 | 900 | 11% | –7% |\n| As % of retailer net sales | 13% | 13% | 13% |  |  |\n| Brewer net sales | 6,235 | 5,600 | 6,000 | 11% | –7% |",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 108,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "etailer net sales | 13% | 13% | 13% |  |  |\n| Brewer net sales | 6,235 | 5,600 | 6,000 | 11% | –7% |\n\n| Key Financial Indicators | 20X2 | 20X1 | 20X0 | % change |\n| --- | --- | --- | --- | --- |\n| 20X2/20X1 | 20X1/20X0 |\n| Volume (mln hectoliters) | 29 | 28 | 30 | 4% | –7% |\n| Net sales | 6,235 | 5,600 | 6,000 | 11% | –7% |\n| Cost of sales | 3,190 | 2,800 | 3,150 | 14% | –11% |\n| Gross profit | 3,045 | 2,800 | 2,850 | 9% | –2% |\n| Selling expenses | 2,088 | 1,680 | 1,650 | 24% | 2% |\n| Administrative expenses | 145 | 140 | 150 | 4% | –7% |\n| Operating profit | 812 | 980 | 1,050 | –17% | –7% |\n|  |  |  |  |  |  |\n| Average invested capital | 3,000 | 3,000 | 3,100 | 0% | –3% |\n|  |  |  |  |  |  |\n| Gross margin | 48.8% | 50.0% | 47.5% |  |  |\n| Selling expense % | 33.5% | 30.0% | 27.5% |  |  |\n| Operating margin | 13.0% | 17.5% | 17.5% |  |  |\n| Return on invested capital (pre-tax) | 27% | 33% | 34% |  |  |",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 109,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "gin | 13.0% | 17.5% | 17.5% |  |  |\n| Return on invested capital (pre-tax) | 27% | 33% | 34% |  |  |\n\n| € per hectoliter (hl) | 20X2 | 20X1 | 20X0 | % change |\n| --- | --- | --- | --- | --- |\n| 20X2/20X1 | 20X1/20X0 |\n| Retail price | 397 | 366 | 306 | 8% | 20% |\n| Excise duty | 100 | 90 | 30 | 11% | 200% |\n| VAT | 49 | 46 | 46 | 7% | 0% |\n| Typical distributor profit | 32 | 30 | 30 | 7% | 0% |\n| Brewer net sales | 215 | 200 | 200 | 8% | 0% |\n| Cost of sales | 110 | 100 | 105 | 10% | –5% |\n| Gross profit | 105 | 100 | 95 | 5% | 5% |\n| Selling expenses | 72 | 60 | 55 | 20% | 9% |\n| Administrative expenses | 5 | 5 | 5 | 0% | 0% |\n| Operating profit | 28 | 35 | 35 | –20% | 0% |\nBoth analysts assume that the government will impose a further increase in the excise duty (special tax on beer). They also assume that the excise duty increase will be borne by the consumers, who will face a 10 percent price increase that will allow the brewers to maintain their net (after-tax) revenues per hectoliter (hl). They assume that half the cost of sales is fixed per hectoliter and half is variable based on volume, that selling expenses will remain unchanged as a percentage of sales, and that administrative expenses are fixed.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 110,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "expenses will remain unchanged as a percentage of sales, and that administrative expenses are fixed.\n\n• Analyst A expects price elasticity of 0.8, indicating that volume will fall by 8 percent given the 10 percent retail price increase. Calculate the impact on operating profit and operating profit margin in 20X3 using Exhibit 22, which is also in the Example 7 sheet in the downloadable Microsoft Excel workbook.\n\n[Figure: Exhibit 22: \n                              EuroAlco’s Costs Structure for 20X2–20X3E (euro millions, unless noted)]",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 111,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "EuroAlco’s Costs Structure for 20X2–20X3E (euro millions, unless noted)]\n\n|  | 20X2 | Analyst A |  | Analyst B |\n| --- | --- | --- | --- | --- |\n| 20X3E | YoY% | 20X3E | YoY% |\n| Volume (millions of hl) | 29 | 26.7 | −8.0% |  | 27.6 | −5.0% |\n| Brewer net sales (€ per hl) | 215 |  |  |  |  |  |\n| Net sales | 6,235 |  |  |  |  |  |\n| Cost of sales | 3,190 |  |  |  |  |  |\n| Gross profit | 3,045 |  |  |  |  |  |\n| Gross margin | 48.8% |  |  |  |  |  |\n| Selling expenses | 2,088 |  |  |  |  |  |\n| Administrative expenses | 145 | 145 |  |  | 145 |  |\n| Operating profit | 812 |  |  |  |  |  |\n| Operating profit margin | 13.0% |  |  |  |  |  |\n|  |  |  |  |  |  |  |\n| Cost of sales (fixed) | 1,595 | 1,595 |  |  | 1,595 |  |\n| Cost of sales (variable) | 1,595 |  |  |  |  |  |\n| Cost of sales (variable) per hl | 55 | 55 |  |  | 55 |  |\n| Selling expenses as % of sales | 33.5% | 33.5% |  |  | 33.5% |  |\nSolution:",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 112,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "5 | 55 |  |  | 55 |  |\n| Selling expenses as % of sales | 33.5% | 33.5% |  |  | 33.5% |  |\nSolution:\n\nExhibit 23 (see the Example 7 worksheet in the downloadable Microsoft Excel workbook) shows the results for both analysts’ projections. Analyst A predicts that operating profit will decrease by 25 percent to EUR608 in 20X3, resulting in an operating margin decline from 13.0 percent in 20X2 to 10.6 percent in 20X3. Analyst A calculates a revenue decline of 8 percent to EUR5,736 based on volume dropping by 8 percent and a constant price per hectoliter of EUR215. The decrease in volume reflects the price elasticity of 0.8 and the price increase of 10 percent as a result of the excise duty increase. COGS sold fell only 4 percent because part of the costs are fixed. COGS as the sum of fixed and variable costs is EUR1,595 + [26.68 (hl volume) × 55 (hl cost)] = EUR1,595 + 1,467 (ignoring rounding error) or EUR3,062. Analyst A predicts selling expenses will decline in line with sales by 8 percent and administrative costs will remain unchanged because of their fixed character in the short term.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 113,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "t and administrative costs will remain unchanged because of their fixed character in the short term.\n\n• Analyst B expects price elasticity of 0.5, indicating that volume will fall by 5 percent given the 10 percent retail price increase. Calculate the impact on operating profit and operating profit margin in 20X3 using Exhibit 22, which is also in the Example 7 sheet in the downloadable Microsoft Excel workbook.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 114,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "it 22, which is also in the Example 7 sheet in the downloadable Microsoft Excel workbook.\n\nSolution:\n\nAnalyst B forecasts that operating profit will decline by 16 percent to EUR684. Analyst B’s calculations follow the same pattern as those of Analyst A, but Analyst B predicts a smaller, 5 percent, decline in volume. Analyst A’s estimates are more pessimistic than those of Analyst B. Note that the net price per hectoliter for the brewer is held constant while the price for the consumer increased 10 percent as a result of the excise duty increase. Because of Analyst B’s more optimistic volume forecast, fixed costs are spread over a higher level of sales than is the case for Analyst A. Consequently, Analyst B will have a higher operating margin estimate than Analyst A. However, both analysts are predicting a decline in operating margin in 20X3.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 115,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "stimate than Analyst A. However, both analysts are predicting a decline in operating margin in 20X3.\n\n[Figure: Exhibit 23: \n                                 Analysts’ Results for EuroAlco’s Cost Structure and Projection (euro millions, unless noted)]",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 116,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Analysts’ Results for EuroAlco’s Cost Structure and Projection (euro millions, unless noted)]\n\n|  | 20X2 | Analyst A |  | Analyst B |\n| --- | --- | --- | --- | --- |\n| 20X3E | YoY% | 20X3E | YoY% |\n| Volume (millions of hl) | 29 | 26.7 | –8% |  | 27.6 | –5% |\n| Brewer net sales per hl | 215 | 215 | 0% |  | 215 | 0% |\n| Net sales | 6,235 | 5,736 | –8% |  | 5,923 | –5% |\n| Cost of sales | 3,190 | 3,062 | –4% |  | 3,110 | –3% |\n| Gross profit | 3,045 | 2,674 | –12% |  | 2,813 | –8% |\n| Gross margin | 48.8% | 46.6% | –5% |  | 47.5% | –3% |\n| Selling expenses | 2,088 | 1,921 | –8% |  | 1,984 | –5% |\n| Administrative expenses | 145 | 145 | 0% |  | 145 | 0% |\n| Operating profit | 812 | 608 | –25% |  | 684 | –16% |\n| Operating profit margin | 13.0% | 10.6% | –19% |  | 11.6% | –11% |\n|  |  |  |  |  |  |  |\n| Cost of sales (fixed) | 1,595 | 1,595 | 0% |  | 1,595 | 0% |\n| Cost of sales (variable) | 1,595 | 1,467 | –8% |  | 1,515 | –5% |\n| Cost of sales (variable) per hl | 55 | 55 | 0% |  | 55 | 0% |\n| Selling expenses as % of net sales | 33.5% | 33.5% | 0% |  | 33.5% | 0% |",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 117,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "| 55 | 0% |  | 55 | 0% |\n| Selling expenses as % of net sales | 33.5% | 33.5% | 0% |  | 33.5% | 0% |\n\n• Gross margin improved in 20X1 (50.0 percent) but fell in 20X2 (48.8 percent). Cost of sales was relatively high in 20X2 because of high barley costs, an important ingredient for brewing beer. Assume that in 20X2, half of the cost of sales is fixed and half is based on volume. Of the variable part of the cost of sales, assume that half the amount is related to the barley price in 20X2. Barley prices increased 25 percent in 20X2. Consider a scenario where no additional taxes are imposed in 20X3, revenues and volumes remain stable, and barley prices return to their 20X1 level. Calculate EuroAlco’s estimated gross margin for 20X3.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 118,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "prices return to their 20X1 level. Calculate EuroAlco’s estimated gross margin for 20X3.\n\nSolution:\n\nIf barley prices return to their 20X1 level, they will decline 20 percent in 20X3. Because volumes are assumed to remain constant, other variable costs will not change. Gross profit in 20X2 was 48.8 percent of sales, which indicates the cost of sales was 51.2 percent (100% ‒ 48.8%). Barley is 25 percent of the cost of sales (because barley represents half of variable costs, and variable cost of sales represents half of total cost of sales). Cost of sales is predicted to decline by 25% × 20% = 5%. New cost of sales will be 51.2% ‒ (5% × 51.2%) or 48.6 percent. Consequently, gross margin is predicted to be 100% ‒ 48.6% = 51.4% in 20X3. Compared with the gross margin of 48.8 percent in 20X2, gross margin is predicted to increase by 260 bps.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 119,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "red with the gross margin of 48.8 percent in 20X2, gross margin is predicted to increase by 260 bps.\n\n[Figure: Exhibit 24: Gross Margin Analysis]\n\n|  | 20X3 | 20X2 | YoY% |\n| --- | --- | --- | --- |\n| Volume | 29 | 29 | 0% |\n| Revenue | 6,235 | 6,235 | 0% |\n| Cost of sales | 3,031 | 3,190 | –5% |\n| Variable | 1,436 | 1,595 | –10% |\n| Barley related | 638 | 798 | –20% |\n| Not barley related | 798 | 798 | 0% |\n| Fixed | 1,595 | 1,595 | 0% |\n| Gross profit | 3,205 | 3,045 | 5% |\n| Gross margin | 51.4% | 48.8% | 5% |\n|  |  |  |  |\n\n• EuroAlco’s selling expenses increased from 30 percent of sales in 20X1 to 33.5 percent of sales in 20X2. Which competitive forces most likely influenced EuroAlco’s significant increase in selling expenses?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 120,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "titive forces most likely influenced EuroAlco’s significant increase in selling expenses?\n\nSolution:\n\nIntra-industry rivalry and threat of substitutes most likely influenced EuroAlco’s significant increase in selling costs. By spending more on advertising, EuroAlco wanted to enhance the brand loyalty of its products, thus improving its competitive position versus its brewer rivals and makers of other alcoholic beverages. Furthermore, buyers’ bargaining power probably also influenced EuroAlco’s increased spending to the extent that advertising creates demand by the ultimate consumer. Strong demand at the ultimate consumer level for EuroAlco’s specific brands could enhance the company’s bargaining position with its direct customers, the distributors who serve as intermediaries.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 121,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "mpany’s bargaining position with its direct customers, the distributors who serve as intermediaries.\n\n• Retailers are the direct customers of brewers. They buy directly from the brewer and sell to the ultimate consumer. Analyst A expects that the increase in mass retailers in Eurolandia will cause brewers’ margins to decline. He expects EuroAlco’s operating margin will decrease from 13 percent in 20X2 to 8 percent in 20X6, with stable sales (EUR6,235 million) and an unchanged amount of average invested capital (EUR3,000 million). Analyst B also sees the increasing importance of the larger food retailers but expects that EuroAlco can offset potential pricing pressure by offering more attractive trade credit (e.g., allowing the retailers longer payment terms). He thinks operating margin can remain stable at 13 percent with no sales growth. Average invested capital (EUR3,000 million), however, will double because of the extra investments in inventory and receivables. Describe the analysts’ expectations about the impact of large retailers on brewers in terms of Porter’s five forces and return on invested capital (ROIC; pre-tax). Which of the two scenarios would be better for EuroAlco?",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 122,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "return on invested capital (ROIC; pre-tax). Which of the two scenarios would be better for EuroAlco?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 123,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "nvested capital (ROIC; pre-tax). Which of the two scenarios would be better for EuroAlco?\n\nSolution:\n\nThe increase in mass retailers in EuroAlco is expected to strengthen the bargaining power of buyers relative to brewers. According to Analyst A, this will lead to a lower operating margin of 8 percent, while Analyst B believes margins can be maintained if the company offers much more favorable credit terms reflected in doubling of invested capital. Analyst A expects operating profit on invested capital to fall from 27.1 percent (13 percent × EUR6,235/EUR3,000) to 16.6 percent (8 percent × EUR6,235/EUR3,000). Analyst B’s assumptions indicate that the ROIC (operating profit divided by invested capital) in 20X2 of 27 percent will fall by half to 13.5 percent as the operating profit is earned on double the amount of invested capital (i.e., 13 percent × EUR6,235/EUR6,000). The scenario envisioned by Analyst A is better for EuroAlco. Full supporting calculations are in the Example 7 worksheet in the downloadable Microsoft Excel workbook.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 124,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "supporting calculations are in the Example 7 worksheet in the downloadable Microsoft Excel workbook.\n\nPorter’s five forces framework and similar analytical tools can help analysts assess the relative profit potential of a company by helping them understand the company’s industry and its position within that industry. Understanding the industry and competitive contexts of a company helps analysts estimate whether, for example, sales growth is likely to be relatively high or low (relative to history, relative to the overall growth in the economy or a sector, and/or relative to competing companies) and whether profit margins are likely to be relatively high or low (relative to historical profit margins and relative to competing companies). The process of incorporating an industry and competitive analysis into expectations for future financial performance requires judgment. Suppose analysts observe that a given company is the market leader in a moderately competitive industry with limited buyer and supplier power and relatively high barriers to entry. In broad terms, analysts might project that the company’s future revenue growth will be in line with that of the overall industry and that its profit margins and ROIC might be somewhat higher than those of other companies in the industry. But there is no mechanical link between the analysts’ observations and projecting the company’s future sales growth and profit margin. Instead, the link is more subjective and probabilistic.",
+    "sectionPath": "Learning Outcome > 4.1. Cognac Industry Overview > EuroAlco Case",
+    "chunkIndex": 125,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how to forecast industry and company sales and costs when they are subject to price inflation or deflation\nInflation and deflation (i.e., general increase and decrease in the prices of goods and services) can significantly affect the accuracy of forecasts for a company’s future revenue, profit, and cash flow. The impact of inflation or deflation on revenue and expenses differs from company to company. Even within a single company, the impact of inflation or deflation is generally different for revenue and expenses categories.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 126,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ny, the impact of inflation or deflation is generally different for revenue and expenses categories.\n\nSome companies are better able to pass on higher input costs by raising the prices at which they sell their output. The ability to pass on price increases can be the result of, for example, strong branding (Coca-Cola) or proprietary technology (Apple). Companies that are well positioned to pass on price increases are, in turn, more likely to have higher and more stable profits and cash flow, relative to competitors.\n\nWe first consider the impact of inflation on sales and then on costs.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 127,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The following analysis addresses the projection of industry sales and company sales in the presence of inflation.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation",
+    "chunkIndex": 128,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Most increases in the cost of inputs, such as commodities or labor, will eventually result in higher prices for end products.  Industry structure can be an important factor in determining the relationship between increases in input costs and increases in the price of end products.  For example, in the United States, the beer market is an oligopoly, with one player, AB InBev, controlling almost half of the market.  Moreover, the three-tier structure of the US beer market, in which the producers (the brewers) must use a third party (the wholesalers) to get their products (beer) to the consumers (bars, restaurants, and retailers) results in a fragmented customer base because brewers are not allowed to deliver directly to the end consumer but rather must use wholesale distributors.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.1. Industry Sales and Inflation or Deflation",
+    "chunkIndex": 129,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "are not allowed to deliver directly to the end consumer but rather must use wholesale distributors. These wholesalers often differ state by state.  Large nationwide retailers, such as Walmart, still must negotiate with several different wholesalers instead of using their dominant national market position to negotiate directly with the brewers.  The industry structure in the United States has likely contributed to increases in beer prices roughly in line with the US Consumer Price Index.  In other words, beer prices have generally risen during years of inflation in input costs and decreased when costs have eased (though there have been brief exceptional periods where the opposite has occurred).  If necessary, US brewers have been able to increase prices to compensate for costs of inflation.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.1. Industry Sales and Inflation or Deflation",
+    "chunkIndex": 130,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": ").  If necessary, US brewers have been able to increase prices to compensate for costs of inflation. In contrast, European beer companies distribute through a more concentrated customer base—namely, such dominant retail outlets as Carrefour, Tesco, and Ahold—which results in a weaker pricing position for the brewers.  Also, the European market lacks an overall dominant brewer.  As a result of the industry structure and the lack of underlying volume growth, changes in beer prices in Europe have been on average 100 bps less than customer inflation.\n\n[Figure: Exhibit 25: US General Inflation and Inflation in Beer Prices]\n [Figure: Years on x-axis from 1995 to 2017 and numbers from negative 6 to 10 in percent on y-axis. Curves for beer prices and CPI are given. ]",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.1. Industry Sales and Inflation or Deflation",
+    "chunkIndex": 131,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "and numbers from negative 6 to 10 in percent on y-axis. Curves for beer prices and CPI are given. ]\n\nExpand / Collapse Extended DescriptionRising and falling curve for beer prices starts from 1% in 1995, rises to 6% in 1996, reaches maximum at 8% in 2003, reaches lowest at negative 5% in 2006, ends at 0.5% in 2017. CPI curve starts from 3% in 1995, maximum peak at 5% in 2007, lowest at negative 2% in 2009. Source: US Bureau of Labor Statistics.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.1. Industry Sales and Inflation or Deflation",
+    "chunkIndex": 132,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "5, maximum peak at 5% in 2007, lowest at negative 2% in 2009. Source: US Bureau of Labor Statistics.\n\nA company’s efforts to pass on inflation through higher prices can have a negative impact on volume if the demand is price elastic, which is the case if cheaper substitutes are available. If selling prices could be increased 10 percent while maintaining unit sales volume to offset an increase of 10 percent in input costs, gross profit margin percentage would be the same but the absolute amount of gross profit would increase. In the short term, however, volumes will usually decline as result of a price increase. The decline would depend not only on the price elasticity of demand but also on the reaction of competitors and the availability of substitutes. Lower input costs also make lower consumer prices possible. The first competitor to lower prices will usually benefit with an uptick in volume. Competitors react quickly, however, resulting in a short-term benefit. The price–volume trade-off can make accurate revenue projections difficult. In an inflationary environment, raising prices too late will result in a profit margin squeeze but acting too soon could result in volume losses. In a deflationary environment, lowering prices too soon will result in a lower gross margin, but waiting too long will result in volume losses.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.1. Industry Sales and Inflation or Deflation",
+    "chunkIndex": 133,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ces too soon will result in a lower gross margin, but waiting too long will result in volume losses.\n\nIn the highly competitive consumer goods market, pricing is strongly influenced by movements in input prices, which can account for half of the COGS. In some time periods, customers’ price sensitivity has resulted in a strong inverse relationship between volume and pricing. For example, Exhibit 26 illustrates Unilever’s annual underlying volume and price growth from 2001 to 2020. Increased input prices for packaging, wheat, and milk forced Anglo-Dutch consumer staple company Unilever to increase prices for its products significantly in 2008. Consequently, volumes deteriorated. But as raw material prices fell in 2009–2010, the company’s prices were lowered and volumes recovered strongly. As the company started to increase prices in 2011, volume growth once again slowed. In 2016, the company faced challenging conditions in several emerging markets as currency-devaluation-led cost increases led to weaker volumes. Both volume and price growth have moderated to low-single digit growth rates, also exhibiting lower volatility.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.1. Industry Sales and Inflation or Deflation",
+    "chunkIndex": 134,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "and price growth have moderated to low-single digit growth rates, also exhibiting lower volatility.\n\n[Figure: Exhibit 26: Unilever Overall Revenue Growth by Percentage Change in Volume and Price]\n [Figure: Q4 of years on x-axis from 2007 to 2017 and numbers from negative 4 to 10 in percent on y-axis. Price and volume curves are given. ] \n\nExpand / Collapse Extended DescriptionPrice curve rises from 3% in 2007, reaches peak at 9% in 2008, falls to negative 3 in 2009, rises and falls later. Volume curve falls from 3% in 2007, lowest at negative 2% in 2008, peak at 7.5% in 2009, falls to 0% in 2011, rises and falls later.Sources: Unilever PLC filings.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.1. Industry Sales and Inflation or Deflation",
+    "chunkIndex": 135,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Revenue projections in a model are based on the expected volume and price development. Forecasting revenue for a company faced with inflation in input costs requires some understanding of the price elasticity of the products, the different rates of cost inflation in the countries where the company is active, and, if possible, the likely inflation in costs relevant to a company’s individual product categories. Pricing strategy and market position are also important.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 136,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "a company’s individual product categories. Pricing strategy and market position are also important.\n\nThe impact of higher prices on volume depends on the price elasticity of demand (i.e., how the quantity demanded varies with price). If demand is relatively price inelastic, revenues will benefit from inflation. If demand is relatively price elastic (i.e., elasticity is greater than unit price elasticity), revenue can decline even if unit prices are raised. For example, a regression of volume on food inflation in UK food stores from 1989 to 2012 (shown in Exhibit 27) gives a regression slope coefficient of −0.398. (For every increase by 1 percentage point in year-on-year food prices, year-on-year sales decreased by approximately 0.4 percent.)",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 137,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ntage point in year-on-year food prices, year-on-year sales decreased by approximately 0.4 percent.)\n\nAn analyst covering UK food retailers can use this information when building forecast profit models. By assuming an expected level of food inflation, volume growth can be estimated and revenue calculated.\n\n[Figure: Exhibit 27: UK Relationship between Food Inflation and Volume, January 1989–February\n                     2012]\n [Figure:  Year-on-year inflation at food stores in percent on x-axis from negative 2 to 10 and volume of sales at food stores in percent on y-axis from negative 5 to 6. t stat = negative 10. A falling line from (0, 3) to (7, 0).]",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 138,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ercent on y-axis from negative 5 to 6. t stat = negative 10. A falling line from (0, 3) to (7, 0).]\n\nExpand / Collapse Extended DescriptionBlack observations in last 12 months labeled between inflation of 3% to 6% and volume of sales from negative 4% to 2%. These labels are Jan 2012, Feb 2012, Apr 2011, Dec 2011, Oct 2011, Mar 2011, Nov 2011, Aug 2011, Sep 2011, Jul 2011, May 2011 and Jun 2011. Feb 2012 follows a long arrow pointing to a relatively large black observation.Source: Based on data from Datastream. Analysis is the authors’.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 139,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "relatively large black observation.Source: Based on data from Datastream. Analysis is the authors’.\n\nThe expected pricing component for an international company should consider the geographic mix of its revenues to reflect different rates of inflation among countries. Of course, strategy and competitive factors, in addition to inflation in input costs, play roles in price setting.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 140,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ategy and competitive factors, in addition to inflation in input costs, play roles in price setting.\n\nAB InBev’s volume growth and pricing have been more robust in emerging markets, for example, thanks to strong demand for its new beer products. The impact of inflation is also an important factor. In its Latin America South division, which then mainly consisted of Argentina, the brewer reported strong 24.7 percent organic revenue growth in 2011, of which only 2.1 percent was driven by volume and the remainder by price. As costs increased in line with revenues, operating margin remained more or less stable, and organic operating profit growth was high at 27 percent. With only a limited negative currency impact, reported operating profit increased 24 percent in US dollars.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 141,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ly a limited negative currency impact, reported operating profit increased 24 percent in US dollars.\n\nHigh inflation in a company’s export market relative to a company’s domestic inflation rate generally implies that the export country’s currency will come under pressure and any pricing gain could be wiped out by the currency losses. The strong pricing increases AB InBev reported in its Latin America South division were clearly driven by input price inflation. The absence of a negative currency impact should be seen as a positive surprise but not as a typical outcome. A country’s currency will usually come under pressure and depreciate if high rates of inflation persist for an extended period.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 142,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "sually come under pressure and depreciate if high rates of inflation persist for an extended period.\n\nMost analysts adjust for recent high inflation in foreign countries by assuming a normalized growth rate for both revenues and costs after one or two years. This constant currency growth rate is based on an underlying growth rate assumption for the business. This approach can understate revenues in the short term. Other analysts reflect in their forecasts the high impact of inflation on revenues and expenses and adjust growth rates for the expected currency (interest rate parity) impact. This approach is also imperfect given the difficulty in projecting currency rates.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 143,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "e parity) impact. This approach is also imperfect given the difficulty in projecting currency rates.\n\nIdentifying a company’s major input costs provides an indication of likely pricing. For a specialist retail bakery chain, for example, the impact of increased grain prices will be more significant than for a diversified standard supermarket chain. Consequently, it seems logical that the bakery is likely to increase its prices by a higher percentage than the grocer in response to increased grain prices.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 144,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "to increase its prices by a higher percentage than the grocer in response to increased grain prices.\n\nCompany strategy is also an important factor. Faced with rising input prices, a company might decide to preserve its margins by passing on the costs to its customers, or it might decide to accept some margin reduction to increase its market share. In other words, the company could try to gain market share by not fully increasing prices to reflect increased costs. On the one hand, Sysco Company (the largest food distributor to restaurants and institutions in North America) has sometimes not passed on food price increases in recessionary conditions out of concern of not financially weakening already recession-affected customers (e.g., restaurants, private clubs, schools, nursing homes). On the other hand, in 2011 and 2012, the large French cognac houses substantially increased the prices of their products in China to reduce strong demand. Because older cognac generates a higher price, it can be more profitable to build an inventory of vintage cognac rather than maximizing short-term volumes.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 145,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "e more profitable to build an inventory of vintage cognac rather than maximizing short-term volumes.\n\n[Figure: Example 8]",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation",
+    "chunkIndex": 146,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Four food retail analysts are assessing the impact of a potential increase in input costs on the global supermarket chain Carrefour. In this hypothetical scenario, they believe that rising oil prices and packaging prices will affect many of the company’s suppliers. They believe that Carrefour is likely to be confronted with 4 percent inflation in its COGS (with stable volume). The analysts have their own expectations about how the company will react. Exhibit 28 shows Carrefour’s 2020 results, and Exhibit 29 shows the four analysts’ estimates of input prices, volume growth, and pricing for the following year. Both exhibits are in the Example 8 worksheet in the downloadable Microsoft Excel workbook.\n\n[Figure: Exhibit 28: Carrefour Data (euro millions, unless noted)]",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation > Passing on Input Cost Increases or Not",
+    "chunkIndex": 147,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "adable Microsoft Excel workbook.\n\n[Figure: Exhibit 28: Carrefour Data (euro millions, unless noted)]\n\n|  | 2020 |\n| --- | --- |\n| Total revenue | 72,150 |\n| COGS | 56,705 |\n| Gross profit | 15,445 |\n| Gross margin | 21.4% |\n\n[Figure: Exhibit 29: Four Analysts’ Estimates of Carrefour’s Reaction to Inflation]\n\n|  | A | B | C | D |\n| --- | --- | --- | --- | --- |\n| Price increase for revenues | 0.00% | 2.00% | 3.00% | 4.00% |\n| Volume growth | 5.00% | 2.00% | 1.00% | −4.00% |\n| Total revenue growth | 5.00% | 4.04% | 4.03% | −0.16% |\n| Input costs increase | 4.00% | 4.00% | 4.00% | 4.00% |\n\n• What are each analyst’s predictions for gross profit and gross margin?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation > Passing on Input Cost Increases or Not",
+    "chunkIndex": 148,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "4.00% | 4.00% |\n\n• What are each analyst’s predictions for gross profit and gross margin?\n\nSolution:\n\nThe results for each analyst are shown in Exhibit 30 and the Example 8 worksheet in the downloadable Microsoft Excel workbook. For Analyst B, revenues increase 4 percent [= (1.02 × 1.02) ‒ 1] and COGS 6.1 percent [= (1.02 × 1.04) ‒ 1]. The difference between the calculated revenue and COGS is the new gross profit and gross margin is gross profit as a percentage of revenue.\n\n[Figure: Exhibit 30: Results for Analysts’ Predictions (EUR millions, unless noted)]",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation > Passing on Input Cost Increases or Not",
+    "chunkIndex": 149,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ge of revenue.\n\n[Figure: Exhibit 30: Results for Analysts’ Predictions (EUR millions, unless noted)]\n\n|  | 2020 | Analyst A 2021E | YoY% | Analyst B 2021E | YoY% | Analyst C 2021E | YoY% | Analyst D 2021E | YoY% |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Total revenue | 72,150 | 75,758 | 5.0% | 75,065 | 4% | 75,058 | 4.0% | 72,035 | –0.2% |\n| COGS | 56,705 | 61,922 | 9.2% | 60,153 | 6% | 59,563 | 5.0% | 56,614 | –0.2% |\n| Gross profit | 15,445 | 13,836 | –10% | 14,912 | –3% | 15,495 | 0% | 15,420 | –0.2% |\n| Gross margin | 21.4% | 18.3% |  | 19.9% |  | 20.6% |  | 21.4% |  |\n\n• Which analyst has the highest forecast for gross margin?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation > Passing on Input Cost Increases or Not",
+    "chunkIndex": 150,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "9% |  | 20.6% |  | 21.4% |  |\n\n• Which analyst has the highest forecast for gross margin?\n\nSolution:\n\nThe highest gross margin is projected by Analyst D, who assumes that selling prices would increase by 4 percent to offset rising input costs and keep gross margin stable from the 2020 level.\n\n• Which analyst has the highest forecast for gross profit?\n\nSolution:\n\nThe highest gross profit is projected by Analyst C.",
+    "sectionPath": "Learning Outcome > 5.1. Sales Projections with Inflation and Deflation > 5.1.2. Company Sales and Inflation or Deflation > Passing on Input Cost Increases or Not",
+    "chunkIndex": 151,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The following analysis addresses the forecasting of industry and company costs in the presence of inflation and deflation.",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation",
+    "chunkIndex": 152,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Familiarity with the specific purchasing characteristics of an industry can also be useful in forecasting costs. For example, long-term price-fixed forward contracts and hedges can delay the impact of price increases. Thus, an analyst forecasting costs for an industry in which companies customarily use such purchasing practices would incorporate any expected input price fluctuations more slowly than they would for an industry in which the participants do not use long-term contracts or hedges.",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.1. Industry Costs and Inflation or Deflation",
+    "chunkIndex": 153,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "than they would for an industry in which the participants do not use long-term contracts or hedges.\n\nMonitoring the underlying drivers of input prices can also be useful in forecasting costs. For example, weather conditions can have a dramatic impact on the price of agricultural products and consequently on the cost base of industries that rely on them. An analyst observing a particular weather pattern might thus be able to incorporate this information into forecasts of costs.",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.1. Industry Costs and Inflation or Deflation",
+    "chunkIndex": 154,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "rticular weather pattern might thus be able to incorporate this information into forecasts of costs.\n\nHow inflation or deflation affects an industry’s cost structure depends on its competitive environment. For example, if the participants within the industry have access to alternative inputs or are vertically integrated, the impact of volatility in input costs can be mitigated. Jacobs Douwe Egberts (JDE) is a coffee company that has been facing high and volatile coffee prices. However, its coffee is a blend of different kinds of beans. By shifting the mix slightly, JDE can keep both taste and costs constant by reducing the amount of the more expensive types of coffee beans in the blend. But if all supplier countries significantly increase the price of coffee simultaneously, JDE cannot use blending as an offset and will be confronted with overall higher input costs. To sustain its profitability, JDE will have to increase its prices to its clients. But if competition from other companies, such as Nestlé (Nespresso, Dolce Gusto, Nescafe) makes it difficult to increase prices, JDE will have to look for alternatives if it wants to keep its profit margins stable. An easy solution for the short term could be reducing advertising and promotional (A&P) spending, which usually improves profit. For the longer term, however, it could be harmful for revenues because the company’s brand position could be weakened.",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.1. Industry Costs and Inflation or Deflation",
+    "chunkIndex": 155,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "m, however, it could be harmful for revenues because the company’s brand position could be weakened.\n\nFor example, in 2010, Russia experienced a heat wave that destroyed large parts of its grain harvest, causing prices for malting barley, a major input for beer, to increase significantly. Carlsberg, as the largest Russian brewer at that time, was particularly hard hit because it had to pay more for its Russian barley and also needed to import grain into the country, incurring additional transportation costs. By increasing imports from Western Europe, Carlsberg also pushed up barley prices in this region, affecting the cost base of other Western European brewers.",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.1. Industry Costs and Inflation or Deflation",
+    "chunkIndex": 156,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "In forecasting a company’s costs, it is often helpful to segment the cost structure by category and geography. For each item of cost, an assessment should be made about the impact of potential inflation and deflation on input prices. This assessment should take into account the company’s ability to substitute cheaper alternatives for expensive inputs or to increase efficiency to offset the impact of increases in input prices. For example, although a jump in raw material prices in 2011 caused Unilever’s and Nestlé’s gross margins to fall sharply (by 110−170 bps), increases in operational efficiencies, such as reducing advertising spending, enabled both companies to achieve slightly higher overall operating profit margins that year. Example 9 shows the use of common size (percent-of-sales) analysis of inflation in input costs.",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.2. Company Costs and Inflation or Deflation",
+    "chunkIndex": 157,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ear. Example 9 shows the use of common size (percent-of-sales) analysis of inflation in input costs.\n\n[Figure: Example 9]",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.2. Company Costs and Inflation or Deflation",
+    "chunkIndex": 158,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Two fictional consumer staple companies—chocolate and sweets specialist “Choco A” and a food producer “Sweet B”—have costs that are constantly affected by inflation and deflation. Exhibit 31 (see the Example 9 worksheet in the downloadable Microsoft Excel workbook) presents a common size analysis.\n\n[Figure: Exhibit 31: Common Size Analysis for Sweet B and Choco A]",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.2. Company Costs and Inflation or Deflation > Inflation in Input Costs",
+    "chunkIndex": 159,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "presents a common size analysis.\n\n[Figure: Exhibit 31: Common Size Analysis for Sweet B and Choco A]\n\n|  | Sweet B | Choco A |\n| --- | --- | --- |\n| Net sales | 100% | 100% |\n| COGS | 50% | 36% |\n| Gross margin | 50% | 64% |\n|  |  |  |\n| SG&A | 31% | 47% |\n| Depreciation | 3% | 4% |\n| EBIT | 16% | 13% |\n|  |  |  |\n| Raw materials | 22% | 22% |\n| Packaging | 12% | 10% |\n| Other COGS | 16% | 4% |\n| Total COGS | 50% | 36% |\nAssume inflation of 10 percent for all costs (except depreciation) and that the companies are not able to pass on this increase through higher prices (total revenues will remain constant).\n\n• Calculate the gross profit margin for each company. Which company will experience the greater reduction in gross profit margin?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.2. Company Costs and Inflation or Deflation > Inflation in Input Costs",
+    "chunkIndex": 160,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "each company. Which company will experience the greater reduction in gross profit margin?\n\nSolution:\n\nThe company with the higher COGS as a percent of net sales—equivalently, the lower gross margin—will experience the greater negative impact. Sweet B has a lower gross margin than Choco A: 50 percent compared with 64 percent, as shown in Exhibit 31. After the 10 percent increase in COGS to 1.10 × 50% = 55%, Sweet B’s gross margin will fall to 45 percent, as shown in Exhibit 32. Sweet B’s resulting gross margin of 45 percent represents a proportional decline of 10 percent from the initial value of 50 percent. In contrast, the proportional decline in Choco A’s gross margin is approximately 4%/64% = 6%.\n\n[Figure: Exhibit 32: Effect of Cost Inflation]",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.2. Company Costs and Inflation or Deflation > Inflation in Input Costs",
+    "chunkIndex": 161,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Choco A’s gross margin is approximately 4%/64% = 6%.\n\n[Figure: Exhibit 32: Effect of Cost Inflation]\n\n|  | All Costs (Except Depreciation) + 10% |  | Raw Materials + 10% |\n| --- | --- | --- | --- |\n| Sweet B | Choco A | Sweet B | Choco A |\n| Net sales | 100% | 100% |  | 100% | 100% |\n| COGS | 55% | 40% |  | 52% | 38% |\n| Gross margin | 45% | 60% |  | 48% | 62% |\n| SG&A | 34% | 52% |  | 31% | 47% |\n| Depreciation | 3% | 4% |  | 3% | 4% |\n| EBIT | 8% | 5% |  | 14% | 11% |\n\n• Calculate the operating profit margin for each company. Which company will experience the greater reduction in operating profit (EBIT) margin?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.2. Company Costs and Inflation or Deflation > Inflation in Input Costs",
+    "chunkIndex": 162,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "y. Which company will experience the greater reduction in operating profit (EBIT) margin?\n\nSolution:\n\nChoco A has higher overall costs than Sweet B, primarily as a consequence of its high SG&A expenses. Choco A’s operating profit margin will drop to approximately 5 percent, as shown in Exhibit 32, representing a proportional decline of approximately 62 percent compared with a proportional decline of approximately 8%/16% = 50% for Sweet B.\n\n• Assume inflation of 10 percent only for the raw material costs (reflected in COGS) and that the companies are not able to pass on this increase through higher prices. Which company will be more affected negatively in terms of gross profit margin and operating profit margin?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.2. Company Costs and Inflation or Deflation > Inflation in Input Costs",
+    "chunkIndex": 163,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "be more affected negatively in terms of gross profit margin and operating profit margin?\n\nSolution:\n\nThe company with the higher raw material expense component will experience the more negative effect. In this case, raw materials represent 22 percent of net sales for both Sweet B and Choco A. Gross margin and operating margin will decline by 220 bps for both. This impact is more severe on gross margin on a relative basis for Sweet B (2.2%/50% = 4.4% decline) than for Choco A (2.2%/64% = 3.4% decline). But the relative effect on operating margin will be more severe for Choco A (2.2%/13% = 16.9% decline) than for Sweet B (2.2%/16% = 13.8%).",
+    "sectionPath": "Learning Outcome > 5.2. Cost Projections with Inflation and Deflation > 5.2.2. Company Costs and Inflation or Deflation > Inflation in Input Costs",
+    "chunkIndex": 164,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 165,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "• ☐ explain considerations in the choice of an explicit forecast horizon and an analyst’s choices in developing projections beyond the short-term forecast horizon\nThe choice of the forecast time horizon can be influenced by certain factors, including the investment strategy for which the security is being considered, the cyclicality of the industry, company-specific factors, and the analyst’s employer’s preferences.  Most professionally managed investment strategies describe the investment time frame, or average holding period, in the stated investment objectives of the strategy; the time frame should ideally correspond with average annual turnover of the portfolio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 166,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "he strategy; the time frame should ideally correspond with average annual turnover of the portfolio. For example, a stated investment time horizon of three to five years would imply average annual portfolio turnover between 20 percent and 33 percent (average holding period is calculated as one/portfolio turnover).  The cyclicality of the industry could also influence the analyst’s choice of time frame because the forecast period should be long enough to allow the business to reach an expected mid-cycle level of sales and profitability.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 167,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "e long enough to allow the business to reach an expected mid-cycle level of sales and profitability. Similar to cyclicality, various company-specific factors, including recent acquisition or restructuring activity, can influence the selection of the forecast period to allow enough time for the realization of the expected benefits from such activity to be reflected in the financial statements.  In other cases, there might be no individual analyst choice in the sense that the analyst’s employer has specified more or less fixed parameters.  Much of the discussion so far has focused on various methods of forecasting a company’s income statement, balance sheet, and cash flow for an explicit short-term forecast period.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 168,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "company’s income statement, balance sheet, and cash flow for an explicit short-term forecast period. Although the underlying principles remain the same if one extends the time horizon, certain considerations and choices are available to the analyst when developing longer-term projections.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 169,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ain considerations and choices are available to the analyst when developing longer-term projections.\n\nLonger-term projections often provide a better representation of the normalized earnings potential of a company than a short-term forecast, especially when certain temporary factors are present. Normalized earnings are the expected level of mid-cycle earnings for a company in the absence of any unusual or temporary factors that affect profitability (either positively or negatively). For example, at any given point in time, a company’s profitability can be influenced by a number of temporary factors, including the stage in the business cycle, recent merger and acquisition activity, and restructuring activity. Similarly, normalized free cash flow can be defined as the expected level of mid-cycle cash flow from operations adjusted for unusual items just described less recurring capital expenditures. By extending the forecast period, an analyst is able to adjust for these unusual or temporary factors and derive an estimate of earnings that the company is likely to earn in a normal year. We will consider various alternatives for two aspects of long-term forecasting: revenue forecasts and terminal value.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 170,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "various alternatives for two aspects of long-term forecasting: revenue forecasts and terminal value.\n\nAs with most income statement projections, a long-term forecast begins with a revenue projection, with most of the remaining income statement items subsequently derived from the level or change in revenue. Revenue projection methods were covered earlier.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 171,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "Exhibit 33 contains 10 years of historical revenue data and four years of estimated normalized data for Continental AG, a global automotive supplier. The accompanying bar chart in Exhibit 34 graphically depicts the data and includes a trend line based on a linear regression of the data. The numerical values for each point along the trend line can be found by using the TREND formula in Microsoft Excel. The TREND formula uses observations on the dependent variable (in this case revenue) and observations on the explanatory (time) variable to perform a linear regression by using least squares criterion to find the best fit. After computing the best fit regression model, the TREND formula returns predicted values associated with new points in time. The worksheet for Exhibit 33 and Exhibit 34 in the downloadable Microsoft Excel workbook demonstrates the calculations used in the exhibits.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 172,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "34 in the downloadable Microsoft Excel workbook demonstrates the calculations used in the exhibits.\n\n[Figure: Exhibit 33: Historical and Estimated Revenue Data for Continental AG, 2011–2024E (euro\n                  billions)]\n\n|  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Revenue | 30.5 | 32.7 | 33.3 | 34.5 | 39.2 | 40.6 | 44.0 | 44.4 | 44.5 | 37.7 |  |  |  |  |\n| Normalized revenue | 31.8 | 33.2 | 34.6 | 36.0 | 37.4 | 38.9 | 40.3 | 41.7 | 43.1 | 44.5 | 45.9 | 47.3 | 48.7 | 50.1 |\n| Percent above/below trend | –4.1% | –1.4% | –3.7% | –4.2% | 4.8% | 4.4% | 9.3% | –6.6% | 3.3% | –15.2% |  |  |  |  |",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 173,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "low trend | –4.1% | –1.4% | –3.7% | –4.2% | 4.8% | 4.4% | 9.3% | –6.6% | 3.3% | –15.2% |  |  |  |  |\n\n[Figure: Exhibit 34: Historical and Estimated Revenue for Continental AG, 2011–2024E]\n [Figure: A bar graph. Years from 2009 to 2022 on x-axis and revenue in Euro billions from 0 to 60 on y-axis. A rising line from 23 in 2009 to 55 in 2022. Lowest bar at 20 in 2009 and highest bar at 45 in 2018.] \n\nThe “growth relative to GDP growth” and “market growth and market share” methods discussed earlier can also be applied to developing longer-term projections. Once a revenue projection has been established, previously described methods of forecasting costs can be used to complete the income statement, balance sheet, and cash flow statement.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 174,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ecasting costs can be used to complete the income statement, balance sheet, and cash flow statement.\n\nIf an analyst is creating a valuation model such as a DCF model, estimating a terminal value is required to capture the going-concern value of the company after the explicit forecast period. Certain considerations should be kept in mind when deriving the terminal value based on long-term projections.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 175,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "nsiderations should be kept in mind when deriving the terminal value based on long-term projections.\n\nFirst, an analyst should consider whether the terminal year free cash flow projection should be normalized before that cash flow is incorporated into a long-term projection. For example, if the explicitly forecasted terminal year free cash flow is “low” (e.g., because of business cycle reasons or capital investment projects), an adjustment to normalize the amount might be warranted. Second, an analyst should consider whether and how the future long-term growth rate will differ from the historical growth rate. For example, even some mature companies might be able to accelerate their long-term growth rate through product innovation and/or market expansion (e.g., Apple), whereas other seemingly well-protected “growers” could experience an unanticipated decline in their business as a result of technological change (e.g., Eastman Kodak Company, a global commercial printing and imaging company).",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 176,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "echnological change (e.g., Eastman Kodak Company, a global commercial printing and imaging company).\n\nOne of the greatest challenges facing the analyst is anticipating inflection points, when the future will look significantly different from the recent past. Most DCF models rely on a perpetuity calculation, which assumes that the cash flows from the last year of an explicit forecast grow at a constant rate forever. Because the perpetuity can account for a relatively large portion of the overall valuation of the company, it is critical that the cash flow used is representative of a “normalized” or “mid-cycle” result. If the analyst is examining a cyclical company, using a boom year as the starting point for the perpetuity could result in a grossly overstated valuation. Similarly, using a trough year could result in a valuation that is much too low.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 177,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "erstated valuation. Similarly, using a trough year could result in a valuation that is much too low.\n\nAnother important consideration is economic disruption. The economy can occasionally experience sudden, unprecedented changes that affect a wide variety of companies, such as the 2008 global financial crisis or the COVID-19 pandemic. Even a company with a sound strategy and solid operations can be thrown far off course by a sudden economic disruption, particularly if the company has a high degree of financial leverage.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 178,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "y a sudden economic disruption, particularly if the company has a high degree of financial leverage.\n\nRegulation and technology are also potential drivers of inflection points, and it is important for the analyst to keep a close eye on both. Government actions can have extreme, sudden, and unpredictable impacts on some businesses. Technological advances can turn fast-growing innovators obsolete in a matter of months. Both regulation and technology affect some industries more than others. Utilities experience intense regulation but might not see a significant technological change for decades. Semiconductor manufacturers must constantly keep up with new technology but experience relatively light regulation. Pharmaceutical manufacturers are heavily exposed to both regulation and technological advances.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 179,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ion. Pharmaceutical manufacturers are heavily exposed to both regulation and technological advances.\n\nFinally, long-term growth is a key input in the perpetuity calculation. Some companies and industries can grow faster than the overall economy for long periods of time, causing them to account for an increasing share of overall output. Examples include some technology companies, such as Tencent, Amazon, and Google. Other companies, such as those in the print media sector, are likely to grow slower than the overall economy or even shrink over time. Using an unrealistic long-term growth rate can put the analyst’s valuation far off the mark.\n\n[Figure: Example 10]",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue",
+    "chunkIndex": 180,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "• Turkish Airlines (THYAO.IS) operates in the highly cyclical global airline industry. Operating margins for 2011–2019 are shown in the following table and in the Example 10 worksheet in the downloadable Microsoft Excel workbook.\n\n|  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Operating margin | 1.0% | 10.8% | 6.5% | 5.6% | 8.6% | −2.9% | 9.0% | 9.9% | 7.9% |\nOn the basis of only the information in the table, which of the following operating margins would most likely be appropriate to use in a perpetuity calculation for Turkish Airlines to arrive at a reasonable intrinsic value estimate?\n\n• 6.0 percent\n\n• 9.0 percent\n\n• 9.9 percent\n\nSolution:",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue > Important Considerations When Making Assumptions",
+    "chunkIndex": 181,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ve at a reasonable intrinsic value estimate?\n\n• 6.0 percent\n\n• 9.0 percent\n\n• 9.9 percent\n\nSolution:\n\nA is correct. Because the airline industry is cyclical, an estimate of “mid-cycle” or “normalized” operating margin is necessary to estimate a perpetuity value. The nine-year average operating margin was 6.3 percent.\n\nFor each of the companies in the following problems, indicate which of the choices is least likely to cause a change in the company’s outlook.\n\n• ABC Diesel (hypothetical company), a manufacturer of diesel-power trucks\n\n• Consumers have started switching to trucks with electric engines, threatening ABC’s historic strength in diesel engine trucks.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue > Important Considerations When Making Assumptions",
+    "chunkIndex": 182,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "tching to trucks with electric engines, threatening ABC’s historic strength in diesel engine trucks.\n\n• ABC Diesel has formed a partnership with Electrico (hypothetical), a company involved in research and innovation in electric engines.\n\n• Environmental regulations have been getting tighter in most regions, and consistent with prior experience, this need to make the engines less polluting is expected to continue over the next several years.\n\nSolution:\n\nC is correct. Although it is important that environmental regulations have been getting stricter, this is consistent with past experience and so does not represent a turning point.\n\n• Abbott Laboratories, a diversified manufacturer of health care products, including medical devices",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue > Important Considerations When Making Assumptions",
+    "chunkIndex": 183,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "• Abbott Laboratories, a diversified manufacturer of health care products, including medical devices\n\n• Management reiterates its long-standing approach to capital deployment.\n\n• A competitor has demonstrated favorable efficacy data on a medical device candidate that will compete with an important Abbott product.\n\n• It has become more difficult for medical device manufacturers to receive regulatory approval for new products because of heightened safety concerns.\n\nSolution:\n\nA is correct. Management is sticking with its historical approach to capital deployment, so this does not represent a turning point.\n\n• Grupo Aeroportuario del Sureste, operator of nine airports in Mexico, especially in the tourist-heavy southeast",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue > Important Considerations When Making Assumptions",
+    "chunkIndex": 184,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "ortuario del Sureste, operator of nine airports in Mexico, especially in the tourist-heavy southeast\n\n• Global economic disruption has caused a sharp decline in international travel.\n\n• Regulators will allow the construction of a new airport by a competitor in Grupo Aeroportuario del Sureste’s service territory.\n\n• A technological advance will allow airlines to save 5 percent on fuel costs, but it is not expected to meaningfully alter passenger volumes. Similar developments in the past have benefited airlines but not airports, whose price per passenger is regulated.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue > Important Considerations When Making Assumptions",
+    "chunkIndex": 185,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "he past have benefited airlines but not airports, whose price per passenger is regulated.\n\nSolution:\n\nC is correct. Although the technological advance is good for the airlines, it will not have a meaningful effect on passenger volumes, which will likely prevent the airports from sharing in that benefit. In contrast, both A and B could have a significant impact on the long-run earnings power of Mexican airports.\n\n• LinkedIn, operator of an online social network for professionals and part of Microsoft Corporation, with limited investment needs and no debt\n\n• Facebook, another online social network, announces a plan to enhance its offerings in the professional category.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue > Important Considerations When Making Assumptions",
+    "chunkIndex": 186,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  },
+  {
+    "text": "other online social network, announces a plan to enhance its offerings in the professional category.\n\n• Regulators announce an investigation of LinkedIn’s privacy practices, which could result in significant changes to the service.\n\n• The US Federal Reserve has just increased interest rates. Although this will raise borrowing costs, the rate increase is not expected to have a negative impact on the economy.\n\nSolution:\n\nC is correct. Because LinkedIn carries no debt, it is unlikely that higher interest rates will cause a change in the company’s outlook.",
+    "sectionPath": "Learning Outcome > 6.1. Case Study: Estimating Normalized Revenue > Important Considerations When Making Assumptions",
+    "chunkIndex": 187,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling"
+  }
+]

@@ -1,0 +1,1109 @@
+[
+  {
+    "text": "Market efficiency concerns the extent to which market prices incorporate available information. If market prices do not fully incorporate information, then opportunities may exist to make a profit from the gathering and processing of information. The subject of market efficiency is, therefore, of great interest to investment managers, as illustrated in Example 1.\n\n[Figure: Example 1]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The chief investment officer (CIO) of a major university endowment fund has listed eight steps in the active manager selection process that can be applied both to traditional investments (e.g., common equity and fixed-income securities) and to alternative investments (e.g., private equity, hedge funds, and real assets). The first step specified is the evaluation of market opportunity:",
+    "sectionPath": "1. Introduction > Market Efficiency and Active Manager Selection",
+    "chunkIndex": 1,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ty, hedge funds, and real assets). The first step specified is the evaluation of market opportunity:\n\nWhat is the opportunity and why is it there? To answer this question, we start by studying capital markets and the types of managers operating within those markets. We identify market inefficiencies and try to understand their causes, such as regulatory structures or behavioral biases. We can rule out many broad groups of managers and strategies by simply determining that the degree of market inefficiency necessary to support a strategy is implausible. Importantly, we consider the past history of active returns meaningless unless we understand why markets will allow those active returns to continue into the future.1",
+    "sectionPath": "1. Introduction > Market Efficiency and Active Manager Selection",
+    "chunkIndex": 2,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "gless unless we understand why markets will allow those active returns to continue into the future.1\n\nThe CIO’s description underscores the importance of not assuming that past active returns that might be found in a historical dataset will repeat themselves in the future. Active returns refer to returns earned by strategies that do not assume that all information is fully reflected in market prices.",
+    "sectionPath": "1. Introduction > Market Efficiency and Active Manager Selection",
+    "chunkIndex": 3,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ns earned by strategies that do not assume that all information is fully reflected in market prices.\n\nGovernments and market regulators also care about the extent to which market prices incorporate information. Efficient markets imply informative prices—prices that accurately reflect available information about fundamental values. In market-based economies, market prices help determine which companies (and which projects) obtain capital. If these prices do not efficiently incorporate information about a company’s prospects, then it is possible that funds will be misdirected. By contrast, prices that are informative help direct scarce resources and funds available for investment to their highest-valued uses.2 Informative prices thus promote economic growth. The efficiency of a country’s capital markets (in which businesses raise financing) is an important characteristic of a well-functioning financial system.",
+    "sectionPath": "1. Introduction > Market Efficiency and Active Manager Selection",
+    "chunkIndex": 4,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "h businesses raise financing) is an important characteristic of a well-functioning financial system.\n\nThe remainder of this reading is organized as follows. Section 2 provides specifics on how the efficiency of an asset market is described and discusses the factors affecting (i.e., contributing to and impeding) market efficiency. Section 3 presents an influential three-way classification of the efficiency of security markets and discusses its implications for fundamental analysis, technical analysis, and portfolio management. Section 4 presents several market anomalies (apparent market inefficiencies that have received enough attention to be individually identified and named) and describes how these anomalies relate to investment strategies. Section 5 introduces behavioral finance and how that field of study relates to market efficiency. A summary concludes the reading.",
+    "sectionPath": "1. Introduction > Market Efficiency and Active Manager Selection",
+    "chunkIndex": 5,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe market efficiency and related concepts, including their importance to investment practitioners\n\n• ☐ contrast market value and intrinsic value",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 6,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "An informationally efficient market (an efficient market) is a market in which asset prices reflect new information quickly and rationally. An efficient market is thus a market in which asset prices reflect all past and present information.3",
+    "sectionPath": "Learning Outcomes > 2.1. The Description of Efficient Markets",
+    "chunkIndex": 7,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "n efficient market is thus a market in which asset prices reflect all past and present information.3\n\nIn this section we expand on this definition by clarifying the time frame required for an asset’s price to incorporate information as well as describing the elements of information releases assumed under market efficiency. We discuss the difference between market value and intrinsic value and illustrate how inefficiencies or discrepancies between these values can provide profitable opportunities for active investment. As financial markets are generally not considered being either completely efficient or inefficient, but rather falling within a range between the two extremes, we describe a number of factors that contribute to and impede the degree of efficiency of a financial market. Finally, we conclude our overview of market efficiency by illustrating how the costs incurred by traders in identifying and exploiting possible market inefficiencies affect how we interpret market efficiency.",
+    "sectionPath": "Learning Outcomes > 2.1. The Description of Efficient Markets",
+    "chunkIndex": 8,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "identifying and exploiting possible market inefficiencies affect how we interpret market efficiency.\n\nInvestment managers and analysts, as noted, are interested in market efficiency because the extent to which a market is efficient affects how many profitable trading opportunities (market inefficiencies) exist. Consistent, superior, risk-adjusted returns (net of all expenses) are not achievable in an efficient market.4 In an efficient market, a passive investment strategy (i.e., buying and holding a broad market portfolio) that does not seek superior risk-adjusted returns can be preferred to an active investment strategy because of lower costs (for example, transaction and information-seeking costs). By contrast, in a very inefficient market, opportunities may exist for an active investment strategy to achieve superior risk-adjusted returns (net of all expenses in executing the strategy) as compared with a passive investment strategy. In inefficient markets, an active investment strategy may outperform a passive investment strategy on a risk-adjusted basis. Understanding the characteristics of an efficient market and being able to evaluate the efficiency of a particular market are important topics for investment analysts and portfolio managers.",
+    "sectionPath": "Learning Outcomes > 2.1. The Description of Efficient Markets",
+    "chunkIndex": 9,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ficiency of a particular market are important topics for investment analysts and portfolio managers.\n\nAn efficient market is a market in which asset prices reflect information quickly. But what is the time frame of “quickly”? Trades are the mechanism by which information can be incorporated into asset transaction prices. The time needed to execute trades to exploit an inefficiency may provide a baseline for judging speed of adjustment.5 The time frame for an asset’s price to incorporate information must be at least as long as the shortest time a trader needs to execute a transaction in the asset. In certain markets, such as foreign exchange and developed equity markets, market efficiency relative to certain types of information has been studied using time frames as short as one minute or less. If the time frame of price adjustment allows many traders to earn profits with little risk, then the market is relatively inefficient. These considerations lead to the observation that market efficiency can be viewed as falling on a continuum.",
+    "sectionPath": "Learning Outcomes > 2.1. The Description of Efficient Markets",
+    "chunkIndex": 10,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "nsiderations lead to the observation that market efficiency can be viewed as falling on a continuum.\n\nFinally, an important point is that in an efficient market, prices should be expected to react only to the elements of information releases that are not anticipated fully by investors—that is, to the “unexpected” or “surprise” element of such releases. Investors process the unexpected information and revise expectations (for example, about an asset’s future cash flows, risk, or required rate of return) accordingly. The revised expectations enter or get incorporated in the asset price through trades in the asset. Market participants who process the news and believe that at the current market price an asset does not offer sufficient compensation for its perceived risk will tend to sell it or even sell it short. Market participants with opposite views should be buyers. In this way the market establishes the price that balances the various opinions after expectations are revised.",
+    "sectionPath": "Learning Outcomes > 2.1. The Description of Efficient Markets",
+    "chunkIndex": 11,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "the market establishes the price that balances the various opinions after expectations are revised.\n\n[Figure: Example 2]\nPrice Reaction to the Default on a Bond IssueSuppose that a speculative-grade bond issuer announces, just before bond markets open, that it will default on an upcoming interest payment. In the announcement, the issuer confirms various reports made in the financial media in the period leading up to the announcement. Prior to the issuer’s announcement, the financial news media reported the following: 1) suppliers of the company were making deliveries only for cash payment, reducing the company’s liquidity; 2) the issuer’s financial condition had probably deteriorated to the point that it lacked the cash to meet an upcoming interest payment; and 3) although public capital markets were closed to the company, it was negotiating with a bank for a private loan that would permit it to meet its interest payment and continue operations for at least nine months. If the issuer defaults on the bond, the consensus opinion of analysts is that bondholders will recover approximately $0.36 to $0.38 per dollar face value.",
+    "sectionPath": "Learning Outcomes > 2.1. The Description of Efficient Markets",
+    "chunkIndex": 12,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ion of analysts is that bondholders will recover approximately $0.36 to $0.38 per dollar face value.\n\n• If the market for the bond is efficient, the bond’s market price is most likely to fully reflect the bond’s value after default:\n\n• in the period leading up to the announcement.\n\n• in the first trade prices after the market opens on the announcement day.\n\n• when the issuer actually misses the payment on the interest payment date.",
+    "sectionPath": "Learning Outcomes > 2.1. The Description of Efficient Markets",
+    "chunkIndex": 13,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "B is correct. The announcement removed any uncertainty about default. In the period leading up to the announcement, the bond’s market price incorporated a probability of default, but the price would not have fully reflected the bond’s value after default. The possibility that a bank loan might permit the company to avoid default was not eliminated until the announcement.\n\n• If the market for the bond is efficient, the piece of information that bond investors most likely focus on in the issuer’s announcement is that the issuer had:\n\n• failed in its negotiations for a bank loan.\n\n• lacked the cash to meet the upcoming interest payment.\n\n• been required to make cash payments for supplier deliveries.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 14,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "A is correct. The failure of the loan negotiations first becomes known in this announcement. The failure implies default.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 15,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Market value is the price at which an asset can currently be bought or sold. Intrinsic value (sometimes called fundamental value) is, broadly speaking, the value that would be placed on it by investors if they had a complete understanding of the asset’s investment characteristics.6 For a bond, for example, such information would include its interest (coupon) rate, principal value, the timing of its interest and principal payments, the other terms of the bond contract (indenture), a precise understanding of its default risk, the liquidity of its market, and other issue-specific items. In addition, market variables such as the term structure of interest rates and the size of various market premiums applying to the issue (for default risk, etc.) would enter into a discounted cash flow estimate of the bond’s intrinsic value (discounted cash flow models are often used for such estimates). The word estimate is used because in practice, intrinsic value can be estimated but is not known for certain.",
+    "sectionPath": "Learning Outcomes > 2.2. Market Value versus Intrinsic Value",
+    "chunkIndex": 16,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "estimate is used because in practice, intrinsic value can be estimated but is not known for certain.\n\nIf investors believe a market is highly efficient, they will usually accept market prices as accurately reflecting intrinsic values. Discrepancies between market price and intrinsic value are the basis for profitable active investment. Active investors seek to own assets selling below perceived intrinsic value in the marketplace and to sell or sell short assets selling above perceived intrinsic value.",
+    "sectionPath": "Learning Outcomes > 2.2. Market Value versus Intrinsic Value",
+    "chunkIndex": 17,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "c value in the marketplace and to sell or sell short assets selling above perceived intrinsic value.\n\nIf investors believe an asset market is relatively inefficient, they may try to develop an independent estimate of intrinsic value. The challenge for investors and analysts is estimating an asset’s intrinsic value. Numerous theories and models, including the dividend discount model, can be used to estimate an asset’s intrinsic value, but they all require some form of judgment regarding the size, timing, and riskiness of the future cash flows associated with the asset. The more complex an asset’s future cash flows, the more difficult it is to estimate its intrinsic value. These complexities and the estimates of an asset’s market value are reflected in the market through the buying and selling of assets. The market value of an asset represents the intersection of supply and demand—the point that is low enough to induce at least one investor to buy while being high enough to induce at least one investor to sell. Because information relevant to valuation flows continually to investors, estimates of intrinsic value change, and hence, market values change.",
+    "sectionPath": "Learning Outcomes > 2.2. Market Value versus Intrinsic Value",
+    "chunkIndex": 18,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "lows continually to investors, estimates of intrinsic value change, and hence, market values change.\n\n[Figure: Example 3]\nIntrinsic Value\n• An analyst estimates that a security’s intrinsic value is lower than its market value. The security appears to be:\n\n• undervalued.\n\n• fairly valued.\n\n• overvalued.",
+    "sectionPath": "Learning Outcomes > 2.2. Market Value versus Intrinsic Value",
+    "chunkIndex": 19,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "C is correct. The market is valuing the asset at more than its true worth.\n\n• A market in which assets’ market values are, on average, equal to or nearly equal to intrinsic values is best described as a market that is attractive for:\n\n• active investment.\n\n• passive investment.\n\n• both active and passive investment.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 20,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "B is correct because an active investment is not expected to earn superior risk-adjusted returns if the market is efficient. The additional costs of active investment are not justified in such a market.\n\n• Suppose that the future cash flows of an asset are accurately estimated. The asset trades in a market that you believe is efficient based on most evidence, but your estimate of the asset’s intrinsic value exceeds the asset’s market value by a moderate amount. The most likely conclusion is that you have:\n\n• overestimated the asset’s risk.\n\n• underestimated the asset’s risk.\n\n• identified a market inefficiency.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 21,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "B is correct. If risk is underestimated, the discount rate being applied to find the present value of the expected cash flows (estimated intrinsic value) will be too low and the intrinsic value estimate will be too high.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 22,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe market efficiency and related concepts, including their importance to investment practitioners",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 23,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "cribe market efficiency and related concepts, including their importance to investment practitioners\n\n• ☐ explain factors that affect a market’s efficiency\nFor markets to be efficient, prices should adjust quickly and rationally to the release of new information. In other words, prices of assets in an efficient market should “fully reflect” all information. Financial markets, however, are generally not classified at the two extremes as either completely inefficient or completely efficient but, rather, as exhibiting various degrees of efficiency. In other words, market efficiency should be viewed as falling on a continuum between extremes of completely efficient, at one end, and completely inefficient, at the other. Asset prices in a highly efficient market, by definition, reflect information more quickly and more accurately than in a less-efficient market. These degrees of efficiency also vary through time, across geographical markets, and by type of market. A number of factors contribute to and impede the degree of efficiency in a financial market.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 24,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "One of the most critical factors contributing to the degree of efficiency in a market is the number of market participants. Consider the following example that illustrates the relationship between the number of market participants and market efficiency.",
+    "sectionPath": "Learning Outcomes > 3.1. Market Participants",
+    "chunkIndex": 25,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "e that illustrates the relationship between the number of market participants and market efficiency.\n\n[Figure: Example 4]\nIllustration of Market EfficiencyAssume that the shares of a small market capitalization (cap) company trade on a public stock exchange. Because of its size, it is not considered “blue-chip” and not many professional investors follow the activities of the company.7 A small-cap fund analyst reports that the most recent annual operating performance of the company has been surprisingly good, considering the recent slump in its industry. The company’s share price, however, has been slow to react to the positive financial results because the company is not being recommended by the majority of research analysts. This mispricing implies that the market for this company’s shares is less than fully efficient. The small-cap fund analyst recognizes the opportunity and immediately recommends the purchase of the company’s shares. The share price gradually increases as more investors purchase the shares once the news of the mispricing spreads through the market. As a result, it takes a few days for the share price to fully reflect the information.",
+    "sectionPath": "Learning Outcomes > 3.1. Market Participants",
+    "chunkIndex": 26,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "h the market. As a result, it takes a few days for the share price to fully reflect the information.\n\nSix months later, the company reports another solid set of interim financial results. But because the previous mispricing and subsequent profit opportunities have become known in the market, the number of analysts following the company’s shares has increased substantially. As a result, as soon as unexpected information about the positive interim results are released to the public, a large number of buy orders quickly drive up the stock price, thereby making the market for these shares more efficient than before.",
+    "sectionPath": "Learning Outcomes > 3.1. Market Participants",
+    "chunkIndex": 27,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "kly drive up the stock price, thereby making the market for these shares more efficient than before.\n\nA large number of investors (individual and institutional) follow the major financial markets closely on a daily basis, and if mispricings exist in these markets, as illustrated by the example, investors will act so that these mispricings disappear quickly. Besides the number of investors, the number of financial analysts who follow or analyze a security or asset should be positively related to market efficiency. The number of market participants and resulting trading activity can vary significantly through time. A lack of trading activity can cause or accentuate other market imperfections that impede market efficiency. In fact, in many of these markets, trading in many of the listed stocks is restricted for foreigners. By nature, this limitation reduces the number of market participants, restricts the potential for trading activity, and hence reduces market efficiency.",
+    "sectionPath": "Learning Outcomes > 3.1. Market Participants",
+    "chunkIndex": 28,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ket participants, restricts the potential for trading activity, and hence reduces market efficiency.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcomes > 3.1. Market Participants",
+    "chunkIndex": 29,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The expected effect on market efficiency of opening a securities market to trading by foreigners would most likely be to:\n\n• decrease market efficiency.\n\n• leave market efficiency unchanged.\n\n• increase market efficiency.",
+    "sectionPath": "Learning Outcomes > 3.1. Market Participants > Factors Affecting Market Efficiency",
+    "chunkIndex": 30,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "C is correct. The opening of markets as described should increase market efficiency by increasing the number of market participants.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 31,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Information availability (e.g., an active financial news media) and financial disclosure should promote market efficiency. Information regarding trading activity and traded companies in such markets as the New York Stock Exchange, the London Stock Exchange, and the Tokyo Stock Exchange is readily available. Many investors and analysts participate in these markets, and analyst coverage of listed companies is typically substantial. As a result, these markets are quite efficient. In contrast, trading activity and material information availability may be lacking in smaller securities markets, such as those operating in some emerging markets.",
+    "sectionPath": "Learning Outcomes > 3.2. Information Availability and Financial Disclosure",
+    "chunkIndex": 32,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "lity may be lacking in smaller securities markets, such as those operating in some emerging markets.\n\nSimilarly, significant differences may exist in the efficiency of different types of markets. For example, many securities trade primarily or exclusively in dealer or over-the-counter (OTC) markets, including bonds, money market instruments, currencies, mortgage-backed securities, swaps, and forward contracts. The information provided by the dealers that serve as market makers for these markets can vary significantly in quality and quantity, both through time and across different product markets.",
+    "sectionPath": "Learning Outcomes > 3.2. Information Availability and Financial Disclosure",
+    "chunkIndex": 33,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "vary significantly in quality and quantity, both through time and across different product markets.\n\nTreating all market participants fairly is critical for the integrity of the market and explains why regulators place such an emphasis on “fair, orderly, and efficient markets.”8 A key element of this fairness is that all investors have access to the information necessary to value securities that trade in the market. Rules and regulations that promote fairness and efficiency in a market include those pertaining to the disclosure of information and illegal insider trading.",
+    "sectionPath": "Learning Outcomes > 3.2. Information Availability and Financial Disclosure",
+    "chunkIndex": 34,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "y in a market include those pertaining to the disclosure of information and illegal insider trading.\n\nFor example, US Securities and Exchange Commission’s (SEC’s) Regulation FD (Fair Disclosure) requires that if security issuers provide nonpublic information to some market professionals or investors, they must also disclose this information to the public.9 This requirement helps provide equal and fair opportunities, which is important in encouraging participation in the market. A related issue deals with illegal insider trading. The SEC’s rules, along with court cases, define illegal insider trading as trading in securities by market participants who are considered insiders “while in possession of material, nonpublic information about the security.”10 Although these rules cannot guarantee that some participants will not have an advantage over others and that insiders will not trade on the basis of inside information, the civil and criminal penalties associated with breaking these rules are intended to discourage illegal insider trading and promote fairness. In the European Union, insider trading laws are generally enshrined in legislation and enforced by regulatory and judicial authorities.11",
+    "sectionPath": "Learning Outcomes > 3.2. Information Availability and Financial Disclosure",
+    "chunkIndex": 35,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Arbitrage is a set of transactions that produces riskless profits. Arbitrageurs are traders who engage in such trades to benefit from pricing discrepancies (inefficiencies) in markets. Such trading activity contributes to market efficiency. For example, if an asset is traded in two markets but at different prices, the actions of buying the asset in the market in which it is underpriced and selling the asset in the market in which it is overpriced will eventually bring these two prices together. The presence of these arbitrageurs helps pricing discrepancies disappear quickly. Obviously, market efficiency is impeded by any limitation on arbitrage resulting from operating inefficiencies, such as difficulties in executing trades in a timely manner, prohibitively high trading costs, and a lack of transparency in market prices.",
+    "sectionPath": "Learning Outcomes > 3.3. Limits to Trading",
+    "chunkIndex": 36,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "s in a timely manner, prohibitively high trading costs, and a lack of transparency in market prices.\n\nSome market experts argue that restrictions on short selling limit arbitrage trading, which impedes market efficiency. Short selling is the transaction whereby an investor sells shares that he or she does not own by borrowing them from a broker and agreeing to replace them at a future date. Short selling allows investors to sell securities they believe to be overvalued, much in the same way they can buy those they believe to be undervalued. In theory, such activities promote more efficient pricing. Regulators and others, however, have argued that short selling may exaggerate downward market movements, leading to crashes in affected securities. In contrast, some researchers report evidence indicating that when investors are unable to borrow securities, that is to short the security, or when costs to borrow shares are high, market prices may deviate from intrinsic values.12 Furthermore, research suggests that short selling is helpful in price discovery (that is, it facilitates supply and demand in determining prices).13",
+    "sectionPath": "Learning Outcomes > 3.3. Limits to Trading",
+    "chunkIndex": 37,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The costs incurred by traders in identifying and exploiting possible market inefficiencies affect the interpretation of market efficiency. The two types of costs to consider are transaction costs and information-acquisition costs.",
+    "sectionPath": "Learning Outcomes > 3.4. Transaction Costs and Information-Acquisition Costs",
+    "chunkIndex": 38,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "iciency. The two types of costs to consider are transaction costs and information-acquisition costs.\n\n• Transaction costs: Practically, transaction costs are incurred in trading to exploit any perceived market inefficiency. Thus, “efficient” should be viewed as efficient within the bounds of transaction costs. For example, consider a violation of the principle that two identical assets should sell for the same price in different markets. Such a violation can be considered to be a rather simple possible exception to market efficiency because prices appear to be inconsistently processing information. To exploit the violation, a trader could arbitrage by simultaneously shorting the asset in the higher-price market and buying the asset in the lower-price market. If the price discrepancy between the two markets is smaller than the transaction costs involved in the arbitrage for the lowest cost traders, the arbitrage will not occur, and both prices are in effect efficient within the bounds of arbitrage. These bounds of arbitrage are relatively narrow in highly liquid markets, such as the market for US Treasury bills, but could be wide in illiquid markets.",
+    "sectionPath": "Learning Outcomes > 3.4. Transaction Costs and Information-Acquisition Costs",
+    "chunkIndex": 39,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "hly liquid markets, such as the market for US Treasury bills, but could be wide in illiquid markets.\n\n• Information-acquisition costs: Practically, expenses are always associated with gathering and analyzing information. New information is incorporated in transaction prices by traders placing trades based on their analysis of information. Active investors who place trades based on information they have gathered and analyzed play a key role in market prices adjusting to reflect new information. The classic view of market efficiency is that active investors incur information acquisition costs but that money is wasted because prices already reflect all relevant information. This view of efficiency is very strict in the sense of viewing a market as inefficient if active investing can recapture any part of the costs, such as research costs and active asset selection. Grossman and Stiglitz (1980) argue that prices must offer a return to information acquisition; in equilibrium, if markets are efficient, returns net of such expenses are just fair returns for the risk incurred. The modern perspective views a market as inefficient if, after deducting such costs, active investing can earn superior returns. Gross of expenses, a return should accrue to information acquisition in an efficient market.",
+    "sectionPath": "Learning Outcomes > 3.4. Transaction Costs and Information-Acquisition Costs",
+    "chunkIndex": 40,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "eturns. Gross of expenses, a return should accrue to information acquisition in an efficient market.\n\nIn summary, a modern perspective calls for the investor to consider transaction costs and information-acquisition costs when evaluating the efficiency of a market. A price discrepancy must be sufficiently large to leave the investor with a profit (adjusted for risk) after taking account of the transaction costs and information-acquisition costs to reach the conclusion that the discrepancy may represent a market inefficiency. Prices may somewhat less than fully reflect available information without there being a true market opportunity for active investors.",
+    "sectionPath": "Learning Outcomes > 3.4. Transaction Costs and Information-Acquisition Costs",
+    "chunkIndex": 41,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ contrast weak-form, semi-strong-form, and strong-form market efficiency\nEugene Fama developed a framework for describing the degree to which markets are efficient.14 In his efficient market hypothesis, markets are efficient when prices reflect all relevant information at any point in time. This means that the market prices observed for securities, for example, reflect the information available at the time.\n\nIn his framework, Fama defines three forms of efficiency: weak, semi-strong, and strong. Each form is defined with respect to the available information that is reflected in prices.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "strong. Each form is defined with respect to the available information that is reflected in prices.\n\n|  | Market Prices Reflect: |\n| --- | --- |\n| Forms of Market Efficiency | Past Market Data | Public Information | Private Information |\n| Weak form of market efficiency | ✓ |  |  |\n| Semi-strong form of market efficiency | ✓ | ✓ |  |\n| Strong form of market efficiency | ✓ | ✓ | ✓ |\nA finding that investors can consistently earn abnormal returns by trading on the basis of information is evidence contrary to market efficiency. In general, abnormal returns are returns in excess of those expected given a security’s risk and the market’s return. In other words, abnormal return equals actual return less expected return.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "In the weak-form efficient market hypothesis, security prices fully reflect all past market data, which refers to all historical price and trading volume information. If markets are weak-form efficient, past trading data are already reflected in current prices and investors cannot predict future price changes by extrapolating prices or patterns of prices from the past.15\n\nTests of whether securities markets are weak-form efficient require looking at patterns of prices. One approach is to see whether there is any serial correlation in security returns, which would imply a predictable pattern.16 Although there is some weak correlation in daily security returns, there is not enough correlation to make this a profitable trading rule after considering transaction costs.",
+    "sectionPath": "Learning Outcome > 4.1. Weak Form",
+    "chunkIndex": 44,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "s not enough correlation to make this a profitable trading rule after considering transaction costs.\n\nAn alternative approach to test weak-form efficiency is to examine specific trading rules that attempt to exploit historical trading data. If any such trading rule consistently generates abnormal risk-adjusted returns after trading costs, this evidence will contradict weak-form efficiency. This approach is commonly associated with technical analysis, which involves the analysis of historical trading information (primarily pricing and volume data) in an attempt to identify recurring patterns in the trading data that can be used to guide investment decisions. Many technical analysts, also referred to as “technicians,” argue that many movements in stock prices are based, in large part, on psychology. Many technicians attempt to predict how market participants will behave, based on analyses of past behavior, and then trade on those predictions. Technicians often argue that simple statistical tests of trading rules are not conclusive because they are not applied to the more sophisticated trading strategies that can be used and that the research excludes the technician’s subjective judgment. Thus, it is difficult to definitively refute this assertion because there are an unlimited number of possible technical trading rules.",
+    "sectionPath": "Learning Outcome > 4.1. Weak Form",
+    "chunkIndex": 45,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ely refute this assertion because there are an unlimited number of possible technical trading rules.\n\nCan technical analysts profit from trading on past trends? Overall, the evidence indicates that investors cannot consistently earn abnormal profits using past prices or other technical analysis strategies in developed markets.17 Some evidence suggests, however, that there are opportunities to profit on technical analysis in countries with developing markets, including Hungary, Bangladesh, and Turkey, among others.18",
+    "sectionPath": "Learning Outcome > 4.1. Weak Form",
+    "chunkIndex": 46,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "In a semi-strong-form efficient market, prices reflect all publicly known and available information. Publicly available information includes financial statement data (such as earnings, dividends, corporate investments, changes in management, etc.) and financial market data (such as closing prices, shares traded, etc.). Therefore, the semi-strong form of market efficiency encompasses the weak form. In other words, if a market is semi-strong efficient, then it must also be weak-form efficient. A market that quickly incorporates all publicly available information into its prices is semi-strong efficient.",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form",
+    "chunkIndex": 47,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "at quickly incorporates all publicly available information into its prices is semi-strong efficient.\n\nIn a semi-strong market, efforts to analyze publicly available information are futile. That is, analyzing earnings announcements of companies to identify underpriced or overpriced securities is pointless because the prices of these securities already reflect all publicly available information. If markets are semi-strong efficient, no single investor has access to information that is not already available to other market participants, and as a consequence, no single investor can gain an advantage in predicting future security prices. In a semi-strong efficient market, prices adjust quickly and accurately to new information. Suppose a company announces earnings that are higher than expected. In a semi-strong efficient market, investors would not be able to act on this announcement and earn abnormal returns.",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form",
+    "chunkIndex": 48,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "efficient market, investors would not be able to act on this announcement and earn abnormal returns.\n\nA common empirical test of investors’ reaction to information releases is the event study. Suppose a researcher wants to test whether investors react to the announcement that the company is paying a special dividend. The researcher identifies a sample period and then those companies that paid a special dividend in the period and the date of the announcement. Then, for each company’s stock, the researcher calculates the expected return on the share for the event date. This expected return may be based on many different models, including the capital asset pricing model, a simple market model, or a market index return. The researcher calculates the excess return as the difference between the actual return and the expected return. Once the researcher has calculated the event’s excess return for each share, statistical tests are conducted to see whether the abnormal returns are statistically different from zero. The process of an event study is outlined in Exhibit 1.",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form",
+    "chunkIndex": 49,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "turns are statistically different from zero. The process of an event study is outlined in Exhibit 1.\n\n[Figure: Exhibit 1: The Event Study Process]\n [Figure: The figure is a flow chart of the process in an event study of stocks. \n\nThe steps are:\n   Identify the study period and stocks involved.\n   For each stock, estimate expected return before the announcement and calculate excess return on  the announcement date.\n   Are the excess returns statistically different from 0?]",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form",
+    "chunkIndex": 50,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "excess return on  the announcement date.\n   Are the excess returns statistically different from 0?]\n\nExpand / Collapse Extended DescriptionThe figure is a flow chart of the process determining if an event study of stocks can produce alpha. There are 5 labeled boxes linked by arrows in the following order: 1. Identify the study period 2. Identify the stocks involved. 3. Estimate expected return for each stock before the announcement. 4. Calculate excess return for each stock in the sample on the announcement date. 5. Analyze whether excess returns are statistically different from zero.How do event studies relate to efficient markets? In a semi-strong efficient market, share prices react quickly and accurately to public information. Therefore, if the information is good news, such as better-than-expected earnings, one would expect the company’s shares to increase immediately at the time of the announcement; if it is bad news, one would expect a swift, negative reaction. If actual returns exceed what is expected in absence of the announcement and these returns are confined to the announcement period, then they are consistent with the idea that market prices react quickly to new information. In other words, the finding of excess returns at the time of the announcement does not necessarily indicate market inefficiency. In contrast, the finding of consistent excess returns following the announcement would suggest a trading opportunity. Trading on the basis of the announcement—that is, once the announcement is made—would not, on average, yield abnormal returns.",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form",
+    "chunkIndex": 51,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "e announcement—that is, once the announcement is made—would not, on average, yield abnormal returns.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form",
+    "chunkIndex": 52,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Consider an example of a news item and its effect on a share’s price. The following events related to Tesla, Inc. in August of 2018:",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form > Information Arrival and Market Reaction",
+    "chunkIndex": 53,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "m and its effect on a share’s price. The following events related to Tesla, Inc. in August of 2018:\n\n| 1 August 2018 | After the market closes, Tesla, Inc., publicly reports that there was a smaller-than expected cash burn for the most recent quarter. |\n| --- | --- |\n| 2 August 2018 | Elon Musk, Chairman and CEO of Tesla, Inc., notifies Tesla’s board of directors that he wants to take the company private. This is not public information at this point. |\n| 7 August 2018 | Before the market opens, the Financial Times reports that a Saudi fund has a $2 billion investment in Tesla. |\n|  | During market trading, Musk announces on Twitter “Am considering taking Tesla private at $420. Funding secured.” [Twitter, Elon Musk @elonmusk, 9:48 a.m., 7 August 2018] |\n| 24 August 2018 | After the market closed, Musk announces that he no longer intends on taking Tesla private. |",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form > Information Arrival and Market Reaction",
+    "chunkIndex": 54,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "2018 | After the market closed, Musk announces that he no longer intends on taking Tesla private. |\n\n[Figure: Exhibit 2: Price of Tesla, Inc. Stock: 31 July 2018–31 August 2018]\n [Figure: The figure is a candlestick chart of a stock. Prices rise in the first half of the chart but return to near their starting value. A small rise occurs in the second half of the chart again returning to near the starting level by the end of the month.]",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form > Information Arrival and Market Reaction",
+    "chunkIndex": 55,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "n the second half of the chart again returning to near the starting level by the end of the month.]\n\nExpand / Collapse Extended DescriptionThe figure is a candlestick chart of a stock. The X-axis is trading days and the Y-Axis is stock prices from $250 to $410, in increments of $20. Each day's trading data appear as a candle. The body is dark if the closing price is lower than opening and is clear if the closing price is above opening. A vertical line (the wick) extending above or below the body represents the high or low for the day. Prices rise from about $290 over the first quarter of the chart to a peak of about $380. Longer candle bodies arise during the rise to the peak indicating price jumps at the open. Prices then fall until the middle of August returining to near their starting value. Candle bodies are much shorter during this decline. For the rest of August, there is a small rise to a peak of around $330 and then a steady decline to around $300. The height of the candle throughout this period is very short indicating close proximity between opening and closing prices. The ranges are also quite small. There are about 25 trading days in total. To the first peak, 4 of the 6 candles are clear, almost all the candles are dark during the decline. For the second peak, bodies are clear and wider but on the final decline, short bodies are dark. Note: Open-High-Low-Close graph of Tesla’s stock price, with white rectangles indicating upward movement in the day and black rectangles indicating downward movement during the day.",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form > Information Arrival and Market Reaction",
+    "chunkIndex": 56,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "icating upward movement in the day and black rectangles indicating downward movement during the day.\n\nSource of data: Yahoo! Finance.\n\n• Is the fact that the price of Tesla moves up immediately on the day after the Q2 earnings (the first day of trading with this information) indicative of efficiency regarding information?\n\nMost likely.\n\n• Does the fact that the price of Tesla moves up but does not reach $420 on the day the going-private Twitter announcement is made mean that investors underreacted?\n\nNot necessarily. There was confusion and uncertainty about the going-private transaction at the time, so the price did not close in on the proposed $420 per share for going private.",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form > Information Arrival and Market Reaction",
+    "chunkIndex": 57,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "saction at the time, so the price did not close in on the proposed $420 per share for going private.\n\n• Does the fact that the market price of the stock declined well before the issue of going-private was laid to rest by Musk mean that the market is inefficient?\n\nNot necessarily. There were numerous analyses, discussions, and other news regarding the likelihood of the transaction, all of which was incorporated in the price of the stock before the going-private transaction was dismissed by Musk.",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form > Information Arrival and Market Reaction",
+    "chunkIndex": 58,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "s incorporated in the price of the stock before the going-private transaction was dismissed by Musk.\n\nResearchers have examined many different company-specific information events, including stock splits, dividend changes, and merger announcements, as well as economy-wide events, such as regulation changes and tax rate changes. The results of most research are consistent with the view that developed securities markets might be semi-strong efficient. But some evidence suggests that the markets in developing countries may not be semi-strong efficient.19",
+    "sectionPath": "Learning Outcome > 4.2. Semi-Strong Form > Information Arrival and Market Reaction",
+    "chunkIndex": 59,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "In a strong-form efficient market, security prices fully reflect both public and private information. A market that is strong-form efficient is, by definition, also semi-strong- and weak-form efficient. In the case of a strong-form efficient market, insiders would not be able to earn abnormal returns from trading on the basis of private information. A strong-form efficient market also means that prices reflect all private information, which means that prices reflect everything that the management of a company knows about the financial condition of the company that has not been publicly released. However, this is not likely because of the strong prohibitions against insider trading that are found in most countries. If a market is strong-form efficient, those with insider information cannot earn abnormal returns.",
+    "sectionPath": "Learning Outcome > 4.3. Strong Form",
+    "chunkIndex": 60,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": ". If a market is strong-form efficient, those with insider information cannot earn abnormal returns.\n\nResearchers test whether a market is strong-form efficient by testing whether investors can earn abnormal profits by trading on nonpublic information. The results of these tests are consistent with the view that securities markets are not strong-form efficient; many studies have found that abnormal profits can be earned when nonpublic information is used.20",
+    "sectionPath": "Learning Outcome > 4.3. Strong Form",
+    "chunkIndex": 61,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the implications of each form of market efficiency for fundamental analysis, technical analysis, and the choice between active and passive portfolio management\nThe implications of efficient markets to investment managers and analysts are important because they affect the value of securities and how these securities are managed. Several implications can be drawn from the evidence on efficient markets for developed markets:\n\n• Securities markets are weak-form efficient, and therefore, investors cannot earn abnormal returns by trading on the basis of past trends in price.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "d therefore, investors cannot earn abnormal returns by trading on the basis of past trends in price.\n\n• Securities markets are semi-strong efficient, and therefore, analysts who collect and analyze information must consider whether that information is already reflected in security prices and how any new information affects a security’s value.\n\n• Securities markets are not strong-form efficient because securities laws are intended to prevent exploitation of private information.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 63,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Fundamental analysis is the examination of publicly available information and the formulation of forecasts to estimate the intrinsic value of assets. Fundamental analysis involves the estimation of an asset’s value using company data, such as earnings and sales forecasts, and risk estimates as well as industry and economic data, such as economic growth, inflation, and interest rates. Buy and sell decisions depend on whether the current market price is less than or greater than the estimated intrinsic value.",
+    "sectionPath": "Learning Outcome > 5.1. Fundamental Analysis",
+    "chunkIndex": 64,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "pend on whether the current market price is less than or greater than the estimated intrinsic value.\n\nThe semi-strong form of market efficiency says that all available public information is reflected in current prices. So, what good is fundamental analysis? Fundamental analysis is necessary in a well-functioning market because this analysis helps the market participants understand the value implications of information. In other words, fundamental analysis facilitates a semi-strong efficient market by disseminating value-relevant information. And, although fundamental analysis requires costly information, this analysis can be profitable in terms of generating abnormal returns if the analyst creates a comparative advantage with respect to this information.21",
+    "sectionPath": "Learning Outcome > 5.1. Fundamental Analysis",
+    "chunkIndex": 65,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Investors using technical analysis attempt to profit by looking at patterns of prices and trading volume. Although some price patterns persist, exploiting these patterns may be too costly and, hence, would not produce abnormal returns.",
+    "sectionPath": "Learning Outcome > 5.2. Technical Analysis",
+    "chunkIndex": 66,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "persist, exploiting these patterns may be too costly and, hence, would not produce abnormal returns.\n\nConsider a situation in which a pattern of prices exists. With so many investors examining prices, this pattern will be detected. If profitable, exploiting this pattern will eventually affect prices such that this pattern will no longer exist; it will be arbitraged away. In other words, by detecting and exploiting patterns in prices, technical analysts assist markets in maintaining weak-form efficiency. Does this mean that technical analysts cannot earn abnormal profits? Not necessarily, because there may be a possibility of earning abnormal profits from a pricing inefficiency. But would it be possible to earn abnormal returns on a consistent basis from exploiting such a pattern? No, because the actions of market participants will arbitrage this opportunity quickly, and the inefficiency will no longer exist.",
+    "sectionPath": "Learning Outcome > 5.2. Technical Analysis",
+    "chunkIndex": 67,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "If securities markets are weak-form and semi-strong-form efficient, the implication is that active trading, whether attempting to exploit price patterns or public information, is not likely to generate abnormal returns. In other words, portfolio managers cannot beat the market on a consistent basis, so therefore, passive portfolio management should outperform active portfolio management. Researchers have observed that mutual funds do not, on average, outperform the market on a risk-adjusted basis.22 Mutual funds perform, on average, similar to the market before considering fees and expenses and perform worse than the market, on average, once fees and expenses are considered. Even if a mutual fund is not actively managed, there are costs to managing these funds, which reduces net returns.",
+    "sectionPath": "Learning Outcome > 5.3. Portfolio Management",
+    "chunkIndex": 68,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "al fund is not actively managed, there are costs to managing these funds, which reduces net returns.\n\nSo, what good are portfolio managers? The role of a portfolio manager is not necessarily to beat the market but, rather, to establish and manage a portfolio consistent with the portfolio’s objectives, with appropriate diversification and asset allocation, while taking into consideration the risk preferences and tax situation of the investor.",
+    "sectionPath": "Learning Outcome > 5.3. Portfolio Management",
+    "chunkIndex": 69,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe market anomalies\nAlthough considerable evidence shows that markets are efficient, researchers have identified a number of apparent market inefficiencies or anomalies. These market anomalies, if persistent, are exceptions to the notion of market efficiency. Researchers conclude that a market anomaly may be present if a change in the price of an asset or security cannot directly be linked to current relevant information known in the market or to the release of new information into the market.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 70,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "rent relevant information known in the market or to the release of new information into the market.\n\nThe validity of any evidence supporting the potential existence of a market inefficiency or anomaly must be consistent over reasonably long periods. Otherwise, a detected market anomaly may largely be an artifact of the sample period chosen. In the widespread search for discovering profitable anomalies, many findings could simply be the product of a process called data mining, also known as data snooping. In generally accepted research practice, an initial hypothesis is developed which is based on economic rationale. Tests are then conducted on objectively selected data to either confirm or reject the original hypothesis. However, with data mining the process is typically reversed: data are examined with the intent to develop a hypothesis, instead of developing a hypothesis first. This is done by analyzing data in various manners, and even utilizing different empirical approaches until you find support for a desired result, in this case a profitable anomaly.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 71,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "mpirical approaches until you find support for a desired result, in this case a profitable anomaly.\n\nCan researchers look back on data and find a trading strategy that would have yielded abnormal returns? Absolutely. Enough data snooping often can detect a trading strategy that would have worked in the past by chance alone. But in an efficient market, such a strategy is unlikely to generate abnormal returns on a consistent basis in the future. Also, although identified anomalies may appear to produce excess returns, it is generally difficult to profitably exploit the anomalies after accounting for risk, trading costs, and so on.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 72,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "y difficult to profitably exploit the anomalies after accounting for risk, trading costs, and so on.\n\nSeveral well-known anomalies are listed in Exhibit 3. This list is by no means exhaustive, but it provides information on the breadth of the anomalies. A few of these anomalies are discussed in more detail in the following sections. The anomalies are placed into categories based on the research method that identified the anomaly. Time-series anomalies were identified using time series of data. Cross-sectional anomalies were identified based on analyzing a cross section of companies that differ on some key characteristics. Other anomalies were identified by a variety of means, including event studies.\n\n[Figure: Exhibit 3: Sampling of Observed Pricing Anomalies]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 73,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "iety of means, including event studies.\n\n[Figure: Exhibit 3: Sampling of Observed Pricing Anomalies]\n\n| Time Series | Cross-Sectional | Other |\n| --- | --- | --- |\n| January effect | Size effect | Closed-end fund discount |\n| Day-of-the-week effect | Value effect | Earnings surprise |\n| Weekend effect | Book-to-market ratios | Initial public offerings |\n| Turn-of-the-month effect | P/E ratio effect | Distressed securities effect |\n| Holiday effect | Value Line enigma | Stock splits |\n| Time-of-day effect |  | Super Bowl |\n| Momentum |  |  |\n| Overreaction |  |  |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 74,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Two of the major categories of time-series anomalies that have been documented are 1) calendar anomalies and 2) momentum and overreaction anomalies.",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies",
+    "chunkIndex": 75,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "In the 1980s, a number of researchers reported that stock market returns in January were significantly higher compared to the rest of the months of the year, with most of the abnormal returns reported during the first five trading days in January. Since its first documentation in the 1980s, this pattern, known as the January effect, has been observed in most equity markets around the world. This anomaly is also known as the turn-of-the-year effect, or even often referred to as the “small firm in January effect” because it is most frequently observed for the returns of small market capitalization stocks.23",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.1. Calendar Anomalies",
+    "chunkIndex": 76,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ect” because it is most frequently observed for the returns of small market capitalization stocks.23\n\nThe January effect contradicts the efficient market hypothesis because excess returns in January are not attributed to any new and relevant information or news. A number of reasons have been suggested for this anomaly, including tax-loss selling. Researchers have speculated that, in order to reduce their tax liabilities, investors sell their “loser” securities in December for the purpose of creating capital losses, which can then be used to offset any capital gains. A related explanation is that these losers tend to be small-cap stocks with high volatility.24 This increased supply of equities in December depresses their prices, and then these shares are bought in early January at relatively attractive prices. This demand then drives their prices up again. Overall, the evidence indicates that tax-loss selling may account for a portion of January abnormal returns, but it does not explain all of it.",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.1. Calendar Anomalies",
+    "chunkIndex": 77,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ss selling may account for a portion of January abnormal returns, but it does not explain all of it.\n\nAnother possible explanation for the anomaly is so-called “window dressing”, a practice in which portfolio managers sell their riskier securities prior to 31 December. The explanation is as follows: many portfolio managers prepare the annual reports of their portfolio holdings as of 31 December. Selling riskier securities is an attempt to make their portfolios appear less risky. After 31 December, a portfolio manager would then simply purchase riskier securities in an attempt to earn higher returns. However, similar to the tax-loss selling hypothesis, the research evidence in support of the window dressing hypothesis explains some, but not all, of the anomaly.",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.1. Calendar Anomalies",
+    "chunkIndex": 78,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ch evidence in support of the window dressing hypothesis explains some, but not all, of the anomaly.\n\nRecent evidence for both stock and bond returns suggests that the January effect is not persistent and, therefore, is not a pricing anomaly. Once an appropriate adjustment for risk is made, the January “effect” does not produce abnormal returns.25",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.1. Calendar Anomalies",
+    "chunkIndex": 79,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "n appropriate adjustment for risk is made, the January “effect” does not produce abnormal returns.25\n\nSeveral other calendar effects, including the day-of-the-week and the weekend effects,26 have been found. These anomalies are summarized in Exhibit 4.27 But like the size effect, which will be described later, most of these anomalies have been eliminated over time. One view is that the anomalies have been exploited such that the effect has been arbitraged away. Another view, however, is that increasingly sophisticated statistical methodologies fail to detect pricing inefficiencies.\n\n[Figure: Exhibit 4: Calendar-Based Anomalies]",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.1. Calendar Anomalies",
+    "chunkIndex": 80,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "methodologies fail to detect pricing inefficiencies.\n\n[Figure: Exhibit 4: Calendar-Based Anomalies]\n\n| Anomaly | Observation |\n| --- | --- |\n| Turn-of-the-month effect | Returns tend to be higher on the last trading day of the month and the first three trading days of the next month. |\n| Day-of-the-week effect | The average Monday return is negative and lower than the average returns for the other four days, which are all positive. |\n| Weekend effect | Returns on weekends tend to be lower than returns on weekdays. |\n| Holiday effect | Returns on stocks in the day prior to market holidays tend to be higher than other days. |",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.1. Calendar Anomalies",
+    "chunkIndex": 81,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Momentum anomalies relate to short-term share price patterns. One of the earliest studies to identify this type of anomaly was conducted by Werner DeBondt and Richard Thaler, who argued that investors overreact to the release of unexpected public information.28 Therefore, stock prices will be inflated (depressed) for those companies releasing good (bad) information. This anomaly has become known as the overreaction effect. Using the overreaction effect, they proposed a strategy that involved buying “loser” portfolios and selling “winner” portfolios. They defined stocks as winners or losers based on their total returns over the previous three- to five-year period. They found that in a subsequent period, the loser portfolios outperformed the market, while the winner portfolios underperformed the market. Similar patterns have been documented in many, but not all, global stock markets as well as in bond markets. One criticism is that the observed anomaly may be the result of statistical problems in the analysis.",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.2. Momentum and Overreaction Anomalies",
+    "chunkIndex": 82,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ne criticism is that the observed anomaly may be the result of statistical problems in the analysis.\n\nA contradiction to weak-form efficiency occurs when securities that have experienced high returns in the short term tend to continue to generate higher returns in subsequent periods.29 Empirical support for the existence of momentum in stock returns in most stock markets around the world is well documented. If investors can trade on the basis of momentum and earn abnormal profits, then this anomaly contradicts the weak form of the efficient market hypothesis because it represents a pattern in prices that can be exploited by simply using historical price information.30",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.2. Momentum and Overreaction Anomalies",
+    "chunkIndex": 83,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "represents a pattern in prices that can be exploited by simply using historical price information.30\n\nResearchers have argued that the existence of momentum is rational and not contrary to market efficiency because it is plausible that there are shocks to the expected growth rates of cash flows to shareholders and that these shocks induce a serial correlation that is rational and short lived.31 In other words, having stocks with some degree of momentum in their security returns may not imply irrationality but, rather, may reflect prices adjusting to a shock in growth rates.",
+    "sectionPath": "Learning Outcome > 6.1. Time-Series Anomalies > 6.1.2. Momentum and Overreaction Anomalies",
+    "chunkIndex": 84,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Two of the most researched cross-sectional anomalies in financial markets are the size effect and the value effect.",
+    "sectionPath": "Learning Outcome > 6.2. Cross-Sectional Anomalies",
+    "chunkIndex": 85,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The size effect results from the observation that equities of small-cap companies tend to outperform equities of large-cap companies on a risk-adjusted basis. Many researchers documented a small-company effect soon after the initial research was published in 1981. This effect, however, was not apparent in subsequent studies.32 Part of the reason that the size effect was not confirmed by subsequent studies may be because of the fact that if it were truly an anomaly, investors acting on this effect would reduce any potential returns. But some of the explanation may simply be that the effect as originally observed was a chance outcome and, therefore, not actually an inefficiency.",
+    "sectionPath": "Learning Outcome > 6.2. Cross-Sectional Anomalies > 6.2.1. Size Effect",
+    "chunkIndex": 86,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "A number of global empirical studies have shown that value stocks, which are generally referred to as stocks that have below-average price-to-earnings (P/E) and market-to-book (M/B) ratios, and above-average dividend yields, have consistently outperformed growth stocks over long periods of time.33 If the effect persists, the value stock anomaly contradicts semi-strong market efficiency because all the information used to categorize stocks in this manner is publicly available.",
+    "sectionPath": "Learning Outcome > 6.2. Cross-Sectional Anomalies > 6.2.2. Value Effect",
+    "chunkIndex": 87,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ficiency because all the information used to categorize stocks in this manner is publicly available.\n\nFama and French developed a three-factor model to predict stock returns.34 In addition to the use of market returns as specified by the capital asset pricing model (CAPM), the Fama and French model also includes the size of the company as measured by the market value of its equity and the company’s book value of equity divided by its market value of equity, which is a value measure. The Fama and French model captures risk dimensions related to stock returns that the CAPM model does not consider. Fama and French find that when they apply the three-factor model instead of the CAPM, the value stock anomaly disappears.",
+    "sectionPath": "Learning Outcome > 6.2. Cross-Sectional Anomalies > 6.2.2. Value Effect",
+    "chunkIndex": 88,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe market anomalies\nA number of additional anomalies has been documented in the financial markets, including the existence of closed-end investment fund discounts, price reactions to the release of earnings information, returns of initial public offerings, and the predictability of returns based on prior information.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 89,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "A closed-end investment fund issues a fixed number of shares at inception and does not sell any additional shares after the initial offering. Therefore, the fund capitalization is fixed unless a secondary public offering is made. The shares of closed-end funds trade on stock markets like any other shares in the equity market (i.e., their prices are determined by supply and demand).",
+    "sectionPath": "Learning Outcome > 7.1. Closed-End Investment Fund Discounts",
+    "chunkIndex": 90,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "like any other shares in the equity market (i.e., their prices are determined by supply and demand).\n\nTheoretically, these shares should trade at a price approximately equal to their net asset value (NAV) per share, which is simply the total market value of the fund’s security holdings less any liabilities divided by the number of shares outstanding. An abundance of research, however, has documented that, on average, closed-end funds trade at a discount from NAV. Most studies have documented average discounts in the 4–10 percent range, although individual funds have traded at discounts exceeding 50 percent and others have traded at large premiums.35",
+    "sectionPath": "Learning Outcome > 7.1. Closed-End Investment Fund Discounts",
+    "chunkIndex": 91,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "dual funds have traded at discounts exceeding 50 percent and others have traded at large premiums.35\n\nThe closed-end fund discount presents a puzzle because conceptually, an investor could purchase all the shares in the fund, liquidate the fund, and end up making a profit. Some researchers have suggested that these discounts are attributed to management fees or expectations of the managers’ performance, but these explanations are not supported by the evidence.36 An alternative explanation for the discount is that tax liabilities are associated with unrealized capital gains and losses that exist prior to when the investor bought the shares, and hence, the investor does not have complete control over the timing of the realization of gains and losses.37 Although the evidence supports this hypothesis to a certain extent, the tax effect is not large enough to explain the entire discount. Finally, it has often been argued that the discounts exist because of liquidity problems and errors in calculating NAV. The illiquidity explanation is plausible if shares are recorded at the same price as more liquid, publicly traded stocks; some evidence supports this assertion. But as with tax reasons, liquidity issues explain only a portion of the discount effect.",
+    "sectionPath": "Learning Outcome > 7.1. Closed-End Investment Fund Discounts",
+    "chunkIndex": 92,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "assertion. But as with tax reasons, liquidity issues explain only a portion of the discount effect.\n\nCan these discounts be exploited to earn abnormal returns if transaction costs are taken into account? No. First, the transaction costs involved in exploiting the discount—buying all the shares and liquidating the fund—would eliminate any profit.38 Second, these discounts tend to revert to zero over time. Hence, a strategy to trade on the basis of these discounts would not likely be profitable.39",
+    "sectionPath": "Learning Outcome > 7.1. Closed-End Investment Fund Discounts",
+    "chunkIndex": 93,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Although most event studies have supported semi-strong market efficiency, some researchers have provided evidence that questions semi-strong market efficiency. One of these studies relates to the extensively examined adjustment of stock prices to earnings announcements.40 The unexpected part of the earnings announcement, or earnings surprise, is the portion of earnings that is unanticipated by investors and, according to the efficient market hypothesis, merits a price adjustment. Positive (negative) surprises should cause appropriate and rapid price increases (decreases). Several studies have been conducted using data from numerous markets around the world. Most of the results indicate that earnings surprises are reflected quickly in stock prices, but the adjustment process is not always efficient. In particular, although a substantial adjustment occurs prior to and at the announcement date, an adjustment also occurs after the announcement.41",
+    "sectionPath": "Learning Outcome > 7.2. Earnings Surprise",
+    "chunkIndex": 94,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "nt occurs prior to and at the announcement date, an adjustment also occurs after the announcement.41\n\nAs a result of these slow price adjustments, companies that display the largest positive earnings surprises subsequently display superior stock return performance, whereas poor subsequent performance is displayed by companies with low or negative earnings surprises.42 This finding implies that investors could earn abnormal returns using publicly available information by buying stocks of companies that had positive earnings surprises and selling those with negative surprises.",
+    "sectionPath": "Learning Outcome > 7.2. Earnings Surprise",
+    "chunkIndex": 95,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "stocks of companies that had positive earnings surprises and selling those with negative surprises.\n\nAlthough there is support for abnormal returns associated with earnings surprises, and some support for such returns beyond the announcement period, there is also evidence indicating that these observed abnormal returns are an artifact of studies that do not sufficiently control for transaction costs and risk.43",
+    "sectionPath": "Learning Outcome > 7.2. Earnings Surprise",
+    "chunkIndex": 96,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "When a company offers shares of its stock to the public for the first time, it does so through an initial public offering (or IPO). This offering involves working with an investment bank that helps price and market the newly issued shares. After the offering is complete, the new shares trade on a stock market for the first time. Given the risk that investment bankers face in trying to sell a new issue for which the true price is unknown, it is perhaps not surprising to find that, on average, the initial selling price is set too low and that the price increases dramatically on the first trading day. The percentage difference between the issue price and the closing price at the end of the first day of trading is often referred to as the degree of underpricing.",
+    "sectionPath": "Learning Outcome > 7.3. Initial Public Offerings (IPOs)",
+    "chunkIndex": 97,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ing price at the end of the first day of trading is often referred to as the degree of underpricing.\n\nThe evidence suggests that, on average, investors who are able to buy the shares of an IPO at their offering price may be able to earn abnormal profits. For example, during the internet bubble of 1995–2000, many IPOs ended their first day of trading up by more than 100 percent. Such performance, however, is not always the case. Sometimes the issues are priced too high, which means that share prices drop on their first day of trading. In addition, the evidence also suggests that investors buying after the initial offering are not able to earn abnormal profits because prices adjust quickly to the “true” values, which supports semi-strong market efficiency. In fact, the subsequent long-term performance of IPOs is generally found to be below average. Taken together, the IPO underpricing and the subsequent poor performance suggests that the markets are overly optimistic initially (i.e., investors overreact).",
+    "sectionPath": "Learning Outcome > 7.3. Initial Public Offerings (IPOs)",
+    "chunkIndex": 98,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "r performance suggests that the markets are overly optimistic initially (i.e., investors overreact).\n\nSome researchers have examined closely why IPOs may appear to have anomalous returns. Because of the small size of the IPO companies and the method of equally weighting the samples, what appears to be an anomaly may simply be an artifact of the methodology.44",
+    "sectionPath": "Learning Outcome > 7.3. Initial Public Offerings (IPOs)",
+    "chunkIndex": 99,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "A number of researchers have documented that equity returns are related to prior information on such factors as interest rates, inflation rates, stock volatility, and dividend yields.45 But finding that equity returns are affected by changes in economic fundamentals is not evidence of market inefficiency and would not result in abnormal trading returns.46\n\nFurthermore, the relationship between stock returns and the prior information is not consistent over time. For example, in one study, the relationship between stock prices and dividend yields changed from positive to negative in different periods.47 Hence, a trading strategy based on dividend yields would not yield consistent abnormal returns.",
+    "sectionPath": "Learning Outcome > 7.4. Predictability of Returns Based on Prior Information",
+    "chunkIndex": 100,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Although it is interesting to consider the anomalies just described, attempting to benefit from them in practice is not easy. In fact, most researchers conclude that observed anomalies are not violations of market efficiency but, rather, are the result of statistical methodologies used to detect the anomalies. As a result, if the methodologies are corrected, most of these anomalies disappear.48 Another point to consider is that in an efficient market, overreactions may occur, but then so do under-reactions.49 Therefore, on average, the markets are efficient. In other words, investors face challenges when they attempt to translate statistical anomalies into economic profits. Consider the following quote regarding anomalies from the Economist (“Frontiers of Finance Survey,” 9 October 1993):",
+    "sectionPath": "Learning Outcome > 7.5. Implications for Investment Strategies",
+    "chunkIndex": 101,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "lowing quote regarding anomalies from the Economist (“Frontiers of Finance Survey,” 9 October 1993):\n\nMany can be explained away. When transactions costs are taken into account, the fact that stock prices tend to over-react to news, falling back the day after good news and bouncing up the day after bad news, proves unexploitable: price reversals are always within the bid-ask spread. Others such as the small-firm effect, work for a few years and then fail for a few years. Others prove to be merely proxies for the reward for risk taking. Many have disappeared since (and because) attention has been drawn to them.",
+    "sectionPath": "Learning Outcome > 7.5. Implications for Investment Strategies",
+    "chunkIndex": 102,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "reward for risk taking. Many have disappeared since (and because) attention has been drawn to them.\n\nIt is difficult to envision entrusting your retirement savings to a manager whose strategy is based on buying securities on Mondays, which tends to have negative returns on average, and selling them on Fridays. For one thing, the negative Monday returns are merely an average, so on any given week, they could be positive. In addition, such a strategy would generate large trading costs. Even more importantly, investors would likely be uncomfortable investing their funds in a strategy that has no compelling underlying economic rationale.",
+    "sectionPath": "Learning Outcome > 7.5. Implications for Investment Strategies",
+    "chunkIndex": 103,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe behavioral finance and its potential relevance to understanding market anomalies\nBehavioral finance examines investor behavior to understand how people make decisions, individually and collectively. Behavioral finance does not assume that people consider all available information in decision-making and act rationally by maximizing utility within budget constraints and updating expectations consistent with Bayes’ formula. The resulting behaviors may affect what is observed in the financial markets.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 104,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "with Bayes’ formula. The resulting behaviors may affect what is observed in the financial markets.\n\nIn a broader sense, behavioral finance attempts to explain why individuals make the decisions that they do, whether these decisions are rational or irrational. The focus of much of the work in this area is on the behavioral biases that affect investment decisions. The behavior of individuals, in particular their behavioral biases, has been offered as a possible explanation for a number of pricing anomalies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 105,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "ir behavioral biases, has been offered as a possible explanation for a number of pricing anomalies.\n\nMost asset-pricing models assume that markets are rational and that the intrinsic value of a security reflects this rationality. But market efficiency and asset-pricing models do not require that each individual is rational—rather, only that the market is rational. If individuals deviate from rationality, other individuals are assumed to observe this deviation and respond accordingly. These responses move the market toward efficiency. If this does not occur in practice, it may be possible to explain some market anomalies referencing observed behaviors and behavioral biases.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 106,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "In most financial models, the assumption is that investors are risk averse. Risk aversion refers to the tendency of people to dislike risk and to require higher expected returns to compensate for exposure to additional risk. Behavioral finance allows for the possibility that the dissatisfaction resulting from a loss exceeds the satisfaction resulting from a gain of the same magnitude. Loss aversion refers to the tendency of people to dislike losses more than they like comparable gains. This results in a strong preference for avoiding losses as opposed to achieving gains.50 Some argue that behavioral theories of loss aversion can explain observed overreaction in markets. If loss aversion is more important than risk aversion, researchers should observe that investors overreact.51 Although loss aversion can explain the overreaction anomaly, evidence also suggests that under reaction is just as prevalent as overreaction, which counters these arguments.",
+    "sectionPath": "Learning Outcome > 8.1. Loss Aversion",
+    "chunkIndex": 107,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Herding behavior has been advanced as a possible explanation of under reaction and overreaction in financial markets. Herding occurs when investors trade on the same side of the market in the same securities, or when investors ignore their own private information and/or analysis and act as other investors do. Herding is clustered trading that may or may not be based on information.52 Herding may result in under- or over-reaction to information depending upon the direction of the herd.",
+    "sectionPath": "Learning Outcome > 8.2. Herding",
+    "chunkIndex": 108,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "A behavioral bias offered to explain pricing anomalies is overconfidence. If investors are overconfident, they overestimate their ability to process and interpret information about a security. Overconfident investors may not process information appropriately, and if there is a sufficient number of these investors, stocks will be mispriced.53 But most researchers argue that this mispricing is temporary, with prices correcting eventually. If it takes a sufficiently long time for prices to become correctly priced and the mispricing is predictable, it may be possible for investors to earn abnormal profits.",
+    "sectionPath": "Learning Outcome > 8.3. Overconfidence",
+    "chunkIndex": 109,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "priced and the mispricing is predictable, it may be possible for investors to earn abnormal profits.\n\nEvidence has suggested that overconfidence results in mispricing for US, UK, German, French, and Japanese markets.54 This overconfidence, however, is predominantly in higher-growth companies, whose prices react slowly to new information.55",
+    "sectionPath": "Learning Outcome > 8.3. Overconfidence",
+    "chunkIndex": 110,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "An application of behavioral theories to markets and pricing focuses on the role of personal learning in markets. Personal learning is what investors learn by observing outcomes of trades and what they learn from “conversations”—ideas shared among investors about specific assets and the markets.56 Social interaction and the resultant contagion is important in pricing and may explain such phenomena as price changes without accompanying news and mistakes in valuation.",
+    "sectionPath": "Learning Outcome > 8.4. Information Cascades",
+    "chunkIndex": 111,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "and may explain such phenomena as price changes without accompanying news and mistakes in valuation.\n\nBiases that investors possess can lead to herding behavior or information cascades. Herding and information cascades are related but not identical concepts. An information cascade is the transmission of information from those participants who act first and whose decisions influence the decisions of others. Those who are acting on the choices of others may be ignoring their own preferences in favor of imitating the choices of others. In particular, information cascades may occur with respect to the release of accounting information because accounting information may be difficult to interpret and may be noisy. For example, the release of earnings is difficult to interpret because it is necessary to understand how the number was arrived at and noisy because it is uncertain what the current earnings imply about future earnings.",
+    "sectionPath": "Learning Outcome > 8.4. Information Cascades",
+    "chunkIndex": 112,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "arrived at and noisy because it is uncertain what the current earnings imply about future earnings.\n\nInformation cascades may result in serial correlation of stock returns, which is consistent with overreaction anomalies. Do information cascades result in correct pricing? Some argue that if a cascade is leading toward an incorrect value, this cascade is “fragile” and will be corrected because investors will ultimately give more weight to public information or the trading of a recognized informed trader.57 Information cascades, although documented in markets, do not necessarily mean that investors can exploit knowledge of them as profitable trading opportunities.",
+    "sectionPath": "Learning Outcome > 8.4. Information Cascades",
+    "chunkIndex": 113,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "t necessarily mean that investors can exploit knowledge of them as profitable trading opportunities.\n\nAre information cascades rational? If the informed traders act first and uninformed traders imitate the informed traders, this behavior is consistent with rationality. The imitation trading by the uninformed traders may help the market incorporate relevant information and improve market efficiency.58 However, the imitation trading may lead to an overreaction to information. The empirical evidence indicates that information cascades are greater for a stock when the information quality regarding the company is poor.59 Information cascades may enhance the information available to investors.",
+    "sectionPath": "Learning Outcome > 8.4. Information Cascades",
+    "chunkIndex": 114,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Other behavioral biases that have been put forth to explain observed investor behavior include the following:\n\n• representativeness—investors assess new information and probabilities of outcomes based on similarity to the current state or to a familiar classification;\n\n• mental accounting—investors keep track of the gains and losses for different investments in separate mental accounts and treat those accounts differently;\n\n• conservatism—investors tend to be slow to react to new information and continue to maintain their prior views or forecasts; and\n\n• narrow framing—investors focus on issues in isolation and respond to the issues based on how the issues are posed.60",
+    "sectionPath": "Learning Outcome > 8.5. Other Behavioral Biases",
+    "chunkIndex": 115,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "nvestors focus on issues in isolation and respond to the issues based on how the issues are posed.60\n\nThe basic idea behind behavioral finance is that investors are humans and, therefore, imperfect. These observed less than rational behaviors may help explain observed pricing anomalies. The beliefs investors have about a given asset’s value may not be homogeneous. But an issue, which is controversial, is whether these insights can help someone identify and exploit any mispricing. In other words, can investors use knowledge of behavioral biases to predict how asset prices will be affected and act based on the predictions to earn abnormal profits?",
+    "sectionPath": "Learning Outcome > 8.5. Other Behavioral Biases",
+    "chunkIndex": 116,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "Behavior biases can affect all market participants, from the novice investor to the most experienced investment manager. An understanding of behavioral finance can help market participants recognize their own and others’ behavioral biases. As a result of this recognition, they may be able to respond and make improved decisions, individually and collectively.",
+    "sectionPath": "Learning Outcome > 8.6. Behavioral Finance and Investors",
+    "chunkIndex": 117,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "The use of behavioral finance to explain observed pricing is an important part of the understanding of how markets function and how prices are determined. Whether there is a behavioral explanation for market anomalies remains a debate. Pricing anomalies are continually being uncovered, and then statistical and behavioral explanations are offered to explain these anomalies.\n\nOn the one hand, if investors must be rational for efficient markets to exist, then all the imperfections of human investors suggest that markets cannot be efficient. On the other hand, if all that is required for markets to be efficient is that investors cannot consistently beat the market on a risk-adjusted basis, then the evidence does support market efficiency.",
+    "sectionPath": "Learning Outcome > 8.7. Behavioral Finance and Efficient Markets",
+    "chunkIndex": 118,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "This reading has provided an overview of the theory and evidence regarding market efficiency and has discussed the different forms of market efficiency as well as the implications for fundamental analysis, technical analysis, and portfolio management. The general conclusion drawn from the efficient market hypothesis is that it is not possible to beat the market on a consistent basis by generating returns in excess of those expected for the level of risk of the investment.\n\nAdditional key points include the following:\n\n• The efficiency of a market is affected by the number of market participants and depth of analyst coverage, information availability, and limits to trading.",
+    "sectionPath": "Summary",
+    "chunkIndex": 119,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "market participants and depth of analyst coverage, information availability, and limits to trading.\n\n• There are three forms of efficient markets, each based on what is considered to be the information used in determining asset prices. In the weak form, asset prices fully reflect all market data, which refers to all past price and trading volume information. In the semi-strong form, asset prices reflect all publicly known and available information. In the strong form, asset prices fully reflect all information, which includes both public and private information.",
+    "sectionPath": "Summary",
+    "chunkIndex": 120,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "orm, asset prices fully reflect all information, which includes both public and private information.\n\n• Intrinsic value refers to the true value of an asset, whereas market value refers to the price at which an asset can be bought or sold. When markets are efficient, the two should be the same or very close. But when markets are not efficient, the two can diverge significantly.\n\n• Most empirical evidence supports the idea that securities markets in developed countries are semi-strong-form efficient; however, empirical evidence does not support the strong form of the efficient market hypothesis.",
+    "sectionPath": "Summary",
+    "chunkIndex": 121,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  },
+  {
+    "text": "nt; however, empirical evidence does not support the strong form of the efficient market hypothesis.\n\n• A number of anomalies have been documented that contradict the notion of market efficiency, including the size anomaly, the January anomaly, and the winners–losers anomalies. In most cases, however, contradictory evidence both supports and refutes the anomaly.\n\n• Behavioral finance uses human psychology, such as behavioral biases, in an attempt to explain investment decisions. Whereas behavioral finance is helpful in understanding observed decisions, a market can still be considered efficient even if market participants exhibit seemingly irrational behaviors, such as herding.",
+    "sectionPath": "Summary",
+    "chunkIndex": 122,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency"
+  }
+]

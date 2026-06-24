@@ -1,0 +1,1226 @@
+[
+  {
+    "text": "This reading provides an overview of portfolio management and the asset management industry, including types of investors and investment plans and products. A portfolio approach is important to investors in achieving their financial objectives. We outline the steps in the portfolio management process in managing a client’s investment portfolio. We next compare the financial needs of different types of investors: individual and institutional investors. We then describe both defined contribution and defined benefit pension plans. The asset management1 industry, which serves as a critical link between providers and seekers of investment capital around the world, is broadly discussed. Finally, we describe mutual funds and other types of pooled investment products offered by asset managers.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 1,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the portfolio approach to investing\nOne of the biggest challenges faced by individuals and institutions is to decide how to invest for future needs. For individuals, the goal might be to fund retirement needs. For such institutions as insurance companies, the goal is to fund future liabilities in the form of insurance claims, whereas endowments seek to provide income to meet the ongoing needs of such institutions as universities. Regardless of the ultimate goal, all face the same set of challenges that extend beyond just the choice of what asset classes to invest in. They ultimately center on formulating basic principles that determine how to think about investing. One important question is: Should we invest in individual securities, evaluating each in isolation, or should we take a portfolio approach? By “portfolio approach,” we mean evaluating individual securities in relation to their contribution to the investment characteristics of the whole portfolio. In the following section, we illustrate a number of reasons why a diversified portfolio perspective is important.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 2,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Portfolio diversification helps investors avoid disastrous investment outcomes. This benefit is most convincingly illustrated by examining what may happen when individuals have not diversified.\n\nWe are usually not able to observe how individuals manage their personal investments. However, in the case of US 401(k) individual retirement portfolios,2 it is possible to see the results of individuals’ investment decisions. When we examine their retirement portfolios, we find that some individual participants make sub-optimal investment decisions.",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 3,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "irement portfolios, we find that some individual participants make sub-optimal investment decisions.\n\nDuring the 1990s, Enron Corporation was one of the most admired corporations in the United States. A position in Enron shares returned over 27 percent per year from 1990 to September 2000, compared to 13 percent for the S&P 500 Index for the same time period.\n\n[Figure: Exhibit 1: Value of US$1 Invested from January 1990 to September\n                  2000 Enron vs. S&P 500 Composite Index (01/01/1990 =\n                  US$1.00)]\n [Figure: This graph shows a position in Enron returned over 27% per year from 1990 to September 2000, compared to 13% for the S&P 500.]",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 4,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "in Enron returned over 27% per year from 1990 to September 2000, compared to 13% for the S&P 500.]\n\nExpand / Collapse Extended DescriptionThis graph shows the value of US$1 Invested from January 1990 to September 2000 for Enron vs. S&P 500 Composite Index (01/01/1990 = US$1.00). Value is in the Y-axis and month/year is in the X-axis. A position in Enron shares returned over 27 percent per year from 1990 to September 2000, compared to 13 percent for the S&P 500 Index for the same time period.Source: Thomson Reuters Datastream.",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 5,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "red to 13 percent for the S&P 500 Index for the same time period.Source: Thomson Reuters Datastream.\n\nDuring this time period, thousands of Enron employees participated in the company’s 401(k) retirement plan. The plan allowed employees to set aside some of their earnings in a tax-deferred account. Enron participated by matching the employees’ contributions. Enron made the match by depositing required amounts in the form of Enron shares. Enron restricted the sale of its contributed shares until an employee turned 50 years old. In January 2001, the employees’ 401(k) retirement accounts were valued at over US$2 billion, of which US$1.3 billion (or 62 percent) was in Enron shares. Although Enron restricted the sale of shares it contributed, less than US$150 million of the total of US$1.3 billion in shares had this restriction. The implication was that Enron employees continued to hold large amounts of Enron shares even though they were free to sell them and invest the proceeds in other assets.",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 6,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "nts of Enron shares even though they were free to sell them and invest the proceeds in other assets.\n\nA typical individual was Roger Bruce,3 a 67-year-old Enron retiree who held all of his US$2 million in retirement funds in Enron shares. Between January 2001 and January 2002, Enron’s share price fell from about US$90 per share to zero.\n\n[Figure: Exhibit 2: Value of US$1 Invested from January 1990 to January\n                  2002 Enron vs. S&P 500 Composite Index (1/1/1990 =\n                  US$1.00)]\n [Figure: This graph shows that between January 2001 and January 2002, Enron’s share price fell from about US$90 per share to zero.]",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 7,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "etween January 2001 and January 2002, Enron’s share price fell from about US$90 per share to zero.]\n\nExpand / Collapse Extended DescriptionThis graph shows the value of US$1 Invested from January 1990 to January 2002 for Enron vs. S&P 500 Composite Index (1/1/1990 = US$1.00). Value is in the Y-axis and month/year is in the X-axis. Enron's share price generally increased from January 1990 to December 2000 but between January 2001 and January 2002, Enron’s share price fell from about US$90 per share to zero. Source: Thomson Reuters Datastream.",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 8,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "02, Enron’s share price fell from about US$90 per share to zero. Source: Thomson Reuters Datastream.\n\nEmployees and retirees who had invested all or most of their retirement savings in Enron shares, just like Mr. Bruce, experienced financial ruin. The hard lesson that the Enron employees learned from this experience was to “not put all your eggs in one basket.”4 Unfortunately, the typical Enron employee did have most of his or her eggs in one basket. Most employees’ wages and financial assets were dependent on Enron’s continued viability; hence, any financial distress on Enron would have a material impact on an employee’s financial health. The bankruptcy of Enron resulted in the closing of its operations, the dismissal of thousands of employees, and its shares becoming worthless. Hence, the failure of Enron was disastrous to the typical Enron employee.",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 9,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "shares becoming worthless. Hence, the failure of Enron was disastrous to the typical Enron employee.\n\nEnron employees were not the only ones to be victims of over-investment in a single company’s shares. In the defined contribution retirement plans at Owens Corning, Northern Telecom, Corning, and ADC Telecommunications, employees all held more than 25 percent of their assets in the company’s shares during a time (March 2000 to December 2001) in which the share prices in these companies fell by almost 90 percent. The good news in this story is that the employees participating in employer-matched 401(k) plans since 2001 have significantly reduced their holdings of their employers’ shares.",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 10,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "atched 401(k) plans since 2001 have significantly reduced their holdings of their employers’ shares.\n\nThus, by taking a diversified portfolio approach, investors can spread away some of the risk. Rational investors are concerned about the risk–return trade-off of their investments. The portfolio approach provides investors with a way to reduce the risk associated with their wealth without necessarily decreasing their expected rate of return.",
+    "sectionPath": "Learning Outcome > 2.1. Historical Example of Portfolio Diversification: Avoiding Disaster",
+    "chunkIndex": 11,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "In addition to avoiding a potential disaster associated with over investing in a single security, portfolios also generally offer equivalent expected returns with lower overall volatility of returns—as represented by a measure such as standard deviation. Consider this simple example: Suppose you wish to make an investment in companies listed on the Hong Kong Stock Exchange (HKSE) and you start with a sample of five companies.5 The cumulative returns for 16 fiscal quarters are shown in Exhibit 3.\n\n[Figure: Exhibit 3: Cumulative Wealth Index of Sample of Shares Listed on\n                  HKSE (initial amount= US$1.00)]\n [Figure: This graph shows the cumulative returns for 16 fiscal quarters of a sample of five companies listed on the HKSE.]",
+    "sectionPath": "Learning Outcome > 2.2. Portfolios: Reduce Risk",
+    "chunkIndex": 12,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ws the cumulative returns for 16 fiscal quarters of a sample of five companies listed on the HKSE.]\n\nExpand / Collapse Extended DescriptionThis graph shows the Cumulative Wealth Index for 16 fiscal quarters of a sample of five companies listed on the Hong Kong Stock Exchange (initial amount = US$1.00). The five companies are Yue Yuen Industrial, Hutchison Whampoa, COSCO Pacific, Cathay Pacific Airways, and Li & Fung. Cumulative Wealth Index is in the Y-axis and fiscal quarter is in the X-axis.Source: Thomson Reuters Datastream.\n\nThe individual quarterly returns for each of the five shares are shown in Exhibit 4. The annualized means and annualized standard deviations for each are also shown.6",
+    "sectionPath": "Learning Outcome > 2.2. Portfolios: Reduce Risk",
+    "chunkIndex": 13,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "hown in Exhibit 4. The annualized means and annualized standard deviations for each are also shown.6\n\n[Figure: Exhibit 4: Quarterly Returns (in Percent) for Sample of HKSE\n                  Listed Shares over 16 Fiscal Quarters]",
+    "sectionPath": "Learning Outcome > 2.2. Portfolios: Reduce Risk",
+    "chunkIndex": 14,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "rly Returns (in Percent) for Sample of HKSE\n                  Listed Shares over 16 Fiscal Quarters]\n\n|  | Yue Yuen Industrial | Cathay Pacific Airways | Hutchison Whampoa | Li & Fung | COSCO Pacific | Equally Weighted Portfolio |\n| --- | --- | --- | --- | --- | --- | --- |\n| Q1 | –11.1% | –2.3% | 0.6% | –13.2% | –1.1% | –5.4% |\n| Q2 | –0.5 | –5.4 | 10.8 | 1.7 | 21.0 | 5.5 |\n| Q3 | 5.7 | 6.8 | 19.1 | 13.8 | 15.5 | 12.2 |\n| Q4 | 5.3 | 4.6 | –2.1 | 16.9 | 12.4 | 7.4 |\n| Q5 | 17.2 | 2.4 | 12.6 | 14.5 | –7.9 | 7.8 |\n| Q6 | –17.6 | –10.4 | –0.9 | 4.4 | –16.7 | –8.2 |\n| Q7 | 12.6 | 7.4 | 4.2 | –10.9 | 15.4 | 5.7 |\n| Q8 | 7.5 | –0.4 | –3.6 | 29.2 | 21.9 | 10.9 |\n| Q9 | –7.9 | 1.3 | –5.1 | –2.0 | –1.6 | –3.1 |\n| Q10 | 8.2 | 27.5 | 0.1 | 26.0 | –10.1 | 10.3 |\n| Q11 | 18.3 | 24.3 | 16.5 | 22.8 | 25.7 | 21.5 |\n| Q12 | 0.1 | –2.6 | –6.7 | –0.4 | 0.3 | –1.8 |\n| Q13 | –6.2 | –4.2 | 16.7 | 11.9 | 11.1 | 5.8 |\n| Q14 | –8.0 | 17.9 | –1.8 | 12.4 | 8.4 | 5.8 |\n| Q15 | 3.5 | –20.1 | –8.5 | –20.3 | –31.5 | –15.4 |\n| Q16 | 2.1 | –11.8 | –2.6 | 24.2 | –6.1 | 1.2 |\n| Mean annual return | 7.3% | 8.7% | 12.3% | 32.8% | 14.2% | 15.1% |\n| Annual standard deviation | 20.2% | 25.4% | 18.1% | 29.5% | 31.3% | 17.9% |\n| Diversification ratio |  |  |  |  |  | 71.9% |\nSource: Thomson Reuters Datastream.",
+    "sectionPath": "Learning Outcome > 2.2. Portfolios: Reduce Risk",
+    "chunkIndex": 15,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "31.3% | 17.9% |\n| Diversification ratio |  |  |  |  |  | 71.9% |\nSource: Thomson Reuters Datastream.\n\nSuppose you want to invest in one of these five securities next year. There is a wide variety of risk–return trade-offs for the five shares selected. If you believe that the future will replicate the past, then choosing Li & Fung would be a good choice. For the prior four years, Li & Fung provided the best trade-off between return and risk. In other words, it provided the most return per unit of risk. However, if there is no reason to believe that the future will replicate the past, it is more likely that the risk and return on the one security selected will be more like selecting one randomly. When we randomly selected one security each quarter, we found an average annualized return of 15.1 percent and an average annualized standard deviation of 24.9 percent, which would now become your expected return and standard deviation, respectively.",
+    "sectionPath": "Learning Outcome > 2.2. Portfolios: Reduce Risk",
+    "chunkIndex": 16,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "n of 24.9 percent, which would now become your expected return and standard deviation, respectively.\n\nAlternatively, you could invest in an equally weighted portfolio of the five shares, which means that you would invest the same dollar amount in each security for each quarter. The quarterly returns on the equally weighted portfolio are just the average of the returns of the individual shares. As reported in Exhibit 4, the equally weighted portfolio has an average return of 15.1 percent and a standard deviation of 17.9 percent. As expected, the equally weighted portfolio’s return is the same as the return on the randomly selected security. However, the same does not hold true for the portfolio standard deviation. That is, the standard deviation of an equally weighted portfolio is not simply the average of the standard deviations of the individual shares. In a more advanced reading we will demonstrate in greater mathematical detail how such a portfolio offers a lower standard deviation of return than the average of its individual components due to the correlations or interactions between the individual securities.",
+    "sectionPath": "Learning Outcome > 2.2. Portfolios: Reduce Risk",
+    "chunkIndex": 17,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "its individual components due to the correlations or interactions between the individual securities.\n\nBecause the mean return is the same, a simple measure of the value of diversification is calculated as the ratio of the standard deviation of the equally weighted portfolio to the standard deviation of the randomly selected security. This ratio may be referred to as the diversification ratio. In this case, the equally weighted portfolio’s standard deviation is approximately 72 percent of the average standard deviation of the 5 stocks (24.9%). The diversification ratio of the portfolio’s standard deviation to the individual asset’s standard deviation measures the risk reduction benefits of a simple portfolio construction method, equal weighting. Even though the companies were chosen from a similar industry grouping, we see significant risk reduction. An even greater portfolio effect (i.e., lower diversification ratio) could have been realized if we had chosen companies from completely different industries.",
+    "sectionPath": "Learning Outcome > 2.2. Portfolios: Reduce Risk",
+    "chunkIndex": 18,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ion ratio) could have been realized if we had chosen companies from completely different industries.\n\nThis example illustrates one of the critical ideas about portfolios: Portfolios affect risk more than returns. In the prior section portfolios helped avoid the effects of downside risk associated with investing in a single company’s shares. In this section we extended the notion of risk reduction through portfolios to illustrate why individuals and institutions should hold portfolios.",
+    "sectionPath": "Learning Outcome > 2.2. Portfolios: Reduce Risk",
+    "chunkIndex": 19,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the portfolio approach to investing\nIn the previous section we compared an equally weighted portfolio to the selection of a single security. In this section we examine additional combinations of the same set of shares and observe the trade-offs between portfolio volatility of returns and expected return (for short, their risk–return trade-offs). If we select the portfolios with the best combination of risk and return (taking historical statistics as our expectations for the future), we produce the set of portfolios shown in Exhibit 5.\n\n[Figure: Exhibit 5: Optimal Portfolios for Sample of HKSE Listed\n               Shares]\n [Figure: This graph shows the optimal portfolios for a sample of five HKSE listed shares.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Shares]\n [Figure: This graph shows the optimal portfolios for a sample of five HKSE listed shares.]\n\nExpand / Collapse Extended DescriptionThis graph shows the optimal portfolios for five HKSE listed shares. Expected return is in the Y-axis and standard deviation is in the X-axis. An equally weighted portfolio of the five shares has an expected return of 15.1% and a standard deviation of 17.9%. However, a portfolio with 25% in Yue Yuen Industrial, 3% in Cathay Pacific, 52% in Hutchison Whampoa, 20% in Li & Fung, and 0% in COSCO Pacific produces an expected return of 15.1% and a standard deviation of 15.6%.Source: Thomson Reuters Datastream.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "es an expected return of 15.1% and a standard deviation of 15.6%.Source: Thomson Reuters Datastream.\n\nIn addition to illustrating that the diversified portfolio approach reduces risk, Exhibit 5 also shows that the composition of the portfolio matters. For example, an equally weighted portfolio (20 percent of the portfolio in each security) of the five shares has an expected return of 15.1 percent and a standard deviation of 17.9 percent. Alternatively, a portfolio with 25 percent in Yue Yuen Industrial (Holdings), 3 percent in Cathay Pacific, 52 percent in Hutchison Whampoa, 20 percent in Li & Fung, and 0 percent in COSCO Pacific produces a portfolio with an expected return of 15.1 percent and a standard deviation of 15.6 percent. Compared to a simple equally weighted portfolio, this provides an improved trade-off between risk and return because a lower level of risk was achieved for the same level of return.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "A major reason that portfolios can effectively reduce risk is that combining securities whose returns do not move together provides diversification. Sometimes a subset of assets will go up in value at the same time that another will go down in value. The fact that these may offset each other creates the potential diversification benefit we attribute to portfolios. However, an important issue is that the co-movement or correlation pattern of the securities’ returns in the portfolio can change in a manner unfavorable to the investor. We use historical return data from a set of global indexes to show the impact of changing co-movement patterns.",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 23,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "orical return data from a set of global indexes to show the impact of changing co-movement patterns.\n\nWhen we examine the returns of a set of global equity indexes over the last 15 years, we observe a reduction in the diversification benefit due to a change in the pattern of co-movements of returns. Exhibit 6 and Exhibit 7 show the cumulative returns for a set of five global indexes7 for two different time periods. Comparing the first time period, from Q4 1993 through Q3 2000 (as shown in Exhibit 6), with the last time period, from Q1 2006 through Q1 2009 (as shown in Exhibit 7), we show that the degree to which these global equity indexes moved together increased over time.",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 24,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "7), we show that the degree to which these global equity indexes moved together increased over time.\n\n[Figure: Exhibit 6: Returns to Global Equity Indexes Q4 1993–Q3\n                  2000]\n [Figure: This graph shows the cumulative returns for a set of five global indexes for the time period from Q4 1993 through Q3 2000.] \n\nExpand / Collapse Extended DescriptionThis graph shows the cumulative returns for a set of five global equity indexes for the time period from Q4 1993 through Q3 2000. The five global indexes are S&P 500, MSCI EAFE US$, Hang Seng, Nikkei 500, and MSCI AC EAFE + EM US$. Cumulative returns (Q4 1993 = US$1.00) is in the Y-axis and quarter is in the X-axis.Source: Thomson Reuters Datastream.",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 25,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Q4 1993 = US$1.00) is in the Y-axis and quarter is in the X-axis.Source: Thomson Reuters Datastream.\n\n[Figure: Exhibit 7: Returns to Global Equity Indexes Q1 2006–Q1\n                  2009]\n [Figure: This graph shows the cumulative returns for a set of five global indexes for the time period from Q1 2006 through Q1 2009.]",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 26,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ulative returns for a set of five global indexes for the time period from Q1 2006 through Q1 2009.]\n\nExpand / Collapse Extended DescriptionThis graph shows the cumulative returns for a set of five global equity indexes for the time period from Q1 2006 through Q1 2009. The five global indexes are S&P 500, MSCI EAFE US$, Hang Seng, Nikkei 500, and MSCI AC EAFE + EM US$. Cumulative returns (Q1 2006 = US$1.00) is in the Y-axis and quarter is in the X-axis. The latter part of this time period, from Q4 2007 to Q1 2009, was a period of dramatic declines in global share prices. Source: Thomson Reuters Datastream.",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 27,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "2009, was a period of dramatic declines in global share prices. Source: Thomson Reuters Datastream.\n\nThe latter part of the second time period, from Q4 2007 to Q1 2009, was a period of dramatic declines in global share prices. Exhibit 8 shows the mean annual returns and standard deviation of returns for this time period.\n\n[Figure: Exhibit 8: Returns to Global Equity Indexes]",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 28,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "rd deviation of returns for this time period.\n\n[Figure: Exhibit 8: Returns to Global Equity Indexes]\n\n|  | Q4 1993–Q3 2000 |  | Q1 2006–Q1 2009 |  | Q4 2007–Q1 2009 |\n| --- | --- | --- | --- | --- | --- |\n| Global Index | Mean | Stand. Dev. |  | Mean | Stand. Dev. |  | Mean | Stand. Dev. |\n| S&P 500 | 20.5% | 13.9% |  | –6.3% | 21.1% |  | –40.6% | 23.6% |\n| MSCI EAFE US$ | 10.9 | 14.2 |  | –3.5 | 29.4 |  | –48.0 | 35.9 |\n| Hang Seng | 20.4 | 35.0 |  | 5.1 | 34.2 |  | –53.8 | 34.0 |\n| Nikkei 500 | 3.3 | 18.0 |  | –13.8 | 27.6 |  | –48.0 | 30.0 |\n| MSCI AC EAFE + EM US$ | 7.6 | 13.2 |  | –4.9 | 30.9 |  | –52.0 | 37.5 |\n| Randomly selected index | 12.6% | 18.9% |  | –4.7% | 28.6% |  | –48.5% | 32.2% |\n| Equally weighted portfolio | 12.6% | 14.2% |  | –4.7% | 27.4% |  | –48.5% | 32.0% |\n| Diversification ratio |  | 75.1% |  |  | 95.8% |  |  | 99.4% |\nSource: Thomson Reuters Datastream.",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 29,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "| Diversification ratio |  | 75.1% |  |  | 95.8% |  |  | 99.4% |\nSource: Thomson Reuters Datastream.\n\nDuring the period Q4 2007 through Q1 2009, the average return for the equally weighted portfolio, including dividends, was −48.5 percent. Other than reducing the risk of earning the return of the worst performing market, the diversification benefits were small. Exhibit 9 shows the cumulative quarterly returns of each of the five indexes over this time period. All of the indexes declined in unison. The lesson is that although portfolio diversification generally does reduce risk, it does not necessarily provide the same level of risk reduction during times of severe market turmoil as it does when the economy and markets are operating ‘normally’. In fact, if the economy or markets fail totally (which has happened numerous times around the world), then diversification is a false promise. In the face of a worldwide contagion, diversification was ineffective, as illustrated at the end of 2008.",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 30,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "e face of a worldwide contagion, diversification was ineffective, as illustrated at the end of 2008.\n\n[Figure: Exhibit 9: Return to Global Equity Indexes Q4 2007–Q1\n                  2009]\n [Figure: This graph shows the cumulative quarterly returns of five indexes decline in unison over the Q4 2007 through Q1 2009 period. ]",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 31,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "tive quarterly returns of five indexes decline in unison over the Q4 2007 through Q1 2009 period. ]\n\nExpand / Collapse Extended DescriptionThis graph shows the cumulative quarterly returns of each of five global equity indexes over the Q4 2007 through Q1 2009 time period. All of the indexes declined in unison during this time period. In the face of a worldwide contagion, diversification was ineffective, as illustrated at the end of 2008. Cumulative returns (Q4 2007 = US$1.00) is in the Y-axis and quarter is in the X-axis. The five global equity indexes are S&P 500, MSCI EAFE US$, Hang Seng, Nikkei 500, and MSCI AC EAFE + EM US$.Source: Thomson Reuters Datastream.\n\n[Figure: Knowledge Check]\nPortfolios are most likely to provide: \n\n• risk reduction.\n\n• risk elimination.\n\n• downside protection.",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection",
+    "chunkIndex": 32,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "A is correct. Combining assets into a portfolio should reduce the portfolio’s volatility. However, the portfolio approach does not necessarily provide downside protection or eliminate all risk.",
+    "sectionPath": "Learning Outcome > 3.1. Historical Portfolio Example: Not Necessarily Downside Protection > Solution:",
+    "chunkIndex": 33,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The concept of diversification has been around for a long time and has a great deal of intuitive appeal. However, the actual theory underlying this basic concept and its application to investments only emerged in 1952 with the publication of Harry Markowitz’s classic article on portfolio selection.8 The article provided the foundation for what is now known as modern portfolio theory (MPT). The main conclusion of MPT is that investors should not only hold portfolios but should also focus on how individual securities in the portfolios are related to one another. In addition to the diversification benefits of portfolios to investors, the work of William Sharpe (1964), John Lintner (1965), and Jack Treynor (1961) demonstrated the role that portfolios play in determining the appropriate individual asset risk premium (i.e., the return in excess of the risk-free return expected by investors as compensation for the asset’s risk). According to capital market theory, the priced risk of an individual security is affected by holding it in a well-diversified portfolio. The early research provided the insight that an asset’s risk should be measured in relation to the remaining systematic or non-diversifiable risk, which should be the only risk that affects the asset’s price. This view of risk is the basis of the capital asset pricing model, or CAPM, which is discussed in greater detail in other readings. Although MPT has limitations, the concepts and intuitions illustrated in the theory continue to be the foundation of knowledge for portfolio managers.",
+    "sectionPath": "Learning Outcome > 3.2. Portfolios: Modern Portfolio Theory",
+    "chunkIndex": 34,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the steps in the portfolio management process\nIn the previous section we discussed a portfolio approach to investing. When establishing and managing a client’s investment portfolio, certain critical steps are followed in the process. We describe these steps in this section.\n\n• The Planning Step\n\n• Understanding the client’s needs\n\n• Preparation of an investment policy statement (IPS)\n\n• The Execution Step\n\n• Asset allocation\n\n• Security analysis\n\n• Portfolio construction\n\n• The Feedback Step\n\n• Portfolio monitoring and rebalancing\n\n• Performance measurement and reporting",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The first step in the investment process is to understand the client’s needs (objectives and constraints) and develop an investment policy statement (IPS). A portfolio manager is unlikely to achieve appropriate results for a client without a prior understanding of the client’s needs. The IPS is a written planning document that describes the client’s investment objectives and the constraints that apply to the client’s portfolio. The IPS may state a benchmark—such as a particular rate of return or the performance of a particular market index—that can be used in the feedback stage to assess the performance of the investments and whether objectives have been met. The IPS should be reviewed and updated regularly (for example, either every three years or when a major change in a client’s objectives, constraints, or circumstances occurs).",
+    "sectionPath": "Learning Outcome > 4.1. Step One: The Planning Step",
+    "chunkIndex": 36,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The next step is for the portfolio manager to construct a suitable portfolio based on the IPS of the client. The portfolio execution step consists of first deciding on a target asset allocation, which determines the weighting of asset classes to be included in the portfolio. This step is followed by the analysis, selection, and purchase of individual investment securities.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step",
+    "chunkIndex": 37,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The next step in the process is to assess the risk and return characteristics of the available investments. The analyst forms economic and capital market expectations that can be used to form a proposed allocation of asset classes suitable for the client. Decisions that need to be made in the asset allocation of the portfolio include the distribution between equities, fixed-income securities, and cash; sub-asset classes, such as corporate and government bonds; and geographical weightings within asset classes. Alternative assets—such as real estate, commodities, hedge funds, and private equity—may also be included.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.1. Asset Allocation",
+    "chunkIndex": 38,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ative assets—such as real estate, commodities, hedge funds, and private equity—may also be included.\n\nEconomists and market strategists may set the top down view on economic conditions and broad market trends. The returns on various asset classes are likely to be affected by economic conditions; for example, equities may do well when economic growth has been unexpectedly strong whereas bonds may do poorly if inflation increases. The economists and strategists will attempt to forecast these conditions.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.1. Asset Allocation",
+    "chunkIndex": 39,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ly if inflation increases. The economists and strategists will attempt to forecast these conditions.\n\nTop down—A top-down analysis begins with consideration of macroeconomic conditions. Based on the current and forecasted economic environment, analysts evaluate markets and industries with the purpose of investing in those that are expected to perform well. Finally, specific companies within these industries are considered for investment.\n\nBottom up—Rather than emphasizing economic cycles or industry analysis, a bottom-up analysis focuses on company-specific circumstances, such as management quality and business prospects. It is less concerned with broad economic trends than is the case for top-down analysis, but instead focuses on company specifics.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.1. Asset Allocation",
+    "chunkIndex": 40,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The top-down view can be combined with the bottom-up insights of security analysts who are responsible for identifying attractive investments in particular market sectors. They will use their detailed knowledge of the companies and industries they cover to assess the expected level and risk of the cash flows that each security will produce. This knowledge allows the analysts to assign a valuation to the security and identify preferred investments.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.2. Security Analysis",
+    "chunkIndex": 41,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The portfolio manager will then construct the portfolio, taking account of the target asset allocation, security analysis, and the client’s requirements as set out in the IPS. A key objective will be to achieve the benefits of diversification (i.e., to avoid putting all the eggs in one basket). Decisions need to be taken on asset class weightings, sector weightings within an asset class, and the selection and weighting of individual securities or assets. The relative importance of these decisions on portfolio performance depends at least in part on the investment strategy selected; for example, consider an investor that actively adjusts asset sector weights in relation to forecasts of sector performance and one who does not. Although all decisions have an effect on portfolio performance, the asset allocation decision is commonly viewed as having the greatest impact.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.3. Portfolio Construction",
+    "chunkIndex": 42,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "rtfolio performance, the asset allocation decision is commonly viewed as having the greatest impact.\n\nExhibit 10 shows the broad portfolio weights of the endowment funds of Yale University and the University of Virginia as of June 2017. As you can see, the portfolios have a heavy emphasis on such alternative assets as hedge funds, private equity, and real estate—Yale University particularly so.\n\n[Figure: Exhibit 10: Endowment Portfolio Weights, June 2017]",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.3. Portfolio Construction",
+    "chunkIndex": 43,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "state—Yale University particularly so.\n\n[Figure: Exhibit 10: Endowment Portfolio Weights, June 2017]\n\n| Asset Class | Yale University Endowment | University of Virginia Endowment |\n| --- | --- | --- |\n| Public equity | 19.1% | 26.7% |\n| Fixed income | 4.6 | 9.1 |\n| Private equity | 14.2 | 15.7 |\n| Real assets (e.g., real estate) | 18.7 | 12.1 |\n| Absolute return (e.g., hedge funds) | 25.1 | 19.6 |\n| Cash | 1.2 | 2.3 |\n| Other | 17.2 | 14.5 |\n| Portfolio value | US$27.2bn | US$8.6bn |\nSources: “2017 Yale Endowment Annual Report” (p. 2): www.yale.edu/investments/Yale_Endowment_17.pdf; “University of Virginia Investment Management Company Annual Report 2017” (p. 26): http://uvm-web.eservices.virginia.edu/public/reports/FinancialStatements_2017.pdf.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.3. Portfolio Construction",
+    "chunkIndex": 44,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "rt 2017” (p. 26): http://uvm-web.eservices.virginia.edu/public/reports/FinancialStatements_2017.pdf.\n\nRisk management is an important part of the portfolio construction process. The client’s risk tolerance will be set out in the IPS, and the portfolio manager must make sure the portfolio is consistent with it. As noted above, the manager will take a diversified portfolio perspective: What is important is not the risk of any single investment, but rather how all the investments perform as a portfolio.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.3. Portfolio Construction",
+    "chunkIndex": 45,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "is not the risk of any single investment, but rather how all the investments perform as a portfolio.\n\nThe endowments shown above are relatively risk tolerant investors. Contrast the asset allocation of the endowment funds with the portfolio mix of the insurance companies shown in Exhibit 11. You will notice that the majority of the insurance assets are invested in fixed-income investments, typically of high quality. Note that the Yale University portfolio has less than 5 percent invested in fixed income, with the remainder invested in such growth assets as equity, real estate, and hedge funds. This allocation is in sharp contrast to the Massachusetts Mutual Life Insurance Company (MassMutual) portfolio, which is 80 percent invested in bonds, mortgages, loans, and cash—reflecting the differing risk tolerance and constraints (life insurers face regulatory constraints on their investments).",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.3. Portfolio Construction",
+    "chunkIndex": 46,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ing risk tolerance and constraints (life insurers face regulatory constraints on their investments).\n\n[Figure: Exhibit 11: MassMutual Portfolio, December 20179]\n\n| Asset Classes | Portfolio % |\n| --- | --- |\n| Bonds | 56% |\n| Preferred and common shares | 9 |\n| Mortgages | 14 |\n| Real estate | 1 |\n| Policy loans | 8 |\n| Partnerships | 5 |\n| Other assets | 5 |\n| Cash | 2 |\nSource: “MassMutual Financial Group 2017 Annual Report” (p. 8): www.massmutual.com/mmfg/docs/annual_report/index.html.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.3. Portfolio Construction",
+    "chunkIndex": 47,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "l Financial Group 2017 Annual Report” (p. 8): www.massmutual.com/mmfg/docs/annual_report/index.html.\n\nThe portfolio construction phase also involves trading. Once the portfolio manager has decided which securities to buy and in what amounts, the securities must be purchased. In many investment firms, the portfolio manager will pass the trades to a buy-side trader—a colleague who specializes in securities trading—who will contact a stockbroker or dealer to have the trades executed.",
+    "sectionPath": "Learning Outcome > 4.2. Step Two: The Execution Step > 4.2.3. Portfolio Construction",
+    "chunkIndex": 48,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Finally, the feedback step assists the portfolio manager in rebalancing the portfolio due to a change in, for example, market conditions or the circumstances of the client.",
+    "sectionPath": "Learning Outcome > 4.3. Step Three: The Feedback Step",
+    "chunkIndex": 49,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Once the portfolio has been constructed, it needs to be monitored and reviewed and the composition revised as the security analysis changes because of changes in security prices and changes in fundamental factors. When security and asset weightings have drifted from the intended levels as a result of market movements, some rebalancing may be required. The portfolio may also need to be revised if it becomes apparent that the client’s needs or circumstances have changed.",
+    "sectionPath": "Learning Outcome > 4.3. Step Three: The Feedback Step > 4.3.1. Portfolio Monitoring and Rebalancing",
+    "chunkIndex": 50,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Finally, the performance of the portfolio must be evaluated, which will include assessing whether the client’s objectives have been met. For example, the investor will wish to know whether the return requirement has been achieved and how the portfolio has performed relative to any benchmark that has been set. Analysis of performance may suggest that the client’s objectives need to be reviewed and perhaps changes made to the IPS. As we will discuss in the next section, there are numerous investment products that clients can use to meet their investment needs. Many of these products are diversified portfolios that an investor can purchase.",
+    "sectionPath": "Learning Outcome > 4.3. Step Three: The Feedback Step > 4.3.2. Performance Evaluation and Reporting",
+    "chunkIndex": 51,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe types of investors and distinctive characteristics and needs of each\n\n• ☐ describe defined contribution and defined benefit pension plans\nThe portfolio management process described in the previous section may apply to different types of investment clients. Such clients are broadly divided among individual (or retail) and institutional investors. Each of these segments has distinctive characteristics and needs, as discussed in the following sub-sections.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 52,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Individual investors have a variety of motives for investing and constructing portfolios. Short-term goals can include providing for children’s education, saving for a major purchase (such as a vehicle or a house), or starting a business. The retirement goal—investing to provide for an income in retirement—is a major part of the investment planning of most individuals. Many employees of public and private companies invest for retirement through defined contribution pension plans (DC plans). DC plans are retirement plans in the employee’s name usually funded by both the employee and the employer. Examples include 401(k) plans in the United States, group personal pension schemes in the United Kingdom, and superannuation plans in Australia. With DC plans, individuals will invest part of their wages while working, expecting to draw on the accumulated funds to provide income during retirement or to transfer some of their wealth to their heirs. The key to a DC plan is that the employee accepts the investment and inflation risk and is responsible for ensuring that there are enough assets in the plan to meet their needs upon retirement.",
+    "sectionPath": "Learning Outcomes > 5.1. Individual Investors",
+    "chunkIndex": 53,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "sponsible for ensuring that there are enough assets in the plan to meet their needs upon retirement.\n\nSome individuals will be investing for growth and will therefore seek assets that have the potential for capital gains. Others, such as retirees, may need to draw an income from their assets and may therefore choose to invest more in fixed-income and dividend-paying shares. The investment needs of individuals will depend in part on their broader financial circumstances, such as their employment prospects and whether or not they own their own residence. They may also need to consider such issues as building up a cash reserve and the purchase of appropriate insurance policies before undertaking longer-term investments.",
+    "sectionPath": "Learning Outcomes > 5.1. Individual Investors",
+    "chunkIndex": 54,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "serve and the purchase of appropriate insurance policies before undertaking longer-term investments.\n\nAsset managers serving individual investors typically distribute their products directly to investors or through intermediaries such as financial advisers and/or retirement plan providers. The distribution network for individual investors varies globally. In the United States, financial advisers are independent or employed by national or regional broker–dealers, banks, and trust companies. Additionally, many asset managers distribute investment strategies to investors through major online brokerage and custodial firms.",
+    "sectionPath": "Learning Outcomes > 5.1. Individual Investors",
+    "chunkIndex": 55,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "rs distribute investment strategies to investors through major online brokerage and custodial firms.\n\nIn Europe, retail investment product distribution is fragmented and, in turn, varies by country/region. In continental Europe, for example, distribution is primarily driven through financial advisers affiliated with retail and private banks. In the United Kingdom, products are sold through independent advisers as well as through advisers representing a bank or insurance group. Retail distribution in Switzerland and in the Nordic countries is driven mainly through large regional and private banks. In contrast to the United States and Europe, in many Asian markets retail distribution is dominated by large regional retail banks and global banks with private banking divisions.",
+    "sectionPath": "Learning Outcomes > 5.1. Individual Investors",
+    "chunkIndex": 56,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "bution is dominated by large regional retail banks and global banks with private banking divisions.\n\nGlobally, many wealth management firms and asset managers target high-net-worth investors. These clients often require more customized investment solutions alongside tax and estate planning services.",
+    "sectionPath": "Learning Outcomes > 5.1. Individual Investors",
+    "chunkIndex": 57,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Institutional investors primarily include defined benefit pension plans, endowments and foundations, banks, insurance companies, investment companies, and sovereign wealth funds. Each of these has unique goals, asset allocation preferences, and investment strategy needs.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors",
+    "chunkIndex": 58,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Pension plans are typically categorized as either defined contribution (DC) or defined benefit (DB). We previously described DC plans, which relate to individual investors. Defined benefit pension plans (DB plans) are company-sponsored plans that offer employees a predefined benefit on retirement. The future benefit is defined because the DB plan requires the plan sponsor to specify the obligation stated in terms of the retirement income benefits owed to participants. Generally, employers are responsible for the contributions made to a DB plan and bear the risk associated with adequately funding the benefits offered to employees. Plans are committed to paying pensions to members, and the assets of these plans are there to fund those payments. Plan managers need to ensure that sufficient assets will be available to pay pension benefits as they come due. The plan may have an indefinitely long time horizon if new plan members are being admitted or a finite time horizon if the plan has been closed to new members. In some cases, the plan managers attempt to match the fund’s assets to its liabilities by, for example, investing in bonds that will produce cash flows corresponding to expected future pension payments. There may be many different investment philosophies for pension plans, depending on funded status and other variables.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.1. Defined Benefit Pension Plans",
+    "chunkIndex": 59,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ifferent investment philosophies for pension plans, depending on funded status and other variables.\n\nAn ongoing trend is that plan sponsors increasingly favor DC plans over DB plans because DC plans typically have lower costs/risk to the company. As a result, DB plans have been losing market share of pension assets to DC plans. Nevertheless, DB plans, both public and private, remain sizable sources of investment funds for asset managers. As Exhibit 12 shows, global pension assets totaled more than US$41 trillion by the end of 2017. The United States, United Kingdom, and Japan represent the three largest pension markets in the world, comprising more than 76% of global pension assets.\n\n[Figure: Exhibit 12: Global Pension Assets (as of year-end\n                     2017)]",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.1. Defined Benefit Pension Plans",
+    "chunkIndex": 60,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "sion assets.\n\n[Figure: Exhibit 12: Global Pension Assets (as of year-end\n                     2017)]\n\n| Country/Region | Total Assets (US$ billions) |\n| --- | --- |\n| United States | 25,411 |\n| United Kingdom | 3,111 |\n| Japan | 3,054 |\n| Australia | 1,924 |\n| Canada | 1,769 |\n| Netherlands | 1,598 |\n| Switzerland | 906 |\n| South Korea | 725 |\n| Germany | 472 |\n| Brazil | 269 |\n| South Africa | 258 |\n| Finland | 233 |\n| Malaysia | 227 |\n| Chile | 205 |\n| Mexico | 177 |\n| Italy | 184 |\n| France | 167 |\n| Chinese mainland | 177 |\n| Hong Kong SAR | 164 |\n| Ireland | 157 |\n| India | 120 |\n| Spain | 44 |\n| Total | 41,355 |\nNote: Column does not sum precisely because of rounding.\n\nSource: Willis Towers Watson.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.1. Defined Benefit Pension Plans",
+    "chunkIndex": 61,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "l | 41,355 |\nNote: Column does not sum precisely because of rounding.\n\nSource: Willis Towers Watson.\n\nBy geography, the United States and Australia have a higher proportion of pension assets in DC plans, whereas Canada, Japan, the Netherlands, and the United Kingdom remain weighted toward DB plans (see Exhibit 13).\n\n[Figure: Exhibit 13: Pension Plan Type by Geography]\n [Figure: The US and Australia have a higher proportion of pension assets in DC plans when compared to other countries.]",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.1. Defined Benefit Pension Plans",
+    "chunkIndex": 62,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Australia have a higher proportion of pension assets in DC plans when compared to other countries.]\n\nExpand / Collapse Extended DescriptionThis chart shows that by geography, the United States and Australia have a higher proportion of pension assets in DC plans, whereas Canada, Japan, the Netherlands, and the United Kingdom remain weighted toward DB plans. P7 represents the combination of the seven countries listed. No data were available for Switzerland for this study.Notes: “P7” represents the combination of the seven countries listed. No data were available for Switzerland for this study.\n\nSources: Willis Towers Watson and secondary sources.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.1. Defined Benefit Pension Plans",
+    "chunkIndex": 63,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Endowments are funds of non-profit institutions that help the institutions provide designated services. In contrast, foundations are grant-making entities. Endowments and foundations collectively represent an estimated US$1.6 trillion in assets in the United States, which is the primary market for endowments and foundations.\n\nEndowments and foundations typically allocate a sizable portion of their assets in alternative investments (Exhibit 14). This large allocation to alternative investments primarily reflects the typically long time horizon of endowments and foundations, as well as the popularity of endowment-specific asset allocation models developed by Yale University’s endowment managers David Swensen and Dean Takahashi.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.2. Endowments and Foundations",
+    "chunkIndex": 64,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "llocation models developed by Yale University’s endowment managers David Swensen and Dean Takahashi.\n\n[Figure: Exhibit 14: Asset Allocations for US College and University\n                     Endowments and Affiliated Foundations (as of 30 June\n                     2017, dollar weighted)]\n\n| Asset Class | Percentage Allocation |\n| --- | --- |\n| Domestic equity | 15 |\n| Fixed income | 7 |\n| Foreign equity | 20 |\n| Alternatives | 54 |\n| Cash | 4 |\nSource: National Association of College and University Budget Officers and Commonfund Institute.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.2. Endowments and Foundations",
+    "chunkIndex": 65,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "4 |\nSource: National Association of College and University Budget Officers and Commonfund Institute.\n\nA typical investment objective of an endowment or a foundation is to maintain the real (inflation-adjusted) capital value of the fund while generating income to fund the objectives of the institution. Most foundations and endowments are established with the intent of having perpetual lives. Exhibit 15 describes the Yale University endowment’s approach to balancing short-term spending needs with ensuring that future generations also benefit from the endowment, and it also shows the Wellcome Trust’s approach. The investment approach undertaken considers the objectives and constraints of the institution (for example, no tobacco investments for a medical endowment).",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.2. Endowments and Foundations",
+    "chunkIndex": 66,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "es and constraints of the institution (for example, no tobacco investments for a medical endowment).\n\n[Figure: Exhibit 15: Spending Rules]\nThe following examples of spending rules are excerpts from the Yale University endowment (in the United States) and from the Wellcome Trust (in the United Kingdom).",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.2. Endowments and Foundations",
+    "chunkIndex": 67,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The spending rule is at the heart of fiscal discipline for an endowed institution. Spending policies define an institution’s compromise between the conflicting goals of providing substantial support for current operations and preserving purchasing power of Endowment assets. The spending rule must be clearly defined and consistently applied for the concept of budget balance to have meaning.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.2. Endowments and Foundations > Yale University Endowment",
+    "chunkIndex": 68,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "must be clearly defined and consistently applied for the concept of budget balance to have meaning.\n\nThe Endowment spending policy, which allocates Endowment earnings to operations, balances the competing objectives of providing a stable flow of income to the operating budget and protecting the real value of the Endowment over time. The spending policy manages the trade-of between these two objectives by combining a long-term spending rate target with a smoothing rule, which adjusts spending in any given year gradually in response to changes in Endowment market value.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.2. Endowments and Foundations > Yale University Endowment",
+    "chunkIndex": 69,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "which adjusts spending in any given year gradually in response to changes in Endowment market value.\n\nThe target spending rate approved by the Yale Corporation currently stands at 5.25%. According to the smoothing rule, Endowment spending in a given year sums to 80% of the previous year’s spending and 20% of the targeted long-term spending rate applied to the fiscal year-end market value two years prior.\n\nSource: 2017 Yale Endowment Annual Report (p.18) [http://investments.yale.edu/endowment-update/]",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.2. Endowments and Foundations > Yale University Endowment",
+    "chunkIndex": 70,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Our overall investment objective is to generate 4.5% percent real return over the long term. \n\nThis is to provide for real increases in annual expenditure while reserving the Trust’s capital base to balance the needs of current and future beneficiaries.\n\nWe use this absolute return strategy because it aligns asset allocation with funding requirements and provides a competitive framework in which to judge individual investments.\n\nSource: Wellcome Trust website (https://wellcome.ac.uk/about-us/investments)",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.2. Endowments and Foundations > Wellcome Trust",
+    "chunkIndex": 71,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Banks are financial intermediaries that accept deposits and lend money. Banks often have excess reserves that are invested in relatively conservative and very short-duration fixed-income investments, with a goal of earning an excess return above interest obligations due to depositors. Liquidity is a paramount concern for banks that stand ready to meet depositor requests for withdrawals. Many large banks have asset management divisions that offer retail and institutional products to their clients.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.3. Banks",
+    "chunkIndex": 72,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Insurance companies receive premiums for the policies they write, and they need to invest these premiums in a manner that will allow them to pay claims.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.4. Insurance Companies",
+    "chunkIndex": 73,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "they write, and they need to invest these premiums in a manner that will allow them to pay claims.\n\nInsurance companies can be segmented into two broad types: life insurers and property and casualty (P&C) insurers. Insurance premiums from policyholders comprise an insurance company’s general account. To pay claims to policyholders, regulatory guidelines maintain that an insurance company’s general account is typically invested conservatively in a diverse allocation of fixed-income securities. General account portfolio allocations differ among life, P&C, and other specialty insurers (e.g., reinsurance) because of both the varying duration of liabilities and the unique liquidity considerations across insurance type.10 In contrast to the general account, an insurer’s surplus account is the difference between its assets and liabilities. An insurer’s surplus account typically targets a higher return than the general account and thus often invests in less-conservative asset classes, such as public and private equities, real estate, infrastructure, and hedge funds.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.4. Insurance Companies",
+    "chunkIndex": 74,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ve asset classes, such as public and private equities, real estate, infrastructure, and hedge funds.\n\nMany insurance companies have in-house portfolio management teams responsible for managing general account assets. Some insurance companies offer portfolio management services and products in addition to their insurance offerings. An increasing trend among insurers (particularly in the United States) is outsourcing some of the portfolio management responsibilities—primarily sophisticated alternative asset classes—to unaffiliated asset managers. Several insurers manage investments for third-party clients, often through separately branded subsidiaries.",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.4. Insurance Companies",
+    "chunkIndex": 75,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Sovereign wealth funds (SWFs) are state-owned investment funds or entities that invest in financial or real assets. SWFs do not typically manage specific liability obligations, such as pensions, and have varying investment horizons and objectives based on funding the government’s goals (for example, budget stabilization or future development projects). SWF assets more than doubled from 2007 to March 2018, totaling more than US$7.6 trillion.11Exhibit 16 lists the 10 largest SWFs in the world. The largest SWFs tend to be concentrated in Asia and in natural resource-rich places.\n\n[Figure: Exhibit 16: Largest Sovereign Wealth Funds (as of August\n                     2018, in US$ billions)]",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.5. Sovereign Wealth Funds",
+    "chunkIndex": 76,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "xhibit 16: Largest Sovereign Wealth Funds (as of August\n                     2018, in US$ billions)]\n\n| Place | Sovereign Wealth Fund (Inception Year) | Assets |\n| --- | --- | --- |\n| Norway | Government Pension Fund—Global (1990) | 1,058 |\n| Chinese Mainland | China Investment Corporation (2007) | 941 |\n| UAE – Abu Dhabi | Abu Dhabi Investment Authority (1976) | 683 |\n| Kuwait | Kuwait Investment Authority (1953) | 592 |\n| Hong Kong SAR | Hong Kong Monetary Authority Investment Portfolio (1993) | 523 |\n| Saudi Arabia | SAMA Foreign Holdings (1952) | 516 |\n| Chinese Mainland | SAFE Investment Company (1997) | 441 |\n| Singapore | Government of Singapore Investment Authority (1981) | 390 |\n| Singapore | Temasek Holdings (1974) | 375 |\n| Saudi Arabia | Public Investment Fund (2008) | 360 |\n| Total SWF Assets under Management |  | 8,109 |\nSource: SWF Institute (www.swfinstitute.org).",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.5. Sovereign Wealth Funds",
+    "chunkIndex": 77,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "360 |\n| Total SWF Assets under Management |  | 8,109 |\nSource: SWF Institute (www.swfinstitute.org).\n\nInvestment needs vary across client groups. With some groups of clients, generalizations are possible. In other groups, needs vary by client. Exhibit 17 summarizes needs within each group.\n\n[Figure: Exhibit 17: Summary of Investment Needs by Client\n                     Type]",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.5. Sovereign Wealth Funds",
+    "chunkIndex": 78,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "n each group.\n\n[Figure: Exhibit 17: Summary of Investment Needs by Client\n                     Type]\n\n| Client | Time Horizon | Risk Tolerance | Income Needs | Liquidity Needs |\n| --- | --- | --- | --- | --- |\n| Individual investors | Varies by individual | Varies by individual | Varies by individual | Varies by individual |\n| Defined benefit pension plans | Typically long term | Typically quite high | High for mature funds; low for growing funds | Varies by maturity of the plan |\n| Endowments and foundations | Very long term | Typically high | To meet spending commitments | Typically quite low |\n| Banks | Short term | Quite low | To pay interest on deposits and operational expenses | High to meet repayment of deposits |\n| Insurance companies | Short term for property and casualty; long term for life insurance companies | Typically quite low | Typically low | High to meet claims |\n| Investment companies | Varies by fund | Varies by fund | Varies by fund | High to meet redemptions |\n| Sovereign wealth funds | Varies by fund | Varies by fund | Varies by fund | Varies by fund |",
+    "sectionPath": "Learning Outcomes > 5.2. Institutional Investors > 5.2.5. Sovereign Wealth Funds",
+    "chunkIndex": 79,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe aspects of the asset management industry\nThe portfolio management process and investor types are broad components of the asset management industry, which is an integral component of the global financial services sector. At the end of 2017, the industry managed more than US$79 trillion of assets owned by a broad range of institutional and individual investors (Exhibit 18).12 Although nearly 80% of the world’s professionally managed assets are in North America and Europe, the fastest-growing markets are in Asia and Latin America.\n\n[Figure: Exhibit 18: Global Assets under Management (AUM) by Region (year-end\n               2017)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 80,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "[Figure: Exhibit 18: Global Assets under Management (AUM) by Region (year-end\n               2017)]\n\n|  | Market Size (US$ trillions) | Market Share (%) |\n| --- | --- | --- |\n| North America | 37.4 | 47% |\n| Europe | 22.2 | 28 |\n| Japan and Australia | 6.2 | 8 |\n| Chinese mainland | 4.2 | 5 |\n| Asia (excluding Japan, Australia, and Chinese mainland) | 3.5 | 4 |\n| Latin America | 1.8 | 2 |\n| Middle East and Africa | 1.4 | 2 |\n| Total Global AUM | 79.2 | 100% |\nNotes: Total Global AUM in this exhibit represents assets professionally managed in exchange for a fee. The total of US$79.2 trillion includes certain offshore assets that are not represented in the specific regional categories above. \n\nSource: Boston Consulting Group.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 81,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "at are not represented in the specific regional categories above. \n\nSource: Boston Consulting Group.\n\nThe asset management industry is highly competitive. The universe of firms in the industry is broad, ranging from “pure-play” independent asset managers to diversified commercial banks, insurance companies, and brokerages that offer asset management services in addition to their core business activities. Given the increasingly global nature of the industry, many asset managers have investment research and distribution offices around the world. An asset manager is commonly referred to as a buy-side firm given that it uses (buys) the services of sell-side firms. A sell-side firm is a broker/dealer that sells securities and provides independent investment research and recommendations to their clients (i.e., buy-side firms).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 82,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ovides independent investment research and recommendations to their clients (i.e., buy-side firms).\n\nAsset managers offer a broad range of strategies. Specialist asset managers may focus on a specific asset class (e.g., emerging market equities) or style (e.g., quantitative investing), while “full service” managers typically offer a wide variety of asset classes and styles. Another type of asset manager firm is a “multi-boutique,” in which a holding company owns several asset management firms that typically have specialized investment strategies. The multi-boutique structure allows individual asset management firms to retain their own unique investment cultures—and often equity ownership stakes—while also benefiting from the centralized, shared services of the holding company (e.g., technology, sales and marketing, operations, and legal services).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 83,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Asset managers may offer either active or passive management. As of year-end 2017, active management considerably exceeded passive management in terms of global assets under management and industry revenue (Exhibit 19), although passive management has demonstrated significant growth.\n\n[Figure: Exhibit 19: Global Asset Management Industry Assets and Revenue\n                  (as of year-end 2017)]",
+    "sectionPath": "Learning Outcome > 6.1. Active versus Passive Management",
+    "chunkIndex": 84,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "bit 19: Global Asset Management Industry Assets and Revenue\n                  (as of year-end 2017)]\n\n| Category | Assets (US$ trillions) | Revenue (US$ billions) | Market Share by Assets (%) | Market Share by Revenue (%) |\n| --- | --- | --- | --- | --- |\n| Actively Managed | 64 | 258 | 80% | 94% |\n| Alternatives | 12 | 117 | 15 | 43 |\n| Active Specialties | 15 | 55 | 19 | 20 |\n| Multi Asset Class | 11 | 27 | 14 | 10 |\n| Core | 26 | 59 | 33 | 21 |\n| Passively Managed | 16 | 17 | 20% | 6% |\n| Total | 80 | 275 | 100% | 100% |\nNote: Some columns may not sum precisely because of rounding.\n\nSource: Boston Consulting Group.",
+    "sectionPath": "Learning Outcome > 6.1. Active versus Passive Management",
+    "chunkIndex": 85,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "0% |\nNote: Some columns may not sum precisely because of rounding.\n\nSource: Boston Consulting Group.\n\nThrough fundamental research, quantitative research, or a combination of both, active asset managers generally attempt to outperform either predetermined performance benchmarks, such as the S&P 500, or, for multi-asset class portfolios, a combination of benchmarks. In contrast to active managers, passive managers attempt to replicate the returns of a market index. Despite the rise of passive management in asset share, its share of industry revenue remains small given the low management fees relative to active management. As Exhibit 19 illustrates, passive management represents a fifth of global assets under management but only 6% of industry revenue.",
+    "sectionPath": "Learning Outcome > 6.1. Active versus Passive Management",
+    "chunkIndex": 86,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ive management represents a fifth of global assets under management but only 6% of industry revenue.\n\nAsset managers are increasingly offering other strategies beyond traditional market-cap-weighted exposures. Some of these other strategies, commonly known as smart beta, are based on such factors as size, value, momentum, or dividend characteristics. Smart beta involves the use of simple, transparent, rules-based strategies as a basis for investment decisions. Typically, smart beta strategies feature somewhat higher management fees and higher portfolio turnover relative to passive market-cap weighted strategies.",
+    "sectionPath": "Learning Outcome > 6.1. Active versus Passive Management",
+    "chunkIndex": 87,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Asset managers are typically categorized as either “traditional” or “alternative.” Traditional managers generally focus on long-only equity, fixed-income, and multi-asset investment strategies, generating most of their revenues from asset-based management fees. Alternative asset managers, however, focus on hedge fund, private equity, and venture capital strategies, among others, while generating revenue from both management and performance fees (or “carried interest”). As Exhibit 19 demonstrates, alternative asset managers have a relatively low proportion of total global assets under management but generate a disproportionately high total of industry revenue.",
+    "sectionPath": "Learning Outcome > 6.2. Traditional versus Alternative Asset Managers",
+    "chunkIndex": 88,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "tal global assets under management but generate a disproportionately high total of industry revenue.\n\nIncreasingly, the line between traditional and alternative managers has blurred. Many traditional managers have introduced higher-margin alternative products to clients. Concurrently, alternative managers seeking to reduce the revenue volatility associated with performance fees have increasingly offered retail versions of their institutional alternative strategies (typically referred to as “liquid alternatives”) as well as long-only investment strategies. These liquid alternatives are often offered through highly regulated pooled investment products (e.g., mutual funds) and typically feature less leverage, no performance fees, and more liquid holdings than typical alternative products.",
+    "sectionPath": "Learning Outcome > 6.2. Traditional versus Alternative Asset Managers",
+    "chunkIndex": 89,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The ownership structure of an asset manager can play an important role in retaining and incentivizing key personnel. Portfolio managers who have personal capital invested in their firms or investment strategies are often viewed favorably by potential investors because of perceived alignment of management and client interests.\n\nThe majority of asset management firms are privately owned, typically by individuals who either established their firms or play key roles in their firms’ management. Privately owned firms are typically structured as limited liability companies or limited partnerships.",
+    "sectionPath": "Learning Outcome > 6.3. Ownership Structure",
+    "chunkIndex": 90,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "vately owned firms are typically structured as limited liability companies or limited partnerships.\n\nWhile less common than privately owned managers, publicly traded asset managers have substantial assets under management. A prevalent ownership form in the industry is represented by asset management divisions of large, diversified financial services companies that offer asset management alongside insurance and banking services.",
+    "sectionPath": "Learning Outcome > 6.3. Ownership Structure",
+    "chunkIndex": 91,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The asset management industry is evolving and continues to be shaped by socio-economic trends, shifting investor demands, advances in technology, and the expansion of global capital markets. Three key trends that we discuss in this section include the growth of passive investing, “big data” in the investment process, and the emergence of robo-advisers in the wealth management industry.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends",
+    "chunkIndex": 92,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "As we saw in Exhibit 19, passively managed assets comprised nearly a fifth of global assets under management at the end of 2017. Management of passive assets is concentrated among a reasonably small group of asset managers and tends to be concentrated in equity strategies. As shown in Exhibit 20, the top three managers account for 70% of industry’s assets. One key catalyst supporting the growth of passive investing is low cost for investors—management fees for index (or other passive) funds are often a fraction of those for active strategies. Another catalyst is the challenge that many active asset managers face in generating ex ante alpha, especially in somewhat more-efficiently priced markets, such as large-cap US equities.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.1. Growth of Passive Investing",
+    "chunkIndex": 93,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "x ante alpha, especially in somewhat more-efficiently priced markets, such as large-cap US equities.\n\n[Figure: Exhibit 20: Top Five ETP Managers Globally (as of 30 July\n                     2017)]\n\n| ETP Provider | Assets (US$ billions) | Market Share (%) |\n| --- | --- | --- |\n| iShares | 1,583 | 37 |\n| Vanguard | 803 | 19 |\n| State Street Global Advisors | 596 | 14 |\n| PowerShares | 132 | 3 |\n| Nomura | 100 | 2 |\nSource: ETFGI.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.1. Growth of Passive Investing",
+    "chunkIndex": 94,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The prevalence of new data is extraordinary: In 2013, IBM estimated that 90% of the world’s entire universe of data was created in the previous two years. The digitization of data and an exponential increase in computing power and data storage capacity have expanded additional information sources for asset managers. Massive amounts of data containing information of potential value to investors are created and captured daily. These data include both structured data—such as order book data and security returns—and data lacking recognizable structure, which is generated by a vast number of activities on the internet and elsewhere (e.g., compiled search information). The term “big data” is used to refer to these massively large datasets and their analysis.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.2. Use of “Big Data” in the Investment Process",
+    "chunkIndex": 95,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "rmation). The term “big data” is used to refer to these massively large datasets and their analysis.\n\nAsset managers are using advanced statistical and machine-learning techniques to help process and analyze these new sources of data. Such techniques are used in both fundamentally driven and quantitatively driven investment processes. For example, computers are used to “read” earnings and economic data releases much faster than humans can and react with short-term trading strategies.\n\nThird-party research vendors are supplying a vast range of relevant new data for asset managers, such as data used for time-series and predictive models. Among the most popular new sources of data are social media data and imagery and sensor data.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.2. Use of “Big Data” in the Investment Process",
+    "chunkIndex": 96,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "odels. Among the most popular new sources of data are social media data and imagery and sensor data.\n\n• Social media data. Real-time media and content outlets, such as Twitter and Facebook, provide meaningful market and company-specific announcements for investors and asset managers. In addition, the aggregation and analysis of social media users can aid key market sentiment indicators (e.g., short-term directional market movements) and indicate potential specific user trends related to products and services.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.2. Use of “Big Data” in the Investment Process",
+    "chunkIndex": 97,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "onal market movements) and indicate potential specific user trends related to products and services.\n\n• Imagery and sensor data. Satellite imagery and geolocation devices provide vast real-time data to investment professionals. As the cost of launching and maintaining satellites has decreased, more satellites have been launched to track sensors and imagery that are relevant to economic considerations (e.g., weather conditions, cargo ship traffic patterns) and company-specific considerations (e.g., retailer parking capacity/usage, tracking of retail customers).",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.2. Use of “Big Data” in the Investment Process",
+    "chunkIndex": 98,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "mpany-specific considerations (e.g., retailer parking capacity/usage, tracking of retail customers).\n\nThe challenge for asset managers is to discover data with predictive potential and to do so faster than fellow market participants. Many market participants are participating in an “information arms race” that has required substantial investments in specialized human capital (e.g., programmers, data scientists), technology, and information technology infrastructure to effectively convert various forms of structured and unstructured data into alpha-generating portfolio and security-level decisions.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.2. Use of “Big Data” in the Investment Process",
+    "chunkIndex": 99,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Robo-advisers represent technology solutions that use automation and investment algorithms to provide several wealth management services—notably, investment planning, asset allocation, tax loss harvesting, and investment strategy selection. Investment and advice services provided by robo-advisers typically reflect an investor’s general investment goals and risk tolerance preferences (often obtained from an investor questionnaire). Robo-adviser platforms range from exclusively digital investment advice platforms to hybrid offerings that offer both digital investment advice and the services of a human financial adviser.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.3. Robo-Advisers: An Expanding Wealth Management Channel",
+    "chunkIndex": 100,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "d offerings that offer both digital investment advice and the services of a human financial adviser.\n\nAt the end of 2017, robo-advisers managed an estimated US$180 billion in assets,13 and market participants expect that number to grow considerably over time. This expected rapid growth in robo-advisory assets is based on several industry trends:\n\n• Growing demand from “mass affluent” and younger investors: Traditional investment advice has often underserved younger and “mass affluent” investors with lower relative levels of investable assets. Given the efficiencies of robo-advisers and the scalability of technology, customized but standardized investment advice now can be offered to a wide range and size of investors.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.3. Robo-Advisers: An Expanding Wealth Management Channel",
+    "chunkIndex": 101,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "tomized but standardized investment advice now can be offered to a wide range and size of investors.\n\n• Lower fees: The cost of digital investment advice provided by robo-advisers is often a fraction of traditional investment advice channels because of scalability. For example, in the United States, a typical financial adviser may charge a 1% annual advisory fee14 based on a client’s assets, while robo-adviser fees typically average 0.20% annually.15 Additionally, robo-advisers often rely on lower fee underlying portfolio investment options, such as index funds or ETFs, when constructing portfolios for clients.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.3. Robo-Advisers: An Expanding Wealth Management Channel",
+    "chunkIndex": 102,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "portfolio investment options, such as index funds or ETFs, when constructing portfolios for clients.\n\n• New entrants: Reflecting low barriers to entry, large wealth management firms have introduced robo-adviser solutions to service certain customer segments and appeal to a new generation of investors. In addition to these large wealth managers, other less-traditional entrants, such as insurance companies and asset managers, are developing solutions to cross-sell into their existing clients. Many market observers expect that non-financial firms (large technology leaders) will also become key players in the robo-adviser industry as they look to monetize their access to user data.",
+    "sectionPath": "Learning Outcome > 6.4. Asset Management Industry Trends > 6.4.3. Robo-Advisers: An Expanding Wealth Management Channel",
+    "chunkIndex": 103,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe mutual funds and compare them with other pooled investment products\nIn the asset management industry, a challenge faced by all investors is to find the right set of investment products to meet their needs. There is a diverse set of investment products available to investors, ranging from a simple brokerage account in which the individual creates her own portfolio by assembling individual securities, to large institutions that employ individual portfolio managers to meet clients’ investment management needs. Among the major investment products offered by asset managers are mutual funds and other pooled investment products, such as separately managed accounts, exchange-traded funds, hedge funds, and private equity/venture capital funds.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 104,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Rather than assemble a portfolio on their own, individual investors and institutions can turn over the selection and management of their investment portfolio to a third party. One way of doing this is through a mutual fund. This type of fund is a comingled investment pool in which investors in the fund each have a pro-rata claim on the income and value of the fund. The value of a mutual fund is referred to as the “net asset value.” It is computed daily based on the closing price of the securities in the portfolio.",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 105,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "t asset value.” It is computed daily based on the closing price of the securities in the portfolio.\n\nMutual funds represent a primary investment product of individual investors globally. According to the International Investment Funds Association, worldwide regulated open-end fund assets totaled US$50 trillion as of the first quarter of 2018. Exhibit 21 shows the growth of global open-end funds over the past five years by region. Mutual funds provide several advantages, including low investment minimums, diversified portfolios, daily liquidity, and standardized performance and tax reporting.\n\n[Figure: Exhibit 21: Worldwide Regulated Open-End Funds: Total Net Assets\n                  (as of year-end, in US$ trillions)]",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 106,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ide Regulated Open-End Funds: Total Net Assets\n                  (as of year-end, in US$ trillions)]\n\n|  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Q1 2018 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| World | 27.9 | 31.9 | 36.3 | 38.0 | 38.2 | 40.4 | 50.0 |\n| Americas | 14.6 | 16.5 | 18.9 | 20.0 | 19.6 | 21.1 | 24.9 |\n| Europe | 10.3 | 11.9 | 13.6 | 13.8 | 13.7 | 14.1 | 18.1 |\n| Asia and Pacific | 2.9 | 3.3 | 3.7 | 4.1 | 4.7 | 5.0 | 6.8 |\n| Africa | 0.1 | 0.1 | 0.1 | 0.1 | 0.1 | 0.1 | 0.2 |\nNotes: Components may not add to the total because of rounding. Regulated open-end funds include mutual funds, exchange-traded funds (ETFs), and institutional funds. \n\nSource: International Investment Funds Association (IIFA).",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 107,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "funds (ETFs), and institutional funds. \n\nSource: International Investment Funds Association (IIFA).\n\nMutual funds are one of the most important investment vehicles for individuals and institutions. The best way to understand how a mutual fund works is to consider a simple example. Suppose that an investment firm wishes to start a mutual fund with a target amount of US$10 million. It is able to reach this goal through investments from five individuals and two institutions. The investment of each is as follows:",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 108,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "hrough investments from five individuals and two institutions. The investment of each is as follows:\n\n| Investor | Amount Invested (US$) |  | Percent of Total |  | Number of Shares |\n| --- | --- | --- | --- | --- | --- |\n| Individuals |  |  |  |  |  |\n| A | $1.0 million |  | 10% |  | 10,000 |\n| B | 1.0 |  | 10 |  | 10,000 |\n| C | 0.5 |  | 5 |  | 5,000 |\n| D | 2.0 |  | 20 |  | 20,000 |\n| E | 0.5 |  | 5 |  | 5,000 |\n| Institutions |  |  |  |  |  |\n| X | 2.0 |  | 20 |  | 20,000 |\n| Y | 3.0 |  | 30 |  | 30,000 |\n| Totals | $10.0 million |  | 100% |  | 100,000 |\nBased on the US$10 million value (net asset value), the investment firm sets a total of 100,000 shares at an initial value of US$100 per share (US$10 million/100,000 = US$100). The investment firm will appoint a portfolio manager to be responsible for the investment of the US$10 million. Going forward, the total value of the fund or net asset value will depend on the value of the assets in the portfolio.",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 109,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "total value of the fund or net asset value will depend on the value of the assets in the portfolio.\n\nThe fund can be set up as an open-end fund or a closed-end fund. If it is an open-end fund, it will accept new investment money and issue additional shares at a value equal to the net asset value of the fund at the time of investment. For example, assume that at a later date the net asset value of the fund increases to US$12 million and the new net asset value per share is US$120. A new investor, F, wishes to invest US$0.96 million in the fund. If the total value of the assets in the fund is now US$12 million or US$120 per share, in order to accommodate the new investment the fund would create 8,000 (US$0.96 million/US$120) new shares. After this investment, the net asset value of the fund would be US$12.96 million and there would be a total of 108,000 shares.",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 110,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "net asset value of the fund would be US$12.96 million and there would be a total of 108,000 shares.\n\nFunds can also be withdrawn at the net asset value per share. Suppose on the same day Investor E wishes to withdraw all her shares in the mutual fund. To accommodate this withdrawal, the fund will have to liquidate US$0.6 million in assets to retire 5,000 shares at a net asset value of US$120 per share (US$0.6 million/US$120). The combination of the inflow and outflow on the same day would be as follows:",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 111,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "$0.6 million/US$120). The combination of the inflow and outflow on the same day would be as follows:\n\n| Type | Investment (US$) |  | Shares |\n| --- | --- | --- | --- |\n| Inflow (Investor F buys) | $960,000 |  | 8,000 |\n| Outflow (Investor E sells) | –$600,000 |  | –5,000 |\n| Net | $360,000 |  | 3,000 |\nThe net of the inflows and outflows on that day would be US$360,000 of new funds to be invested and 3,000 new shares created. However, the number of shares held and the value of the shares of all remaining investors, except Investor E, would remain the same.",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 112,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ld and the value of the shares of all remaining investors, except Investor E, would remain the same.\n\nAn alternative to setting the fund up as an open-end fund would be to create a closed-end fund in which no new investment money is accepted into the fund. New investors invest by buying existing shares, and investors in the fund liquidate by selling their shares to other investors. Hence, the number of outstanding shares does not change. One consequence of this fixed share base is that, unlike open-end funds in which new shares are created and sold at the current net asset value per share, closed-end funds can sell for a premium or discount to net asset value depending on the demand for the shares.",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 113,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "funds can sell for a premium or discount to net asset value depending on the demand for the shares.\n\nThere are advantages and disadvantages to each type of fund. The open-end fund structure makes it easy to grow in size but creates pressure on the portfolio manager to manage the cash inflows and outflows. One consequence of this structure is the need to liquidate assets that the portfolio manager might not want to sell at the time to meet redemptions. Conversely, the inflows require finding new assets in which to invest. As such, open-end funds tend not to be fully invested but rather keep some cash for redemptions not covered by new investments. Closed-end funds do not have these problems, but they do have a limited ability to grow. Of the total net asset value of all US mutual funds at the end of 2017 (US$19 trillion), only approximately 1 percent were in the form of closed-end funds.",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 114,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "the end of 2017 (US$19 trillion), only approximately 1 percent were in the form of closed-end funds.\n\nIn addition to open-end or closed-end funds, mutual funds can be classified as load or no-load funds. The primary difference between the two is whether the investor pays a sales charge (a “load”) to purchase, hold, or redeem shares in the fund. In the case of the no-load fund, there is no fee for investing in the fund or for redemption but there is an annual fee based on a percentage of the fund’s net asset value. Load funds are funds in which, in addition to the annual fee, a percentage fee is charged to invest in the fund and/or for redemptions from the fund. In addition, load funds are usually sold through retail brokers who receive part of the upfront fee. Overall, the number and importance of load funds has declined over time.",
+    "sectionPath": "Learning Outcome > 7.1. Mutual Funds",
+    "chunkIndex": 115,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe mutual funds and compare them with other pooled investment products\nThe following section introduces the major types of mutual funds differentiated by the asset type that they invest in: money market funds, bond mutual funds, stock mutual funds, and hybrid or balanced funds.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 116,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Money market funds are mutual funds that invest in short-term money market instruments such as treasury bills, certificates of deposit, and commercial paper. They aim to provide security of principal, high levels of liquidity, and returns in line with money market rates. Many funds operate on a constant net asset value (CNAV) basis where the share price is maintained at $1 (or local currency equivalent). Others operate on a variable net asset value (VNAV) basis where the unit price can vary. In the United States, there are two basic types of money market funds: taxable and tax-free. Taxable money market funds invest in high-quality, short-term corporate debt and federal government debt. Tax-free money market funds invest in short-term state and local government debt. Although money market funds have been a substitute for bank savings accounts since the early 1980s, they are not insured in the same way as bank deposits.",
+    "sectionPath": "Learning Outcome > 8.1. Money Market Funds",
+    "chunkIndex": 117,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "A bond mutual fund is an investment fund consisting of a portfolio of individual bonds and, occasionally, preferred shares. The net asset value of the fund is the sum of the value of each bond in the portfolio divided by the number of shares. Investors in the mutual fund hold shares, which account for their pro-rata share or interest in the portfolio. The major difference between a bond mutual fund and a money market fund is the maturity of the underlying assets. In a money market fund the maturity is as short as overnight and rarely longer than 90 days. A bond mutual fund, however, holds bonds with maturities as short as one year and as long as 30 years (or more). Exhibit 22 illustrates the general categories of bond mutual funds.16\n\n[Figure: Exhibit 22: Bond Mutual Funds]",
+    "sectionPath": "Learning Outcome > 8.2. Bond Mutual Funds",
+    "chunkIndex": 118,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "illustrates the general categories of bond mutual funds.16\n\n[Figure: Exhibit 22: Bond Mutual Funds]\n\n| Type of Bond Mutual Fund | Securities Held |\n| --- | --- |\n| Global | Domestic and non-domestic government, corporate, and securitized debt |\n| Government | Government bonds and other government-affiliated bonds |\n| Corporate | Corporate debt |\n| High yield | Below investment-grade corporate debt |\n| Inflation protected | Inflation-protected government debt |\n| National tax-free bonds | National tax-free bonds (e.g., US municipal bonds) |",
+    "sectionPath": "Learning Outcome > 8.2. Bond Mutual Funds",
+    "chunkIndex": 119,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Historically, the largest types of mutual funds based on market value of assets under management are stock (equity) funds.\n\nThere are two types of stock mutual funds. The first is an actively managed fund in which the portfolio manager seeks outstanding performance through the selection of the appropriate stocks to be included in the portfolio. Passive management is followed by index funds that are very different from actively managed funds. Their goal is to match or track the performance of different indexes. The first index fund was introduced in 1976 by the Vanguard Group.",
+    "sectionPath": "Learning Outcome > 8.3. Stock Mutual Funds",
+    "chunkIndex": 120,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "performance of different indexes. The first index fund was introduced in 1976 by the Vanguard Group.\n\nThere are several major differences between actively managed funds and index funds. First, management fees for actively managed funds are higher than for index funds. The higher fees for actively managed funds reflect its goal to outperform an index, whereas the index fund simply aims to match the return on the index. Higher fees are required to pay for the research conducted to actively select securities. A second difference is that the level of trading in an actively managed fund is much higher than in an index fund, which depending on the jurisdiction, has tax implications. Mutual funds are often required to distribute all income and capital gains realized in the portfolio, so the actively managed fund tends to have more opportunity to realize capital gains. This results in higher taxes relative to an index fund, which uses a buy-and-hold strategy. Consequently, there is less buying and selling in an index fund and less likelihood of realizing capital gains distributions.",
+    "sectionPath": "Learning Outcome > 8.3. Stock Mutual Funds",
+    "chunkIndex": 121,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Hybrid or balanced funds are mutual funds that invest in both bonds and stocks. These types of funds represent a small fraction of the total investment in US mutual funds but are more common in Europe. These types of funds, however, have gained popularity with the growth of lifecycle funds. Lifecycle or Target Date funds manage the asset mix based on a desired retirement date. For example, if an investor is 40 years old in 2019 and planned to retire at the age of 67, he could invest in a mutual fund with a target date of 2046 and the fund would manage the appropriate asset mix over the next 27 years. In 2019 it might be 90 percent invested in shares and 10 percent in bonds. As time passes, however, the fund would gradually change the mix of shares and bonds to reflect the appropriate mix given the time to retirement.",
+    "sectionPath": "Learning Outcome > 8.4. Hybrid/Balanced Funds",
+    "chunkIndex": 122,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe mutual funds and compare them with other pooled investment products\nA fund management service for institutions or individual investors with substantial assets is the separately managed account (SMA), which is also commonly referred to as a “managed account,” “wrap account,” or “individually managed account.” \n\nSMAs are managed exclusively for the benefit of a single individual or institution. Unlike a mutual fund, the assets of an SMA are owned directly by the individual or institution. The main disadvantage of an SMA is that the required minimum investment is usually much higher than with a mutual fund.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 123,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ge of an SMA is that the required minimum investment is usually much higher than with a mutual fund.\n\nLarge institutional investors are generally the dominant users of SMAs. SMAs enable asset managers to implement an investment strategy that matches an investor’s specific objectives, portfolio constraints, and tax considerations, where applicable. For example, a public pension plan investing in an asset manager’s large value equity strategy might have a socially responsible investment preference. In this case, the plan sponsor may wish to exclude certain industries, such as tobacco and defense, while also including additional companies that are deemed favorable according to other environmental, social, and governance (ESG) considerations.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 124,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Exchange-traded funds (ETFs) are investment funds that trade on exchanges (similar to individual stocks) and are generally structured as open-end funds. ETFs represent one of the fastest-growing investment products in the asset management industry. According to BlackRock, global ETF assets increased from US$428 billion in 2005 to US$4.9 trillion as of June 2018. Long-term investors—both institutional and retail—use ETFs in building a diversified asset allocation. While ETFs are structured similarly to open-end mutual funds, some key differences exist between the two products. One difference relates to transaction price. Because they are traded on exchanges, ETFs can be transacted (and are priced) intraday. That is, ETF investors buy the shares from other investors just as if they were buying or selling shares of stock. ETF investors can also short shares or purchase the shares on margin. In contrast, mutual funds typically can be purchased or sold only once a day, and short sales or purchasing shares on margin is not allowed. Mutual fund investors buy the fund shares directly from the fund, and all investments are settled at the net asset value. In practice, the market price of the ETF is likely to be close to the net asset value of the underlying investments.",
+    "sectionPath": "Learning Outcome > 9.1. Exchange-Traded Funds",
+    "chunkIndex": 125,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "market price of the ETF is likely to be close to the net asset value of the underlying investments.\n\nOther key differences between ETFs and mutual funds relate to transaction costs and treatment of dividends and the minimum investment amount. Dividends on ETFs are paid out to the shareholders whereas mutual funds usually reinvest the dividends. Finally, the minimum required investment in ETFs is usually smaller than that of mutual funds.",
+    "sectionPath": "Learning Outcome > 9.1. Exchange-Traded Funds",
+    "chunkIndex": 126,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Hedge funds are private investment vehicles that typically use leverage, derivatives, and long and short investment strategies. The origin of hedge funds can be traced back as far as 1949 to a fund managed by A.W. Jones & Co. It offered a strategy of a non-correlated offset to the “long-only” position typical of most portfolios. Since then, the hedge fund industry has grown considerably, with global hedge fund assets totaling US$3.3 trillion as of May 2017. \n\nHedge fund investment strategies are diverse and can range from specific niche strategies (e.g., long–short financial services) to global multi-strategy approaches. Consequently, hedge funds are often used by investors for portfolio diversification purposes. In general, hedge funds share a few distinguishing characteristics:",
+    "sectionPath": "Learning Outcome > 9.2. Hedge Funds",
+    "chunkIndex": 127,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "tfolio diversification purposes. In general, hedge funds share a few distinguishing characteristics:\n\n• Short selling: Many hedge funds implement short positions directly or synthetically using such derivatives as options, futures, and credit default swaps.\n\n• Absolute return seeking: Hedge funds often seek positive returns in all market environments.\n\n• Leverage: Many hedge funds use financial leverage (bank borrowing) or implicit leverage (using derivatives). The use and amount of leverage are dependent on the investment strategy being implemented.\n\n• Low correlation: Some hedge funds have historically exhibited low return correlations with traditional equity and/or fixed-income asset classes.",
+    "sectionPath": "Learning Outcome > 9.2. Hedge Funds",
+    "chunkIndex": 128,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "rically exhibited low return correlations with traditional equity and/or fixed-income asset classes.\n\n• Fee structures: Hedge funds typically charge two distinct fees: a traditional asset-based management fee (AUM fee) and an incentive (or performance) fee in which the hedge fund earns a portion of the fund’s realized capital gains.17 Hedge funds have traditionally charged management fees of 2% and incentive fees of up to 20%, although there has been downward pressure on those fees amid increased competition and the availability of competing products.\n\nHedge funds are not readily available to all investors. They typically require a high minimum investment and often have restricted liquidity by allowing only periodic (e.g., quarterly) withdrawals or having a long fixed-term commitment.",
+    "sectionPath": "Learning Outcome > 9.2. Hedge Funds",
+    "chunkIndex": 129,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "Private equity funds and venture capital funds are alternative funds that seek to buy, optimize, and ultimately sell portfolio companies to generate profits. As of December 2017, assets under management in the private equity industry totaled US$3.1 trillion, a historical high point.18 Most private equity and venture capital funds have a lifespan of approximately 7–10 years (but usually subject to contractual extensions). Unlike most traditional asset managers that trade in public securities, private equity and venture firms often take a “hands-on” approach to their portfolio companies through a combination of financial engineering (e.g., realizing expense synergies, changing capital structures), installment of executive management and board members, and significant contributions to the development of a target company’s business strategy. The final investment stage, often referred to as the “exit” or “harvesting” stage, occurs when a private equity or venture capital fund divests its portfolio companies through a merger with another company, the acquisition by another company, or an initial public offering (IPO).",
+    "sectionPath": "Learning Outcome > 9.3. Private Equity and Venture Capital Funds",
+    "chunkIndex": 130,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "erger with another company, the acquisition by another company, or an initial public offering (IPO).\n\nAs with most alternative funds, the majority of private equity and venture capital funds are structured as limited partnerships. These limited partnership agreements exist between the fund manager, called the general partner (GP), and the fund’s investors, called limited partners (LPs). The funds generate revenue through several types of fees:\n\n• Management fees: Fees are based on committed capital (or sometimes net asset value or invested capital) and typically range from 1–3% annually. Sometimes these fees step down several years into the investment period of a fund.",
+    "sectionPath": "Learning Outcome > 9.3. Private Equity and Venture Capital Funds",
+    "chunkIndex": 131,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "om 1–3% annually. Sometimes these fees step down several years into the investment period of a fund.\n\n• Transaction fees: Fees are paid by portfolio companies to the fund for various corporate and structuring services. Typically, a percentage of the transaction fee is shared with the LPs by offsetting the management fee.\n\n• Carried interest: Carried interest is the GP’s share of profits (typically 20%) on sales of portfolio companies. Most GPs do not earn the incentive fee until LPs have recovered their initial investment.\n\n• Investment income. Investment income includes profits generated on capital contributed to the fund by the GP.",
+    "sectionPath": "Learning Outcome > 9.3. Private Equity and Venture Capital Funds",
+    "chunkIndex": 132,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "• A portfolio approach to investing could be preferable to simply investing in individual securities.\n\n• The problem with focusing on individual securities is that this approach may lead to the investor “putting all her eggs in one basket.”\n\n• Portfolios provide important diversification benefits, allowing risk to be reduced without necessarily affecting or compromising return.\n\n• Understanding the needs of your client and preparing an investment policy statement represent the first steps of the portfolio management process. Those steps are followed by asset allocation, security analysis, portfolio construction, portfolio monitoring and rebalancing, and performance measurement and reporting.",
+    "sectionPath": "Summary",
+    "chunkIndex": 133,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "folio construction, portfolio monitoring and rebalancing, and performance measurement and reporting.\n\n• Types of investors include individual and institutional investors. Institutional investors include defined benefit pension plans, endowments and foundations, banks, insurance companies, and sovereign wealth funds.\n\n• The asset management industry is an integral component of the global financial services sector. Asset managers offer either active management, passive management, or both. Asset managers are typically categorized as traditional or alternative, although the line between traditional and alternative has blurred.",
+    "sectionPath": "Summary",
+    "chunkIndex": 134,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  },
+  {
+    "text": "ed as traditional or alternative, although the line between traditional and alternative has blurred.\n\n• Three key trends in the asset management industry include the growth of passive investing, “big data” in the investment process, and robo-advisers in the wealth management industry.\n\n• Investors use different types of investment products in their portfolios. These include mutual funds, separately managed accounts, exchange-traded funds, hedge funds, and private equity and venture capital funds.",
+    "sectionPath": "Summary",
+    "chunkIndex": 135,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview"
+  }
+]

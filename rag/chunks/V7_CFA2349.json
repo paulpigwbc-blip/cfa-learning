@@ -1,0 +1,1010 @@
+[
+  {
+    "text": "An earlier lesson established a derivative as a financial instrument that derives its performance from an underlying asset, index, or other financial variable, such as equity price volatility. Primary derivative types include a firm commitment in which a predetermined amount is agreed to be exchanged between counterparties at settlement and a contingent claim in which one of the counterparties determines whether and when the trade will settle. The following lessons define and compare the basic features of forward commitments and contingent claims and explain how to calculate their values at maturity.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "nt claims and explain how to calculate their values at maturity.\n\n[Figure: Learning Module Overview]\n\n• Forwards, futures, and swaps represent firm commitments, or derivative contracts that require counterparties to exchange an underlying in the future based on an agreed-on price.\n\n• Forwards are a flexible over-the-counter (OTC) derivative instrument, while futures are standardized and traded on an exchange with a daily settlement of contract gains and losses.\n\n• Swap contracts are a firm commitment to exchange a series of cash flows in the future. Interest rate swaps are the most common type and involve the exchange of fixed interest payments for floating interest payments.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "most common type and involve the exchange of fixed interest payments for floating interest payments.\n\n• Option contracts are contingent claims in which one of the counterparties determines whether and when a trade will settle. The option buyer pays a premium to the seller for the right to transact the underlying in the future at a pre-agreed exercise price.\n\n• Option contract payoff and profit profiles are non-linear as the underlying price changes, as opposed to firm commitments, such as forwards, futures, and swaps, which are linear in underlying price changes.\n\n• Market participants often create similar exposures to an underlying using firm commitments and contingent claims, although these derivative instrument types involve different payoff and profit profiles.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ent claims, although these derivative instrument types involve different payoff and profit profiles.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following statements correctly describes a difference between a forward contract and a futures contract?\n\n• A forward contract sets an agreed-on price for buyer and seller, while a futures contract does not.\n\n• A forward contract sets an agreed-on transaction date for the seller to deliver the underlying to the buyer, while a futures contract does not.\n\n• A forward contract does not require daily settlement of gains and losses, while a futures contract does.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "act does not require daily settlement of gains and losses, while a futures contract does.\n\nSolution:\n\nC is correct. Futures contracts require daily settlement through the exchange clearinghouse mark-to-market process. Forward contracts are settled at their maturity date, although the two parties to the contract may customize alternative settlement procedures. A is incorrect because both forward and futures contracts set an agreed-on price for a future transaction. B is incorrect because both forwards and futures contracts include a maturity date when the underlying will be exchanged.\n\n• Identify which example fits each of the following firm commitments:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "underlying will be exchanged.\n\n• Identify which example fits each of the following firm commitments:\n\n| A. Futures contract purchaser | 1. Agrees to make a single exchange in the future at a pre-agreed price under an OTC contract |\n| --- | --- |\n| B. Forward contract seller | 2. Agrees to a single exchange in the future based on standardized terms set by an exchange |\n| C. Fixed-rate payer on an interest rate swap | 3. Agrees to a series of exchanges of interest fixed for floating interest payments |\nSolution:\n\n1. B is correct. A forward contract seller agrees to make a single exchange in the future at a pre-agreed price under an OTC contract.\n\n2. A is correct. A futures contract purchaser agrees to a single exchange in the future based on standardized terms set by an exchange.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "purchaser agrees to a single exchange in the future based on standardized terms set by an exchange.\n\n3. C is correct. A fixed-rate payer on an interest rate swap agrees to a series of exchanges of fixed for floating interest payments.\n\n• Identify which example fits each of the following contingent claims:\n\n| A. Put option purchaser | 1. Seeks to gain from an increase in the underlying price |\n| --- | --- |\n| B. Call option purchaser | 2. Allows the option to expire at maturity of the underlying price is above the exercise price |\n| C. Both a put option purchaser and a call option purchaser | 3. Pays an option premium to the option seller when the contract is agreed on |\nSolution:\n\n1. B is correct. A call option purchaser seeks to gain from an increase in the underlying price.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "n:\n\n1. B is correct. A call option purchaser seeks to gain from an increase in the underlying price.\n\n2. A is correct. A put option purchaser will allow an option to expire at maturity without exercise if the underlying price is above the exercise price.\n\n3. C is correct. Both a put option purchaser and a call option purchaser will pay a premium to the option seller when the option contract is executed.\n\n• An option to buy an underlying security at an exercise price of USD45 in three months trades at a premium of USD6. After three months, the underlying trades at USD50. Which of the following responses correctly describes the profit/loss position of the option buyer and seller?\n\n• Option buyer earns USD5 profit, and option seller earns USD5 loss.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "f the option buyer and seller?\n\n• Option buyer earns USD5 profit, and option seller earns USD5 loss.\n\n• Option buyer earns USD1 loss, and option seller earns USD1 profit.\n\n• Option buyer earns USD5 profit, and option seller earns USD0.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "eller earns USD1 profit.\n\n• Option buyer earns USD5 profit, and option seller earns USD0.\n\nSolution:\n\nB is correct. The option buyer’s position generates a payoff of USD5, equal to max(0, 50 – 45). The option buyer paid USD6 to buy the option position, and this cash flow more than offsets the positive payoff. Thus, the option buyer’s overall profit is a loss of USD1 (i.e., 5 – 6). For the option seller, the option position creates a negative payoff of –USD5, equal to –max(0, 50 – 45). However, the option seller received the option premium of USD6, so the overall profit is USD1 (i.e., 6 – 5). A is incorrect because the USD5 amount reflects the option payoff only, not profits and losses accounting for the option premium. C is incorrect because the buyer’s profit incorrectly states the payoff only to the option position, not the profit. The seller’s profit would be correct only if the underlying traded at 51, not 50.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "n, not the profit. The seller’s profit would be correct only if the underlying traded at 51, not 50.\n\n• A put option buyer earns a positive profit in which of the following conditions?\n\n• The price of the underlying at option expiration is less than the option’s exercise price.\n\n• The price of the underlying at option expiration is greater than the option’s exercise price.\n\n• The price of the underlying is less than the option’s exercise price minus the option’s premium.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ce of the underlying is less than the option’s exercise price minus the option’s premium.\n\nSolution:\n\nC is correct. For a put option buyer to earn a positive profit, the underlying price must be sufficiently below the put option’s exercise price such that (1) the put option can be exercised with a positive payoff and (2) the positive payoff is greater than the option premium paid. Thus, only if the underlying price falls below the exercise price minus the premium can this occur. A is incorrect because this condition only implies a positive payoff on the option but would include prices at which the payoff is not greater than the premium. B is incorrect because the put option would be out of the money and would generate zero payoff.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ium. B is incorrect because the put option would be out of the money and would generate zero payoff.\n\n• Which of the following positions on the same underlying benefit from opposite price movements in an underlying?\n\n• Long forward contract, short put option\n\n• Short forward contract, long put option\n\n• Short forward contract, short put option\n\nSolution:\n\nC is correct. A short forward position benefits as the underlying price declines, while a short put benefits only when the underlying price increases. A is incorrect because both a long forward and a short put benefit from underlying price increases. B is incorrect because both a short forward and a long put option benefit from underlying price decreases.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define forward contracts, futures contracts, swaps, options (calls and puts), and credit derivatives and compare their basic characteristics\nForwards, futures, and swaps are the most common derivative contracts which represent a firm commitment. This firm commitment is an obligation of both counterparties to perform under the terms of the derivative contract. Key common features of this type of derivative include the following:\n\n• A specific contract size\n\n• A specific underlying\n\n• One or more exchanges of cash flows or underlying on a specific future date or dates\n\n• Exchange(s) based on a pre-agreed price\n\nDespite their similarities, forwards, futures, and swaps each have different features, which are the subject of this lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "es, forwards, futures, and swaps each have different features, which are the subject of this lesson.\n\nA forward contract is an over-the-counter (OTC) derivative in which two counterparties agree that one counterparty, the buyer, will purchase an underlying from the other counterparty, the seller, in the future at a pre-agreed fixed price. As noted earlier, OTC derivatives offer greater flexibility and customization than exchange-traded derivatives (ETD), but also usually involve more counterparty risk. Forward contracts are advantageous for derivative end users seeking to hedge an existing or forecasted underlying exposure based on specific terms. For example, an importer may enter a forward contract to buy the foreign currency needed to satisfy the commercial terms of a future goods delivery contract. Forward contracts are more flexible as to the size, underlying details, maturity, and/or credit terms than a similar ETD. A forward contract buyer has a long position and will therefore benefit from price appreciation of the underlying over the life of the contract.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "and will therefore benefit from price appreciation of the underlying over the life of the contract.\n\nTo gain a better understanding of forwards, we must examine their payoff profile. Assume a forward contract is agreed at time t = 0 and matures at time T. At time t = 0, the counterparties do not exchange a payment upfront but, rather, agree on delivery of the underlying at time T for a forward price of F0(T). The subscript refers to the date on which the underlying price in the future is set (t = 0), and the T in parentheses refers to the date of exchange (t = T). The spot price of the underlying at time T is ST. Exhibit 1 shows the payoff from the forward buyer’s perspective, which is a long forward position. Note that the payoff equals the profit, as no upfront payment is made.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "h is a long forward position. Note that the payoff equals the profit, as no upfront payment is made.\n\n[Figure: Exhibit 1: Long Forward (Forward Buyer) Payoff Profile]\n [Figure: A linear function graph of spot price on x-axis with respect to profit or pay off on y-axis. Upward sloping slanting profit line passes from fourth quadrant to first quadrant through F sub 0 of T on x-axis. ] \n| Outcome | Buyer Payoff | Seller Payoff |\n| --- | --- | --- |\n| ST > F 0(T) | [ST – F0(T)] > 0 | [F 0(T) - ST ] < 0 |\n| ST < F 0(T) | [ST – F0(T)] < 0 | [F 0(T) - ST ] > 0 |\nThe symmetric payoff profile shown in Exhibit 1 is a common feature of firm commitments. Since the derivative price is a linear function of the underlying, firm commitments are also referred to as linear derivatives. At time T, the transaction is settled based on the difference between the forward price, F0(T), and the underlying price of ST, or [ST – F0(T)] from the buyer’s perspective. That is, the buyer realizes a gain if she is able to take delivery of the underlying at a market value, ST, that exceeds the pre-agreed price, F0(T). If the forward price exceeds the current market value [F0(T) > ST], the buyer realizes a loss and must either take delivery of an asset at a loss of [F0(T) – ST] or pay the seller this amount in cash. Forward contracts usually involve a single exchange in the future, as in Example 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "amount in cash. Forward contracts usually involve a single exchange in the future, as in Example 1.\n\n[Figure: Example 1]\nForward Gold PurchaseAn investor, Procam Investments, enters a cash-settled forward contract with a financial intermediary to buy 100 ounces of gold at a forward price, F0(T), of $1,792.13 per ounce in three months.\n\n• Today’s spot gold price (S0) is $1,770 per ounce.\n\n• At contract maturity, the gold price (ST) is $1,780.50 per ounce.\n\n• The payoff, ST – F0(T), is –$11.63 = $1,780.50 – $1,792.13 per ounce.\n\n• Procam (the buyer) must pay the financial intermediary (the seller) $1,163 (= 100 × $11.63) to settle the forward contract at maturity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ancial intermediary (the seller) $1,163 (= 100 × $11.63) to settle the forward contract at maturity.\n\n [Figure: Forward contracts at t = 0 and t = T between Procam Investments and financial intermediary. At t = 0, 100 ounces of gold at price for USD 1,792.13 per ounce and at t = T, 100 ounces of gold, S sub T times 100 ounces = USD 178,050. ] Expand / Collapse Extended DescriptionOn left, at time t = 0, agree to exchange underlying for F sub 0 of T at time t = T. Contract between financial intermediary and Procam investments for 100 ounces of gold and USD 1792.13 per ounce F sub 0 of T. On right, at t =T, underlying is delivered at a price of F sub 0 of T. Through an upward arrow, financial intermediary offers 100 ounces of gold, S sub T times 100 ounces = USD178,050 to financial intermediary, which gives F sub 0 of T times 100 ounces = USD179,213 to Procam.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "78,050 to financial intermediary, which gives F sub 0 of T times 100 ounces = USD179,213 to Procam.\n\nThe contract may specify either the actual delivery of the underlying or a cash settlement. The settlement amount is equal to [ST – F0(T)] from a buyer’s perspective and –[ST – F0(T)] = [F0(T) – ST] from a seller’s perspective. Note that a buyer would have to pay S0 at t = 0 and realize a return of (ST – S0) at time T in order to create a similar exposure to the long forward position in the cash market.\n\n[Figure: Question Set]\nForwards\n• Describe a scenario in which a forward contract has cash settlement of zero at maturity and neither counterparty has defaulted.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "contract has cash settlement of zero at maturity and neither counterparty has defaulted.\n\nSolution:\n\nA forward contract will have a cash settlement of zero at maturity if ST = F0(T) or the payoff from the buyer’s perspective is [ST – F0(T)] = 0. This is often referred to as the breakeven point for the forward contract for both buyer and seller in the absence of transaction costs and is visually represented by the x-axis intercept of the profit line in Exhibit 1.\n\n• Determine the correct answers to fill in the blanks: An oil producer enters a derivative contract with an investor to sell 1,000 barrels of oil in two months at a forward price of $64 per barrel. If the spot oil price at maturity is $58.50 per barrel, the investor realizes a __________ at maturity equal to __________.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "is $58.50 per barrel, the investor realizes a __________ at maturity equal to __________.\n\nSolution:\n\nAn oil producer enters a derivative contract with an investor to sell 1,000 barrels of oil in two months at a forward price of $64 per barrel. If the spot oil price at maturity is $58.50 per barrel, the investor realizes a loss at maturity equal to $5,500.\n\nThe oil forward price, F0(T), under the contract equals $64 per barrel.\n\nAt contract maturity, the spot oil price (ST) is $58.50 per barrel.\n\n• Investor payoff per barrel:\n\n[ST – F0(T)] = $58.50 – $64.00 = –$5.50 per barrel.\n\n• Total amount the investor pays the oil producer to settle the forward contract for 1,000 barrels at maturity:\n\n1,000 × $5.50 = $5,500.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "oil producer to settle the forward contract for 1,000 barrels at maturity:\n\n1,000 × $5.50 = $5,500.\n\n• Identify the most likely forward contract participants that correspond to the following statements:\n\n| A. forward contract purchaser | 1. Seeks to benefit from underlying price depreciation |\n| --- | --- |\n| B. Forward contract seller | 2. Realizes a gain if the initial spot price of the underlying, S 0, exceelds the forward price of F 0(T) |\n| C. Neither a forward contract purchaser nor a seller | 3. Receives a positive payoff at maturity if the spot price, ST , exceeds the forward price of F 0(T) |\nSolution:\n\n1. The correct answer is B. A forward seller pays [F0(T) – ST] to the forward contract buyer at maturity and therefore benefits as the underlying spot price ST declines over time.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ontract buyer at maturity and therefore benefits as the underlying spot price ST declines over time.\n\n2. The correct answer is C. Neither the buyer nor the seller of a forward contract realizes a gain if the initial spot price, S0, exceeds the forward price of F0(T), as settlement is based on the future spot price, ST.\n\n3. The correct answer is A. The forward contract buyer realizes a gain at maturity if ST > F0(T).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define forward contracts, futures contracts, swaps, options (calls and puts), and credit derivatives and compare their basic characteristics\nFutures contracts are forward contracts with standardized sizes, dates, and underlyings that trade on futures exchanges. Futures markets offer both greater liquidity and protection against loss by default by combining contract uniformity with an organized market with rules, regulations, and a central clearing facility.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ntract uniformity with an organized market with rules, regulations, and a central clearing facility.\n\nThe futures contract buyer creates a long exposure to the underlying by agreeing to purchase the underlying at a later date at a pre-agreed price. The seller makes the opposite commitment, creating a short exposure to the underlying by agreeing to sell the underlying asset in the future at an agreed-on price. This agreed-on price is called the futures price, f0(T). The frequency of futures contract maturities, contract sizes, and other details are established by the exchange based on buyer and seller interest.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ontract sizes, and other details are established by the exchange based on buyer and seller interest.\n\nThe most important feature of futures contracts is the daily settlement of gains and losses and the associated credit guarantee provided by the exchange through its clearinghouse. At the end of each day, the clearinghouse engages in a practice called mark to market (MTM), also known as the daily settlement. The clearinghouse determines an average of the final futures trading price of the day and designates that price as the end-of-day settlement price. All contracts are then said to be marked to the end-of-day settlement price.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "f-day settlement price. All contracts are then said to be marked to the end-of-day settlement price.\n\nAs with forward contracts, no cash is exchanged when a futures contract is initiated by a buyer or seller. However, each counterparty must deposit a required minimum sum (or initial margin) into a futures margin account held at the exchange that is used by the clearinghouse to settle the daily mark to market. Futures contracts must be executed with specialized financial intermediaries that clear and settle payments at the exchange on behalf of counterparties, as shown in Example 2.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "s that clear and settle payments at the exchange on behalf of counterparties, as shown in Example 2.\n\n[Figure: Example 2]\nPurchase of a Gold Futures Contract [Figure: A trade initiation process between Procam Investments and financial intermediary for 100 ounces of gold at USD 1792.13 per ounce, which is the initial margin. This is exchanged at the London Metals Exchange (LME). ] Expand / Collapse Extended DescriptionA diagram has Procam Investments on left, financial intermediary in the center and London Metals Exchange at the right. Procam Investments deposits, USD1792.13 per ounce, which is the initial margin, to London Metals Exchange on right through a financial intermediary. This is exchanged for 100 ounces of gold from London Metals Exchange that passes to Procam Investments through a financial intermediary.As in  Example 1, Procam Investments enters a cash-settled contract to buy 100 ounces of gold at a price of $1,792.13 per ounce in three months. Instead of the forward in  Example 1, Procam purchases a futures contract [f0(T) = $1,792.13] on the exchange via a financial intermediary. London Metals Exchange rules require an initial cash margin of $4,950 per gold contract (100 ounces) sold or purchased:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "nge rules require an initial cash margin of $4,950 per gold contract (100 ounces) sold or purchased:\n\n• Procam deposits $4,950 in required initial margin with the exchange.\n\n• Today’s spot gold price (S0) is $1,770 per ounce, and the opening gold futures price, f0(T), is $1,792.13 per ounce.\n\n• At today’s close, the gold futures price, f1(T), settles at $1,797.13 per ounce.\n\n• Procam realizes a $500 MTM gain, or $5 per ounce × 100 ounces. It receives a $500 futures margin account deposit from the clearinghouse.\n\n• Procam’s futures margin account has an ending balance for the day of $5,450, or $4,950 initial margin plus the $500 MTM gain.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ccount has an ending balance for the day of $5,450, or $4,950 initial margin plus the $500 MTM gain.\n\nEach futures contract specifies a maintenance margin, or minimum balance set below the initial margin, that each contract buyer and seller must hold in the futures margin account from trade initiation until final settlement at maturity. The clearinghouse moves funds daily between the buyer and seller margin accounts, crediting the accounts of those with mark to market gains and charging those with mark-to-market losses.\n\nFor example, London Metals Exchange rules require a maintenance margin of $4,500 per 100-ounce gold contract sold or purchased. Now consider the seller of a futures contract with a position that offsets that of Procam in Example 2.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "consider the seller of a futures contract with a position that offsets that of Procam in Example 2.\n\n• Seller deposits $4,950 in required initial margin with the exchange.\n\n• Today’s opening gold futures price, f0(T), is $1,792.13 per ounce.\n\n• At the close, the gold futures price, f1(T), settles at $1,797.13 per ounce.\n\n• Seller realizes a $500 MTM loss, or $5 per ounce × 100 ounces; $500 is deducted from its futures margin account by the clearinghouse.\n\n• Seller’s futures margin account has an ending balance of $4,450, or $4,950 initial margin less the $500 MTM loss.\n\n• Seller’s margin account is $50 below the required maintenance margin ($4,450 – $4,500) = –$50",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ss.\n\n• Seller’s margin account is $50 below the required maintenance margin ($4,450 – $4,500) = –$50\n\nThe seller receives a margin call, or request to immediately deposit funds to return the account balance to the initial margin. The seller must deposit $500 in order to bring the margin account back to the $4,950 initial margin. The amount required to replenish the futures margin account is sometimes referred to as variation margin. If a counterparty fails to meet the margin call, it must close out the contract as soon as possible and cover any additional losses. If the counterparty cannot meet its obligations, the clearinghouse provides a guarantee that it will cover the loss itself by maintaining an insurance fund. Exhibit 2 shows the futures margining and settlement process, where f0(T) is the futures price at inception and ft(T) represents the futures price on day t.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "cess, where f0(T) is the futures price at inception and ft(T) represents the futures price on day t.\n\n[Figure: Exhibit 2: Futures Margin and Settlement Process]\n [Figure: A future margin and settlement process at different times, t = 0, daily and T. Long futures position followed by financial intermediaries/exchanges with different rules. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "and T. Long futures position followed by financial intermediaries/exchanges with different rules. ]\n\nExpand / Collapse Extended Descriptiont = 0, long futures position with post initial margin followed through downward arrow toward financial intermediary or exchange. At daily t, long futures position with margin movement due to MTM change, f sub t of T minus f sub t minus 1 of T, followed through a double sided arrow toward financial intermediary. t = T, long futures position with settlement totals f sub T of T minus f sub 0 of T = S sub T minus f sub 0 of T, followed through a double sided arrow toward financial intermediary.Exchanges reserve the right to impose more strict requirements than standard futures margin account rules to limit potential losses from counterparty default. For example, for large positions or a significant increase in price volatility of the underlying, an exchange may increase required margins and/or make margin calls on an intraday basis. Some futures contracts also limit daily price changes. These rules, called price limits, establish a band relative to the previous day’s settlement price within which all trades must occur. If market participants wish to trade at a price outside these bands, trading stops until two parties agree on a trade at a price within the prescribed range. In other cases, exchanges use what is called a circuit breaker to pause intraday trading for a brief period if a price limit is reached.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "s called a circuit breaker to pause intraday trading for a brief period if a price limit is reached.\n\nSimilar to forward contracts, final settlement at maturity for futures contracts is based on the difference between the futures price, f0(T), and the underlying price of ST, or [ST – f0(T)] from the buyer’s perspective. Because Procam has agreed to purchase gold now (at t = T) valued at $1,780.50 per ounce at a price of $1,792.13 per ounce, it owes $11.63 per ounce, or $1,163 [($1,780.50 – $1,792.13) × 100 oz.] under both the forward from  Example 1 and this futures contract. The net payoff profile shown in  Exhibit 1 is the same for a futures contract as for a forward assuming they have the same maturity date, with the difference being the timing of the cash flows due to the daily futures contract mark-to-market settlement, as shown in Example 3.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "f the cash flows due to the daily futures contract mark-to-market settlement, as shown in Example 3.\n\n[Figure: Example 3]\nFinal Settlement of a Gold Futures Contract [Figure: A final settlement process in which Procam Investments settles final daily settlement with London Metals Exchange through a financial intermediary. A return of margin also takes place through London Metals Exchange to Procam Investments.  ] Expand / Collapse Extended DescriptionProcam Investments on left passes toward financial intermediary in center with a calculation, plus or minus final daily settlement, f sub T of T minus f sub t minus 1 of T. The financial intermediary in center is followed by London Metals Exchange on right with same calculation. A return of margin is passed over from London Metals Exchange to financial intermediary and then to Procam Investments. For purposes of exposition, we compress the three months of gold futures price changes from Example 2 into six days of trading in the following spreadsheet:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "of gold futures price changes from Example 2 into six days of trading in the following spreadsheet:\n\n[Figure: Exhibit 3]\n\n| Procam’s Futures Margin Account |\n| --- |\n| Gold Contract | 100 | ounces |\n| # of Contracts | 1 |  |\n| Initial Futures Price f 0(T) | $1,792.13 | per ounce |\n| Initial Position Value | $179,213 |  |\n| Initial Margin | $4,950 |  |\n| Maintenance Margin | $4,500 |  |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ial Position Value | $179,213 |  |\n| Initial Margin | $4,950 |  |\n| Maintenance Margin | $4,500 |  |\n\n| Day | Futures Price | Day Gain (Loss) | Total Gain (Loss) | Margin Balance | Margin Call |\n| --- | --- | --- | --- | --- | --- |\n| T – 6 | $1,792.13 |  |  | $4,950 |  |\n| T – 5 | $1,797.13 | $500 | $500 | $5,450 | — |\n| T – 4 | $1,786.25 | ($1,088) | ($588) | $4,362 | $588 |\n| T – 3 | $1,782.19 | ($406) | ($994) | $4,544 | — |\n| T – 2 | $1,777.45 | ($474) | ($1,468) | $4,070 | $880 |\n| T – 1 | $1,779.50 | $205 | ($1,263) | $5,155 | — |\n| T | $1,780.50 | $100 | ($1,163) | $5,255 | $1,468 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "1 | $1,779.50 | $205 | ($1,263) | $5,155 | — |\n| T | $1,780.50 | $100 | ($1,163) | $5,255 | $1,468 |\n\n| Procam’s Results from the Futures Contract |\n| --- |\n| Gold Contract | 100 |\n| # of Contracts | 1 |\n| Initial Futures Price f 0(T) | $1,792.13 |\n| Initial Position Value | $179,213 |\n| Total Gain (Loss) | ($1,163) |\n| Final Futures Price FT (T) | $1,780.50 |\n| Final Position Value | $178,050 |\n| Sum of Margin Calls | $1,468 |\n| Beginning less Ending Margin Balance | ($305) |\n| Total Payments to Margin Account | $1,163 |\nAs the gold futures price, f0(t), falls and the margin balance drops below the $4,500 maintenance margin minimum over time, Procam must immediately replenish its balance to the $4,950 initial margin each time this occurs:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "e, Procam must immediately replenish its balance to the $4,950 initial margin each time this occurs:\n\n• On Day T – 4, gold futures fall $10.88 per ounce ($1,797.13 – $1,786.25). Procam’s balance falls $1,088 (100 × $10.88) to $4,362 ($5,450 – $1,088). Procam faces a margin call of $588 ($4,950 – $4,362).\n\n• On Day T – 2, gold futures fall $4.74 per ounce ($1,782.19 – $1,777.45). Procam’s balance falls $474 (100 × $4.74) to $4,070 ($4,544 – $474). Procam faces a margin call of $880 ($4,950 – $4,070).\n\nOn the final trading day, Procam has paid a total of $1,468 ($588 + $880) in margin calls and its futures margin account balance is $5,155, or $205 in excess of the $4,950 initial margin. Procam has a cumulative MTM loss of $1,263 ($1,468 – $205) at the start of the last trading day.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "in. Procam has a cumulative MTM loss of $1,263 ($1,468 – $205) at the start of the last trading day.\n\n• The prior day’s gold futures settlement price, fT–1(T), is $1,779.50.\n\n• Gold futures rise $1 per ounce on the final trading day to settle at fT(T) = $1,780.50 per ounce, the same as for the forward in  Example 1.\n\n• The daily change in Procam’s margin account is an increase of $100 ($1 per ounce × 100 ounces), bringing the margin account to $5,255.\n\n• Procam’s futures margin balance of $5,255 is returned at settlement for a net return of $305 ($5,255 – $4,950) in margin.\n\n• Procam receives a net return of $305 in margin at settlement for a cumulative loss upon settlement of $1,163 ($305 – $1,468).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "urn of $305 in margin at settlement for a cumulative loss upon settlement of $1,163 ($305 – $1,468).\n\nBoth the forward and futures contracts involve a $1,163 settlement loss, but the forward is fully settled at maturity while the futures contract is settled based on the daily MTM. The time value of money principle suggests that these forward and futures settlements are not equivalent amounts of money, but the differences are small for shorter maturities and low interest rates. Also note that under the forward contract in  Example 1, the financial intermediary bears counterparty risk to Procam for the forward settlement. In practice, financial intermediaries often use collateral arrangements similar to futures margining for forwards or other derivatives to reduce counterparty credit risk.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "s similar to futures margining for forwards or other derivatives to reduce counterparty credit risk.\n\nAt maturity, the number of outstanding contracts, or open interest, is settled via cash or physical delivery. A counterparty may instead choose to enter an offsetting futures contract before expiration to close out a position; for example, a futures contract buyer may simply sell the open contract. The clearinghouse marks the contract to the current price relative to the previous settlement price and closes out the participant’s position.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "e current price relative to the previous settlement price and closes out the participant’s position.\n\nFutures contracts specify whether physical delivery of an underlying or cash settlement occurs at expiration. For example, a commodity futures contract with physical delivery obligates the seller to deliver an underlying asset of a specific type, amount, and quality to a designated location. The buyer must accept and pay for delivery, which ensures that the futures price converges with the spot price at expiration.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "pay for delivery, which ensures that the futures price converges with the spot price at expiration.\n\n[Figure: Question Set]\nFutures\n• Determine the correct answers to fill in the blanks: If a futures contract buyer’s margin account falls below the __________ __________, or minimum balance that each contract buyer and seller must hold in the account from trade initiation until final settlement, the buyer must immediately deposit funds to return the account balance to the __________ __________.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ust immediately deposit funds to return the account balance to the __________ __________.\n\nSolution:\n\nIf a futures contract buyer’s margin account falls below the maintenance margin, or minimum balance that each contract buyer and seller must hold in the account from trade initiation until final settlement, the buyer must immediately deposit funds to return the account balance to the initial margin.\n\n• Describe the mark-to-market process for a futures contract.\n\nSolution:\n\nThe exchange clearinghouse determines an average of the final futures prices of the day and designates that price as the end-of-day settlement price. The daily settlement of gains and losses takes place via each counterparty’s futures margin account.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The daily settlement of gains and losses takes place via each counterparty’s futures margin account.\n\n• Identify these futures contract participants that correspond to the following statements:\n\n| A Futures contract purchaser | 1. Must make a margin deposit at contract initiation and maintain a minimum balance until maturity |\n| --- | --- |\n| B. Futures contract seller | 2. Receives a margin account deposit if the futures price increases on any trading day |\n| C. Both a futures contract purchaser and a seller | 3. Receives a positive payoff if the spot price ST is below the futures price, f 0(T), at maturity |\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "s a positive payoff if the spot price ST is below the futures price, f 0(T), at maturity |\nSolution:\n\n1. The correct answer is C. Both futures contract buyers and sellers must deposit margin and maintain a minimum margin balance (maintenance margin) over the life of a contract.\n\n2. The correct answer is A. The futures contract buyer realizes a mark-to-market gain on any trading day when the futures price increases and receives a corresponding margin account deposit.\n\n3. The correct answer is B. The futures contract seller realizes a positive payoff at maturity if ST < f0(T).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define forward contracts, futures contracts, swaps, options (calls and puts), and credit derivatives and compare their basic characteristics\nA swap is a firm commitment under which two counterparties exchange a series of cash flows in the future. One set of cash flows is typically variable, or floating, and determined by a market reference rate that resets each period. The other cash flow stream is usually fixed or may vary based on a different underlying asset or rate. In this case, we refer to the counterparty paying the variable cash flows as the floating-rate payer (or fixed-rate receiver) and the counterparty paying fixed cash flows as the fixed-rate payer (floating-rate receiver), as shown in Exhibit 4.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "rty paying fixed cash flows as the fixed-rate payer (floating-rate receiver), as shown in Exhibit 4.\n\n[Figure: Exhibit 4: Swap Mechanics]\n [Figure: Swap mechanics in which fixed rate payer, on left, charges a fixed rate to fixed rate receiver on right. Floating rate payer, on right, in turn charges floating market reference rate to floating rate receiver on left. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ayer, on right, in turn charges floating market reference rate to floating rate receiver on left. ]\n\nSwaps and forwards have similar features, such as a start date, a maturity date, and an underlying that are negotiated between counterparties and specified in a contract. Interest rate swaps in which a fixed rate is exchanged for a floating rate are the most common swap contract. For each period in the future, the market reference rate (MRR) paid by the floating-rate payer resets, while the fixed rate (referred to as the swap rate) is constant, as shown in Exhibit 5.\n\n[Figure: Exhibit 5: Swap as a Series of Forward Exchanges]\n [Figure: A process of swaps between the fixed rate payers and floating rate payers at different time periods, t =1, 2 and T with different calculations followed. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "oating rate payers at different time periods, t =1, 2 and T with different calculations followed. ]\n\nExpand / Collapse Extended Descriptiont = 1, fixed rate payer charges fixed rate times notional times period to floating rate payer, who charges MRR for period 1 times notional times period to fixed rate payer. t = 2, fixed rate payer charges fixed rate times notional times period to floating rate payer, who charges MRR for period 2 times notional times period to fixed rate payer. t = T, fixed rate payer charges fixed rate times notional times period to floating rate payer, who charges MRR for period T times notional times period to fixed rate payer. Counterparties usually exchange a net payment on fixed- and floating-rate payments on the swap as in Example 4.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ies usually exchange a net payment on fixed- and floating-rate payments on the swap as in Example 4.\n\n[Figure: Example 4]\nFyleton Investments SwapFyleton Investments has entered a five-year, receive-fixed GBP200 million interest rate swap with a financial intermediary to increase the duration of its fixed-income portfolio. Under terms of the swap, Fyleton has agreed to receive a semiannual GBP fixed rate of 2.25% and pay six-month MRR.\n\n [Figure: Financial intermediary on right followed by leftward arrow pays a fixed rate of 2.25% semiannually to Fyleton Investments on left, which in turn pays six-month MRR to financial intermediary. ] Calculate the first swap cash flow exchange if six-month MRR is set at 1.95%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ancial intermediary. ] Calculate the first swap cash flow exchange if six-month MRR is set at 1.95%.\n\n• The financial intermediary owes Fyleton a fixed cash flow payment of GBP2,250,000 (= GBP200 million × 0.0225/2).\n\n• Fyleton owes the financial intermediary a floating cash flow payment of GBP1,950,000 (= GBP 200 million × 0.0195/2).\n\n• The fixed and floating payments are netted against one another, and the net result is that the financial intermediary pays Fyleton GBP300,000 (= GBP2,250,000 – GBP1,950,000).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "t result is that the financial intermediary pays Fyleton GBP300,000 (= GBP2,250,000 – GBP1,950,000).\n\nThe notional principal is usually not exchanged but, rather, is used for fixed and floating interest payment calculations, as in Example 4. The example demonstrates how an investment manager might use an interest rate swap to change portfolio duration without trading bonds. Issuers often use swaps to alter the exposure profile of a liability, such as a term loan.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ng bonds. Issuers often use swaps to alter the exposure profile of a liability, such as a term loan.\n\nAs with futures and forward contracts, no money is exchanged when a swap contract is initiated. The value of a swap at inception is therefore effectively zero, ignoring transaction costs. In an earlier fixed-income lesson, it was shown that implied forward rates may be derived from spot rates. Forward MRRs may be used to determine the expected future cash flows for the floating leg of an interest rate swap. The swap rate for the fixed leg payments is determined by solving for a constant fixed yield that equates the present value of the fixed and floating leg payments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ng for a constant fixed yield that equates the present value of the fixed and floating leg payments.\n\nAs market conditions change and time passes, the mark-to-market value of a swap will deviate from zero, resulting in a positive MTM to one counterparty and an offsetting negative MTM to the other. Swap credit terms are privately negotiated between counterparties in an over-the-counter agreement and may range from uncollateralized exposure, where each counterparty bears the full default risk of the other, to terms similar to futures margining for one or both counterparties. An event of counterparty default usually triggers swap termination and MTM settlement as for any other debt claim. Centrally cleared swaps between financial intermediaries and a central counterparty (CCP) include margin provisions similar to futures in order to standardize and reduce counterparty risk.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": ") include margin provisions similar to futures in order to standardize and reduce counterparty risk.\n\n[Figure: Question Set]\nSwaps\n• Describe a similarity of and a difference between forward and swap contracts.\n\nSolution:\n\nSimilarities: Both forwards and swaps represent firm commitments with an initial value of zero where cash flows are exchanged in the future at a pre-agreed price.\n\nDifference: Forwards usually involve one future exchange of cash flows, while a swap contract involves more than one exchange of future cash flows.\n\n• Determine the correct answers to fill in the blanks: Under a swap contract, we refer to the counterparty paying the variable cash flows as the ___-___ ___ and the counterparty paying fixed cash flows as the ___-___ ___.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "flows as the ___-___ ___ and the counterparty paying fixed cash flows as the ___-___ ___.\n\nSolution:\n\nUnder a swap contract, we refer to the counterparty paying the variable cash flows as the floating-rate payer (or fixed-rate receiver) and the counterparty paying fixed cash flows as the fixed-rate payer (or floating-rate receiver).\n\n• Identify the interest rate swap participants that correspond to the following statements:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "eiver).\n\n• Identify the interest rate swap participants that correspond to the following statements:\n\n| A. Fixed-rate payer | 1. Makes a payment each interest period based on a market reference rate |\n| --- | --- |\n| B. Floating-rate payer | 2. May face a positive or a negative mark to market over the life of an interest rate swap contract |\n| C. Both a fixed-rate payer and a floating-rate payer | 3. Receives a net payment on the swap for any interest period for which the market reference rate exceeds the fixed rate |\nSolution:\n\n1. The correct answer is B. A floating-rate payer on a swap makes a payment each period based on a market reference rate.\n\n2. The correct answer is C. Both a fixed-rate payer and a floating-rate payer may face a positive MTM or negative MTM on a swap contract.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "xed-rate payer and a floating-rate payer may face a positive MTM or negative MTM on a swap contract.\n\n3. The correct answer is A. A fixed-rate payer (also known as the floating-rate receiver) receives a net payment if the market reference rate exceeds the fixed rate for a given period.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define forward contracts, futures contracts, swaps, options (calls and puts), and credit derivatives and compare their basic characteristics\n\n• ☐ determine the value at expiration and profit from a long or a short position in a call or put option",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 62,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "determine the value at expiration and profit from a long or a short position in a call or put option\n\n• ☐ contrast forward commitments with contingent claims\nContingent claims are a type of ETD or OTC derivative contract in which one of the counterparties has the right to determine whether a trade will settle based on the underlying value. Option contracts are the most common contingent claim. Similar to forwards and futures, options are derivative contracts between a buyer and a seller that specify an underlying, contract size, a pre-agreed execution price, and a maturity date. The option buyer has the right but not the obligation to transact the trade, and the option seller has the obligation to fulfill the transaction as chosen by the option buyer. As a consequence, the payoff to an option buyer is always zero or positive. It can never be negative.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 63,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "s a consequence, the payoff to an option buyer is always zero or positive. It can never be negative.\n\nAssume an option buyer pays a premium (c0) of $5 at t = 0 for the right—but not the obligation—to buy stock S at time T at a pre-agreed price (X) of $30. The option buyer’s decision at maturity depends on the stock price at maturity (ST), as shown in the following two scenarios:",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 64,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "• If ST = $40, the option buyer chooses to exercise the option and buy the stock for X = $30.\n\n• The option buyer gains $10 [(ST – X) = $40 – $30] on the transaction.\n\n• The option buyer realizes a $5 profit [(ST – X) – c0 = ($40 – $30) – $5].",
+    "sectionPath": "Learning Outcomes > 5.1. Scenario 1: Transact (ST > X)",
+    "chunkIndex": 65,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "• If ST = $25, the option buyer chooses not to exercise the option and buy the stock for X = $30.\n\n• The option buyer realizes a $5 loss (c0 = $5).\n\nExhibit 6 shows the option mechanics for the case where the option buyer pays for the right to purchase an underlying stock S at a pre-agreed execution price of X in the future (t = T).\n\n[Figure: Exhibit 6: Call Option Mechanics]\n [Figure: Option mechanics at different time periods between option buyers and sellers. t = 0, underlying sold at upfront premium. t = T, two situations, as per the values of S sub T.]",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 66,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "s. t = 0, underlying sold at upfront premium. t = T, two situations, as per the values of S sub T.]\n\nExpand / Collapse Extended Description At t = 0, option buyer, right to purchase underlying at X at upfront premium to option seller who is obligated to sell underlying at X. At time t = T, there are two situations. First, buyer does not purchase anything when underlying S sub T is less than equal to X. Second, there is a transaction between the buyer and seller when buyer purchases underlying when S sub T is greater than X. The decision to transact the underlying is referred to as an exercise, and the pre-agreed execution price is called the exercise price (or strike price). Option buyers may transact the underlying in the future at their sole discretion at the exercise price, a pre-agreed future spot price that may be above, at, or below the forward price, as shown in an earlier lesson. This right to exercise in the future has a value that is paid upfront to the option seller in the form of an option premium.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 67,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "n the future has a value that is paid upfront to the option seller in the form of an option premium.\n\nOption contract terms, such as the right to buy or sell, exercise price, maturity, and size, may either be agreed on between the counterparties in an over-the-counter transaction or executed on an exchange based on standardized terms. This lesson focuses on European options, or options that may be exercised only at maturity, although other option styles exist. American options, for example, may be exercised at any time from contract inception until maturity. Note the labels “European” and “American” refer not to where these options are used but, rather, to the difference in when they can be exercised.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 68,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "er not to where these options are used but, rather, to the difference in when they can be exercised.\n\nTwo primary option types exist—namely, (1) the right to buy an underlying known as a call option and (2) the right to sell the underlying, or a put option. An option buyer will exercise a call or put option only if it returns a positive payoff. If not exercised, the option expires worthless, and the option buyer’s loss equals the premium paid.\n\nOne factor in an option’s value prior to maturity (t < T) is the option’s exercise value at time t, which is referred to as an option’s intrinsic value.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 69,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "< T) is the option’s exercise value at time t, which is referred to as an option’s intrinsic value.\n\nWe can say a call option is in-the-money at time t if the spot price, St, exceeds X, with an intrinsic value equal to (St – X). Both out-of-the-money options (where St < X) and at-the-money options (St = X) have zero intrinsic value, so their price, ct, consists solely of time value.\n\nCall option buyers will gain from a rise in the price of the underlying. Exhibit 7 shows the payoff and profit at maturity for a call option buyer.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 70,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "price of the underlying. Exhibit 7 shows the payoff and profit at maturity for a call option buyer.\n\n[Figure: Exhibit 7: Long Call Payoff Profile]\n [Figure: Payoff and profit at maturity for a call option buyer. It is a line graph of spot price on x-axis with respect to profit or pay off on the y-axis. Profit and payoff are generated based on the spot price relative to the exercise price, X. ]",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 71,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "-axis. Profit and payoff are generated based on the spot price relative to the exercise price, X. ]\n\nExpand / Collapse Extended DescriptionPayoff and profit at maturity for a call option buyer. It is a line graph of spot price on x-axis with respect to profit or pay off on the y-axis. Profit and payoff are generated based on the spot price relative to the exercise price, X. Profit is generated when spot price X is at negative C sub 0 on y-axis in third quadrant. It slopes upwards to first quadrant passing through X + c sub 0 on x-axis. Payoff is generated from (0, 0) to spot price X on x-axis that rises parallel to profit line. The option buyer pays a call option premium, c0, at time t = 0 to the option seller and has the right to purchase the underlying, ST, at an exercise price of X at time t = T. The exercise payoff (ST – X) is positive if ST > X and zero if ST ≤ X. The call option value at maturity, cT, may be expressed as follows:",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 72,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ve if ST > X and zero if ST ≤ X. The call option value at maturity, cT, may be expressed as follows:\n\nEquation 1 \n\ncT = max(0, ST – X). \n\nThe call option buyer’s profit equals the payoff minus the call premium, c0 (ignoring the time value of money in this lesson):\n\nEquation 2 \n\nΠ = max(0, ST – X) – c0. \n\nThis asymmetric payoff profile is a common feature of contingent claims, which are sometimes referred to as non-linear derivatives.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 73,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "is a common feature of contingent claims, which are sometimes referred to as non-linear derivatives.\n\n[Figure: Example 5]\nHightest Capital—Call Option PurchaseHightest Capital purchases a call option on the S&P 500 Health Care Select Sector Index (SIXV). This six-month exchange-traded option contract has a size of 100 index units and an exercise price of $1,240 per unit versus the initial SIXV spot price of $1,180.95. The option premium paid upfront is $24.85 per unit, or $2,485 (= $24.85 × 100). As the option nears maturity, a Hightest analyst is asked to determine the expected option payoff and profit per unit at maturity under different scenarios for the SIXV spot price on the exercise date.\n\nShe compiles the following table:\n\n• c0 = Call option premium = $24.85 per unit.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 74,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "the exercise date.\n\nShe compiles the following table:\n\n• c0 = Call option premium = $24.85 per unit.\n\n• = Exercise price at time T = $1,240 per unit.\n\n• ST = Spot price per unit at time T.\n\n| SIXV Spot Price (ST ) | Exercise Price (X) | Payoff max(0, ST – X) | Profit max(0, ST – X) – c 0 |\n| --- | --- | --- | --- |\n| $1,280 | $1,240 | $40 | $15.15 |\n| $1,260 | $1,240 | $20 | −$4.85 |\n| $1,240 | $1,240 | $0 | −$24.85 |\n| $1,220 | $1,240 | $0 | −$24.85 |",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 75,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": ",260 | $1,240 | $20 | −$4.85 |\n| $1,240 | $1,240 | $0 | −$24.85 |\n| $1,220 | $1,240 | $0 | −$24.85 |\n\nExample 5 raises another question regarding an option’s value prior to maturity (t < T). The longer the time to option maturity, the more likely it is that a favorable change in the underlying price will increase both the likelihood and profitability of exercise. This time value of an option is always positive and declines to zero as an option reaches maturity.\n\nIn contrast to the call option buyer with unlimited upside potential and a loss limited to the premium paid, the call option seller receives a maximum of the premium and faces unlimited downside risk as the underlying appreciates above the exercise price. The short call payoff profile in Exhibit 8 is a mirror image of Exhibit 7.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 76,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "above the exercise price. The short call payoff profile in Exhibit 8 is a mirror image of Exhibit 7.\n\n[Figure: Exhibit 8: Short Call Payoff Profile]\n [Figure: A line graph of spot price on x-axis with respect to profit or pay off on y-axis. Profit and payoff are generated until spot price X, that falls later on. ]",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 77,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "it or pay off on y-axis. Profit and payoff are generated until spot price X, that falls later on. ]\n\nExpand / Collapse Extended DescriptionProfit is generated when spot price X is at C sub 0 on y-axis in second quadrant. It slopes downwards to fourth quadrant passing through X + c sub 0 on x-axis. Payoff is generated from (0, 0) to spot price X on x-axis that falls parallel to profit line. The option buyer and seller payoff profiles demonstrate the one-sided nature of counterparty credit risk for contingent claims. That is, the option seller has no credit exposure to the option buyer once the premium is paid. However, the option buyer faces the counterparty credit risk of the option seller equal to the option payoff at maturity.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 78,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "uyer faces the counterparty credit risk of the option seller equal to the option payoff at maturity.\n\nPut option buyers benefit from a lower underlying price by selling the underlying at a pre-agreed exercise price. A put option buyer exercises when the underlying price is below the exercise price (ST < X), as shown in Exhibit 9.\n\n[Figure: Exhibit 9: Long Put Payoff Profile]\n [Figure: A line graph. Profit falls from y-axis in second quadrant until spot price X in third quadrant, and then becomes parallel to x-axis. Pay off falls from y-axis in second quadrant until spot price X, becomes parallel to x axis. ]",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 79,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "xis. Pay off falls from y-axis in second quadrant until spot price X, becomes parallel to x axis. ]\n\nExpand / Collapse Extended DescriptionSpot price on x-axis with respect to profit or pay off on y-axis. A decreasing line, labeled Profit, falls from y-axis in second quadrant to spot price X and becomes parallel to x-axis. A second decreasing line, labeled Payoff, is generated from y-axis to spot price X on x-axis and becomes parallel to x-axis. Gap between a point on decreasing Payoff line and a point in third quadrant is labeled X minus p sub 0. The put option buyer pays a premium of p0 at inception to the option seller and will exercise the option only if (X – ST) > 0. As in Equations 1 and 2, we may show the long put option payoff and profit, Π, as follows:\n\nEquation 3",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 80,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "in Equations 1 and 2, we may show the long put option payoff and profit, Π, as follows:\n\nEquation 3\n\npT = max(0, X – ST). \n\nEquation 4 \n\nΠ = max(0, X – ST) – p0. \n\nThe payoff or profit from a put option seller’s perspective is the opposite of the put option buyer’s gain or loss for a given underlying price at expiration. As in the case of the call option seller, the put option seller has a maximum gain equal to the premium. However, although a call option seller faces unlimited potential loss as the underlying appreciates beyond the exercise price, the put option seller’s loss is usually limited because the underlying price cannot fall below zero. The short put option payoff and profit are as follows:\n\nEquation 5 \n\n–pT = –max(0, X – ST). \n\nEquation 6 \n\nΠ = –max(0, X – ST) + p0.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 81,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "rofit are as follows:\n\nEquation 5 \n\n–pT = –max(0, X – ST). \n\nEquation 6 \n\nΠ = –max(0, X – ST) + p0.\n\n[Figure: Question Set]\nOptions\n• Calculate the SIXV spot price at maturity from Example 5 at which Hightest Capital will reach a breakeven point and earn zero profit.\n\nSolution:\n\nThe call purchaser has a profit equal to max(0, ST – X) – c0. In the case of Hightest in Example 5, the SIXV exercise price is $1,240 and the initial call premium is $24.85. The breakeven or zero profit point is therefore equal to $1,240 + $24.85, or $1,264.85.\n\n• A put option seller receives a $5 premium for a put option sold on an underlying with an exercise price of $30. What is the option seller’s maximum profit under the contract? What is the maximum loss under the contract?\n\nSolution:",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 82,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "seller’s maximum profit under the contract? What is the maximum loss under the contract?\n\nSolution:\n\nA put option seller receives a $5 premium (p0) for a put option sold on an underlying with an exercise price (X) of $30. The put option seller’s profit is Π = –max(0, X – ST) + p0. If the option is unexercised, –max(0, X – ST) = 0 and the put seller earns p0 = $5. If the option is exercised and ST = 0, then Π = –max(0, 30 – 0) + 5 = –$25. Therefore, the option seller’s maximum profit under the contract is $5 and the maximum loss under the contract is $25.\n\n• Identify the option contract participants that correspond to the following statements:",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 83,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ct is $25.\n\n• Identify the option contract participants that correspond to the following statements:\n\n| A. Put option seller | 1. Has no counterparty credit risk to the option buyer once the upfront premium has been paid |\n| --- | --- |\n| B. Call option seller | 2. Earns a profit equal to the premium if the underlying price at maturity is less than the exercise price |\n| C. Both a put option seller and a call option seller | 3. Earns a profit equal to the premium if the underlying price at maturity exceeds the exercise price |\nSolution:\n\n1. The correct answer is C. An option seller has no counterparty credit risk to the option buyer once the upfront premium has been paid.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 84,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "n seller has no counterparty credit risk to the option buyer once the upfront premium has been paid.\n\n2. The correct answer is B. A call option seller earns a profit equal to the premium if the underlying price at maturity is less than the exercise price.\n\n3. The correct answer is A. A put option seller earns a profit equal to the premium if the underlying price at maturity is greater than the exercise price.",
+    "sectionPath": "Learning Outcomes > 5.2. Scenario 2: Do Not Transact (ST < X)",
+    "chunkIndex": 85,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 86,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define forward contracts, futures contracts, swaps, options (calls and puts), and credit derivatives and compare their basic characteristics\nCredit derivative contracts are based on a credit underlying, or the default risk of a single debt issuer or a group of debt issuers in an index. The most common credit derivative contract is a credit default swap. CDS contracts allow an investor to manage the risk of loss from issuer default separately from a cash bond. CDS contracts trade based on a credit spread (CDS credit spread) similar to that of a cash bond. Credit spreads depend on the probability of default (POD) and the loss given default (LGD), as shown in an earlier lesson. A higher credit spread (or higher likelihood of issuer financial distress) corresponds to a lower cash bond price, and vice versa.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 87,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "her likelihood of issuer financial distress) corresponds to a lower cash bond price, and vice versa.\n\nDespite their name, CDS contracts are contingent claims that share some features of firm commitments. Unlike the call and put options discussed earlier, both the timing of exercise and payment upon exercise under a CDS contract vary depending on the underlying issuer(s). As in the case of a standard interest rate swap, a CDS contract priced at a par spread has a zero net present value, and the notional amount is not exchanged but, rather, serves as a basis for spread and settlement calculations.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 88,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ional amount is not exchanged but, rather, serves as a basis for spread and settlement calculations.\n\nIn a CDS contract, the credit protection buyer pays the credit protection seller to assume the risk of loss from the default of an underlying third-party issuer. If an issuer credit event occurs—usually defined as bankruptcy, failure to pay an obligation, or an involuntary debt restructuring—the credit protection seller pays the credit protection buyer to settle the contract. This contingent payment equals the issuer loss given default for the CDS contract notional amount. Exhibit 10 shows the periodic cash flows under a CDS contract.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 89,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "for the CDS contract notional amount. Exhibit 10 shows the periodic cash flows under a CDS contract.\n\n[Figure: Exhibit 10: Periodic Payments under a Credit Default Swap]\n [Figure: Transactions between protection buyer with short risk and protection seller with long risk that make different payments under a credit default swap. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 90,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "sk and protection seller with long risk that make different payments under a credit default swap. ]\n\nExpand / Collapse Extended DescriptionThe diagram has Protection buyer with short risk on left and protection seller with long risk on right. Protection buyer under fixed CDS spread arrow toward protection seller. In return, protection seller under contingent payment upon credit event arrow towards protection buyer with short risk. The underlying may be a corporate or sovereign issuer, an index of issuers, or a special purpose entity with a portfolio of loans, mortgages, or bonds.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 91,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "er, an index of issuers, or a special purpose entity with a portfolio of loans, mortgages, or bonds.\n\nA buyer can use a CDS contract as a hedge of existing credit exposure to the underlying issuer. The credit protection afforded by a CDS is similar to insurance for a buyer with an existing fixed-income exposure to the third-party issuer. The buyer may suffer a loss in value on its fixed-income exposure from the credit event but will receive a payment from the CDS contract that will offset that loss.\n\nA credit protection buyer without the corresponding fixed-income exposure who buys a CDS is seeking to gain from higher credit spreads (which correspond to lower cash bond prices) for an underlying issuer and is therefore short credit risk.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 92,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "h correspond to lower cash bond prices) for an underlying issuer and is therefore short credit risk.\n\nThe credit protection seller receives a periodic fixed spread payment in exchange for assuming the contingent risk of paying the credit protection buyer to offset the loss under a credit event. The contract structure is similar to insurance, with the periodic premium over the life of the contract agreed to upfront and with the timing and size of the loss under the credit event being unknown. The seller’s position is therefore similar to that of a long risk position in the issuer’s underlying bond.\n\nFor example, Exhibit 11 shows the CDS contract for an underlying issuer that experiences credit migration (t = 1) followed by a credit event (t = 2).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 93,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "r an underlying issuer that experiences credit migration (t = 1) followed by a credit event (t = 2).\n\n[Figure: Exhibit 11: CDS Contract with Credit Migration and Credit Event]\n [Figure: Three transactions between protection buyer and seller. t = 0, protection buyer under CDS spread sub 0 100 bps per annum followed by seller. Credit migration at t = 1 and credit event at t = 2. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 94,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "sub 0 100 bps per annum followed by seller. Credit migration at t = 1 and credit event at t = 2. ]\n\nExpand / Collapse Extended Descriptiont = 0, protection buyer under CDS spread sub 0 100 bps per annum followed by seller. t = 1, protection buyer, CDS spread 100 bps per annum followed by seller. Credit migration, CDS spread sub 1 = 250 bps. MTM gain to buyer MTM loss to seller. CDS MTM Change equivalent to change in CDS spread times notional times EFF Dur sub CDS. t = 2, for protection seller, payment to buyer equivalent to LGD in % times notional followed by buyer. Credit event is issuer default or failure to pay which causes CDS contract to terminate. The protection buyer agrees to pay a fixed spread of 100 bps p.a. at t = 0 for the contract term. As the issuer’s CDS spread widens to 250 bps p.a. at t = 1, the buyer gains on the CDS contract due to the low fixed spread paid while the seller loses due to the low fixed spread received relative to the current higher CDS market spread. As for any fixed-income instrument, the effective duration of the remaining contract may be used to approximate the MTM change. An issuer credit event at t = 2 causes the contract to terminate, and the seller must make a payment to the buyer equal to the percentage of loss (LGD) multiplied by the CDS contract notional.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 95,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "payment to the buyer equal to the percentage of loss (LGD) multiplied by the CDS contract notional.\n\n[Figure: Question Set]\nCredit Derivatives\n• Determine the correct answer to fill in the blanks: The contingent payment under a credit default swap equals the ____ ____ ____ for the CDS notional amount specified in the contract.\n\nSolution:\n\nThe contingent payment under a credit default swap equals the loss given default for the CDS notional amount specified in the contract.\n\n• Describe how a credit protection seller’s position is similar to that of an underlying cash bond investment.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 96,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "it protection seller’s position is similar to that of an underlying cash bond investment.\n\nSolution:\n\nA credit protection seller receives a periodic CDS spread payment in exchange for the contingent risk of payment to the buyer under an issuer credit event. A cash bond investor receives a periodic coupon that incorporates an issuer’s credit spread in exchange for a potential loss if the issuer defaults. Under the CDS contract and the cash bond, this potential payment or loss equals the LGD. The credit protection seller’s position is therefore similar to that of a long risk position in the issuer’s underlying bond.\n\n• Identify the CDS contract participants that correspond to the following statements:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 97,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "erlying bond.\n\n• Identify the CDS contract participants that correspond to the following statements:\n\n| A. Credit protection buyer | 1. Seeks to gain from higher issuer credit spreads |\n| --- | --- |\n| B. Credit protection seller | 2. Enters into a derivative contract that transfers the risk of loss from a credit event of an underlying third-party issuer |\n| C. Both a credit protection buyer and a credit protection seller | 3. Faces an MTM gain on the CDS contract if the CDS spread of the underlying issuer falls |\nSolution:\n\n1. The correct answer is A. A credit protection buyer seeks to gain from higher issuer credit spreads.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 98,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The correct answer is A. A credit protection buyer seeks to gain from higher issuer credit spreads.\n\n2. The correct answer is C. Both the credit protection buyer and credit protection seller enter into a derivative contract that transfers the risk of loss from a credit event of an underlying third-party issuer.\n\n3. The correct answer is B. A credit protection seller faces an MTM gain on the CDS contract if the CDS spread of the underlying issuer falls. The decline in the issuer’s CDS spread versus the original fixed spread on the CDS contract means that the protection seller is receiving an above-market spread. This above-market CDS spread more than compensates the seller for the new, lower level of credit risk and results in an MTM gain.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 99,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ contrast forward commitments with contingent claims\nA firm commitment requires both counterparties to perform under a derivative contract, while an option buyer can decide whether to perform under the contract at maturity depending on the underlying price relative to the exercise price. Market participants often create similar exposures to an underlying using these different derivative instrument types. For example, both a long forward position and a long call option position will gain from an increase in the underlying price. Exhibit 12 contrasts the payoff and profit of these two derivative contracts, where the exercise price, X, equals the forward price, F0(T).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 100,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "fit of these two derivative contracts, where the exercise price, X, equals the forward price, F0(T).\n\n[Figure: Exhibit 12: Long Forward and Long Call Option Payoff Profiles]\n [Figure: Spot price on x-axis with respect to profit or pay off on y-axis. Option Profit and Option payoff lines rise starting at spot price X = F sub 0 of T.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 101,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "off on y-axis. Option Profit and Option payoff lines rise starting at spot price X = F sub 0 of T.]\n\nExpand / Collapse Extended DescriptionSpot price on x-axis and payoff or profit on y-axis. An upward sloping line, Forward profit rises from third quadrant to first quadrant, intersecting x axis at X = F sub 0 of T. A dashed line labeled, Option payoff, starts from origin, intersects the forward profit line and then overlaps the forward profit line. Another line, Option profit, starts from a point on y axis in third quadrant, intersects Forward profit line, reaches X = F sub 0 of T and then rises parallel to forward profit. As shown earlier, both the long forward and the call option payoffs increase as ST rises. In the case of a forward, this linear relationship is equal to [ST – F0(T)], with the payoff equal to profit because no cash is exchanged at inception. For the buyer of a call option with an exercise price of F0(T), Equation 2 changes to",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 102,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "at inception. For the buyer of a call option with an exercise price of F0(T), Equation 2 changes to\n\nΠ = max[0, ST – F0(T)] – c0.\n\nSetting the forward payoff/profit [ST – F0(T)] equal to the call option profit, Π, gives us the following relative profit profile between the forward and option:\n\n• ST – F0(T) > –c0 Forward profit exceeds option profit\n\n• ST – F0(T) = –c0 Forward profit equals call option profit\n\n• ST – F0(T) < –c0 Option profit exceeds forward profit\n\nThe side-by-side comparison in Exhibit 12 between the forward and call option profit diagrams shows the long call option’s similarity to a long position in the underlying with downside protection in exchange for paying a premium.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 103,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "rity to a long position in the underlying with downside protection in exchange for paying a premium.\n\nAnother contingent claim that benefits from a rise in the underlying price is the sold put option. While the long call option and long forward payoffs both rise when the underlying price is above the exercise price, the put option seller’s profit is limited to the upfront premium. Exhibit 13 contrasts the short put payoff and profit with a long forward if the exercise price, X, equals F0(T).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 104,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ontrasts the short put payoff and profit with a long forward if the exercise price, X, equals F0(T).\n\n[Figure: Exhibit 13: Long Forward and Short Put Option Payoff Profile]\n [Figure: Spot price on x-axis with respect to profit or pay off on y-axis. Forward profit increases from third quadrant to first quadrant. Option Profit and Option Payoff rise until spot price X = F sub 0 of T then stabilizes later on.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 105,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": ". Option Profit and Option Payoff rise until spot price X = F sub 0 of T then stabilizes later on.]\n\nExpand / Collapse Extended DescriptionSpot price on the x-axis and payoff or profit on y-axis. An upward sloping line labeled, Forward Profit rises from third quadrant to first quadrant, intersecting x axis at X = F sub 0 of T. A dashed line labeled, Option payoff, starts from a point on forward profit just above the x axis and becomes horizontal to x axis. Another line labeled, Option Profit, intersects forward profit line until a point just closely above the x axis and becomes parallel to x axis. We can compare the long forward payoff/profit of [ST – F0(T)] to a modified version of Equation 6:\n\nΠ = –max[0, F0(T) – ST] + p0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 106,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "rd payoff/profit of [ST – F0(T)] to a modified version of Equation 6:\n\nΠ = –max[0, F0(T) – ST] + p0.\n\nSetting the forward profit [ST – F0(T)] equal to the put option profit, Π, gives us the following relative profit profile between the forward and option:\n\n• ST – F0(T) > p0 Forward profit exceeds option profit\n\n• ST – F0(T) = p0 Forward profit equals option profit)\n\n• ST – F0(T) < p0 Option profit exceeds forward profit",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 107,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "T) = p0 Forward profit equals option profit)\n\n• ST – F0(T) < p0 Option profit exceeds forward profit\n\nThe side-by-side comparison in Exhibit 13 of the forward and sold put option profit diagrams shows the sold put option’s similarity to a long position in the underlying, with gains from price appreciation forgone in exchange for receiving a premium. The apparent symmetry between long call and short put positions and the long forward position will be examined in greater detail in a later lesson.\n\n[Figure: Question Set]\nFirm Commitments and Contingent Claims\n• Determine the correct answers to fill in the blanks: A _____ forward position, a _____ call option position, and a _____ put option position will gain from a decrease in the underlying price.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 108,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "ition, and a _____ put option position will gain from a decrease in the underlying price.\n\nSolution:\n\nA short forward position, a short call option position, and a long put option position will gain from a decrease in the underlying price.\n\n• Identify the derivative positions that correspond to the following profit profiles at maturity assuming that the exercise price (X) equals F0(T):",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 109,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "pond to the following profit profiles at maturity assuming that the exercise price (X) equals F0(T):\n\n| A. Short forward position | 1. [Figure: Spot price on x-axis with respect to profit on y-axis. A line, labeled, Profit, decreases from second quadrant to third quadrant until F sub 0 of T and then becomes parallel to x axis. ] |\n| --- | --- |\n| B. Long put position | 2. [Figure: Spot price on x-axis with respect to profit on y-axis. A straight line, labeled, Profit, decreases from second quadrant to fourth quadrant intersecting x-axis at F sub 0 of T. ] |\n| C. Short call position | 3. [Figure: Spot price on x-axis with respect to profit on y-axis. A horizontal line, labeled Profit, starts from y-axis in second quadrant, falls and intersects x-axis at point near the right of F sub 0 of T and reaches fourth quadrant. ] |\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 110,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  },
+  {
+    "text": "intersects x-axis at point near the right of F sub 0 of T and reaches fourth quadrant. ] |\nSolution:\n\n1. The correct answer is B.\n\n2. The correct answer is A.\n\n3. The correct answer is C.\n\n• Describe the point at which a short forward and a long put with an exercise price (X) equal to the forward price, F0(T) have the same profit.\n\nSolution:\n\nThe short forward and long put positions will have the same profit when F0(T) – ST = –p0. A short forward position gains from a decline in the underlying price with a payoff/profit of [F0(T) – ST], and a long put position has a profit of Π = max[0, F0(T) – ST] – p0, from Equation 4, with an exercise price equal to the forward price, X = F0(T).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 111,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments"
+  }
+]

@@ -1,0 +1,965 @@
+[
+  {
+    "text": "The balance sheet discloses what an entity owns (assets), what an entity owes (liabilities), and the owners’ interest in the net assets of a company (equity) at a specific point in time. While many balance sheet items are reported at historical cost, some items are measured differently, such as at fair value, and some events and transactions—perhaps contrary to analyst’s expectations—are not recognized at all. Analysts must be familiar with the different rules and practices for recognition, measurement, and disclosure of balance sheet items to evaluate the liquidity, solvency, and overall financial position of companies. To do so, analysts often compute ratios involving the balance sheet and other financial statements, such as the ratio of debt to operating income or cash flows, which can be compared to other companies and over time.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "o of debt to operating income or cash flows, which can be compared to other companies and over time.\n\n[Figure: Learning Module Overview]\n\n• Some assets and liabilities are measured at fair value and some are measured at amortized or historical cost. Notes to the financial statements provide information that is helpful in assessing the comparability of measurement bases across companies.\n\n• Intangible assets refer to identifiable non-monetary assets without physical substance. Examples include patents, licenses, and trademarks. For each intangible asset, a company assesses whether its useful life is finite or indefinite.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "arks. For each intangible asset, a company assesses whether its useful life is finite or indefinite.\n\n• An intangible asset with a finite useful life is amortized on a systematic basis over the best estimate of its useful life, with the amortization method and useful life estimate reviewed at least annually. Intangibles are subject to impairment as well, in a similar manner to tangible assets like property, plant, and equipment.\n\n• An intangible asset with an indefinite useful life is not amortized. Instead, it is tested for impairment at least annually.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "an indefinite useful life is not amortized. Instead, it is tested for impairment at least annually.\n\n• For internally generated intangible assets, the International Financial Reporting Standards (IFRS) require that costs incurred during the research phase must be expensed. Costs incurred in the development stage can be capitalized as intangible assets if certain criteria are met, including technological feasibility, the ability to use or sell the resulting asset, and the ability to complete the project.\n\n• The most common intangible asset that is not a separately identifiable asset is goodwill, which arises in business combinations. Goodwill is not amortized; instead it is tested for impairment at least annually.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ness combinations. Goodwill is not amortized; instead it is tested for impairment at least annually.\n\n• Financial instruments are contracts that give rise to both a financial asset of one entity and a financial liability or equity instrument of another entity. In general, financial instruments are measured in two ways: fair value or amortized cost. For financial instruments measured at fair value, the two basic alternatives in how net changes in fair value are recognized are (1) as profit or loss on the income statement, or (2) as other comprehensive income (loss) that bypasses the income statement.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "he income statement, or (2) as other comprehensive income (loss) that bypasses the income statement.\n\n• Common long-term liabilities include loans (i.e., borrowings from banks), notes or bonds payable (i.e., fixed-income securities issued to investors), leases, and post-employment liabilities. Liabilities are usually reported at amortized cost or fair value on the balance sheet.\n\n• Vertical common-size analysis of the balance sheet involves expressing each balance sheet item as a percentage of total assets.\n\n• Balance sheet ratios include liquidity ratios (measuring the company’s ability to meet its short-term obligations) and solvency ratios (measuring the company’s ability to meet long-term and other obligations).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the financial reporting and disclosures related to intangible assets\nIntangible assets are identifiable non-monetary assets without physical substance.1 An identifiable asset can be acquired on a standalone basis (i.e., can be separated from the entity) or arises from contractual or legal rights and privileges. Common examples include patents, licenses, trademarks, and customer lists. The most common intangible that is not separately identifiable is goodwill, which arises in business combinations and is discussed further in the next lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "able is goodwill, which arises in business combinations and is discussed further in the next lesson.\n\nIFRS permits companies to report intangible assets using either a cost model or a revaluation model. The revaluation model can be selected only when there is an active market for an intangible asset. Both measurement models are essentially the same as described for property, plant, and equipment (PP&E). US GAAP permits only the cost model.\n\nFor each intangible asset, a company assesses whether the useful life of the asset is finite or indefinite. Amortization and impairment principles apply as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "life of the asset is finite or indefinite. Amortization and impairment principles apply as follows:\n\n• An intangible asset with a finite useful life is amortized on a systematic basis over the best estimate of its useful life, with the amortization method and useful life estimate reviewed at least annually.\n\n• Impairment principles for an intangible asset with a finite useful life are the same as for PP&E.\n\n• An intangible asset with an indefinite useful life is not amortized. Instead, at least annually, the reasonableness of assuming an indefinite useful life for the asset is reviewed and the asset is tested for impairment.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "assuming an indefinite useful life for the asset is reviewed and the asset is tested for impairment.\n\nFinancial analysts traditionally view reported values of intangible assets - particularly goodwill - with caution. Consequently, in assessing financial statements, some analysts exclude the book value assigned to intangibles, reducing net equity by an equal amount (obtaining a “tangible book value”) and increasing pretax income by any amortization expense or impairment associated with the intangibles. An arbitrary assignment of zero value to intangibles is not advisable; instead, an analyst should examine each listed intangible and assess whether an adjustment should be made. Note disclosures about intangible assets may provide useful information to the analyst. These disclosures include information about useful lives, amortization rates and methods, and impairment losses recognized or reversed.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "on about useful lives, amortization rates and methods, and impairment losses recognized or reversed.\n\nFurther, a company may have developed intangible assets internally that can be recognized only in certain circumstances. Companies may also have assets that are never recorded on a balance sheet because they are non-identifiable and the company does not have sufficient control over their future economic benefits. These assets might include management and technical skills of employees, market share, name recognition, a good reputation among customers, and so forth. Such assets are valuable and are reflected, in theory, in the price at which the company’s equity securities trade in the market (and the price at which the entirety of the company’s equity would be sold in an acquisition transaction). Such assets may be recognized as goodwill by an acquirer if the company is sold.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Under IFRS, identifiable intangible assets are recognized on the balance sheet if it is probable that future economic benefits will flow to the company and the cost of the asset can be measured reliably. Examples of identifiable intangible assets include patents, trademarks, copyrights, franchises, licenses, and other rights. Identifiable intangible assets may have been created internally or purchased by a company. Determining the cost of internally created intangible assets can be difficult and subjective. For these reasons, under IFRS and US GAAP, the general requirement is that internally created identifiable intangibles are expensed rather than reported on the balance sheet.",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 11,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "internally created identifiable intangibles are expensed rather than reported on the balance sheet.\n\nIFRS provides that for internally created intangible assets, the company must separately identify its research phase and development phase.2 The research phase includes activities that seek new knowledge or products. The development phase occurs after the research phase and includes design or testing of prototypes and models. IFRS requires that costs to internally generate intangible assets during the research phase must be expensed on the income statement while costs incurred in the development stage can be capitalized as intangible assets if certain criteria are met, including technological feasibility, the ability to use or sell the resulting asset, and the ability to complete the project.",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 12,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "easibility, the ability to use or sell the resulting asset, and the ability to complete the project.\n\nUS GAAP prohibits the capitalization of most costs of internally developed intangibles and research and development. All such costs are expensed. Costs related to the following categories typically are expensed under IFRS and US GAAP. They include the following:\n\n• internally generated brands, mastheads, publishing titles, and customer lists;\n\n• start-up costs;\n\n• training costs;\n\n• administrative and other general overhead costs;\n\n• advertising and promotion;\n\n• relocation and reorganization expenses; and\n\n• redundancy and other termination costs.",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 13,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "promotion;\n\n• relocation and reorganization expenses; and\n\n• redundancy and other termination costs.\n\nIn contrast to internally created intangibles, acquired or purchased intangible assets are capitalized and reported as separately identifiable intangible, so long as they arise from contractual rights (such as a licensing agreement), other legal rights (such as patents), or have the ability to be separated and sold (such as a customer list).\n\n[Figure: Measuring Intangible Assets]\nAlpha Inc., a motor vehicle manufacturer, has a research division that worked on the following projects during the year:\n\n• Project 1\n\nResearch aimed at finding a steering mechanism that does not operate like a conventional steering wheel but reacts to the impulses from a driver’s fingers.\n\n• Project 2",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 14,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "like a conventional steering wheel but reacts to the impulses from a driver’s fingers.\n\n• Project 2\n\nThe design of a prototype welding apparatus that is controlled electronically rather than mechanically. The apparatus has been determined to be technologically feasible, salable, and feasible to produce.\n\nThe following is a summary of the expenses of the research division (in thousands of euros):\n\n[Figure: Exhibit 1: Summary of Expenses]\n\n|  | General | Project 1 | Project 2 |\n| --- | --- | --- | --- |\n| Material and services | 128 | 935 | 620 |\n| Labor |  |  |  |\n| Direct labor | — | 630 | 320 |\n| Administrative personnel | 720 | — | — |\n| Design, construction, and testing | 270 | 450 | 470 |",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 15,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "|\n| Administrative personnel | 720 | — | — |\n| Design, construction, and testing | 270 | 450 | 470 |\n\n• Five percent of administrative personnel costs can be attributed to each project (Project 1 and 2). Explain the accounting treatment of Alpha’s costs for Projects 1 and 2 under IFRS and US GAAP.\n\nSolution:\n\nUnder IFRS, the capitalization of internal development costs for Projects 1 and 2 would be as follows:",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 16,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "der IFRS, the capitalization of internal development costs for Projects 1 and 2 would be as follows:\n\n|  |  | Amount Capitalized as an Asset (in thousands of euros) |\n| --- | --- | --- |\n| Project 1: | Classified as in the research stage, so all costs are recognized as expenses | 0 |\n| Project 2: | Classified as in the development stage, so costs may be capitalized. Note that administrative costs are not capitalized. | (620 + 320 + 470)= 1,410 |\nUnder US GAAP, there would no capitalization of these costs as US GAAP prohibits the capitalization of most costs of internally developed intangibles and research and development. All costs would be expensed.",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 17,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "costs of internally developed intangibles and research and development. All costs would be expensed.\n\nConsider the balance sheet information presented in Exhibit 2 and Exhibit 3 for SAP and Apple. SAP’s 2017 balance sheet shows EUR2,967 million of intangible assets, and Apple’s 2017 balance sheet shows acquired intangible assets, net of USD2,298 million. SAP’s notes to financial statements disclose the types of intangible assets (software and database licenses, purchased software to be incorporated into its products, customer contracts, and acquired trademark licenses) and indicates that all of its purchased intangible assets other than goodwill have finite useful lives and are amortized either based on expected consumption of economic benefits or on a straight-line basis over their estimated useful lives, which range from 2 to 20 years. Apple’s notes disclose that its acquired intangible assets consist primarily of patents and licenses, and almost the entire amount represents definite-lived and amortizable assets for which the remaining weighted-average amortization period is 3.4 years as of 2017.",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 18,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "tizable assets for which the remaining weighted-average amortization period is 3.4 years as of 2017.\n\n[Figure: Exhibit 2: SAP Group Consolidated Statements of Financial Position (Excerpt: Non-Current\n                  Assets Detail) (in millions of EUR)]",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 19,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "s of Financial Position (Excerpt: Non-Current\n                  Assets Detail) (in millions of EUR)]\n\n|  | As of 31 December |\n| --- | --- |\n| Assets | 2017 | 2016 |\n| Total current assets | 11,930 | 11,564 |\n| Goodwill | 21,274 | 23,311 |\n| Intangible assets | 2,967 | 3,786 |\n| Property, plant and equipment | 2,967 | 2,580 |\n| Other financial assets | 1,155 | 1,358 |\n| Trade and other receivables | 118 | 126 |\n| Other non-financial assets | 621 | 532 |\n| Tax assets | 443 | 450 |\n| Deferred tax assets | 1,022 | 571 |\n| Total non-current assets | 30,567 | 32,713 |\n| Total assets | 42,497 | 44,277 |\n| Total current liabilities | 10,210 | 9,674 |\n| Total non-current liabilities | 6,747 | 8,205 |\n| Total liabilities | 16,958 | 17,880 |\n| Total equity | 25,540 | 26,397 |\n| Total equity and liabilities | €42,497 | €44,277 |\nSource: SAP Group 2017 annual report.",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 20,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "26,397 |\n| Total equity and liabilities | €42,497 | €44,277 |\nSource: SAP Group 2017 annual report.\n\n[Figure: Exhibit 3: Apple, Inc. Consolidated Balance Sheets (Excerpt: Non-Current Assets Detail)\n                  (in millions of US dollars)]",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 21,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "d Balance Sheets (Excerpt: Non-Current Assets Detail)\n                  (in millions of US dollars)]\n\n| Assets | 30 September 2017 |  | 24 September 2016 |\n| --- | --- | --- | --- |\n| Total current assets | 128,645 |  | 106,869 |\n| Long-term marketable securities | 194,714 |  | 170,430 |\n| Property, plant and equipment, net | 33,783 |  | 27,010 |\n| Goodwill | 5,717 |  | 5,414 |\n| Acquired intangible assets, net | 2,298 |  | 3,206 |\n| Other non-current assets | 10,162 |  | 8,757 |\n| [All other assets] | 246,674 |  | 214,817 |\n| Total assets | 375,319 |  | 321,686 |\n| Liabilities and shareholders’ equity |\n| Total current liabilities | 100,814 |  | 79,006 |\n| [Total non-current liabilities] | 140,458 |  | 114,431 |\n| Total liabilities | 241,272 |  | 193,437 |\n| Total shareholders’ equity | 134,047 |  | 128,249 |\n| Total liabilities and shareholders’ equity | 375,319 |  | 321,686 |\nNote: The italicized subtotals presented in this excerpt are not explicitly shown on the face of the financial statement as prepared by the company.",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 22,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "excerpt are not explicitly shown on the face of the financial statement as prepared by the company.\n\nSource: Apple Inc. 2017 annual report (Form 10K).",
+    "sectionPath": "Learning Outcome > 2.1. Identifiable Intangibles",
+    "chunkIndex": 23,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the financial reporting and disclosures related to goodwill\nWhen one company acquires another, the purchase price is allocated to all of the identifiable assets (tangible and intangible) and liabilities acquired, based on fair value. If the purchase price is greater than the fair value of the identifiable assets and liabilities acquired, the excess amount is recognized as an asset, goodwill. To understand why an acquirer would pay more to purchase a company than the fair value of the target company’s identifiable assets net of liabilities, consider the following three observations. First, certain items not recognized in the acquiree’s financial statements (e.g., its reputation, established distribution system, trained employees) have value. Second, a target company’s expenditures in research and development may not have resulted in a separately identifiable asset that meets the criteria for recognition but nonetheless may have created some value. Third, part of the value of an acquisition may arise from improved strategic positioning versus a competitor or from perceived synergies such as operating cost saving opportunities after the acquisition.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "titor or from perceived synergies such as operating cost saving opportunities after the acquisition.\n\nThe subject of recognizing goodwill in financial statements has both proponents and opponents. The proponents of goodwill recognition assert that goodwill is the present value of excess returns that a company is expected to earn. This group claims that determining the present value of these excess returns is analogous to determining the present value of future cash flows associated with other assets and projects. Opponents of goodwill recognition claim that the prices paid for acquisitions often turn out to be based on unrealistic expectations, thereby leading to future write-offs of goodwill.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "turn out to be based on unrealistic expectations, thereby leading to future write-offs of goodwill.\n\nAnalysts should distinguish between accounting goodwill and economic goodwill. Economic goodwill is based on the economic performance of the entity, whereas accounting goodwill is based on accounting standards and is reported only in the case of acquisitions. Economic goodwill is important to analysts and investors, and it is not necessarily reflected on the balance sheet. Instead, economic goodwill is reflected in the stock price (at least in theory). Some financial statement users believe that goodwill should not be listed on the balance sheet, because it cannot be sold separately from the entity. These financial statement users believe that only assets that can be separately identified and sold should be reflected on the balance sheet. Other financial statement users analyze goodwill and any subsequent impairment charges to assess management’s performance on prior acquisitions.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "will and any subsequent impairment charges to assess management’s performance on prior acquisitions.\n\nUnder both IFRS and US GAAP, accounting goodwill arising from acquisitions is capitalized. Goodwill is not amortized but is tested for impairment annually. If goodwill is deemed to be impaired, an impairment loss is charged against income in the current period, reducing earnings. An impairment loss also reduces total assets, so some performance measures, such as return on assets (net income divided by average total assets), may increase in future periods. An impairment loss is a non-cash item.\n\nAccounting standards’ requirements for recognizing goodwill can be summarized by the following steps:\n\n• Step 1\n\nThe total cost to purchase the target company (the acquiree) is determined.\n\n• Step 2",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ps:\n\n• Step 1\n\nThe total cost to purchase the target company (the acquiree) is determined.\n\n• Step 2\n\nThe acquiree’s identifiable assets are measured at fair value. The acquiree’s liabilities and contingent liabilities are measured at fair value. The difference between the fair value of identifiable assets and the fair value of the liabilities and contingent liabilities equals the net identifiable assets acquired.\n\n• Step 3",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "of the liabilities and contingent liabilities equals the net identifiable assets acquired.\n\n• Step 3\n\nGoodwill arising from the purchase is the excess of (1) the cost to purchase the target company over (2) the net identifiable assets acquired. Occasionally, a transaction will involve the purchase of net identifiable assets with a value greater than the cost to purchase. Such a transaction is called a “bargain purchase.” Any gain from a bargain purchase is recognized in profit and loss in the period in which it arises.3",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Any gain from a bargain purchase is recognized in profit and loss in the period in which it arises.3\n\nCompanies are also required to disclose information that enables users to evaluate the nature and financial effect of business combinations. The required disclosures include, for example, the acquisition date fair value of the total cost to purchase the target company, the acquisition date amount recognized for each major class of assets and liabilities, and a qualitative description of the factors that make up the goodwill recognized.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "and liabilities, and a qualitative description of the factors that make up the goodwill recognized.\n\nDespite the guidance incorporated in accounting standards, analysts should be aware that the estimations of fair value involve considerable management judgment. Values for intangible assets, such as computer software, might not be easily validated when analyzing acquisitions. Management judgment about valuation in turn affects current and future financial statements because identifiable intangible assets with definite lives are amortized over time. In contrast, neither goodwill nor identifiable intangible assets with indefinite lives are amortized; instead, as noted, both are tested annually for impairment.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ets with indefinite lives are amortized; instead, as noted, both are tested annually for impairment.\n\nThe recognition and impairment of goodwill can significantly affect the comparability of financial statements between companies. Therefore, analysts often adjust the companies’ financial statements by removing the impact of goodwill. Such adjustments include the following:\n\n• excluding goodwill from balance sheet data used to compute financial ratios, and\n\n• excluding goodwill impairment losses from income data used to examine operating trends.\n\nIn addition, analysts can develop expectations about a company’s performance following an acquisition by taking into account the purchase price paid relative to the net assets and earnings prospects of the acquired company.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "t the purchase price paid relative to the net assets and earnings prospects of the acquired company.\n\n[Figure: Goodwill Impairment]\nSafeway, Inc., is a North American food and drug retailer. On 25 February 2010, Safeway issued a press release that included the following information:\n\n• Safeway Inc. today reported a net loss of USD1,609.1 million (USD4.06 per diluted share) for the 16-week fourth quarter of 2009. Excluding a non-cash goodwill impairment charge of USD1,818.2 million, net of tax (USD4.59 per diluted share), net income would have been USD209.1 million (USD0.53 per diluted share). Net income was USD338.0 million (USD0.79 per diluted share) for the 17-week fourth quarter of 2008.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Net income was USD338.0 million (USD0.79 per diluted share) for the 17-week fourth quarter of 2008.\n\n• In the fourth quarter of 2009, Safeway recorded a non-cash goodwill impairment charge of USD1,974.2 million (USD1,818.2 million, net of tax). The impairment was due primarily to Safeway’s reduced market capitalization and a weak economy. . . . The goodwill originated from previous acquisitions.\n\n• Safeway’s balance sheet as of 2 January 2010 showed goodwill of USD426.6 million and total assets of USD14,963.6 million. The company’s balance sheet as of 3 January 2009 showed goodwill of USD2,390.2 million and total assets of USD17,484.7 million.\n\n• How significant was this goodwill impairment charge? \n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "l assets of USD17,484.7 million.\n\n• How significant was this goodwill impairment charge? \n\nSolution:\n\nThe goodwill impairment was more than 80 percent of the total value of goodwill and 11 percent of total assets, so it was clearly significant. (The charge of USD1,974.2 million equals 82.6 percent of the USD2,390.2 million of goodwill at the beginning of the year and 11.3 percent of the USD17,484.7 million total assets at the beginning of the year.)\n\n• With reference to acquisition prices, what might this goodwill impairment indicate? \n\nSolution:\n\nThe goodwill had originated from previous acquisitions. The impairment charge implies that the acquired operations are now worth less than the price that was paid for their acquisition.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "that the acquired operations are now worth less than the price that was paid for their acquisition.\n\nAs presented in  Exhibit 2 and  Exhibit 3, SAP’s 2017 balance sheet shows EUR21,274 million of goodwill, and Apple’s 2017 balance sheet shows goodwill of USD5,717 million. Goodwill represents 50.1 percent of SAP’s total assets and only 1.5 percent of Apple’s total assets. An analyst may be concerned that goodwill represents such a high proportion of SAP’s total assets.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the financial reporting and disclosures related to financial instruments\nIFRS defines a financial instrument as a contract that gives rise to a financial asset of one entity, and a financial liability or equity instrument of another entity.4 This lesson focuses on financial assets, such as a company’s investments in stocks issued by another company or its investments in the notes, bonds, or other fixed-income instruments issued by another company (or issued by a governmental entity). Financial liabilities, such as notes payable and bonds payable issued by the company, will be discussed later. Some financial instruments may be classified as either an asset or a liability depending on the contractual terms and current market conditions. One example of such a financial instrument is a derivative. Derivatives are financial instruments for which the value is derived based on some underlying factor (interest rate, exchange rate, commodity price, security price, or credit rating) and for which little or no initial investment is required.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "price, security price, or credit rating) and for which little or no initial investment is required.\n\nFinancial instruments are generally recognized when the entity becomes a party to the contractual provisions of the instrument. In general, the two basic alternative ways that financial instruments are measured subsequent to initial acquisition are fair value or amortized cost. Recall that fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly market transaction.5 The amortized cost of a financial asset (or liability) is the amount at which it was initially recognized, minus any principal repayments, plus or minus any amortization of discount or premium, and minus any reduction for impairment.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ents, plus or minus any amortization of discount or premium, and minus any reduction for impairment.\n\nUnder IFRS, financial assets are subsequently measured at amortized cost if the asset’s cash flows occur on specified dates and consist solely of principal and interest, and if the business model is to hold the asset to maturity. The concept is similar in US GAAP, where this category of asset is referred to as held-to-maturity. An example is an investment in a long-term bond issued by another company or by a government; the value of the bond will fluctuate, for example with interest rate movements, but if the bond is classified as a held-to-maturity investment, it will be measured at amortized cost on the balance sheet of the investing company. Other types of financial assets measured at amortized cost are loans to other companies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ng company. Other types of financial assets measured at amortized cost are loans to other companies.\n\nFor financial instruments measured at fair value, the two basic alternatives in how net changes in fair value are recognized are (1) as profit or loss on the income statement, or (2) as other comprehensive income (loss), which bypasses the income statement. Note that these alternatives refer to unrealized changes in fair value, that is, changes in the value of a financial asset that has not been sold and is still owned at the end of the period. Unrealized gains and losses also are referred to as holding period gains and losses. Realized gains or losses as a result of a sale are reported on the income statement.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ins and losses. Realized gains or losses as a result of a sale are reported on the income statement.\n\nUnder IFRS, financial assets are subsequently measured at fair value through other comprehensive income (i.e., any unrealized holding gains or losses are recognized in other comprehensive income) if the business model’s objective involves both collecting contractual cash flows and selling the financial assets. This IFRS category applies specifically to debt investments, namely assets with cash flows occurring on specified dates and consisting solely of principal and interest. However, IFRS also permits equity investments to be measured at fair value through other comprehensive income if, at the time a company buys an equity investment, the company decides to make an irrevocable election to measure the asset in this manner.6 The concept is similar to the US GAAP investment category available-for-sale in which assets are measured at fair value, with any unrealized holding gains or losses recognized in other comprehensive income. Unlike IFRS, however, the US GAAP category available-for-sale applies only to debt securities and is not permitted for investments in equity securities.7",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "for-sale applies only to debt securities and is not permitted for investments in equity securities.7\n\nUnder IFRS, financial assets are subsequently measured at fair value through profit or loss (i.e., any unrealized holding gains or losses are recognized in the income statement) if they are not assigned to either of the other two measurement categories described earlier. In addition, IFRS allows a company to make an irrevocable election at acquisition to measure a financial asset in this category. Under US GAAP, all investments in equity securities (other than investments giving rise to ownership positions that confer significant influence over the investee) are measured at fair value with unrealized holding gains or losses recognized in the income statement. Under US GAAP, debt securities designated as trading securities are also measured at fair value with unrealized holding gains or losses recognized in the income statement. The trading securities category pertains to a debt security that is acquired with the intent of selling it rather than holding it to collect the interest and principal payments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "with the intent of selling it rather than holding it to collect the interest and principal payments.\n\nExhibit 4 summarizes how various financial assets are classified and measured subsequent to acquisition.\n\n[Figure: Exhibit 4: Measurement of Financial Assets]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "| Measured at Cost or Amortized Cost | Measured at Fair Value through Other Comprehensive Income | Measured at Fair Value through Profit and Loss |\n| --- | --- | --- |\n| Debt securities that are to be held to maturity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "lue through Profit and Loss |\n| --- | --- | --- |\n| Debt securities that are to be held to maturity. Loans and notes receivable Unquoted equity instruments (in limited circumstances in which the fair value is not reliably measurable, cost may serve as a proxy [estimate] for fair value) | “Available-for-sale” debt securities (US GAAP); debt securities for which the business model involves both collecting interest and principal and selling the security (IFRS) Equity investments for which the company irrevocably elects this measurement at acquisition (IFRS only) | All equity securities unless the investment gives the investor significant influence (US GAAP only) “Trading” debt securities (US GAAP) Securities not assigned to either of the other two categories, or investments for which the company irrevocably elects this measurement at acquisition (IFRS only) |\nTo illustrate the different accounting treatments of the gains and losses on financial assets, consider an entity that invests EUR100,000,000 on 1 January 202X in a fixed-income security investment, with a 5 percent coupon paid semi-annually.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "on 1 January 202X in a fixed-income security investment, with a 5 percent coupon paid semi-annually. After six months, the company receives the first coupon payment of EUR2,500,000.  Additionally, market interest rates have declined such that the value of the fixed-income investment has increased by EUR2,000,000 as of 30 June 202X.  Exhibit 5 illustrates how this situation will be portrayed on the balance sheet and income statement (ignoring taxes) of the entity concerned, under each of the following three measurement categories of financial assets: assets held for trading purposes, assets available for sale, and held-to-maturity assets.\n\n[Figure: Exhibit 5: Accounting for Gains and Losses on Marketable Securities]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "d-to-maturity assets.\n\n[Figure: Exhibit 5: Accounting for Gains and Losses on Marketable Securities]\n\n| IFRS Categories | Measured at Cost or Amortized Cost | Measured at Fair Value through Other Comprehensive Income | Measured at Fair Value through Profit and Loss |\n| --- | --- | --- | --- |\n| US GAAP Comparable Categories | Held to Maturity | Available-for-Sale Debt Securities | Trading Debt Securities |\n| Income Statement for period 1 January–30 June 202X |\n| Interest income | 2,500,000 | 2,500,000 | 2,500,000 |\n| Unrealized gains | — | — | 2,000,000 |\n| Impact on profit and loss | 2,500,000 | 2,500,000 | 4,500,000 |\n|  |  |  |  |\n| Balance Sheet as of 30 June 202X |\n| Assets |  |  |  |\n| Cash and cash equivalents | 2,500,000 | 2,500,000 | 2,500,000 |\n| Cost of securities | 100,000,000 | 100,000,000 | 100,000,000 |\n| Unrealized gains on securities | — | 2,000,000 | 2,000,000 |\n|  | 102,500,000 | 104,500,000 | 104,500,000 |\n| Liabilities |  |  |  |\n|  |  |  |  |\n| Equity |  |  |  |\n| Paid-in capital | 100,000,000 | 100,000,000 | 100,000,000 |\n| Retained earnings | 2,500,000 | 2,500,000 | 4,500,000 |\n| Accumulated other comprehensive income | — | 2,000,000 | — |\n|  | 102,500,000 | 104,500,000 | 104,500,000 |\nIn the case of securities classified as Measured at Cost or Amortized Cost, or equivalently held-to-maturity (US GAAP), the income statement shows only the interest income (which is then reflected in retained earnings on the ending balance sheet). Because the securities are measured at cost rather than at fair value, no unrealized gain is recognized. On the balance sheet, the investment asset is shown at its amortized cost of EUR100,000,000.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "gnized. On the balance sheet, the investment asset is shown at its amortized cost of EUR100,000,000.\n\nIn the case of securities classified as Measured at Fair Value through Other Comprehensive Income (IFRS), or equivalently as Available-for-Sale debt securities (US GAAP), the income statement shows only the interest income (which is then reflected in retained earnings on the ending balance sheet). The unrealized gain does not appear on the income statement; instead, it would appear on a Statement of Comprehensive Income as Other Comprehensive Income. On the balance sheet, the investment asset is shown at its fair value of EUR102,000,000. (Exhibit 5 shows the unrealized gain on a separate line solely to highlight the impact of the change in value. In practice, the investments would be shown at their fair value on a single line.) In the case of securities classified as Measured at Fair Value through Profit and Loss (IFRS), or equivalently as trading debt securities (US GAAP), both the interest income and the unrealized gain are included on the income statement and thus are reflected in retained earnings on the balance sheet.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "e included on the income statement and thus are reflected in retained earnings on the balance sheet.\n\nFrom the information presented in  Exhibit 2 and Exhibit 6, SAP’s 2017 balance sheet shows other financial assets of EUR990 million (current, Exhibit 6) and EUR1,155 million (non-current,  Exhibit 2). The company’s notes disclose that the largest component of the current financial assets are loans and other financial receivables (EUR793 million) and the largest component of the non-current financial assets is EUR827 million of available-for-sale equity investments.\n\n[Figure: Exhibit 6: SAP Group Consolidated Statements of Financial Position (Excerpt: Current\n               Assets Detail) (in millions of euros)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ements of Financial Position (Excerpt: Current\n               Assets Detail) (in millions of euros)]\n\n| Assets | As of 31 December |\n| --- | --- |\n| 2017 | 2016 |\n| Cash and cash equivalents | €4,011 | €3,702 |\n| Other financial assets | 990 | 1,124 |\n| Trade and other receivables | 5,899 | 5,924 |\n| Other non-financial assets | 725 | 581 |\n| Tax assets | 306 | 233 |\n| Total current assets | 11,930 | 11,564 |\n| Total non-current assets | 30,567 | 32,713 |\n| Total assets | 42,497 | 44,277 |\n| Total current liabilities | 10,210 | 9,674 |\n| Total non-current liabilities | 6,747 | 8,205 |\n| Total liabilities | 16,958 | 17,880 |\n| Total equity | 25,540 | 26,397 |\n| Total equity and liabilities | €42,497 | €44,277 |\nSource: SAP Group 2017 annual report.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "26,397 |\n| Total equity and liabilities | €42,497 | €44,277 |\nSource: SAP Group 2017 annual report.\n\n[Figure: Exhibit 7: Apple, Inc. Consolidated Balance Sheets (Excerpt: Current Assets Detail)\n               (in millions of US dollars)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "olidated Balance Sheets (Excerpt: Current Assets Detail)\n               (in millions of US dollars)]\n\n| Assets | 30 September, 2017 | 24 September, 2016 |\n| --- | --- | --- |\n| Cash and cash equivalents | $20,289 | $20,484 |\n| Short-term marketable securities | 53,892 | 46,671 |\n| Accounts receivable, less allowances of $58 and $53, respectively | 17,874 | 15,754 |\n| Inventories | 4,855 | 2,132 |\n| Vendor non-trade receivables | 17,799 | 13,545 |\n| Other current assets | 13,936 | 8,283 |\n| Total current assets | 128,645 | 106,869 |\n| [All other assets] | 246,674 | 214,817 |\n| Total assets | 375,319 | 321,686 |\n| Total current liabilities | 100,814 | 79,006 |\n| [Total non-current liabilities] | 140,458 | 114,431 |\n| Total liabilities | 241,272 | 193,437 |\n| Total shareholders’ equity | 134,047 | 128,249 |\n| Total liabilities and shareholders’ equity | $375,319 | $321,686 |\nNote: The italicized subtotals presented in this excerpt are not explicitly shown on the face of the financial statement as prepared by the company.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "excerpt are not explicitly shown on the face of the financial statement as prepared by the company.\n\nSource: Apple Inc. 2017 annual report (Form 10K).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "e financial statement as prepared by the company.\n\nSource: Apple Inc. 2017 annual report (Form 10K).\n\nIn  Exhibit 2 and Exhibit 7, Apple’s 2017 balance sheet shows USD53,892 million of short-term marketable securities (current, Exhibit 7) and USD194,714 million of long-term marketable securities (non-current,  Exhibit 3). In total, marketable securities represent more than 66 percent of Apple’s USD375.3 billion in total assets. Marketable securities plus cash and cash equivalents represent around 72 percent of the company’s total assets. Apple’s notes disclose that most of the company’s marketable securities are fixed-income securities issued by the US government or its agencies (USD60,237 million) and by other companies, including commercial paper (USD153,451 million). In accordance with its investment policy, Apple invests in highly rated securities (which the company defines as investment grade) and limits its credit exposure to any one issuer. The company classifies its marketable securities as available for sale and reports them on the balance sheet at fair value. Unrealized gains and losses are reported in other comprehensive income.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the financial reporting and disclosures related to non-current liabilities\nAll liabilities that are not classified as current are considered to be non-current or long-term. Exhibit 8 and Exhibit 9 present balance sheet excerpts for SAP Group and Apple Inc. showing the line items for the companies’ non-current liabilities.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "rpts for SAP Group and Apple Inc. showing the line items for the companies’ non-current liabilities.\n\nBoth companies’ balance sheets show non-current unearned revenue (deferred income for SAP Group and deferred revenue for Apple). These amounts represent unearned revenue relating to goods and services expected to be delivered in periods beyond 12 months following the reporting period. The sections that follow focus on two common types of non-current (long-term) liabilities: long-term financial liabilities and deferred tax liabilities.\n\n[Figure: Exhibit 8: SAP Group Consolidated Statements of Financial Position (Excerpt: Non-Current\n               Liabilities Detail) (in millions of euros)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Financial Position (Excerpt: Non-Current\n               Liabilities Detail) (in millions of euros)]\n\n|  | As of 31 December |\n| --- | --- |\n| 2017 | 2016 |\n| Assets |  |  |\n| Total current assets | 11,930 | 11,564 |\n| Total non-current assets | 30,567 | 32,713 |\n| Total assets | 42,497 | 44,277 |\n| Financial liabilities (current) | 1,561 | 1,813 |\n| Total current liabilities | 10,210 | 9,674 |\n| Trade and other payables | 119 | 127 |\n| Tax liabilities | 470 | 365 |\n| Financial liabilities | 5,034 | 6,481 |\n| Other non-financial liabilities | 503 | 461 |\n| Provisions | 303 | 217 |\n| Deferred tax liabilities | 240 | 411 |\n| Deferred income | 79 | 143 |\n| Total non-current liabilities | 6,747 | 8,205 |\n| Total liabilities | 16,958 | 17,880 |\n| Total equity | 25,540 | 26,397 |\n| Total equity and liabilities | EUR42,497 | EUR44,277 |\nSource: SAP Group 2017 annual report.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "397 |\n| Total equity and liabilities | EUR42,497 | EUR44,277 |\nSource: SAP Group 2017 annual report.\n\n[Figure: Exhibit 9: Apple Inc. Consolidated Balance Sheet (Excerpt: Non-Current Liabilities\n               Detail)* (in millions of US dollars)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Balance Sheet (Excerpt: Non-Current Liabilities\n               Detail)* (in millions of US dollars)]\n\n| Assets | 30 September 2017 |  | 24 September 2016 |\n| --- | --- | --- | --- |\n| Total current assets | 128,645 |  | 106,869 |\n| [All other assets] | 246,674 |  | 214,817 |\n| Total assets | 375,319 |  | 321,686 |\n| Liabilities and shareholders’ equity |\n| Total current liabilities | 100,814 |  | 79,006 |\n| Deferred revenue, non-current | 2,836 |  | 2,930 |\n| Long-term debt | 97,207 |  | 75,427 |\n| Other non-current liabilities | 40,415 |  | 36,074 |\n| [Total non-current liabilities] | 140,458 |  | 114,431 |\n| Total liabilities | 241,272 |  | 193,437 |\n| Total shareholders’ equity | 134,047 |  | 128,249 |\n| Total liabilities and shareholders’ equity | 375,319 |  | 321,686 |\nNote: The italicized subtotals presented in this excerpt are not explicitly shown on the face of the financial statement as prepared by the company.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "excerpt are not explicitly shown on the face of the financial statement as prepared by the company.\n\nSource: Apple Inc. 2017 annual report (Form 10K).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Typical long-term financial liabilities include loans (i.e., borrowings from banks) and notes or bonds payable (i.e., fixed-income securities issued to investors). Liabilities such as loans payable and bonds payable are usually reported at amortized cost on the balance sheet. At maturity, the amortized cost of the bond (carrying amount) will be equal to the face value of the bond. For example, if a company issues USD10,000,000 of bonds at par value, the bonds are reported as a long-term liability of USD10 million. The carrying amount (amortized cost) from the date of issue to the date of maturity remains at USD10 million. As another example, if a company issues USD10,000,000 of bonds at a price of 97.50 percent of par value (a discount to par), the bonds are reported as a liability of USD9,750,000 at issue date. Over the bond’s life, the discount of USD250,000 is amortized so that the bond will be reported as a liability of USD10,000,000 at maturity. Similarly, any bond premium would be amortized for bonds issued at a price in excess of par value.",
+    "sectionPath": "Learning Outcome > 5.1. Long-Term Financial Liabilities",
+    "chunkIndex": 63,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": ". Similarly, any bond premium would be amortized for bonds issued at a price in excess of par value.\n\nIn certain cases, liabilities such as bonds issued by a company are reported at fair value. Those cases include financial liabilities held for trading, derivatives that are a liability to the company, and some non-derivative instruments, such as those which are hedged by derivatives.\n\nSAP’s balance sheet in Exhibit 8 shows EUR5,034 million in financial liabilities, and the notes disclose that these liabilities are mostly for bonds payable. Apple’s balance sheet in Exhibit 9 shows USD97,207 million in long-term debt, and the notes disclose that this debt includes floating- and fixed-rate notes with varying maturities.",
+    "sectionPath": "Learning Outcome > 5.1. Long-Term Financial Liabilities",
+    "chunkIndex": 64,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Deferred tax liabilities result from temporary timing differences between a company’s income as reported for tax purposes (taxable income) and income as reported for financial statement purposes (reported income). Deferred tax liabilities result when taxable income, and the actual income tax payable in a period based on it, is less than the reported financial statement income before taxes and the income tax expense based on it. Deferred tax liabilities are defined as the amounts of income taxes payable in future periods in respect of taxable temporary differences.8 In contrast, in the previous discussion of unearned revenue, inclusion of revenue in taxable income in an earlier period created a deferred tax asset (essentially prepaid tax).",
+    "sectionPath": "Learning Outcome > 5.2. Deferred Tax Liabilities",
+    "chunkIndex": 65,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "venue in taxable income in an earlier period created a deferred tax asset (essentially prepaid tax).\n\nDeferred tax liabilities typically arise when some expenses are included in taxable income in earlier periods than for financial statement net income. This results in taxable income being less than income before taxes in the earlier periods. As a result, taxes payable based on taxable income are less than income tax expense based on accounting income before taxes. The difference between taxes payable and income tax expense results in a deferred tax liability—for example, when companies use accelerated depreciation methods for tax purposes and straight-line depreciation methods for financial statement purposes. Deferred tax liabilities also arise when some income is included in taxable income in later periods—for example, when a company’s subsidiary has profits that have not yet been distributed and thus have not yet been taxed.",
+    "sectionPath": "Learning Outcome > 5.2. Deferred Tax Liabilities",
+    "chunkIndex": 66,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ompany’s subsidiary has profits that have not yet been distributed and thus have not yet been taxed.\n\nSAP’s balance sheet in Exhibit 8 shows EUR240 million of deferred tax liabilities. Apple’s balance sheet in Exhibit 9 does not show a separate line item for deferred tax liabilities; however, note disclosures indicate that most of the USD40,415 million of other non-current liabilities reported on Apple’s balance sheet represents deferred tax liabilities, which totaled USD31,504 million.\n\nNon-current liabilities will be explored in greater detail in a later learning module.",
+    "sectionPath": "Learning Outcome > 5.2. Deferred Tax Liabilities",
+    "chunkIndex": 67,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 68,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret common-size balance sheets and related financial ratios\nAnalysis of a company’s balance sheet can provide insight into the company’s liquidity and solvency—as of the balance sheet date—as well as the economic resources the company controls. Liquidity refers to a company’s ability to meet its short-term financial commitments. Assessments of liquidity focus on a company’s ability to convert assets to cash to pay for operating needs. Solvency refers to a company’s ability to meet its financial obligations over the longer term. Assessments of solvency focus on the company’s financial structure and its ability to pay long-term financing obligations. This lesson describes two tools for analyzing the balance sheet: common-size analysis and balance sheet ratios.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 69,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "The first technique, vertical common-size analysis, involves stating each balance sheet item as a percentage of total assets.9 Common-size balance sheets are useful in comparing a company’s balance sheet composition over time (time-series analysis) and across companies in the same industry. To illustrate, Panel A of Exhibit 10 presents balance sheets for three hypothetical companies. Company C, with assets of USD9.75 million is much larger than Company A and Company B, each with only USD3.25 million in assets. The common-size balance sheet presented in Panel B facilitates a comparison of these different-size companies.\n\n[Figure: Exhibit 10: Balance Sheets for Companies A, B, and C]",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 70,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "n of these different-size companies.\n\n[Figure: Exhibit 10: Balance Sheets for Companies A, B, and C]\n\n| Panel A: Balance Sheets |\n| --- |\n| (in thousands of US dollars) | A |  | B |  | C |\n| ASSETS |  |  |  |  |  |\n| Current assets |  |  |  |  |  |\n| Cash and cash equivalents | 1,000 |  | 200 |  | 3,000 |\n| Short-term marketable securities | 900 |  | — |  | 300 |\n| Accounts receivable | 500 |  | 1,050 |  | 1,500 |\n| Inventory | 100 |  | 950 |  | 300 |\n| Total current assets | 2,500 |  | 2,200 |  | 5,100 |\n| Property, plant, and equipment, net | 750 |  | 750 |  | 4,650 |\n| Intangible assets | — |  | 200 |  | — |\n| Goodwill | — |  | 100 |  | — |\n| Total assets | 3,250 |  | 3,250 |  | 9,750 |\n| LIABILITIES AND SHAREHOLDERS’ EQUITY |\n| Current liabilities |  |  |  |  |  |\n| Accounts payable | — |  | 2,500 |  | 600 |\n| Total current liabilities | — |  | 2,500 |  | 600 |\n| Long-term bonds payable | 10 |  | 10 |  | 9,000 |\n| Total liabilities | 10 |  | 2,510 |  | 9,600 |\n| Total shareholders’ equity | 3,240 |  | 740 |  | 150 |\n| Total liabilities and shareholders’ equity | 3,250 |  | 3,250 |  | 9,750 |",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 71,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "| Panel B: Common-Size Balance Sheets |\n| --- |\n| (Percent) | A |  | B |  | C |\n| ASSETS |  |  |  |  |  |\n| Current assets |  |  |  |  |  |\n| Cash and cash equivalents | 30. 8 |  | 6. 2 |  | 30. 8 |\n| Short-term marketable securities | 27. 7 |  | 0. 0 |  | 3. 1 |\n| Accounts receivable | 15. 4 |  | 32. 3 |  | 15. 4 |\n| Inventory | 3. 1 |  | 29. 2 |  | 3. 1 |\n| Total current assets | 76. 9 |  | 67. 7 |  | 52. 3 |\n| Property, plant, and equipment, net | 23. 1 |  | 23. 1 |  | 47. 7 |\n| Intangible assets | 0. 0 |  | 6. 2 |  | 0. 0 |\n| Goodwill | 0. 0 |  | 3. 1 |  | 0. 0 |\n| Total assets | 100. 0 |  | 100. 0 |  | 100. 0 |\n| LIABILITIES AND SHAREHOLDERS’ EQUITY |\n| Current liabilities |  |  |  |  |  |\n| Accounts payable | 0. 0 |  | 76. 9 |  | 6. 2 |\n| Total current liabilities | 0. 0 |  | 76.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 72,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "|  |  |\n| Accounts payable | 0. 0 |  | 76. 9 |  | 6. 2 |\n| Total current liabilities | 0. 0 |  | 76.9 |  | 6. 2 |\n| Long-term bonds payable | 0. 3 |  | 0. 3 |  | 92. 3 |\n| Total liabilities | 0. 3 |  | 77. 2 |  | 98. 5 |\n| Total shareholders’ equity | 99. 7 |  | 22. 8 |  | 1. 5 |\n| Total liabilities and shareholders’ equity | 100. 0 |  | 100. 0 |  | 100. 0 |\nMost of the assets of Company A and B are current assets; however, Company A has nearly 60 percent of its total assets in cash and short-term marketable securities, whereas Company B has only 6 percent of its assets in cash.  Company A is more liquid than Company B.  Company A shows no current liabilities (its current liabilities round to less than USD10,000), and it has cash on hand of USD1.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 73,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "liabilities (its current liabilities round to less than USD10,000), and it has cash on hand of USD1.0 million to meet any near-term financial obligations it might have.  In contrast, Company B has USD2. 5 million of current liabilities, which exceed its available cash of only USD200,000.  To pay those near-term obligations, Company B will need to collect some of its accounts receivables, sell more inventory, borrow from a bank, or raise more long-term capital (e. g. , by issuing more bonds or more equity).  Company C also appears more liquid than Company B.  It holds more than 30 percent of its total assets in cash and short-term marketable securities, and its current liabilities are only 6. 2 percent of the amount of total assets.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 74,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ketable securities, and its current liabilities are only 6. 2 percent of the amount of total assets.\n\nCompany C’s USD3.3 million in cash and short-term marketable securities is substantially more than its current liabilities of USD600,000. Turning to the question of solvency, however, note that 98.5 percent of Company C’s assets are financed with liabilities. If Company C experiences significant fluctuations in cash flows, it may be unable to pay the interest and principal on its long-term bonds. Company A is far more solvent than Company C, with less than 1 percent of its assets financed with liabilities.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 75,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "s far more solvent than Company C, with less than 1 percent of its assets financed with liabilities.\n\nThese examples are hypothetical only. Other than general comparisons, little more can be said without further detail. In practice, a wide range of factors affect a company’s liquidity management and capital structure. The study capital structure is a fundamental issue addressed in Corporate Issuers modules.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 76,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "tructure. The study capital structure is a fundamental issue addressed in Corporate Issuers modules.\n\nCommon-size balance sheets can also highlight differences in companies’ strategies. Comparing the asset composition of the companies, Company C has made a greater proportional investment in property, plant, and equipment (PP&E)—possibly because it manufactures more of its products in-house. The presence of goodwill on Company B’s balance sheet signifies that it has made one or more acquisitions in the past. In contrast, the lack of goodwill on the balance sheets of Company A and Company C suggests that these two companies may have pursued a strategy of internal growth rather than growth by acquisition. Company A may be in either a start-up or liquidation stage of operations as evidenced by the composition of its balance sheet. It has relatively little inventory and no accounts payable. It either has not yet established trade credit or it is in the process of paying off its obligations in the process of liquidating.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 77,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ed trade credit or it is in the process of paying off its obligations in the process of liquidating.\n\n[Figure: Common-Size Analysis]\nBased on the information presented in Exhibits 2, 6, and 8, which of the following items increased as a percentage of total assets from 2016 to 2017? (Note: More than one answer may be correct.) \n\n• Total current assets\n\n• Total financial liabilities\n\n• Cash and cash equivalents\n\nSolution:\n\nA and C are correct.\n\nTotal current assets increased from 26.1 percent of total assets in 2016 (EUR11,564 ÷ EUR44,277) to 28.1 percent in 2017 (EUR11,930 ÷ EUR42,497).\n\nCash and cash equivalents increased from 8.4 percent of total assets in 2016 (EUR3,702 EUR44,277) to 9.4 percent in 2017 (EUR4,011 ÷ EUR42,497).",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 78,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "percent of total assets in 2016 (EUR3,702 EUR44,277) to 9.4 percent in 2017 (EUR4,011 ÷ EUR42,497).\n\nTotal financial liabilities decreased in 2017 both in absolute euro amounts (EUR5,034) and as a percentage of total assets (EUR5,034 ÷ EUR42,497 = 11.8%) when compared with 2016 (EUR6,481 ÷ EUR44,277 = 14.6%).\n\nOverall, aspects of the company’s liquidity position are somewhat stronger in 2017 than in 2016. The company’s cash balances as a percentage of total assets increased. While current liabilities increased as a percentage of total assets and total liabilities remained approximately the same percentage, the mix of liabilities shifted. Financial liabilities, which represent future cash outlays, decreased as a percentage of total assets.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 79,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "nancial liabilities, which represent future cash outlays, decreased as a percentage of total assets.\n\nCommon-size analysis of the balance sheet is particularly useful in cross-sectional analysis—comparing companies to each other for a particular time period or comparing a company with industry or sector data. The analyst could select individual peer companies for comparison, use industry data from published sources, or compile data from databases. When analyzing a company, many analysts prefer to select the peer companies for comparison or to compile their own industry statistics.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 80,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ysts prefer to select the peer companies for comparison or to compile their own industry statistics.\n\nExhibit 11 presents common-size balance sheet data compiled for the 10 sectors of the S&P 500 using 2017 data. The sector classification follows the S&P/MSCI Global Industrial Classification System (GICS). The exhibit presents mean and median common-size balance sheet data for those companies in the S&P 500 for which 2017 data was available in the Compustat database.10\n\n[Figure: Exhibit 11: Common-Size Balance Sheet Statistics for the S&P 500 Grouped by S&P/MSCI\n                  GICS Sector, 2017 (in percent except for No. of Observations)]",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 81,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "| Panel A.  Median Data |\n| --- |\n|  | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 |\n| Energy | Materials | Industrials | Consumer Discretionary | Consumer Staples | Health Care | Financials | Information Technology | Telecommunication Services | Utilities | Real Estate |\n| Number of observation | 34 | 27 | 68 | 81 | 33 | 59 | 64 | 64 | 4 | 29 | 30 |\n| Cash and short-term investments | 6. 8% | 6. 3% | 8. 1% | 8. 3% | 4. 1% | 11. 2% | 6. 2% | 22. 7% | 1. 2% | 0. 7% | 1. 4% |\n| Receivables | 5. 8% | 8. 8% | 12. 9% | 6. 8% | 6. 5% | 9. 7% | 20. 4% | 9. 6% | 3. 7% | 3. 6% | 2. 0% |\n| Inventories | 1. 6% | 8. 9% | 6. 9% | 14. 9% | 9. 6% | 4. 3% | 0. 0% | 1. 3% | 0. 3% | 1. 7% | 0. 0% |\n| Total current assets | 16. 1% | 26. 0% | 30. 5% | 41. 5% | 29. 1% | 31. 4% | N. A.  | 48. 7% | 8.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 82,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "| Total current assets | 16. 1% | 26. 0% | 30. 5% | 41. 5% | 29. 1% | 31. 4% | N. A.  | 48. 7% | 8.6% | 7. 3% | 10. 8% |\n| PP&E | 73. 3% | 36. 3% | 12. 5% | 19. 8% | 17. 2% | 8. 1% | 0. 9% | 6. 2% | 35. 0% | 72. 0% | 33. 4% |\n| Intangibles | 1. 6% | 27. 9% | 33. 3% | 16. 8% | 41. 9% | 37. 6% | 2. 8% | 26. 4% | 49. 6% | 6. 2% | 1. 0% |\n| Goodwill | 0. 7% | 20. 0% | 28. 3% | 11. 3% | 26. 2% | 22. 8% | 2. 2% | 22. 3% | 26. 0% | 4. 8% | 0. 0% |\n| Accounts payable | 5. 7% | 7. 3% | 6. 2% | 8. 0% | 8. 0% | 3. 1% | 27. 0% | 2. 7% | 2. 5% | 3. 0% | 1. 3% |\n| Current liabilities | 10. 9% | 16. 5% | 22. 5% | 25. 8% | 25. 0% | 16. 5% | N. A.  | 21. 2% | 11. 5% | 11. 5% | 7. 1% |\n| Long-term debt | 27. 3% | 31. 4% | 28. 0% | 28. 7% | 32. 3% | 24. 3% | 6. 4% | 22. 9% | 46. 8% | 32. 5% | 43.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 83,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "debt | 27. 3% | 31. 4% | 28. 0% | 28. 7% | 32. 3% | 24. 3% | 6. 4% | 22. 9% | 46. 8% | 32. 5% | 43.4% |\n| Total liabilities | 49. 3% | 64. 2% | 65. 5% | 64. 9% | 63. 8% | 59. 2% | 86. 7% | 59. 9% | 75. 8% | 71. 8% | 53. 3% |\n| Common equity | 47. 3% | 33. 8% | 34. 5% | 34. 7% | 36. 2% | 39. 4% | 12. 6% | 39. 3% | 23. 9% | 27. 7% | 40. 4% |\n| Preferred stock | 0. 0% | 0. 0% | 0. 0% | 0. 0% | 0. 0% | 0. 0% | 0. 0% | 0. 0% | 0. 0% | 0. 0% | 0. 0% |\n| Total equity | 47. 3% | 33. 8% | 34. 5% | 34. 7% | 36. 2% | 39. 4% | 13. 2% | 39. 3% | 23. 9% | 28. 0% | 41.\n\n[Figure: (Continued from previous Exhibit)]",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 84,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "| Panel B.  Mean Data (Continued from Previous Example) |\n| --- |\n|  | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 |\n| Energy | Materials | Industrials | Consumer Discretionary | Consumer Staples | Health Care | Financials | Information Technology | Telecommunication Services | Utilities | Real Estate |\n| Number of observations | 34 | 27 | 68 | 81 | 33 | 59 | 64 | 64 | 4 | 29 | 30 |\n| Cash and short-term investments | 6. 9% | 7. 4% | 9. 2% | 12. 9% | 7. 3% | 15. 4% | 11. 2% | 28. 3% | 3. 6% | 1. 3% | 2. 9% |\n| Receivables | 6. 6% | 10. 5% | 15. 2% | 9. 0% | 7. 7% | 11. 2% | 31. 5% | 11. 8% | 5. 0% | 3. 8% | 3. 8% |\n| Inventories | 3. 4% | 9. 3% | 7. 8% | 18. 3% | 10. 6% | 6. 3% | 3. 8% | 4. 1% | 0. 3% | 1. 6% | 0. 1% |\n| Total current assets | 17. 7% | 28. 8% | 32. 9% | 40.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 85,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "3% | 3. 8% | 4. 1% | 0. 3% | 1. 6% | 0. 1% |\n| Total current assets | 17. 7% | 28. 8% | 32. 9% | 40.6% | 27. 8% | 36. 4% | N. A.  | 49. 4% | 10. 1% | 8. 6% | 16. 1% |\n| PP&E | 68. 0% | 36. 9% | 24. 5% | 25. 1% | 21. 6% | 11. 2% | 2. 1% | 10. 3% | 39. 0% | 69. 9% | 34. 9% |\n| Intangibles | 7. 8% | 26. 6% | 35. 6% | 23. 0% | 43. 6% | 43. 9% | 11. 4% | 31. 1% | 48. 2% | 6. 8% | 10. 3% |\n| Goodwill | 5. 4% | 18. 4% | 26. 8% | 14. 6% | 24. 6% | 27. 3% | 7. 7% | 24. 5% | 25. 9% | 5. 7% | 5. 7% |\n| Accounts payable | 5. 9% | 8. 1% | 7. 1% | 11. 8% | 9. 8% | 8. 1% | 35. 9% | 5. 1% | 3. 1% | 2. 9% | 2. 0% |\n| Current liabilities | 11. 8% | 17. 0% | 23. 0% | 26. 8% | 24. 6% | 21. 2% | N. A.  | 26. 1% | 11. 9% | 11. 8% | 12. 8% |\n| Long-term debt | 28. 3% | 31. 2% | 29. 4% | 31. 3% | 32. 4% | 28.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 86,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "1% | 11. 9% | 11. 8% | 12. 8% |\n| Long-term debt | 28. 3% | 31. 2% | 29. 4% | 31. 3% | 32. 4% | 28.5% | 10. 3% | 24. 8% | 47. 5% | 35. 0% | 44. 8% |\n| Total liabilities | 50. 3% | 63. 4% | 67. 1% | 67. 5% | 68. 3% | 60. 1% | 80. 1% | 61. 8% | 77. 6% | 73. 9% | 54. 5% |\n| Common equity | 46. 4% | 34. 2% | 32. 3% | 32. 3% | 30. 9% | 38. 9% | 18. 2% | 37. 5% | 22. 2% | 24. 7% | 40. 2% |\n| Preferred stock | 0. 0% | 0. 0% | 0. 1% | 0. 0% | 0. 0% | 0. 1% | 0. 4% | 0. 3% | 0. 0% | 0. 3% | 2. 2% |\n| Total equity | 46. 4% | 34. 2% | 32. 4% | 32. 3% | 30. 9% | 39. 0% | 18. 5% | 37. 8% | 22. 2% | 25. 0% | 42. 3% |\nPPE = Property, plant, and equipment, LT = Long term.\n\nSource: Based on data from Compustat.",
+    "sectionPath": "Learning Outcome > 6.1. Common-Size Analysis of the Balance Sheet",
+    "chunkIndex": 87,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "• Energy and utility companies have the largest amounts of PP&E. Telecommunication services, followed by utilities, have the highest level of long-term debt. Utilities also use some preferred stock.\n\n• Financial companies have the greatest percentage of total liabilities. Financial companies typically have relatively high financial leverage.\n\n• Utility and real estate companies have the lowest level of receivables.\n\n• Inventory levels are highest for consumer discretionary. Materials and consumer staples have the next highest inventories.\n\n• Information technology companies use the least amount of leverage as evidenced by the lowest percentages for long-term debt and total liabilities and highest percentages for common and total equity.",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data:",
+    "chunkIndex": 88,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ntages for long-term debt and total liabilities and highest percentages for common and total equity.\n\nExample 1 discusses an analyst using cross-sectional common-size balance sheet data.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data:",
+    "chunkIndex": 89,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Jason Lu is comparing two companies in the computer industry to evaluate their relative financial position as reflected on their balance sheets. He has compiled the following vertical common-size data for Apple and Microsoft, which is presented in Exhibit 12.\n\n[Figure: Exhibit 12: Cross-Sectional Analysis: Consolidated Balance Sheets (as percent of total\n                        assets)]",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data: > Cross-Sectional Common-Size Analysis",
+    "chunkIndex": 90,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ectional Analysis: Consolidated Balance Sheets (as percent of total\n                        assets)]\n\n|  | Apple | Microsoft |\n| --- | --- | --- |\n| ASSETS: | 30 September 2017 | 30 June 2017 |\n| Current assets: |  |  |\n| Cash and cash equivalents | 5.4 | 3.2 |\n| Short-term marketable securities | 14.4 | 52.0 |\n| Accounts receivable | 4.8 | 8.2 |\n| Inventories | 1.3 | 0.9 |\n| Vendor non-trade receivables | 4.7 | 0.0 |\n| Other current assets | 3.7 | 2.0 |\n| Total current assets | 34.3 | 66.3 |\n| Long-term marketable securities | 51.9 | 2.5 |\n| Property, plant, and equipment, net | 9.0 | 9.8 |\n| Goodwill | 1.5 | 14.6 |\n| Acquired intangible assets, net | 0.6 | 4.2 |\n| Other assets | 2.7 | 2.6 |\n| Total assets | 100.0 | 100.0 |\n| LIABILITIES AND SHAREHOLDERS’ EQUITY: |\n| Current liabilities: |  |  |\n| Accounts payable | 13.1 | 3.1 |\n| Short-term debt | 3.2 | 3.8 |\n| Current portion of long-term debt | 1.7 | 0.4 |\n| Accrued expenses | 6.9 | 2.7 |\n| Deferred revenue | 2.0 | 14.1 |\n| Other current liabilities | 0.0 | 2.6 |\n| Total current liabilities | 26.9 | 26.8 |\n| Long-term debt | 25.9 | 31.6 |\n| Deferred revenue non-current | 0.8 | 4.3 |\n| Other non-current liabilities | 10.8 | 7.3 |\n| Total liabilities | 64.3 | 70.0 |\n| Commitments and contingencies |\n| Total shareholders’ equity | 35.7 | 30.0 |\n| Total liabilities and shareholders’ equity | 100.0 | 100.0 |\nSource: Based on data from companies’ annual reports.",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data: > Cross-Sectional Common-Size Analysis",
+    "chunkIndex": 91,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ies and shareholders’ equity | 100.0 | 100.0 |\nSource: Based on data from companies’ annual reports.\n\nFrom these data, Lu learns the following:\n\n• Apple and Microsoft have high levels of cash and short-term marketable securities, consistent with the information technology sector as reported in Exhibit 11. Apple also has a high balance in long-term marketable securities. This may reflect the success of the company’s business model, which has generated large operating cash flows in recent years.",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data: > Cross-Sectional Common-Size Analysis",
+    "chunkIndex": 92,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ess of the company’s business model, which has generated large operating cash flows in recent years.\n\n• Apple’s level of accounts receivable is lower than Microsoft’s and lower than the industry average. Further research is necessary to learn the extent to which this is related to Apple’s cash sales through its own retail stores. An alternative explanation would be that the company has been selling or factoring receivables to a greater degree than the other companies; however, that explanation is unlikely given Apple’s cash position. Additionally, Apple shows vendor non-trade receivables, reflecting arrangements with its contract manufacturers.",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data: > Cross-Sectional Common-Size Analysis",
+    "chunkIndex": 93,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": ", Apple shows vendor non-trade receivables, reflecting arrangements with its contract manufacturers.\n\n• Apple and Microsoft both have low levels of inventory, similar to industry medians as reported in Exhibit 11. Apple uses contract manufacturers and can rely on suppliers to hold inventory until needed. Additionally, in the Management Discussion and Analysis section of their annual report, Apple discloses USD38 billion of noncancelable manufacturing purchase obligations, USD33 billion of which is due within 12 months. These amounts are not currently recorded as inventory and reflect the use of contract manufacturers to assemble and test some finished products. The use of purchase commitments and contract manufacturers implies that inventory may be “understated.” Microsoft’s low level of inventory is consistent with its business mix, which is more heavily weighted to software than to hardware.",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data: > Cross-Sectional Common-Size Analysis",
+    "chunkIndex": 94,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ry is consistent with its business mix, which is more heavily weighted to software than to hardware.\n\n• Apple and Microsoft have a level of PP&E that is relatively close to the sector median, as reported in Exhibit 11.\n\n• Apple has a very low amount of goodwill, reflecting its strategy to grow organically rather than through acquisition. Microsoft’s level of goodwill, while higher than Apple’s, is lower than the industry median and mean. Microsoft made a number of major acquisitions (e.g., Nokia in 2014), but subsequently (in 2015) it wrote off significant amounts of goodwill as an impairment charge.\n\n• Apple’s level of accounts payable is higher than the computer industry average, but given the company’s high level of cash and investments, it is unlikely that this is a problem.",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data: > Cross-Sectional Common-Size Analysis",
+    "chunkIndex": 95,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": ", but given the company’s high level of cash and investments, it is unlikely that this is a problem.\n\n• Apple’s and Microsoft’s levels of long-term debt are slightly higher than industry averages. Again, given the companies’ high level of cash and investments, it is unlikely that this is a problem.",
+    "sectionPath": "Learning Outcome > 6.2. Some interesting general observations can be made from these data: > Cross-Sectional Common-Size Analysis",
+    "chunkIndex": 96,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "Ratios facilitate time-series and cross-sectional analysis of a company’s financial position. Balance sheet ratios are those involving balance sheet items only. Each of the line items on a vertical common-size balance sheet is a ratio in that it expresses a balance sheet amount in relation to total assets. Other balance sheet ratios compare one balance sheet item to another. For example, the current ratio expresses current assets in relation to current liabilities as an indicator of a company’s liquidity. Balance sheet ratios include liquidity ratios (measuring the company’s ability to meet its short-term obligations) and solvency ratios (measuring the company’s ability to meet long-term and other obligations). These ratios and others are discussed in a later reading. Exhibit 13 summarizes the calculation and interpretation of selected balance sheet ratios.",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 97,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "reading. Exhibit 13 summarizes the calculation and interpretation of selected balance sheet ratios.\n\n[Figure: Exhibit 13: Balance Sheet Ratios]",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 98,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "ion and interpretation of selected balance sheet ratios.\n\n[Figure: Exhibit 13: Balance Sheet Ratios]\n\n| Liquidity Ratios | Calculation | Indicates |\n| --- | --- | --- |\n| Current | Current assets ÷ Current liabilities | Ability to meet current liabilities |\n| Quick (acid test) | (Cash + Marketable securities + Receivables) ÷ Current liabilities | Ability to meet current liabilities |\n| Cash | (Cash + Marketable securities) ÷ Current liabilities | Ability to meet current liabilities |\n| Solvency Ratios |  |  |\n| Long-term debt-to-equity | Total long-term debt ÷ Total equity | Financial risk and financial leverage |\n| Debt-to-equity | Total debt ÷ Total equity | Financial risk and financial leverage |\n| Total debt | Total debt ÷ Total assets | Financial risk and financial leverage |\n| Financial leverage | Total assets ÷ Total equity | Financial risk and financial leverage |",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 99,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "erage |\n| Financial leverage | Total assets ÷ Total equity | Financial risk and financial leverage |\n\n[Figure: Ratio Analysis]\n\n• Based on its balance sheet presented earlier, the current ratio for SAP Group at 31 December 2017 is closest to: \n\n• 1.17.\n\n• 1.20.\n\n• 2.00.\n\nSolution:\n\nA is correct. SAP Group’s current ratio (Current assets ÷ Current liabilities) at 31 December 2017 is 1.17 (EUR11,930 million ÷ EUR10,210 million).\n\n• Based on SAP’s balance sheets presented earlier, which of the following liquidity ratios decreased in 2017 relative to 2016? (Note: More than one answer may be correct.) \n\n• Cash\n\n• Quick\n\n• Current\n\nSolution:",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 100,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "lative to 2016? (Note: More than one answer may be correct.) \n\n• Cash\n\n• Quick\n\n• Current\n\nSolution:\n\nB and C are correct. The ratios are shown in the table below. The quick ratio and current ratio are lower in 2017 than in 2016. The cash ratio is slightly higher in 2017 than in 2016.",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 101,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "urrent ratio are lower in 2017 than in 2016. The cash ratio is slightly higher in 2017 than in 2016.\n\n| Liquidity Ratios | Calculation | 2017 EUR in millions | 2016 EUR in millions |\n| --- | --- | --- | --- |\n| Current | Current assets ÷ Current liabilities | EUR11,930 ÷ EUR10,210 = 1.17 | EUR11,564 ÷ EUR9,674 = 1.20 |\n| Quick (acid test)* | (Cash + Marketable securities + Receivables) ÷ Current liabilities | (EUR4,011 + EUR990 + EUR5,899) ÷ EUR10,210 = 1.07 | (EUR3,702 + EUR1,124 + EUR5,924) ÷ EUR9,674 = 1.11 |\n| Cash* | (Cash + Marketable securities) ÷ Current liabilities | (EUR4,011 + EUR990 ÷ EUR10,210 = 0.49 | (EUR3,702 + EUR1,124 ÷ EUR9,674 = 0.50 |\n* Marketable securities is assumed to be equal to Other Financial Assets as shown in Exhibit 6.",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 102,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "50 |\n* Marketable securities is assumed to be equal to Other Financial Assets as shown in Exhibit 6.\n\n• Based on SAP’s balance sheets presented earlier, which of the following leverage ratios decreased in 2017 relative to 2016? (Note: more than one answer may be correct.) \n\n• Debt-to-equity.\n\n• Financial leverage.\n\n• Long-term debt-to-equity.\n\nSolution:\n\nA, B, and C are correct. All three leverage ratios decreased in 2017 relative to 2016.\n\n[Figure: Solvency Ratios]",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 103,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "re correct. All three leverage ratios decreased in 2017 relative to 2016.\n\n[Figure: Solvency Ratios]\n\n| Long-term debt-to-equity | Total long-term debt ÷ Total equity | EUR5,034 ÷ EUR25,540 = 19.7% | EUR6,481 ÷ EUR26,397 = 24.6% |\n| --- | --- | --- | --- |\n| Debt-to-equity | Total debt ÷ Total equity | (EUR1,561 + EUR5,034) ÷ EUR25,540 = 25.8% | (EUR 1,813 + EUR6,481) ÷ EUR26,397 = 31.4% |\n| Financial Leverage | Total assets ÷ Total equity | EUR42,497 ÷ EUR25,540 = 1.66 | EUR44,277 ÷ EUR26,397 = 1.68 |",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 104,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "verage | Total assets ÷ Total equity | EUR42,497 ÷ EUR25,540 = 1.66 | EUR44,277 ÷ EUR26,397 = 1.68 |\n\nCross-sectional financial ratio analysis can be limited by differences in accounting methods. In addition, lack of homogeneity of a company’s operating activities can limit comparability. For diversified companies operating in different industries, using industry-specific ratios for different lines of business can provide better comparisons. Companies disclose information on operating segments. The financial position and performance of the operating segments can be compared to the relevant industry.",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 105,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  },
+  {
+    "text": "nancial position and performance of the operating segments can be compared to the relevant industry.\n\nRatio analysis requires a significant amount of judgment. One key area requiring judgment is understanding the limitations of any ratio. The current ratio, for example, is only a rough measure of liquidity at a specific point in time. The ratio captures only the amount of current assets, but the components of current assets differ significantly in their nearness to cash (e.g., marketable securities versus inventory). Another limitation of the current ratio is its sensitivity to end-of-period financing and operating decisions that potentially can affect current asset and current liability amounts. Another overall area requiring judgment is determining whether a ratio for a company is within a reasonable range for an industry. Yet another area requiring judgment is evaluating whether a ratio signifies a persistent condition or reflects only a temporary condition. Overall, evaluating specific ratios requires an examination of the entire operations of a company, its competitors, and the external economic and industry setting in which it is operating.",
+    "sectionPath": "Learning Outcome > 6.3. Balance Sheet Ratios",
+    "chunkIndex": 106,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets"
+  }
+]

@@ -1,0 +1,1235 @@
+[
+  {
+    "text": "Data have always been a key input for securities analysis and investment management, allowing investors to explore and exploit an abundance of information for their investment strategies. While this data-rich environment offers potentially tremendous opportunities for investors, turning data into useful information is not so straightforward.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "mendous opportunities for investors, turning data into useful information is not so straightforward.\n\nThis module provides a foundation for understanding important concepts that are an indispensable part of the analytical tool kit needed by investment practitioners, from junior analysts to senior portfolio managers. These basic concepts pave the way for more sophisticated tools that will be developed as the quantitative methods topic unfolds, which are integral to gaining competencies in the investment management techniques and asset classes that are presented later in the CFA curriculum.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "e investment management techniques and asset classes that are presented later in the CFA curriculum.\n\nThis learning module focuses on how to summarize and analyze important aspects of financial returns, including key measures of central tendency, dispersion, and the shape of return distributions—specifically, skewness and kurtosis. The learning module finishes with a graphical introduction to covariance and correlation between two variables, a key concept in constructing investment portfolios to achieve diversification across assets within a portfolio.\n\n[Figure: Learning Module Overview]\n\n• Sample statistics—such as measures of central tendency, dispersion, skewness, and kurtosis—help with investment analysis, particularly in making probabilistic statements about returns.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "rtosis—help with investment analysis, particularly in making probabilistic statements about returns.\n\n• Measures of central tendency include the mean, the median and the mode, and specify where data are centered.\n\n• The arithmetic mean is the sum of the observations divided by the number of observations. It is the most frequently used measure of central tendency.\n\n• The median is the value of the middle item of observations, or the mean of the values of the two middle items, when the items in a set are sorted into ascending or descending order. Since the median is not influenced by extreme values, it is most useful in the case of skewed distributions.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "e median is not influenced by extreme values, it is most useful in the case of skewed distributions.\n\n• The mode is the most frequently observed value and is the only measure of central tendency that can be used with nominal or categorical data. A distribution may be unimodal (one mode), bimodal (two modes), trimodal (three modes), or have even more modes.\n\n• Quantiles, as the median, quartiles, quintiles, deciles, and percentiles, are location parameters that divide a distribution into halves, quarters, fifths, tenths, and hundredths, respectively.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "ters that divide a distribution into halves, quarters, fifths, tenths, and hundredths, respectively.\n\n• A box and whiskers plot illustrates the distribution of a set of observations. The “box” depicts the interquartile range, the difference between the first and the third quartile. The “whiskers” outside of the “box” indicate the others measures of dispersion.\n\n• Dispersion measures, such as the range, mean absolute deviation (MAD), variance, standard deviation, target downside deviation, and coefficient of variation, describe the variability of outcomes around the arithmetic mean.\n\n• The range is the difference between the maximum value and the minimum value of the dataset. The range has only a limited usefulness because it uses information from only two observations.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "set. The range has only a limited usefulness because it uses information from only two observations.\n\n• The MAD for a sample is the average of the absolute deviations of observations from the mean.\n\n• The variance is the average of the squared deviations around the mean, and the standard deviation is the positive square root of variance. In computing sample variance, s2, and sample standard deviation, s, the average squared deviation is computed using a divisor equal to the sample size minus 1.\n\n• The target downside deviation, or target semideviation, is a measure of the risk of being below a given target.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "downside deviation, or target semideviation, is a measure of the risk of being below a given target.\n\n• The coefficient of variation (CV) is the ratio of the standard deviation of a set of observations to their mean value. By expressing the magnitude of variation among observations relative to their average size, the CV allows for the direct comparisons of dispersion across different datasets. Reflecting the correction for scale, the CV is a scale-free measure, that is, it has no units of measurement.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "g the correction for scale, the CV is a scale-free measure, that is, it has no units of measurement.\n\n• Skewness describes the degree to which a distribution is asymmetric about its mean. An asset return distribution with positive skewness has frequent small losses and a few extreme gains compared to a normal distribution. An asset return distribution with negative skewness has frequent small gains and a few extreme losses compared to a normal distribution. Zero skewness indicates a symmetric distribution of returns.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "sses compared to a normal distribution. Zero skewness indicates a symmetric distribution of returns.\n\n• Kurtosis measures the combined weight of the tails of a distribution relative to the rest of the distribution. A distribution with fatter tails than the normal distribution is referred to as fat-tailed (leptokurtic); a distribution with thinner tails than the normal distribution is referred to as thin-tailed (platykurtic). The kurtosis of a normal distribution is 3.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "istribution is referred to as thin-tailed (platykurtic). The kurtosis of a normal distribution is 3.\n\n• The correlation coefficient measures the association between two variables. It is the ratio of covariance to the product of the two variables’ standard deviations. A positive correlation coefficient indicates that the two variables tend to move together, whereas a negative coefficient indicates that the two variables tend to move in opposite directions. Correlation does not imply causation, simply association. Issues that arise in evaluating correlation include the presence of outliers and spurious correlation.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate, interpret, and evaluate measures of central tendency and location to address an investment problem\nIn this lesson, our focus is on measures of central tendency and other measures of location. A measure of central tendency specifies where the data are centered. For a return series, a measure of central tendency shows where the empirical distribution of returns is centered, essentially a measure of the “expected” return based on the observed sample. Measures of location, mean, the median, and the mode include not only measures of central tendency but also other measures that illustrate other aspects of the location or distribution of the data.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "y but also other measures that illustrate other aspects of the location or distribution of the data.\n\nFrequency distributions, histograms, and contingency tables provide a convenient way to summarize a series of observations on an asset’s returns as a first step toward describing the data. For example, a histogram for the frequency distribution of the daily returns for the fictitious EAA Equity Index over the past five years is shown in Exhibit 1.\n\n[Figure: Exhibit 1: Histogram of Daily Returns on the EAA Equity Index]\n [Figure: A bar graph illustrating the distribution of daily return ranges (%) based on the number of observations. The x-axis represents the different daily return range intervals, and the y-axis represents the corresponding number of observations.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "daily return range intervals, and the y-axis represents the corresponding number of observations.]\n\nExpand / Collapse Extended DescriptionReturn range in percent from -4.1 to -3.3 has 5 observations. Return range from -3.3 to -2.5 has 7 observations. Return range from -2.5 to -1.6 has 37 observations. Return range from -1.6 to -0.8 has 94 observations. Return range from -0.8 to 0 has 470 observations. Return range from 0 to 0.9 has 493 observations. Return range from 0.9 to 1.7 has 122 observations. Return range from 1.7 to 2.5 has 27 observations. Return ranges from 2.5 to 3.3 and 3.3 to 4.2 each have 1 observation.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Analysts and portfolio managers often want one number that describes a representative possible outcome of an investment decision. The arithmetic mean is one of the most frequently used measures of central tendency.\n\nArithmetic Mean. The arithmetic mean is the sum of the values of the observations in a dataset divided by the number of observations.",
+    "sectionPath": "Learning Outcome > 2.1. Measures of Central Tendency > 2.1.1. The Arithmetic Mean",
+    "chunkIndex": 14,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "The sample mean is the arithmetic mean, or arithmetic average, computed for a sample.\n\nSample Mean Formula. The sample mean or average,  $Xbar$  (read “X-bar”), is the arithmetic mean value of a sample:\n\nEquation 1 \n\n $Xbar = (∑_i = 1^n X_i)/(n)$  ,\n\nwhere n is the number of observations in the sample.\n\nA property and potential drawback of the arithmetic mean is its sensitivity to extreme values, or outliers. Because all observations are used to compute the mean and are given equal weight (i.e., importance), the arithmetic mean can be pulled sharply upward or downward by extremely large or small observations, respectively. The most common approach in this situation is to report the median, or middle value, in place of or in addition to the mean.",
+    "sectionPath": "Learning Outcome > 2.1. Measures of Central Tendency > 2.1.2. The Sample Mean",
+    "chunkIndex": 15,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "A second important measure of central tendency is the median.\n\nDefinition of Median. The median is the value of the middle item of a dataset that has been sorted into ascending or descending order. In an odd-numbered sample of n observations, the median is the value of the observation that occupies the (n + 1)/2 position. In an even-numbered sample, we define the median as the mean of the values of the observations occupying the n/2 and (n + 2)/2 positions (the two middle observations).\n\nWhether we use the calculation for an even- or odd-numbered sample, an equal number of observations lie above and below the median. A distribution has only one median. A potential advantage of the median is that, unlike the mean, outliers do not affect it.",
+    "sectionPath": "Learning Outcome > 2.1. Measures of Central Tendency > 2.1.3. The Median",
+    "chunkIndex": 16,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "one median. A potential advantage of the median is that, unlike the mean, outliers do not affect it.\n\nThe median, however, does not use all the information about the size of the observations; it focuses only on the relative position of the ranked observations. Calculating the median may also be more complex. Mathematicians express this disadvantage by saying that the median is less mathematically tractable than the mean.",
+    "sectionPath": "Learning Outcome > 2.1. Measures of Central Tendency > 2.1.3. The Median",
+    "chunkIndex": 17,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "A third important measure of central tendency is the mode.\n\nDefinition of Mode. The mode is the most frequently occurring value in a dataset. A dataset can have more than one mode, or even no mode. When a dataset has a single value that is observed most frequently, its distribution is said to be unimodal. If a dataset has two most frequently occurring values, then it has two modes and its distribution is referred to as bimodal. When all the values in a dataset are different, the distribution has no mode because no value occurs more frequently than any other value.\n\nStock return data and other data from continuous distributions may not have a modal outcome. Exhibit 2 presents the frequency distribution of the daily returns for the EAA Equity Index over the past five years.",
+    "sectionPath": "Learning Outcome > 2.1. Measures of Central Tendency > 2.1.4. The Mode",
+    "chunkIndex": 18,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "s the frequency distribution of the daily returns for the EAA Equity Index over the past five years.\n\n[Figure: Exhibit 2: Frequency Distribution for Daily Returns of EAA Equity Index]",
+    "sectionPath": "Learning Outcome > 2.1. Measures of Central Tendency > 2.1.4. The Mode",
+    "chunkIndex": 19,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "past five years.\n\n[Figure: Exhibit 2: Frequency Distribution for Daily Returns of EAA Equity Index]\n\n| Return Bin (%) | Absolute Frequency | Relative Frequency (%) | Cumulative Absolute Frequency | Cumulative Relative Frequency (%) |\n| --- | --- | --- | --- | --- |\n| −5.0 to −4.0 | 1 | 0.08 | 1 | 0.08 |\n| −4.0 to −3.0 | 7 | 0.56 | 8 | 0.64 |\n| −3.0 to −2.0 | 23 | 1.83 | 31 | 2.46 |\n| −2.0 to −1.0 | 77 | 6.12 | 108 | 8.59 |\n| −1.0 to 0.0 | 470 | 37.36 | 578 | 45.95 |\n| 0.0 to 1.0 | 555 | 44.12 | 1,133 | 90.06 |\n| 1.0 to 2.0 | 110 | 8.74 | 1,243 | 98.81 |\n| 2.0 to 3.0 | 13 | 1.03 | 1,256 | 99.84 |\n| 3.0 to 4.0 | 1 | 0.08 | 1,257 | 99.92 |\n| 4.0 to 5.0 | 1 | 0.08 | 1,258 | 100.00 |\nA histogram for the frequency distribution of these daily returns was shown in Exhibit 1. The modal interval always has the highest bar in the histogram; in this case, the modal interval is 0.0 to 1.0 percent, and this interval has 555 observations out of a total of 1,258 observations.",
+    "sectionPath": "Learning Outcome > 2.1. Measures of Central Tendency > 2.1.4. The Mode",
+    "chunkIndex": 20,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "In practice, although an extreme value or outlier in a financial dataset may represent a rare value in the population, it may also reflect an error in recording the value of an observation or an observation generated from a different population. After having checked and eliminated errors, we can address what to do with extreme values in the sample.\n\nWhen dealing with a sample that has extreme values, there may be a possibility of transforming the variable (e.g., a log transformation) or of selecting another variable that achieves the same purpose. If, however, alternative model specifications or variable transformations are not possible, then three options exist for dealing with extreme values:\n\n• Option 1\n\nDo nothing; use the data without any adjustment.\n\n• Option 2",
+    "sectionPath": "Learning Outcome > 2.2. Dealing with Outliers",
+    "chunkIndex": 21,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "aling with extreme values:\n\n• Option 1\n\nDo nothing; use the data without any adjustment.\n\n• Option 2\n\nDelete all the outliers.\n\n• Option 3\n\nReplace the outliers with another value.\n\nThe first option is appropriate if the values are legitimate, correct observations, and it is important to reflect the whole of the sample distribution. Because outliers may contain meaningful information, excluding or altering these values may reduce valuable information. Further, because identifying a data point as extreme leaves it up to the judgment of the analyst, leaving in all observations eliminates that need to judge a value as extreme.",
+    "sectionPath": "Learning Outcome > 2.2. Dealing with Outliers",
+    "chunkIndex": 22,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "dgment of the analyst, leaving in all observations eliminates that need to judge a value as extreme.\n\nThe second option excludes the extreme observations. One measure of central tendency in this case is the trimmed mean, which is computing an arithmetic mean after excluding a stated small percentage of the lowest and highest values. For example, a 5 percent trimmed mean discards the lowest 2.5 percent and the highest 2.5 percent of values and computes the mean of the remaining 95 percent of values. A trimmed mean is used in sports competitions when judges’ lowest and highest scores are discarded in computing a contestant’s score.",
+    "sectionPath": "Learning Outcome > 2.2. Dealing with Outliers",
+    "chunkIndex": 23,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "competitions when judges’ lowest and highest scores are discarded in computing a contestant’s score.\n\nThe third option involves substituting values for the extreme values. A measure of central tendency in this case is the winsorized mean. It is calculated after assigning one specified low value to a stated percentage of the lowest values in the dataset and one specified high value to a stated percentage of the highest values in the dataset. For example, a 95 percent winsorized mean sets the bottom 2.5 percent of values in the dataset equal to the value at or below which 2.5 percent of all the values lie (as will be seen shortly, this is called the “2.5th percentile” value) and the top 2.5 percent of values in the dataset equal to the value at or below which 97.5 percent of all the values lie (the “97.5th percentile” value).",
+    "sectionPath": "Learning Outcome > 2.2. Dealing with Outliers",
+    "chunkIndex": 24,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "l to the value at or below which 97.5 percent of all the values lie (the “97.5th percentile” value).\n\nOften comparing the statistical measures of datasets with outliers included and with outliers excluded can reveal important insights about the dataset. Such comparison can be particularly helpful when investors analyze the behavior of asset returns and rate, price, spread and volume changes.\n\nIn Example 1, we show the differences among these options for handling outliers using daily returns for the fictitious Euro-Asia-Africa (EAA) Equity Index in Exhibit 2.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.2. Dealing with Outliers",
+    "chunkIndex": 25,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Using daily returns on the EAA Equity Index for the past five years, consisting of 1,258 trading days, we can see the effect of trimming and winsorizing the data:\n\n[Figure: Exhibit 3: Effect of Trimming and Winsorizing]\n\n|  | Arithmetic Mean | Trimmed Mean (Trimmed 5%) | Winsorized Mean (95%) |\n| --- | --- | --- | --- |\n| Mean | 0.035% | 0.048% | 0.038% |\n| Number of Observations | 1,258 | 1,194 | 1,258 |\nThe trimmed mean eliminates the lowest 2.5 percent of returns, which in this sample is any daily return less than −1.934 percent, and it eliminates the highest 2.5 percent, which in this sample is any daily return greater than 1.671 percent. The result of this trimming is that the mean is calculated using 1,194 observations instead of the original sample’s 1,258 observations.",
+    "sectionPath": "Learning Outcome > 2.2. Dealing with Outliers > Handling Outliers: Daily Returns to an Index",
+    "chunkIndex": 26,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "the mean is calculated using 1,194 observations instead of the original sample’s 1,258 observations.\n\nThe winsorized mean substitutes a return of −1.934 percent (the 2.5 percentile value) for any observation below −1.934 and substitutes a return of 1.671 percent (the 97.5 percentile value) for any observation above 1.671. The result in this case is that the trimmed and winsorized means are higher than the arithmetic mean, suggesting the potential evidence of significant negative returns in the observed daily return distribution.",
+    "sectionPath": "Learning Outcome > 2.2. Dealing with Outliers > Handling Outliers: Daily Returns to an Index",
+    "chunkIndex": 27,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Having discussed measures of central tendency, we now examine an approach to describing the location of data that involves identifying values at or below which specified proportions of the data lie. For example, establishing that 25 percent, 50 percent, and 75 percent of the annual returns on a portfolio provides concise information about the distribution of portfolio returns. Statisticians use the word quantile as the most general term for a value at or below which a stated fraction of the data lies. In the following section, we describe the most commonly used quantiles—quartiles, quintiles, deciles, and percentiles—and their application in investments.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location",
+    "chunkIndex": 28,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "We know that the median divides a distribution of data in half. We can define other dividing lines that split the distribution into smaller sizes. Quartiles divide the distribution into quarters, quintiles into fifths, deciles into tenths, and percentiles into hundredths. The interquartile range (IQR) is the difference between the third quartile and the first quartile, or IQR = Q3 − Q1.\n\nExample 2 illustrates the calculation of various quantiles for the daily return on the EAA Equity Index.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles",
+    "chunkIndex": 29,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Using the daily returns on the EAA Equity Index over the past five years and ranking them from lowest to highest daily return, we show the return bins from 1 (the lowest 5 percent) to 20 (the highest 5 percent) as follows:\n\n[Figure: Exhibit 4: EAA Equity Index Daily Returns Grouped by Size of Return]",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 30,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "percent) as follows:\n\n[Figure: Exhibit 4: EAA Equity Index Daily Returns Grouped by Size of Return]\n\n| Bin | Cumulative Percentage of Sample Trading Days (%) | Daily Return (%) between | Number of Observations |\n| --- | --- | --- | --- |\n| Lower Bound | Upper Bound |\n| 1 | 5 | −4.108 | −1.416 | 63 |\n| 2 | 10 | −1.416 | −0.876 | 63 |\n| 3 | 15 | −0.876 | −0.629 | 63 |\n| 4 | 20 | −0.629 | −0.432 | 63 |\n| 5 | 25 | −0.432 | −0.293 | 63 |\n| 6 | 30 | −0.293 | −0.193 | 63 |\n| 7 | 35 | −0.193 | −0.124 | 62 |\n| 8 | 40 | −0.124 | −0.070 | 63 |\n| 9 | 45 | −0.070 | −0.007 | 63 |\n| 10 | 50 | −0.007 | 0.044 | 63 |\n| 11 | 55 | 0.044 | 0.108 | 63 |\n| 12 | 60 | 0.108 | 0.173 | 63 |\n| 13 | 65 | 0.173 | 0.247 | 63 |\n| 14 | 70 | 0.247 | 0.343 | 62 |\n| 15 | 75 | 0.343 | 0.460 | 63 |\n| 16 | 80 | 0.460 | 0.575 | 63 |\n| 17 | 85 | 0.575 | 0.738 | 63 |\n| 18 | 90 | 0.738 | 0.991 | 63 |\n| 19 | 95 | 0.991 | 1.304 | 63 |\n| 20 | 100 | 1.304 | 5.001 | 63 |\nBecause of the continuous nature of returns, it is not likely for a return to fall on the boundary for any bin other than the minimum (Bin = 1) and maximum (Bin = 20).",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 31,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "return to fall on the boundary for any bin other than the minimum (Bin = 1) and maximum (Bin = 20).\n\nUsing the data in Exhibit 4, complete the following tasks:\n\n• Identify the 10th and 90th percentiles.\n\nSolution:\n\nThe 10th and 90th percentiles correspond to the bins or ranked returns that include 10 percent and 90 percent of the daily returns, respectively. The 10th percentile corresponds to the return of −0.876 percent (and includes returns of that much and lower), and the 90th percentile corresponds to the return of 0.991 percent (and lower).\n\n• Identify the first, second, and third quintiles.\n\nSolution:\n\nThe first quintile corresponds to the lowest 20 percent of the ranked data, or −0.432 percent (and lower).",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 32,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "rst quintile corresponds to the lowest 20 percent of the ranked data, or −0.432 percent (and lower).\n\nThe second quintile corresponds to the lowest 40 percent of the ranked data, or −0.070 percent (and lower).\n\nThe third quintile corresponds to the lowest 60 percent of the ranked data, or 0.173 percent (and lower).\n\n• Identify the first and third quartiles.\n\nSolution:\n\nThe first quartile corresponds to the lowest 25 percent of the ranked data, or −0.293 percent (and lower).\n\nThe third quartile corresponds to the lowest 75 percent of the ranked data, or 0.460 percent (and lower).\n\n• Identify the median.\n\nSolution:\n\nThe median is the return for which 50 percent of the data lies on either side, which is 0.044 percent, the highest daily return in the 10th bin out of 20.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 33,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "ata lies on either side, which is 0.044 percent, the highest daily return in the 10th bin out of 20.\n\n• Calculate the interquartile range.\n\nSolution:\n\nThe interquartile range is the difference between the third and first quartiles, 0.460 percent and −0.293 percent, or 0.753 percent.\n\nOne way to visualize the dispersion of data across quartiles is to use a diagram, such as a box and whisker chart. A box and whisker plot is shown in Exhibit 5. The “box” represents the lower bound of the second quartile and the upper bound of the third quartile, with the median or arithmetic average noted as a measure of central tendency of the entire distribution. The whiskers are the lines that run from the box and are bounded by the “fences,” which represent the lowest and highest values of the distribution.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 34,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "and are bounded by the “fences,” which represent the lowest and highest values of the distribution.\n\n[Figure: Exhibit 5: Box and Whisker Plot]\n [Figure: Box and whisker plot to visualize the dispersion of data across quartiles. The box represents the lower bound of the second quartile and the upper bound of the third quartile.]",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 35,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "e box represents the lower bound of the second quartile and the upper bound of the third quartile.]\n\nExpand / Collapse Extended DescriptionThe median or arithmetic average are a measure of central tendency of the entire distribution. The whiskers are the lines that run from the box and are bounded by the fences representing the lowest and highest values of the distribution. Interquartile range divided into upper boundary, median, arithmetic average, lowest boundary. There are several variations for box and whisker displays. For example, for ease in detecting potential outliers, the fences of the whiskers may be a function of the interquartile range instead of the highest and lowest values like that in Exhibit 5.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 36,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "function of the interquartile range instead of the highest and lowest values like that in Exhibit 5.\n\nIn Exhibit 5, visually, the interquartile range is the height of the box and the fences are set at extremes. But another form of box and whisker plot typically uses 1.5 times the interquartile range for the fences. Thus, the upper fence is 1.5 times the interquartile range added to the upper bound of Q3, and the lower fence is 1.5 times the interquartile range subtracted from the lower bound of Q2. Observations beyond the fences (i.e., outliers) may also be displayed.\n\nWe can see the role of outliers in such a box and whisker plot using the EAA Equity Index daily returns, as shown in Exhibit 6.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 37,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "iers in such a box and whisker plot using the EAA Equity Index daily returns, as shown in Exhibit 6.\n\n[Figure: Exhibit 6: Box and Whisker Chart for EAA Equity Index Daily Returns]\n [Figure:  The distribution of daily returns. Data ranges from a lower fence of negative 1.422 percent to an upper fence of 1.589 percent, with a median of 0.044%. This emphasizes the variability of returns and the possibility of outliers.] \n\nExhibit 6 reveals the following:\n\n• The maximum and minimum values of the distribution are 5.001 and −4.108, respectively, while the median (50th percentile) value is 0.044.\n\n• The interquartile range is 0.753 [= 0.460 − (−0.293)], and when multiplied by 1.5 and added to the Q3 upper bound of 0.460 gives an upper fence of 1.589 [= (1.5 × 0.753) + 0.460].",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 38,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": ".5 and added to the Q3 upper bound of 0.460 gives an upper fence of 1.589 [= (1.5 × 0.753) + 0.460].\n\n• The lower fence is determined in a similar manner, using the Q2 lower bound, to be −1.422 [= −(1.5 × 0.753) + (−0.293)].\n\nAs noted, any observation above (below) the upper (lower) fence is deemed to be an outlier.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.1. Quartiles, Quintiles, Deciles, and Percentiles > Percentiles, Quintiles, and Quartiles for the EAA Equity Index",
+    "chunkIndex": 39,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Quantiles are used in portfolio performance evaluation as well as in investment strategy development and research.\n\nInvestment analysts use quantiles to rank performance, such as the performance of assets, indexes, and portfolios. The performance of investment managers is often characterized in terms of the percentile in which their performance falls relative to the performance of their peer group of managers. The widely used Morningstar investment fund star rankings, for example, associate the number of stars with percentiles of performance metrics relative to similar-style investment funds.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 40,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "number of stars with percentiles of performance metrics relative to similar-style investment funds.\n\nAnother key use of quantiles is in investment research. Dividing data into quantiles based on a specific objectively quantifiable characteristic, such as sales, market capitalization, or asset size allows analysts to evaluate the impact of that specific characteristic on a quantity of interest, such as asset returns, sales, growth, or valuation metrics. For instance, quantitatively driven investors often rank companies based on the market value of their equity, or their market capitalization, before sorting them into deciles. The first decile contains the portfolio of those companies with the smallest market values, usually called small capitalization companies. The tenth decile contains those companies with the largest market values, usually called large capitalization companies. Ranking companies by decile allows analysts to compare the absolute and relative performance of small market capitalization companies with large ones.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 41,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "pare the absolute and relative performance of small market capitalization companies with large ones.\n\n[Figure: Question Set]\nThe histogram in Exhibit 7 shows a distribution of the annual returns for the S&P 500 Index for a 50-year period.\n\n[Figure: Exhibit 7: Annual Returns for the S&P 50 Index]\n [Figure: A histogram showing the frequency of return intervals percent. The y-axis has frequency and the x-axis has return intervals percent. The return interval percent values range from -37 to 38. The highest frequency is 7 and the lowest frequency is 0. ] \n\n• The bin containing the median return is:\n\n• 3 percent to 8 percent.\n\n• 8 percent to 13 percent.\n\n• 13 percent to 18 percent.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 42,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "n is:\n\n• 3 percent to 8 percent.\n\n• 8 percent to 13 percent.\n\n• 13 percent to 18 percent.\n\nSolution:\n\nC is correct. Because 50 data points are in the histogram, the median return would be the mean of the 50/2 = 25th and (50 + 2)/2 = 26th positions. The sum of the return bin frequencies to the left of the 13 percent to 18 percent interval is 24. As a result, the 25th and 26th returns will fall in the 13 percent to 18 percent interval.\n\n• Based on Exhibit 7, the distribution would be best described as being:\n\n• unimodal.\n\n• bimodal.\n\n• trimodal.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 43,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "the distribution would be best described as being:\n\n• unimodal.\n\n• bimodal.\n\n• trimodal.\n\nSolution:\n\nC is correct. The mode of a distribution with data grouped in intervals is the interval with the highest frequency. The three intervals of 3 percent to 8 percent, 18 percent to 23 percent, and 28 percent to 33 percent all have the highest frequency of 7.\n\nConsider the annual returns in Exhibit 8 for three portfolios for Portfolios P, Q and R. Portfolios P and R were created in Year 1, Portfolio Q was created in Year 2.\n\n[Figure: Exhibit 8: Annual Portfolio Returns]",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 44,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "created in Year 1, Portfolio Q was created in Year 2.\n\n[Figure: Exhibit 8: Annual Portfolio Returns]\n\n|  | Year 1 (%) | Year 2 (%) | Year 3 (%) | Year 4 (%) | Year 5 (%) |\n| --- | --- | --- | --- | --- | --- |\n| Portfolio P | −3.0 | 4.0 | 5.0 | 3.0 | 7.0 |\n| Portfolio Q | NA | −3.0 | 6.0 | 4.0 | 8.0 |\n| Portfolio R | 1.0 | −1.0 | 4.0 | 4.0 | 3.0 |\n\n• The median annual return for:\n\n• Portfolio P is 4.5 percent.\n\n• Portfolio Q is 4.0 percent.\n\n• Portfolio R is higher than its arithmetic mean annual return.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 45,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "tfolio Q is 4.0 percent.\n\n• Portfolio R is higher than its arithmetic mean annual return.\n\nSolution:\n\nC is correct. The median of Portfolio R is 0.8 percent higher than the mean for Portfolio R. A is incorrect because the median annual return for Portfolio P is 4.0 percent. B is incorrect because the median annual return for Portfolio Q is 5.0 percent (midpoint of 4 percent and 6 percent).\n\n• The mode for Portfolio R is:\n\n• 1.0 percent.\n\n• 3.0 percent.\n\n• 4.0 percent.\n\nSolution:\n\nC is correct. The mode is the most frequently occurring value in a dataset, which for Portfolio R is 4.0 percent.\n\nA fund had the following returns over the past 10 years:\n\n[Figure: Exhibit 9: Fund Returns for 10 Years]",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 46,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "nd had the following returns over the past 10 years:\n\n[Figure: Exhibit 9: Fund Returns for 10 Years]\n\n| Year | Return |\n| --- | --- |\n| 1 | 4.5% |\n| 2 | 6.0% |\n| 3 | 1.5% |\n| 4 | −2.0% |\n| 5 | 0.0% |\n| 6 | 4.5% |\n| 7 | 3.5% |\n| 8 | 2.5% |\n| 9 | 5.5% |\n| 10 | 4.0% |\n\n• The fund’s arithmetic mean return over the 10 years is closest to:\n\n• 2.97 percent.\n\n• 3.00 percent.\n\n• 3.33 percent.\n\nSolution:\n\nB is correct. The sum of the returns is 30.0 percent, so the arithmetic mean is 30.0%/10 = 3.0%.\n\n• The fund’s geometric mean return over the 10 years is closest to:\n\n• 2.94 percent.\n\n• 2.97 percent.\n\n• 3.00 percent.\n\nSolution:\n\nB is correct. The geometric mean return is calculated as follows:\n\n $Rbar_G = 10th-root((1 + 0.045) × (1 + 0.06) × … × (1 + 0.055) × (1 + 0.04)) − 1$  ,",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 47,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "d as follows:\n\n $Rbar_G = 10th-root((1 + 0.045) × (1 + 0.06) × … × (1 + 0.055) × (1 + 0.04)) − 1$  ,\n\n $Rbar_G = 10th-root(1.3402338) − 1$  = 2.9717%.\n\n• The harmonic mean return over the 10 years is closest to:\n\n• 2.94 percent.\n\n• 2.97 percent.\n\n• 3.00 percent.\n\nSolution:\n\nA is correct. The harmonic mean is calculated as follows:\n\n $Xbar_H = (n)/(∑_i = 1^n (1 / ( 1 + r_i)) − 1$  ,\n\n $Xbar_H = (10)/(((1)/(1.045)) + ((1)/(1.06)) + … + ((1)/(1.055)) + ((1)/(1.04))) − 1$  ,\n\n $Xbar_H = ((10)/(9.714)) − 1 = 2.9442$  %.\n\nConsider the box and whisker plot in Exhibit 10:",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 48,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "1$  ,\n\n $Xbar_H = ((10)/(9.714)) − 1 = 2.9442$  %.\n\nConsider the box and whisker plot in Exhibit 10:\n\n[Figure: Exhibit 10: Box and Whisker Plot]\n [Figure: Box and whisker plot with lowest value as 51.51 and highest value as 154.45. The lowest and highest boundaries for interquartile range are 79.74 and 114.25, respectively. The median of the distribution is 100.49.] \n\n• The median is closest to:\n\n• 34.51.\n\n• 100.49.\n\n• 102.98.\n\nSolution:\n\nB is correct. In a box and whisker plot, the “box” represents the lower bound of the second quartile and the upper bound of the third quartile, with the median or arithmetic average noted as a measure of central tendency of the entire distribution. The median is indicated within the box, which is 100.49.\n\n• The interquartile range is closest to:\n\n• 13.76.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 49,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "an is indicated within the box, which is 100.49.\n\n• The interquartile range is closest to:\n\n• 13.76.\n\n• 25.74.\n\n• 34.51.\n\nSolution:\n\nC is correct. The interquartile range is the height of the box, which is the difference between 114.25 and 79.74, equal to 34.51.",
+    "sectionPath": "Learning Outcome > 2.3. Measures of Location > 2.3.2. Quantiles in Investment Practice",
+    "chunkIndex": 50,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate, interpret, and evaluate measures of dispersion to address an investment problem\nFew would disagree with the importance of expected return or mean return in investments: To understand an investment more completely, however, we also need to know how returns are dispersed around the mean. Dispersion is the variability around the central tendency. If mean return addresses reward, then dispersion addresses risk and uncertainty.\n\nIn this lesson, we examine the most common measures of dispersion: range, mean absolute deviation, variance, and standard deviation. These are all measures of absolute dispersion. Absolute dispersion is the amount of variability present without comparison to any reference point or benchmark.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "We encountered range earlier when we discussed the construction of frequency distributions. It is the simplest of all the measures of dispersion.\n\nDefinition of Range. The range is the difference between the maximum and minimum values in a dataset:\n\nEquation 2 \n\nRange = Maximum value − Minimum value.\n\nAn alternative way to report the range is to specify both the maximum and minimum values. This alternative definition provides more information as the range is reported as “from Maximum Value to Minimum Value.”",
+    "sectionPath": "Learning Outcome > 3.1. The Range",
+    "chunkIndex": 52,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "inition provides more information as the range is reported as “from Maximum Value to Minimum Value.”\n\nOne advantage of the range is ease of computation. A disadvantage is that the range uses only two pieces of information from the distribution. It cannot tell us how the data are distributed (i.e., the shape of the distribution). Because the range is the difference between the maximum and minimum values in the dataset, it is also sensitive to extremely large or small observations (“outliers”) that may not be representative of the distribution.",
+    "sectionPath": "Learning Outcome > 3.1. The Range",
+    "chunkIndex": 53,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Measures of dispersion can be computed using all the observations in the distribution rather than just the highest and lowest. We could compute measures of dispersion as the arithmetic average of the deviations around the mean, but the problem is that deviations around the mean always sum to 0. Therefore, we need to find a way to address the problem of negative deviations canceling out positive deviations.\n\nOne solution is to examine the absolute deviations around the mean as in the mean absolute deviation (MAD).\n\nMAD Formula. The MAD for a sample is:\n\nEquation 3 \n\n $MAD = (∑_i = 1^n |X_i − Xbar|)/(n)$  ,\n\nwhere  $Xbar$  is the sample mean, n is the number of observations in the sample, and the | | indicate the absolute value of what is contained within these bars.",
+    "sectionPath": "Learning Outcome > 3.2. Mean Absolute Deviations",
+    "chunkIndex": 54,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "tions in the sample, and the | | indicate the absolute value of what is contained within these bars.\n\nThe MAD uses all of the observations in the sample and is thus superior to the range as a measure of dispersion. One technical drawback of MAD is that it is difficult to manipulate mathematically compared with the next measure we will introduce, sample variance.",
+    "sectionPath": "Learning Outcome > 3.2. Mean Absolute Deviations",
+    "chunkIndex": 55,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "A second approach to the problem of positive and negative deviations canceling out is to square them. Variance and standard deviation, which are based on squared deviations, are the two most widely used measures of dispersion. Variance is defined as the average of the squared deviations around the mean. Standard deviation is the square root of the variance.",
+    "sectionPath": "Learning Outcome > 3.3. Sample Variance and Sample Standard Deviation",
+    "chunkIndex": 56,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "In investments, we often do not know the mean of a population of interest, so we estimate it using the mean from a sample drawn from the population. The corresponding measure of dispersion is the sample variance or standard deviation.\n\nSample Variance Formula. The sample variance, s2, is:\n\nEquation 4 \n\n $s^2 = (∑_i = 1^n (X_i − Xbar)^2)/(n − 1)$  ,\n\nwhere  $Xbar$  is the sample mean and n is the number of observations in the sample.\n\nThe variance calculation takes care of the problem of negative deviations from the mean canceling out positive deviations by squaring those deviations.",
+    "sectionPath": "Learning Outcome > 3.3. Sample Variance and Sample Standard Deviation > 3.3.1. Sample Variance",
+    "chunkIndex": 57,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "of negative deviations from the mean canceling out positive deviations by squaring those deviations.\n\nFor the sample variance, by dividing by the sample size minus 1 (or n − 1) rather than n, we improve the statistical properties of the sample variance. The quantity n − 1 is also known as the number of degrees of freedom in estimating the population variance. To estimate the population variance with s2, we must first calculate the sample mean, which itself is an estimated parameter. Therefore, once we have computed the sample mean, there are only n − 1 independent pieces of information from the sample; that is, if you know the sample mean and n − 1 of the observations, you could calculate the missing sample observation.",
+    "sectionPath": "Learning Outcome > 3.3. Sample Variance and Sample Standard Deviation > 3.3.1. Sample Variance",
+    "chunkIndex": 58,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Variance is measured in squared units associated with the mean, and we need a way to return to those original units. Standard deviation, the square root of the variance, solves this problem and is more easily interpreted than the variance.\n\nA useful property of the sample standard deviation is that, unlike sample variance, it is expressed in the same unit as the data itself. If the dataset is percentage of daily returns for an index, then both the average and the standard deviation of the dataset is in percentage terms, while the variance is in squared percentage of daily returns.\n\nSample Standard Deviation Formula. The sample standard deviation, s, is:\n\nEquation 5 \n\n $s = sqrt((∑_i = 1^n (X_i − Xbar)^2)/(n − 1))$  ,",
+    "sectionPath": "Learning Outcome > 3.3. Sample Variance and Sample Standard Deviation > 3.3.2. Sample Standard Deviation",
+    "chunkIndex": 59,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "e sample standard deviation, s, is:\n\nEquation 5 \n\n $s = sqrt((∑_i = 1^n (X_i − Xbar)^2)/(n − 1))$  ,\n\nwhere  $Xbar$  is the sample mean and n is the number of observations in the sample.\n\nBecause the standard deviation is a measure of dispersion about the arithmetic mean, we usually present the arithmetic mean and standard deviation together when summarizing data. When we are dealing with data that represent a time series of percentage changes, presenting the geometric mean (i.e., representing the compound rate of growth) is also very helpful.",
+    "sectionPath": "Learning Outcome > 3.3. Sample Variance and Sample Standard Deviation > 3.3.2. Sample Standard Deviation",
+    "chunkIndex": 60,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "An asset’s variance or standard deviation of returns is often interpreted as a measure of the asset’s risk. Variance and standard deviation of returns take account of returns above and below the mean, or upside and downside risks, respectively. However, investors are typically concerned only with downside risk—for example, returns below the mean or below some specified minimum target return. As a result, analysts have developed measures of downside risk.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation",
+    "chunkIndex": 61,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "In practice, we may be concerned with values of return (or another variable) below some level other than the mean. For example, if our return objective is 6.0 percent annually (our minimum acceptable return), then we may be concerned particularly with returns below 6.0 percent a year. The target downside deviation, also referred to as the target semideviation, is a measure of dispersion of the observations (here, returns) below a target—for example 6.0 percent. To calculate a sample target semideviation, we first specify the target. After identifying observations below the target, we find the sum of those squared negative deviations from the target, divide that sum by the total number of observations in the sample minus 1, and, finally, take the square root.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation",
+    "chunkIndex": 62,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "t sum by the total number of observations in the sample minus 1, and, finally, take the square root.\n\nSample Target Semideviation Formula. The target semideviation, sTarget, is:\n\nEquation 6 \n\n $S_T a r g e t = sqrt(∑_for all X_i ≤ B^n ((X_i − B)^2)/(n − 1))$  ,\n\nwhere B is the target and n is the total number of sample observations. We illustrate this in Example 3.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation",
+    "chunkIndex": 63,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Consider the monthly returns on a portfolio as shown in Exhibit 11:\n\n[Figure: Exhibit 11: Monthly Portfolio Returns]\n\n| Month | Return (%) |\n| --- | --- |\n| January | 5 |\n| February | 3 |\n| March | −1 |\n| April | −4 |\n| May | 4 |\n| June | 2 |\n| July | 0 |\n| August | 4 |\n| September | 3 |\n| October | 0 |\n| November | 6 |\n| December | 5 |\n\n• Calculate the target downside deviation when the target return is 3 percent.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation > Calculating Target Downside Deviation",
+    "chunkIndex": 64,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "ber | 5 |\n\n• Calculate the target downside deviation when the target return is 3 percent.\n\nSolution:\n\n| Month | Observation | Deviation from the 3% Target | Deviations below the Target | Squared Deviations below the Target |\n| --- | --- | --- | --- | --- |\n| January | 5 | 2 | — | — |\n| February | 3 | 0 | — | — |\n| March | −1 | −4 | −4 | 16 |\n| April | −4 | −7 | −7 | 49 |\n| May | 4 | 1 | — | — |\n| June | 2 | −1 | −1 | 1 |\n| July | 0 | −3 | −3 | 9 |\n| August | 4 | 1 | — | — |\n| September | 3 | 0 | — | — |\n| October | 0 | −3 | −3 | 9 |\n| November | 6 | 3 | — | — |\n| December | 5 | 2 | — | — |\n| Sum |  |  |  | 84 |\nTarget semideviation =  $sqrt((84)/((12 − 1)))$  = 2.7634%.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation > Calculating Target Downside Deviation",
+    "chunkIndex": 65,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "| 5 | 2 | — | — |\n| Sum |  |  |  | 84 |\nTarget semideviation =  $sqrt((84)/((12 − 1)))$  = 2.7634%.\n\n• If the target return were 4 percent, would your answer be different from that for question 1? Without using calculations, explain how would it be different?\n\nSolution:\n\nIf the target return is higher, then the existing deviations would be larger and there would be several more values in the deviations and squared deviations below the target; so, the target semideviation would be larger.\n\nHow does the target downside deviation relate to the sample standard deviation? We illustrate the differences between the target downside deviation and the standard deviation in Example 4, using the data in Example 3.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation > Calculating Target Downside Deviation",
+    "chunkIndex": 66,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "• Given the data in Example 3, calculate the sample standard deviation.\n\nSolution:\n\n| Month | Observation | Deviation from the Mean | Squared Deviation |\n| --- | --- | --- | --- |\n| January | 5 | 2.75 | 7.5625 |\n| February | 3 | 0.75 | 0.5625 |\n| March | −1 | −3.25 | 10.5625 |\n| April | −4 | −6.25 | 39.0625 |\n| May | 4 | 1.75 | 3.0625 |\n| June | 2 | −0.25 | 0.0625 |\n| July | 0 | −2.25 | 5.0625 |\n| August | 4 | 1.75 | 3.0625 |\n| September | 3 | 0.75 | 0.5625 |\n| October | 0 | −2.25 | 5.0625 |\n| November | 6 | 3.75 | 14.0625 |\n| December | 5 | 2.75 | 7.5625 |\n| Sum | 27 |  | 96.2500 |\nThe sample standard deviation is  $sqrt((96.2500)/(11))$  = 2.958%.\n\n• Given the data in Example 3, calculate the target downside deviation if the target is 2 percent.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation > Comparing the Target Downside Deviation with the Standard Deviation",
+    "chunkIndex": 67,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "he data in Example 3, calculate the target downside deviation if the target is 2 percent.\n\nSolution:\n\n| Month | Observation | Deviation from the 2% Target | Deviations below the Target | Squared Deviations below the Target |\n| --- | --- | --- | --- | --- |\n| January | 5 | 3 | — | — |\n| February | 3 | 1 | — | — |\n| March | −1 | −3 | −3 | 9 |\n| April | −4 | −6 | −6 | 36 |\n| May | 4 | 2 | — | — |\n| June | 2 | 0 | — | — |\n| July | 0 | −2 | −2 | 4 |\n| August | 4 | 2 | — | — |\n| September | 3 | 1 | — | — |\n| October | 0 | −2 | −2 | 4 |\n| November | 6 | 4 | — | — |\n| December | 5 | 3 | — | — |\n| Sum |  |  |  | 53 |\nThe target semideviation with 2 percent target =  $sqrt((53)/(11))$  = 2.195 percent.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation > Comparing the Target Downside Deviation with the Standard Deviation",
+    "chunkIndex": 68,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "|  |  | 53 |\nThe target semideviation with 2 percent target =  $sqrt((53)/(11))$  = 2.195 percent.\n\n• Compare the standard deviation, the target downside deviation if the target is 2 percent, and the target downside deviation if the target is 3 percent.\n\nSolution:\n\nThe standard deviation is based on the deviation from the mean, or 27% / 12 = 2.25%. The standard deviation includes all deviations from the mean, not just those below it. This results in a sample standard deviation of 2.958 percent.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation > Comparing the Target Downside Deviation with the Standard Deviation",
+    "chunkIndex": 69,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "rom the mean, not just those below it. This results in a sample standard deviation of 2.958 percent.\n\nConsidering just the four observations below the 2 percent target, the target semideviation is 2.195 percent. It is less than the sample standard deviation since target semideviation captures only the downside risk (i.e., deviations below the target). Considering target semideviation with a 3 percent target, there are now five observations below 3 percent, so the target semideviation is higher, at 2.763 percent.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.1. Downside Deviation > Comparing the Target Downside Deviation with the Standard Deviation",
+    "chunkIndex": 70,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "We noted earlier that the standard deviation is more easily interpreted than variance because standard deviation uses the same units of measurement as the observations. We may sometimes find it difficult to interpret what standard deviation means in terms of the relative degree of variability of different sets of data, however, either because the datasets have markedly different means or because the datasets have different units of measurement. In this section, we explain a measure of relative dispersion, the coefficient of variation that can be useful in such situations. Relative dispersion is the amount of dispersion relative to a reference value or benchmark.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation",
+    "chunkIndex": 71,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "uations. Relative dispersion is the amount of dispersion relative to a reference value or benchmark.\n\nThe coefficient of variation is helpful in such situations as that just described (i.e., datasets with markedly different means or different units of measurement).\n\nCoefficient of Variation Formula. The coefficient of variation (CV) is the ratio of the standard deviation of a set of observations to their mean value:\n\nEquation 7 \n\n $C V = (s)/(Xbar)$  ,\n\nwhere s is the sample standard deviation and  $Xbar$  is the sample mean.\n\nWhen the observations are returns, for example, the CV measures the amount of risk (standard deviation) per unit of reward (mean return). An issue that may arise, especially when dealing with returns, is that if  $Xbar$  is negative, the statistic is meaningless.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation",
+    "chunkIndex": 72,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "especially when dealing with returns, is that if  $Xbar$  is negative, the statistic is meaningless.\n\nThe CV may be stated as a multiple (e.g., two times) or as a percentage (e.g., 200 percent). Expressing the magnitude of variation among observations relative to their average size, the CV permits direct comparisons of dispersion across different datasets. Reflecting the correction for scale, the CV is a scale-free measure (i.e., , it has no units of measurement).\n\nWe illustrate the usefulness of CV for comparing datasets with markedly different standard deviations using two hypothetical samples of companies in Example 5.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation",
+    "chunkIndex": 73,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Suppose an analyst collects the return on assets (ROA), in percentage terms, for 10 companies for each of two industries:\n\n[Figure: Exhibit 12: Returns on Assets for Two Industries]\n\n| Company | Industry A | Industry B |\n| --- | --- | --- |\n| 1 | −5 | −10 |\n| 2 | −3 | −9 |\n| 3 | −1 | −7 |\n| 4 | 2 | −3 |\n| 5 | 4 | 1 |\n| 6 | 6 | 3 |\n| 7 | 7 | 5 |\n| 8 | 9 | 18 |\n| 9 | 10 | 20 |\n| 10 | 11 | 22 |\nThese data can be represented graphically as shown in Exhibit 13:\n\n[Figure: Exhibit 13: Returns on Assets Depicted Graphically]\n [Figure: The return on assets (R O A) for 10 companies for industries A and B. The R O A for industry A for companies 1 through 10 are negative 5, negative 3, negative 1, 2, 4, 6, 7, 9, 10 and 11, respectively for each company.] \n\n• Calculate the average ROA for each industry.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation > Coefficient of Variation of Returns on Assets",
+    "chunkIndex": 74,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "6, 7, 9, 10 and 11, respectively for each company.] \n\n• Calculate the average ROA for each industry.\n\nSolution:\n\nThe arithmetic mean ROA for both industries is the sum of the 10 observations, which in both cases is 40, divided by the 10 observations, or 40/10 = 4%.\n\n• Calculate the standard deviation of ROA for each industry.\n\nSolution:\n\nUsing Equation 5, the standard deviation for Industry A is 5.60 and 12.12 for Industry B.\n\n• Calculate the coefficient of variation (CV) of the ROA for each industry.\n\nSolution:\n\nUsing Equation 7, the CV for Industry A = 5.60/4 = 1.40 and the CV for Industry B = 12.12/4 = 3.03.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation > Coefficient of Variation of Returns on Assets",
+    "chunkIndex": 75,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Using Equation 7, the CV for Industry A = 5.60/4 = 1.40 and the CV for Industry B = 12.12/4 = 3.03.\n\nThough the two industries have the same arithmetic mean ROA, the dispersion is quite different—with Industry B’s returns on assets being much more disperse than those of Industry A. The CV for these two industries reflects this, with Industry B having a larger CV. The interpretation is that the risk per unit of mean return is more than two times (2.16 = 3.03/1.40) greater for Industry B than Industry A.\n\n[Figure: Question Set]\nConsider the annual MSCI World Index total returns for a 10-year period, as shown in Exhibit 14:\n\n[Figure: Exhibit 14: MSCI World Index Total Returns]",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation > Coefficient of Variation of Returns on Assets",
+    "chunkIndex": 76,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "for a 10-year period, as shown in Exhibit 14:\n\n[Figure: Exhibit 14: MSCI World Index Total Returns]\n\n| Year 1 | 15.25% |  | Year 6 | 30.79% |\n| --- | --- | --- | --- | --- |\n| Year 2 | 10.02% |  | Year 7 | 12.34% |\n| Year 3 | 20.65% |  | Year 8 | −5.02% |\n| Year 4 | 9.57% |  | Year 9 | 16.54% |\n| Year 5 | −40.33% |  | Year 10 | 27.37% |\n\n• For Years 6 through 10, the mean absolute deviation (MAD) of the MSCI World Index total returns is closest to:\n\n• 10.20 percent.\n\n• 12.74 percent.\n\n• 16.40 percent.\n\nSolution:\n\nA is correct. The MAD is calculated as follows:\n\n• Step 1\n\nSum annual returns and divide by n to find the arithmetic mean  $(Xbar)$  of 16.40 percent.\n\n• Step 2",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation > Coefficient of Variation of Returns on Assets",
+    "chunkIndex": 77,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "um annual returns and divide by n to find the arithmetic mean  $(Xbar)$  of 16.40 percent.\n\n• Step 2\n\nCalculate the absolute value of the difference between each year’s return and the mean from Step 1. Sum the results and divide by n to find the MAD:\n\n $MAD = (∑_i = 1^n |X_i − Xbar|)/(n) ,$ \n\n $MAD = (50.98 %)/(5)$  = 10.20%.\n\nThese calculations are shown in the following table:\n\n| Year | Step 1 |  | Step 2 |\n| --- | --- | --- | --- |\n| Return | $|X_i − Xbar|$ |\n| Year 6 | 30.79% |  | 14.39% |\n| Year 7 | 12.34% |  | 4.06% |\n| Year 8 | −5.02% |  | 21.42% |\n| Year 9 | 16.54% |  | 0.14% |\n| Year 10 | 27.37% |  | 10.97% |\n|  |  |  |  |\n| Sum: | 82.02% |  | 50.98% |\n| n: | 5 |  | 5 |\n| $Xbar$ : | 16.40% |  | 10.20% |\nAnnual returns and summary statistics for three funds are listed as follows:",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation > Coefficient of Variation of Returns on Assets",
+    "chunkIndex": 78,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "| 16.40% |  | 10.20% |\nAnnual returns and summary statistics for three funds are listed as follows:\n\n| Year | Annual Returns (%) |\n| --- | --- |\n| Fund ABC | Fund XYZ | Fund PQR |\n| Year 1 | −20.0 | −33.0 | −14.0 |\n| Year 2 | 23.0 | −12.0 | −18.0 |\n| Year 3 | −14.0 | −12.0 | 6.0 |\n| Year 4 | 5.0 | −8.0 | −2.0 |\n| Year 5 | −14.0 | 11.0 | 3.0 |\n|  |  |  |  |\n| Mean | −4.0 | −10.8 | −5.0 |\n| Standard deviation | 17.8 | 15.6 | 10.5 |\n\n• The fund with the highest mean absolute deviation (MAD) is Fund:\n\n• ABC.\n\n• XYZ.\n\n• PQR.\n\nSolution:\n\nA is correct. The MAD of Fund ABC’s returns is the highest among the three funds. Using Equation 3, the MAD for each fund is calculated as follows:\n\nMAD for Fund ABC =",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation > Coefficient of Variation of Returns on Assets",
+    "chunkIndex": 79,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "e three funds. Using Equation 3, the MAD for each fund is calculated as follows:\n\nMAD for Fund ABC =\n\n $(|− 20 − (− 4) |+| 23 − (− 4) |+| − 14 − (− 4) |+| 5 − (− 4) |+| − 14 − (− 4)|)/(5) = 14.4 %$  .\n\nMAD for Fund XYZ =\n\n $(|− 33 − (− 10.8) |+| − 12 − (− 10.8) |+| − 12 − (− 10.8) |+| − 8 − (− 10.8) |+| 11 − (− 10.8)|)/(5) = 9.8 %$  .\n\nMAD for Fund PQR =\n\n $(|− 14 − (− 5)| + |− 18 − (− 5) |+| 6 − (− 5) |+| − 2 − (− 5) |+| 3 − (− 5)|)/(5) = 8.8 %$  .\n\n• Consider the statistics in Exhibit 15 for Portfolio A and Portfolio B over the past 12 months:\n\n[Figure: Exhibit 15: Portfolio A and Portfolio B Statistics]\n\n|  | Portfolio A | Portfolio B |\n| --- | --- | --- |\n| Average Return | 3% | 3% |\n| Geometric Return | 2.85% | ? |\n| Standard Deviation | 4% | 6% |",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation > Coefficient of Variation of Returns on Assets",
+    "chunkIndex": 80,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "--- |\n| Average Return | 3% | 3% |\n| Geometric Return | 2.85% | ? |\n| Standard Deviation | 4% | 6% |\n\n• The geometric mean return of Portfolio B is most likely to be:\n\n• less than 2.85 percent.\n\n• equal to 2.85 percent.\n\n• greater than 2.85 percent.\n\nSolution:\n\nA is correct. The higher the dispersion of a distribution, the greater the difference between the arithmetic mean and the geometric mean.",
+    "sectionPath": "Learning Outcome > 3.4. Downside Deviation and Coefficient of Variation > 3.4.2. Coefficient of Variation > Coefficient of Variation of Returns on Assets",
+    "chunkIndex": 81,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ interpret and evaluate measures of skewness and kurtosis to address an investment problem\nMean and variance may not adequately describe an investment’s distribution of returns. In calculations of variance, for example, the deviations around the mean are squared, so we do not know whether large deviations are likely to be positive or negative. We need to go beyond measures of central tendency, location, and dispersion to reveal other important characteristics of the distribution. One important characteristic of interest to analysts is the degree of symmetry in return distributions.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 82,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "important characteristic of interest to analysts is the degree of symmetry in return distributions.\n\nIf a return distribution is symmetrical about its mean, each side of the distribution is a mirror image of the other. Thus, equal loss and gain intervals exhibit the same frequencies.\n\nOne of the most important distributions is the normal distribution, depicted in Exhibit 16. This symmetrical, bell-shaped distribution plays a central role in the mean–variance model of portfolio selection; it is also used extensively in financial risk management. The normal distribution has the following characteristics:\n\n• Its mean, median, and mode are equal.\n\n• It is completely described by two parameters—its mean and variance (or standard deviation).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 83,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "qual.\n\n• It is completely described by two parameters—its mean and variance (or standard deviation).\n\n[Figure: Exhibit 16: The Normal Distribution]\n [Figure: Probability density against standard deviation. Central bulge at zero suggests data clustering. Likely a normal distribution, common in statistical analysis and modeling.] \n\nOther distributions may require more information than just the mean and variance to characterize their shape.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 84,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "A distribution that is not symmetrical is termed skewed. A return distribution with positive skew has frequent small losses and a few extreme gains. A return distribution with negative skew has frequent small gains and a few extreme losses. Panel A of Exhibit 17 illustrates a continuous positively skewed distribution, which has a long tail on its right side; Panel B illustrates a continuous negatively skewed distribution, which has a long tail on its left side.\n\n[Figure: Exhibit 17: Properties of Skewed Distributions]\n [Figure: A positively skewed probability density graph features a peak on the left side, with a tail stretching to the right. A negatively skewed probability density graph has a peak on the right side, with a tail extending to the left. ]",
+    "sectionPath": "Learning Outcome > 4.1. Skewness",
+    "chunkIndex": 85,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "skewed probability density graph has a peak on the right side, with a tail extending to the left. ]\n\nFor a continuous positively skewed unimodal distribution, the mode is less than the median, which is less than the mean. For the continuous negatively skewed unimodal distribution, the mean is less than the median, which is less than the mode. For a given expected return and standard deviation, investors should be attracted by a positive skew because the mean return lies above the median. Relative to the mean return, positive skew amounts to limited, though frequent, downside returns compared with somewhat unlimited, but less frequent, upside returns.",
+    "sectionPath": "Learning Outcome > 4.1. Skewness",
+    "chunkIndex": 86,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "ough frequent, downside returns compared with somewhat unlimited, but less frequent, upside returns.\n\nSkewness is the name given to a statistical measure of skew. (The word “skewness” is also sometimes used interchangeably for “skew.”) Like variance, skewness is computed using each observation’s deviation from its mean. Skewness (sometimes referred to as relative skewness) is computed as the average cubed deviation from the mean, standardized by dividing by the standard deviation cubed to make the measure free of scale.",
+    "sectionPath": "Learning Outcome > 4.1. Skewness",
+    "chunkIndex": 87,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "he mean, standardized by dividing by the standard deviation cubed to make the measure free of scale.\n\nCubing, unlike squaring, preserves the sign of the deviations from the mean. If a distribution is positively skewed with a mean greater than its median, then more than half of the deviations from the mean are negative and less than half are positive. However, for the sum of the cubed deviations to be positive, the losses must be small and likely and the gains less likely but more extreme. Therefore, if skewness is positive, the average magnitude of positive deviations is larger than the average magnitude of negative deviations.\n\nThe approximation for computing sample skewness when n is large (100 or more) is:\n\nEquation 8 \n\n $Skewness ≈ ((1)/(n)) (∑_i = 1^n (X_i − Xbar)^3)/(s^3)$  .",
+    "sectionPath": "Learning Outcome > 4.1. Skewness",
+    "chunkIndex": 88,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "is large (100 or more) is:\n\nEquation 8 \n\n $Skewness ≈ ((1)/(n)) (∑_i = 1^n (X_i − Xbar)^3)/(s^3)$  .\n\nAs you will learn later in the curriculum, different investment strategies may introduce different types and amounts of skewness into returns.",
+    "sectionPath": "Learning Outcome > 4.1. Skewness",
+    "chunkIndex": 89,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Another way in which a return distribution might differ from a normal distribution is its relative tendency to generate large deviations from the mean. Most investors would perceive a greater chance of extremely large deviations from the mean as higher risk.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis",
+    "chunkIndex": 90,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "nvestors would perceive a greater chance of extremely large deviations from the mean as higher risk.\n\nKurtosis is a measure of the combined weight of the tails of a distribution relative to the rest of the distribution—that is, the proportion of the total probability that is outside of, say, 2.5 standard deviations of the mean. A distribution that has fatter tails than the normal distribution is referred to as leptokurtic or fat-tailed; a distribution that has thinner tails than the normal distribution is referred to as being platykurtic or thin-tailed; and a distribution similar to the normal distribution as it concerns relative weight in the tails is called mesokurtic. A fat-tailed (thin-tailed) distribution tends to generate more frequent (less frequent) extremely large deviations from the mean than the normal distribution.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis",
+    "chunkIndex": 91,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "more frequent (less frequent) extremely large deviations from the mean than the normal distribution.\n\nExhibit 18 illustrates a distribution with fatter tails than the normal distribution. By construction, the fat-tailed and normal distributions in Exhibit 18 have the same mean, standard deviation, and skewness. Note that this fat-tailed distribution is more likely than the normal distribution to generate observations in the tail regions defined by the intersection of the distribution lines near a standard deviation of about ±2.5. This fat-tailed distribution is also more likely to generate observations that are near the mean, defined here as the region ±1 standard deviation around the mean. However, to ensure probabilities sum to 1, this distribution generates fewer observations in the regions between the central region and the two tail regions.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis",
+    "chunkIndex": 92,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "ion generates fewer observations in the regions between the central region and the two tail regions.\n\n[Figure: Exhibit 18: Fat-Tailed Distribution Compared to the Normal Distribution]\n [Figure: A depiction of probability density versus standard deviation. A normal distribution displays a symmetric bell curve with peak value of 0.4. A fat-tailed distribution has more extreme values, with highest value of 0.55 leading to heavier tails.]",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis",
+    "chunkIndex": 93,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "-tailed distribution has more extreme values, with highest value of 0.55 leading to heavier tails.]\n\nThe calculation for kurtosis involves finding the average of deviations from the mean raised to the fourth power and then standardizing that average by dividing by the standard deviation raised to the fourth power. A normal distribution has kurtosis of 3.0, so a fat-tailed distribution has a kurtosis above 3.0 and a thin-tailed distribution has a kurtosis below 3.0.\n\nExcess kurtosis is the kurtosis relative to the normal distribution. For a large sample size (n = 100 or more), sample excess kurtosis (KE) is approximately as follows:\n\nEquation 9 \n\n $K_E ≈ [((1)/(n)) (∑_i = 1^n (X_i − Xbar)^4)/(s^4)] − 3$  .",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis",
+    "chunkIndex": 94,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "approximately as follows:\n\nEquation 9 \n\n $K_E ≈ [((1)/(n)) (∑_i = 1^n (X_i − Xbar)^4)/(s^4)] − 3$  .\n\nAs with skewness, this measure is free of scale. Many statistical packages report estimates of sample excess kurtosis, labeling this as simply “kurtosis.”\n\nExcess kurtosis thus characterizes kurtosis relative to the normal distribution. A normal distribution has excess kurtosis equal to 0. A fat-tailed distribution has excess kurtosis greater than 0, and a thin-tailed distribution has excess kurtosis less than 0. A return distribution with positive excess kurtosis—a fat-tailed return distribution—has more frequent extremely large deviations from the mean than a normal distribution.\n\n[Figure: Exhibit 19: Summary of Kurtosis]",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis",
+    "chunkIndex": 95,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "arge deviations from the mean than a normal distribution.\n\n[Figure: Exhibit 19: Summary of Kurtosis]\n\n| If kurtosis is … | then excess kurtosis is … | Therefore, the distribution is … | And we refer to the distribution as being … |\n| --- | --- | --- | --- |\n| above 3.0 | above 0 | fatter-tailed than the normal distribution. | fat-tailed (leptokurtic) |\n| equal to 3.0 | equal to 0 | similar in tails to the normal distribution. | mesokurtic |\n| less than 3.0 | less than 0 | thinner-tailed than the normal distribution. | thin-tailed (platykurtic) |\nMost equity return series have been found to be fat-tailed. If a return distribution is fat-tailed and we use statistical models that do not account for that distribution, then we will underestimate the likelihood of very bad or very good outcomes. Example 6 revisits the EAA Equity Index from the earlier Example 1 and quantifies the shape of it return distribution.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis",
+    "chunkIndex": 96,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "the EAA Equity Index from the earlier Example 1 and quantifies the shape of it return distribution.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis",
+    "chunkIndex": 97,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Consider the statistics in Exhibit 20 for the EAA Equity Index:\n\n[Figure: Exhibit 20: Properties of Skewed Distributions]\n\n|  | Daily Return (%) |\n| --- | --- |\n| Arithmetic mean | 0.0347 |\n| Standard deviation | 0.8341 |\n|  | Measure of Symmetry |\n| Skewness | −0.4260 |\n| Excess kurtosis | 3.7962 |\nThe returns reflect negative skewness, which is illustrated in Exhibit 21 by comparing the distribution of the daily returns with a normal distribution with the same mean and standard deviation.\n\n[Figure: Exhibit 21: Negative Skewness]\n [Figure: Graph comparing E A A daily returns with normal distribution. Daily returns cluster near mean, following normal distribution. Standard deviation measures spread.] \n\nUsing both the statistics and the graph, we see the following:",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 98,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "tandard deviation measures spread.] \n\nUsing both the statistics and the graph, we see the following:\n\n• The distribution is negatively skewed, as indicated by the negative calculated skewness of −0.4260 and the influence of observations below the mean of 0.0347 percent.\n\n• The highest frequency of returns occurs within the 0.0 to 0.5 standard deviations from the mean (i.e., the mode is greater than the mean as the positive returns are offset by extreme negative deviations).\n\n• The distribution is fat-tailed, as indicated by the positive excess kurtosis of 3.7962. In Exhibit 21, we can see fat tails, a concentration of returns around the mean, and fewer observations in the regions between the central region and the two-tail regions.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 99,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "the mean, and fewer observations in the regions between the central region and the two-tail regions.\n\nTo understand the trading liquidity of a stock, investors often look at the distribution of the daily trading volume for a stock. Analyzing the daily volume can provide insights about the interest in the stock, what factors may drive interest in the stock as well as whether the market can absorb a large trade in the stock. The latter may be of interest to investors interested in either establishing or exiting a large position in the particular stock.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 100,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "to investors interested in either establishing or exiting a large position in the particular stock.\n\n[Figure: Interpreting Skewness and Kurtosis]\nConsider the daily trading volume for a stock for one year, as shown in Exhibit 22. In addition to the count of observations within each bin or interval, the number of observations anticipated based on a normal distribution (given the sample arithmetic average and standard deviation) is provided as well. The average trading volume per day for the stock during the year was 8.6 million shares, and the standard deviation was 4.9 million shares.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 101,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "the stock during the year was 8.6 million shares, and the standard deviation was 4.9 million shares.\n\n[Figure: Exhibit 22: Histogram of Daily Trading Volume for a Stock for One Year]\n [Figure: Graph depicts trading days versus share volume range. Sample data shows uneven distribution, deviating from normal distribution's balanced spread. The values are clustered to the left with highest value peaking at 60.] \n\n• Would the distribution be characterized as being skewed? If so, what could account for this situation?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 102,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "tribution be characterized as being skewed? If so, what could account for this situation?\n\nSolution:\n\nThe distribution appears to be skewed to the right, or positively skewed. This is likely due to: (1) no possible negative trading volume on a given trading day, so the distribution is truncated at zero; and (2) greater-than-typical trading occurring relatively infrequently, such as when there are company-specific announcements.\n\nThe actual skewness for this distribution is 2.1090, which supports this interpretation.\n\n• Does the distribution display kurtosis? Explain.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 103,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": ", which supports this interpretation.\n\n• Does the distribution display kurtosis? Explain.\n\nSolution:\n\nThe distribution appears to have excess kurtosis, with a right-side fat tail and with maximum shares traded in the 4.6 to 6.1 million range, exceeding what is expected if the distribution was normally distributed. There are also fewer observations than expected between the central region and the tail.\n\nThe actual excess kurtosis for this distribution is 5.2151, which supports this interpretation.\n\n[Figure: Question Set]\n\n• An analyst calculates the excess kurtosis of a stock’s returns as −0.75. From this information, the analyst should conclude that the distribution of returns is:\n\n• normally distributed.\n\n• fat-tailed compared to the normal distribution.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 104,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "tribution of returns is:\n\n• normally distributed.\n\n• fat-tailed compared to the normal distribution.\n\n• thin-tailed compared to the normal distribution.\n\nSolution:\n\nC is correct. The distribution is thin-tailed relative to the normal distribution because the excess kurtosis is less than zero.\n\nUse Exhibit 23 to answer questions 2–4.\n\nAn analyst examined a cross-section of annual returns for 252 stocks and calculated the following statistics:\n\n[Figure: Exhibit 23: Cross-Section of Annual Returns]\n\n| Arithmetic Average | 9.986% |\n| --- | --- |\n| Geometric Mean | 9.909% |\n| Variance | 0.001723 |\n| Skewness | 0.704 |\n| Excess Kurtosis | 0.503 |\n\n• The coefficient of variation (CV) is closest to:\n\n• 0.02.\n\n• 0.42.\n\n• 2.41.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 105,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "| 0.503 |\n\n• The coefficient of variation (CV) is closest to:\n\n• 0.02.\n\n• 0.42.\n\n• 2.41.\n\nSolution:\n\nB is correct. The CV is the ratio of the standard deviation to the arithmetic average, or  $sqrt(0.001723) / 0.09986$  = 0.416.\n\n• This distribution is best described as:\n\n• negatively skewed.\n\n• having no skewness.\n\n• positively skewed.\n\nSolution:\n\nC is correct. The skewness is positive, so it is right-skewed (positively skewed).\n\n• Compared to the normal distribution, this sample’s distribution is best described as having tails of the distribution with:\n\n• less probability than the normal distribution.\n\n• the same probability as the normal distribution.\n\n• more probability than the normal distribution.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 106,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "probability as the normal distribution.\n\n• more probability than the normal distribution.\n\nSolution:\n\nC is correct. The excess kurtosis is positive, indicating that the distribution is “fat-tailed”; therefore, there is more probability in the tails of the distribution relative to the normal distribution.",
+    "sectionPath": "Learning Outcome > 4.2. Kurtosis > Skewness and Kurtosis of EAA Equity Index Daily Returns",
+    "chunkIndex": 107,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ interpret correlation between two variables to address an investment problem",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 108,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "A scatter plot is a useful tool for displaying and understanding potential relationships between two variables. Suppose an analyst is interested in the relative performance of two sectors, information technology (IT) and utilities, compared to the market index over a specific five-year period. The analyst has obtained the sector and market index returns for each month over the five years under investigation. Exhibit 24 presents a scatterplot of returns for the IT sector index versus the S&P 500, and Exhibit 25 presents a scatterplot of returns for the utilities sector index versus the S&P 500.\n\nTight (loose) clustering signals a potentially stronger (weaker) relationship between the two variables.",
+    "sectionPath": "Learning Outcome > 5.1. Scatter Plot",
+    "chunkIndex": 109,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "t (loose) clustering signals a potentially stronger (weaker) relationship between the two variables.\n\n[Figure: Exhibit 24: Scatter Plot of Information Technology Sector Index Return versus S&P\n                  500 Index Return]\n [Figure: I T's position in S and P 500 cluster. One value deviates, possibly indicating outlier. Influence on I T sector's representation should be examined.] \n\n[Figure: Exhibit 25: Scatter Plot of Utilities Sector Index Return versus S&P 500 Index Return]\n [Figure: Graph positions utilities within S and P 500. Illustrates utilities sector's place and relevance in the broader market context.]",
+    "sectionPath": "Learning Outcome > 5.1. Scatter Plot",
+    "chunkIndex": 110,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "hin S and P 500. Illustrates utilities sector's place and relevance in the broader market context.]\n\nDespite their relatively straightforward construction, scatter plots convey valuable information. First, it is important to inspect for any potential association between the two variables. The pattern of the scatter plot may indicate no apparent relationship, a linear association, or a non-linear relationship. Furthermore, the strength of the association can be determined by how closely the data points are clustered around a line drawn across the observations.",
+    "sectionPath": "Learning Outcome > 5.1. Scatter Plot",
+    "chunkIndex": 111,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "determined by how closely the data points are clustered around a line drawn across the observations.\n\nExamining Exhibit 24 we can see the returns of the IT sector are highly positively associated with S&P 500 Index returns because the data points are tightly clustered along a positively sloped line. In contrast, Exhibit 25 tells a different story for relative performance of the utilities sector and S&P 500 index returns: The data points appear to be distributed in no discernable pattern, indicating no clear relationship among these variables.",
+    "sectionPath": "Learning Outcome > 5.1. Scatter Plot",
+    "chunkIndex": 112,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "to be distributed in no discernable pattern, indicating no clear relationship among these variables.\n\nSecond, observing the data points located toward the ends of each axis, which represent the maximum or minimum values, provides a quick sense of the data range. Third, if a relationship among the variables is apparent, inspecting the scatter plot can help to spot extreme values (i.e., outliers). For example, an outlier data point is readily detected in Exhibit 24 as indicated by the arrow. Finding these extreme values and handling them with appropriate measures is an important part of the financial modeling process.",
+    "sectionPath": "Learning Outcome > 5.1. Scatter Plot",
+    "chunkIndex": 113,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "and handling them with appropriate measures is an important part of the financial modeling process.\n\nScatter plots are a powerful tool for finding patterns between two variables, for assessing data range, and for spotting extreme values. In some situations, however, we need to inspect for pairwise associations among many variables—for example, when conducting feature selection from dozens of variables to build a predictive model.\n\nNow that we have some understanding of sample variance and standard deviation, we can more formally consider the concept of correlation between two random variables that we previously explored visually in the scatter plots.",
+    "sectionPath": "Learning Outcome > 5.1. Scatter Plot",
+    "chunkIndex": 114,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Correlation is a measure of the linear relationship between two random variables. The first step in considering how two variables vary together, however, is constructing their covariance.\n\nDefinition of Sample Covariance. The sample covariance (sXY) is a measure of how two variables in a sample move together:\n\nEquation 10 \n\n $s_X Y = (∑_i = 1^n (X_i − Xbar) (Y_i − Ybar))/(n − 1)$  .\n\nEquation 10 indicates that the sample covariance is the average value of the product of the deviations of observations on two random variables (Xi and Yi) from their sample means. If the random variables are returns, the units would be returns squared. Also, note the use of n − 1 in the denominator, which ensures that the sample covariance is an unbiased estimate of population covariance.",
+    "sectionPath": "Learning Outcome > 5.2. Covariance and Correlation",
+    "chunkIndex": 115,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "ominator, which ensures that the sample covariance is an unbiased estimate of population covariance.\n\nStated simply, covariance is a measure of the joint variability of two random variables. If the random variables vary in the same direction—for example, X tends to be above its mean when Y is above its mean, and X tends to be below its mean when Y is below its mean—then their covariance is positive. If the variables vary in the opposite direction relative to their respective means, then their covariance is negative.\n\nThe size of the covariance measure alone is difficult to interpret as it involves squared units of measure and so depends on the magnitude of the variables. This brings us to the normalized version of covariance, which is the correlation coefficient.",
+    "sectionPath": "Learning Outcome > 5.2. Covariance and Correlation",
+    "chunkIndex": 116,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "ables. This brings us to the normalized version of covariance, which is the correlation coefficient.\n\nDefinition of Sample Correlation Coefficient. The sample correlation coefficient is a standardized measure of how two variables in a sample move together. The sample correlation coefficient (rXY) is the ratio of the sample covariance to the product of the two variables’ standard deviations:\n\nEquation 11 \n\n $r_X Y = (s_X Y)/(s_X s_Y)$  .\n\nImportantly, the correlation coefficient expresses the strength of the linear relationship between the two random variables.",
+    "sectionPath": "Learning Outcome > 5.2. Covariance and Correlation",
+    "chunkIndex": 117,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "We now discuss the correlation coefficient, or simply correlation, and its properties in more detail:\n\n• Correlation ranges from −1 and +1 for two random variables, X and Y:\n\n−1 ≤ rXY ≤ +1.\n\n• A correlation of 0, termed uncorrelated, indicates an absence of any linear relationship between the variables.\n\n• A positive correlation close to +1 indicates a strong positive linear relationship. A correlation of 1 indicates a perfect linear relationship.\n\n• A negative correlation close to −1 indicates a strong negative (i.e., inverse) linear relationship. A correlation of −1 indicates a perfect inverse linear relationship.",
+    "sectionPath": "Learning Outcome > 5.3. Properties of Correlation",
+    "chunkIndex": 118,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": ", inverse) linear relationship. A correlation of −1 indicates a perfect inverse linear relationship.\n\nWe return to scatter plots to illustrate correlation visually. In contrast to the correlation coefficient, which expresses the relationship between two data series using a single number, a scatter plot depicts the relationship graphically. Therefore, scatter plots are a very useful tool for the sensible interpretation of a correlation coefficient.",
+    "sectionPath": "Learning Outcome > 5.3. Properties of Correlation",
+    "chunkIndex": 119,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": ", scatter plots are a very useful tool for the sensible interpretation of a correlation coefficient.\n\nExhibit 26 shows examples of scatter plots. Panel A shows the scatter plot of two variables with a correlation of +1. Note that all the points on the scatter plot in Panel A lie on a straight line with a positive slope. Whenever variable X increases by one unit, variable Y increases by two units. Because all of the points in the graph lie on a straight line, an increase of one unit in X is associated with an exact two-unit increase in Y, regardless of the level of X. Even if the slope of the line were different (but positive), the correlation between the two variables would still be +1 as long as all the points lie on that straight line. Panel B shows a scatter plot for two variables with a correlation coefficient of −1. Once again, the plotted observations all fall on a straight line. In this graph, however, the line has a negative slope. As X increases by one unit, Y decreases by two units, regardless of the initial value of X.",
+    "sectionPath": "Learning Outcome > 5.3. Properties of Correlation",
+    "chunkIndex": 120,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "e slope. As X increases by one unit, Y decreases by two units, regardless of the initial value of X.\n\n[Figure: Exhibit 26: Scatter Plots Showing Various Degrees of Correlation]\n [Figure: Four graphs showing perfect positive linear relationship between variables, perfect negative linear relationship, no linear relationship and a strong curved relationship between variables.]",
+    "sectionPath": "Learning Outcome > 5.3. Properties of Correlation",
+    "chunkIndex": 121,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "ve linear relationship, no linear relationship and a strong curved relationship between variables.]\n\nExpand / Collapse Extended DescriptionCorrelation plus one: Graph shows a perfect positive linear relationship between variables. As one increases, the other does too. Correlation minus one: Graph depicts a perfect negative linear relationship. As one variable increases, the other decreases, following a consistent slope. Correlation zero: Graph displays no linear relationship. Data points are scattered randomly. Strong Nonlinear Association: Graph exhibits a strong curved relationship between variables.Panel C shows a scatter plot of two variables with a correlation of 0; they have no linear relation. This graph shows that the value of variable X tells us nothing about the value of variable Y. Panel D shows a scatter plot of two variables that have a non-linear relationship. Because the correlation coefficient is a measure of the linear association between two variables, it would not be appropriate to use the correlation coefficient in this case.",
+    "sectionPath": "Learning Outcome > 5.3. Properties of Correlation",
+    "chunkIndex": 122,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Exhibit 26 illustrates that correlation measures the linear association between two variables, but it may not always be reliable. Two variables can have a strong nonlinear relation and still have a very low correlation. A nonlinear relation between variables X and Y is shown in Panel D. Even though these two variables are perfectly associated, there is no linear association between them and hence no meaningful correlation.",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis",
+    "chunkIndex": 123,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "rfectly associated, there is no linear association between them and hence no meaningful correlation.\n\nCorrelation may also be an unreliable measure when outliers are present in one or both variables. As we have seen, outliers are small numbers of observations at either extreme (small or large) of a sample. Correlation may be quite sensitive to outliers. In such a situation, we should consider whether it makes sense to exclude those outlier observations and whether they are noise or true information. We use judgment to determine whether those outliers contain information about the two variables’ relationship, and should be included in the correlation analysis, or contain no information, and should be excluded. If they are to be excluded from the correlation analysis, as we have seen previously, outlier observations can be handled by trimming or winsorizing the dataset.",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis",
+    "chunkIndex": 124,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "we have seen previously, outlier observations can be handled by trimming or winsorizing the dataset.\n\nImportantly, keep in mind that correlation does not imply causation. Even if two variables are highly correlated, one does not necessarily cause the other in the sense that certain values of one variable bring about the occurrence of certain values of the other.\n\nMoreover, with visualizations too, including scatter plots, we must be on guard against unconsciously making judgments about causal relationships that may or may not be supported by the data.\n\nThe term spurious correlation has been used to refer to:\n\n• correlation between two variables that reflects chance relationships in a particular dataset;",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis",
+    "chunkIndex": 125,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "to:\n\n• correlation between two variables that reflects chance relationships in a particular dataset;\n\n• correlation induced by a calculation that mixes each of two variables with a third variable; and\n\n• correlation between two variables arising not from a direct relation between them but from their relation to a third variable.\n\nAs an example of the chance relationship, consider the monthly US retail sales of beer, wine, and liquor and the atmospheric carbon dioxide levels from 2000 to 2018. The correlation is 0.824, indicating that a positive relation exists between the two. However, there is no reason to suspect that the levels of atmospheric carbon dioxide are related to the retail sales of beer, wine, and liquor.",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis",
+    "chunkIndex": 126,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "the levels of atmospheric carbon dioxide are related to the retail sales of beer, wine, and liquor.\n\nAs an example of the second type of spurious correlation, two variables that are uncorrelated may be correlated if divided by a third variable. For example, consider a cross-sectional sample of companies’ dividends and total assets. While there may be a low correlation between these two variables, dividing each by market capitalization may increase the correlation.\n\nAs an example of the third type of spurious correlation, height may be positively correlated with the extent of a person’s vocabulary, but the underlying relationships are between age and height and between age and vocabulary.",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis",
+    "chunkIndex": 127,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "abulary, but the underlying relationships are between age and height and between age and vocabulary.\n\nInvestment professionals must be cautious in basing investment strategies on high correlations. Spurious correlations may suggest investment strategies that appear profitable but would not be, if implemented.\n\nA further issue is that correlation does not tell the whole story about the data. Consider Anscombe’s Quartet, discussed in Example 7, for which dissimilar graphs can be developed with variables that have the same mean, same standard deviation, and same correlation.\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis",
+    "chunkIndex": 128,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Francis Anscombe, a British statistician, developed datasets that illustrate why just looking at summary statistics (i.e., mean, standard deviation, and correlation) does not fully describe the data. He created four datasets (designated I, II, III, and IV), each with two variables, X and Y, such that:\n\n• The Xs in each dataset have the same mean and standard deviation, 9.00 and 3.32, respectively.\n\n• The Ys in each dataset have the same mean and standard deviation, 7.50 and 2.03, respectively.\n\n• The Xs and Ys in each dataset have the same correlation of 0.82.\n\n[Figure: Exhibit 27: Summary Statistics]",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis > Anscombe’s Quartet",
+    "chunkIndex": 129,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "and Ys in each dataset have the same correlation of 0.82.\n\n[Figure: Exhibit 27: Summary Statistics]\n\n| Observation | I |  | II |  | III |  | IV |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| X | Y | X | Y | X | Y | X | Y |\n| 1 | 10 | 8.04 |  | 10 | 9.14 |  | 10 | 7.46 |  | 8 | 6.6 |\n| 2 | 8 | 6.95 |  | 8 | 8.14 |  | 8 | 6.77 |  | 8 | 5.8 |\n| 3 | 13 | 7.58 |  | 13 | 8.74 |  | 13 | 12.74 |  | 8 | 7.7 |\n| 4 | 9 | 8.81 |  | 9 | 8.77 |  | 9 | 7.11 |  | 8 | 8.8 |\n| 5 | 11 | 8.33 |  | 11 | 9.26 |  | 11 | 7.81 |  | 8 | 8.5 |\n| 6 | 14 | 9.96 |  | 14 | 8.1 |  | 14 | 8.84 |  | 8 | 7 |\n| 7 | 6 | 7.24 |  | 6 | 6.13 |  | 6 | 6.08 |  | 8 | 5.3 |\n| 8 | 4 | 4.26 |  | 4 | 3.1 |  | 4 | 5.39 |  | 19 | 13 |\n| 9 | 12 | 10.8 |  | 12 | 9.13 |  | 12 | 8.15 |  | 8 | 5.6 |\n| 10 | 7 | 4.82 |  | 7 | 7.26 |  | 7 | 6.42 |  | 8 | 7.9 |\n| 11 | 5 | 5.68 |  | 5 | 4.74 |  | 5 | 5.73 |  | 8 | 6.9 |\n|  |  |  |  |  |  |  |  |  |  |  |  |\n| N | 11 | 11 |  | 11 | 11 |  | 11 | 11 |  | 11 | 11 |\n| Mean | 9.00 | 7.50 |  | 9.00 | 7.50 |  | 9.00 | 7.50 |  | 9.00 | 7.50 |\n| Standard deviation | 3.32 | 2.03 |  | 3.32 | 2.03 |  | 3.32 | 2.03 |  | 3.32 | 2.03 |\n| Correlation | 0.82 |  | 0.82 |  | 0.82 |  | 0.82 |\nWhile the X variable has the same values for I, II, and III in the quartet of datasets, the Y variables are quite different, creating different relationships. The four datasets are:",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis > Anscombe’s Quartet",
+    "chunkIndex": 130,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "asets, the Y variables are quite different, creating different relationships. The four datasets are:\n\n• I An approximate linear relationship between X and Y.\n\n• II A curvilinear relationship between X and Y.\n\n• III A linear relationship except for one outlier.\n\n• IV A constant X with the exception of one outlier.\n\nDepicting the quartet visually,\n\n[Figure: Exhibit 28: Visual Depiction]\n [Figure: Four graphs showing relation between two variables X and Y and how the value of Y changes as we change the value of X.]",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis > Anscombe’s Quartet",
+    "chunkIndex": 131,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "relation between two variables X and Y and how the value of Y changes as we change the value of X.]\n\nExpand / Collapse Extended DescriptionFour graphs depicting relation between variable X and variable Y. Graph one shows a random distribution of values. Graph two shows a curve. Graph three shows a linear relation, with one vague value and graph four shows the value of Y increasing as the X stays same with one value out of the distribution.The bottom line? Knowing the means and standard deviations of the two variables, as well as the correlation between them, does not tell the entire story.\n\nSource: Francis John Anscombe, “Graphs in Statistical Analysis,” American Statistician 27 (February 1973): 17–21.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis > Anscombe’s Quartet",
+    "chunkIndex": 132,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "s in Statistical Analysis,” American Statistician 27 (February 1973): 17–21.\n\n[Figure: Question Set]\n\n• A correlation of 0.34 between two variables, X and Y, is best described as:\n\n• changes in X causing changes in Y.\n\n• a positive association between X and Y.\n\n• a curvilinear relationship between X and Y.\n\nSolution:\n\nB is correct. The correlation coefficient is positive, indicating that the two series move together.\n\n• Which of the following is a potential problem with interpreting a correlation coefficient?\n\n• Outliers\n\n• Spurious correlation\n\n• Both outliers and spurious correlation\n\nSolution:\n\nC is correct. Both outliers and spurious correlation are potential problems with interpreting correlation coefficients.\n\nUse the information in Exhibit 29 to answer questions 3 and 4.",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis > Anscombe’s Quartet",
+    "chunkIndex": 133,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "terpreting correlation coefficients.\n\nUse the information in Exhibit 29 to answer questions 3 and 4.\n\nAn analyst is evaluating the tendency of returns on the portfolio of stocks she manages to move along with bond and real estate indexes. She gathered monthly data on returns and the indexes:\n\n[Figure: Exhibit 29: Monthly Data on Returns and Indexes]\n\n|  | Returns (%) |\n| --- | --- |\n| Portfolio Returns | Bond Index Returns | Real Estate Index Returns |\n| Arithmetic average | 5.5 | 3.2 | 7.8 |\n| Standard deviation | 8.2 | 3.4 | 10.3 |\n|  | Portfolio Returns and Bond Index Returns | Portfolio Returns and Real Estate Index Returns |\n| Covariance | 18.9 | −55.9 |",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis > Anscombe’s Quartet",
+    "chunkIndex": 134,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Bond Index Returns | Portfolio Returns and Real Estate Index Returns |\n| Covariance | 18.9 | −55.9 |\n\n• Without calculating the correlation coefficient, the correlation of the portfolio returns and the bond index returns is most likely to be:\n\n• negative.\n\n• zero.\n\n• positive.\n\nSolution:\n\nC is correct. The correlation coefficient is positive because the covariance is positive.\n\n• Without calculating the correlation coefficient, the correlation of the portfolio returns and the real estate index returns is:\n\n• negative.\n\n• zero.\n\n• positive.\n\nSolution:\n\nA is correct. The correlation coefficient is negative because the covariance is negative.",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis > Anscombe’s Quartet",
+    "chunkIndex": 135,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  },
+  {
+    "text": "Solution:\n\nA is correct. The correlation coefficient is negative because the covariance is negative.\n\n• Consider two variables, A and B. If variable A has a mean of −0.56, variable B has a mean of 0.23, and the covariance between the two variables is positive, the correlation between these two variables is:\n\n• negative.\n\n• zero.\n\n• positive.\n\nSolution:\n\nC is correct. The correlation coefficient must be positive because the covariance is positive. The fact that one or both variables have a negative mean does not affect the sign of the correlation coefficient.",
+    "sectionPath": "Learning Outcome > 5.4. Limitations of Correlation Analysis > Anscombe’s Quartet",
+    "chunkIndex": 136,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns"
+  }
+]

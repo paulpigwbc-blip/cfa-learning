@@ -1,0 +1,785 @@
+[
+  {
+    "text": "We will now use discounted cash flow analysis to calculate bond prices and show how the discount rate used as well as a bond’s features, such as its coupon rate and time-to-maturity, affect pricing. The price of a bond and its future cash flows can be used calculate an internal rate of return, known as the yield-to-maturity, which serves as a useful return measure for fixed-income investors under certain assumptions. One of these assumptions that applies to this learning module is that all bond interest and principal cash flows occur as promised. We will explore the relationship between bond prices and bond features, showing how different features affect a bond’s price, and demonstrate pricing both on and between bond coupon dates. Finally, we will introduce matrix pricing, which uses comparable bonds to estimate a bond’s price and yield-to-maturity when neither is known.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "which uses comparable bonds to estimate a bond’s price and yield-to-maturity when neither is known.\n\nMost of the examples and exhibits used throughout the reading can be downloaded as a Microsoft Excel workbook. Each worksheet in the workbook is labeled with the corresponding example or exhibit number in the text.\n\n[Figure: Learning Module Overview]\n\n• Bond pricing is an application of discounted cash flow analysis. Bond prices are a function of a bond’s features, including its cash flows and the interest rate(s) used to discount future cash flows.\n\n• By comparing a bond’s price to its face value or its coupon rate to the discount rate, we can identify whether a bond is trading at a discount, at par, or at a premium.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "the discount rate, we can identify whether a bond is trading at a discount, at par, or at a premium.\n\n• If the market price of a bond is known, an internal rate of return on the cash flows can be calculated, known as the yield-to-maturity (YTM). The YTM is the single interest rate that equates the present value of future cash flows to the price of the bond.\n\n• A bond investor’s rate of return will equal the YTM if (1) the investor holds the bond to maturity, (2) the issuer makes full coupon and principal payments on the scheduled dates, and (3) the investor reinvests all coupon payments at the same YTM.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "payments on the scheduled dates, and (3) the investor reinvests all coupon payments at the same YTM.\n\n• When a bond is priced or traded in between coupon dates, an additional amount must be added for interest that has accrued since the last coupon payment, to compensate the seller, since the buyer will receive the entire next coupon payment.\n\n• To calculate a bond’s accrued interest on any date, we multiply the coupon by the fraction of days elapsed in the coupon period divided by the total days in the coupon period. There are various conventions for counting these days; two common conventions are actual/actual and 30/360.\n\n• A bond’s price changes inversely with changes in its YTM. A bond’s features determine price sensitivity to changes in YTM.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "inversely with changes in its YTM. A bond’s features determine price sensitivity to changes in YTM.\n\n• The lower the coupon rate on a fixed-coupon bond, the greater the percentage price change for a given change in the bond’s yield-to-maturity. Generally, the longer a bond’s time-to-maturity, the greater its percentage price change for a given change in its yield-to-maturity.\n\n• Unlike listed equity securities, most bonds are thinly traded, which complicates price discovery.\n\n• Matrix pricing is a price estimation process for new or illiquid bonds that uses yields on securities with the same or similar features. Matrix pricing is widely used in price quotations for bonds.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ties with the same or similar features. Matrix pricing is widely used in price quotations for bonds.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of the learning module.\n\n• A corporate bond that matures on 1 January 2035 pays semiannual coupons of 3.25% per year and has a face value of 100. The market discount rate is 4.0%. For a trade settlement date of 1 January 2030, the price of the bond as a percentage of par value, assuming a 30/360 day count, is closest to: \n\n• 96.632.\n\n• 96.661.\n\n• 103.436.\n\nSolution:\n\nA is correct. The bond price is the sum of the coupon and principal payments discounted at the market discount rate.\n\nPV = PMT1/(1 + r)1 + PMT2/(1 + r)2 + … + (PMTN + FVN)/(1 + r)N,\n\nwhere",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "at the market discount rate.\n\nPV = PMT1/(1 + r)1 + PMT2/(1 + r)2 + … + (PMTN + FVN)/(1 + r)N,\n\nwhere\n\nPMT =1.625\n\nr = 0.02\n\nFV = 100\n\nN = 10\n\n $[(PV=(1.625)/(( 1 + 0.02 )^1)+(1.625)/(( 1 + 0.02 )^2)+(1.625)/(( 1 + 0.02 )^3)+(1.625)/(( 1 + 0.02 )^4)+(1.625)/(( 1 + 0.02 )^5)+); ()]$ \n\n $(1.625)/(( 1 + 0.02 )^6) + (1.625)/(( 1 + 0.02 )^7) + (1.625)/(( 1 + 0.02 )^8) + (1.625)/(( 1 + 0.02 )^9) + (101.625)/(( 1 + 0.02 )^10)$ \n\n $P V = 96.632.$ \n\nNote: Quantities in the calculation are not rounded, though they are shown with three decimal places for presentation purposes. Solutions are rounded to three decimal places.\n\nThe calculation can also be done using the PV or PRICE functions in Microsoft Excel and Google Sheets:\n\n• =-PV(rate, nper, pmt, [FV], type)\n\n• =-PV(0.02,10,1.625,100,0)\n\n• = 96.632",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "cel and Google Sheets:\n\n• =-PV(rate, nper, pmt, [FV], type)\n\n• =-PV(0.02,10,1.625,100,0)\n\n• = 96.632\n\n• =PRICE(settlement, maturity, rate, yield, redemption, frequency, [basis])\n\n• =PRICE(DATE(2030,1,1),DATE(2035,1,1),0.0325,0.04,100,2)\n\n• = 96.632\n\n• Which of the following is not required for a bond investor’s rate of return on a bond investment to equal the bond’s YTM? \n\n• The bond is held to maturity.\n\n• The issuer may default on one, but only one, coupon payment.\n\n• Coupon payments are reinvested at the same rate as the YTM.\n\nSolution:\n\nB is correct. For a bond investor to earn the YTM, the issuer must make all coupon and principal payments on their scheduled dates.\n\nA is incorrect because a bond investor does have to hold the bond to maturity to earn the YTM.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "tes.\n\nA is incorrect because a bond investor does have to hold the bond to maturity to earn the YTM.\n\nC is incorrect because a bond investor does have to reinvest coupons at the same rate as the YTM to earn the YTM.\n\n• A three-year sovereign bond issued on 1 January 2030 pays semiannual coupons of 1.5% per year on 30 June and 31 December each year and has a face value of 100. The market discount rate is 2.0%. For a trade settlement date of 29 August 2031, the flat price of the bond as a percentage of par value, assuming an actual/actual day count, is closest to: \n\n• 99.343.\n\n• 99.587.\n\n• 99.832.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ue, assuming an actual/actual day count, is closest to: \n\n• 99.343.\n\n• 99.587.\n\n• 99.832.\n\nSolution:\n\nA is correct. The flat price is the full price less accrued interest. The full price is the present value as of the trade settlement date, which involves partial payment periods because we’re between coupon dates.\n\n $P V^F u l l = (P M T)/((1 + r)^1 − t / T) + (P M T)/((1 + r)^2 − t / T) + ⋯ + (P M T + F V)/((1 + r)^N − t / T) .$ \n\nHere,\n\nPMT = 0.75\n\nr = 0.01\n\nt = 60 (days from 30 June 2031 to 29 August 2031)\n\nT = 184 (days from 30 June 2031 to next coupon on 31 December 2031)\n\nFV = 100\n\nN = 3\n\n $P V_F u l l = (0.75)/(( 1 + 0.01 )^1 − 60 / 184) + (0.75)/(( 1 + 0.01 )^2 − 60 / 184) (100.75)/(( 1 + 0.01 )^3 − 60 / 184)$ \n\n $P V_F u l l = 99.587.$",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "(0.75)/(( 1 + 0.01 )^2 − 60 / 184) (100.75)/(( 1 + 0.01 )^3 − 60 / 184)$ \n\n $P V_F u l l = 99.587.$\n\nAccrued interest is the proportional share of the next coupon payment owed the seller.\n\n $A I = (t)/(T) × P M T ,$ \n\n $A I = (60)/(184) × 0.75$ \n\n $A I = 0.245.$ \n\nThe flat price is 99.587 – 0.245 = 99.343.\n\nThe present value calculations can also be done easily on spreadsheet software. Additionally, the PRICE function in Microsoft Excel and Google Sheets can be used to directly solve for the flat price (note: not full prices).\n\n• =PRICE(settlement, maturity, rate, yield, redemption, frequency, [basis])\n\n• =PRICE(DATE(2031,8,29),DATE(2032,12,31),0.015,0.02,100,2)\n\n• = 99.343.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ption, frequency, [basis])\n\n• =PRICE(DATE(2031,8,29),DATE(2032,12,31),0.015,0.02,100,2)\n\n• = 99.343.\n\n• True or false: A bond’s quoted price is also called its full price because it is the amount that the buyer pays the seller.\n\n• True\n\n• False\n\nSolution:\n\nFalse. A bond is quoted by its flat price. The full price is the amount paid by the buyer to the seller, and it includes accrued interest if settlement does not occur on a coupon payment date.\n\n• Assume that the Japanese government issues two non-callable fixed-coupon bonds on the same date with the same coupon rate. The bonds are identical except that one matures in 10 years and the other matures in 30 years. If the relevant market discount rates for both bonds rise by 65 bps, which of the following will be true?",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "relevant market discount rates for both bonds rise by 65 bps, which of the following will be true?\n\n• The 10-year bond will have a larger percentage price change than the 30-year bond.\n\n• The 10-year bond will have a smaller percentage price change than the 30-year bond.\n\n• The 10-year bond and the 30-year bond will have equal percentage price changes.\n\nSolution:\n\nB is correct. Generally, for the same coupon rate, a shorter-term bond will have a smaller percentage price change than a longer-term bond when their relevant market discount rates change by the same amount.\n\nA is incorrect because generally a shorter-term bond will have a smaller percentage price change than a longer-term bond when their market discount rates change by the same amount.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "age price change than a longer-term bond when their market discount rates change by the same amount.\n\nC is incorrect because shorter-term bonds and longer-term bonds will not have the same percentage price changes when their market discount rates change by the same amount.\n\n• True or false. Justify your answer.\n\nMatrix pricing is an estimation process in which quotes from derivative markets (e.g., interest rates swaps) are used to determine the price of illiquid or new bonds for which transactional data are scarce.\n\n• True\n\n• False\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "price of illiquid or new bonds for which transactional data are scarce.\n\n• True\n\n• False\n\nSolution:\n\nFalse. Matrix pricing is a process for estimating prices of illiquid or newly issued bonds using prices of comparable bonds, not from transactions in derivative markets. The comparable bonds have similar times-to-maturity, coupon rates, and credit quality as those of the bond under study.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate a bond’s price given a yield-to-maturity on or between coupon dates",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "Bond pricing is an application of discounted cash flow analysis that depends on a bond’s cash flow features and the rate (or rates) used for discounting. Recall from an earlier lesson that the price of the bond at issuance is the present value of the promised interest and principal cash flows. The market discount rate is used in the time-value-of-money calculation to obtain the present value. The market discount rate is the rate of return required by investors given the risk of the bond investment. It is also called the required yield, or the required rate of return.\n\nThe present value (PV) calculation for each bond coupon cash flow (PMT) that occurs in t periods with a market discount rate of r per period should be familiar from an earlier time-value-of-money lesson:\n\nEquation 1",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "unt rate of r per period should be familiar from an earlier time-value-of-money lesson:\n\nEquation 1\n\nPV(Bond coupon) = PMTt/(1 + r)t.\n\nEquation 2 extends this calculation in a general formula for calculating a bond price (PV) given the market discount rate on a coupon date:\n\nEquation 2 \n\nPV = PMT1/(1 + r)1 + PMT2/(1 + r)2 + … + (PMTN + FVN)/(1 + r)N,\n\nwhere FV is equal to the bond’s face value and N is the number of periods to maturity.\n\nRecall the Bright Wheels Automotive (BRWA) bond introduced in an earlier lesson. The bond’s price was 100% of face or par value because the market discount rate, r, and the bond’s fixed coupon rate, PMT, were equal (at 3.2% per annum, or 1.6% semiannually). We will now consider cases where the bond’s coupon rate and the market discount rate are not equal.",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "We will now consider cases where the bond’s coupon rate and the market discount rate are not equal.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "| Period: | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Cash Flow: | 1.6 | 1.6 | 1.6 | 1.6 | 1.6 | 1.6 | 1.6 | 1.6 | 1.6 | 101.6 |\n| PV of Cash Flow at 1.2% periodic YTM: | 1.6 | 1.6 | 1.5 | 1.5 | 1.5 | 1.5 | 1.5 | 1.5 | 1.4 | 90.2 |\n| Bond price (sum): | 103.75 |  |  |  |  |  |  |  |  |  |\n| PV of Cash Flow at 1.6% periodic YTM: | 1.6 | 1.6 | 1.5 | 1.5 | 1.5 | 1.5 | 1.4 | 1.4 | 1.4 | 86.7 |\n| Bond price: | 100.00 |  |  |  |  |  |  |  |  |  |\n| PV of Cash Flow at 2.0% periodic YTM: | 1.6 | 1.5 | 1.5 | 1.5 | 1.4 | 1.4 | 1.4 | 1.4 | 1.3 | 83.3 |\n| Bond price: | 96.41 |  |  |  |  |  |  |  |  |  |\nNote: Please refer to the candidate learning ecosystem online for a spreadsheet of these calculations in the downloaded Microsoft Excel workbook.",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate > BRWA Par, Discount, and Premium Bond",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ecosystem online for a spreadsheet of these calculations in the downloaded Microsoft Excel workbook.\n\nIf the market discount rate rises to 2% semiannually, new bonds to be issued at par must provide coupon rates that are also 2% semiannually. The previously issued BRWA bond pays coupons at a 1.6% rate, so it should have a lower price than a bond that pays 2%. We could say that the BRWA bond’s 1.6% coupon rate is deficient relative to the higher 2% market discount rate. The market price of the BRWA bond, with its lower coupon, will therefore fall below 100% of par. Example 1 shows that when we discount the BRWA bond cash flows at a market discount rate of 2%, we calculate a price of 96.41. This lower price compensates for a coupon rate below the market discount rate. When a bond’s price is less than 100, we say that the bond trades at a discount. (This use of “discount” when referring to the bond price is not connected to the use of “discount” in market discount rates). Exhibit 1 illustrates a bond trading at a discount.",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate > BRWA Par, Discount, and Premium Bond",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "the use of “discount” in market discount rates). Exhibit 1 illustrates a bond trading at a discount.\n\n[Figure: Exhibit 1: Discount Bond Cash Flows]\n [Figure: A bond that has priced below par because of its coupon rate which is lower than the market rate. The diagram also illustrates the same that due to the low coupon rate, the bond rates is low. ]",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate > BRWA Par, Discount, and Premium Bond",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "te. The diagram also illustrates the same that due to the low coupon rate, the bond rates is low. ]\n\nWe now consider how the price of the existing BRWA bond will change if the market discount rate falls to 1.2%. A similar bond (five-year maturity, semi-annual coupon) issued when the five-year market discount rate is 1.2% semiannually will also have a semi-annual coupon rate of 1.2% so that its price will be 100% of par. Because the BRWA bond pays a higher coupon rate of 1.6%, its price should be higher than that of a bond that pays only 1.2%. We could say that the BRWA bond’s 1.6% coupon rate is excessive relative to the lower 1.2% market discount rate. Therefore, the BRWA bond’s price rises as the market discount rate falls. When we discount the cash flows of the BRWA bond at the market discount rate of 1.2% and then add them up, we calculate a bond price equal to 103.73% of par. It has a higher price than the 1.2% coupon bond because it pays a higher coupon. Exhibit 2 illustrates a bond trading at a premium.",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate > BRWA Par, Discount, and Premium Bond",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "1.2% coupon bond because it pays a higher coupon. Exhibit 2 illustrates a bond trading at a premium.\n\n[Figure: Exhibit 2: Premium Bond Cash Flows]\n [Figure: The bond that has a high coupon rate gets a higher market rate. In which the different components and calculations are involved in pricing of the bond which is priced above par because its coupon rate is higher than the market rate.] \n\nThe PV function in Microsoft Excel or Google Sheets may also be used for the price calculation:\n\n=PV(rate, nper, pmt, FV, type),\n\nwhere\n\nrate is the market discount rate per period\n\nnper is the number of periods\n\npmt is the periodic coupon payment\n\nFV is future or face value\n\ntype corresponds to payments made at the end (0) or beginning (1) of each period",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate > BRWA Par, Discount, and Premium Bond",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ture or face value\n\ntype corresponds to payments made at the end (0) or beginning (1) of each period\n\nThe discount, premium, and par relationships are summarized in Exhibit 3.\n\n[Figure: Exhibit 3: Fixed-Rate Discount, Premium, and Par Bonds]",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate > BRWA Par, Discount, and Premium Bond",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ships are summarized in Exhibit 3.\n\n[Figure: Exhibit 3: Fixed-Rate Discount, Premium, and Par Bonds]\n\n| Bond Price | Price vs. Future Value | Coupon vs. Market Discount Rate |\n| --- | --- | --- |\n| Par | PV = FV | PMT = Market discount rate |\n| Discount | PV < FV | PMT < Market discount rate |\n| Premium | PV > FV | PMT > Market discount rate |\nThe interest rates per period are annualized by multiplying the rate per period by the number of periods in a year. Therefore, an equivalent statement is that the BRWA bond is priced at a premium because its stated annual coupon rate of 3.2% is greater than the stated annual market discount rate of 2.4%. Unless stated otherwise, interest rates are typically quoted as annual rates.",
+    "sectionPath": "Learning Outcome > 2.1. Bond Pricing with a Market Discount Rate > BRWA Par, Discount, and Premium Bond",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "If the market price of a bond is known, Equation 2 can be used to calculate its yield-to-maturity. The yield-to-maturity is the internal rate of return on the cash flows—the uniform interest rate such that when the future cash flows are discounted at that rate, the sum of the present values equals the price of the bond. It is an implied or observed single market discount rate.\n\nA bond investor will earn a rate of return on a bond equal to its YTM if each of the following is true:\n\n• The investor holds the bond to maturity.\n\n• The issuer makes full coupon and principal payments on scheduled dates. The YTM is the promised yield—that is, assuming no issuer default.\n\n• The investor reinvests all coupon payments at the same YTM.",
+    "sectionPath": "Learning Outcome > 2.2. Yield-to-Maturity",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "—that is, assuming no issuer default.\n\n• The investor reinvests all coupon payments at the same YTM.\n\nFor example, say we observe that the five-year 3.2% fixed-rate BRWA bond in Example 1 is priced at 108.15. The yield-to-maturity is the solution for the rate, r, in the following equation:\n\n108.15 = 1.6/(1 + r)1 + 1.6/(1 + r)2 + … + 101.6/(1 + r)10.\n\nThe Microsoft Excel or Google Sheets YIELD function may be used for bonds that pay periodic interest:\n\n=YIELD(settlement, maturity, rate, pr, redemption, frequency, [basis]) where\n\nsettlement is the settlement date entered using the DATE function\n\nmaturity is the maturity date entered using the DATE function\n\nrate is the semi-annual (or periodic) coupon\n\npr is the price per 100 face value\n\nredemption is the future value at maturity",
+    "sectionPath": "Learning Outcome > 2.2. Yield-to-Maturity",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "(or periodic) coupon\n\npr is the price per 100 face value\n\nredemption is the future value at maturity\n\nfrequency is the number of coupons per year\n\n[basis] is the day-count convention, typically 0 for US bonds (30/360 day count).\n\nIf we assume the BRWA bond settles and matures on 15 October 2025 and 15 October 2030, respectively, the appropriate entries are DATE(2025,10,15) and DATE(2030,10,15). The other entries are rate = 1.6%, pr = 108.15, redemption = 100, frequency = 2, and basis = 0, as follows:\n\n=YIELD(DATE(2025,10,15),DATE(2030,10,15),1.6%,108.15,100,2,0)",
+    "sectionPath": "Learning Outcome > 2.2. Yield-to-Maturity",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ency = 2, and basis = 0, as follows:\n\n=YIELD(DATE(2025,10,15),DATE(2030,10,15),1.6%,108.15,100,2,0)\n\nGiven a price of 108.15, the YIELD function calculates the annual yield-to- maturity for the BRWA bond to be 1.50%. Additionally, since the yield-to-maturity is an internal rate of return, we can also use the IRR function in Microsoft Excel or Google Sheets to get the same result.\n\nYield-to-maturity, commonly referred to as “yield,” is often used interchangeably with the market discount rate or required yield and in place of discussing bond prices. For example, market participants will simply say “yields are rising” rather than “market discount rates are rising” or “bond prices are falling.”",
+    "sectionPath": "Learning Outcome > 2.2. Yield-to-Maturity",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "say “yields are rising” rather than “market discount rates are rising” or “bond prices are falling.”\n\n[Figure: Bonds with Negative Yields-to-Maturity]\nThe yield-to-maturity on a bond may be positive, zero, or negative. Yields on many sovereign bonds fell below zero following accommodative monetary policies introduced by central banks starting in 2012 in response to below-target inflation rates. Bonds with a negative yield-to-maturity include those issued at higher yields in the past that have experienced significant price appreciation and newly issued zero-coupon sovereign government bonds priced at a premium to par value. Bonds are generally not issued with negative coupons.",
+    "sectionPath": "Learning Outcome > 2.2. Yield-to-Maturity",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "rnment bonds priced at a premium to par value. Bonds are generally not issued with negative coupons.\n\nIn 2020, China issued its first ever negative-yielding sovereign bond denominated in euros, with terms shown in Exhibit 4.\n\n[Figure: Exhibit 4: People’s Republic of China Eurobond]",
+    "sectionPath": "Learning Outcome > 2.2. Yield-to-Maturity",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "d in euros, with terms shown in Exhibit 4.\n\n[Figure: Exhibit 4: People’s Republic of China Eurobond]\n\n| People’s Republic of China Zero-Coupon Bond Brief Summary of Terms |\n| --- |\n| Issuer: | People’s Republic of China |\n| Settlement Date: | November 25, 2020 |\n| Maturity Date: | November 25, 2025 |\n| Principal Amount: | EUR 750 million |\n| Interest: | Zero coupon (ACT/ACT day count) |\n| Issuance Price: | 100.763 |\n| Issuance Spread: | +30 bps p.a. plus Mid Swaps |\n| Issuance and Trading: | EurobondListed on Multiple ExchangesEuroclear/ Clearstream |\n| Seniority: | Senior Unsecured |\n| Exchanges: | Luxembourg |\nThe Excel YIELD function cannot not be used for zero-coupon bonds. Instead, we solve for the annualized yield-to-maturity using Equation 1 for the single cash flow of par (PMT = 100) after five years (t = 5) at the original issuance price (PV = 100.763):",
+    "sectionPath": "Learning Outcome > 2.2. Yield-to-Maturity",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "cash flow of par (PMT = 100) after five years (t = 5) at the original issuance price (PV = 100.763):\n\n $[(PV=(P M T)/(( 1 + r )^t).); (); (100.763=(100)/(( 1 + r )^5).); (); (r=((100)/(100.763))^(1)/(5)−1.); (); (r=−0.15%.)]$ \n\nThe Financial Times reported high demand for this negative-yielding Chinese bond since its yield was more than 50 bps above that of European sovereign bonds—the five-year German bund was at approximately –0.74% around the same time —and more generally because many investors sought portfolio exposure to China amid a relative scarcity of euro-denominated Chinese bonds at the time.",
+    "sectionPath": "Learning Outcome > 2.2. Yield-to-Maturity",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "When a bond is priced between coupon payment dates, its price has two components: the flat price (PVFlat) and the accrued interest (AI). The sum of the parts is the full price (PVFull), which also is known as the invoice or “dirty” price.\n\nEquation 3 \n\nPVFull = PVFlat + AI. \n\nThe flat price, which is the full price minus the accrued interest, is also called the quoted or “clean” price and is the type of price usually quoted by bond dealers. If a trade takes place, the accrued interest is added to the flat price to obtain the full price paid by the buyer and received by the seller on the trade settlement date. The trade settles when the bond buyer pays and the seller delivers the security.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "de settlement date. The trade settles when the bond buyer pays and the seller delivers the security.\n\nThe flat price is used for quotations to avoid misleading investors about a bond’s market price trend. If full prices were quoted by dealers, investors would see price rises each day even if the YTM did not change due to the accrual of interest. Once a coupon payment is made, the quoted price would drop significantly, as shown in Exhibit 5.\n\n[Figure: Exhibit 5: Flat Price, Accrued Interest, and Full Price]\n [Figure: The bond price changes over time depending on the coupon payment and the accrued interest. The bond price fluctuates between two levels depending on when the coupon payment is made.]",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "terest. The bond price fluctuates between two levels depending on when the coupon payment is made.]\n\nExpand / Collapse Extended DescriptionThe full price includes both the flat price and the accrued interest. The flat price excludes the accrued interest. The accrued interest has accumulated since the last coupon payment. The coupon payment is the periodic interest payment that is made to the bondholder. The bond price fluctuates between two levels depending on when the coupon payment is made.The accrued interest is the portion of the next coupon payment owed to the seller of a bond, because although the seller held the bond for a partial coupon period, the full coupon will be received by the buyer. To calculate accrued interest, we determine the fractional amount by counting the days in the period. If the coupon period has T days between payment dates and t days have passed since the last payment, the accrued interest is calculated using Equation 4:",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "and t days have passed since the last payment, the accrued interest is calculated using Equation 4:\n\nEquation 4 \n\n $A I = (t)/(T) × P M T ,$ \n\nwhere\n\nt = number of days from the prior coupon payment to the settlement date\n\nT = number of days in the coupon period\n\nt/T = fraction of coupon period that has passed since the prior payment\n\nPMT = coupon payment per period\n\nNote that the accrued interest portion of the full price does not depend on the yield-to-maturity. Therefore, it is only the flat price that is affected by a change in interest rates.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ld-to-maturity. Therefore, it is only the flat price that is affected by a change in interest rates.\n\nThere are multiple approaches for day counting (or “day counts”). The day count is specified by two parameters: how days are counted within a given period and the number of days assumed per period. Two common day count conventions are 30/360 and actual/actual. The 30/360 day count assumes each month has exactly 30 days (although most don’t) and each year has exactly 360 days (although none do). In contrast, the actual/actual day count convention assumes the actual number of days in each month and the actual number of days in a year.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "Consider two otherwise identical bonds that pay 4.375% semiannual interest on 15 May and 15 November of each year. One is a government bond with an actual/actual day count and the other is a corporate bond with a 30/360 day count. The actual/actual method uses the actual number of days, including weekends, holidays, and leap days. The 30/360 method assumes 30 days in a month and 360 days in each year.\n\nCalculate accrued interest for settlement on 27 June for both bonds.\n\nAccrued interest for the actual/actual bond is the actual number of days between 15 May and 27 June (t = 43 days) divided by the actual number of days between 15 May and 15 November (T = 184 days), times the coupon payment.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Actual/Actual vs. 30/360 Day Count",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "y the actual number of days between 15 May and 15 November (T = 184 days), times the coupon payment.\n\nFor the 30/360 bond, we 42 days between 15 May and 27 June: 15 days between 15 May and 30 May and 27 days between 1 June and 27 June (31 May is not counted in the 30/360 convention). There are assumed to be 180 days in the six-month period between 15 May and 15 November.\n\n|  | Actual/Actual Bond | 30/360 Bond |\n| --- | --- | --- |\n| Days (t) | 43 | 42 |\n| Period (T) | 184 | 180 |\n| t/T | 0.233696 | 0.233333 |\nAccrued interest is calculated as follows:\n\nActual/actual bond:AI = (43/184) × (4.375/2)\n\n= 0.511209 per 100 of par value.\n\n30/360 bond:AI = (42/180) × (4.375/2)\n\n= 0.510417 per 100 of par value.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Actual/Actual vs. 30/360 Day Count",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "11209 per 100 of par value.\n\n30/360 bond:AI = (42/180) × (4.375/2)\n\n= 0.510417 per 100 of par value.\n\nThe full price of a fixed-rate bond between coupon payments given the market discount rate per period (r) is the present value of future cash flows as of the trade settlement date, as shown in Equation 5:\n\nEquation 5 \n\n $P V^F u l l = (P M T)/((1 + r)^1 − t / T) + (P M T)/((1 + r)^2 − t / T) + ⋯ + (P M T + F V)/((1 + r)^N − t / T) .$ \n\nThis is very similar to Equation 2. The difference is that the next coupon payment (PMT) is discounted for the remainder of the coupon period, which is 1 – t/T. The second coupon payment is discounted for that fraction plus another full period, 2 – t/T.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Actual/Actual vs. 30/360 Day Count",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "– t/T. The second coupon payment is discounted for that fraction plus another full period, 2 – t/T.\n\nEquation 5 is simplified by multiplying both the numerator and denominator by the expression (1 + r)t/T. The result is Equation 6:\n\nEquation 6 \n\n $[(PV^F u l l=[(P M T)/((1 + r)^1) + (P M T)/((1 + r)^2) + ⋯ + (P M T + F V)/((1 + r)^N)]×(1 + r)^t / T); (=PV×(1 + r)^t / T.)]$ \n\nAn advantage of Equation 6 is that the expression in the brackets, PV, is easily obtained using the Excel YIELD function because there are N evenly spaced periods. PV here is the present value of future cash flows as of the last coupon date; it is identical to Equation 2 but is not the same as PVFlat.\n\nThe next two examples demonstrate the calculation of a bond’s flat price, accrued interest, and full price.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Actual/Actual vs. 30/360 Day Count",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "t two examples demonstrate the calculation of a bond’s flat price, accrued interest, and full price.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Actual/Actual vs. 30/360 Day Count",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "Calculate the flat price and full price of the 3.2% fixed BRWA bond 90 days after the first coupon payment.\n\nFirst, we calculate the bond’s present value on the coupon date that begins the period during which settlement occurs, using Equation 2 or the PV function in Microsoft Excel or Google Sheets.\n\n=-PV(rate, nper, pmt, [FV], type)\n\n=-PV(0.02,9,1.60,100,0)\n\n= 96.735\n\nNext, we calculate the full price by counting the days using the specified day count convention and using Equation 6.\n\nNumber of days from beginning of period until settlement, t = 90\n\nNumber of days in the period containing settlement, T = 180\n\n $P V^F u l l = P V × (1 + r)^t / T$ \n\n $P V^F u l l = 96.735 × (1 + 0.02)^90 / 180$ \n\n $P V^F u l l = 97.698$ \n\nThen we use Equation 4 to calculate accrued interest.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > BRWA Bond—Flat and Full Price",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "+ 0.02)^90 / 180$ \n\n $P V^F u l l = 97.698$ \n\nThen we use Equation 4 to calculate accrued interest.\n\n $A I = (t)/(T) × P M T$ \n\n $A I = (90)/(180) × 1.60$ \n\n $A I = 0.80$ \n\nFinally, we calculate the flat price using Equation 3 by subtracting the accrued interest from the full price.\n\n $P V^F u l l = P V^F l a t + A I$ \n\n $P V^F l a t = P V^F u l l − A I$ \n\n $P V^F l a t = 97.698 − 0.80$ \n\n $P V^F l a t = 96.898$ \n\nNote: Quantities in the calculation are not rounded, though they are shown with three decimal places for presentation purposes. Solutions are rounded to three decimal places.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > BRWA Bond—Flat and Full Price",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "The 4.625% EUR annual, actual/actual fixed-coupon bond issued by Romania maturing 3 April 2049 was introduced in an earlier lesson. Calculate the full price (PVFull), the accrued interest (AI), and the flat price (PVFlat) for settlement on 15 December 2031 assuming an annual yield-to-maturity on that date of 3.50%.\n\nSolution\n\n• Step 1\n\nCalculate PV as of the beginning of the current coupon period for the settlement date:\n\n=-PV(rate, nper, pmt, [FV], type)\n\n=-PV(0.035,18,4.625,100,0) \n\n= 114.838\n\n• Step 2\n\nCalculate the actual number of days (t):\n\n| Days | Months |\n| --- | --- |\n| 15 | December |\n| 27 | April |\n| 30 | June, September, November |\n| 31 | May, July, August, October |\n| 256 | Total |\n\n• Step 3\n\nCalculate the actual number of days in the coupon period (T):",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": ", October |\n| 256 | Total |\n\n• Step 3\n\nCalculate the actual number of days in the coupon period (T):\n\n| Date at beginning of period | 4/3/2031 |\n| --- | --- |\n| Date at end of period | 4/3/2032 |\n| Actual number of days in period | 366 |\n\nNotice that 2032 is a leap year so it has an extra day.\n\n• Step 4\n\nUse Equation 6 to solve for PVFull:\n\n $P V^F u l l = P V × (1 + r)^(t)/(T) .$ \n\n $P V^F u l l = 114.838 × (1 + 0.035)^(256)/(366) .$ \n\n $P V^F u l l = 117.635.$ \n\n• Step 5\n\nUse Equation 4 to solve for accrued interest:\n\n $A I = (t)/(T) × P M T .$ \n\n $A I = (256)/(366) × 4.625.$ \n\n $A I = 3.235.$ \n\n• Step 6\n\nUse Equation 3 to solve for PVFlat:\n\n $P V^F u l l = P V^F l a t + A I .$ \n\n $P V^F l a t = P V^F u l l − A I .$ \n\n $P V^F l a t = 117.635 − 3.235.$ \n\n $P V^F l a t = 114.400.$",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "$P V^F l a t = P V^F u l l − A I .$ \n\n $P V^F l a t = 117.635 − 3.235.$ \n\n $P V^F l a t = 114.400.$\n\nNote: Quantities in the calculation are not rounded, though they are shown with three decimal places for presentation purposes. Solutions are rounded to three decimal places.\n\n[Figure: Knowledge Check]\n\n• Define yield-to-maturity.\n\nSolution:\n\nYield-to-maturity is the internal rate of return on a bond’s cash flows—the uniform interest rate such that when the future cash flows are discounted at that rate, the sum of the present values equals the price of the bond.\n\n• A non-callable fixed-coupon bond with a maturity in 10 years and a face value of 100 is issued with an annual coupon rate of 2.8% when the applicable market discount rate is also 2.8%. The price of this bond at issuance is:",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "f 2.8% when the applicable market discount rate is also 2.8%. The price of this bond at issuance is:\n\n• less than 100.\n\n• exactly 100.\n\n• more than 100.\n\nSolution:\n\nB is correct. When a bond is issued with a coupon rate that equals the market discount rate, it is priced at par.\n\n• A non-callable fixed-coupon bond with a maturity in 10 years and a face value of 100 has an annual coupon rate of 2.8%, while the market discount rate is 4.0%. The price of this bond at issuance is:\n\n• less than 100.\n\n• exactly 100.\n\n• more than 100.\n\nSolution:\n\nA is correct. A bond with a coupon rate lower than the market discount rate will trade at a discount to par, to compensate for its “deficient” coupons relative to the market rate.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "l trade at a discount to par, to compensate for its “deficient” coupons relative to the market rate.\n\n• A sovereign bond that matures on 1 January 2030 pays an annual coupon of 1.2% and has a face value of 100. For a trade settlement date of 1 January 2020, the bonds are priced at 128. Calculate the yield-to-maturity as of the settlement date and price.\n\nSolution:\n\n–1.390%. We use the YIELD function in Microsoft Excel or Google Sheets:\n\n=YIELD(settlement, maturity, rate, pr, redemption, frequency,[basis])\n\n=YIELD(DATE(2020,1,1),DATE(2030,1,1),0.012,128,100,1)\n\n= -1.390%",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "pr, redemption, frequency,[basis])\n\n=YIELD(DATE(2020,1,1),DATE(2030,1,1),0.012,128,100,1)\n\n= -1.390%\n\n• A bond with a face value of 100 pays an annual coupon of 12% and matures on Ad14 August 2007. It uses the actual/actual day count convention. For a settlement date of 23 December 2002 and an annual YTM of 9.75%, calculate the full price, accrued interest, and flat price. Assume an actual/actual day count.\n\nSolution:\n\n• Step 1\n\nCalculate PV as of the beginning of the current coupon period for the settlement date:\n\n=-PV(rate, nper, pmt, [FV], type)\n\n=-PV(0.0975,5,12,100,0)\n\n= 108.584\n\n• Step 2\n\nCalculate the actual number of days (t):\n\n| Month | Days |\n| --- | --- |\n| August | 17 |\n| September | 30 |\n| October | 31 |\n| November | 30 |\n| December | 23 |\n| Total | 131 |\n\n• Step 3",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "|\n| September | 30 |\n| October | 31 |\n| November | 30 |\n| December | 23 |\n| Total | 131 |\n\n• Step 3\n\nCalculate the actual number of days in the coupon period (T):\n\n| Date at beginning of period | 8/14/2002 |\n| --- | --- |\n| Date at end of period | 8/14/2003 |\n| Actual number of days in period | 365 |\n\n• Step 4\n\nUse Equation 6 to solve for PVFull:\n\n $P V^F u l l = P V × (1 + r)^(t)/(T) .$ \n\n $P V^F u l l = 108.584 × (1 + 0.0975)^(131)/(365) .$ \n\n $P V^F u l l = 112.271.$ \n\n• Step 5\n\nUse Equation 4 to solve for accrued interest:\n\n $A I = (t)/(T) × P M T .$ \n\n $A I = (131)/(365) × 12.$ \n\n $A I = 4.307.$ \n\n• Step 6\n\nUse Equation 3 to solve for PVFlat:\n\n $P V^F u l l = P V^F l a t + A I .$ \n\n $P V^F l a t = P V^F u l l − A I .$ \n\n $P V^F l a t = 112.271 − 4.307.$ \n\n $P V^F l a t = 107.964.$",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "$P V^F l a t = P V^F u l l − A I .$ \n\n $P V^F l a t = 112.271 − 4.307.$ \n\n $P V^F l a t = 107.964.$\n\nNote: Quantities in the calculation are not rounded, though they are shown with three decimal places for presentation purposes. Solutions are rounded to three decimal places.\n\n• Perform the same calculations for the same bond in Question 5, but use a 30/360 day count convention.\n\nSolution:\n\n• Step 1\n\nCalculate PV as of the beginning of the current coupon period for the settlement date:\n\n=-PV(rate, nper, pmt, [FV], type)\n\n=-PV(0.0975,5,12,100,0)\n\n= 108.584\n\n• Step 2\n\nCalculate the number of days (t):\n\n| Month | Days |\n| --- | --- |\n| August | 16 |\n| September | 30 |\n| October | 30 |\n| November | 30 |\n| December | 23 |\n| Total | 129 |\n\n• Step 3",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "|\n| September | 30 |\n| October | 30 |\n| November | 30 |\n| December | 23 |\n| Total | 129 |\n\n• Step 3\n\nAssume the number of days in the coupon period (T) is 360.\n\n• Step 4\n\nUse Equation 6 to solve for PVFull:\n\n $P V^F u l l = P V × (1 + r)^(t)/(T) .$ \n\n $P V^F u l l = 108.584 × (1 + 0.0975)^(129)/(360) .$ \n\n $P V^F u l l = 112.265.$ \n\n• Step 5\n\nUse Equation 4 to solve for accrued interest:\n\n $A I = (t)/(T) × P M T .$ \n\n $A I = (129)/(360) × 12.$ \n\n $A I = 4.300.$ \n\n• Step 6\n\nUse Equation 3 to solve for PVFlat:\n\n $P V^F u l l = P V^F l a t + A I .$ \n\n $P V^F l a t = P V^F u l l − A I .$ \n\n $P V^F l a t = 112.265 − 4.300.$ \n\n $P V^F l a t = 107.965.$",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "$P V^F l a t = P V^F u l l − A I .$ \n\n $P V^F l a t = 112.265 − 4.300.$ \n\n $P V^F l a t = 107.965.$\n\nNote: Quantities in the calculation are not rounded, though they are shown with three decimal places for presentation purposes. Solutions are rounded to three decimal places.",
+    "sectionPath": "Learning Outcome > 2.3. Flat Price, Accrued Interest, and the Full Price > Romania Bond—Flat and Full Price",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ identify the relationships among a bond’s price, coupon rate, maturity, and yield-to-maturity",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "As seen in the prior lesson, the price of a fixed-rate bond will change as the interest rate used to discount future cash flows changes. For any time-value-of-money calculation, a higher discount rate results in a lower present value for any fixed future cash flow and a lower discount rate results in a higher present value. Therefore, bond yields-to-maturity and prices move in opposite directions.",
+    "sectionPath": "Learning Outcome > 3.1. Inverse Relationship",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "The size of bond coupon cash flows affects how much a bond’s price will change for a given yield change for bonds of the same maturity. The lower a bond’s coupon, the higher the proportion of total cash flow that occurs at maturity. Discounting this final cash flow by the factor of (1 + r)N as shown in Equation 2 magnifies the impact of a given change in r relative to bonds whose final cash flow is a smaller proportion of the total. This coupon effect is best demonstrated by comparing the extreme case of a zero-coupon bond (with 100% of cash flows including cumulative interest paid at maturity) with an otherwise identical fixed-coupon bond, as in the following example.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 3.2. Coupon Effect",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "Assume an investor has the choice between the 4.625% fixed-coupon 30-year Romania Eurobond priced at par and an otherwise identical zero-coupon bond from the same issuer at the same yield-to-maturity of 4.625%.\n\nCalculate the percentage change in price for both bond alternatives if YTM rises or falls by 100 bps upon issuance.\n\nUse Equation 1 (zero-coupon bond) and the Excel or Google Sheets PV function (4.625% coupon bond) to calculate and compare these changes. Please refer to the candidate learning ecosystem online for a spreadsheet of these calculations in the downloaded Microsoft Excel workbook.",
+    "sectionPath": "Learning Outcome > 3.2. Coupon Effect > Yield Change Effect for Zero-Coupon vs. Coupon Bond",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ecosystem online for a spreadsheet of these calculations in the downloaded Microsoft Excel workbook.\n\n| Face Value | 100 |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- |\n| Periods / year | 1 |  |  |  |  |  |\n| Number of periods | 30 |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |\n| Coupon payment | 4.625 |  |  |  |  |  |\n|  |  |  |  |  |  |  |  |\n| Change | YTM | Prices | Price Changes | Percentage Price Changes |\n|  |  | Coupon | Zero | Coupon | Zero | Coupon | Zero |\n| -- | 0.04625 | 100.000 | 25.759 | -- | -- | -- | -- |\n| 0.01 | 0.05625 | 85.665 | 19.364 | –14.335 | –6.395 | –14.34% | –24.83% |\n| –0.01 | 0.03625 | 118.107 | 34.361 | 18.107 | 8.601 | 18.11% | 33.39% |\nFor the same time-to-maturity, a lower-coupon (or zero-coupon) bond has a greater percentage price change than a higher-coupon bond when market discount rates change by the same amount.",
+    "sectionPath": "Learning Outcome > 3.2. Coupon Effect > Yield Change Effect for Zero-Coupon vs. Coupon Bond",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "The time-to-maturity of a bond also affects a bond’s price/yield relationship. Generally, all else equal, a longer-term bond has a greater percentage price change than a shorter-term bond when the market discount rates change by the same amount. The maturity effect is the result of the higher N in Equation 2 for the longer-maturity bond.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 3.3. Maturity Effect",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "Assume an investor has a choice between Bond A, with a 1.5% fixed coupon and a 30-year maturity priced at par, and Bond B, a 10-year, 1.5% fixed-coupon bond priced at par from the same issuer.\n\nCalculate the percentage change in price for these if YTM rises or falls by 100 bps upon issuance.\n\nCompare the price changes in the 10-year and 30-year bonds using the PV function to calculate and compare these changes. Please refer to the candidate learning ecosystem online for a spreadsheet of these calculations in the downloaded Microsoft Excel workbook.",
+    "sectionPath": "Learning Outcome > 3.3. Maturity Effect > Yield Change Effect for Different Maturities",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ecosystem online for a spreadsheet of these calculations in the downloaded Microsoft Excel workbook.\n\n| Bond | A | B |\n| --- | --- | --- |\n| Face Value | 100 | 100 |\n| Price | 100 | 100 |\n| Coupon Rate | 0.015 | 0.015 |\n| Coupon Payment | 1.50 | 1.50 |\n| Maturity | 30 | 10 |\n| 100 bps rise in YTM |  |\n| YTM | 0.025 |\n| Price | 79.070 | 91.248 |\n| % change | –20.93% | –8.75% |\n| 100 bps fall in YTM |  |\n| YTM | 0.005 |\n| Price | 127.794 | 109.730 |\n| % change | 27.79% | 9.73% |\nWe see that the percentage price change for the longer-maturity bond is larger than that for the shorter-maturity bond. Also, we see that, in price terms, the change for a YTM decrease is larger than that for a YTM increase.",
+    "sectionPath": "Learning Outcome > 3.3. Maturity Effect > Yield Change Effect for Different Maturities",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": ", we see that, in price terms, the change for a YTM decrease is larger than that for a YTM increase.\n\nExceptions to the maturity effect exist but are rare in practice. They occur only for low-coupon (but not zero-coupon), long-term bonds trading at a discount. The maturity effect always holds on zero-coupon bonds, as it does for bonds priced at par value or at a premium above par value.",
+    "sectionPath": "Learning Outcome > 3.3. Maturity Effect > Yield Change Effect for Different Maturities",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "Bond prices change with the passage of time, even if the market discount rate remains the same. As time passes, so as N in Equation 2 approaches zero, the bondholder comes closer to receiving the par value at maturity, provided the issuer does not default. The constant yield-price trajectory in Exhibit 6 illustrates price changes of two 10-year bonds over time: a 2% coupon bond issued at a discount and an 8% coupon bond issued at a premium. At each time, the bond price is recalculated using a market discount rate of 5%.\n\n[Figure: Exhibit 6: Constant-Yield Price Trajectory]\n [Figure: Trajectory of changes in price of a 2 percent 10-year bond and an 8 percent 10-year bond, each with an estimated par value of 100. ]",
+    "sectionPath": "Learning Outcome > 3.4. Constant-Yield Price Trajectory",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "a 2 percent 10-year bond and an 8 percent 10-year bond, each with an estimated par value of 100. ]\n\nExpand / Collapse Extended DescriptionThe initial price of the two percent bond is 76.835 per 100 of par value and that of 8 percent bond is 123.165. The price of 2 percent bond increases with time while that of 8 percent bond decreases, both approaching par value as maturity date reaches.The 2% coupon bond’s initial price is 76.835 per 100 of par value. The price increases each year and approaches par value as the maturity date nears. The 8% coupon bond’s initial price is 123.165, and it decreases each year, approaching par value as the maturity date nears. Both prices are “pulled to par.” Please refer to the candidate learning ecosystem online for a spreadsheet of these calculations in the downloaded Microsoft Excel workbook.",
+    "sectionPath": "Learning Outcome > 3.4. Constant-Yield Price Trajectory",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "The percentage change in a bond’s price will also vary depending on how the yield changes. The percentage price increase is greater, in absolute value, than the percentage price decrease. This implies that the relationship between bond prices and yields is not linear; instead, it is curved and “convex.” Exhibit 7 shows this general relationship between a bond’s price and its yield-to-maturity.\n\n[Figure: Exhibit 7: Convex Price–Yield Relationship]\n [Figure: Yield percent versus price graph showing a convex curve that illustrates the general relationship between the price of a bond and its yield-to-maturity value.] \n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 3.5. Convexity Effect",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "Despite a uniform increase and decrease in the BRWA bond’s annual yield-to-maturity, notice how the resulting changes in price are different. Please refer to the candidate learning ecosystem online for a spreadsheet of these calculations in the downloaded Microsoft Excel workbook.\n\n| Face Value | 100 |\n| --- | --- |\n| Coupon payment | 1.6 |\n| Number of periods | 10 |",
+    "sectionPath": "Learning Outcome > 3.5. Convexity Effect > BRWA Bond: Convex Relationship",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "el workbook.\n\n| Face Value | 100 |\n| --- | --- |\n| Coupon payment | 1.6 |\n| Number of periods | 10 |\n\n| YTM Change | YTM | Price | % Price Change |\n| --- | --- | --- | --- |\n| -- | 0.016 | 100.00 | -- |\n| 0.004 | 0.020 | 96.41 | –3.59% |\n| –0.004 | 0.012 | 103.75 | 3.75% |\nA decrease in the yield-to-maturity from 160 bps to 120 bps results in a bond price increase of 3.75%, but an increase in the YTM from 160 bps to 200 bps results in a smaller bond price decrease. Based on this, we can say that the BRWA bond has positive convexity. Convexity will be discussed in greater detail in a later lesson.\n\n[Figure: Knowledge Check]",
+    "sectionPath": "Learning Outcome > 3.5. Convexity Effect > BRWA Bond: Convex Relationship",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "nvexity. Convexity will be discussed in greater detail in a later lesson.\n\n[Figure: Knowledge Check]\n\n• Recall the Romania bond from Example 4. It pays annual coupons at a rate of 4.625% and has a face value of 100. Its issue date is 3 April 2019 and its maturity date is 3 April 2049. Calculate its original yield-to-maturity at issue if its issue price is 99.488.\n\nSolution:\n\nThe original yield-to-maturity is 4.657%. The YIELD function arguments in Microsoft Excel or Google Sheets are as follows:\n\n=YIELD(settlement, maturity, rate, pr, redemption, frequency,[basis])\n\n=YIELD(DATE(2019,4,3),DATE(2049,4,3),0.04625,99.488,100,1)\n\n= 4.657%\n\n• Describe the coupon effect.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.5. Convexity Effect > BRWA Bond: Convex Relationship",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "E(2019,4,3),DATE(2049,4,3),0.04625,99.488,100,1)\n\n= 4.657%\n\n• Describe the coupon effect.\n\nSolution:\n\nGiven two non-callable, fixed-coupon bonds that have different coupons but are otherwise identical, for a change in yield, the lower-coupon bond will have a greater percentage price change than the higher-coupon bond.\n\n• Describe the maturity effect.\n\nSolution:\n\nGenerally, for two bonds that are identical except for their times-to-maturity, the longer-maturity bond will have a larger percentage price change than will the shorter-maturity bond when yields change by the same amount.",
+    "sectionPath": "Learning Outcome > 3.5. Convexity Effect > BRWA Bond: Convex Relationship",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "r percentage price change than will the shorter-maturity bond when yields change by the same amount.\n\n• Two non-callable, fixed-coupon bonds have the same maturity date. One trades at a discount; the other trades at a premium. If the yield stays constant until the bonds mature and neither defaults, the two bonds’ prices will, over time:\n\n• converge.\n\n• remain unchanged.\n\n• diverge.\n\nSolution:\n\nA is correct. The prices will converge because of the “pull-to-par” effect. As the maturity date nears, the present values of future cash flows will fall or rise to the par value, provided that the issuer does not default.",
+    "sectionPath": "Learning Outcome > 3.5. Convexity Effect > BRWA Bond: Convex Relationship",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe matrix pricing",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "Unlike listed equity securities, most bonds are not actively traded, so there is often no current market price available to calculate yield-to-maturity. The same problem occurs for bonds that are not yet issued. In these situations, it is common to estimate price by using the prices of comparable but more frequently traded bonds. These comparable bonds have similar times-to-maturity, coupon rates, and credit quality. This estimation process, illustrated in Exhibit 8 and Exhibit 9, is called matrix pricing.\n\n[Figure: Exhibit 8: Matrix Pricing]\n [Figure: Maturity years from 0 to 30 on x-axis and maturity in years on y-axis. A line, labeled sovereign \"on-the-run\" yield curve, rises from Maturity Years 2, 3, 5, 7, 10, 20.]",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "A line, labeled sovereign \"on-the-run\" yield curve, rises from Maturity Years 2, 3, 5, 7, 10, 20.]\n\nExpand / Collapse Extended DescriptionA vertical line at Maturity Years 9 labeled, Maturity of inactively traded bond. To the left of vertical line, at Maturity Years of 7, labeled, Yield-to-maturity of inactively traded bond. To the right of vertical line, at Maturity Years of 10, labeled Yields of actively traded bonds for similar issuers.\n[Figure: Exhibit 9: Determining Price of New or Illiquid Bond Using Matrix Pricing]\n [Figure: Different steps followed for actively traded bonds, which includes calculating yields-to-maturity of comparable bonds and then calculating the price of new or illiquid bond.]",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ing yields-to-maturity of comparable bonds and then calculating the price of new or illiquid bond.]\n\nExpand / Collapse Extended DescriptionStep 1 followed by further steps. Step 1, Identify actively traded, comparable bonds based on similar times-to-maturity, coupon rates, and credit quality. Step 2, Calculate yields-to-maturity for each of the comparable bonds, and calculate average yield for each maturity. Step 3, Linearly interpolate calculated YTMs of the comparable bonds to estimate YTM closest to the new or illiquid bond's maturity. Step 4, Calculate price of new or illiquid bond by discounting coupon and principal payments.For example, suppose that an analyst needs to value a three-year, 4% semiannual coupon payment corporate bond, Bond X. Assume that Bond X is not actively traded and that there are no recent transactions reported for this particular security. Exhibit 10 and Exhibit 11 shows quoted prices and yields-to-maturity for four corporate bonds with very similar credit quality, in tabular and matrix form (by coupon rate and time-to-maturity).",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "with very similar credit quality, in tabular and matrix form (by coupon rate and time-to-maturity).\n\n[Figure: Exhibit 10: Actively Traded Comparable Bonds]\n [Figure: A table with 5 columns. Columns are Bond, Tenor, Coupon (S/A), Price and Yield-to-Maturity. Bonds A, B, C, D with different Tenor, Coupon (S/A), Price and Yield-to-Maturity values. ]",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "aturity. Bonds A, B, C, D with different Tenor, Coupon (S/A), Price and Yield-to-Maturity values. ]\n\nExpand / Collapse Extended DescriptionBond A. Tenor, 2 years. Coupon, 3.00%, Price, 98.5. YTM, 3.786%. Bond B. Tenor, 2 years. Coupon, 5.00%, Price, 102.25. YTM, 3.821%. Bond C. Tenor, 5 years. Coupon, 2.00%, Price, 90.25. YTM, 4.181%. Bond D. Tenor, 5 years. Coupon, 4.00%, Price, 99.125. YTM, 4.196%.\n[Figure: Exhibit 11: Actively Traded Comparable Bonds Matrix]\n [Figure: Two years: 3% coupon. 98.500. 3.786%. 5% coupon, 102.250 3.821%. Bond X at 4% coupon and three years. Five years: 2% coupon, 90.250, 4.181%. 4% coupon, 99.125, 4.196%.] \n\nNext, the analyst calculates the average yield for each year: 3.8035% for the two-year bonds and 4.1885% for the five-year bonds.",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "the average yield for each year: 3.8035% for the two-year bonds and 4.1885% for the five-year bonds.\n\n $(0.03786 + 0.03821)/(2) = 3.8035 %$ \n\n $(0.04181 + 0.04196)/(2) = 4.1855 %$ \n\nThe estimated three-year yield for bonds of similar credit quality can be obtained with linear interpolation. The interpolated yield is 3.932%.\n\n $0.038035 + ((3 − 2)/(5 − 2)) × (0.041885 − 0.038035) = 0.03932.$ \n\nUsing 3.9318% as the estimated three-year annual yield, the three-year, 4% semiannual coupon payment corporate bond has an estimated price of 100.191 per 100 of par value.\n\n $[((2)/((1.019659)^1)+(2)/((1.019659)^2)+(2)/((1.019659)^3)+(2)/((1.019659)^4)+(2)/((1.019659)^5)+); ((102)/((1.019659)^6)=100.191.)]$",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "9)^2)+(2)/((1.019659)^3)+(2)/((1.019659)^4)+(2)/((1.019659)^5)+); ((102)/((1.019659)^6)=100.191.)]$\n\nCalculation of yield-to-maturity can also be done with the Excel or Google Sheets YIELD function:\n\n=YIELD(DATE(2025,10,1),DATE(2028,10,1),0.04,100.191,100,2,1) \n\nMatrix pricing also is used in underwriting new bonds to get an estimate of the required yield spread over the benchmark rate, or the difference in yield-to-maturity between the bond and that of a government benchmark bond with the same or a similar time-to-maturity.",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "etween the bond and that of a government benchmark bond with the same or a similar time-to-maturity.\n\nSuppose that a corporation is about to issue a five-year bond. The corporate issuer currently has a four-year, 3% annual coupon payment debt liability. The price of that bond is 102.400 per 100 of par value. This is the full price, which is the same as the flat price because the accrued interest is zero. This implies that the coupon payment has just been made and there are four full years to maturity. The four-year rate of return required by investors for this bond is 2.36%:\n\n $102.400 = (3)/((1 + r)^1) + (3)/((1 + r)^2) + (3)/((1 + r)^3) + (103)/((1 + r)^4) ; r = 0.0236.$ \n\nThis can also be calculated using the YIELD function in Microsoft Excel or Google Sheets:",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "0.0236.$ \n\nThis can also be calculated using the YIELD function in Microsoft Excel or Google Sheets:\n\n=YIELD(DATE(2025,10,1),DATE(2029,10,1),0.03,102.401,100,2,1) \n\nSuppose that there are no four-year government bonds to calculate the required yield spread on this security. However, there are three-year and five-year government bonds that have yields-to-maturity of 0.75% and 1.45%, respectively. The average of the two yields-to-maturity is 1.10%, which is the estimated yield for the four-year government bond. Therefore, the estimated required yield spread is 126 bps over the implied benchmark rate (0.0236 – 0.0110 = 0.0126).\n\nThe issuer now has an estimate of the four-year yield spread: 126 bps. This spread is a reference point for estimating the five-year spread for the newly issued bond.",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "bps. This spread is a reference point for estimating the five-year spread for the newly issued bond.\n\n[Figure: Question Set]\n\n• True or false: Bond price quotes on such platforms as Bloomberg often represent the price at which the most recent trade for that bond was made.\n\n• True\n\n• False\n\nSolution:\n\nFalse. Most bonds are infrequently traded, so price quotes on such platforms as Bloomberg are often estimated using matrix pricing methods.",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "ed, so price quotes on such platforms as Bloomberg are often estimated using matrix pricing methods.\n\n• An analyst is estimating a price for an illiquid four-year, 4.5% annual coupon payment corporate bond. The analyst identifies two corporate bonds that have similar credit quality: One is a three-year, 5.50% annual coupon payment bond priced at 107.500 per 100 of par value, and the other is a five-year, 4.50% annual coupon payment bond priced at 104.750 per 100 of par value. Using matrix pricing, the estimated price of the illiquid bond per 100 of par value is closest to:\n\n• 103.895.\n\n• 104.991.\n\n• 106.125.\n\nSolution:\n\nB is correct. The first step is to determine the yields-to-maturity on the observed bonds. The required yield on the three-year, 5.50% bond priced at 107.500 is 2.856%:",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "on the observed bonds. The required yield on the three-year, 5.50% bond priced at 107.500 is 2.856%:\n\n $107.500 = (5.50)/((1 + r)^1) + (5.50)/((1 + r)^2) + (105.50)/((1 + r)^3) ; r = 0.02856.$ \n\nThe required yield on the five-year, 4.50% bond priced at 104.750 is 3.449%:\n\n $104.750 = (4.50)/((1 + r)^1) + (4.50)/((1 + r)^2) + (4.50)/((1 + r)^3) + (4.50)/((1 + r)^4) + (104.50)/((1 + r)^5) ; r = 0.03449.$ \n\nThe estimated yield for a four-year bond having the same credit quality is the average of two required yields:\n\n $(0.02856 + 0.03449)/(2) = 0.031525.$ \n\nGiven an estimated yield-to-maturity of 3.153%, the estimated price of the illiquid four-year, 4.50% annual coupon payment corporate bond is 104.991 per 100 of par value:",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  },
+  {
+    "text": "the illiquid four-year, 4.50% annual coupon payment corporate bond is 104.991 per 100 of par value:\n\n $(4.50)/((1.031525)^1) + (4.50)/((1.031525)^2) + (4.50)/((1.031525)^3) + (104.50)/((1.031525)^4) = 104.991.$ \n\n• An analyst uses the matrix pricing approach to determine the price of an illiquid bond. Identify three bond features that could be used to compare frequently traded bonds with the illiquid one.\n\nSolution:\n\nMatrix pricing involves determining the price of a new or illiquid bond by comparing it to frequently traded bonds with similar\n\n• maturity,\n\n• coupon rates, and\n\n• credit quality.",
+    "sectionPath": "Learning Outcome > 4.1. Matrix Pricing Process",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields"
+  }
+]

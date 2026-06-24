@@ -1,0 +1,812 @@
+[
+  {
+    "text": "Prior lessons explored two sources of interest rate risk—reinvestment risk and price risk—and demonstrated how holding a bond for its Macaulay duration balances them. This lesson and those that follow extend that discussion by introducing measures of price risk. Two broad categories of such measures exist: those that assume underlying bond cash flows are certain and measure price sensitivity to changes in a bond’s own yield, which are covered in these lessons, and those that introduce the possibility of a bond default and that measure price sensitivity to changes in a benchmark yield curve, which are covered in later lessons. This lesson will illustrate how the interest rate risk of a bond is a function of its features, including its time-to-maturity, coupon rate, and yield.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "isk of a bond is a function of its features, including its time-to-maturity, coupon rate, and yield.\n\nMost of the examples and exhibits used throughout the reading can be downloaded as a Microsoft Excel workbook. Each worksheet in the workbook is labeled with the corresponding example or exhibit number in the text.\n\n[Figure: Learning Module Overview]\n\n• Duration is a quantitative measure of interest rate risk. There are several duration measures, including those that measure a bond’s price sensitivity to changes in its own yield-to-maturity and assume underlying cash flows are certain (yield duration) and those that measure changes in a benchmark yield curve, with less certain underlying cash flows (curve duration).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "easure changes in a benchmark yield curve, with less certain underlying cash flows (curve duration).\n\n• Macaulay duration, modified duration, money duration, and the price value of a basis point (PVBP) are yield duration measures.\n\n• Modified duration is the slope or first derivative of the price of a bond with respect to its yield-to-maturity, measuring the sensitivity of a bond’s price to changes in its yield-to-maturity. Modified duration can be calculated using a bond’s Macaulay duration and yield or through approximation.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "fied duration can be calculated using a bond’s Macaulay duration and yield or through approximation.\n\n• Money duration is an extension of modified duration and incorporates the size of the bond position in currency terms. Related to this measure is the price value of a basis point, which is an estimate of the change in the price of a bond for a 1 bp change in the bond’s yield.\n\n• Duration can be used to estimate the change in the price of a bond in response to a change in yield, but it assumes a linear relationship between price and yield even though, in fact, the relationship is nonlinear. This is most evident when estimating price changes for large changes in yield and for bonds with certain features.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "vident when estimating price changes for large changes in yield and for bonds with certain features.\n\n• A bond’s features, including its time-to-maturity, coupon rate, and yield-to-maturity, determine its duration. Duration, for a given bond, is not static and decreases as the bond approaches maturity.\n\n• All else equal, a longer (shorter) time-to-maturity, a lower (higher) coupon rate, or a lower (higher) yield-to-maturity results in higher (lower) duration or higher (lower) interest rate risk.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of the learning module.\n\n• Match each of the following descriptions with the appropriate term:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "nding of the learning module.\n\n• Match each of the following descriptions with the appropriate term:\n\n| Description | Term |\n| --- | --- |\n| Present-value-weighted average time-to-receipt of a bond’s cash flows | i. Money duration |\n| Used to estimate the percentage change in a bond’s price for a given change in the bond’s yield-to-maturity | ii. Price value per basis point |\n| The product of the annualized modified duration and the full price of a bond | iii. Macaulay duration |\n| Change in the full price of a bond for a 1 bp change in yield | iv. Modified duration |\nSolution:\n\nPresent value weighted average time-to-receipt of a bond cash flows matches with iii. Macaulay duration.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ent value weighted average time-to-receipt of a bond cash flows matches with iii. Macaulay duration.\n\nUsed to estimate the percentage change in a bond’s price for a given change in the bond’s yield-to-maturity matches with iv. Modified duration.\n\nThe product of the annualized modified duration and the full price of a bond matches with i. Money duration. \n\nChange in the full price of a bond for a 1 bp change in yield matches with ii. Price value per basis point.\n\n• If all other characteristics of a bond are held constant, an increase in the bond’s yield-to-maturity will most likely result in:\n\n• a decrease in the bond’s modified duration.\n\n• no change in the bond’s modified duration.\n\n• an increase in the bond’s modified duration.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "o change in the bond’s modified duration.\n\n• an increase in the bond’s modified duration.\n\nSolution:\n\nA is correct. An increase in the bond’s yield-to-maturity will result in a lower modified duration because future cash flows are discounted at a higher rate, which reduces the present-value-weighted average of their time to receipt.\n\nB is incorrect because duration is affected by the present value of the bond’s cash flows, which, in turn, is affected by the bond’s yield.\n\nC is incorrect because an increase in the bond’s yield-to-maturity reduces the present value of each cash flow and hence reduces the bond’s duration.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "yield-to-maturity reduces the present value of each cash flow and hence reduces the bond’s duration.\n\n• Consider a bond with an annualized modified duration of 4, a coupon of 5%, and a price of 95. The expected change in the price of the bond, per 100 of par value, for a 50 bp increase in the bond’s yield-to-maturity is closest to:\n\n• 4.75.\n\n• 3.80.\n\n• 1.90.\n\nSolution:\n\nC is correct. The money duration is 380:\n\nMoneyDur = AnnModDur × PVFull.\n\nMoneyDur = 4.0 × 95.\n\nMoneyDur = 380.\n\nThis results in a change in price of –1.90 for a 50 bp increase in the bond’s yield:\n\nΔPVFull ≈ −MoneyDur × ΔYield.\n\nΔPVFull ≈ −380 × 0.005.\n\nΔPVFull ≈ −1.90.\n\nThe change in price is negative for the increase in the yield-to-maturity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "0.005.\n\nΔPVFull ≈ −1.90.\n\nThe change in price is negative for the increase in the yield-to-maturity.\n\n• Two bonds, Bond X and Bond Y, are identical except that Bond X has a lower coupon rate than Bond Y. Therefore:\n\n• the bonds will have identical modified duration.\n\n• Bond X will have a lower modified duration compared to Bond Y.\n\n• Bond Y will have a lower modified duration compared to Bond X.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ion compared to Bond Y.\n\n• Bond Y will have a lower modified duration compared to Bond X.\n\nSolution:\n\nC is correct. If two bonds are identical in all other respects (e.g., time-to-maturity, yield, etc.), the bond with the lower coupon rate will have the higher modified duration. This is because, compared to Bond Y, the present value of each of Bond X’s coupon cash flows will make up less of the bond’s price, while the contribution to the price of the bond from the face value will be greater.\n\n• Estimating the price value per basis point by dividing the difference in the price of a bond for a 0.0001 decrease and a 0.0001 increase by 2 ignores:\n\n• convexity of the bond’s price–yield relationship.\n\n• concavity of the bond’s price–yield relationship.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "nvexity of the bond’s price–yield relationship.\n\n• concavity of the bond’s price–yield relationship.\n\n• symmetry in the bond’s price–yield relationship.\n\nSolution:\n\nA is correct. This formulation of the price value of a basis point does not include an adjustment for convexity. This is important because the price change for increases and decreases in yields is asymmetric, owing to the convex relationship between price and yield.\n\n• The change in the price of a bond when its yield increases by 100 bps is best described as:\n\n• less than the change in price for a decrease in its yield by 100 bps.\n\n• the same as the change in price for a decrease in its yield by 100 bps.\n\n• greater than the change in price for a decrease in its yield by 100 bps.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "d by 100 bps.\n\n• greater than the change in price for a decrease in its yield by 100 bps.\n\nSolution:\n\nA is correct. The price–yield relationship for most bonds is convex, such that the increase in the price of a bond is greater for yield decreases than a decrease in the price for the same yield increase.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define, calculate, and interpret modified duration, money duration, and the price value of a basis point (PVBP)\nRecall from prior lessons that the price of a bond moves inversely with its yield. We can illustrate this by pricing bonds at varying yields-to-maturity. Exhibit 1 shows prices for three bonds introduced in prior lessons at yields ranging from 0% to 10%. Assume all the bonds are denominated in the same currency.\n\n• 1-year, zero-coupon Australian government bond,\n\n• 5-year, 3.2% semiannual coupon Bright Wheels Automotive Corporation (BRWA) bond, and\n\n• 30-year, 4.625% annual coupon Romanian government bond.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "s Automotive Corporation (BRWA) bond, and\n\n• 30-year, 4.625% annual coupon Romanian government bond.\n\n[Figure: Exhibit 1: Three Bond Prices at Varying Yields-to-Maturity]\n [Figure: Yield-to-maturity from 0 to 10 in percent on x-axis and bond price (percent of par) from 0 to 300 on y-axis. Three curves for 0% coupon, 1-year Australian bond, 3.2% coupon, 5-year BRWA bond, and 4.625% coupon, 30-year Romanian bond.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": ", 1-year Australian bond, 3.2% coupon, 5-year BRWA bond, and 4.625% coupon, 30-year Romanian bond.]\n\nExpand / Collapse Extended Description0% coupon, 1-year Australian bond is a falling curve from (0, 100), (4, 90) and (10, 90). 3.2% coupon 5-year BRWA bond falls from (0, 120), (4, 100) and (10, 70). 4.625% coupon, 30-year Romanian bond is a falling curve from (0.2, 240), intersects other curves at (5, 90), ends at (10, 50).Notice how each line shows a different price–yield relationship. The line for the zero-coupon, 1-year Australian government bond is nearly flat, while the line for the 30-year Romanian bond is steep and downward sloping. If an investor held all three bonds and each bond’s yield increased from 2% to 3%, the changes in price for each would be starkly different:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "each bond’s yield increased from 2% to 3%, the changes in price for each would be starkly different:\n\n| YTM | Price of 1-Year Australian Bond | Price of 5-Year BRWA Bond | Price of 30-Year Romanian Bond |\n| --- | --- | --- | --- |\n| 2% | 98.039 | 105.683 | 158.791 |\n| 3% | 97.087 | 100.922 | 131.851 |\n| Change in Price as YTM 2% → 3% | −1% | −5% | −17% |\nWhile graphs of the price–yield relationship can help in visualizing different bonds’ interest rate risk, numbers are more useful so that investors can rank bonds by their price sensitivity to changes in yield.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ers are more useful so that investors can rank bonds by their price sensitivity to changes in yield.\n\nA logical numerical expression for a bond’s interest rate risk is the slope, or first derivative, of its price–yield line. We would expect the slope of the line for the one-year Australian bond, for example, to be relatively low, since the line is nearly flat. But we would expect the slope of the line for the 30-year Romanian bond to be high since that line is relatively steep. While candidates are not responsible for using calculus, we show the steps required to find the first derivative of the price–yield line to illustrate the logic behind the equations.\n\nRecall that the price, PV, of an option-free bond is the present value of the bond’s cash flows.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "s.\n\nRecall that the price, PV, of an option-free bond is the present value of the bond’s cash flows.\n\n $P V = (P M T)/(( 1 + r )^1) + (P M T)/(( 1 + r )^2) + ... + (P M T)/(( 1 + r )^N) + (F V)/(( 1 + r )^N)$  .\n\nFirst, we take the derivative with respect to r, the yield-to-maturity:\n\n $(d P V)/(d r) = (( − 1 ) P M T)/(( 1 + r )^2) + (( − 2 ) P M T)/(( 1 + r )^3) + ... + (( − N ) P M T)/(( 1 + r )^N + 1) + (( − N ) F V)/(( 1 + r )^N + 1) .$ \n\nThen, we factor out  $− (1)/(( 1 + r ))$  to get\n\n $(d P V)/(d r) = − (1)/(( 1 + r )) [(( 1 ) P M T)/(( 1 + r )^1) + (( 2 ) P M T)/(( 1 + r )^2) + ... + (( N ) P M T)/(( 1 + r )^N) + (( N ) F V)/(( 1 + r )^N)] .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": ") + (( 2 ) P M T)/(( 1 + r )^2) + ... + (( N ) P M T)/(( 1 + r )^N) + (( N ) F V)/(( 1 + r )^N)] .$\n\nWhile this gives us the change in a bond’s price for a change in yield, it does so in terms of PV, but percentage change in price would be more useful. To get percentage change, we divide by PV (price):\n\n $((d P V)/(d r))/(P V) = (− (1)/(( 1 + r )) [(( 1 ) P M T)/(( 1 + r )^1) + (( 2 ) P M T)/(( 1 + r )^2) + ... + (( N ) P M T)/(( 1 + r )^N) + (( N ) F V)/(( 1 + r )^N)])/(P V) .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "2 ) P M T)/(( 1 + r )^2) + ... + (( N ) P M T)/(( 1 + r )^N) + (( N ) F V)/(( 1 + r )^N)])/(P V) .$\n\nLook closely at the term in brackets. Each  $((P M T)/(( 1 + r )))/(P V)$  is the present value of that cash flow expressed as a percentage of the bond price, which is then multiplied by the time to receipt of that cash flow. In other words, the term in brackets divided by PV is the Macaulay duration, MacDur, introduced in prior lessons. We can substitute MacDur in the equation to obtain\n\n $((d P V)/(d r))/(P V) = − (1)/(( 1 + r )) × M a c D u r ,$ \n\nor\n\nEquation 1 \n\n $((d P V)/(d r))/(P V) = − (M a c D u r)/(( 1 + r )) .$ \n\nWithout the negative sign, this is known as a bond’s modified duration, or ModDur:\n\nEquation 2 \n\n $M o d D u r = (M a c D u r)/(( 1 + r )) .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "s a bond’s modified duration, or ModDur:\n\nEquation 2 \n\n $M o d D u r = (M a c D u r)/(( 1 + r )) .$\n\nModDur can be annualized, like Macaulay duration, by dividing by the number of coupon periods per year for the bond.\n\nSince ModDur captures the relationship between a bond’s price and its yield, we can use it to estimate the percentage price change for a bond given a change in its yield-to-maturity, if we substitute –AnnModDur for the right side of Equation 1 and multiply both sides by dr, or the change in annualized yield-to-maturity:\n\nEquation 3 \n\n $% Δ P V^F u l l ≈ − A n n M o d D u r × Δ A n n Y i e l d .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "zed yield-to-maturity:\n\nEquation 3 \n\n $% Δ P V^F u l l ≈ − A n n M o d D u r × Δ A n n Y i e l d .$\n\nFor example, if a bond’s modified duration is 5, its price will decrease by an estimated 5% for a 100 bp increase in yield: –5 × 0.01 = –5%. Therefore, the higher a bond’s modified duration, the steeper its price–yield relationship line is and the more sensitive its price is to changes in yield.\n\nThe percentage price change refers to the full price, which includes accrued interest. The ≈ sign indicates that this calculation is an estimation because it is a linear approximation of the nonlinear relationship between price and yield, which will be covered in detail in a later lesson. The negative sign indicates that bond prices and yields-to-maturity move inversely with one another.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "The negative sign indicates that bond prices and yields-to-maturity move inversely with one another.\n\nModified duration can also be obtained directly using the MDURATION function in Microsoft Excel or Google Sheets. The inputs are the same as the DURATION function to calculate Macaulay duration:\n\n= MDURATION(Settlement, Maturity, Coupon, Yld, Frequency, [Basis]).\n\n[Figure: Example 1]\nModified Duration for the BRWA BondWe can use Equation 2 to calculate modified duration for the five-year BRWA bond for settlement at issuance and for 57 days after issuance.\n\n| Coupon | 3.20% |\n| --- | --- |\n| Coupon frequency per year | 2 |\n| Price per 100 par value | 100 |\n| Yield-to-maturity | 3.20% |\n| Issuance date | 15 Oct. 2025 |\n| Maturity | 15 Oct. 2030 |\n| Years to maturity | 5 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ity | 3.20% |\n| Issuance date | 15 Oct. 2025 |\n| Maturity | 15 Oct. 2030 |\n| Years to maturity | 5 |\n\n| Period | Time to receipt | Cash flow | PV | Weight | Time × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 1.0000 | 1.6 | 1.5748 | 0.0157 | 0.0157 |\n| 2 | 2.0000 | 1.6 | 1.5500 | 0.0155 | 0.0310 |\n| 3 | 3.0000 | 1.6 | 1.5256 | 0.0153 | 0.0458 |\n| 4 | 4.0000 | 1.6 | 1.5016 | 0.0150 | 0.0601 |\n| 5 | 5.0000 | 1.6 | 1.4779 | 0.0148 | 0.0739 |\n| 6 | 6.0000 | 1.6 | 1.4546 | 0.0145 | 0.0873 |\n| 7 | 7.0000 | 1.6 | 1.4317 | 0.0143 | 0.1002 |\n| 8 | 8.0000 | 1.6 | 1.4092 | 0.0141 | 0.1127 |\n| 9 | 9.0000 | 1.6 | 1.3870 | 0.0139 | 0.1248 |\n| 10 | 10.0000 | 101.6 | 86.6875 | 0.8669 | 8.6688 |\n|  |  |  | 100.0000 | 1.0000 | 9.3203 |\nAt issuance, the Macaulay duration is 9.3203.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "669 | 8.6688 |\n|  |  |  | 100.0000 | 1.0000 | 9.3203 |\nAt issuance, the Macaulay duration is 9.3203.\n\nTo solve for modified duration, we use Equation 2:\n\n $M o d D u r = (M a c D u r)/((1 + r)) .$ \n\n $M o d D u r = (9.3203)/(1 + ((0.032)/(2))) .$ \n\nModDur = 9.17351; AnnModDur = 4.58676.\n\nFor settlement 57 days after issuance, the Macaulay duration is 9.0036.\n\n| Coupon | 3.20% |\n| --- | --- |\n| Coupon frequency per year | 1 |\n| Price per 100 par value | 100 |\n| Yield-to-maturity | 3.20% |\n| Settlement date | 11 Dec. 2025 |\n| Maturity | 15 Oct. 2030 |\n| Years to maturity | 10 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "| 3.20% |\n| Settlement date | 11 Dec. 2025 |\n| Maturity | 15 Oct. 2030 |\n| Years to maturity | 10 |\n\n| Period | Time to receipt | Cash flow | PV | Weight | Time × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 0.6833 | 1.6 | 1.5827 | 0.0157 | 0.0108 |\n| 2 | 1.6833 | 1.6 | 1.5578 | 0.0155 | 0.0261 |\n| 3 | 2.6833 | 1.6 | 1.5333 | 0.0153 | 0.0409 |\n| 4 | 3.6833 | 1.6 | 1.5091 | 0.0150 | 0.0553 |\n| 5 | 4.6833 | 1.6 | 1.4854 | 0.0148 | 0.0692 |\n| 6 | 5.6833 | 1.6 | 1.4620 | 0.0145 | 0.0827 |\n| 7 | 6.6833 | 1.6 | 1.4390 | 0.0143 | 0.0957 |\n| 8 | 7.6833 | 1.6 | 1.4163 | 0.0141 | 0.1083 |\n| 9 | 8.6833 | 1.6 | 1.3940 | 0.0139 | 0.1204 |\n| 10 | 9.6833 | 101.6 | 87.1244 | 0.8669 | 8.3942 |\n|  |  |  | 100.5039 | 1.0000 | 9.0036 |\nTo solve for modified duration, we use Equation 2:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "8.3942 |\n|  |  |  | 100.5039 | 1.0000 | 9.0036 |\nTo solve for modified duration, we use Equation 2:\n\n $M o d D u r = (M a c D u r)/((1 + r)) .$ \n\n $M o d D u r = (9.0036)/(1 + ((0.032)/(2))) .$ \n\nModDur = 8.86184; AnnModDur = 4.43092.\n\nIf the annual yield on BRWA’s five-year, 3.2% semiannual coupon bond, settling on 15 October 2025 and maturing on 15 October 2030, were to instantaneously (right after issuance) increase by 80 bps, to 4.00%, the estimated change in price would be –3.67%.\n\n%ΔPVFull ≈ –4.58676 × 0.0080 = –0.0366941.\n\nIf the yield-to-maturity were to instantaneously (right after issuance) decrease by 80 bps, to 2.40%, the estimated change in price would be +3.67%.\n\n%ΔPVFull ≈ –4.58676 × –0.0080 = 0.0366941.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "to 2.40%, the estimated change in price would be +3.67%.\n\n%ΔPVFull ≈ –4.58676 × –0.0080 = 0.0366941.\n\nNotice that the estimates for price changes are equal (in absolute value) for both an increase and a decrease in the yield-to-maturity. However, as we saw in Exhibit 1, the price–yield relationship is not a straight line but, rather, a curved or “convex” line. In a later lesson, we will add a “convexity adjustment” to account for this and improve the accuracy of price change estimations.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "While modified duration for a fixed-rate bond can be easily obtained if the Macaulay duration is already known, an alternative approach is to approximate modified duration by estimating the slope of the line tangent to the price–yield curve of a bond, as shown in Exhibit 2. This approach is useful for bonds with unknown Macaulay duration, owing to contingency features or default risk, which will be shown in later lessons.\n\n[Figure: Exhibit 2: Approximating Modified Duration]\n [Figure: Yield-to-maturity on x-axis and Price, PV, on y-axis. A falling line, line tangent to the price-yield curve.  A price yield curve, is convex curve, tangent to line. A line joins two points of convex curve, line tangent to the price-yield curve.]",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": ", tangent to line. A line joins two points of convex curve, line tangent to the price-yield curve.]\n\nExpand / Collapse Extended DescriptionYield-to-maturity on x-axis and Price, PV, on y-axis. A falling line is labeled line tangent to the price-yield curve. A price yield curve is a convex curve and also tangent to the line. Another line joins two points of convex curve, and is labeled approximation for the line tangent to the price-yield curve.The quoted full price of the bond is denoted PV0. To estimate the slope, the yield-to-maturity is changed up and down by the same amount—the ΔYield—and is used to calculate corresponding bond prices PV+ and PV–. We can use these variables to find the slope of the line tangent to the price–yield curve: the difference between PV+ and PV– divided by twice the assumed change in the yield-to-maturity. To find the slope in terms of percentage change in PV0, we further divide by PV0. This is shown as Equation 4.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "e slope in terms of percentage change in PV0, we further divide by PV0. This is shown as Equation 4.\n\nEquation 4 \n\n $A n n M o d D u r ≈ (( P V_− ) − ( P V_+ ))/(2 × ( Δ Y i e l d ) × ( P V_0 )) .$ \n\nThis equation approximates annualized modified duration; the frequency of coupon payments and the periodicity of the yield-to-maturity are included in the bond price calculations. The following example illustrates the accuracy of this approximation.\n\n[Figure: Example 2]\nApproximate Modified Duration for the BRWA BondConsider BRWA’s 3.2% semiannual coupon payment bond for settlement 15 October 2025, maturing 15 October 2030 and yielding 3.2%. The full price (PV0) is par or 100.00.\n\nWe can raise the annual yield-to-maturity by 5 bps, from 3.20% to 3.25% (denoted r+), to obtain PV+ of 99.771.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "se the annual yield-to-maturity by 5 bps, from 3.20% to 3.25% (denoted r+), to obtain PV+ of 99.771.\n\n $P V_+ = (P M T)/((1 + r_+)^1) + (P M T)/((1 + r_+)^2) + ... + (P M T)/((1 + r_+)^N) + (F V)/((1 + r_+)^N) .$ \n\n $P V_+ = (1.6)/((1 + 0.01625)^1) + (1.6)/((1 + 0.01625)^2) + ... + (1.6)/((1 + 0.01625)^10) + (100)/((1 + 0.01625)^10) .$ \n\nPV+ = 99.771.\n\nAnd we can lower the annual yield-to-maturity by 5 bps, from 3.20% to 3.15% (denoted r–), to obtain PV– of 100.230.\n\n $P V_− = (P M T)/((1 + r_−)^1) + (P M T)/((1 + r_−)^2) + ... + (P M T)/((1 + r_−)^N) + (F V)/((1 + r_−)^N) .$ \n\n $P V_− = (1.6)/((1 + 0.01575)^1) + (1.6)/((1 + 0.01575)^2) + ... + (1.6)/((1 + 0.01575)^10) + (100)/((1 + 0.01575)^10) .$ \n\nPV− = 100.230.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "6)/((1 + 0.01575)^2) + ... + (1.6)/((1 + 0.01575)^10) + (100)/((1 + 0.01575)^10) .$ \n\nPV− = 100.230.\n\nWe can substitute these results into Equation 4 for the 5 bp change in the annual yield-to-maturity, or ΔYield = 0.0005:\n\n $A n n M o d D u r ≈ ((P V_−) − (P V_+))/(2 × (Δ Y i e l d) × (P V_0)) .$ \n\n $A n n M o d D u r ≈ (100.230 − 99.771)/(2 × 0.0005 × 100) .$ \n\nAnnModDur ≈ 4.587.\n\nThe “exact” annual modified duration we calculated for this BRWA bond was 4.58675, and the “approximation” is 4.586765—virtually identical results. Therefore, although duration can be calculated using the Macaulay duration approach, it can also be estimated quite accurately.\n\nThe Macaulay duration also can be approximated by multiplying the approximate modified duration by 1 plus the yield per period.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "can be approximated by multiplying the approximate modified duration by 1 plus the yield per period.\n\nEquation 5 \n\n $[(AnnMacDur≈AnnModDur×(1+r)); ()]$ \n\n[Figure: Question Set]\n\n• Suppose a 4%, semiannual coupon bond has an annualized Macaulay duration of 3.589. The anticipated percentage change in the bond’s full price if the bond’s yield rises from 5% to 6% is closest to:\n\n• 3.485%.\n\n• 3.502%.\n\n• 3.589%.\n\nSolution:\n\nB is correct. The Macaulay duration in years is 3.589; therefore, the annualized modified duration is 3.502%:\n\n $M o d D u r = (M a c D u r)/((1 + r)) .$ \n\n $M o d D u r = (3.589)/((1 + 0.025)) .$ \n\nModDur = 3.502.\n\nThis results in an estimated percentage change in price for a 100 bp increase in yield of –3.502%:\n\n%ΔPVFull ≈ −AnnModDur × ΔAnnYield.\n\n%ΔPVFull ≈ −3.502 × 0.01.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "100 bp increase in yield of –3.502%:\n\n%ΔPVFull ≈ −AnnModDur × ΔAnnYield.\n\n%ΔPVFull ≈ −3.502 × 0.01.\n\n%ΔPVFull ≈ −3.502%.\n\n• True or false: Duration measures are used to measure the sensitivity of flat bond prices to changes in yields.\n\n• True\n\n• False\n\nSolution:\n\nB is correct. Duration measures are used to measure the sensitivity of full prices to changes in yields. Also known as the dirty price of a bond, full prices include the appropriate time value of each cash flow, whereas the flat price does not include accrued interest.\n\n• Bond C has a coupon rate of 1%, paid semiannually, and matures in five years. If its yield-to-maturity is –0.5%, its Macaulay duration is most likely:\n\n• less than its modified duration.\n\n• the same as its modified duration.\n\n• greater than its modified duration.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "its modified duration.\n\n• the same as its modified duration.\n\n• greater than its modified duration.\n\nSolution:\n\nA is correct. Recall that a bond’s modified duration is equal to its Macaulay duration divided by 1 plus its yield-to-maturity:\n\n $M o d D u r = (M a c D u r)/(( 1 + r )) .$ \n\nIf the yield, r, is negative, the denominator will be less than 1, which results in a MacDur less than the modified duration.\n\n• Consider a zero-coupon bond that matures in five years and is priced to yield 3%. The modified duration of this bond is:\n\n• less than five years.\n\n• five years.\n\n• more than five years.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "uration of this bond is:\n\n• less than five years.\n\n• five years.\n\n• more than five years.\n\nSolution:\n\nA is correct. The Macaulay duration of a zero-coupon bond is its time-to-maturity, because a zero-coupon bond has a single cash flow with a present value weight of 1.0. The modified duration of this zero-coupon bond is less than its Macaulay duration because its yield is positive.\n\nQuestions 5–7 relate to the following information.\n\nDeepak Chowdhury, a bond analyst, is evaluating the BRWA bond, the 1-year Australian government bond, and the 30-year Romanian government bond. Assuming that all three bonds were issued on 15 October 2025 and it is currently 15 January 2026, 92 days into the first coupon period, Chowdhury has compiled the following data:",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ly 15 January 2026, 92 days into the first coupon period, Chowdhury has compiled the following data:\n\n|  | BRWA | Australian | Romanian |\n| --- | --- | --- | --- |\n| Coupon | 3.200% | 0.000% | 4.625% |\n| Coupon frequency | 2 | 1 | 1 |\n| Yield-to-maturity | 3.200% | 1.000% | 4.250% |\n| Maturity | 15 October 2030 | 15 October 2026 | 15 October 2055 |\n\n• Complete the following table:\n\n|  | BRWA | Australian | Romanian |\n| --- | --- | --- | --- |\n| Full price (per 100 of par value) |  |  |  |\n| Macaulay duration |  |  |  |\n| Modified duration |  |  |  |\n| Full price, assuming 5 bp YTM increase |  |  |  |\n| Full price, assuming 5 bp YTM decrease |  |  |  |\n| Approx. modified duration |  |  |  |\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "| Full price, assuming 5 bp YTM decrease |  |  |  |\n| Approx. modified duration |  |  |  |\nSolution:\n\n|  | BRWA | Australian | Romanian |\n| --- | --- | --- | --- |\n| Full price (per 100 of par value) | 100.815 | 99.262 | 107.429 |\n| Annualized Macaulay duration | 4.405 | 0.744 | 16.939 |\n| Annualized modified duration | 4.335 | 0.737 | 16.248 |\n| Full price, assuming 5 bp YTM increase | 100.596 | 99.225 | 106.561 |\n| Full price, assuming 5 bp YTM decrease | 101.033 | 99.299 | 108.307 |\n| Approx. annualized modified duration | 4.335 | 0.737 | 16.249 |\nThe calculations are shown in tabular form. Please refer to the candidate learning ecosystem online for a spreadsheet in the downloadable Microsoft Excel workbook. Note that while solutions are rounded to three decimal places, other quantities are unrounded but shown only to three decimal places for presentation purposes.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "es, other quantities are unrounded but shown only to three decimal places for presentation purposes.\n\n| BRWA Bond: Full Price and Duration |\n| --- |\n| YTM (periodic) | 0.01600 |  |  |  |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "tion purposes.\n\n| BRWA Bond: Full Price and Duration |\n| --- |\n| YTM (periodic) | 0.01600 |  |  |  |\n\n| Period | Time to Receipt | Cash Flow | PV | Weight | Time × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 0.489 | 1.600 | 1.588 | 0.016 | 0.008 |\n| 2 | 1.489 | 1.600 | 1.563 | 0.016 | 0.023 |\n| 3 | 2.489 | 1.600 | 1.538 | 0.015 | 0.038 |\n| 4 | 3.489 | 1.600 | 1.514 | 0.015 | 0.052 |\n| 5 | 4.489 | 1.600 | 1.490 | 0.015 | 0.066 |\n| 6 | 5.489 | 1.600 | 1.466 | 0.015 | 0.080 |\n| 7 | 6.489 | 1.600 | 1.443 | 0.014 | 0.093 |\n| 8 | 7.489 | 1.600 | 1.421 | 0.014 | 0.106 |\n| 9 | 8.489 | 1.600 | 1.398 | 0.014 | 0.118 |\n| 10 | 9.489 | 101.600 | 87.394 | 0.867 | 8.226 |\n|  |  |  | 100.815 | 1.000 | 8.809 |\n|  |  | Annualized Macaulay Duration | 4.405 |\n|  |  |  | Modified Duration | 8.670 |\n|  |  | Annualized Modified Duration | 4.335 |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "tion | 4.405 |\n|  |  |  | Modified Duration | 8.670 |\n|  |  | Annualized Modified Duration | 4.335 |\n\n| BRWA Bond: Full price, assuming 5 bp YTM increase | BRWA Bond: Full price, assuming 5 bp YTM decrease |\n| --- | --- |\n| YTM (periodic) | 0.01625 |  |  |  | YTM (periodic) | 0.01575 |  |  |\n|  |  |  |  |  |  |  |  |  |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "| YTM (periodic) | 0.01625 |  |  |  | YTM (periodic) | 0.01575 |  |  |\n|  |  |  |  |  |  |  |  |  |\n\n| Period | Time to Receipt | Cash Flow | PV+ |  | Period | Time to Receipt | Cash Flow | PV- |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 0.489 | 1.600 | 1.587 |  | 1 | 0.489 | 1.600 | 1.588 |\n| 2 | 1.489 | 1.600 | 1.562 |  | 2 | 1.489 | 1.600 | 1.563 |\n| 3 | 2.489 | 1.600 | 1.537 |  | 3 | 2.489 | 1.600 | 1.539 |\n| 4 | 3.489 | 1.600 | 1.513 |  | 4 | 3.489 | 1.600 | 1.515 |\n| 5 | 4.489 | 1.600 | 1.488 |  | 5 | 4.489 | 1.600 | 1.492 |\n| 6 | 5.489 | 1.600 | 1.465 |  | 6 | 5.489 | 1.600 | 1.468 |\n| 7 | 6.489 | 1.600 | 1.441 |  | 7 | 6.489 | 1.600 | 1.446 |\n| 8 | 7.489 | 1.600 | 1.418 |  | 8 | 7.489 | 1.600 | 1.423 |\n| 9 | 8.489 | 1.600 | 1.395 |  | 9 | 8.489 | 1.600 | 1.401 |\n| 10 | 9.489 | 101.600 | 87.190 |  | 10 | 9.489 | 101.600 | 87.598 |\n|  |  |  | 100.596 |  |  |  |  | 101.033 |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "9 | 101.600 | 87.190 |  | 10 | 9.489 | 101.600 | 87.598 |\n|  |  |  | 100.596 |  |  |  |  | 101.033 |\n\n| BRWA Bond: Approx. Ann. Modified Duration |\n| --- |\n| PV0 | 100.815 |\n| PV+ | 100.596 |\n| PV- | 101.033 |\n| Approximate Ann. ModDur | 4.335 |\n\n| Australian Bond: Full Price and Duration |  |  |\n| --- | --- | --- |\n| YTM (periodic) | 0.010 |  |  |  |\n\n| Period | Time to Receipt | Cash Flow | PV | Weight | Time × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 0.744 | 100.000 | 99.262 | 1.000 | 0.744 |\n|  |  |  | 99.262 | 1.000 | 0.744 |\n|  |  |  | Annualized Macaulay Duration | 0.744 |\n|  |  |  | Modified Duration | 0.737 |\n|  |  |  | Annualized Modified Duration | 0.737 |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "n | 0.744 |\n|  |  |  | Modified Duration | 0.737 |\n|  |  |  | Annualized Modified Duration | 0.737 |\n\n| Australian Bond: Full price, assuming 5 bp YTM increase |  | Australian Bond: Full price, assuming 5 bp YTM decrease |\n| --- | --- | --- |\n| YTM (periodic) | 0.0105 |  |  | YTM (periodic) | 0.0095 |  |\n|  |  |  |  |  |  |  |  |  |\n\n| Period | Time to Receipt | Cash Flow | PV+ |  | Period | Time to Receipt | Cash Flow | PV- |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 0.744 | 100.000 | 99.225 |  | 1 | 0.744 | 100.000 | 99.299 |\n|  |  |  | 99.225 |  |  |  |  | 99.299 |\n\n| Australian Bond: Approx. Ann. Modified Duration |\n| --- |\n| PV0 | 99.262 |\n| PV+ | 99.225 |\n| PV- | 99.299 |\n| Approximate Ann. ModDur | 0.737 |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ion |\n| --- |\n| PV0 | 99.262 |\n| PV+ | 99.225 |\n| PV- | 99.299 |\n| Approximate Ann. ModDur | 0.737 |\n\n| Romanian Bond: Full Price and Duration |  |  |\n| --- | --- | --- |\n| YTM (periodic) | 0.0425 |  |  |  |\n|  |  |  |  |  |  |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ce and Duration |  |  |\n| --- | --- | --- |\n| YTM (periodic) | 0.0425 |  |  |  |\n|  |  |  |  |  |  |\n\n| Period | Time to Receipt | Cash Flow | PV | Weight | Time × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 0.744 | 4.625 | 4.484 | 0.042 | 0.031 |\n| 2 | 1.744 | 4.625 | 4.301 | 0.040 | 0.070 |\n| 3 | 2.744 | 4.625 | 4.126 | 0.038 | 0.105 |\n| 4 | 3.744 | 4.625 | 3.958 | 0.037 | 0.138 |\n| 5 | 4.744 | 4.625 | 3.796 | 0.035 | 0.168 |\n| … | … | … | … | … | … |\n| 29 | 28.744 | 4.625 | 1.398 | 0.013 | 0.374 |\n| 30 | 29.744 | 104.625 | 30.337 | 0.282 | 8.400 |\n|  |  |  | 107.429 | 1.000 | 16.939 |\n|  |  |  | Annualized Macaulay Duration | 16.939 |\n|  |  |  | Modified Duration | 16.248 |\n|  |  |  | Annualized Modified Duration | 16.248 |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "16.939 |\n|  |  |  | Modified Duration | 16.248 |\n|  |  |  | Annualized Modified Duration | 16.248 |\n\n| Romanian Bond: Full price, assuming 5 bp YTM increase | Romanian Bond: Full price, assuming 5 bp YTM decrease |\n| --- | --- |\n| YTM (periodic) | 0.0430 |  | YTM (periodic) | 0.0420 |  |\n|  |  |  |  |  |  |  |  |  |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "--- | --- |\n| YTM (periodic) | 0.0430 |  | YTM (periodic) | 0.0420 |  |\n|  |  |  |  |  |  |  |  |  |\n\n| Period | Time to Receipt | Cash Flow | PV+ |  | Period | Time to Receipt | Cash Flow | PV- |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 0.744 | 4.625 | 4.482 |  | 1 | 0.744 | 4.625 | 4.485 |\n| 2 | 1.744 | 4.625 | 4.297 |  | 2 | 1.744 | 4.625 | 4.305 |\n| 3 | 2.744 | 4.625 | 4.120 |  | 3 | 2.744 | 4.625 | 4.131 |\n| 4 | 3.744 | 4.625 | 3.950 |  | 4 | 3.744 | 4.625 | 3.965 |\n| 5 | 4.744 | 4.625 | 3.788 |  | 5 | 4.744 | 4.625 | 3.805 |\n| … | … | … | … |  | … | … | … | … |\n| 29 | 28.744 | 4.625 | 1.379 |  | 29 | 28.744 | 4.625 | 1.417 |\n| 30 | 29.744 | 104.625 | 29.907 |  | 30 | 29.744 | 104.625 | 30.773 |\n|  |  |  | 106.561 |  |  |  |  | 108.307 |",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "| 104.625 | 29.907 |  | 30 | 29.744 | 104.625 | 30.773 |\n|  |  |  | 106.561 |  |  |  |  | 108.307 |\n\n| Romanian Bond: Approx. Ann. Modified Duration |\n| --- |\n| PV0 | 107.429 |\n| PV+ | 106.561 |\n| PV- | 108.307 |\n| Approx. ModDur | 16.249 |\n\n• Of these three bonds, identify which has the most and least interest rate risk. Justify your answers.\n\nSolution:\n\nThe Romanian bond has the most interest rate risk, reflected in the bond’s Macaulay and modified durations, which are nearly four times that of the BRWA bond.\n\nThe Australian bond has the least interest rate risk, because its Macaulay and modified durations are less than a quarter of that of the BRWA bond.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "risk, because its Macaulay and modified durations are less than a quarter of that of the BRWA bond.\n\n• Chowdhury’s portfolio manager expects interest rates to decrease from current levels. Which of these three bonds would most likely perform best in that environment, all else equal? Justify your answer.\n\nSolution:\n\nThe Romanian bond would perform best. A decrease in interest rates would increase bond prices, with those having the greatest interest rate risk or duration having the highest increase.",
+    "sectionPath": "Learning Outcome > 2.1. Approximate Modified Duration",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define, calculate, and interpret modified duration, money duration, and the price value of a basis point (PVBP)\nModified duration is used to measure the percentage price change of a bond given a change in its yield-to-maturity. A related statistic is money duration. The money duration of a bond is a measure of the price change in currency units. The money duration can be stated per 100 of par value or in terms of the actual position size. In the United States, money duration is commonly called “dollar duration.”\n\nMoney duration (MoneyDur) is the product of the annualized modified duration and the full price (PVFull) of the bond, in either percent of par or the currency value of the position.\n\nEquation 6 \n\nMoneyDur = AnnModDur × PVFull.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "r percent of par or the currency value of the position.\n\nEquation 6 \n\nMoneyDur = AnnModDur × PVFull.\n\nThe estimated change in the bond price in currency units is very similar to Equation 4. The difference is that for a given change in the annual yield-to-maturity (ΔYield), modified duration estimates the percentage price change while money duration estimates the change in currency units.\n\nEquation 7 \n\nΔPVFull ≈ −MoneyDur × ΔYield\n\nBRWA’s five-year, 3.2% semiannual coupon bond, maturing 15 October 2030, is priced to yield 3.2%. Assume it is purchased by an institutional investor for settlement on 11 December 2025, so 57 days into the first coupon period (t/T = 57/180).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "investor for settlement on 11 December 2025, so 57 days into the first coupon period (t/T = 57/180).\n\nThe full price of the bond is 100.504 per 100 of par value, and the annualized modified duration is 4.43092. Suppose the investor has a position in the bond for a par value of USD100,000,000. Consequently,\n\n• the market value of the investment is USD100,503,921, and\n\n• the money duration of the investment is USD445,324,719 (= 4.43092 × USD100,503,921).\n\nTherefore, if the yield-to-maturity rises by 100 bps—from 3.20% to 4.20%—the expected loss is approximately USD4,453,247 (= –USD445,324,719 × 0.0100).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ps—from 3.20% to 4.20%—the expected loss is approximately USD4,453,247 (= –USD445,324,719 × 0.0100).\n\nA similar measure is the price value of a basis point (PVBP), an estimate of the change in the full price of a bond given a 1 bp change in its yield-to-maturity. The PVBP can be calculated using a formula like that for approximating modified duration. Equation 8 is the formula for the PVBP. PV– and PV+ are the full prices calculated by decreasing and increasing the yield-to-maturity by 1 bp.\n\nEquation 8 \n\n $PVBP = ((P V_−) − (P V_+))/(2) .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ing and increasing the yield-to-maturity by 1 bp.\n\nEquation 8 \n\n $PVBP = ((P V_−) − (P V_+))/(2) .$\n\nThe PVBP is also called the “PV01,” standing for the “price value of an 01” or “present value of an 01,” where “01” means 1 bp. In the United States, it is commonly called the “DV01” for the “dollar value” of 1 bp. The PVBP is particularly useful for bonds for which future cash flows are uncertain, such as callable bonds. A related statistic called a “basis point value” (BPV) is simply the money duration times 0.0001 (1 bp).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "lated statistic called a “basis point value” (BPV) is simply the money duration times 0.0001 (1 bp).\n\nFor a numerical example of the PVBP calculation, again consider BRWA’s five-year, 3.2% semiannual coupon bond, maturing 15 October 2030 and priced to yield 3.2%, purchased by the institutional investor for settlement on 11 December 2025, so 57 days into the first coupon period (t/T = 57/180).\n\nTo determine the PVBP of this bond, calculate the new prices by increasing and decreasing the yield-to-maturity. First, increase the yield by 1 bp (0.01%), from 3.20% to 3.21%, to solve for a PV+ of 100.459400.\n\n $P V_+ = [(1.60)/((1.01605)^1) + ... + (101.60)/((1.01605)^10)] × (1.01605)^57 / 180 = 100.459400.$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "$P V_+ = [(1.60)/((1.01605)^1) + ... + (101.60)/((1.01605)^10)] × (1.01605)^57 / 180 = 100.459400.$\n\nThen, decrease the yield-to-maturity by 1 bp, from 3.20% to 3.19%, to solve for a PV– of 100.548465.\n\n $P V_− = [(1.60)/((1.01595)^1) + ... + (101.60)/((1.01595)^10)] × (1.01595)^57 / 180 = 100.548465.$ \n\nThe PVBP is obtained by substituting these results into Equation 8.\n\n $PVBP = (100.548465 − 100.459400)/(2) = 0.044532.$ \n\nExhibit 3 provides a summary of the various yield duration statistics. To recap, they measure the instantaneous change in a bond’s price for a given change in its own yield-to-maturity, assuming all other variables (especially, time-to-maturity) are unchanged and the underlying cash flows are certain.\n\n[Figure: Exhibit 3: Summary of Yield-Based Duration Statistics]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "underlying cash flows are certain.\n\n[Figure: Exhibit 3: Summary of Yield-Based Duration Statistics]\n\n| Measure | Calculation | Use |\n| --- | --- | --- |\n| Macaulay duration | Average time to receipt of promised cash flows, weighted by shares of the full price corresponding to each promised future cash flow | Holding period that would balance reinvestment and price risks for an investor |\n| Modified duration | First derivative of price with respect to yield; Macaulay duration divided by 1 + yield per period | Estimate the percentage price change for a bond given a change in its yield-to-maturity |\n| Money duration | Modified duration multiplied by full price of bond or bond position | Estimate price change in bond investment for a given yield change |\n| Price value of a basis point | Difference in price of a 1 bp yield decrease and a 1 bp yield increase, divided by 2 | Estimate of the change in the bond price given a 1 bp change in the yield-to-maturity |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "Because zero-coupon bonds have a single payment, the face value at maturity, the present weighted-average time to receipt of cash flows is the same as the time-to-maturity because that single cash flow has a present value weight of 1.0. Therefore, the Macaulay duration of a zero-coupon bond is its time-to-maturity, and modified duration is its time-to-maturity divided by 1 plus its yield.\n\nA perpetuity or perpetual bond is a bond that does not mature, so there is no face or maturity value received at time T. The investor receives a fixed coupon payment forever unless the bond is called. Non-callable perpetuities are rare, but they have an interesting Macaulay duration:\n\nEquation 9 \n\nMacDur = (1 + r)/r.",
+    "sectionPath": "Learning Outcome > 3.1. Yield Duration of Zero-Coupon and Perpetual Bonds",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "As described in an earlier lesson, interest on floating-rate instruments varies depending on the level of a market reference rate (MRR) plus a quoted margin. At predetermined dates, payment amounts are reset to reflect changes in the MRR. Therefore, interest rate risk arises only between reset dates, because at the next reset date, coupon payments will adjust to the new MRR. Therefore, the Macaulay duration for a floating-rate note or bond is simply the fraction of a period remaining until the next reset date:\n\nEquation 10 \n\n $M a c D u r_F l o a t i n g = ((T − t))/(T) .$ \n\nIf there are 180 days in the coupon period and 57 days have passed since the last coupon, the Macaulay duration is\n\n $M a c D u r_F l o a t i n g = ((180 − 57))/(180) = 0.683333.$",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "t coupon, the Macaulay duration is\n\n $M a c D u r_F l o a t i n g = ((180 − 57))/(180) = 0.683333.$\n\nFloating-rate instruments typically have very low duration because coupon periods are typically less than six months in length. As a result, they are commonly used by investors to reduce duration in fixed-income portfolios.\n\n[Figure: Knowledge Check]\nAn analyst is comparing the interest rate risk of the BRWA 3.2% bond maturing 15 October 2030 to a floating-rate note (FRN) that also matures 15 October 2030 and has its coupon reset semiannually.\n\nAt the last reset, 15 October 2027, the coupon rate of the FRN was 3.2%. The BRWA bond was priced to yield 3.2% at that same date.\n\n• Why would you expect the FRN to have a lower duration than the BRWA fixed-rate bond?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": ".\n\n• Why would you expect the FRN to have a lower duration than the BRWA fixed-rate bond?\n\nSolution:\n\nA floating-rate instrument has a Macaulay duration that reflects the time to the next coupon reset date, while a fixed-rate instrument has a Macaulay duration that primarily reflects time-to-maturity but also its coupon rate, yield, and fraction of the coupon period that has passed. The maximum Macaulay duration the FRN would have is six months, while the BRWA bond has a Macaulay duration slightly lower than its maturity (five years).\n\n• Complete the following table:\n\n|  | Macaulay duration |\n| --- | --- |\n|  | BRWA | FRN |\n| 15-Oct-2027 |  |  |\n| 15-Nov-2027 |  |  |\n| 15-Dec-2027 |  |  |\n| 15-Jan-2028 |  |  |\n| 15-Feb-2028 |  |  |\n| 15-Mar-2028 |  |  |\n| 15-Apr-2028 |  |  |\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "|\n| 15-Jan-2028 |  |  |\n| 15-Feb-2028 |  |  |\n| 15-Mar-2028 |  |  |\n| 15-Apr-2028 |  |  |\nSolution:\n\n|  | Macaulay duration |\n| --- | --- |\n|  | BRWA | FRN |\n| 15-Oct-2027 | 2.8843 | 0.0000 |\n| 15-Nov-2027 | 2.8002 | 0.8306 |\n| 15-Dec-2027 | 2.7169 | 0.6667 |\n| 15-Jan-2028 | 2.6336 | 0.4973 |\n| 15-Feb-2028 | 2.5502 | 0.3279 |\n| 15-Mar-2028 | 2.4669 | 0.1694 |\n| 15-Apr-2028 | 2.4221 | 0.0000 |\nFor example, for 15 December 2027, the number of days since the next coupon is 61 days. The number of days in the coupon period is 183, calculated using Microsoft Excel or Google Sheets as\n\n= COUPDAYS(DATE(2027,12,15),DATE(2028,4,15),2,1).\n\nTherefore, the Macaulay duration is (183 – 61)÷183 = 0.6667.",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "DATE(2027,12,15),DATE(2028,4,15),2,1).\n\nTherefore, the Macaulay duration is (183 – 61)÷183 = 0.6667.\n\n[Figure: Question Set]\nDeepak Chowdhury is evaluating a USD30 million investment in par value terms in the BRWA, Australian, and Romanian bonds. Assume all bonds are denominated in the same currency and that all three bonds were issued on 15 October 2025.\n\nChowdhury is evaluating the bonds on 15 January 2026, 92 days into the first coupon period. Chowdhury has compiled the following data.",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "on 15 January 2026, 92 days into the first coupon period. Chowdhury has compiled the following data.\n\n| Characteristic | BRWA | Australian | Romanian |\n| --- | --- | --- | --- |\n| Coupon | 3.200% | 0.000% | 4.625% |\n| Coupon frequency | 2 | 1 | 1 |\n| Yield-to-maturity | 3.200% | 1.000% | 4.250% |\n| Maturity | 15 October 2030 | 15 October 2026 | 15 October 2055 |\n| Full price | 100.815 | 99.262 | 107.429 |\n| Ann. Macaulay duration | 4.405 | 0.744 | 16.939 |\n| Ann. modified duration | 4.335 | 0.737 | 16.248 |\nAs part of his analysis, Chowdhury is evaluating the potential change in the prices of the bond investments for 1 bp and 100 bp changes in yields.\n\n• Complete the following table:",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ices of the bond investments for 1 bp and 100 bp changes in yields.\n\n• Complete the following table:\n\n|  | Effect on a USD30 million investment |\n| --- | --- |\n|  | BRWA | Australian | Romanian |\n| Price value per basis point |  |  |  |\n| Market value of investment (USD) |  |  |  |\n| Money duration (percent of par) |  |  |  |\n| Expected loss from a 100 bp YTM increase (USD) |  |  |  |\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "on (percent of par) |  |  |  |\n| Expected loss from a 100 bp YTM increase (USD) |  |  |  |\nSolution:\n\n|  | Effect on a USD30 million investment |\n| --- | --- |\n|  | BRWA | Australia | Romania |\n| Price value per basis point | 0.044 | 0.007 | 0.175 |\n| Market value of investment (USD) | 30,244,381 | 29,778,597 | 32,228,627 |\n| Money duration (percent of par) | 437.054 | 73.163 | 1745.518 |\n| Expected loss from a 100 bp YTM increase (USD) | –1,311,163 | –219,490 | –5,236,553 |\nThe calculations are shown in tabular form. Please refer to the candidate learning ecosystem online for a spreadsheet in the downloadable Microsoft Excel workbook. Note that while solutions are rounded to three decimal places, other quantities are unrounded but shown only to three decimal places for presentation purposes.",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "es, other quantities are unrounded but shown only to three decimal places for presentation purposes.\n\n| BRWA Bond: Full price, assuming 1 bp YTM increase | BRWA Bond: Full price, assuming 1 bp YTM decrease |\n| --- | --- |\n| YTM (periodic) | 0.01605 |  |  | YTM (periodic) | 0.01595 |  |",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "g 1 bp YTM decrease |\n| --- | --- |\n| YTM (periodic) | 0.01605 |  |  | YTM (periodic) | 0.01595 |  |\n\n| Period | Time to Receipt | Cash Flow | PV+ |  | Period | Time to Receipt | Cash Flow | PV- |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 0.489 | 1.600 | 1.588 |  | 1 | 0.489 | 1.600 | 1.588 |\n| 2 | 1.489 | 1.600 | 1.563 |  | 2 | 1.489 | 1.600 | 1.563 |\n| 3 | 2.489 | 1.600 | 1.538 |  | 3 | 2.489 | 1.600 | 1.538 |\n| 4 | 3.489 | 1.600 | 1.514 |  | 4 | 3.489 | 1.600 | 1.514 |\n| 5 | 4.489 | 1.600 | 1.490 |  | 5 | 4.489 | 1.600 | 1.490 |\n| 6 | 5.489 | 1.600 | 1.466 |  | 6 | 5.489 | 1.600 | 1.467 |\n| 7 | 6.489 | 1.600 | 1.443 |  | 7 | 6.489 | 1.600 | 1.444 |\n| 8 | 7.489 | 1.600 | 1.420 |  | 8 | 7.489 | 1.600 | 1.421 |\n| 9 | 8.489 | 1.600 | 1.398 |  | 9 | 8.489 | 1.600 | 1.399 |\n| 10 | 9.489 | 101.600 | 87.353 |  | 10 | 9.489 | 101.600 | 87.435 |\n|  |  |  | 100.771 |  |  |  |  | 100.858 |",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "9 | 101.600 | 87.353 |  | 10 | 9.489 | 101.600 | 87.435 |\n|  |  |  | 100.771 |  |  |  |  | 100.858 |\n\n| BRWA Bond |\n| --- |\n| PV+ | 100.771 |  | Full price | 100.815 |\n| PV- | 100.858 |  | Par | 30,000,000 |\n| PVBP | 0.044 |  | Market value | 30,244,381 |\n|  |  |  |  |  |\n| AnnModDur | 4.335 |  | MoneyDur | 437.054 |\n| Full price | 100.815 |  | MV | 30,244,381 |\n| MoneyDur | 437.054 |  | ChgYield | 0.01 |\n|  |  |  | Exp. Loss | (1,311,163) |\n\n| Australian Bond: Full price, assuming 1 bp YTM increase |  | Australian Bond: Full price, assuming 1 bp YTM decrease |\n| --- | --- | --- |\n| YTM (periodic) | 0.0101 |  | YTM (periodic) | 0.0099 |",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ing 1 bp YTM decrease |\n| --- | --- | --- |\n| YTM (periodic) | 0.0101 |  | YTM (periodic) | 0.0099 |\n\n| Period | Time to Receipt | Cash Flow | PV+ |  | Period | Time to Receipt | Cash Flow | PV- |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 0.744 | 100.000 | 99.255 |  | 1 | 0.744 | 100.000 | 99.269 |\n|  |  |  | 99.255 |  |  |  |  | 99.269 |\n\n| Australian Bond |\n| --- |\n| PV+ | 99.255 |  | Full price | 99.262 |\n| PV- | 99.269 |  | Par | 30,000,000 |\n| PVBP | 0.007 |  | Market value | 29,778,597 |\n|  |  |  |  |  |\n|  |  |  |  |  |\n| AnnModDur | 0.737 |  | MoneyDur | 73.163 |\n| Full price | 99.262 |  | MV | 29,778,597 |\n| MoneyDur | 73.163 |  | ChgYield | 0.01 |\n|  |  |  | Exp. Loss | (219,490) |",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "|  | MV | 29,778,597 |\n| MoneyDur | 73.163 |  | ChgYield | 0.01 |\n|  |  |  | Exp. Loss | (219,490) |\n\n| Romanian Bond: Full price, assuming 1 bp YTM increase |  | Romanian Bond: Full price, assuming 1 bp YTM decrease |\n| --- | --- | --- |\n| YTM (periodic) | 0.0426 |  |  |  | YTM (periodic) | 0.0424 |  |  |",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "decrease |\n| --- | --- | --- |\n| YTM (periodic) | 0.0426 |  |  |  | YTM (periodic) | 0.0424 |  |  |\n\n| Period | Time to Receipt | Cash Flow | PV+ |  | Period | Time to Receipt | Cash Flow | PV- |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 0.744 | 4.625 | 4.484 |  | 1 | 0.744 | 4.625 | 4.484 |\n| 2 | 1.744 | 4.625 | 4.300 |  | 2 | 1.744 | 4.625 | 4.302 |\n| 3 | 2.744 | 4.625 | 4.125 |  | 3 | 2.744 | 4.625 | 4.127 |\n| 4 | 3.744 | 4.625 | 3.956 |  | 4 | 3.744 | 4.625 | 3.959 |\n| 5 | 4.744 | 4.625 | 3.794 |  | 5 | 4.744 | 4.625 | 3.798 |\n| … | … | … | … |  | … | … | … | … |\n| 29 | 28.744 | 4.625 | 1.394 |  | 29 | 28.744 | 4.625 | 1.402 |\n| 30 | 29.744 | 104.625 | 30.251 |  | 30 | 29.744 | 104.625 | 30.424 |\n|  |  |  | 107.254 |  |  |  |  | 107.604 |",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "| 104.625 | 30.251 |  | 30 | 29.744 | 104.625 | 30.424 |\n|  |  |  | 107.254 |  |  |  |  | 107.604 |\n\n| Romanian Bond |\n| --- |\n| PV+ | 107.254 |  | Full price | 107.429 |\n| PV- | 107.604 |  | Par | 30,000,000 |\n| PVBP | 0.175 |  | MV | 32,228,627 |\n|  |  |  |  |  |\n|  |  |  |  |  |\n| AnnModDur | 16.248 |  | MoneyDur | 1745.518 |\n| Full price | 107.429 |  | MV | 32,228,627 |\n| MoneyDur | 1745.518 |  | ChgYield | 0.01 |\n|  |  |  | Exp. Loss | (5,236,553) |\n\n• If the client believes that interest rates will rise in the future, with all else held constant, which bond investment would most likely perform best?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "uture, with all else held constant, which bond investment would most likely perform best?\n\nSolution:\n\nThe Australian bond would perform best. Since it has the lowest duration and PVBP, the expected loss on the investment from an increase in its yield is lower than the BRWA and Romanian bonds. The expected loss from a 100 bp increase in yield on the BRWA bond, for example, is almost six times that for the Australian bond (USD219,490 versus USD1.3 million).",
+    "sectionPath": "Learning Outcome > 3.2. Duration of Floating-Rate Notes and Loans",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how a bond’s maturity, coupon, and yield level affect its interest rate risk\nThe Macaulay and modified yield duration statistics for a traditional fixed-rate bond are primarily functions of the bond’s features: its time-to-maturity, its coupon rate, its yield-to-maturity, and the fraction of the current coupon period that has elapsed. The closed-form formula for Macaulay duration, presented in a prior lesson and again here, is useful in demonstrating the characteristics of duration (the same characteristics hold for modified duration, money duration, and price value of basis point).\n\n $M a c D u r = {(1 + r)/(r) − (1 + r + [N × ( c − r )])/(c × [( 1 + r )^N − 1] + r)} − (t)/(T)$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": ".\n\n $M a c D u r = {(1 + r)/(r) − (1 + r + [N × ( c − r )])/(c × [( 1 + r )^N − 1] + r)} − (t)/(T)$\n\nThe relationship between a bond’s duration and its features (r, c, N, and t/T) are summarized in Exhibit 4.\n\n[Figure: Exhibit 4: Properties of Yield Duration Statistics]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "and t/T) are summarized in Exhibit 4.\n\n[Figure: Exhibit 4: Properties of Yield Duration Statistics]\n\n|  | Effect on duration (interest rate risk) from an increase in feature |\n| --- | --- |\n| Coupon rate, c | ↓ (Inverse relationship) |\n| Yield to maturity, r | ↓ (Inverse relationship) |\n| Time-to-maturity, T | ↑ (Direct relationship) |\n| Fraction of current coupon period that has elapsed, t/T | ↓ (Inverse relationship) |\nExhibit 5 illustrates the relationships between Macaulay duration and time-to-maturity for premium, discount, zero-coupon, and perpetual bonds (the same characteristics hold for modified duration, money duration, and price value of basis point).\n\n[Figure: Exhibit 5: Properties of Macaulay Duration]\n [Figure: images/CFA2441-R-s04-EXH5.png] \n\nAll else being equal,",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "5: Properties of Macaulay Duration]\n [Figure: images/CFA2441-R-s04-EXH5.png] \n\nAll else being equal,\n\n• a lower-coupon bond has a higher duration and more interest rate risk than a higher-coupon bond.\n\nThe same pattern holds for the yield-to-maturity, so,\n\n• a lower yield-to-maturity increases the weighted average of the time to receipt of cash flow and thus increases duration.\n\nThe reason is that lower coupons and lower yields increase the weight of the maturity value or final cash flow and reduce the weight of nearer-term cash flows in the bond price.\n\n• Longer times-to-maturity typically correspond to higher duration.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "m cash flows in the bond price.\n\n• Longer times-to-maturity typically correspond to higher duration.\n\nThis pattern always holds for bonds trading at par or at a premium. In the closed-form formula, the second expression within brackets is positive for premium and par bonds, because the coupon rate (c) is greater than or equal to the yield-to-maturity (r), so (c – r) ≥ 0, whereas the denominator is always positive. Therefore, the Macaulay duration is always less than (1 + r)/r, and it approaches that threshold from below as the time-to-maturity increases.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "less than (1 + r)/r, and it approaches that threshold from below as the time-to-maturity increases.\n\nA curious result is illustrated in Exhibit 5 for discount bonds: at some point, when the time-to-maturity is high enough, the Macaulay duration will exceed (1 + r)/r, reach a maximum, and then decrease. This pattern develops when the number of periods (N) is large and the coupon rate is below the yield-to-maturity, so (c – r) < 0. Then, the numerator of the second expression within braces can become negative. The implication is that for long-dated bonds trading at a discount to par, interest rate risk could be lower than that of a shorter-term bond.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ds trading at a discount to par, interest rate risk could be lower than that of a shorter-term bond.\n\nFor a constant yield-to-maturity (r), the expression in braces in the closed-form formula is unchanged as time passes during the period. Therefore, the Macaulay duration decreases smoothly as time passes and then jumps upward after the coupon is paid, which creates a “saw-tooth” pattern. This pattern for the BRWA bond with a constant yield-to-maturity is illustrated in Exhibit 6. As time passes, the Macaulay duration decreases smoothly but jumps upward by a small amount on coupon dates.\n\n[Figure: Exhibit 6: Macaulay Duration between Coupon Payments with Constant Yield-to-Maturity\n               for the BRWA 3.2% Bond]\n [Figure: images/CFA2441-R-s04-EXH6.png] \n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "for the BRWA 3.2% Bond]\n [Figure: images/CFA2441-R-s04-EXH6.png] \n\n[Figure: Question Set]\n\n• For each pair of bonds, indicate the bond that most likely has greater interest rate risk:\n\n| First bond | Second bond | Which has greater interest rate risk? |\n| --- | --- | --- |\n| 4% coupon, paid semiannually, and five years to maturity, priced to yield 6% | 5% coupon, paid semiannually, and five years to maturity, priced to yield 6% |  |\n| 4% coupon, paid semiannually, and six years to maturity, priced to yield 6% |  |\n| 5% coupon, paid semiannually, and five years to maturity, priced to yield 8% |  |\n| 4% coupon, paid semiannually, and five years to maturity, priced to yield 8% |  |\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "% |  |\n| 4% coupon, paid semiannually, and five years to maturity, priced to yield 8% |  |\nSolution:\n\n| First bond | Second bond | Which has greater interest rate risk? |\n| --- | --- | --- |\n| 4% coupon, paid semiannually, and five years to maturity, priced to yield 6% | 5% coupon, paid semiannually, and five years to maturity, priced to yield 6% | First bond |\n| 4% coupon, paid semiannually, and six years to maturity, priced to yield 6% | Second bond |\n| 5% coupon, paid semiannually, and five years to maturity, priced to yield 8% | First bond |\n| 4% coupon, paid semiannually, and five years to maturity, priced to yield 8% | First bond |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "bond |\n| 4% coupon, paid semiannually, and five years to maturity, priced to yield 8% | First bond |\n\n• A bond analyst is comparing Bond D, a perpetual bond with a coupon of 5%, with Bond E, a zero-coupon bond maturing in five years. If both bonds are priced to yield 6%, Bond D has:\n\n• lower interest rate risk.\n\n• the same interest rate risk.\n\n• higher interest rate risk.\n\nSolution:\n\nC is correct. The Macaulay duration for Bond D is 1.06/0.06 = 17.667. The Macaulay duration for Bond E is five years. The perpetual bond, Bond D, has higher interest rate risk.\n\n• The graph depicts the price–yield relationships for three bonds, Bond X, Bond Y, and Bond Z. The three bonds have the same coupon rate, 5%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "ionships for three bonds, Bond X, Bond Y, and Bond Z. The three bonds have the same coupon rate, 5%.\n\n [Figure: Yield-to-maturity on x-axis from 1% to 10% and Price from 0 to 200. Bond X curve falls from (1, 120), (5, 100) and (10, 80). Bond Z curve falls from (1, 160), (3, 130), (5, 100), and (10, 70). Bond Y curve falls from (1, 190), (5, 100) and (10, 60).] Expand / Collapse Extended DescriptionYield-to-maturity on x-axis from 1% to 10% and Price from 0 to 200 on y-axis. Bond X curve falls from (1, 120), (5, 100) and (10, 80). Bond Z curve falls from (1, 160), (3, 130), (5, 100), and (10, 70). Bond Y curve falls from (1, 190), (5, 100) and (10, 60).Which of the three bonds most likely has the longest time to maturity?\n\n• Bond X\n\n• Bond Y\n\n• Bond Z\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 87,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "e three bonds most likely has the longest time to maturity?\n\n• Bond X\n\n• Bond Y\n\n• Bond Z\n\nSolution:\n\nB is correct. Bond Y has the steepest price-yield line, indicating that it has the greatest modified duration and, most likely, the longest time-to-maturity.\n\n• Between coupon payments, if the yield-to-maturity does not change, the Macaulay duration of a bond:\n\n• decreases throughout the coupon period.\n\n• is constant throughout the coupon period.\n\n• increases throughout the coupon period.\n\nSolution:\n\nA is correct. During the coupon period, the Macaulay duration declines smoothly until the next coupon period, at which time it jumps. This is illustrated in Exhibit 6.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 88,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  },
+  {
+    "text": "nes smoothly until the next coupon period, at which time it jumps. This is illustrated in Exhibit 6.\n\n• Two bonds have the same time-to-maturity and yield-to-maturity, but one is trading at a premium to par and the other at a discount. The Macaulay duration for the premium bond is most likely_________ that of the discount bond.\n\n• lower than\n\n• the same as\n\n• higher than\n\nSolution:\n\nA is correct. If two bonds have the same maturity and the same yield-to-maturity but one trades at a premium and one trades at a discount to par, the premium bond must have a higher coupon rate. Therefore, the premium bond has the lower Macaulay duration.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 89,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties"
+  }
+]

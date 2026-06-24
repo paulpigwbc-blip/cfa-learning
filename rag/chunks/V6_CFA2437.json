@@ -1,0 +1,821 @@
+[
+  {
+    "text": "Earlier lessons demonstrated the relationship between bond prices and yields-to-maturity (YTMs), as well as other features, such as coupon rate and time-to-maturity. Two important considerations for interpreting and determining yields-to-maturity and other yield measures are the assumed frequency of compounding interest and the presence of embedded options that could affect cash flow amounts or timing. This module explores these considerations and extends the analysis of yields by introducing spread measures, which compare yields to benchmark rates to ascertain how much an investor would be compensated for taking certain risks.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "to benchmark rates to ascertain how much an investor would be compensated for taking certain risks.\n\nMost of the examples and exhibits used throughout the reading can be downloaded as a Microsoft Excel workbook. Each worksheet in the workbook is labeled with the corresponding example or exhibit number in the text.\n\n[Figure: Learning Module Overview]\n\n• Yields-to-maturity allow analysts to use a single measure to compare bonds with varying maturities and coupons. An important factor in yield determination and interpretation is the frequency of compounding, known as periodicity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "tor in yield determination and interpretation is the frequency of compounding, known as periodicity.\n\n• All else equal, more frequent compounding results in greater future values or returns. Therefore, compounding more frequently at a lower rate can be equivalent to compounding less frequently at a higher rate; the more frequent compounding makes up for the lower rate.\n\n• Prices and yields of bonds with embedded options require adjustments to reflect the value of the option. The option-adjusted yield spread and yield-to-worst are measures that reflect option values.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "option. The option-adjusted yield spread and yield-to-worst are measures that reflect option values.\n\n• Yield measures for a bond, as well as changes in them, can be decomposed into a benchmark rate and a spread over the benchmark rate. Benchmark rates reflect macroeconomic, “top-down” conditions that affect all bonds in a market, while spreads capture issuer-specific, “bottom-up” factors, such as credit risk, liquidity, and taxation.\n\n• Similar to how a yield curve graphically depicts the relationship between yields-to-maturity and times-to-maturity for securities with the same risk profile, benchmark rates and spreads can be graphed by time-to-maturity as well, to show the term structure of credit spreads.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "nd spreads can be graphed by time-to-maturity as well, to show the term structure of credit spreads.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of the learning module.\n\n• Complete the sentences by filling in the blanks using the following words: \n\nannualized\n\ncompounded\n\nstandardized\n\nBoth capital market securities’ yields and money market rates with maturity dates shorter than one year are _________________. However, money market rates are not ________________.\n\nSolution:\n\nBoth capital market securities’ yields and money market rates with maturity dates shorter than one year are annualized. However, money market rates are not compounded.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "maturity dates shorter than one year are annualized. However, money market rates are not compounded.\n\n• A three-year sovereign non-callable bond is priced at 106.24 per 100. The bond pays a 2% semiannual coupon. The annual yield-to-maturity for the bond is closest to: \n\n• 0.077%.\n\n• 0.039%.\n\n• 1.883%.\n\nSolution:\n\nA is correct. Given that the bond pays coupons semiannually, the semiannual yield-to-maturity is calculated by solving for r in the following equation. Additionally, the IRR or YIELD functions in Microsoft Excel and Google Sheets can be used.\n\n $[(106.24=(1)/(( 1 + r )^1)+(1)/(( 1 + r )^2)+(1)/(( 1 + r )^3)+(1)/(( 1 + r )^4)+(1)/(( 1 + r )^5)+(101)/(( 1 + r )^6).); (r=−0.00038596.)]$",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "^2)+(1)/(( 1 + r )^3)+(1)/(( 1 + r )^4)+(1)/(( 1 + r )^5)+(101)/(( 1 + r )^6).); (r=−0.00038596.)]$\n\nGiven that the yield is expressed in semiannual terms, it needs to be annualized by multiplying by 2, which results in –0.000772, or –0.077%.\n\nB is incorrect because it is the semiannual, not annual, yield.\n\nC is incorrect because 1.883% is the bond’s current yield, not yield-to-maturity.\n\n• A fixed-income analyst obtains the following data for three corporate bonds with the same maturity dates. The relevant government bond benchmark rate, calculated on a semiannual bond equivalent basis, is 1.10%. Calculate the G-spread for each bond.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": ", calculated on a semiannual bond equivalent basis, is 1.10%. Calculate the G-spread for each bond.\n\n|  | Bond A | Bond B | Bond C |\n| --- | --- | --- | --- |\n| Yield-to-maturity | 1.271% | 1.213% | 1.178% |\n| Coupon frequency and assumed periodicity | Annual | Semiannual | Quarterly |\nSolution:\n\nThe G-spread for Bond B is (0.01213 – 0.011) = 11.3 bps.\n\nBefore computing the G-spreads for Bonds A and C, the yields-to-maturity must first be converted to a periodicity of two. The semiannual equivalent yield for Bond A is 1.267%:\n\n $[((1 + (A P R_m)/(m))^m=(1 + (A P R_n)/(n))^n.); ((1 + (0.01271)/(1))^1=(1 + (A P R_2)/(2))^2.); (APR_2=0.01267=1.267%.)]$ \n\nThus, its G-spread is (0.01267 – 0.011) = 167 bps.\n\nThe semiannual equivalent yield for Bond C is 1.1797%:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "its G-spread is (0.01267 – 0.011) = 167 bps.\n\nThe semiannual equivalent yield for Bond C is 1.1797%:\n\n $[((1 + (A P R_m)/(m))^m=(1 + (A P R_n)/(n))^n.); ((1 + (0.01178)/(4))^4=(1 + (A P R_2)/(2))^2.); (APR_2=0.011797=1.1797%.)]$ \n\nThus, its G-spread is (0.011797 – 0.011) = 8 bps.\n\n• If a bond has an embedded call option and the value of the call option is positive, the option-adjusted price, compared to the flat price of the bond, is most likely: \n\n• lower.\n\n• the same.\n\n• higher.\n\nSolution:\n\nA is correct. The value of the call option is the price of the option-free bond minus the price of the callable bond. If the value of the call option is positive, then the option-adjusted price is lower compared to the flat price of the bond.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "option is positive, then the option-adjusted price is lower compared to the flat price of the bond.\n\nB is incorrect because if the value of the call option is positive, the option-adjusted price compared to the flat price of the bond is lower, not the same.\n\nC is incorrect because if the value of the call option is positive, the option-adjusted price compared to the flat price of the bond is lower, not higher.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate annual yield on a bond for varying compounding periods in a year\nInvestors analyzing bonds with various cash flow and maturity profiles seek a standardized yield measure to compare across different choices. Yield measures are usually annualized in order to allow a direct comparison. For capital market securities maturing in more than one year, investors want an annualized and compounded yield-to-maturity. Conventions for instruments maturing in one year or less will be covered in a later lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "aturity. Conventions for instruments maturing in one year or less will be covered in a later lesson.\n\nAn annualized and compounded yield on a fixed-rate bond depends on the assumed number of interest periods in the year, which is called the periodicity of the annual rate. The periodicity typically matches the frequency of coupon payments. For example, the fixed-coupon five-year bond issued by Bright Wheels Automotive (BRWA) from earlier lessons pays semiannual coupons with a stated annual yield-to-maturity of 3.2% for a periodicity of 2—the rate per semiannual period (1.6%) times 2. A bond that pays quarterly coupons has a stated annual yield for a periodicity of 4—the rate per quarter times 4.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ays quarterly coupons has a stated annual yield for a periodicity of 4—the rate per quarter times 4.\n\nExhibit 1 shows how a 5% stated annual yield-to-maturity generates different amounts in one year with annual, semiannual, quarterly, monthly compounding based on a fixed-rate par bond priced at 100.\n\n[Figure: Exhibit 1: Effective Annual Rate for Different Compounding Periods]\n [Figure: A five percent bond generates bond interest of 5 at year end with annual compounding while it generates 5.0625 semi-annually, 5.0945 quarterly and 5.1162 monthly based on a fixed rate per period for each periodicity.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "nually, 5.0945 quarterly and 5.1162 monthly based on a fixed rate per period for each periodicity.]\n\nThe bond interest amounts on the right-hand side of Exhibit 1 expressed as percentages are known as effective annual rates. An effective annual rate has a periodicity of 1 because there is just one compounding period in the year. For example, for a quarterly coupon bond that pays 1.25% per period, or an annual coupon rate of (1.25% × 4) = 5%, each coupon received is assumed to be reinvested at the periodic rate—here, 1.25%—for the remainder of the year. We can solve for the future value of these cash flows using the Excel or Google Sheets FV function:\n\n=FV(rate, nper, pmt, [pv], [type]),\n\nwhere\n\nrate is the periodic reinvestment rate\n\nnper is the number of periods in a year",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "v], [type]),\n\nwhere\n\nrate is the periodic reinvestment rate\n\nnper is the number of periods in a year\n\npmt is the rate per period\n\n[pv] is the present value\n\n[type] indicates when payments occur, with 0 designating payment at the end of each period\n\nFor the quarterly coupon bond:\n\n=FV(0.0125,4,1.25,0,0) = 5.0945.\n\nTherefore, assuming each coupon is reinvested at 1.25% through the end of the year, a quarterly coupon bond with an annual stated rate of 5% generates the same interest as an annual coupon bond with a stated rate of 5.0945%. The Excel or Google Sheets EFFECT function may also be used to calculate the effective annual rate for a given number of compounding periods per year.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "o be used to calculate the effective annual rate for a given number of compounding periods per year.\n\nThe most common periodicity in the United States, the United Kingdom, and several other fixed-income markets is 2 because most bonds in these jurisdictions make semiannual coupon payments. An annual rate having a periodicity of two is known as a semiannual bond basis yield, or semiannual bond equivalent yield. Therefore, a semiannual bond basis yield is the yield per semiannual period times 2. It is important to remember that “semiannual bond basis yield” and “yield per semiannual period” have different meanings. For example, if a bond yield is 2% per semiannual period, its annual yield is 4% when stated on a semiannual bond basis.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "The periodicity of the annual market discount rate for a zero-coupon bond is arbitrary because there are no coupon payments. Consider a five-year, zero-coupon bond priced at 80 per 100 of par value. Assuming annual compounding, or a periodicity of one, the yield-to-maturity is 4.564%.\n\n $80 = (100)/((1 + r)^5) ; r = 0.045640 ;4 .564%$ \n\nAssuming quarterly compounding, or a periodicity of four, the annual yield-to-maturity for this same five-year, zero-coupon bond is 4.488%.\n\n $80 = (100)/((1 + r)^20) ; r = 0.011220 ; × 4 = 0.044880.$ \n\nAs shown in Exhibit 2, 2.2565% compounded 2 times a year, 1.1220% compounded 4 times a year, and 0.3726% compounded 12 times a year are all equivalent to an effective annual rate of 4.564%.",
+    "sectionPath": "Learning Outcome > Periodicity of Zero-Coupon Bonds",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ar, and 0.3726% compounded 12 times a year are all equivalent to an effective annual rate of 4.564%.\n\n[Figure: Exhibit 2: Periodicity of Annual Discount Rate for Zero-Coupon Bond]",
+    "sectionPath": "Learning Outcome > Periodicity of Zero-Coupon Bonds",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "nnual rate of 4.564%.\n\n[Figure: Exhibit 2: Periodicity of Annual Discount Rate for Zero-Coupon Bond]\n\n| Column 1 | Column 2 | Column 3: (Col. 2 × 5) | Column 4 | Column 5: (Col. 2 × Col. 4) | Column 6: (1+Col. 4)^(Col. 2) |\n| --- | --- | --- | --- | --- | --- |\n| Periodicity | Number of Periods/ Year | Number of Compounding Periods | Periodic Yield-to- Maturity (%) | Annual Yield- to-Maturity (%) | Periodic YTM Compounded at Periods/ Year (%) |\n| Annual | 1 | 5 | 0.045640 | 0.045640 | 0.045640 |\n| Semi-annual | 2 | 10 | 0.022565 | 0.045130 | 0.045640 |\n| Quarterly | 4 | 20 | 0.011220 | 0.044879 | 0.045640 |\n| Monthly | 12 | 60 | 0.003726 | 0.044712 | 0.045640 |\nThe compounded total return is the same for each expression for the annual rate. They differ in terms of the number of compounding periods per year—that is, in terms of the periodicity of the annual rate. For a given pair of cash flows, the stated annual rate and the periodicity are inversely related.",
+    "sectionPath": "Learning Outcome > Periodicity of Zero-Coupon Bonds",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "e. For a given pair of cash flows, the stated annual rate and the periodicity are inversely related.\n\nAn important tool in fixed-income analysis is the conversion of an annualized yield using one periodicity to another periodicity. These are called periodicity, or compounding, conversions. Equation 1 shows a general formula to convert an annual percentage rate (APR) for m periods per year, denoted APRm, to an annual percentage rate for n periods per year, APRn:\n\nEquation 1 \n\n $(1 + (A P R_m)/(m))^m = (1 + (A P R_n)/(n))^n .$ \n\nFor example, suppose that a three-year, 5% semiannual coupon payment corporate bond is priced at 104 per 100 of par value. Its yield-to-maturity is 3.582%, quoted on a semiannual bond basis for a periodicity of 2: 0.01791 × 2 = 0.03582.",
+    "sectionPath": "Learning Outcome > Periodicity of Zero-Coupon Bonds",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "maturity is 3.582%, quoted on a semiannual bond basis for a periodicity of 2: 0.01791 × 2 = 0.03582.\n\n $104 = (2.5)/((1 + r)^1) + (2.5)/((1 + r)^2) + (2.5)/((1 + r)^3) + (2.5)/((1 + r)^4) + (2.5)/((1 + r)^5) + (102.5)/((1 + r)^6) ; r = 0.01791.$ \n\nTo compare this bond with others, an analyst converts this annualized yield-to-maturity to quarterly and monthly compounding. Doing so entails using Equation 1 to convert from a periodicity of m = 2 to periodicities of n = 4 and n = 12.\n\n $(1 + (0.03582)/(2))^2 = (1 + (A P R_4)/(4))^4 ; A P R_4 = 0.03566.$ \n\n $(1 + (0.03582)/(2))^2 = (1 + (A P R_12)/(12))^12 ; A P R_12 = 0.03556.$",
+    "sectionPath": "Learning Outcome > Periodicity of Zero-Coupon Bonds",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "4 ; A P R_4 = 0.03566.$ \n\n $(1 + (0.03582)/(2))^2 = (1 + (A P R_12)/(12))^12 ; A P R_12 = 0.03556.$\n\nAn annual yield-to-maturity of 3.582% for semiannual compounding provides the same rate of return as annual yields of 3.566% and 3.556% for quarterly and monthly compounding, respectively. A general rule for periodicity conversions is compounding more frequently at a lower annual rate corresponds to compounding less frequently at a higher annual rate. This rule can be used to check periodicity conversion calculations.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > Periodicity of Zero-Coupon Bonds",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "Financial intermediaries can own coupon bonds and then issue individual zero-coupon bonds composed of coupon or principal payments from the coupon bonds. These zero-coupon bonds are known as strip bonds. Strip bonds are attractive to investors seeking to match known cash flows on a specific future date.\n\nA 20-year government of Canada strip (zero-coupon) bond is priced at 69.4300 per 100. An analyst wants to compare the yield of the strip bond with that of a newly issued 20-year coupon bond. Both the strip bond and the coupon bond are non-callable. The 20-year coupon bond pays semiannual coupons of 2%, and its current price is 101.99 per 100, which corresponds to a semiannual bond equivalent yield of 1.880%.",
+    "sectionPath": "Learning Outcome > Comparing Strip Bonds to Coupon Bonds",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "current price is 101.99 per 100, which corresponds to a semiannual bond equivalent yield of 1.880%.\n\nThe analyst will compute a semiannual bond equivalent yield for the strip bond and compare it to the semiannual bond equivalent yield of 1.880% of the 20-year coupon bond.\n\nThere are two approaches. The first involves calculating a yield-to-maturity assuming annual compounding for the strip bond and converting it to a semiannual equivalent bond yield. The second approach involves directly computing a semiannual yield-to-maturity for the strip bond and annualizing it by multiplying it by 2.",
+    "sectionPath": "Learning Outcome > Comparing Strip Bonds to Coupon Bonds",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "The 20-year strip bond does not pay any coupons, so as the first step, we assume annual compounding (periodicity of 1) to calculate an effective annual rate based on the current price and remaining years to maturity.\n\n $69.43 = (100)/(( 1 + r )^20) ; r = 0.01840997 = 1.841 % .$ \n\nThe next step is to convert the effective annual rate to semiannual bond equivalent yield. This is done by using Equation 1 to convert from a periodicity of 1 to a periodicity of 2.\n\n $[((1 + (A P R_m)/(m))^m=(1 + (A P R_n)/(n))^n.); ((1 + (0.01841)/(1))^1=(1 + (A P R_2)/(2))^2.); (APR_2=0.01832604=1.833%.)]$",
+    "sectionPath": "Learning Outcome > Approach 1",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "Alternatively, we can assume that compounding happens semiannually (periodicity of two) and the effective rate calculated would be semiannual.\n\n $69.43 = (100)/(( 1 + r )^40) ; r = 0.009163 = 0.916 % .$ \n\nTo annualize this, we multiply it by 2 and obtain the same result as the first approach: 1.833%.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > Approach 2",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "Assume the German government issues a five-year zero-coupon bond at a price of 103.72. Calculate the effective annual rate of the bond at issuance assuming annual, semiannual, and monthly compounding.",
+    "sectionPath": "Learning Outcome > Periodicity Conversion with Negative Yields",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "First, we can calculate the German bond’s yield-to-maturity as an effective annual rate assuming the periodicity of 1.\n\n $103.72 = (100)/(( 1 + r )^5) ; r = − 0.00727834 = − 0.7278 % .$ \n\nConverting that yield to semiannual and monthly compounding requires using Equation 1 to convert to from a periodicity of 1 to periodicities of 2 and 12, respectively.\n\nConversion of an annual yield (m = 1) to semiannual (n = 2):\n\n $[((1 + (A P R_m)/(m))^m=(1 + (A P R_n)/(n))^n.); ((1 + (− 0.007278)/(1))^1=(1 + (A P R_2)/(2))^2.); (APR_2=−0.007291=−0.7291%.)]$ \n\nConversion of an annual yield (m = 1) to monthly (n = 12):\n\n $[((1 + (A P R_m)/(m))^m=(1 + (A P R_n)/(n))^n.); ((1 + (− 0.007278)/(1))^1=(1 + (A P R_12)/(12))^12.); (APR_2=−0.007303=−0.7303%.)]$",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "R_n)/(n))^n.); ((1 + (− 0.007278)/(1))^1=(1 + (A P R_12)/(12))^12.); (APR_2=−0.007303=−0.7303%.)]$\n\nNote: Quantities in the calculation are not rounded, though they are shown with three decimal places for presentation purposes. Solutions are rounded to three decimal places.\n\n[Figure: Question Set]\n\n• A bond has a yield-to-maturity of –0.50% using annual compounding. If the yield is converted to monthly compounding, it will most likely be: \n\n• greater than –0.50%.\n\n• equal to –0.50%.\n\n• less than –0.50%.\n\nSolution:\n\nC is correct. A general rule for periodicity conversions is compounding more frequently within the year corresponds to a lower (or more negative) yield-to-maturity.\n\n• Convert a yield of 1.736% compounded monthly to an effective annual rate. \n\nSolution:",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "o-maturity.\n\n• Convert a yield of 1.736% compounded monthly to an effective annual rate. \n\nSolution:\n\nThe effective annual rate assumes only one compounding period in a year (periodicity of 1). Converting from monthly to annual compounding requires converting from a periodicity of 12 to 1:\n\n $[((1 + (A P R_m)/(m))^m=(1 + (A P R_n)/(n))^n.); ((1 + (0.01736)/(12))^12=(1 + (A P R_1)/(1))^1.); (APR_1=0.0175=1.75%.)]$ \n\n• When calculating yield-to-maturity for a strip (zero-coupon) bond, the periodicity must be 1.\n\nJustify your answer.\n\n• True\n\n• False\n\nSolution",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "trip (zero-coupon) bond, the periodicity must be 1.\n\nJustify your answer.\n\n• True\n\n• False\n\nSolution\n\nFalse. The periodicity of the annual market discount rate for a zero-coupon bond is arbitrary because there are no coupon payments. For example, a yield calculated using quarterly periodicity (4) can simply be converted to a yield with annual periodicity (1).",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare, calculate, and interpret yield and yield spread measures for fixed-rate bonds",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "The current yield, a simple measure equal to a bond’s annual coupon divided by the flat price, was introduced in an earlier lesson. For example, if the BRWA 3.2% semiannual fixed-coupon five-year bond introduced earlier were trading at a price of 98.7 per $100 in face value at time t, its current yield would be\n\nEquation 2 \n\nCYt = Annual coupont/Bond pricet\n\n= 3.2%/0.987 = 3.242%.",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "t, its current yield would be\n\nEquation 2 \n\nCYt = Annual coupont/Bond pricet\n\n= 3.2%/0.987 = 3.242%.\n\nThe current yield is a crude measure of return because it focuses solely on interest income, ignoring the frequency of coupon payments, interest on interest (time value of money), and accrued interest. In addition to collecting and reinvesting coupon payments, the investor has a gain if the bond is purchased at a discount and is redeemed at par value. The investor has a loss if the bond is purchased at a premium and is redeemed at par value.",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "r value. The investor has a loss if the bond is purchased at a premium and is redeemed at par value.\n\nIn practice, the actual timing of cash flows is important for quoting and calculating bond yields-to-maturity. Consider from earlier the 30-year 4.625% annual coupon Romania eurobond maturing on 3 April 2049. Suppose that for settlement on 3 April 2026, the bond is priced at 97.3684 per 100 of par value to yield 4.75% quoted on an annual, actual/actual basis. Its coupon payment is scheduled for 3 April of each year. The yield calculation implicitly assumes that the payments are made on those exact dates. This calculation ignores the fact that several of those dates are not business days. For example, both 3 April 2027 and 3 April 2032 are Saturdays, so investors will receive coupon payments on the following Mondays, 5 April 2027 and 2032, respectively.",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "nvestors will receive coupon payments on the following Mondays, 5 April 2027 and 2032, respectively.\n\nYield measures that assume payments are made on scheduled dates and that do not account for weekends and holidays are quoted on what is called street convention. This assumption simplifies bond price and yield calculations and commonly is used in practice. A true yield that uses the actual payment dates (e.g., 5 April 2027 and 2032 in the Romania bond example), accounting for weekends and holidays, can also be computed. The true yield is never higher than the street convention yield because weekends and holidays delay the time to payment. The difference is typically small, no more than a basis point or two. Therefore, the true yield is not commonly used in practice.",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "mall, no more than a basis point or two. Therefore, the true yield is not commonly used in practice.\n\nRecall that corporate bond yields typically use the 30/360 day count convention. Sometimes, these yields are restated using an actual/actual day count, known as a government equivalent yield. The government equivalent yield on a corporate bond can be used to obtain the spread (difference) over a government bond yield.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "In an earlier example, BRWA issued a 3.2% semiannual fixed-coupon five-year bond at par. As is standard for corporate bonds, the BRWA bond yield is calculated on a 30/360 day count basis. The comparable five-year US Treasury bond yields 2.3%, but as a government bond, the yield is calculated using the actual/actual day count basis. While the yield difference appears to be 90 bps (= 3.2% – 2.3%), the day count bases differ.\n\nCalculate the government equivalent yield for the BRWA bond and show the yield difference between the BRWA and government bonds based on the same day count basis.\n\nSolution:\n\nA simple approximation for restating a corporate bond yield from the 30/360 day count basis to the actual/actual day count basis is to multiply the BRWA bond yield by 365/360.",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions > Government Equivalent Yield for BRWA Five-Year Bond",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "day count basis to the actual/actual day count basis is to multiply the BRWA bond yield by 365/360.\n\n $Y i e l d_A C T / A C T = (365)/(360) × Y i e l d_30 / 360 .$ \n\n $Y i e l d_A C T / A C T = (365)/(360) × 0.032.$ \n\n $Y i e l d_A C T / A C T = 3.244 % .$ \n\nThe bond equivalent yield for the BRWA bond is 3.2444%; hence, the yield-to-maturity difference between two bonds is 94.4 bps (= 3.2444% – 2.3%).\n\nSometimes the simple yield on a bond is quoted. It is the sum of the coupon payments plus the straight-line amortized share of the gain or loss, divided by the flat price. Simple yields are used mostly to quote Japanese government bonds, known as JGBs.\n\n[Figure: Exhibit 3: Summary of Yield Conventions]",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions > Government Equivalent Yield for BRWA Five-Year Bond",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "o quote Japanese government bonds, known as JGBs.\n\n[Figure: Exhibit 3: Summary of Yield Conventions]\n\n| Convention | Meaning |\n| --- | --- |\n| Actual/Actual (Act/Act) | Actual number of days from prior coupon payment to settlement date/number of days in a coupon period, assuming the actual number of days in a year. Typically used with government bonds. |\n| 30/360 | Number of days from prior coupon payment to settlement date, assuming 30 days in a month/number of days in a coupon period, assuming 360 days in a year. Typically used with corporate bonds. |\n| Street Convention | Yield measure that does not account for weekends and bank holidays and thus assumes cash flows are paid on their scheduled dates. |\n| True Yield | Yield measure that accounts for weekends and bank holidays and thus assumes cash flows are paid after their scheduled dates. True yield is never higher than street convention yield due to the delay in time to payment. |\n| Government Equivalent Yield | Yield measure that restates a yield-to-maturity based on a 30/360 day count to one based on an actual/actual day count. It is used to restate the YTM on a corporate bond to obtain the spread over the government YTM. |\n| Simple Yield | Yield measure that is the sum of coupon payments plus the straight-line amortized share of the gain or loss, divided by the flat price. It is used mostly to quote Japanese government bonds (JGBs). |",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions > Government Equivalent Yield for BRWA Five-Year Bond",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "n or loss, divided by the flat price. It is used mostly to quote Japanese government bonds (JGBs). |\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions > Government Equivalent Yield for BRWA Five-Year Bond",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "An analyst observes the following reported statistics for two bonds.\n\n|  | Antelas AG Bond | BRWA Bond |\n| --- | --- | --- |\n| Annual Coupon Rate | 3.20% | 2.50% |\n| Coupon Payment Frequency | Quarterly | Semiannually |\n| Years to Maturity | 5 Years | 5 Years |\n| Price (per 100 of par value) | 94 | 98.70 |\n| Current Yield | 3.40% | 2.53% |\n| Yield-to-Maturity | 4.548% | 2.780% |\n\n• Confirm the calculation of the current yield and yield-to-maturity for the two bonds.\n\n• The analyst believes that the BRWA bond has less risk than the Antelas AG bond. How much additional compensation, in terms of basis points of yield-to-maturity, does a buyer of the Antelas AG bond receive for bearing this risk compared with the BRWA bond?\n\nSolution to 1:",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions > Comparing Yields for Different Periodicities",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "er of the Antelas AG bond receive for bearing this risk compared with the BRWA bond?\n\nSolution to 1:\n\nRecall that the current yield is the annual coupon expressed as a percentage of a bond’s flat price.\n\n $C u r r e n t y i e l d = (A n n u a l c o u p o n)/(F l a t p r i c e)$ .\n\nCurrent yield for Antelas AG bond:\n\n $[(CY=(3.20)/(94).); (CY=0.0340=3.40%.)]$ \n\nCurrent yield for BRWA bond:\n\n $[(CY=(2.50)/(98.70).); (CY=0.0253=2.53%.)]$ \n\nRecall that the yield-to-maturity is an internal rate of return, the discount rate r that equates the price of a bond to the present value of future cash flows.\n\nPV = PMT1/(1 + r)1 + PMT2/(1 + r)2 + … + (PMTN + FVN)/(1 + r)N.\n\nThe yield-to-maturity can also be calculated using the YIELD and IRR functions in Microsoft Excel or Google Sheets.",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions > Comparing Yields for Different Periodicities",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "turity can also be calculated using the YIELD and IRR functions in Microsoft Excel or Google Sheets.\n\n| Antelas AG Bond |  | BRWA Bond |  |\n| --- | --- | --- | --- |\n| Settlement date | 1/1/2000 | Settlement date | 1/1/2000 |\n| Maturity date | 1/1/2005 | Maturity date | 1/1/2005 |\n| Coupon | 0.032 | Coupon | 0.025 |\n| Price | 94 | Price | 98.7 |\n| Redemption | 100 | Redemption | 100 |\n| Coupon frequency | 4 | Coupon frequency | 2 |\n| YIELD | 4.548% | YIELD | 2.780% |\nSolution to 2:\n\nThe yields-to-maturity on the two bonds have different periodicity assumptions. Therefore, the difference in the yields is not 177 bps (0.04548 – 0.02780). It is essential to compare the yields for the same periodicity to make a statement about relative value.",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions > Comparing Yields for Different Periodicities",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "s essential to compare the yields for the same periodicity to make a statement about relative value.\n\nThe Antelas AG bond yield-to-maturity of 4.548% for a periodicity of 4 converts to 4.574% for a periodicity of 2:\n\n $(1 + (A P R_m)/(m))^m = (1 + (A P R_n)/(n))^n .$ \n\n $(1 + (0.04548)/(4))^4 = (1 + (A P R_2)/(2))^2 .$ \n\n $A P R_2 = 0.04574 = 4.574 % .$ \n\nWhen the yields-to-maturity for the Antelas AG and BRWA bonds are stated on a common periodicity, the additional yield that the buyer of the Antelas AG bond receives to compensate for its higher risk, compared to the BRWA bond, is (0.04574 – 0.02780) =179 bps.",
+    "sectionPath": "Learning Outcome > 3.1. Other Yield Measures and Conventions > Comparing Yields for Different Periodicities",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "If a fixed-rate bond contains an embedded option, other yield measures are used. Recall from an earlier lesson that these bond contingency provisions cannot be removed and traded separately from the bond. For example, a callable bond gives the issuer the right to buy the bond back from the investor. This occurs at specific prices on pre-determined dates after a call protection period during which the issuer is not allowed to exercise the call option.\n\nFor example, an earlier lesson on callable bonds introduced Vivivyu Inc. (VIVU) seven-year callable notes (see Exhibit 4).\n\n[Figure: Exhibit 4: 6.5% VIVU Seven-Year Callable Notes Term Sheet]",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "callable notes (see Exhibit 4).\n\n[Figure: Exhibit 4: 6.5% VIVU Seven-Year Callable Notes Term Sheet]\n\n| 6.5% Vivivyu Inc. (VIVU) Seven-Year Callable Notes (The “Notes”) |\n| --- |\n| Prospectus Summary |\n| Issuer: | Vivivyu Incorporated |\n| Settlement Date: | [T + 3 Business Days] |\n| Maturity Date: | [Seven Years from Settlement Date] |\n| Principal Amount: | US$ 400 million |\n| Interest: | 6.5% fixed coupon |\n| Interest Payment: | Starting six months from [Settlement] to be paid semiannually with final payment on [Maturity] |\n| Seniority: | The Notes are secured and unsubordinated obligations of VIVU and rank pari passu with all other secured and unsubordinated debt |\n| Call Provision: | The Issuer may redeem some or all of the Notes on any Business Day before [Maturity] starting three years after [Settlement] based upon the Call Price Schedule as a percentage of the Principal Amount plus accrued interest |\n| Call Price Schedule: | 103.25% [Three to Four Years after Settlement] |\n|  | 102.50% [Four to Five Years after Settlement] |\n|  | 101.75% [Five to Six Years after Settlement] |\n|  | 101.00% [Six to Seven Years after Settlement] |\nThe VIVU bond may not be called for the first three years, but the following year it may be called at a price of $103.25 per $100 in face value. VIVU has the right to call the bond for the final four years based on a fixed price schedule. Investors facing call risk starting in Year 3 often estimate the lowest possible yield earned by calculating the sequence of yields corresponding to the bond’s call dates.",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "possible yield earned by calculating the sequence of yields corresponding to the bond’s call dates.\n\nTraditional yield-to-maturity measures assume that all cash flows occur as promised and therefore must be modified for callable bonds. Analysts must use alternative return measures that take the bond’s call feature into account, such as the yield to the first call date, the second call date, and so on. The yield-to-call is calculated by modifying the general formula for calculating yield-to-maturity.\n\nEquation 3 \n\n $P V = (P M T)/(( 1 + r )^1) + (P M T)/(( 1 + r )^2) + ... + (P M T + Call price)/(( 1 + r )^N) ,$ \n\nwhere\n\nPV = the price of the bond\n\nPMT = coupon payment per period\n\nCall price = price at which a bond can be called on a given date\n\nr = yield per period or market discount rate",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "= price at which a bond can be called on a given date\n\nr = yield per period or market discount rate\n\nN = number of evenly spaced periods to the date when a bond can be called at the call price\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "Assuming the call price schedule for the VIVU bond, the calculation of yields-to-first, -second, -third, -fourth, and -worst call and yield-to-maturity are as follows:\n\nYield-to-first call:\n\n $106.50 = (3.25)/(( 1 + r )^1) + (3.25)/(( 1 + r )^2) + (3.25)/(( 1 + r )^3) + (3.25)/(( 1 + r )^4) + (3.25)/(( 1 + r )^5) + (103.25 + 3.25)/(( 1 + r )^6) .$ \n\n $r = 0.025748 × 2 = 0.0515.$ \n\nAlternatively, the YIELD function in Microsoft Excel or Google Sheets can be used.\n\nYield-to-second call:\n\n $[(106.50=(3.25)/(( 1 + r )^1)+(3.25)/(( 1 + r )^2)+(3.25)/(( 1 + r )^3)+(3.25)/(( 1 + r )^4)+(3.25)/(( 1 + r )^5)+(3.25)/(( 1 + r )^6)); (+(3.25)/(( 1 + r )^7)(102.50 + 3.25)/(( 1 + r )^8).)]$ \n\n $r = 0.026237 × 2 = 0.0525.$ \n\nYield-to-third call:",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "( 1 + r )^7)(102.50 + 3.25)/(( 1 + r )^8).)]$ \n\n $r = 0.026237 × 2 = 0.0525.$ \n\nYield-to-third call:\n\n $[(106.50=(3.25)/(( 1 + r )^1)+(3.25)/(( 1 + r )^2)+(3.25)/(( 1 + r )^3)+(3.25)/(( 1 + r )^4)+(3.25)/(( 1 + r )^5)+(3.25)/(( 1 + r )^6)); (+(3.25)/(( 1 + r )^7)+(3.25)/(( 1 + r )^8)+(3.25)/(( 1 + r )^9)+(101.75 + 3.25)/(( 1 + r )^10).)]$ \n\n $r = 0.02653 × 2 = 0.0531.$ \n\nYield-to-fourth call:\n\n $[(106.50=(3.25)/(( 1 + r )^1)+(3.25)/(( 1 + r )^2)+(3.25)/(( 1 + r )^3)+(3.25)/(( 1 + r )^4)+(3.25)/(( 1 + r )^5)+(3.25)/(( 1 + r )^6)); (+(3.25)/(( 1 + r )^7)+(3.25)/(( 1 + r )^8)+(3.25)/(( 1 + r )^9)+(3.25)/(( 1 + r )^10)+(3.25)/(( 1 + r )^11)+(101.00 + 3.25)/(( 1 + r )^12).)]$ \n\n $r = 0.026811 × 2 = 0.0536.$ \n\nAnd finally, the yield-to-maturity assuming the bond is not called:",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "$r = 0.026811 × 2 = 0.0536.$ \n\nAnd finally, the yield-to-maturity assuming the bond is not called:\n\n $[(106.50=(3.25)/(( 1 + r )^1)+(3.25)/(( 1 + r )^2)+(3.25)/(( 1 + r )^3)+(3.25)/(( 1 + r )^4)+(3.25)/(( 1 + r )^5)+(3.25)/(( 1 + r )^6)); (+(3.25)/(( 1 + r )^7)+(3.25)/(( 1 + r )^8)+(3.25)/(( 1 + r )^9)+(3.25)/(( 1 + r )^10)+(3.25)/(( 1 + r )^11)+(3.25)/(( 1 + r )^12)); (+(3.25)/(( 1 + r )^13)+(100.00 + 3.25)/(( 1 + r )^14).)]$ \n\n $r = 0.026868 × 2 = 0.0537.$ \n\nIn summary, the yield measures for the VIVU bond are as follows:",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "$ \n\n $r = 0.026868 × 2 = 0.0537.$ \n\nIn summary, the yield measures for the VIVU bond are as follows:\n\n| Yield-to-first call | 5.149% |\n| --- | --- |\n| Yield-to-second call | 5.247% |\n| Yield-to-third call | 5.313% |\n| Yield-to-fourth call | 5.362% |\n| Yield-to-maturity | 5.374% |\nThe lowest of the sequence of yields-to-call and the yield-to-maturity is known as the yield-to-worst. For the VIVU bond, it is the yield-to-first call of 5.15%. The intent of this measure is to provide to the investor the most conservative measure for the rate of return.",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "of this measure is to provide to the investor the most conservative measure for the rate of return.\n\nThe yield-to-worst is a commonly cited yield measure for fixed-rate callable bonds used by bond dealers and investors. However, a more precise approach is to use an option pricing model and an assumption about future interest rate volatility to value the embedded call option. The value of the embedded call option is added to the flat price of the bond to get the option-adjusted price. The investor bears the call risk (the bond issuer has the option to call), so the embedded call option reduces the value of the bond from the investor’s perspective. The investor pays a lower price for the callable bond than if it were option-free. If the bond were non-callable, its price would be higher. The option-adjusted price is used to calculate the option-adjusted yield. The option-adjusted yield is the required market discount rate whereby the price is adjusted for the value of the embedded option. The value of the call option is the price of the option-free bond minus the price of the callable bond.",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "value of the call option is the price of the option-free bond minus the price of the callable bond.\n\n[Figure: Question Set]\n\n• Identify which of the following yield measures corresponds to the characteristics listed below.",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "• Identify which of the following yield measures corresponds to the characteristics listed below.\n\n| Yield Measure | Characteristic |\n| --- | --- |\n| A. Simple Yield | 1. Yield measure assuming one compounding period per year |\n| B. Effective Annual Rate | 2. Yield measure that restates a yield based on a 30/360 day count to one based on an actual/actual day count |\n| C. Street Convention Yield | 3. Yield measure that is the sum of coupon payments plus the straight-line amortized share of the gain or loss, divided by the flat price |\n| D. Government Equivalent Yield | 4. Assumes cash flows are paid on their scheduled dates, without accounting for weekends and bank holidays |\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ows are paid on their scheduled dates, without accounting for weekends and bank holidays |\nSolution:\n\n| Yield Measure | Characteristic |\n| --- | --- |\n| B. Effective Annual Rate | 1. Yield measure assuming one compounding period in the year |\n| D. Government Equivalent Yield | 2. Yield measure that restates a yield-to-maturity based on a 30/360 day count to one based on an actual/actual day count |\n| A. Simple Yield | 3. Yield measure that is the sum of coupon payments plus the straight-line amortized share of the gain or loss, divided by the flat price |\n| C. Street Convention Yield | 4. Assumes cash flows are paid on their scheduled dates, without accounting for weekends and bank holidays |",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "es cash flows are paid on their scheduled dates, without accounting for weekends and bank holidays |\n\n• An analyst calculated the following yields for a four-year callable bond. Determine the yield-to-worst.\n\n| Yield Measure | Value |\n| --- | --- |\n| Yield-to-first call | 0.000% |\n| Yield-to-second call | 0.157% |\n| Yield-to-third call | 0.939% |\n| Yield-to-maturity | –0.385% |\nSolution:\n\n–0.3852%. The yield-to-worst is the lowest of the sequence of yields-to-call and the yield-to-maturity. The intent of yield-to-worst is to provide to the investor the most conservative assumption for the rate of return.\n\nUse the following information compiled by a fixed-income analyst for two bonds, on the day both were issued, to answer Questions 3 and 4.",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "d by a fixed-income analyst for two bonds, on the day both were issued, to answer Questions 3 and 4.\n\n|  | Corporate Bond | Sovereign Bond |\n| --- | --- | --- |\n| Annual coupon rate | 4.00% | 1.00% |\n| Coupon frequency | Semiannual | Quarterly |\n| Years to maturity | 3 Years | 3 Years |\n| Price (per 100 of par) | 91 | 102 |\n| Day-count basis | 30/360 | Actual/actual |\n| Call price schedule: | 101.25 1–2 Years after settlement | - |\n\n• The current yield of the sovereign bond is approximately: \n\n• 140 bps lower than the current yield of the corporate bond.\n\n• 340 bps lower than the current yield of the corporate bond.\n\n• 140 bps higher than the current yield of the corporate bond.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ld of the corporate bond.\n\n• 140 bps higher than the current yield of the corporate bond.\n\nSolution:\n\nB is correct. The current yield is the annual coupon expressed as a percentage of a bond’s price. The current yield of the corporate bond is 440 bps, while the current yield of the sovereign bond is 98 bps, 342 bps lower.\n\n• The yield-to-first call of the corporate bond is closest to: \n\n• 2.15%.\n\n• 7.80%.\n\n• 15.00%.\n\nSolution:\n\nC is correct. The yield-to-first call is the internal rate of return r for a callable bond assuming it is called at its earliest scheduled call date for its call price.\n\n $P V = (P M T)/(( 1 + r )^1) + (P M T)/(( 1 + r )^2) + ... + (P M T + Call price)/(( 1 + r )^N) .$ \n\n $91 = (2)/(( 1 + r )^1) + (101.5 + 2)/(( 1 + r )^2) .$ \n\n $r = 0.0762 × 2 = 0.1525.$",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "+ r )^N) .$ \n\n $91 = (2)/(( 1 + r )^1) + (101.5 + 2)/(( 1 + r )^2) .$ \n\n $r = 0.0762 × 2 = 0.1525.$\n\nThe yield-to-first call for the bond is 15.25%.",
+    "sectionPath": "Learning Outcome > 3.2. Bonds with Embedded Options > Yields-to-Call for the VIVU Bond",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare, calculate, and interpret yield and yield spread measures for fixed-rate bonds",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "In fixed-income security analysis, it is important to understand why bond prices and yields-to-maturity change. To do this, it is useful to decompose a yield-to-maturity into a base rate or benchmark and an issuer-specific spread. For example, an earlier lesson introduced government benchmark bonds as the most liquid securities with the lowest default risk for a specific time-to-maturity in each market. The yield spread is the difference between the yield-to-maturity and the benchmark yield.",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ch market. The yield spread is the difference between the yield-to-maturity and the benchmark yield.\n\nThese two components help investors distinguish between macroeconomic (top-down) and microeconomic (bottom-up) factors that affect the bond price and, therefore, its yield-to-maturity. The benchmark rate captures the top-down factors, while the spread captures the bottom-up factors, as shown in Exhibit 5.\n\n[Figure: Exhibit 5: Yield-to-Maturity Components]\n [Figure: images/CFA2437-R-s04-EXH5.png]",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ibit 5.\n\n[Figure: Exhibit 5: Yield-to-Maturity Components]\n [Figure: images/CFA2437-R-s04-EXH5.png]\n\nThe most used benchmark rate is the most recently issued government bond, known as an on-the-run security. The on-the-run government bond is the most actively traded security and has a coupon rate closest to the current market discount rate for that maturity. That implies that it is priced close to par value. Seasoned government bonds are called off-the-run. On-the-run bonds typically trade at slightly lower yields-to-maturity than off-the-run bonds with the same or similar times-to-maturity because of differences in demand for the securities and, sometimes, differences in the cost of financing the government security in the repo market.",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ies and, sometimes, differences in the cost of financing the government security in the repo market.\n\nThe yield spread over a specific benchmark is referred to as the benchmark spread and represents the risk premium for the credit and liquidity risks and possibly the tax impact of holding a specific bond. Exhibit 6 shows the relationship between yields-to-maturity for a specific issuer and a benchmark government yield curve.\n\n[Figure: Exhibit 6: Issuer and Government Yield Curves]\n [Figure: images/CFA2437-R-s04-EXH6.png]",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": ".\n\n[Figure: Exhibit 6: Issuer and Government Yield Curves]\n [Figure: images/CFA2437-R-s04-EXH6.png]\n\nSpreads allow an analyst to better assess a bond’s relative value on a historical and comparative basis by controlling for (excluding) macroeconomic factors, such as a broad increase or decrease in benchmark rates. An analyst might compare the current spread relative to its historical average and its past highs and lows and to other bonds to help identify whether a bond is under- or overpriced on a relative basis.",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "lows and to other bonds to help identify whether a bond is under- or overpriced on a relative basis.\n\nThe yield spread in basis points over an actual or interpolated government bond yield is known as the G-spread and represents the return for bearing risks relative to the sovereign bond. If there is no sovereign benchmark bond that matches the maturity of the bond, an approximation process for finding the G-spread must be used, as illustrated in Exhibit 7 and shown in the following example.\n\n[Figure: Exhibit 7: Finding G-Spreads When a Comparable Benchmark Bond Does Not Exist]\n [Figure: images/CFA2437-R-s04-EXH7.png] \n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "Assume that the Russian Federation has issued a 30-year US dollar–denominated sovereign bond based on the following terms:",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates > Calculating G-Spread without a Comparable Benchmark Bond",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "n Federation has issued a 30-year US dollar–denominated sovereign bond based on the following terms:\n\n| 5.25% Russian Federation Bonds |\n| --- |\n| Brief Summary of Terms |\n| Issuer: | Russian Federation |\n| Settlement Date: | [T + 5 Business Days] |\n| Maturity Date: | [30 Years from Settlement Date] |\n| Principal Amount: | USD 750 million |\n| Interest: | 5.25% fixed semiannual 30/360 basis |\n| Issuance Price: | 99.625 |\n| Issuance Spread: | 200 bp versus current US 30y Treasury |\n| Issuance and Trading: | US Private Placement under Rule 144A |\n|  | DTC / Euroclear / Clearstream |\n| Seniority: | Senior Unsecured |\n| Exchanges: | Luxembourg |\nSix years after the original issuance date, on 15 March 2026, the bond is trading at a price of 123.5 per 100 face value, and an analyst observes that 20-year and 30-year US Treasury yields are currently 2.00% and 2.25%, respectively. Calculate the current G-spread of the Russian Federation bond.",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates > Calculating G-Spread without a Comparable Benchmark Bond",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "rently 2.00% and 2.25%, respectively. Calculate the current G-spread of the Russian Federation bond.\n\n• Step 1\n\nCalculate the current yield-to-maturity of the Russian Federation bond. We may solve for r using the general formula for bond price and yield:\n\nPV = PMT1/(1 + r)1 + PMT2/(1 + r)2 + … + (PMTN + FVN)/(1 + r)N.\n\nOr we can use the Excel or Google Sheets YIELD function assuming a settlement date of 15 March 2026:\n\n=YIELD(DATE(2026,3,15),DATE(2050,3,15),5.25%,123.5,100,2,0)\n\n= 3.756%.\n\n• Step 2\n\nLinearly interpolate the current 20-year (r20y) and 30-year (r30y) US Treasury yields to solve for an approximate 24-year (r24y) US Treasury benchmark:\n\n• Solve for the weights of the 20-year and the 30-year bonds in the interpolation calculation:",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates > Calculating G-Spread without a Comparable Benchmark Bond",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ark:\n\n• Solve for the weights of the 20-year and the 30-year bonds in the interpolation calculation:\n\n20-year bond weight = w20 = 60% [= (30 – 24)/(30 – 20)].\n\n30-year bond weight = w30 = 40%, or (1 – w20).\n\nNote that (w20 × 20) + (w30 × 30) = 24.\n\n• The 24-year government rate is a weighted average of the 20-year bond rate and the 30-year US Treasury rate using the weights above.\n\nr24y = w20 × r20y + w30 × r30y\n\n= (60% × 2.00%) + (40% × 2.25%) = 2.10%.\n\n• Step 3\n\nThe G-spread is the difference between the current Russian Federation bond yield-to-maturity and the 24-year US government rate:\n\n1.656% = 3.756% – 2.10%, so the G-spread is 166 bps.",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates > Calculating G-Spread without a Comparable Benchmark Bond",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "o-maturity and the 24-year US government rate:\n\n1.656% = 3.756% – 2.10%, so the G-spread is 166 bps.\n\nThe yield spread for a bond over the standard swap rate in that currency of the same tenor is known as the I-spread or interpolated spread. This type of spread is a comparison against a short-term market-based reference rate and is common practice for pricing and quoting euro-denominated corporate bonds, using a euro interest rate swap as the benchmark. For example, the five-year zero-coupon euro bond issued by the Chinese government at a negative yield-to-maturity from a prior lesson was priced at a rate of “mid-swaps plus 30 bps,” where “mid-swaps” is the average of the bid and offered swap rates.",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates > Calculating G-Spread without a Comparable Benchmark Bond",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "rate of “mid-swaps plus 30 bps,” where “mid-swaps” is the average of the bid and offered swap rates.\n\nIssuers will use the I-spread to determine the relative cost of fixed-rate bonds versus floating-rate alternatives, such as a bank loan or commercial paper, while investors use it as a measure of a bond’s credit risk. Whereas a standard interest rate swap involves an exchange of fixed for floating cash flows based on a floating index, an asset swap converts the periodic fixed coupon of a specific bond to a market reference rate (MRR) plus or minus a spread. If the bond is priced close to par, this conversion approximates the price of a bond’s credit risk over the MRR index.\n\n[Figure: Example 8]",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates > Calculating G-Spread without a Comparable Benchmark Bond",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "The Bloomberg FIRV function for the 3.75% Apple bond that matures on 12 September 2047 shows the following. Identify the yield and yield spread measures.\n\n[Figure: FIRV Function for 3.75% AAPL Bond Maturing 12 September 2047]\n [Figure: images/CFA2437-R-s04-Fa.png] \n\n© 2021 Bloomberg L.P. All rights reserved. Reproduced with permission.\n\nSolution:\n\nThe yield spreads are in the top left corner. On the date of analysis:\n\n• The yield spread over a particular Treasury benchmark was 72 bps.\n\n• The G-spread over an interpolated government bond yield was 76 bps. The spread over the benchmark and the G-spread sometimes differ by a few basis points, especially if the benchmark maturity differs from that of the underlying bond.",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates > Yield Spreads Using Bloomberg Fixed-Income Relative Value (FIRV)",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "y a few basis points, especially if the benchmark maturity differs from that of the underlying bond.\n\n• The bond’s I-spread was 106 bps. An I-spread larger than the G-spread indicates that Treasury yields were slightly higher than swap rates at that time.\n\nThe use of these spreads in investment strategies will be covered in more detail later. In general, an analyst will track these spreads relative to their averages and historical highs and lows to identify relative value.",
+    "sectionPath": "Learning Outcome > 4.1. Yield Spreads over Benchmark Rates > Yield Spreads Using Bloomberg Fixed-Income Relative Value (FIRV)",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "Whereas the G-spread and I-spread are the difference between two single numbers and use the same discount rate (yield-to-maturity) for each cash flow, a different approach is to calculate a constant yield spread over a government (or interest rate swap) spot curve, or series of yields. This spread is known as the zero-volatility spread (Z-spread) of a bond over the benchmark rate. In other words, the Z-spread is what must be added to each benchmark spot rate to make the present value of a bond’s cash flows equal its price. In Example 8, the Z-spread for the Apple bond, as quoted using the Bloomberg FIRV function, was 109 bps.\n\nThe Z-spread over the benchmark spot curve can be calculated with Equation 4:\n\nEquation 4",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "109 bps.\n\nThe Z-spread over the benchmark spot curve can be calculated with Equation 4:\n\nEquation 4\n\n $P V = (P M T)/((1 + z_1 + Z)^1) + (P M T)/((1 + z_2 + Z)^2) + ⋯ + (P M T + F V)/((1 + z_N + Z)^N) .$ \n\nThe benchmark spot or zero rates—z1, z2, . . . , zN—are derived from the government yield curve (or from fixed rates on interest rate swaps), as shown in detail in a later lesson. Z is the Z-spread per period and is the same for all time periods. In Equation 4 is an integer, so the calculation is on a coupon date when the accrued interest is zero. Sometimes, the Z-spread is called the “static spread” because it is constant (and has zero volatility). In practice, the Z-spread is usually calculated in a spreadsheet using a goal seek function or similar solver function.",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "spread is usually calculated in a spreadsheet using a goal seek function or similar solver function.\n\nThe Z-spread is also used to calculate the option-adjusted spread (OAS) on a callable bond. The OAS, like the option-adjusted yield, is based on an option-pricing model and an assumption about future interest rate volatility. Then, the value of the embedded call option, which is stated in basis points per year, is subtracted from the yield spread.\n\nEquation 5 \n\nOAS = Z-spread – Option value in basis points per year.\n\nThis important measure is covered in detail later.\n\n[Figure: Exhibit 8: Summary of Yield Spreads]",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": ".\n\nThis important measure is covered in detail later.\n\n[Figure: Exhibit 8: Summary of Yield Spreads]\n\n| Type | Description |\n| --- | --- |\n| G-spread | Government spread, the yield spread in basis points over an actual or interpolated government bond. Used in the US, the UK, Japan, and other jurisdictions. |\n| I-spread | Interpolated spread, the yield spread of a bond over the standard swap rate in the same currency and with the same tenor. Euro-denominated corporate bonds are typically priced vs. a euro interest rate swap benchmark. |\n| Z-spread | Zero-volatility spread, a constant yield spread over a government (or interest rate swap) spot curve used to derive the term structure of credit spreads for an issuer. |\n| Option-adjusted spread | The Z-spread adjusted for the value of an embedded call option. |",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "suer. |\n| Option-adjusted spread | The Z-spread adjusted for the value of an embedded call option. |\n\n[Figure: Example 9]",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "A 1.5% semiannual coupon, US dollar–denominated bond was issued by PT Indonesia Infrastructure Finance (IIF) three years ago. Currently, the bond has two years remaining to maturity and is trading at a price of 100.45. The two-year, 0.75% semiannual payment government benchmark bond is trading at a price of 100.750.\n\nThe government spot rates (stated as effective annual rates) are as follows:\n\n| Maturity | Spot Rate |\n| --- | --- |\n| 6M | 0.127% |\n| 12M | 0.249% |\n| 18M | 0.314% |\n| 24M | 0.373% |\n\n• Calculate the G-spread for the IIF bond.\n\n• Calculate the Z-spread for the IIF bond.\n\nSolution to 1:\n\nThe G-spread is the yield spread in basis points over an actual or interpolated government bond. The yield-to-maturity for the IIF bond is 1.271%:",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ts over an actual or interpolated government bond. The yield-to-maturity for the IIF bond is 1.271%:\n\n $[(100.45=(0.75)/(( 1 + r )^1)+(0.75)/(( 1 + r )^2)+(0.75)/(( 1 + r )^3)+(100.75)/(( 1 + r )^4).); (r=0.006357×2=0.01271.)]$ \n\nThe yield-to-maturity for the relevant government benchmark bond is 0.373%:\n\n $[(100.75=(0.375)/(( 1 + r )^1)+(0.375)/(( 1 + r )^2)+(0.375)/(( 1 + r )^3)+(100.375)/(( 1 + r )^4).); (r=0.002618×2=0.005235.)]$ \n\nTherefore, the G-spread is 0.01271 – 0.005235 = 75 bps.\n\nSolution to 2:\n\nThe Z-spread is a constant yield spread over a government spot or interest rate swap curve.\n\nThe Z-spread for the IIF bond is the value of Z that solves the following equation, using the government spot rates provided:",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "bond is the value of Z that solves the following equation, using the government spot rates provided:\n\n $[(PV=(P M T)/((1 + z_1 + Z)^1)+(P M T)/((1 + z_2 + Z)^2)+⋯+(P M T + F V)/((1 + z_N + Z)^N).); (); (100.45=(0.75)/(( 1 + 0.00127 + Z )^1)+(0.75)/(( 1 + 0.00249 + Z )^2)+(0.75)/(( 1 + 0.00314 + Z )^3)+(100.75)/(( 1 + 0.00373 + Z )^4).)]$ \n\nThe Solver add-in for Microsoft Excel finds Z = 0.00268, or 27 bps, by setting the price (sum of present values of cash flows) equal to 100.45 as the objective and Z as the change variable. Please refer to the candidate learning ecosystem online for a spreadsheet demonstrating the calculation in the downloadable Excel workbook. \n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "readsheet demonstrating the calculation in the downloadable Excel workbook. \n\n[Figure: Question Set]\n\n• Each of the five items below is a risk of investing in fixed-income instruments. For each, identify the component of yield-to-maturity that provides compensation for that risk: benchmark or spread. \n\n• Credit\n\n• Expected Real Rate\n\n• Taxation \n\n• Expected Inflation Rate\n\n• Liquidity\n\n| Benchmark | Spread |\n| --- | --- |\n|  |  |\n|  |  |\n|  |  |\n\nSolution:\n\n| Benchmark | Spread |\n| --- | --- |\n| Expected Real Rate | Credit Risk |\n| Expected Inflation Rate | Taxation Risk |\n|  | Liquidity Risk |\nThe two components of yield—the benchmark and the spread—allow us to distinguish macroeconomic and microeconomic factors.",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "yield—the benchmark and the spread—allow us to distinguish macroeconomic and microeconomic factors.\n\nThe benchmark yield captures the macroeconomic factors: the expected rate of inflation in the currency in which the bond is denominated, general economic growth and the business cycle, foreign exchange rates, and the impact of monetary and fiscal policy. Changes in those factors impact all bonds in the market.\n\nThe yield spread captures the microeconomic factors specific to the bond issuer and the bond itself: credit risk, liquidity and trading in comparable securities, and the tax status of the bond.\n\n• A Mexican corporate non-callable bond matures in three years and has an annual coupon of 5.5%. The government spot rates (stated as effective annual rates) are as follows:",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "annual coupon of 5.5%. The government spot rates (stated as effective annual rates) are as follows:\n\n| Government Spot Rates |\n| --- |\n| Maturity | Spot Rate |\n| 1Y | 2.98% |\n| 2Y | 3.48% |\n| 3Y | 4.00% |\nUsing the provided spot rates and a Z-spread of 378 bps, calculate the price of the Mexican corporate bond.\n\nSolution:\n\nThe price of the bond is 94.20.\n\n $P V = (P M T)/((1 + z_1 + Z)^1) + (P M T)/((1 + z_2 + Z)^2) + ⋯ + (P M T + F V)/((1 + z_N + Z)^N) .$ \n\n $P V = (5.5)/(( 1 + 0.0298 + 0.0378 )^1) + (5.5)/(( 1 + 0.0348 + 0.0378 )^2) + (105.5)/(( 1 + 0.04 + 0.0378 )^3) .$ \n\n $P V = 94.20.$ \n\nUse the information provided for Questions 3 and 4.\n\nA fixed-income analyst has compiled the following statistics for three corporate bonds issued by companies domiciled in three different countries.",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ing statistics for three corporate bonds issued by companies domiciled in three different countries.\n\n| Bond | Yield-to-Maturity | Applicable Swap Rate |\n| --- | --- | --- |\n| A | 13.379% | 12.419% |\n| B | 8.121% | 6.527% |\n| C | 5.406% | 4.184% |\n\n• Which bond most likely has the greatest credit risk? \n\n• Bond A\n\n• Bond B\n\n• Bond C\n\nSolution:\n\nB is correct. As a “bottom-up” or issuer-specific risk factor, credit risk is a component of a yield spread. To estimate which bond most likely has the greatest credit risk, we calculate the I-spread, or the yield spread for a bond over a swap rate for the same currency and tenor.",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 87,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ulate the I-spread, or the yield spread for a bond over a swap rate for the same currency and tenor.\n\n| Bond | Yield-to-Maturity | Applicable Swap Rate | I-Spread |\n| --- | --- | --- | --- |\n| A | 13.379% | 12.419% | 96 bps |\n| B | 8.121% | 6.527% | 159 bps |\n| C | 5.406% | 4.184% | 122 bps |\n\n• Assume that the issuers of Bonds A, B, and C are comparable in terms of credit risk and that the bonds have similar liquidity and tax characteristics. Based solely on the information provided, which bond might offer an investor the least relative value? \n\n• Bond A\n\n• Bond B\n\n• Bond C\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 88,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "ich bond might offer an investor the least relative value? \n\n• Bond A\n\n• Bond B\n\n• Bond C\n\nSolution:\n\nA is correct. If the bonds are judged to be comparable in all material respects, then the least (most) relative value corresponds to the bond with the lowest (highest) spread. At 96 bps, Bond A has the lowest spread and thus the least attractive valuation to an investor.\n\n• Match the following characteristics to on-the-run and off-the-run bonds: \n\n• Seasoned government bonds\n\n• Most recently issued government bonds\n\n• Has a coupon rate below or above the current market discount rate for that maturity\n\n• Has a coupon rate closest to the current market discount rate for that maturity\n\n• Trades at slightly lower yields-to-maturity compared to bonds with the same or a similar time-to-maturity",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 89,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  },
+  {
+    "text": "s at slightly lower yields-to-maturity compared to bonds with the same or a similar time-to-maturity\n\n• Trades at slightly higher yields-to-maturity compared to bonds with the same or a similar time-to-maturity\n\nSolution:\n\n| On-the-Run | Off-the-Run |\n| --- | --- |\n| Most recently issued government bonds | Seasoned government bonds |\n| Has a coupon rate closest to the current market discount rate for that maturity | Has a coupon rate below or above the current market discount rate for that maturity |\n| Trades at slightly lower yields-to-maturity compared to bonds with the same or a similar time-to-maturity | Trades at slightly higher yields-to-maturity compared to bonds with the same or a similar time-to-maturity |",
+    "sectionPath": "Learning Outcome > 4.2. Yield Spreads over the Benchmark Yield Curve > The G-Spread and Z-Spread",
+    "chunkIndex": 90,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds"
+  }
+]

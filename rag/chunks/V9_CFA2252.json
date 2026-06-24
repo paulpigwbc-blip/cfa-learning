@@ -1,0 +1,1433 @@
+[
+  {
+    "text": "Research has demonstrated that when people face complex decisions, they often rely on basic judgments and preferences to simplify the situation rather than acting completely rationally. Although such approaches are quick and intuitively appealing, they may lead to suboptimal outcomes. In contrast to this body of research, traditional economic and financial theory generally assumes that individuals act rationally by considering all available information in the decision-making process, leading them to optimal outcomes and supporting the efficiency of markets. Behavioral finance challenges these assumptions by incorporating research on how individuals and markets actually behave. In this reading, we explore a foundational concept of behavioral finance: behavioral biases. Investment professionals may be able to improve economic outcomes by understanding these biases, recognizing them in themselves and others, and learning strategies to mitigate them.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "g these biases, recognizing them in themselves and others, and learning strategies to mitigate them.\n\nThe reading proceeds as follows. Section 2 describes and broadly characterizes behavioral biases. Sections 3 and 4 discuss specific behavioral biases within two broad categories: cognitive errors and emotional biases. The discussion includes a description of each bias, potential consequences, and guidance on detecting and mitigating the effects of the bias. Section 5 discusses market anomalies, which are essentially aggregate expressions of individual biases among financial market participants. A summary and practice problems conclude the reading.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare and contrast cognitive errors and emotional biases\nIn general, behavioral biases come in two forms: faulty cognitive reasoning, known as cognitive errors, and those based on feelings or emotions, known as emotional biases. Both forms of bias, regardless of their source, may cause decisions to deviate from what is assumed by traditional finance theory.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 2,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "of their source, may cause decisions to deviate from what is assumed by traditional finance theory.\n\nCognitive errors can often be corrected or eliminated through better information, education, and advice. Emotional biases, on the other hand, are harder to correct because they stem from impulses and intuitions. They arise spontaneously rather than through conscious effort and may even be undesired to the individual feeling them. Thus, it is often possible only to recognize an emotional bias and adapt to it. The cognitive–emotional distinction will help us determine when and how to adjust for behavioral biases in financial decision making.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 3,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "on will help us determine when and how to adjust for behavioral biases in financial decision making.\n\nResearchers have identified numerous behavioral biases. This reading does not attempt to catalog all of them. Rather, it discusses some of the more publicized and recognized biases within the cognitive–emotional framework. Additionally, we limit our focus to gauging the presence or absence—not the magnitude—of each bias discussed. That is, we will not try to measure how strongly the bias is exhibited, but rather we will describe the behavioral bias, its potential consequences, and the detection of and correction for the behavioral bias. In detecting a bias, we will identify statements or thought processes that may indicate the bias. Diagnostic tests of varying degrees of complexity are available to detect biases but are beyond the scope of this reading.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 4,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "rying degrees of complexity are available to detect biases but are beyond the scope of this reading.\n\nFinally, the individuals of interest in this reading are “financial market participants” (FMPs) engaged in financial decision making. These include both individual investors and financial services professionals.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 5,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ discuss commonly recognized behavioral biases and their implications for financial decision making\nWe classify cognitive errors into two categories: “belief perseverance biases” and “processing errors.”\n\nBelief perseverance is the tendency to cling to one’s previously held beliefs by committing statistical, information-processing, or memory errors. The belief perseverance biases discussed are conservatism, confirmation, representativeness, illusion of control, and hindsight.\n\nProcessing errors describe how information may be processed and used illogically or irrationally in financial decision making. The processing errors discussed are anchoring and adjustment, mental accounting, framing, and availability.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Belief perseverance biases result from the mental discomfort that occurs when new information conflicts with previously held beliefs or cognitions, known as cognitive dissonance. To resolve this discomfort, people may ignore or modify conflicting information and consider only information that confirms their existing beliefs or thoughts.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases",
+    "chunkIndex": 7,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Conservatism bias is a belief perseverance bias in which people maintain their prior views or forecasts by inadequately incorporating new, conflicting information. In Bayesian terms, they tend to overweight their prior probability of the event and underweight the new information, resulting in revised beliefs about probabilities and outcomes that underreact to the new information.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.1. Conservatism Bias",
+    "chunkIndex": 8,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of conservatism bias, FMPs may do the following:\n\n• Maintain or be slow to update a view or a forecast, even when presented with new information; and\n\n• Maintain a prior belief rather than deal with the mental stress of updating beliefs given complex data. This behavior relates to an underlying difficulty in processing new information.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.1. Conservatism Bias > 3.1.1.1. Consequences of Conservatism Bias",
+    "chunkIndex": 9,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The effect of conservatism bias may be corrected for or reduced by properly analyzing and weighting new information. The first step is to be aware that a bias exists, especially about information that is technical, abstract, and/or statistical, because the cognitive cost involved in processing those forms of information is higher than for other types.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.1. Conservatism Bias > 3.1.1.2. Detection of and Guidance for Overcoming Conservatism Bias",
+    "chunkIndex": 10,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "the cognitive cost involved in processing those forms of information is higher than for other types.\n\nWhen new information is presented, the FMP should ask such questions as, “How does this information change my forecast?” or “What effect does this information have on my forecast?” FMPs should conduct careful analysis incorporating the new information and then respond appropriately. This updating of prior beliefs in light of new information is consistent with the tenets of Bayes’ Rule, in which updated probabilities are derived by systematically combining previous estimates and new information.\n\nIf information is difficult to interpret or understand, FMPs should seek guidance from someone who can either explain how to interpret the information or can explain its implications.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.1. Conservatism Bias > 3.1.1.2. Detection of and Guidance for Overcoming Conservatism Bias",
+    "chunkIndex": 11,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Confirmation bias refers to the tendency to look for and notice what confirms prior beliefs and to ignore or undervalue whatever contradicts them. A response to cognitive dissonance, confirmation bias reflects a predisposition to justify to ourselves what we want to believe.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias",
+    "chunkIndex": 12,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "onance, confirmation bias reflects a predisposition to justify to ourselves what we want to believe.\n\nMost experienced private wealth advisers have dealt with a client who conducts some research and insists on adding a particular investment to the portfolio. The client may insist on continuing to hold the investment, even when the adviser recommends otherwise, because the client’s follow-up research seeks only information that confirms his belief that the investment is still a good value. The confirmation bias is not limited to individual investors; all FMPs should be wary of the potential confirmation biases within themselves.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias",
+    "chunkIndex": 13,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ndividual investors; all FMPs should be wary of the potential confirmation biases within themselves.\n\n[Figure: Example 1]\nConfirmation BiasA portfolio manager at Sarter Investment Advisors recommended shares of Real Media Inc., a hypothetical television production and distribution company, largely on the basis of compelling analytical and valuation work from a top equity research analyst. Sarter’s clients have owned the shares for several years.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias",
+    "chunkIndex": 14,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "n work from a top equity research analyst. Sarter’s clients have owned the shares for several years.\n\nRecently, the shares have underperformed significantly as a result of the company missing analysts’ earnings estimates and also in response to executive management turnover. The portfolio manager’s colleagues believe this underperformance is a result of Real Media losing market share to a competitor with superior technology and distribution. The competitor is publicly traded, but Sarter’s portfolio managers and analysts have not done research on it.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias",
+    "chunkIndex": 15,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "titor is publicly traded, but Sarter’s portfolio managers and analysts have not done research on it.\n\nAfter another poor earnings release from Real Media, the portfolio manager speaks with the equity research analyst whose work was the primary source of the investment. The equity research analyst, who maintains a buy rating on the stock, believes that Real Media is now a more compelling investment than ever because its share price has fallen while its earnings estimates remain unchanged. As a result of the conversation, the portfolio manager feels reassured and holds the position.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias",
+    "chunkIndex": 16,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "nged. As a result of the conversation, the portfolio manager feels reassured and holds the position.\n\nThe portfolio manager is subject to confirmation bias. Rather than speaking with a research analyst who has a sell rating on the stock or conducting research on the competitor to consider a different perspective, the portfolio manager speaks with someone who has an opinion she already shares.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias",
+    "chunkIndex": 17,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of confirmation bias, FMPs may do the following:\n\n• Consider only the positive information about an existing investment while ignoring any negative information about the investment.\n\n• Develop screening criteria while ignoring information that either refutes the validity of the criteria or supports other criteria. As a result, some good investments that do not meet the screening criteria may be ignored, and conversely, some bad investments that do meet the screening criteria may be made.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias > 3.1.2.1. Consequences of Confirmation Bias",
+    "chunkIndex": 18,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ay be ignored, and conversely, some bad investments that do meet the screening criteria may be made.\n\n• Under-diversify portfolios. FMPs may become convinced of the value of a single company’s stock. They ignore negative news, and they gather and process only information confirming that the company is a good investment. They build a larger position than appropriate and hold an under-diversified portfolio.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias > 3.1.2.1. Consequences of Confirmation Bias",
+    "chunkIndex": 19,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "d investment. They build a larger position than appropriate and hold an under-diversified portfolio.\n\n• Hold a disproportionate amount of their investment assets in their employing company’s stock, because they believe in their company and are convinced of its favorable prospects. Favorable information is cited, and unfavorable information is ignored. If the employee were to acknowledge unfavorable information, the associated mental discomfort might make work very difficult for the employee.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias > 3.1.2.1. Consequences of Confirmation Bias",
+    "chunkIndex": 20,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The effect of confirmation bias may be corrected for or reduced by actively seeking out information that challenges existing beliefs.\n\nAnother useful step is to corroborate an investment decision. For example, if investment selections are based on criteria confirming an existing belief, such as stocks breaking through 52-week highs, it is usually advisable to corroborate that decision with research from another perspective or source (e.g., fundamental research on the company, industry, or sector).",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.2. Confirmation Bias > 3.1.2.2. Detection of and Guidance for Overcoming Confirmation Bias",
+    "chunkIndex": 21,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Representativeness bias refers to the tendency to classify new information based on past experiences and classifications. New information may resemble or seem representative of familiar elements already classified, but in reality, it can be very different. In these instances, the classification reflex can deceive, producing an incorrect understanding that biases all future thinking about the information. Base-rate neglect and sample-size neglect are two types of representativeness bias that apply to FMPs.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.3. Representativeness Bias",
+    "chunkIndex": 22,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "se-rate neglect and sample-size neglect are two types of representativeness bias that apply to FMPs.\n\nIn base-rate neglect, a phenomenon’s rate of incidence in a larger population—its base rate—is neglected in favor of specific information. The specific, individual information may be misleading relative to the more appropriate base rate or general information. FMPs often follow this erroneous path because diligent research is often conducted on an individual security or strategy, leading FMPs to overlook or ignore general information about the “class” to which an investment belongs, such as an industry, sector, or geography.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.3. Representativeness Bias",
+    "chunkIndex": 23,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "rmation about the “class” to which an investment belongs, such as an industry, sector, or geography.\n\nA second type of representativeness bias is sample-size neglect, in which FMPs incorrectly assume that small sample sizes are representative of populations. Individuals prone to sample-size neglect are quick to treat properties reflected in small samples as properties that accurately describe large pools of data, overweighting the information in the small sample.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.3. Representativeness Bias",
+    "chunkIndex": 24,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ies that accurately describe large pools of data, overweighting the information in the small sample.\n\n[Figure: Example 2]\nRepresentativeness BiasJacques Verte is evaluating the future prospects of APM Company, a large auto parts manufacturer having some difficulties. During the last 50 years, very few auto part manufacturers have failed, even during periods of difficulty. A number of recent headlines have highlighted APM’s business and financial difficulties, however, with some commentators suggesting that APM may go out of business.\n\n• Which of the following scenarios is more likely? Explain why.\n\n• APM will solve its difficulties.\n\n• APM will go out of business.",
+    "sectionPath": "Learning Outcome > 3.1. Belief Perseverance Biases > 3.1.3. Representativeness Bias",
+    "chunkIndex": 25,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Scenario A is more likely. The base rate, based on 50 years of data, is that more auto parts companies survive difficult times than fail. Thus, it is more likely that APM will solve its difficulties than go out of business.\n\n• If Verte is subject to representativeness bias, is he more likely to classify APM into A or B? Explain why.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 26,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "If Verte is subject to representativeness bias, he is likely to choose Scenario B, predicting that the company will go out of business because of the headlines he has read. In classifying APM as likely to go out of business, Verte would be guilty of base-rate neglect by ignoring the low base rate of auto parts manufacturers failing even during times of difficulty.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 27,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of representativeness bias, FMPs may do the following:\n\n• Adopt a view or a forecast based almost exclusively on individual, specific information or a small sample; and\n\n• Update beliefs using simple classifications rather than deal with the mental stress of updating beliefs given the high cognitive costs of complex data.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.3.1. Consequences of Representativeness Bias",
+    "chunkIndex": 28,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "When FMPs sense that base-rate or sample-size neglect may be a problem, they should ask the following question: “What is the probability that X (the investment under consideration) belongs to Group A (the group it resembles or is considered representative of) versus Group B (the group it is statistically more likely to belong to)?” This question, or a similar question, will help FMPs think through whether they are failing to consider base-rate probabilities or neglecting the law of small numbers and thus inaccurately assessing a particular situation. It may be necessary to do more research to obtain base-rate information and/or widen the sample size of observations.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.3.2. Detection of and Guidance on Overcoming Representativeness Bias",
+    "chunkIndex": 29,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "In illusion of control bias, people tend to believe that they can control or influence outcomes when, in fact, they cannot. Many researchers have uncovered situations where people perceived themselves as possessing more control than they did, inferred causal connections where none existed, or displayed surprisingly great certainty in their predictions for the outcomes of chance events. A classic example is that people prefer choosing their own lottery numbers over random numbers selected for them.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.4. Illusion of Control Bias",
+    "chunkIndex": 30,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "mple is that people prefer choosing their own lottery numbers over random numbers selected for them.\n\n[Figure: Example 3]\nIllusion of Control BiasAdelia Scott is a wealth adviser at Sarter Investment Advisors (Sarter), an investment advisory firm for high-net-worth individuals. Scott meets with a client who has 30% of his account in shares of his employer’s stock. The client is not subject to any employee holding requirement.\n\nPrior meeting notes indicate that the client initially agreed to diversify the concentrated position over a five-year period. Scott recommends a faster schedule, however, based on recent research indicating that the company’s future growth prospects have considerably worsened as a result of industry trends and macroeconomic conditions.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.4. Illusion of Control Bias",
+    "chunkIndex": 31,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "th prospects have considerably worsened as a result of industry trends and macroeconomic conditions.\n\nWhen presented with this information, the client is reluctant to change his diversification plan, citing the company’s history of double-digit growth and his belief that this rate of growth will continue for the foreseeable future. The client remarks, “Trust me, my team and I are not going to let those forecasts you’re citing come true.”\n\nThe client is subject to illusion of control bias. He is unwilling to believe Scott’s opinion because he believes that he and his team can control the company’s performance and stock price.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.4. Illusion of Control Bias",
+    "chunkIndex": 32,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of illusion of control bias, FMPs may do the following:\n\n• Inadequately diversify portfolios. Research has found that some investors prefer to invest in companies that they feel they have control over, such as the companies they work for, leading them to hold concentrated positions. In fact, most investors have little or no control over the companies they work for. If the company performs poorly, these investors may experience both the loss of employment and investment losses.\n\n• Trade more than is prudent. Researchers have found that portfolio turnover is negatively correlated with investment returns.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.4. Illusion of Control Bias > 3.1.4.1. Consequences of Illusion of Control",
+    "chunkIndex": 33,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "nt. Researchers have found that portfolio turnover is negatively correlated with investment returns.\n\n• Construct financial models and forecasts that are overly detailed. FMPs may require detailed models before making an investment decision, believing that forecasts from these models control uncertainty. Although a greater understanding of an investment, issuer, or industry is often useful, increased model complexity does not control the inherent risk and uncertainty of investment outcomes.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.4. Illusion of Control Bias > 3.1.4.1. Consequences of Illusion of Control",
+    "chunkIndex": 34,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The first and most basic idea that investors need to recognize is that investing is a probabilistic activity. Even the largest investment management firms have little control over the outcomes of the investments they make. Companies are subject to macroeconomic and industry forces, as well as the actions of competitors, customers, and suppliers.\n\nSecond, it is advisable to seek contrary viewpoints. As you contemplate a new investment, take a moment to think about considerations that might weigh against making the investment. Ask yourself: What are the downside risks? What might go wrong? When will I sell? It is often useful to speak with someone who has an opposing view, such as an equity research analyst with a sell rating on the subject stock.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.4. Illusion of Control Bias > 3.1.4.2. Detection of and Guidelines for Overcoming Illusion of Control Bias",
+    "chunkIndex": 35,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Hindsight bias refers to believing past events as having been predictable and reasonable to expect. This behavior results from the obvious fact that outcomes that did occur are more readily evident than outcomes that did not. Similarly, people tend to remember their own predictions of the future as more accurate than they actually were because they are biased by the knowledge of what actually occurred. Poorly reasoned decisions with positive results may be remembered as brilliant tactical moves, and poor results of well-reasoned decisions may be described as avoidable mistakes.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.5. Hindsight Bias",
+    "chunkIndex": 36,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "tactical moves, and poor results of well-reasoned decisions may be described as avoidable mistakes.\n\n[Figure: Example 4]\nHindsight BiasBeverly Bolo, an analyst at an investment advisory firm, is giving a presentation to clients that, among other topics, explains the firm’s investment results during past macroeconomic downturns. In the presentation, Bolo points out that the “occurrence of the last recession was obvious upon inspection of the yield curve and other leading indicators eight months before the downturn started.”",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.5. Hindsight Bias",
+    "chunkIndex": 37,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "nspection of the yield curve and other leading indicators eight months before the downturn started.”\n\nBolo’s comment exhibits hindsight bias. Recessions, like any other event, appear obvious in hindsight but are hardly ever accurately predicted. Bolo could augment her remarks by exploring how often these leading indicators suggested that a recession is imminent against how often a recession subsequently occurred.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.5. Hindsight Bias",
+    "chunkIndex": 38,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of hindsight bias, FMPs may do the following:\n\n• Overestimate the degree to which they correctly predicted an investment outcome, or the predictability of an outcome generally. This bias is closely related to overconfidence bias, which is discussed later in the reading.\n\n• Unfairly assess money manager or security performance. Based on the ability to look back at what has taken place in securities markets, performance is compared against what has happened as opposed to expectations at the time the investment was made.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.5. Hindsight Bias > 3.1.5.1. Consequences of Hindsight Bias",
+    "chunkIndex": 39,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Once understood, hindsight bias should be recognizable. FMPs should ask such questions as, “Am I re-writing history or being honest with myself about the mistakes I made?”\n\nTo guard against hindsight bias, FMPs should carefully record their investment decisions and key reasons for making those decisions in writing at or around the time the decision is made. Consulting these written records rather than memory will often produce a far more accurate examination of past decisions.",
+    "sectionPath": "Learning Outcome > Solution: > 3.1.5. Hindsight Bias > 3.1.5.2. Detection of and Guidelines for Overcoming Hindsight Bias",
+    "chunkIndex": 40,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Processing errors refer to information being processed and used illogically or irrationally. As opposed to belief perseverance biases, processing errors are less related to errors of memory or in assigning and updating probabilities; rather, they relate more closely to flaws in how information itself is processed.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors",
+    "chunkIndex": 41,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Anchoring and adjustment bias refers to relying on an initial piece of information to make subsequent estimates, judgments, and decisions. When required to estimate a value with unknown magnitude, people generally begin with some initial default number—an “anchor”—which they then adjust up or down. Regardless of how the initial anchor was chosen, people tend to adjust their anchors insufficiently and produce end approximations that are, consequently, biased. Anchoring and adjustment bias is closely related to conservatism bias. Bayes Rule again provides guidance for how new information should be incorporated into changing prior beliefs.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.1. Anchoring and Adjustment Bias",
+    "chunkIndex": 42,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "again provides guidance for how new information should be incorporated into changing prior beliefs.\n\n[Figure: Example 5]\nAnchoring and Adjustment BiasAiden Smythe is an equity research analyst at a brokerage firm. Smythe covers Industrial Lift Plc, a company that manufactures construction machinery. The company’s business is sensitive to macroeconomic conditions, particularly non-residential construction activity. Last year, Industrial Lift reported £1.00 in EPS amid mostly strong non-residential construction activity levels. Smythe is updating his EPS estimate for this year. Non-residential construction activity has severely declined in the last two months, and some economists fear that a recession is likely. As a result, Smythe forecasts that EPS will fall 10% from the prior-year level, publishing a £0.90 estimate for the year.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.1. Anchoring and Adjustment Bias",
+    "chunkIndex": 43,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "orecasts that EPS will fall 10% from the prior-year level, publishing a £0.90 estimate for the year.\n\nSmythe’s estimate exhibits anchoring and adjustment. Smythe’s anchor is the prior year’s EPS of £1.00, despite the possibility of a material change in underlying conditions.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.1. Anchoring and Adjustment Bias",
+    "chunkIndex": 44,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of anchoring and adjustment bias, FMPs may stick too closely to their original estimates when learning new information. This mindset is not limited to downside adjustments; the same phenomenon occurs with upside adjustments as well.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.1. Anchoring and Adjustment Bias > 3.2.1.1. Consequences of Anchoring and Adjustment Bias",
+    "chunkIndex": 45,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The primary action FMPs can take is consciously asking questions that may reveal an anchoring and adjustment bias. Examples of such questions include, “Am I holding onto this stock based on rational analysis, or am I trying to attain a price that I am anchored to, such as the purchase price or a high water mark?” and “Am I making this forecast based on previously observed quantities or based on future expected conditions?”",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.1. Anchoring and Adjustment Bias > 3.2.1.2. Detection of and Guidelines for Overcoming Anchoring and Adjustment Bias",
+    "chunkIndex": 46,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "aking this forecast based on previously observed quantities or based on future expected conditions?”\n\nIt is important to remember that a company’s revenues and earnings for a given period reflect conditions in that period. If the conditions in the future differ from the past, revenues and earnings will likely differ as well, sometimes radically. Similarly, security prices reflect investors’ perception of the future at a given point in time; a given investor’s cost basis, past market levels, and other conditions based in the past are often irrelevant. FMPs should look at the basis for any investment recommendation to see whether it is anchored to previous estimates or some “default” number.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.1. Anchoring and Adjustment Bias > 3.2.1.2. Detection of and Guidelines for Overcoming Anchoring and Adjustment Bias",
+    "chunkIndex": 47,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Mental accounting bias refers to mentally dividing money into “accounts” that influence decisions, even though money is fungible (Thaler 1980). Despite traditional finance theory assuming that FMPs consider their entire portfolio holistically in a risk–return context, Statman (1999, 2008) contends that the difficulty individuals have in addressing the interaction of different investments leads to mental accounting: Investors construct portfolios in a layered pyramid format, with each layer addressing a specific financial goal.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.2. Mental Accounting Bias",
+    "chunkIndex": 48,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "struct portfolios in a layered pyramid format, with each layer addressing a specific financial goal.\n\n[Figure: Example 6]\nMental Accounting BiasKendra Liu, an individual investor, owns shares in New Horizons Ltd., a pharmaceutical company. A drug in that company’s research and development pipeline unexpectedly succeeds in a clinical trial, resulting in the shares doubling overnight. Liu sells half of her position in New Horizons and uses the proceeds to purchase shares of Cutting Edge Ltd., a small-cap biotechnology company. Liu believes that an investment in Cutting Edge is a “high-risk, high-reward bet” that could result in a total loss, but she is comfortable making the investment because she is using the proceeds from the sale of New Horizons Ltd., money that she did not expect to have anyway.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.2. Mental Accounting Bias",
+    "chunkIndex": 49,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "using the proceeds from the sale of New Horizons Ltd., money that she did not expect to have anyway.\n\nLiu’s investment in Cutting Edge exhibits mental accounting bias. She has sorted the gains from New Horizons into a mental account based on its source, even though the money is fungible. Liu should invest the proceeds in a manner consistent with a holistic portfolio strategy.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.2. Mental Accounting Bias",
+    "chunkIndex": 50,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of mental accounting bias, FMPs may do the following:\n\n• Neglect opportunities to reduce risk by combining assets with low correlations. Offsetting positions across various portfolio layers or mental accounts can lead to suboptimal aggregate performance.\n\n• Irrationally distinguish between returns derived from income and those derived from capital appreciation. Although many investors feel the need to preserve principal, they focus on the idea of spending income that the principal generates. As a result, many FMPs chase income streams, unwittingly risking principal in the process.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.2. Mental Accounting Bias > 3.2.2.1. Consequences of Mental Accounting Bias",
+    "chunkIndex": 51,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "enerates. As a result, many FMPs chase income streams, unwittingly risking principal in the process.\n\n• Irrationally bifurcate wealth or a portfolio into investment principal and investment returns. Some FMPs may believe that greater risk can be taken with returns (from either income or capital appreciation) than the principal initially contributed. A common euphemism for this scenario, from the casino world, is “playing with house money.”",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.2. Mental Accounting Bias > 3.2.2.1. Consequences of Mental Accounting Bias",
+    "chunkIndex": 52,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "An effective way to detect and overcome mental accounting behavior is to recognize its drawbacks. The primary drawback is that correlations between investments are not considered, leading to unintentional risk taking. FMPs should go through the exercise of combining all of their assets onto one spreadsheet (without headings or account labels) to see the holistic asset allocation. This exercise often produces information that is surprising when seen as a whole, such as higher cash balances than expected. The logical next step would be to create a portfolio strategy taking all assets into consideration.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.2. Mental Accounting Bias > 3.2.2.2. Detection of and Guidelines for Overcoming Mental Accounting Bias",
+    "chunkIndex": 53,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Framing bias is an information-processing bias in which a person answers a question differently based on the way in which it is asked or framed. It is often possible to frame a given decision problem in more than one way.\n\nFor example, a situation may be presented within a gain context (one in four start-up companies succeed) or within a loss context (three out of four start-ups fail). Given the first frame, an FMP may adopt a positive outlook and make venture capital investments. Given the second frame, the FMP might not.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias",
+    "chunkIndex": 54,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "a positive outlook and make venture capital investments. Given the second frame, the FMP might not.\n\nNarrow framing occurs when people evaluate information based on a narrow frame of reference—that is, losing sight of the big picture in favor of one or two specific points. For example, an investor might focus solely on a company’s executive management team, overlooking or even dismissing other important properties such as industry characteristics, fundamental performance, and valuation.\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias",
+    "chunkIndex": 55,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Decision-making frames are quite prevalent in the context of investor behavior. Risk tolerance questionnaires can demonstrate how framing bias may occur in practice and how FMPs should be aware of its effects.\n\nSuppose an investor is to take a risk tolerance questionnaire for the purpose of determining which “risk category” she is in. The risk category will determine asset allocations and the appropriate types of investments. The following information is provided to each questionnaire taker:",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias > Effects of Framing Bias",
+    "chunkIndex": 56,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "appropriate types of investments. The following information is provided to each questionnaire taker:\n\nOver a 10-year period, Portfolio ABC has averaged an annual return of 10% with an annual standard deviation of 16%. Assuming a normal return distribution, in a given year there is a 67% probability that the return will fall within one standard deviation of the mean, a 95% probability that the return will fall within two standard deviations of the mean, and a 99.7% probability that the return will fall within three standard deviations of the mean. Thus, there is a 67% chance that the return earned by Portfolio ABC will be between −6% and 26%, a 95% chance that the return will be between −22% and 42%, and a 99.7% chance that the return will be between −38% and 58%.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias > Effects of Framing Bias",
+    "chunkIndex": 57,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "eturn will be between −22% and 42%, and a 99.7% chance that the return will be between −38% and 58%.\n\nThe following two questions focus on hypothetical Portfolio ABC, DEF, and XYZ. The risk and return for each portfolio are the same in each of the two questions, but the presentation of information differs.\n\n• Based on the following chart, which investment portfolio fits your risk tolerance and desire for long-term return? \n\n| Portfolio | 95% Probability Return Range | 10-Year Average Return |\n| --- | --- | --- |\n| XYZ | 0.5% to 6.5% | 3.5% |\n| DEF | −18.0% to 30.0% | 6.0% |\n| ABC | −22.0% to 42.0% | 10.0% |\n\n• Based on the following chart, which investment portfolio fits your risk tolerance and desire for long-term return?",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias > Effects of Framing Bias",
+    "chunkIndex": 58,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ollowing chart, which investment portfolio fits your risk tolerance and desire for long-term return?\n\n| Portfolio | 10-Year Average Return | Standard Deviation of Returns |\n| --- | --- | --- |\n| XYZ | 3.5% | 1.5% |\n| DEF | 6.0% | 12.0% |\n| ABC | 10.0% | 16.0% |",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias > Effects of Framing Bias",
+    "chunkIndex": 59,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "f Returns |\n| --- | --- | --- |\n| XYZ | 3.5% | 1.5% |\n| DEF | 6.0% | 12.0% |\n| ABC | 10.0% | 16.0% |\n\nAn investor may choose different portfolios when asked Question 1 compared with Question 2. Portfolio XYZ may appear more attractive in the first question, which uses two standard deviations to define the range of returns and show the risk, than in the second, which shows only the standard deviations. Also, in the second question, the returns are presented first and the measure of risk second. Thus, how questions are framed and the order in which they are presented can significantly affect how they are answered. FMPs should be acutely aware of how framing can affect investment choices.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias > Effects of Framing Bias",
+    "chunkIndex": 60,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of framing bias, FMPs may do the following:\n\n• Misidentify risk tolerances because of how questions about risk tolerance were framed, becoming more risk-averse when presented with a gain frame of reference and more risk-seeking when presented with a loss frame of reference. This misidentification may result in suboptimal portfolios.\n\n• Focus on short-term price fluctuations, which may result in long-run considerations being ignored in the decision-making process.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias > 3.2.3.1. Consequences of Framing Bias",
+    "chunkIndex": 61,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Framing bias is detected by asking such questions as, “Is the decision the result of focusing on a net gain or net loss position?” As discussed earlier, an investor who has framed the decision as a potential net loss is more likely to select a riskier investment; if the decision is framed as a potential net gain, however, the investor is more likely to go with a less risky investment. When making decisions, FMPs should try to eliminate any reference to gains and losses already incurred. Instead, they should focus on the future prospects of an investment and try to be as neutral and open-minded as possible when interpreting investment-related situations.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.3. Framing Bias > 3.2.3.2. Detection of and Guidelines for Overcoming Framing Bias",
+    "chunkIndex": 62,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Availability bias is an information-processing bias in which people estimate the probability of an outcome or the importance of a phenomenon based on how easily information is recalled. Various sources of availability bias exist; the four most applicable to FMPs are retrievability, categorization, narrow range of experience, and resonance.\n\nRetrievability: If an answer or idea comes to mind more quickly than another answer or idea, the first answer or idea will likely be chosen as correct even if it is not the reality.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias",
+    "chunkIndex": 63,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "er or idea, the first answer or idea will likely be chosen as correct even if it is not the reality.\n\nCategorization: When solving problems, people gather information from what they perceive as relevant search sets. Different problems require different search sets, which are often based on familiar categorizations. If it is difficult to come up with a search set, because the object of the search is difficult to characterize, the estimated probability of an event may be biased.\n\nNarrow Range of Experience: When making an estimate, a person may use only a narrow range of experience instead of considering multiple perspectives. For example, assuming a product or service that has launched successfully in one country will be globally successful.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias",
+    "chunkIndex": 64,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ming a product or service that has launched successfully in one country will be globally successful.\n\nResonance: People are often biased by how closely a situation parallels their own personal situation.\n\n[Figure: Example 8]\nAvailability BiasA portfolio manager asks an analyst to research and present a list of companies that have “strong growth potential.” The manager suggests looking for companies that sell a product or service different from its competitors—but with a compelling value proposition for customers—and that have a small share of a large market.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias",
+    "chunkIndex": 65,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "but with a compelling value proposition for customers—and that have a small share of a large market.\n\nThe analyst is familiar with technology companies, software in particular, based on prior work experience. The analyst has also seen a lot of news articles covering various software companies that, he believes, fit the criteria. The analyst begins screening among technology companies that have high revenue growth rates for the last two quarters. Although the analyst is aware that other companies in other sectors probably fit the criteria as well, the criteria are qualitative and vague such that they cannot be easily translated as screening input.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias",
+    "chunkIndex": 66,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "he criteria are qualitative and vague such that they cannot be easily translated as screening input.\n\nThe analyst’s behavior exhibits availability bias from by considering only technology companies in the search because he is familiar with them. The analyst should consult colleagues and/or external resources to widen his search to include all sectors and for help with creatively specifying screening criteria.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias",
+    "chunkIndex": 67,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of availability bias, FMPs may do the following:\n\n• Limit their investment opportunity set. This limitation may result because they use familiar classification schemes. They may restrict investments to stocks or bonds, securities of one country or one sector, and so on.\n\n• Choose an investment, investment adviser, or mutual fund based on advertising or the quantity of news coverage. For instance, when asked to name potential mutual fund companies to invest with, many people will name only the funds that do extensive advertising. The choice of mutual fund should be based on a variety of factors that make it a good fit given the investor’s objectives and risk–return profile.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.1. Consequences of Availability Bias",
+    "chunkIndex": 68,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "variety of factors that make it a good fit given the investor’s objectives and risk–return profile.\n\n• Fail to diversify. This failure may occur because they make their choices based on a narrow range of experience. For example, an investor who works for a company in a particular industry may overweight investments in that industry.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.1. Consequences of Availability Bias",
+    "chunkIndex": 69,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "To overcome availability bias, investors need to develop an appropriate investment policy strategy, carefully research and analyze investment decisions before making them, and focus on long-term historical data. Questions such as, “How did you decide which investments to consider? Did you choose investments based on your familiarity with the industry or country? Did you see them in an article or research report?” and “Did you choose your investments because you like the companies’ products?” can help identify issues of categorization, narrow range of experience, and resonance as sources of availability bias. Availability bias may cause FMPs to think that events that receive heavy media attention are more important than they actually are.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 70,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "s to think that events that receive heavy media attention are more important than they actually are.\n\n[Figure: Example 9]\nThe following information relates to Questions 1–5\n\nLuca Gerber recently became the chief investment officer for the Ludwigs Family Charity, a mid-size private foundation in Switzerland. Prior to assuming this role, Gerber was a well-known health care industry analyst. The Ludwigs’s family fortune is primarily the result of entrepreneurship. Gerhard Ludwigs founded ABC Innovations (ABC), a biotech company dedicated to small cell lung cancer research. The foundation’s portfolio is 15% invested in ABC.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 71,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "any dedicated to small cell lung cancer research. The foundation’s portfolio is 15% invested in ABC.\n\nGerber initially feels that the 15% investment in ABC is high. Upon review, however, he decides it is appropriate based on the Ludwigs’s involvement and their past success with similar ventures. Gerber makes a mental note to closely monitor the investment in ABC because he is unfamiliar with small-cap start-up companies. The remaining 85% of the foundation’s portfolio is invested in equity of high-quality large-cap pharmaceutical companies. Gerber deems this allocation appropriate and is excited that he can continue to use his superior knowledge of the health care industry.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 72,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "riate and is excited that he can continue to use his superior knowledge of the health care industry.\n\nFor the past two years, ABC has been dedicated to Project M, an effort directed at developing a drug to treat relapses in small cell lung cancer. Project M has delayed its Phase Two trials twice. Published results from Phase One trials have raised some concerns regarding the drug. In its last two quarterly investors’ conference calls, ABC’s CEO was very cautious in discussing expectations for Project M. ABC’s stock price decreased by more than 20% during the past six months. Gerber believes that the research setbacks are temporary because of ABC’s past success with projects. He expects that ABC will begin Phase Two within a year, and he also believes that once Project M goes into Phase Two, ABC’s stock price should reach a new 52-week high of CHF80.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 73,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "that once Project M goes into Phase Two, ABC’s stock price should reach a new 52-week high of CHF80.\n\nSoon after deciding to hold the stock, Gerber reads an article by ABC’s chief scientist that details certain scientific results from Project M. As a conclusion, the article states: “Although we still have some major obstacles to overcome, the Project M team has seen positive signs that a treatment for small cell lung cancer is achievable.” Although Gerber has difficulty interpreting the scientific results, he feels reassured after reading the concluding statement.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 74,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ulty interpreting the scientific results, he feels reassured after reading the concluding statement.\n\nToday, ABC announces the news that it will no longer pursue Project M, citing early signs of the project’s failure. In response to the announcement, the stock price drops by 50%. Gerber is stunned. He reviews the company’s history and notes that ABC had made numerous comments on its struggles to solve Project M issues, which make the failure seem predictable at the time.\n\n• Gerber’s assessment of the foundation’s 100% allocation to biotechnology and pharmaceutical companies is most likely an example of which bias?\n\n• Framing\n\n• Availability\n\n• Hindsight\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 75,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ompanies is most likely an example of which bias?\n\n• Framing\n\n• Availability\n\n• Hindsight\n\nSolution:\n\nB is correct. A consequence of availability bias is a limited investment opportunity set, based on the narrow range of experience of the FMP. Gerber’s prior experience has likely resulted in perceiving a portfolio concentrated in a single sector as appropriate because that sector reflects what he knows.\n\n• Gerber’s belief that the research setbacks were merely temporary given ABC’s success with past projects is most likely an example of which bias?\n\n• Availability\n\n• Mental accounting\n\n• Conservatism\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 76,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ost likely an example of which bias?\n\n• Availability\n\n• Mental accounting\n\n• Conservatism\n\nSolution:\n\nC is correct. Conservatism bias can result in FMPs maintaining or only slowly updating their views when presented with new information, especially when the information is complex. Faced with complex information in the form of clinical trial delays that should have reduced his assessment of Project M’s probability of success, Gerber elected to maintain his original views.\n\n• Researching the biotechnology industry average probability of success of Phase 2 trials, particularly those that have experienced delays, is a strategy that Gerber could have used to most likely mitigate which behavioral bias?\n\n• Hindsight\n\n• Representativeness\n\n• Framing\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 77,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "most likely mitigate which behavioral bias?\n\n• Hindsight\n\n• Representativeness\n\n• Framing\n\nSolution:\n\nB is correct. A form of representativeness bias is base-rate neglect, in which general information, such as the rate of incidence of a phenomenon for its “reference class” of phenomena, is ignored in favor of individual, specific information. Gerber did not consider the “base rate” of the success of Phase 2 trials.\n\n• Gerber’s approach to reading the article by ABC’s chief scientist could best be described by exhibiting which behavioral bias?\n\n• Representativeness\n\n• Confirmation\n\n• Mental accounting\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 78,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ibiting which behavioral bias?\n\n• Representativeness\n\n• Confirmation\n\n• Mental accounting\n\nSolution:\n\nB is correct. Confirmation bias refers to the tendency to seek confirming information and ignore contradictory information. Gerber did not adequately interpret the scientific results or the broader message of the article, choosing instead to focus on the reassuring concluding message that confirmed his existing beliefs.\n\n• Gerber’s conclusion, upon re-examining ABC’s history, is most likely an example of which behavioral bias?\n\n• Confirmation\n\n• Hindsight\n\n• Conservatism\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 79,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "likely an example of which behavioral bias?\n\n• Confirmation\n\n• Hindsight\n\n• Conservatism\n\nSolution:\n\nB is correct. Hindsight bias is the result of selectively interpreting the past using knowledge of the present. Although Gerber should have implemented various mitigation strategies over the life of the investment, it is also true that investing, especially investing in a small-cap biotechnology company, is a probabilistic activity. Had Project M succeeded, Gerber may have been tempted to see the investment as evidence of his investment acumen, which would also be biased. The most useful examination of the past for Gerber would be investigating whether any mitigating actions or strategies would have been useful and putting them in place for subsequent investments.",
+    "sectionPath": "Learning Outcome > 3.2. Processing Errors > 3.2.4. Availability Bias > 3.2.4.2. Detection of and Guidelines for Overcoming Availability Bias",
+    "chunkIndex": 80,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ discuss commonly recognized behavioral biases and their implications for financial decision making\nWe will now review six emotional biases, their implications for investment decision making, and suggestions for managing the effects of these biases. Emotional biases are harder to correct than cognitive errors because they originate from impulse or intuition rather than conscious calculations. It is often possible only to recognize the bias and adapt to it. The six emotional biases discussed are loss aversion, overconfidence, self-control, status quo, endowment, and regret aversion.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 81,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Loss-aversion bias refers to the tendency to strongly prefer avoiding losses to achieving gains. Rational FMPs should accept more risk to increase gains, not to mitigate losses. Paradoxically, in real life, FMPs instead tend to accept more risk to avoid losses than to achieve gains. Loss aversion leads FMPs to hold their losers to avoid recognizing losses and sell their winners to lock in profits.",
+    "sectionPath": "Learning Outcome > 4.1. Loss-Aversion Bias",
+    "chunkIndex": 82,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ads FMPs to hold their losers to avoid recognizing losses and sell their winners to lock in profits.\n\nKahneman and Tversky (1979) describe loss-averse investor behavior as the evaluation of gains and losses based on a reference point. A utility function that passes through this reference point appears in Exhibit 1. It is S-shaped and asymmetric, implying a greater impact of losses than of gains on utility for the same variation in absolute value. This utility function implies risk-seeking behavior in the domain of losses (below the horizontal axis) and risk avoidance in the domain of gains (above the horizontal axis). An important concept embedded in this utility representation is what has been termed the disposition effect: the holding of investments that have experienced losses too long, and the selling of investments that have experienced gains too quickly (i.e., holding on to losers and selling winners). The resulting portfolio may be riskier than the optimal portfolio based on the investor’s risk–return objectives.",
+    "sectionPath": "Learning Outcome > 4.1. Loss-Aversion Bias",
+    "chunkIndex": 83,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "portfolio may be riskier than the optimal portfolio based on the investor’s risk–return objectives.\n\n[Figure: Exhibit 1: Value Function of Loss Aversion]\n [Figure: This diagram shows a utility function that passes through a reference point for a loss-averse investor.]",
+    "sectionPath": "Learning Outcome > 4.1. Loss-Aversion Bias",
+    "chunkIndex": 84,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "diagram shows a utility function that passes through a reference point for a loss-averse investor.]\n\nExpand / Collapse Extended DescriptionThis diagram shows a utility function that passes through a reference point for a loss-averse investor. It is S-shaped and asymmetric, implying a greater impact of losses than of gains on utility for the same variation in absolute value. This utility function implies risk-seeking behavior in the domain of losses (below the horizontal axis) and risk avoidance in the domain of gains (above the horizontal axis).\n[Figure: Example 10]\nEffects of Loss-Aversion BiasLoss-aversion bias, executed in practice as the disposition effect, is observed often by wealth management practitioners. The classic case of this bias is when an investor opens her monthly account statement and scans the individual investments for winners and losers. Seeing that some investments have lost money and others have gained, the investor is likely to respond by continuing to hold the losing investments. The idea of actually losing money is so painful that the first reaction is to hold the investment until it breaks even.",
+    "sectionPath": "Learning Outcome > 4.1. Loss-Aversion Bias",
+    "chunkIndex": 85,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "y losing money is so painful that the first reaction is to hold the investment until it breaks even.\n\nThe investor is acting based on emotions, not cognitive reasoning. In this case, if she did some research, the investor might learn that the company in question is experiencing difficulty and that holding the investment actually adds to the risk in the portfolio (hence the term risk-seeking in the domain of losses).",
+    "sectionPath": "Learning Outcome > 4.1. Loss-Aversion Bias",
+    "chunkIndex": 86,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "nt actually adds to the risk in the portfolio (hence the term risk-seeking in the domain of losses).\n\nConversely, the winners are making money. Loss-averse FMPs tend to sell these investments and realize their gains to avoid seeing gains evaporate. In this case, if the investor did some research, she might learn that the company in question actually improves the portfolio’s risk–return profile. By selling the investment, not only is the potential for future losses eliminated but the potential for future gains is also eliminated. Combining the added risk of holding the losers with the elimination of potential gains from selling the winners may make investors’ portfolios less efficient than portfolios based on fundamental analysis.",
+    "sectionPath": "Learning Outcome > 4.1. Loss-Aversion Bias",
+    "chunkIndex": 87,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of loss-aversion bias, FMPs may do the following:\n\n• Hold investments in a loss position longer than justified by fundamental analysis, in the hope that they will return to breakeven.\n\n• Sell investments in a gain position earlier than justified by fundamental analysis, out of fear that the gains will erode.",
+    "sectionPath": "Learning Outcome > 4.1. Loss-Aversion Bias > 4.1.1.1. Consequences of Loss Aversion",
+    "chunkIndex": 88,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "A disciplined approach to investment is a good way to alleviate the impact of the loss-aversion bias. It is impossible to make experiencing losses any less painful emotionally, but analyzing investments and realistically considering the probabilities of future losses and gains may help guide the FMP to a rational decision.",
+    "sectionPath": "Learning Outcome > 4.1. Loss-Aversion Bias > 4.1.1.2. Detection of and Guidelines for Overcoming Loss Aversion",
+    "chunkIndex": 89,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Overconfidence bias is a bias in which people demonstrate unwarranted faith in their own abilities. Overconfidence may be intensified when combined with self-attribution bias, in which people take too much credit for successes (self-enhancing) and assign responsibility to others for failures (self-protecting). Overconfidence has aspects of both cognitive and emotional errors but is classified as emotional because the bias primarily results from emotion.",
+    "sectionPath": "Learning Outcome > 4.2. Overconfidence Bias",
+    "chunkIndex": 90,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "and emotional errors but is classified as emotional because the bias primarily results from emotion.\n\nOverconfidence bias has two forms: prediction overconfidence and certainty overconfidence. Both types demonstrate faulty reasoning combined with “gut feel” and hope. Prediction overconfidence occurs when the confidence intervals that FMPs assign to their investment predictions are too narrow. For example, when estimating the future value of a stock, overconfident FMPs will incorporate far too little variation—using a narrower range of expected payoffs and a lower standard deviation of returns—than justified by historical results and fundamental analysis.",
+    "sectionPath": "Learning Outcome > 4.2. Overconfidence Bias",
+    "chunkIndex": 91,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "a lower standard deviation of returns—than justified by historical results and fundamental analysis.\n\nCertainty overconfidence occurs when the probabilities that FMPs assign to outcomes are too high. This certainty is often an emotional response rather than a cognitive evaluation.\n\n[Figure: Example 11]\nOverconfidence BiasAn analyst estimates that the price of oil will increase by 40% over the next 12 months because prevailing prices are lower than many oil producers’ cost of production. Unprofitable producers reducing production will eventually put upward pressure on prices so long as oil demand remains stable or increases. Based on this forecast, the analyst recommends several high-yield bonds of oil producers to a portfolio manager.",
+    "sectionPath": "Learning Outcome > 4.2. Overconfidence Bias",
+    "chunkIndex": 92,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "s forecast, the analyst recommends several high-yield bonds of oil producers to a portfolio manager.\n\nThe portfolio manager asks the analyst for an estimate of downside risk: “How much could we lose if, say, the oil price falls another 10%?” The analyst replies, “That is unrealistic. The current oil price is as low as it can go, and yields on these bonds are as attractive as they will ever be. We must make the investment now. There is no credible downside case.”\n\nThe analyst is exhibiting overconfidence bias by placing excessive certainty in his prediction and not considering the likelihood or impact of variance from that prediction.",
+    "sectionPath": "Learning Outcome > 4.2. Overconfidence Bias",
+    "chunkIndex": 93,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of overconfidence bias, FMPs may do the following:\n\n• Underestimate risks and overestimate expected returns.\n\n• Hold poorly diversified portfolios, which may result in significant downside risk.",
+    "sectionPath": "Learning Outcome > 4.2. Overconfidence Bias > 4.2.1.1. Consequences of Overconfidence Bias",
+    "chunkIndex": 94,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "FMPs should review their trading records, identify both the winners and losers, and calculate portfolio performance over at least two years. Investors with an unfounded belief in their own ability to identify good investments may recall winners and their results but underestimate the number and results of their losers. This review will also identify the amount of trading. Overconfidence is also a cognitive error, and so more-complete information can often help FMPs understand the error of their ways.",
+    "sectionPath": "Learning Outcome > 4.2. Overconfidence Bias > 4.2.1.2. Detection of and Guidelines for Overcoming Overconfidence Bias",
+    "chunkIndex": 95,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "tive error, and so more-complete information can often help FMPs understand the error of their ways.\n\nIt is critical that investors be objective when making and evaluating investment decisions. As an old Wall Street adage states, “Don’t confuse brains with a bull market.” It is advisable to view the reasoning behind and the results of investments, both winners and losers, as objectively as possible. When did you make money? When did you lose money? Mentally separate your good money-making decisions from your bad ones. Then, review the beneficial decisions and try to discern what, exactly, you did correctly. Did you purchase an investment at a particularly advantageous time based on fundamentals, or did you luck out by timing a market upswing? Similarly, review the decisions that you categorized as poor. Did you invest aptly based on fundamentals and then make an error when it came time to sell, or was the market going through a correction?",
+    "sectionPath": "Learning Outcome > 4.2. Overconfidence Bias > 4.2.1.2. Detection of and Guidelines for Overcoming Overconfidence Bias",
+    "chunkIndex": 96,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "tals and then make an error when it came time to sell, or was the market going through a correction?\n\nWhen reviewing unprofitable decisions, look for patterns or common mistakes that perhaps you were unaware you were making. Note any such tendencies that you discover, and try to remain mindful of them by brainstorming a rule or reminder such as: “I will do X in the future” or “I will not do Y in the future.”",
+    "sectionPath": "Learning Outcome > 4.2. Overconfidence Bias > 4.2.1.2. Detection of and Guidelines for Overcoming Overconfidence Bias",
+    "chunkIndex": 97,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Self-control bias is a bias in which people fail to act in pursuit of their long-term, overarching goals in favor of short-term satisfaction. For example, individuals pursuing the CFA charter may fail to study sufficiently because of short-term competing demands on their time. Rational behavior suggests that people would do whatever is necessary to achieve their long-term goals, but it often does not happen.",
+    "sectionPath": "Learning Outcome > 4.3. Self-Control Bias",
+    "chunkIndex": 98,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "eople would do whatever is necessary to achieve their long-term goals, but it often does not happen.\n\nWhen it comes to money, many people are willing and able to save for the future, but they often have difficulty sacrificing present consumption because of a lack of self-control. This apparent lack of self-control may also be a function of hyperbolic discounting, the human tendency to prefer small payoffs now compared with larger payoffs in the future. Sacrifices in the present require much greater payoffs in the future; otherwise, people will be unwilling to make current sacrifices.",
+    "sectionPath": "Learning Outcome > 4.3. Self-Control Bias",
+    "chunkIndex": 99,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of self-control bias, FMPs may do the following:\n\n• Save insufficiently for the future, which may, in turn, result in accepting too much risk in portfolios in an attempt to generate higher returns.\n\n• Borrow excessively to finance present consumption.",
+    "sectionPath": "Learning Outcome > 4.3. Self-Control Bias > 4.3.1.1. Consequences of Self-Control Bias",
+    "chunkIndex": 100,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "FMPs should ensure that a proper investment plan is in place and should have a personal budget. Plans need to be in writing, so that they can be reviewed regularly. Similarly, FMPs should look to maintain a strategic asset allocation based on a thorough evaluation.",
+    "sectionPath": "Learning Outcome > 4.3. Self-Control Bias > 4.3.1.2. Detection of and Guidelines for Overcoming Self-Control Bias",
+    "chunkIndex": 101,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Status quo bias is an emotional bias in which people choose to do nothing (i.e., maintain the “status quo”) instead of making a change, even when change is warranted. Status quo bias is often discussed in tandem with endowment and regret-aversion biases because an outcome of the biases, maintaining existing positions, is similar. The reasons for maintaining the existing positions differ, however. In the status quo bias, positions are maintained largely because of inertia rather than conscious choice. In endowment and regret-aversion biases, positions are maintained because of conscious, but possibly incorrect, choices.",
+    "sectionPath": "Learning Outcome > 4.4. Status Quo Bias",
+    "chunkIndex": 102,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ret-aversion biases, positions are maintained because of conscious, but possibly incorrect, choices.\n\n[Figure: Example 12]\nThe Path of Least ResistanceUsing data from three firms, Choi et al. (2001) studied the impact of automatically enrolling employees in a defined contribution pension plan and how default contribution rates and investment options affect participants’ behavior.\n\nAutomatic enrollment increased employee participation in the defined contribution plan from 26%–43% after six months’ tenure and 57%–69% after three years’ tenure to >85% for both tenures at all three firms.",
+    "sectionPath": "Learning Outcome > 4.4. Status Quo Bias",
+    "chunkIndex": 103,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ix months’ tenure and 57%–69% after three years’ tenure to >85% for both tenures at all three firms.\n\nAlthough automatic enrollment increased participation, more than 65% of employees tended to contribute the employer-specified default amount—2% or 3%—and remained in the default investment option. Although this percentage declined slowly over time, even after two years of tenure, more than 40% of participants continued to use the default.",
+    "sectionPath": "Learning Outcome > 4.4. Status Quo Bias",
+    "chunkIndex": 104,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of status quo bias, FMPs may do the following:\n\n• Unknowingly maintain portfolios with risk characteristics that are inappropriate for their circumstances.\n\n• Fail to explore other opportunities.",
+    "sectionPath": "Learning Outcome > 4.4. Status Quo Bias > 4.4.1.1. Consequences of Status Quo Bias",
+    "chunkIndex": 105,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Status quo bias may be exceptionally strong and difficult to overcome. Education is essential. FMPs should quantify the risk-reducing and return-enhancing advantages of diversification and proper asset allocation. For example, with a concentrated stock position, showing what can happen to overall wealth levels if the stock collapses may persuade an FMP to diversify.",
+    "sectionPath": "Learning Outcome > 4.4. Status Quo Bias > 4.4.1.2. Detection of and Guidelines for Overcoming Status Quo Bias",
+    "chunkIndex": 106,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Endowment bias is an emotional bias in which people value an asset more when they own it than when they do not. Endowment bias is inconsistent with standard economic theory, which asserts that the price a person is willing to pay for a good should equal the price at which that person would be willing to sell the same good. Psychologists have found, however, that people tend to state minimum selling prices for a good that exceed maximum purchase prices that they are willing to pay for the same good. Effectively, ownership “endows” the asset with added value.\n\nEndowment bias may be the result of several other behavioral biases, such as loss aversion, anchoring and adjustment, and overconfidence. Despite the name, purchased as well as inherited securities can be subject to endowment bias.",
+    "sectionPath": "Learning Outcome > 4.5. Endowment Bias",
+    "chunkIndex": 107,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "dence. Despite the name, purchased as well as inherited securities can be subject to endowment bias.\n\n[Figure: Example 13]\nEndowment BiasSeveral of an investment analyst’s recommended stocks have done well for the past five years, prompting the portfolio manager to ask for a brief update on each, including valuations. For each stock, the analyst estimates that fair value is at least another 40% above the current price. The portfolio manager challenges the analyst by pointing out that the fair value estimates imply valuation multiples that are at least two standard deviations above the five-year average and are well above even the most bullish sell-side analyst’s target price. The analyst responds by saying that the market is overlooking these companies’ fundamentals. The portfolio manager then asks, “Would you buy these shares today?” The analyst answers, “Probably not.”",
+    "sectionPath": "Learning Outcome > 4.5. Endowment Bias",
+    "chunkIndex": 108,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ortfolio manager then asks, “Would you buy these shares today?” The analyst answers, “Probably not.”\n\nThe analyst is likely exhibiting endowment bias by overestimating the value of shares already owned in the portfolio. This bias is likely the result of having successfully invested in the shares.",
+    "sectionPath": "Learning Outcome > 4.5. Endowment Bias",
+    "chunkIndex": 109,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Endowment bias may lead FMPs to do the following:\n\n• Fail to sell certain assets and replace them with other assets.\n\n• Continue to hold classes of assets with which they are familiar. FMPs may believe they understand the characteristics of the investments they already own and may be reluctant to purchase assets with which they have less experience. Familiarity adds to owners’ perceived value of a security.\n\n• As a result, the FMP may maintain an inappropriate asset allocation. The portfolio may be inappropriate for investors’ levels of risk tolerance and financial goals.",
+    "sectionPath": "Learning Outcome > 4.5. Endowment Bias > 4.5.1.1. Consequences of Endowment Bias",
+    "chunkIndex": 110,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Many wealth management practitioners have encountered clients who are reluctant to sell securities bequeathed by previous generations. Often in these situations, investors cite feelings of disloyalty associated with the prospect of selling inherited securities, general uncertainty in determining the right choice, and concerns about tax issues. An FMP should ask, “If an equivalent sum to the value of the investments inherited had been received in cash, how would you invest the cash?” Often, the answer is into a very different investment portfolio than the one inherited. It may also be useful to explore the deceased’s intent in owning the investment and bequeathing it. “Was the primary intent to leave the specific investment portfolio because it was perceived to be a suitable investment based on fundamental analysis, or was it to leave financial resources to benefit the heirs?” Heirs who affirm the latter conclusion are receptive to considering alternative asset allocations.",
+    "sectionPath": "Learning Outcome > 4.5. Endowment Bias > 4.5.1.2. Detection of and Guidelines for Overcoming Endowment Bias",
+    "chunkIndex": 111,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "” Heirs who affirm the latter conclusion are receptive to considering alternative asset allocations.\n\nAn effective way to address endowment bias for purchased securities, when an estimated “sell price” is far higher than any reasonable FMP’s estimate of a “buy price” is to ask, “Would you buy this security today at the current price?” A similar question is, “Why are you not buying more of this security today?” Answering these questions can turn the focus away from the past to the present, toward considering the upside from the current price.",
+    "sectionPath": "Learning Outcome > 4.5. Endowment Bias > 4.5.1.2. Detection of and Guidelines for Overcoming Endowment Bias",
+    "chunkIndex": 112,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Regret-aversion bias is an emotional bias in which people tend to avoid making decisions out of fear that the decision will turn out poorly. Regret-aversion bias has two dimensions: actions that people take and actions that people could have taken. Regret is more intense when the unfavorable outcomes are the result of an action taken versus the result of an action not taken. Thus, no action becomes the default decision.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias",
+    "chunkIndex": 113,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "As a result of regret-aversion bias, FMPs may do the following:\n\n• Be too conservative in their investment choices as a result of poor outcomes on risky investments in the past. FMPs may wish to avoid the regret of making another bad investment and decide that low-risk instruments are better. This behavior can lead to long-term underperformance and failure to reach investment goals.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.1. Consequences of Regret-Aversion Bias",
+    "chunkIndex": 114,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "better. This behavior can lead to long-term underperformance and failure to reach investment goals.\n\n• Engage in herding behavior. FMPs may feel safer in popular investments in order to limit potential future regret. It seems safe to be with the crowd, and a reduction in potential emotional pain is perceived. Regret aversion may lead to preference for stocks of well-known companies even in the face of equal risk and return expectations. Choosing the stocks of less-familiar companies is perceived as riskier and involves more personal responsibility and greater potential for regret. As John Maynard Keynes (1936) wrote, “Worldly wisdom teaches that it is better for reputation to fail conventionally than to succeed unconventionally.”",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.1. Consequences of Regret-Aversion Bias",
+    "chunkIndex": 115,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "FMPs should quantify the risk-reducing and return-enhancing advantages of diversification and proper asset allocation. Regret aversion can cause some FMPs to invest too conservatively or too riskily depending on the current trends. With proper diversification, FMPs will accept the appropriate level of risk in their portfolios depending, of course, on return objectives. To prevent investments from being too conservative, FMPs must recognize that losses happen to everyone and keep in mind the long-term benefits of including risky assets in portfolios. Recognizing that bubbles happen and keeping in mind long-term objectives will prevent a client from making investments that are too risky.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 116,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "eping in mind long-term objectives will prevent a client from making investments that are too risky.\n\n[Figure: Example 14]\nTiffany Jordan is a hedge fund manager with a history of outstanding performance. For the past 10 years, Jordan’s fund has used an equity market–neutral strategy (a long–short strategy that strives to eliminate market risk—i.e., beta should be zero), which has proved effective as a result of Jordan’s hard work. An equity market–neutral strategy normally generates large daily trading volume and shifts in individual security positions. Jordan’s reputation has grown over the years as her fund has consistently beaten its benchmark. Employee turnover on her team has been high; Jordan tends to be quick to blame and rarely gives credit to team members for success. During the past 12 months, her fund has been significantly underperforming its benchmark.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 117,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "r success. During the past 12 months, her fund has been significantly underperforming its benchmark.\n\nOne of Jordan’s junior analysts, Jeremy Tang, is concerned about the underperformance and notes the following:\n\nObservation 1: Certain positions are significantly underwater, have very high risk profiles, and have been held for much longer than normal.\n\nObservation 2: The fund’s trading volume has decreased by more than 40% during the past year.\n\nObservation 3: The portfolio is more concentrated in a few sectors than in the past.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 118,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "the past year.\n\nObservation 3: The portfolio is more concentrated in a few sectors than in the past.\n\nWorried that the portfolio may be in violation of the fund’s investment policy statement (IPS), Tang brings this concern to Jordan’s attention during a regular weekly team meeting. Jordan dismisses Tang’s analysis and tells the team not to worry because she knows what she is doing. Jordan indicates that because she believes the pricing misalignment will correct itself, the portfolio would be unable to take advantage of the reversion to the mean if she were to sell certain losing positions. She reassures the team that this strategy has performed well in the past and that the markets will revert, bringing the fund’s returns back to normal levels.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 119,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ell in the past and that the markets will revert, bringing the fund’s returns back to normal levels.\n\nTang tactfully suggests that the team review the fund’s IPS together, and Jordan interrupts him and reminds the team that she has memorized the IPS by heart. Tang contemplates his next step. He is concerned that Jordan is displaying behavioral biases that are affecting the fund’s performance.\n\n• By taking credit for successes but assigning blame for failures, Jordan is most likely demonstrating:\n\n• loss-aversion bias.\n\n• self-attribution bias.\n\n• illusion of control bias.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 120,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "onstrating:\n\n• loss-aversion bias.\n\n• self-attribution bias.\n\n• illusion of control bias.\n\nSolution:\n\nB is correct. In self-attribution bias, people take credit for successes and assign responsibilities for failure. Jordan claims successful decisions for herself while attributing poor decisions to the team. Her self-esteem affects how she looks at success and failure. Self-attribution and illusion of knowledge biases contribute to overconfidence bias, which Jordan clearly demonstrates later when she tells the team that she knows what she is doing.\n\n• Which of Tang’s observations is least likely to be the consequence of Jordan demonstrating loss-aversion bias?\n\n• Observation 1\n\n• Observation 2\n\n• Observation 3\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 121,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "rdan demonstrating loss-aversion bias?\n\n• Observation 1\n\n• Observation 2\n\n• Observation 3\n\nSolution:\n\nC is correct. Loss aversion by itself may cause a sector concentration; however, a market-neutral strategy tends to focus on individual stocks without regard to sector. The sector exposure would be mitigated with the balancing of the individual long and short positions.\n\n• Which of Jordan’s actions least supports that she may be affected by the illusion of control bias?\n\n• Her dismissal of Tang’s analysis\n\n• Her routine of holding weekly team meetings\n\n• Her comment on market turnaround and current holdings\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 122,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "of holding weekly team meetings\n\n• Her comment on market turnaround and current holdings\n\nSolution:\n\nB is correct. Holding weekly team meetings, which indicates a willingness to listen to feedback from others, is not representative of the illusion of control bias. In the illusion of control bias, people believe they can control outcomes to a greater extent than is possible. Individuals exhibiting this bias display great certainty in their predictions of outcomes of chance events and ignore others’ viewpoints. Jordan is sure that the market will turn around even though it is out of her control. She chooses not to listen to Tang, who is questioning her viewpoint.\n\n• How does Jordan most likely demonstrate loss-aversion bias?\n\n• Telling the team not to worry",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 123,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "int.\n\n• How does Jordan most likely demonstrate loss-aversion bias?\n\n• Telling the team not to worry\n\n• Reducing the portfolio turnover this year\n\n• Deciding to hold the losing positions until they turn around\n\nSolution:\n\nC is correct. Jordan’s behavior is a classic example of loss aversion: When a loss occurs, she holds on to these positions longer than warranted. By doing so, Jordan has accepted more risk in the portfolio. In loss-aversion bias, people exhibit a strong preference to avoid losses versus achieving gains. One of the consequences of loss aversion bias is that the financial management professional (in this case, Jordan) may hold losing investments in the hope that they will return to breakeven or better.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 124,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "case, Jordan) may hold losing investments in the hope that they will return to breakeven or better.\n\n• Which of the following emotional biases has Jordan most likely exhibited?\n\n• Endowment\n\n• Regret aversion\n\n• Overconfidence\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 125,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "iases has Jordan most likely exhibited?\n\n• Endowment\n\n• Regret aversion\n\n• Overconfidence\n\nSolution:\n\nC is correct. Jordan exhibits overconfidence in several ways. She ignores the analysis done by Tang. This may be because Jordan believes she is smarter and more informed than her team members, which is typical of an individual with an illusion of knowledge bias. The certainty she demonstrates that the market will revert is evidence of overconfidence. Her overconfidence is intensified by her self-attribution bias, which is demonstrated through her dealings with her team when she blames them for losses while taking credit for gains. Finally, her portfolio’s underperformance against the benchmark is a consequence of overconfidence bias.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 126,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "lly, her portfolio’s underperformance against the benchmark is a consequence of overconfidence bias.\n\n• Which of the following biases did Jordan not demonstrate?\n\n• Self-attribution\n\n• Representativeness\n\n• Illusion of knowledge\n\nSolution:\n\nB is correct. Nowhere in the scenario did it mention that Jordan classified certain information into a personalized category. Representativeness bias is a cognitive bias in which people tend to classify new information based on past experiences and classifications. Jordan is not relating her certainty about the future or her decision to hold losing positions back to anything she has done or experienced in the past.\n\n• Which of Tang’s findings is not a typical consequence of self-control bias?\n\n• Failure to explore other portfolio opportunities",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 127,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "not a typical consequence of self-control bias?\n\n• Failure to explore other portfolio opportunities\n\n• Asset allocation imbalance problems in the portfolio\n\n• A higher risk profile in the portfolio resulting from pursuit of higher returns\n\nSolution:\n\nA is correct. Failing to explore other opportunities is a demonstration of status quo bias, not self-control. Self-control bias occurs when individuals deviate from their long-term goals—in this case, the IPS—because of a lack of self-discipline. Jordan is not adhering to the strategy that has succeeded in the past. The consequences of self-control bias include accepting too much risk in the portfolio (C) and asset allocation imbalance problems (B) as Jordan attempts to generate higher returns.",
+    "sectionPath": "Learning Outcome > 4.6. Regret-Aversion Bias > 4.6.1.2. Detection of and Guidelines for Overcoming Regret-Aversion Bias",
+    "chunkIndex": 128,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe how behavioral biases of investors can lead to market characteristics that may not be explained by traditional finance\nSome persistent market patterns run counter to market efficiency. This section focuses on the contributions of behavioral finance to understanding these exceptions to market efficiency, such as momentum, value, bubbles, and crashes, by explaining them as functions of behavioral biases.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 129,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Anomalies are apparent deviations from the efficient market hypothesis, identified by persistent abnormal returns that differ from zero and are predictable in direction. Not every deviation is anomalous. Misclassifications tend to stem from three sources: choice of asset pricing model, statistical issues, and temporary disequilibria.",
+    "sectionPath": "Learning Outcome > 5.1. Defining Market Anomalies",
+    "chunkIndex": 130,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "from three sources: choice of asset pricing model, statistical issues, and temporary disequilibria.\n\nClassifying returns as “abnormal” presupposes a definition of “normal returns,” which generally depends on the asset pricing model used. If a reasonable change in the method of estimating normal returns causes an anomaly to disappear, then it is reasonable to suggest that the anomaly is an illusion. Fama (1998) includes in this category apparently low returns following initial public offerings (called the “IPO puzzle”) and the positive abnormal returns apparent in the 12 months after a stock split. Similarly, when high returns persist on a particular class of securities, or relative to a specific factor in valuation, it might simply be compensation for excess risk rather than an anomaly.",
+    "sectionPath": "Learning Outcome > 5.1. Defining Market Anomalies",
+    "chunkIndex": 131,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "pecific factor in valuation, it might simply be compensation for excess risk rather than an anomaly.\n\nOther apparent anomalies may be explained by the small samples involved, a statistical bias in selection or survivorship, or data mining that overanalyzes data for patterns and treats spurious correlations as relevant. The magnitude of any over- or underperformance also depends critically on the choice of benchmark, which can make it hard to interpret results.",
+    "sectionPath": "Learning Outcome > 5.1. Defining Market Anomalies",
+    "chunkIndex": 132,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "nce also depends critically on the choice of benchmark, which can make it hard to interpret results.\n\nFinally, from time to time, markets can present temporary disequilibrium behavior, unusual features that may survive for a period of years but ultimately disappear. Publication of the anomaly, which draws attention to the pattern, usually starts the arbitrage that removes the behavior. For example, the small company January effect, part of the turn-of-the-year effect, does not appear persistent once appropriate adjustment for risk is made. The weekend effect, involving lower stock market returns on Mondays, appears to have diminished in the United States and United Kingdom.",
+    "sectionPath": "Learning Outcome > 5.1. Defining Market Anomalies",
+    "chunkIndex": 133,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "stock market returns on Mondays, appears to have diminished in the United States and United Kingdom.\n\nThe anomalies discussed in this section reflect behavior that has been identified and analyzed in a number of markets around the world and during different periods. The patterns have been documented in many academic studies, with broadly similar conclusions. Behavioral finance can help provide good explanations by identifying underlying behavioral biases.",
+    "sectionPath": "Learning Outcome > 5.1. Defining Market Anomalies",
+    "chunkIndex": 134,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Studies have documented, in a range of markets globally, momentum or trending effects in which future price behavior correlates with that of the recent past (Jegadeesh and Titman 1993; Dimson, Marsh, and Staunton 2008). The positive correlation typically lasts for up to two years before showing a reversal or reversion to the mean, evident in two- to five-year return periods.\n\n[Figure: Example 15]",
+    "sectionPath": "Learning Outcome > 5.2. Momentum",
+    "chunkIndex": 135,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "The study involves buying the top 20% of a performance-ranked list of stocks and selling short the bottom 20%. In the 52 years to 2007 in the UK market, the stocks that had outperformed the market most in the previous 12 months went on to generate an annualized return of 18.3%, whereas the market’s worst underperformers rose by 6.8% on average. During that period, the market as a whole rose by 13.5% a year. In a subsequent study using data from 2000 to 2007, the momentum effect was also evident in each of the 16 other international markets researched.",
+    "sectionPath": "Learning Outcome > 5.2. Momentum > The Momentum Effect: London Business School Study",
+    "chunkIndex": 136,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "2007, the momentum effect was also evident in each of the 16 other international markets researched.\n\nThe authors noted, “The momentum effect, both in the United Kingdom and globally, has been pervasive and persistent. Though costly to implement on a standalone basis, all investors need to be acutely aware of momentum. Even if they do not set out to exploit it, momentum is likely to be an important determinant of their investment performance.”\n\nSource: Dimson, Marsh, and Staunton (2008).\n\nMomentum can be partly explained by availability, hindsight, and loss aversion biases.",
+    "sectionPath": "Learning Outcome > 5.2. Momentum > The Momentum Effect: London Business School Study",
+    "chunkIndex": 137,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "nton (2008).\n\nMomentum can be partly explained by availability, hindsight, and loss aversion biases.\n\nStudies have identified faulty learning models within traders, in which reasoning is based on their recent experience. Behaviorally, this is availability bias. In this context, availability bias is also called the recency effect, which is the tendency to recall recent events more vividly and give them undue weight. In such models, if the price of an asset rises for a period of time, investors may simply extrapolate this rise to the future. Research points to a tendency for individual private investors to extrapolate trends and to suffer more from recency bias, whereas many investment professionals expect reversion to the mean.",
+    "sectionPath": "Learning Outcome > 5.2. Momentum > The Momentum Effect: London Business School Study",
+    "chunkIndex": 138,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "o suffer more from recency bias, whereas many investment professionals expect reversion to the mean.\n\nRegret is the feeling that an opportunity has been missed and is typically an expression of hindsight bias, which reflects the human tendency to see past events as having been predictable. Regret can be particularly acute when the market is volatile and investors feel they could have predicted the significant market moves, thereby increasing profit or reducing loss. Faced with regret from not owning a mutual fund or stock when it performed well in the previous year, investors may be driven emotionally to remedy this regret. These behavioral factors can explain short-term year-on-year trending and contribute to overtrading.",
+    "sectionPath": "Learning Outcome > 5.2. Momentum > The Momentum Effect: London Business School Study",
+    "chunkIndex": 139,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Although bubbles and crashes have been documented for a long time (Mackay’s Extraordinary Popular Delusions and the Madness of Crowds was published in 1841), their existence presents a challenge to the concept of market efficiency. Historical examples include the technology bubble of 1999–2000 and the residential property boom of 2005–2007, evident in a range of economies globally including the United States, the United Kingdom, and Australia. Exhibit 2 illustrates the residential property boom in the United Kingdom.\n\n[Figure: Exhibit 2: UK House Price Average Multiple of Average Family\n                  Income]\n [Figure: This graph illustrates the residential property boom in the United Kingdom.]",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes",
+    "chunkIndex": 140,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Income]\n [Figure: This graph illustrates the residential property boom in the United Kingdom.]\n\nExpand / Collapse Extended DescriptionThis graph illustrates the residential property boom in the United Kingdom. It shows the UK house price average multiple of average family income from 1963 to 2011. Multiple is in the left axis and year is in the bottom axis. One standard deviation lies just below 4.0 multiple and two standard deviations lies just below 4.5 multiple. The average multiple is above two standard deviations starting in 2003.Source: Datastream.",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes",
+    "chunkIndex": 141,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "multiple. The average multiple is above two standard deviations starting in 2003.Source: Datastream.\n\nFirst, note that some bubbles may have rational explanations. Rational investors may expect a future crash but not know its exact timing. For periods of time, there may not be effective arbitrage because of the cost of selling short, unwillingness of investors to bear extended losses, or simply unavailability of suitable instruments. These factors were considerations in past technology and real estate bubbles. Investment managers incentivized on, or accountable for, short-term performance may even rationalize their participation in the bubble in terms of commercial or career risk.",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes",
+    "chunkIndex": 142,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "rmance may even rationalize their participation in the bubble in terms of commercial or career risk.\n\nInvestors’ behaviors and incentives during bubbles are illustrated in Example 16. The manager of Fund A believed he could exit a bubble profitably by selling near the top. The manager of Fund B correctly avoided the bubble, but clients held the manager accountable for short-run performance, which resulted in the fund’s closure.\n\n[Figure: Example 16]",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes",
+    "chunkIndex": 143,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Consider the differing behavior of two managers of major hedge funds during the technology stock bubble of 1998–2000:\n\nThe manager of Hedge Fund A was asked why he did not get out of internet stocks earlier even though he knew by December 1999 that technology stocks were overvalued. He replied, “We thought it was the eighth inning, and it was the ninth. I did not think the NASDAQ composite would go down 33% in 15 days.” Faced with losses, and despite his previous strong 12-year record, he resigned as Hedge Fund A’s manager in April 2000.",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes > Investor Behavior in Bubbles",
+    "chunkIndex": 144,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "and despite his previous strong 12-year record, he resigned as Hedge Fund A’s manager in April 2000.\n\nThe manager of Hedge Fund B refused to invest in technology stocks in 1998 and 1999 because he thought they were overvalued. After strong performance over 17 years, Hedge Fund B was dissolved in 2000 because its returns could not keep up with the returns generated by technology stocks.\n\nBehavioral finance does not yet provide a full explanation for bubbles and crashes, but a number of specific cognitive biases and emotional biases prevalent during such periods can be identified.",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes > Investor Behavior in Bubbles",
+    "chunkIndex": 145,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "r of specific cognitive biases and emotional biases prevalent during such periods can be identified.\n\nIn bubbles, investors often exhibit symptoms of overconfidence; overtrading, underestimation of risks, failure to diversify, and rejection of contradictory information. With overconfidence, investors are more active and trading volume increases, thus lowering their expected profits. For overconfident investors (active traders), studies have shown that returns are less than returns to either less active traders or the market while risk is higher. At the market level, volatility also often increases in a market with overconfident traders.",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes > Investor Behavior in Bubbles",
+    "chunkIndex": 146,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "higher. At the market level, volatility also often increases in a market with overconfident traders.\n\nThe overconfidence and excessive trading that contribute to a bubble are linked to confirmation bias and self-attribution bias. In a rising market, sales of stocks from a portfolio will typically be profitable, even if winners are being sold too soon. Investors can have faulty learning models that bias their understanding of this profit to take personal credit for success, a form of hindsight bias. Selling for a gain appears to validate a good decision in an original purchase and may confer a sense of pride in locking in the profit. This dynamic fuels overconfidence that can lead to poor decisions. Regret aversion can also encourage investors to participate in a bubble, believing they are “missing out” on profit opportunities as stocks appreciate.",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes > Investor Behavior in Bubbles",
+    "chunkIndex": 147,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ticipate in a bubble, believing they are “missing out” on profit opportunities as stocks appreciate.\n\nAs a bubble unwinds, markets may underreact because of anchoring when investors do not sufficiently update their beliefs. The early stages of unwinding a bubble can involve investors in cognitive dissonance, who ignore losses and attempt to rationalize flawed decisions. Eventually, investors capitulate, which accelerates price declines.",
+    "sectionPath": "Learning Outcome > 5.3. Bubbles and Crashes > Investor Behavior in Bubbles",
+    "chunkIndex": 148,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Value stocks are typically characterized by low price-to-earnings ratios, high book-to-market equity, and low price-to-dividend ratios. Growth stock characteristics are generally the opposite of value stock characteristics. For example, growth stocks are characterized by low book-to-market equity, high price-to-earnings ratios, and high price-to-dividend ratios. A number of studies have identified outperformance of value stocks relative to growth stocks over long periods. Fama and French (1998) found that value stocks (high book-to-market equity) outperformed growth stocks (low book-to-market equity) in 12 of 13 major markets during the 1975–1995 period.",
+    "sectionPath": "Learning Outcome > 5.4. Value",
+    "chunkIndex": 149,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "med growth stocks (low book-to-market equity) in 12 of 13 major markets during the 1975–1995 period.\n\nFama and French have also found, however, that the value stock anomaly disappears in a three-factor asset pricing model. This result suggests that size and book-to-market factors are not mispricing but instead represent compensation for risk exposures, such as the greater potential of companies with these characteristics to suffer distress during economic downturns.",
+    "sectionPath": "Learning Outcome > 5.4. Value",
+    "chunkIndex": 150,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ater potential of companies with these characteristics to suffer distress during economic downturns.\n\nA number of other studies have offered behavioral explanations for value anomalies, presenting the anomalies as mispricing rather than compensation for increased risk. These studies recognize the emotional factors involved in appraising stocks. The halo effect, for example, extends a favorable evaluation of some characteristics to other characteristics. A company with a good growth record and good previous share price performance might be seen as a good investment, with higher expected returns than its risk characteristics merit. This view is a form of representativeness that can lead investors to extrapolate recent past performance into expected returns. Overconfidence can also be involved in predicting growth rates, potentially leading growth stocks to be overvalued.",
+    "sectionPath": "Learning Outcome > 5.4. Value",
+    "chunkIndex": 151,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "can also be involved in predicting growth rates, potentially leading growth stocks to be overvalued.\n\nStudies have also identified that emotions play a role in estimating risk and expected return of stocks. The impact of emotional biases may be greater with less sophisticated or retail investors, but it has also been identified as a bias in analysts and professional investors. The emotional attraction of a stock can be enhanced by personal experience of products, the value of the brand, marketing expenditures, and the proximity of the headquarters to the analyst or investor. This last issue reflects the home bias anomaly, by which portfolios exhibit a strong bias in favor of domestic securities in the context of global portfolios. The effect has also been noted within geographical boundaries, favoring companies headquartered nearer the investor. Home bias may reflect a perceived relative informational advantage, a greater feeling of comfort with the access to company executives that proximity brings (either personal or local brokerage), or a psychological desire to invest in a local community.",
+    "sectionPath": "Learning Outcome > 5.4. Value",
+    "chunkIndex": 152,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ings (either personal or local brokerage), or a psychological desire to invest in a local community.\n\nTo the extent to which less sophisticated investors are influenced by emotions, they may value growth companies more highly. Stock returns of funds that are rated as popular in a Fortune magazine survey are found to be subsequently low. A more positive emotional rating in a company leads investors to perceive the company’s stock as less risky. Although the capital asset pricing model assumes risk and expected return are positively correlated, many investors behave as if the correlation is negative, expecting higher returns with lower risk.",
+    "sectionPath": "Learning Outcome > 5.4. Value",
+    "chunkIndex": 153,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Behavioral biases potentially affect the behaviors and decisions of financial market participants. By understanding these biases, financial market participants may be able to moderate or adapt to them and, as a result, improve upon economic outcomes. Behavioral biases may be categorized as either cognitive errors or emotional biases. The type of bias influences whether its impact may be moderated or adapted to.\n\nAmong the points made in this reading are the following:\n\n• Individuals do not necessarily act rationally and consider all available information in the decision-making process because they may be influenced by behavioral biases.\n\n• Biases may lead to suboptimal decisions.",
+    "sectionPath": "Summary",
+    "chunkIndex": 154,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ess because they may be influenced by behavioral biases.\n\n• Biases may lead to suboptimal decisions.\n\n• Behavioral biases may be categorized as either cognitive errors or emotional biases. A single bias may have aspects of both, however, with one type of bias dominating.\n\n• Cognitive errors stem from basic statistical, information-processing, or memory errors; cognitive errors typically result from faulty reasoning.\n\n• Emotional biases stem from impulse or intuition and tend to result from reasoning influenced by feelings.\n\n• Cognitive errors are more easily corrected for because they stem from faulty reasoning rather than an emotional predisposition.\n\n• Emotional biases are harder to correct for because they are based on feelings, which can be difficult to change.",
+    "sectionPath": "Summary",
+    "chunkIndex": 155,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ases are harder to correct for because they are based on feelings, which can be difficult to change.\n\n• To adapt to a bias is to recognize and accept the bias and to adjust for the bias rather than to attempt to moderate the bias.\n\n• To moderate a bias is to recognize the bias and to attempt to reduce or even eliminate the bias within the individual.\n\n• Cognitive errors can be further classified into two categories: belief perseverance biases and information-processing biases.\n\n• Belief perseverance errors reflect an inclination to maintain beliefs. The belief is maintained by committing statistical, information-processing, or memory errors. Belief perseverance biases are closely related to the psychological concept of cognitive dissonance.",
+    "sectionPath": "Summary",
+    "chunkIndex": 156,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "Belief perseverance biases are closely related to the psychological concept of cognitive dissonance.\n\n• Belief perseverance biases include conservatism, confirmation, representativeness, illusion of control, and hindsight.\n\n• Information-processing biases result in information being processed and used illogically or irrationally.\n\n• Information-processing biases include anchoring and adjustment, mental accounting, framing, and availability.\n\n• Emotional biases include loss aversion, overconfidence, self-control, status quo, endowment, and regret aversion.",
+    "sectionPath": "Summary",
+    "chunkIndex": 157,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  },
+  {
+    "text": "ses include loss aversion, overconfidence, self-control, status quo, endowment, and regret aversion.\n\n• Understanding and detecting biases is the first step in overcoming the effect of biases on financial decisions. By understanding behavioral biases, financial market participants may be able to moderate or adapt to the biases and, as a result, improve upon economic outcomes.\n\n• Behavioral finance has the potential to explain some apparent deviations from market efficiency (market anomalies).",
+    "sectionPath": "Summary",
+    "chunkIndex": 158,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals"
+  }
+]

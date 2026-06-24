@@ -1,0 +1,1316 @@
+[
+  {
+    "text": "Non-current liabilities arise from different sources of financing and different types of creditors. While the financial reporting of bonds and loans is straightforward and is covered in the prerequisite materials, the reporting of leases and postemployment liabilities is more complex. Leases are an alternative to asset ownership and have become a common means of financing real estate and capital equipment. Postretirement and stock-based compensation are a large and growing share of employee compensation and operating expenses. Given their importance, this learning module introduces the reporting of leases, pension plans, and stock-based compensation under International Financial Reporting Standards (IFRS) and US GAAP. It concludes by reviewing the presentation and disclosure requirements for these items.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "and US GAAP. It concludes by reviewing the presentation and disclosure requirements for these items.\n\n[Figure: Learning Module Overview]\n\n• Leasing has several advantages over purchasing an asset outright: less upfront cash commitment, typically low financing costs, and lower risks associated with ownership, such as obsolescence.\n\n• Under IFRS and US GAAP, leases are classified as operating or finance leases. Finance leases resemble an asset purchase or sale while operating leases resemble a rental agreement.\n\n• The financial reporting of a lease depends on whether the party is the lessee or lessor, whether the party reports with IFRS or US GAAP, and the classification of the lease as finance or operating.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "the party reports with IFRS or US GAAP, and the classification of the lease as finance or operating.\n\n• US GAAP and IFRS share the same accounting treatment for lessors but differ slightly for lessees. IFRS has a single accounting model for both operating leases and finance lease lessees, while US GAAP has an accounting model for each.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "for both operating leases and finance lease lessees, while US GAAP has an accounting model for each.\n\n• Two types of pension plans are defined contribution plans and defined benefits plans. In a defined contribution plan, the amount of employer contribution into the plan is specified (i.e., defined) and the amount of pension that is ultimately paid by the plan (received by the retiree) depends on the performance of the plan’s assets. In a defined benefit plan, the amount of pension that is ultimately paid by the plan (received by the retiree) is defined, usually according to a benefit formula.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ately paid by the plan (received by the retiree) is defined, usually according to a benefit formula.\n\n• In a defined contribution plan, employees bear investment risks (i.e., the potential for investment returns on plan assets to differ from expectations) and actuarial risks (i.e. the potential for retirement and death timing to differ from expectations). In a defined benefit plan, employers bear both investment and actuarial risks.\n\n• Under a defined contribution pension plan, the cash payment made into the plan is recognized as pension expense.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ned contribution pension plan, the cash payment made into the plan is recognized as pension expense.\n\n• For defined benefit pension plans, companies must report the difference between the defined benefit pension obligation and the fair value of pension assets as an asset or liability on the balance sheet. An underfunded defined benefit pension plan is shown as a non-current liability. The change in the net asset or liability between balance sheet dates is recognized as a cost of the period, with service cost and net interest expense or income recognized in profit and loss and remeasurement changes recognized in other comprehensive income. There are modest differences in accounting treatment under US GAAP.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "d in other comprehensive income. There are modest differences in accounting treatment under US GAAP.\n\n• Employee compensation packages are structured to fulfill various objectives, including satisfying employees’ needs for liquidity, retaining employees, and providing incentives to employees.\n\n• Share-based compensation serves to align employees’ interests with those of the shareholders. It typically includes stock grants and stock options, which have the advantage of requiring no current-period cash outlays. Stock-based compensation is measured using fair value at the grant date and recognized as compensation expense over the vesting period.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "d using fair value at the grant date and recognized as compensation expense over the vesting period.\n\n• The valuation technique, or option pricing model, that a company uses is an important choice in determining fair value of options used in a compensation agreement and is disclosed in the notes to financial statements. Key inputs into option pricing models include such items as exercise price, stock price volatility, estimated life of each award, estimated number of options that will be forfeited, dividend yield, and the risk-free rate of interest.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the financial reporting of leases from the perspectives of lessors and lessees\nFirms typically acquire the rights to use assets by outright purchase. As an alternative, a lease is a contract that conveys the right to use an asset for a period of time in exchange for consideration. The party who uses the asset and pays the consideration is the lessee, and the party who owns the asset, grants the right to use the asset, and receives consideration is the lessor.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "rty who owns the asset, grants the right to use the asset, and receives consideration is the lessor.\n\nLeasing is a way to obtain the benefits of the asset without purchasing it outright. From the perspective of a lessee, it is a form of financing that resembles acquiring an asset with a note payable. From the perspective of a lessor, a lease is a form of investment and can also be an effective selling strategy, because customers generally prefer to pay in installments.\n\nAfter reviewing the contractual requirements for a lease, this lesson examines the advantages and classification of leases and their financial reporting.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "For a contract to be a lease or contain a lease, it must\n\n• identify a specific underlying asset;\n\n• give the customer the right to obtain largely all of the economic benefits from the asset over the contract term; and\n\n• give the customer, not the supplier, the ability to direct how and for what objective the underlying asset is used.",
+    "sectionPath": "Learning Outcome > 2.1. Requirements for Lease Accounting",
+    "chunkIndex": 10,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "er, not the supplier, the ability to direct how and for what objective the underlying asset is used.\n\nFor example, a contract between a customer and a trucking company is a lease if the contract identifies a specific truck, allows the customer exclusive use of it during the contract term, and lets the customer direct its use. If, however, the customer contracts with a trucking company to ship goods for a fee, the contract would not be a lease, because a specific truck is not identified nor does the customer obtain largely all of the economic benefits from the truck over the contract term.",
+    "sectionPath": "Learning Outcome > 2.1. Requirements for Lease Accounting",
+    "chunkIndex": 11,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Leasing is among the most prevalent forms of financing. Most companies are lessees of real estate and information technology assets. In 2014, the International Accounting Standards Board found that more than 14,000 publicly listed companies were lessees and that they owed more than USD3.3 trillion in future lease payments in aggregate.1Exhibit 1 illustrates several examples of these arrangements.\n\n[Figure: Exhibit 1: Examples of Leases]",
+    "sectionPath": "Learning Outcome > 2.2. Examples of Leases",
+    "chunkIndex": 12,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "hibit 1 illustrates several examples of these arrangements.\n\n[Figure: Exhibit 1: Examples of Leases]\n\n| Lessee | Lease Disclosure Excerpt |\n| --- | --- |\n| Alibaba | “The Company entered into operating lease agreements primarily for shops and malls, offices, warehouses, and land.” |\n| Copa Airlines | “The Company leases some aircraft under long-term lease agreements with an average duration of 10 years. Other leased assets include real estate, airport and terminal facilities, sales offices, maintenance facilities, and general offices.” |\n| Meta (formerly Facebook) | “We have entered into various non-cancelable operating lease agreements for certain of our offices, data center, land, colocations, and equipment.” |\n| Standard Bank | “The group leases various offices, branch space, and ATM space.” |\nSources: Companies’ 2020 and 2019 annual reports.",
+    "sectionPath": "Learning Outcome > 2.2. Examples of Leases",
+    "chunkIndex": 13,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "s various offices, branch space, and ATM space.” |\nSources: Companies’ 2020 and 2019 annual reports.\n\nLessors are often real estate investment companies or banks, although there are independent specialist leasing companies, such as AerCap Holdings N.V., which describes itself as “the global leader in aircraft leasing.” As of 30 June 2022, the company owned 1,557 passenger aircraft that are leased to airlines.2",
+    "sectionPath": "Learning Outcome > 2.2. Examples of Leases",
+    "chunkIndex": 14,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "There are several advantages to leasing an asset compared with purchasing it:\n\n• Less cash is needed up front. Leases typically require little, if any, down payment.\n\n• Cost effectiveness: Leases are a form of secured borrowing; in the event of non-payment, the lessor simply repossesses the leased asset. As a result, the effective interest rate for a lease is typically lower than what the lessee would pay on an unsecured loan or bond.\n\n• Convenience and lower risks associated with asset ownership, such as obsolescence.3",
+    "sectionPath": "Learning Outcome > 2.3. Advantages of Leasing",
+    "chunkIndex": 15,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "loan or bond.\n\n• Convenience and lower risks associated with asset ownership, such as obsolescence.3\n\nFrom the perspective of a lessor, leasing has advantages over selling outright, which include earning interest income over the lease term and increasing the addressable market for its product by offering customers the ability to use or control an asset while paying smaller amounts over time.",
+    "sectionPath": "Learning Outcome > 2.3. Advantages of Leasing",
+    "chunkIndex": 16,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Leases can resemble either the purchase of an asset or a rental contract. For example, a ten-year lease of an automobile with a ten-year useful life for monthly payments that, in aggregate, are equal to or greater than the fair value of the automobile is effectively a debt-financed purchase of that automobile. In contrast, a one-year lease of a machine with a twenty-year useful life resembles a rental contract. A lease that resembles a purchase is classified as a finance lease. All other leases are operating leases.",
+    "sectionPath": "Learning Outcome > 2.4. Lease Classification as Finance or Operating",
+    "chunkIndex": 17,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "e that resembles a purchase is classified as a finance lease. All other leases are operating leases.\n\nMore specifically, a lease is a finance lease if any of the following five criteria are met. These criteria are the same for IFRS and US GAAP. If none of the criteria are met, the lease is an operating lease. The same criteria are used by lessees and lessors in classifying a lease.\n\n• The lease transfers ownership of the underlying asset to the lessee.\n\n• The lessee has an option to purchase the underlying asset and is reasonably certain it will do so.\n\n• The lease term is for a major part of the asset’s useful life.\n\n• The present value of the sum of the lease payments equals or exceeds substantially all of the fair value of the asset.",
+    "sectionPath": "Learning Outcome > 2.4. Lease Classification as Finance or Operating",
+    "chunkIndex": 18,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "of the sum of the lease payments equals or exceeds substantially all of the fair value of the asset.\n\n• The underlying asset has no alternative use to the lessor.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.4. Lease Classification as Finance or Operating",
+    "chunkIndex": 19,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Company C enters a contract with Company D that requires Company C to pay JPY100 million at the end of each of the next two years to Company D for exclusive use of a specific machine over that time period. The present value of the payments is JPY186 million. At the end of the contract, Company C will return the machine to Company D. The contract does not contain a purchase option. The machine can be used in many applications by many types of customers. The remaining useful life of the machine is four years, and its fair value is JPY190 million.\n\n• This contract is:\n\n• not a lease.\n\n• an operating lease.\n\n• a finance lease.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.4. Lease Classification as Finance or Operating > Lease Identification and Classification",
+    "chunkIndex": 20,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "million.\n\n• This contract is:\n\n• not a lease.\n\n• an operating lease.\n\n• a finance lease.\n\nSolution:\n\nC is correct. This contract is a lease because a specific asset is identified, Company C will exclusively use it, and Company C will have the ability to direct its use. The contract is a finance lease because one of the five criteria is met: The present value of the lease payments equals substantially all of the fair value (186/190 = 98%).\n\n• If the fair value of the machine in question 1 was JPY300 million, would the classification of the contract change?\n\n• No\n\n• Yes, from an operating lease to a finance lease\n\n• Yes, from a finance lease to an operating lease\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.4. Lease Classification as Finance or Operating > Lease Identification and Classification",
+    "chunkIndex": 21,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "an operating lease to a finance lease\n\n• Yes, from a finance lease to an operating lease\n\nSolution:\n\nC is correct. This change would result in the lease not meeting any of the five criteria for a finance lease. If a lease does not meet any of the five criteria, it is an operating lease.",
+    "sectionPath": "Learning Outcome > 2.4. Lease Classification as Finance or Operating > Lease Identification and Classification",
+    "chunkIndex": 22,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The financial reporting of a lease depends on whether the party is the lessee or lessor, whether the party reports with IFRS or US GAAP, and the classification of the lease as finance or operating. Additionally, for lessees, there are lease accounting exemptions for certain lease contracts: If its term is 12 months or less (IFRS and US GAAP) or it is for a “low-value asset,” up to USD5,000 in sales price (IFRS only), then the lessee can elect to simply expense the lease payments on a straight-line basis. These exemptions are not available to lessors. Exhibit 2 illustrates the different permutations for lease accounting.",
+    "sectionPath": "Learning Outcome > 2.5. Financial Reporting of Leases",
+    "chunkIndex": 23,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "are not available to lessors. Exhibit 2 illustrates the different permutations for lease accounting.\n\n[Figure: Exhibit 2: Lease Classifications for Lessee and Lessor]\n [Figure: A diagram showing the relationship between lessees and lessors and the different accounting standards for leases, which are contracts that grant the right to use an asset for a period of time.] \n\nFortunately, lessor accounting under both IFRS and US GAAP is substantially identical, and the differences in treatment for lessees are modest.",
+    "sectionPath": "Learning Outcome > 2.5. Financial Reporting of Leases",
+    "chunkIndex": 24,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Under IFRS, there is a single accounting model for both finance and operating leases for lessees. At lease inception, the lessee records a lease payable liability and a right-of-use (ROU) asset on its balance sheet, both equal to the present value of future lease payments. The discount rate used in the present value calculation is either the rate implicit in the lease or an estimated secured borrowing rate.\n\nThe lease liability is subsequently reduced by each lease payment using the effective interest method. Each lease payment is composed of interest expense, which is the product of the lease liability and the discount rate, and principal repayment, which is the difference between the interest expense and lease payment.",
+    "sectionPath": "Learning Outcome > 2.6. Lessee Accounting—IFRS",
+    "chunkIndex": 25,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "te, and principal repayment, which is the difference between the interest expense and lease payment.\n\nThe ROU asset is subsequently amortized, often on a straight-line basis, over the lease term. So, although the lease liability and ROU asset begin with the same carrying value on the balance sheet, they typically diverge in subsequent periods because the principal repayment that reduces the lease liability and the amortization expense that reduces the ROU asset are calculated differently.\n\nThe following list shows how the transaction affects the financial statements:\n\n• The lease liability net of principal repayments and the ROU asset net of accumulated amortization are reported on the balance sheet.",
+    "sectionPath": "Learning Outcome > 2.6. Lessee Accounting—IFRS",
+    "chunkIndex": 26,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ipal repayments and the ROU asset net of accumulated amortization are reported on the balance sheet.\n\n• Interest expense on the lease liability and the amortization expense related to the ROU asset are reported separately on the income statement.\n\n• The principal repayment component of the lease payment is reported as a cash outflow under financing activities on the statement of cash flows, and depending on the lessee’s reporting policies, interest expense is reported under either operating or financing activities on the statement of cash flows.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.6. Lessee Accounting—IFRS",
+    "chunkIndex": 27,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Proton Enterprises, a hypothetical manufacturer based in Germany, is offered the following terms to lease a machine: five-year lease with an implied interest rate of 10 percent and an annual lease payment of EUR100,000 per year payable at the end of each year. The present value of the machinery is therefore EUR379,079 (in Microsoft Excel, the formula is =PV(10%,5,-100,000). The asset will be amortized over the five-year lease term on a straight-line basis. Proton reports under IFRS.\n\n• What would be the impact of this lease on Proton’s balance sheet at the beginning of the year?\n\nSolution:\n\nProton would report a EUR379,079 lease liability and ROU asset.\n\n• What would be the impact of this lease on Proton’s income statement during the following year?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.6. Lessee Accounting—IFRS > Lease Impact on Balance Sheet and Income Statement",
+    "chunkIndex": 28,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "would be the impact of this lease on Proton’s income statement during the following year?\n\nSolution:\n\nInterest expense and amortization expense are reported on the income statement. In Year 2, interest expense is EUR31,699 and amortization expense is EUR 75,816, as illustrated in the following tables:",
+    "sectionPath": "Learning Outcome > 2.6. Lessee Accounting—IFRS > Lease Impact on Balance Sheet and Income Statement",
+    "chunkIndex": 29,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "expense is EUR31,699 and amortization expense is EUR 75,816, as illustrated in the following tables:\n\n|  | Lease Payment | Interest Expense (10% × Lease Liability) | Principal Repayment (Payment – Interest) | Lease Liability |\n| --- | --- | --- | --- | --- |\n|  | FO.1 | FO.2 | FO.3 | FO.4 |\n| Year 0 |  |  |  | 379,079 |\n| Year 1 | 100,000 | 37,908 | 62,092 | 316,987 |\n| Year 2 | 100,000 | 31,699 | 68,301 | 248,685 |\n| Year 3 | 100,000 | 24,869 | 75,131 | 173,554 |\n| Year 4 | 100,000 | 17,355 | 82,645 | 90,909 |\n| Year 5 | 100,000 | 9,091 | 90,909 | 0 |\n| Total | 500,000 | 120,921 | 379,079 |  |",
+    "sectionPath": "Learning Outcome > 2.6. Lessee Accounting—IFRS > Lease Impact on Balance Sheet and Income Statement",
+    "chunkIndex": 30,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": ",645 | 90,909 |\n| Year 5 | 100,000 | 9,091 | 90,909 | 0 |\n| Total | 500,000 | 120,921 | 379,079 |  |\n\n|  | Amortization Expense | ROU Asset |\n| --- | --- | --- |\n|  | Straight-Line F.1 | F.2 |\n| Year 0 |  | 379,079 |\n| Year 1 | 75,816 | 303,263 |\n| Year 2 | 75,816 | 227,447 |\n| Year 3 | 75,816 | 151,631 |\n| Year 4 | 75,816 | 75,816 |\n| Year 5 | 75,816 | 0 |\n| Total | 379,079 |  |\nNote: Totals may not sum due to rounding.\n\n• What would be the impact of this lease on Proton’s statement of cash flows during the following year?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.6. Lessee Accounting—IFRS > Lease Impact on Balance Sheet and Income Statement",
+    "chunkIndex": 31,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "e the impact of this lease on Proton’s statement of cash flows during the following year?\n\nSolution:\n\nPrincipal repayments are reported as a cash outflow under financing activities on the statement of cash flows, and depending on Proton’s reporting policies, interest expense is reported under operating or financing activities on the statement of cash flows. From the previous tables, Year 2 principal repayment is EUR68,301 and interest expense is EUR31,699, for a total of EUR100,000.",
+    "sectionPath": "Learning Outcome > 2.6. Lessee Accounting—IFRS > Lease Impact on Balance Sheet and Income Statement",
+    "chunkIndex": 32,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Under US GAAP, there are two accounting models for lessees: one for finance leases and another for operating leases. The finance lease accounting model is identical to the lessee accounting model for IFRS. The operating lease accounting model is different.\n\nAt operating lease inception, the lessee records a lease payable liability and a corresponding right-of-use asset on its balance sheet that are subsequently reduced by the principal repayment component of the lease payment and amortization, respectively, in the same manner that an IFRS lessee would.",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP",
+    "chunkIndex": 33,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "t of the lease payment and amortization, respectively, in the same manner that an IFRS lessee would.\n\nThe key difference between an operating lease and a finance lease is how the amortization of the ROU asset is calculated. For an operating lease, the lessee’s ROU asset amortization expense is the lease payment minus the interest expense. The implication is that the total expense reported on the income statement (interest plus amortization) will equal the lease payment and that the lease liability and the ROU asset will always equal each other because the principal repayment and amortization are calculated in an identical manner.\n\nThe following list shows how the transaction appears on the financial statements:",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP",
+    "chunkIndex": 34,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "identical manner.\n\nThe following list shows how the transaction appears on the financial statements:\n\n• The lease liability net of principal repayments and the ROU asset net of accumulated amortization are reported on the balance sheet.\n\n• Interest expense on the lease liability and the amortization expense related to the ROU asset are reported as a single line titled “lease expense” as an operating expense on the income statement. The interest and amortization components are not reported separately, nor are they grouped with other types of interest and amortization expense (e.g., interest on a bond, amortization of an intangible asset).",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP",
+    "chunkIndex": 35,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "f interest and amortization expense (e.g., interest on a bond, amortization of an intangible asset).\n\n• The entire lease payment is reported as a cash outflow under operating activities on the statement of cash flows. The interest and principal repayment components are not reported separately.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP",
+    "chunkIndex": 36,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Consider the differences in accounting if Proton Enterprises classified the lease of the machinery from Example 2 as an operating lease.\n\n• How would its financial statements differ, if at all?\n\nSolution:\n\nThe first step is to construct the lease liability and ROU asset amortization tables under an operating lease scenario. The lease liability amortization is the same as the finance lease columns FO.1–FO.4 in Example 2.",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP > Lessee Accounting—Operating Lease under US GAAP",
+    "chunkIndex": 37,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "o. The lease liability amortization is the same as the finance lease columns FO.1–FO.4 in Example 2.\n\n|  | Amortization Expense (Lease Payment – Interest) | ROU Asset | Lease Expense (Amortization + Interest) |\n| --- | --- | --- | --- |\n|  | 0.1 | 0.2 | 0.3 |\n| Year 0 |  | 379,079 |  |\n| Year 1 | 62,092 | 316,987 | 100,000 |\n| Year 2 | 68,301 | 248,685 | 100,000 |\n| Year 3 | 75,131 | 173,554 | 100,000 |\n| Year 4 | 82,645 | 90,909 | 100,000 |\n| Year 5 | 90,909 | 0 | 100,000 |\n| Total | 379,078 |  | 500,000 |\nNow we can compare the financial statement impacts under both finance and operating lease scenarios.",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP > Lessee Accounting—Operating Lease under US GAAP",
+    "chunkIndex": 38,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Now we can compare the financial statement impacts under both finance and operating lease scenarios.\n\n| Balance Sheet | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- |\n| Finance lease: |  |  |  |  |  |\n| ROU asset, net: F.2 | 303,263 | 227,447 | 151,631 | 75,816 | 0 |\n| Lease liability, net: FO.4 | 316,987 | 248,685 | 173,554 | 90,909 | 0 |\n| Operating lease: |  |  |  |  |  |\n| ROU asset, net: O.2 | 316,987 | 248,685 | 173,554 | 90,909 | 0 |\n| Lease liability, net: FO.4 | 316,987 | 248,685 | 173,554 | 90,909 | 0 |\nThe ROU asset is lower in each period under a finance lease because the amortization expense is higher.",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP > Lessee Accounting—Operating Lease under US GAAP",
+    "chunkIndex": 39,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ROU asset is lower in each period under a finance lease because the amortization expense is higher.\n\n| Income Statement | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- |\n| Finance lease: |  |  |  |  |  |\n| Amortization: F.1 | 75,816 | 75,816 | 75,816 | 75,816 | 75,816 |\n| Interest: FO.2 | 37,908 | 31,699 | 24,869 | 17,355 | 9,091 |\n| Total | 113,724 | 107,515 | 100,685 | 93,171 | 84,907 |\n| Operating lease: |  |  |  |  |  |\n| Lease expense: O.3 | 100,000 | 100,000 | 100,000 | 100,000 | 100,000 |\nTotal expense is higher for a finance lease in Years 1–3 but lower in Years 4 and 5. The largest difference is classification; amortization and interest are presented separately for a finance lease, whereas operating lease expense is an operating expense.",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP > Lessee Accounting—Operating Lease under US GAAP",
+    "chunkIndex": 40,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "e presented separately for a finance lease, whereas operating lease expense is an operating expense.\n\n| Statement of Cash Flows | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- |\n| Finance lease: |  |  |  |  |  |\n| Cash flow from operating activities | (37,908) | (31,699) | (24,869) | (17,355) | (9,091) |\n| Cash flow from financing activities | (62,902) | (68,301) | (75,131) | (82,645) | (90,909) |\n| Total | (100,000) | (100,000) | (100,000) | (100,000) | (100,000) |\n| Operating lease: |  |  |  |  |  |\n| Cash flows from operating activities | (100,000) | (100,000) | (100,000) | (100,000) | (100,000) |\nThe difference on the statement of cash flows is only in classification, because in both cases the total cash outflow is equal to the lease payment.",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP > Lessee Accounting—Operating Lease under US GAAP",
+    "chunkIndex": 41,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "only in classification, because in both cases the total cash outflow is equal to the lease payment.\n\n• How would the classification, all else equal, affect EBITDA margin, total asset turnover, and cash flow per share?\n\nSolution:\n\nThe following table shows how the classification affects the indicated financial ratios.",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP > Lessee Accounting—Operating Lease under US GAAP",
+    "chunkIndex": 42,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Solution:\n\nThe following table shows how the classification affects the indicated financial ratios.\n\n| Ratio | Formula | Impact of Using an Operating Lease Instead of a Finance Lease |\n| --- | --- | --- |\n| EBITDA margin | $(EBITDA)/(Total revenues)$ | Lower: Lease expense is classified as an operating expense rather than interest and amortization. |\n| Asset turnover | $(Total revenues)/(Total assets)$ | Lower: Total assets are higher under an operating lease because the ROU asset is amortized at a slower pace in Years 1–3. |\n| Cash flow per share | $(Cash flow from operations)/(Shares outstanding)$ | Lower: Cash flow from operations is lower because the entire lease payment is included in operating activities versus solely interest expense for a finance lease. |",
+    "sectionPath": "Learning Outcome > 2.7. Lessee Accounting—US GAAP > Lessee Accounting—Operating Lease under US GAAP",
+    "chunkIndex": 43,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The accounting for lessors is substantially identical under IFRS and US GAAP. Under both accounting standards, lessors classify leases as finance or operating leases, which determines the financial reporting. Although lessors under US GAAP recognize finance leases as either “sales-type” or “direct financing,” the distinction is immaterial from an analyst’s perspective.\n\nAt finance lease inception, the lessor recognizes a lease receivable asset equal to the present value of future lease payments and de-recognizes the leased asset, simultaneously recognizing any difference as a gain or loss. The discount rate used in the present value calculation is the rate implicit in the lease.",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting",
+    "chunkIndex": 44,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "or loss. The discount rate used in the present value calculation is the rate implicit in the lease.\n\nThe lease receivable is subsequently reduced by each lease payment using the effective interest method. Each lease payment is composed of interest income, which is the product of the lease receivable and the discount rate, and principal proceeds, which equals the difference between the interest income and cash receipt.\n\nThe transaction affects the financial statements in the following ways:\n\n• Lease receivable net of principal proceeds is reported on the balance sheet.\n\n• Interest income is reported on the income statement. If leasing is a primary business activity for the entity, as it commonly is for financial institutions and independent leasing companies, it is reported as revenue.",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting",
+    "chunkIndex": 45,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "commonly is for financial institutions and independent leasing companies, it is reported as revenue.\n\n• The entire cash receipt is reported under operating activities on the statement of cash flows.\n\nThe accounting treatment for an operating lease is different: because the contract is essentially a rental agreement, the lessor keeps the leased asset on its books and recognizes lease revenue on a straight-line basis. Interest revenue is not recognized because the transaction is not considered a financing.\n\nThe transaction affects the financial statements in the following ways:\n\n• The balance sheet is not affected. The lessor continues to recognize the leased asset at cost net of accumulated depreciation.",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting",
+    "chunkIndex": 46,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ffected. The lessor continues to recognize the leased asset at cost net of accumulated depreciation.\n\n• Lease revenue is recognized on a straight-line basis on the income statement. Depreciation expense continues to be recognized.\n\n• The entire cash receipt is reported under operating activities on the statement of cash flows. This is the same as a finance lease.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting",
+    "chunkIndex": 47,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Let’s examine Proton’s machine lease from Example 2 and Example 3 from the perspective of the lessor. Assume that the carrying value of the asset immediately prior to the lease is EUR350,000, accumulated depreciation is zero, and the lessor elects to depreciate it on a straight-line basis over five years.\n\n• How are the lessor’s financial statements affected by the classification of the lease as a finance or operating lease?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting > Lessor Accounting",
+    "chunkIndex": 48,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "l statements affected by the classification of the lease as a finance or operating lease?\n\nSolution:\n\nThe difference on the balance sheet is material, because a finance lease requires the lessor to de-recognize the asset and recognize a lease receivable, whereas an operating lease lessor continues to recognize the asset and depreciate it over its useful life. In this case, where the present value of the lease payments is well above the carrying value of the asset, the finance lease classification results in a significant increase in assets.",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting > Lessor Accounting",
+    "chunkIndex": 49,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ng value of the asset, the finance lease classification results in a significant increase in assets.\n\n| Balance Sheet | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- |\n| Finance lease: |  |  |  |  |  |\n| Lease receivable, net | 316,987 | 248,685 | 173,554 | 90,909 | 0 |\n| Operating lease: |  |  |  |  |  |\n| Property, plant, and equipment, net | 280,000 | 210,000 | 140,000 | 70,000 | 0 |\nThe difference on the income statement is also material, because a finance lease lessor recognizes interest revenue under the effective interest method whereas the operating lease lessor recognizes straight-line lease revenue.",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting > Lessor Accounting",
+    "chunkIndex": 50,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "effective interest method whereas the operating lease lessor recognizes straight-line lease revenue.\n\n| Income Statement | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- |\n| Finance lease: |  |  |  |  |  |\n| Interest revenue | 37,908 | 31,699 | 24,869 | 17,355 | 9,091 |\n| Operating lease: |  |  |  |  |  |\n| Lease revenue | 100,000 | 100,000 | 100,000 | 100,000 | 100,000 |\nThe statement of cash flows, however, is no different for the lessor under a finance or operating lease: The entire cash inflow from the lease payment is recognized under operating activities.",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting > Lessor Accounting",
+    "chunkIndex": 51,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ating lease: The entire cash inflow from the lease payment is recognized under operating activities.\n\n| Statement of Cash Flows | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- |\n| Finance lease: |  |  |  |  |  |\n| Cash flows from operating activities | 100,000 | 100,000 | 100,000 | 100,000 | 100,000 |\n| Operating lease: |  |  |  |  |  |\n| Cash flows from operating activities | 100,000 | 100,000 | 100,000 | 100,000 | 100,000 |",
+    "sectionPath": "Learning Outcome > 2.8. Lessor Accounting > Lessor Accounting",
+    "chunkIndex": 52,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the financial reporting of defined contribution, defined benefit, and stock-based compensation plans",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Employee compensation packages are structured to achieve various objectives, including satisfying employees’ needs for liquidity, retaining employees, and motivating employees. Common components of employee compensation are salary, bonuses, health and life insurance premiums, defined contribution and benefit pension plans, and share-based compensation. The amount of compensation and its composition are determined in labor markets, which vary significantly by the types of skills needed, geography, the stage of the business cycle, and labor laws and customs.",
+    "sectionPath": "Learning Outcome > 3.1. Employee Compensation",
+    "chunkIndex": 54,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "the types of skills needed, geography, the stage of the business cycle, and labor laws and customs.\n\nThe salary component of compensation provides for the liquidity needs of an employee. Bonuses, generally in the form of cash, motivate and reward employees for short- or long-term performance or goal achievement by linking pay to performance. Non-monetary benefits, such as health and life insurance premiums, housing, and vehicles, may be provided to facilitate employees performing their jobs. Salary, bonuses, and non-monetary benefits tend to vest (i.e., employee earns the right to the consideration) immediately or shortly after their grant date. In terms of financial reporting, a company reports compensation expense on the income statement in the period in which compensation vests. Immediate or short-term vesting makes the accounting for salary, most non-monetary benefits, and bonuses straightforward: when the employee has earned the salary or bonus, an expense is recorded for the fair value of the compensation, and a cash outflow or accrued compensation liability (a current liability) is recognized. Expenses and cash outflows for short-term compensation tend to be well matched.",
+    "sectionPath": "Learning Outcome > 3.1. Employee Compensation",
+    "chunkIndex": 55,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Deferred compensation vests over time and can provide valuable retirement savings and financial upside to employees and often serve as an effective retention and stakeholder alignment tool for employers. The financial reporting for deferred compensation plans is generally more complex than that for compensation that vests immediately because of the difficulty in measurement and potential lags between employee service and cash outflows. Employees may earn compensation in the current period but receive consideration in future periods, and the amount of consideration can be based on factors such as their future salary or the employer’s stock price. Management judgment and assumptions are required.",
+    "sectionPath": "Learning Outcome > 3.2. Deferred Compensation",
+    "chunkIndex": 56,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "their future salary or the employer’s stock price. Management judgment and assumptions are required.\n\nPensions and other postemployment benefit plans are a common type of deferred compensation. Two common types of pension plans are defined contribution pension plans and defined benefit pension plans. Under a defined-contribution plan, a company contributes an agreed-upon amount into the plan, which may be structured as a match to employees’ contributions into the plan (e.g., 50 percent of 5 percent of employees’ contribution up to a certain limit). The company contribution is the pension expense and is reported as an operating cash outflow. The only impact on assets and liabilities is a decrease in cash, although if some portion of the agreed-upon amount has not been paid by fiscal year-end, an accrued compensation liability would be recognized on the balance sheet. Because the amount of the contribution is defined and the company has no further obligation once the contribution has been made, accounting for a defined-contribution plan is straightforward.",
+    "sectionPath": "Learning Outcome > 3.2. Deferred Compensation",
+    "chunkIndex": 57,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "once the contribution has been made, accounting for a defined-contribution plan is straightforward.\n\nCompanies may also offer other types of postemployment benefit plans, such as retiree healthcare plans. These plans also incur non-current liabilities for employers but tend to be far smaller than pension plans and are typically not funded in advance; thus, benefit payments are often expensed as incurred.",
+    "sectionPath": "Learning Outcome > 3.2. Deferred Compensation",
+    "chunkIndex": 58,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Under a defined-benefit pension plan, a company makes promises of future benefits to be paid to the employee during retirement. For example, a company could promise an employee annual pension payments equal to 70 percent of her final salary at retirement until death. Measuring the obligation arising from that promise requires the company to make many assumptions, such as the employee’s expected salary at retirement and the number of years the employee is expected to live beyond retirement. The company estimates the future amounts to be paid and discounts the future estimated amounts to a present value (using a discount rate equal to the yield on a high-quality corporate bond) to determine the pension obligation today. The discount rate and other assumptions used to determine the pension obligation significantly affects the size of the pension obligation.",
+    "sectionPath": "Learning Outcome > 3.3. Defined-Benefit Pension Plans",
+    "chunkIndex": 59,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "s used to determine the pension obligation significantly affects the size of the pension obligation.\n\nMost defined-benefit pension plans are funded through assets held in a separate legal entity, typically a pension trust fund. A company makes payments into the pension fund and retirees are paid from the fund. The payments that a company makes into the fund are invested until they are needed to pay the retirees. If the fair value of the plan’s assets is higher than the present value of the estimated pension obligation, the plan has a surplus and the company will report a net pension asset on its balance sheet. Conversely, if the present value of the estimated pension obligation exceeds the fair value of the fund’s assets, the plan has a deficit and the company will report a net pension liability on its balance sheet.",
+    "sectionPath": "Learning Outcome > 3.3. Defined-Benefit Pension Plans",
+    "chunkIndex": 60,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Under IFRS, the change in the net pension asset or liability each period is viewed as having three general components. Two of the components of this change are recognized as pension expense on the income statement: (1) employees’ service costs, and (2) the net interest expense or income accrued on the beginning net pension asset or liability.\n\nThe service cost during the period for an employee is the present value of the increase in the pension benefit earned by the employee as a result of providing one more year of service. The service cost also includes any effects from changes in the plan, known as past service costs.",
+    "sectionPath": "Learning Outcome > 3.4. Accounting for Defined-Benefit Plans under IFRS",
+    "chunkIndex": 61,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "e. The service cost also includes any effects from changes in the plan, known as past service costs.\n\nThe net interest expense or income represents the change in the present value of the net defined benefit pension asset or liability from the passage of time (i.e., a liability would increase over time as payout dates near) and is calculated as the net pension asset or liability multiplied by the discount rate.",
+    "sectionPath": "Learning Outcome > 3.4. Accounting for Defined-Benefit Plans under IFRS",
+    "chunkIndex": 62,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "dates near) and is calculated as the net pension asset or liability multiplied by the discount rate.\n\nThe third component of the change in the net pension asset or liability during a period (i.e., “remeasurements”) is recognized in other comprehensive income. Remeasurements are not amortized into profit or loss over time. Remeasurements include (1) actuarial gains and losses and (2) the actual return on plan assets less any return included in the net interest expense or income. Actuarial gains and losses can occur when changes are made to the assumptions on which a company bases its estimated pension obligation (e.g., employee turnover, mortality rates, retirement ages, compensation increases). The actual return on plan assets includes interest, dividends, and other income derived from the plan assets, including realized and unrealized gains or losses. The actual return typically differs from the amount included in the net interest expense or income, which is calculated using a rate reflective of a high-quality corporate bond yield; plan assets are typically allocated across various asset classes, including equity as well as bonds.",
+    "sectionPath": "Learning Outcome > 3.4. Accounting for Defined-Benefit Plans under IFRS",
+    "chunkIndex": 63,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Under US GAAP, the change in net pension asset or liability each period is viewed as having five components, some of which are recognized in profit and loss in the period incurred and some of which are recognized in other comprehensive income and amortized into profit and loss over time.\n\nThe three components recognized on the income statement in the period incurred are as follows:\n\n• employees’ service costs for the period;\n\n• interest expense accrued on the beginning pension obligation; and\n\n• expected return on plan assets, which is a reduction in the amount of expense recognized.",
+    "sectionPath": "Learning Outcome > 3.5. Accounting for Defined-Benefit Plan under US GAAP",
+    "chunkIndex": 64,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "on; and\n\n• expected return on plan assets, which is a reduction in the amount of expense recognized.\n\nThe other two components are past service costs and actuarial gains and losses. Past service costs are recognized in other comprehensive income in the period in which they arise and then subsequently amortized into pension expense over the future service period of the employees covered by the plan. Actuarial gains and losses are typically also recognized in other comprehensive income in the period in which they occur and then amortized into pension expense over time. In effect, this treatment allows companies to “smooth” the effects on pension expense over time for these latter two components. US GAAP does permit companies to immediately recognize actuarial gains and losses in profit and loss.",
+    "sectionPath": "Learning Outcome > 3.5. Accounting for Defined-Benefit Plan under US GAAP",
+    "chunkIndex": 65,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "S GAAP does permit companies to immediately recognize actuarial gains and losses in profit and loss.\n\nPension expense on the income statement is classified on a functional basis like other employee compensation expenses. For a manufacturing company, pension expense related to production employees is added to inventory and expensed through cost of sales (cost of goods sold). For other employees, the pension expense is included in selling, general, and administrative expenses. Therefore, pension expense is typically not directly reported on the income statement. Rather, extensive disclosures are included in the notes to the financial statements.",
+    "sectionPath": "Learning Outcome > 3.5. Accounting for Defined-Benefit Plan under US GAAP",
+    "chunkIndex": 66,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "come statement. Rather, extensive disclosures are included in the notes to the financial statements.\n\nExhibit 3 presents excerpts from the balance sheet and pension-related disclosures in BT Group plc’s Annual Report for the year ended 31 March 2018. BT reports under IFRS.\n\n[Figure: Exhibit 3: BT Group plc: Excerpts from Balance Sheet and Pension-Related Disclosures]",
+    "sectionPath": "Learning Outcome > 3.5. Accounting for Defined-Benefit Plan under US GAAP",
+    "chunkIndex": 67,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "FRS.\n\n[Figure: Exhibit 3: BT Group plc: Excerpts from Balance Sheet and Pension-Related Disclosures]\n\n| Non-current liabilities, GBP millions | Mar. 31, 2018 | Mar. 31, 2017 | Mar. 31, 2016 |\n| --- | --- | --- | --- |\n| Loans and other borrowings | 11,994 | 10,081 | 11,025 |\n| Derivative financial instruments | 787 | 869 | 863 |\n| Retirement benefit obligations | 6,371 | 9,088 | 6,382 |\n| Other payables | 1,326 | 1,298 | 1,106 |\n| Deferred tax liabilities | 1,340 | 1,240 | 1,262 |\n| Provisions | 452 | 536 | 565 |\n| Non-current liabilities | 22,270 | 23,112 | 21,203 |",
+    "sectionPath": "Learning Outcome > 3.5. Accounting for Defined-Benefit Plan under US GAAP",
+    "chunkIndex": 68,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The following are excerpts of pension-related disclosures from BT Group plc’s 2018 Annual Report.",
+    "sectionPath": "Learning Outcome > 3.6. Pension-Related Disclosures",
+    "chunkIndex": 69,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Retirement benefits\n\nThe group’s net obligation in respect of defined benefit pension plans is the present value of the defined benefit obligation less the fair value of the plan assets.\n\nThe calculation of the obligation is performed by a qualified actuary using the projected unit credit method and key actuarial assumptions at the balance sheet date.",
+    "sectionPath": "Extract from Note 3 “Summary of Significant Accounting Policies”",
+    "chunkIndex": 70,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "uary using the projected unit credit method and key actuarial assumptions at the balance sheet date.\n\nThe income statement expense is allocated between an operating charge and net finance income or expense. The operating charge reflects the increase in the defined benefit obligation resulting from the pension benefit earned by active employees in the current period, the costs of administering the plans and any past service costs/credits such as those arising from curtailments or settlements. The net finance income or expense reflects the interest on the net retirement benefit obligations recognised in the group balance sheet, based on the discount rate at the start of the year. Actuarial gains and losses are recognised in full in the period in which they occur and are presented in the group statement of comprehensive income.",
+    "sectionPath": "Extract from Note 3 “Summary of Significant Accounting Policies”",
+    "chunkIndex": 71,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "in the period in which they occur and are presented in the group statement of comprehensive income.\n\nThe group also operates defined contribution pension plans and the income statement expense represents the contributions payable for the year.",
+    "sectionPath": "Extract from Note 3 “Summary of Significant Accounting Policies”",
+    "chunkIndex": 72,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "| GBP millions | 2018 | 2017 | 2016 |\n| --- | --- | --- | --- |\n| Present value of liabilities | 57,327 | 60,200 | 50,350 |\n| Fair value of plan assets | 50,956 | 51,112 | 43,968 |\n\n[Figure: Example 5]",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans”",
+    "chunkIndex": 73,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Use information in the excerpts in Exhibit 3 to answer the following questions:\n\n• What type(s) of pension plans does BT have?\n\nSolution:\n\nNote 3 “Summary of Significant Accounting Policies” indicates that the company has both defined contribution and defined benefit pension plans.\n\n• What proportion of BT’s total non-current liabilities are related to its retirement benefit obligations?\n\nSolution:\n\nRetirement benefit obligations represent 29 percent, 39 percent, and 30 percent of BT’s total non-current liabilities for the years 2018, 2017, and 2016. Using 2018 to illustrate, GBP6,371/GBP22,270 = 29%. (GBP million)\n\n• Describe how BT’s retirement benefit obligation is calculated.\n\nSolution:",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > BT Group’s Pension Plan",
+    "chunkIndex": 74,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "70 = 29%. (GBP million)\n\n• Describe how BT’s retirement benefit obligation is calculated.\n\nSolution:\n\nNote 3 “Summary of Significant Accounting Policies” indicates that BT’s Retirement benefit obligation is calculated as the present value of the defined benefit obligation minus the fair value of the plan assets.\n\nUsing data from Note 20 “Retirement Benefit Plans” the retirement benefit obligation for each year can be calculated. Using 2018 to illustrate, GBP57,327 − GBP50,956 = GBP6,371 (GBP million).",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > BT Group’s Pension Plan",
+    "chunkIndex": 75,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Share-based compensation is intended to align employees’ interests with those of the shareholders and is another common type of deferred compensation. Unlike pension plans, share-based compensation tends to be highly concentrated among more senior-level employees such as executives as well as directors. Both IFRS and US GAAP require a company to disclose in their annual report key elements of management compensation. Regulators may require additional disclosure. The disclosures enable analysts to understand the nature and extent of compensation, including the share-based payment arrangements that existed during the reporting period. In the United States, these disclosures are typically provided in a company’s proxy statement that is filed with the SEC. Exhibit 4 shows the disclosure of Apple Inc.’s 2021 Named Executive Officer Compensation:",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation",
+    "chunkIndex": 76,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "h the SEC. Exhibit 4 shows the disclosure of Apple Inc.’s 2021 Named Executive Officer Compensation:\n\n[Figure: Exhibit 4: \n                  Apple Inc.’s 2021 Named Executive Officer Compensation]\nOur executive compensation program is designed to motivate and reward outstanding performance in a straightforward, consistent, and effective way, commensurate with Apple’s size, performance, and profitability. The compensation of our named executive officers has three basic components: annual base salary, annual cash incentive, and long-term equity awards.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation",
+    "chunkIndex": 77,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Base salary is a customary, fixed element of compensation intended to attract and retain executives. When setting the annual base salaries of our named executive officers, the Compensation Committee considers market data provided by its independent compensation consultant, internal pay equity, and Apple’s financial performance and size relative to peer companies. The annual base salaries for our named executive officers did not change for 2021.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Annual Base Salary",
+    "chunkIndex": 78,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Our annual cash incentive program is a performance-based, at-risk component of our named executive officers’ compensation. Variable payouts are designed to motivate our named executive officers to deliver strong annual financial results, while advancing Apple values and key community initiatives. The financial performance measures and payout opportunities under the annual incentive program did not change for 2021, although the design of the program was enhanced to include a modifier based on Apple values and key community initiatives (“ESG Modifier”), as described below.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Annual Cash Incentive",
+    "chunkIndex": 79,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "We pay for performance and manage Apple for the long-term. Consistent with this approach and our guiding compensation principles, the majority of our named executive officers’ annual compensation is provided in the form of long-term equity incentives that emphasize long-term shareholder value creation and the retention of a strong executive leadership team through a balanced mix of performance-based and time-based RSU awards.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Long-Term Equity Awards",
+    "chunkIndex": 80,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "RSU awards with performance-based vesting are a substantial, at-risk component of our named executive officers’ compensation tied to Apple’s long-term performance. The number of performance-based RSUs that vest depends entirely on Apple’s total shareholder return relative to the other companies in the S&P 500 (“Relative TSR”) for the applicable performance period. To earn a target award, Apple must achieve performance at the 55th percentile of the S&P 500. The Compensation Committee chose Relative TSR as it continues to be an objective and meaningful metric to evaluate our performance against the performance of other large companies and to align the interests of our named executive officers with the interests of our shareholders in creating long-term value.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Performance-Based RSUs",
+    "chunkIndex": 81,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "of our named executive officers with the interests of our shareholders in creating long-term value.\n\nWe measure Relative TSR for the applicable performance period based on the change in each company’s stock price during that period, taking into account any dividends paid during that period, which are assumed to be reinvested in the stock. A 20-trading-day averaging period is used to determine the beginning and ending stock price values used to calculate the total shareholder return of Apple and the other companies in the S&P 500. This averaging period mitigates the impact on the long-term Relative TSR results of one-day or short-term stock price fluctuations at the beginning or end of the performance period. The change in stock price value from the beginning to the end of the period is divided by the beginning stock price value to determine TSR.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Performance-Based RSUs",
+    "chunkIndex": 82,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "RSU awards with time-based vesting align the interests of our named executive officers with the interests of our shareholders by promoting the stability and retention of a high-performing executive team over the longer term. Vesting schedules for time-based awards are generally longer than typical peer company practices, as described below.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Time-Based RSUs",
+    "chunkIndex": 83,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "All RSUs granted to our employees in 2021, including our named executive officers, have dividend equivalent rights. The dividend equivalents will only pay out if the time-based vesting and performance conditions have been met for the RSUs to which the dividend equivalents relate.\n\nSource: Apple Inc’s 2022 Proxy Statement Form DEF14A, filed 6 January 2022, p. 43.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Dividend Equivalents",
+    "chunkIndex": 84,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ivalents relate.\n\nSource: Apple Inc’s 2022 Proxy Statement Form DEF14A, filed 6 January 2022, p. 43.\n\nShare-based compensation, in addition to theoretically aligning the interests of employees with shareholders, has the advantage of potentially requiring no cash outlay. However, share-based compensation is treated as an expense and thus as a reduction of earnings even when no cash changes hands. In addition to decreasing earnings through compensation expense, share-based compensation has the potential to dilute earnings per share. Share-based compensation arrangements can also be cash-settled, which can result in the accrual of a liability.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Dividend Equivalents",
+    "chunkIndex": 85,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "compensation arrangements can also be cash-settled, which can result in the accrual of a liability.\n\nAlthough share-based compensation is generally viewed positively as it aligns managers’ interests with those of the shareholders, there are several disadvantages. First is that issuing shares to employees dilutes existing shareholders. Second, the recipient may have limited influence over the company’s market value (especially with respect to the performance of the broad stock market), so share-based compensation does not necessarily provide the desired incentives and may improperly reward or punish employee performance. Another disadvantage is that the increased ownership may lead managers to be risk averse. Fearing a large market value decline (and loss in individual wealth), shareholder managers may seek less risky (and less profitable) projects. An opposite effect, excessive risk taking, can also occur with the awarding of stock options. Options have skewed payouts that reward the upside while the downside is limited to zero; as a result, managers may seek high-risk, high-reward investments.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Dividend Equivalents",
+    "chunkIndex": 86,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "the downside is limited to zero; as a result, managers may seek high-risk, high-reward investments.\n\nFor financial reporting of share-based compensation plans, under both IFRS and US GAAP, companies generally estimate the fair value of the share-based compensation at the grant date and recognize it as compensation expense ratably over the plan’s vesting schedule. Any changes in the employee’s stock price after the grant date does not affect the financial reporting. Specifically, the financial reporting depends on the type of plan. Two common forms of equity-settled share-based compensation are stock grants and stock options.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.7. Share-Based Compensation > Dividend Equivalents",
+    "chunkIndex": 87,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "A company can grant stock to employees outright, with restrictions, or contingent on performance. For an outright stock grant, compensation expense is reported on the basis of the fair value of the stock on the grant date—generally the market value at grant date. Compensation expense is allocated over the period benefited by the employee’s service, referred to as the service period. The employee service period is presumed to be the current period unless there are some specific requirements, such as three years of future service, before the employee is vested (has the right to receive the compensation).",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.8. Stock Grants",
+    "chunkIndex": 88,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "years of future service, before the employee is vested (has the right to receive the compensation).\n\nAnother type of stock award is a restricted stock grant, which requires the employee to return ownership of those shares to the company if certain conditions are not met. Common restrictions include the requirements that employees remain with the company for a specified period or that certain performance goals are met. Compensation expense for restricted stock grants is measured as the fair value (usually market value) of the shares issued at the grant date. This compensation expense is allocated over the employee’s service period.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.8. Stock Grants",
+    "chunkIndex": 89,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "issued at the grant date. This compensation expense is allocated over the employee’s service period.\n\nShares granted contingent on meeting performance goals are called performance shares. The amount of the grant is usually determined by performance measures other than the change in stock price, such as accounting earnings or return on assets. Basing the grant on accounting performance addresses employees’ potential concerns that the stock price is beyond their control and thus should not form the basis for compensation. However, performance shares can potentially have the unintended impact of providing incentives to manipulate accounting numbers. Compensation expense is equal to the fair value (usually market value) of the shares issued at the grant date. This compensation expense is allocated over the employee service period.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.8. Stock Grants",
+    "chunkIndex": 90,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "s issued at the grant date. This compensation expense is allocated over the employee service period.\n\nGenerally, companies have increased their use of stock grants, particularly restricted stock grants in the form of restricted stock units (RSUs), and have decreased their use of stock options to compensate employees over time. Stock grants benefit employees as they are valuable so long as the employer’s stock price is greater than zero, while stock options can expire worthless if the employer’s stock price does not exceed the exercise price.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.8. Stock Grants",
+    "chunkIndex": 91,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Like stock grants, compensation expense related to option grants is reported at fair value under both IFRS and US GAAP. Both require that fair value be estimated using an appropriate valuation model.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.9. Stock Options",
+    "chunkIndex": 92,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "th IFRS and US GAAP. Both require that fair value be estimated using an appropriate valuation model.\n\nWhereas the fair value of stock grants is usually the market value at the date of the grant (adjusted for dividends prior to vesting), the fair value of option grants must be estimated. Companies cannot rely on market prices of options to measure the fair value of employee stock options because features of employee stock options typically differ from traded options. The choice of valuation or option pricing model is one of the critical elements in estimating fair value. Several models are commonly used, such as the Black–Scholes option pricing model or a binomial model. Accounting standards do not prescribe a particular model. Generally, though, the valuation method should (1) be consistent with fair value measurement, (2) be based on established principles of financial economic theory, and (3) reflect all substantive characteristics of the award.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.9. Stock Options",
+    "chunkIndex": 93,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "inciples of financial economic theory, and (3) reflect all substantive characteristics of the award.\n\nOnce a valuation model is selected, a company must determine the inputs to the model, typically including exercise price, stock price volatility, estimated life of each award, estimated number of options that will be forfeited, dividend yield, and the risk-free rate of interest. Some inputs, such as the exercise price, are known at the time of the grant. Other critical inputs are highly subjective—such as stock price volatility or the estimated life of stock options—and can greatly change the estimated fair value and thus compensation expense. Higher volatility, a longer estimated life, and a higher risk-free interest rate increase the estimated fair value, whereas a higher assumed dividend yield decreases the estimated fair value. Combining different assumptions with alternative valuation models can significantly affect the fair value of employee stock options.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.9. Stock Options",
+    "chunkIndex": 94,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "with alternative valuation models can significantly affect the fair value of employee stock options.\n\nIn Exhibit 5, an excerpt from GlaxoSmithKline, plc’s 2021 Annual Report explains the assumptions and model used in valuing its stock options.\n\n[Figure: Exhibit 5: GlaxoSmithKline, plc’s Assumptions and Model Used in Valuing Its Stock\n                  Option]",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.9. Stock Options",
+    "chunkIndex": 95,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "For the purposes of valuing savings-related options to arrive at the share-based payment charge, a Black-Scholes option pricing model has been used. The assumptions used in the model are as follows:\n\n|  | 2021 Grant | 2020 Grant | 2019 Grant |\n| --- | --- | --- | --- |\n| Risk-free interest rate | 0.74% | (0.07%) | 0.44% |\n| Dividend yield | 3.8% | 6.2% | 4.5% |\n| Volatility | 27% | 27% | 22% |\n| Expected life | 3 years | 3 years | 3 years |\n| Savings-related options grant price (including 20% discount) | £12.07 | £10.34 | £14.15 |",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.9. Stock Options > Share options and savings-related options",
+    "chunkIndex": 96,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "|  | Savings-related share options scheme |\n| --- | --- |\n|  | Number | Weighted exercise price |\n| At 31 December 2021 | 7,165 | £11.58 |\n| Range of exercise prices on options outstanding at year end | £10.34–14.15 |\n| Weighted average market price on exercise during year |  | £13.30 |\n| Weighted average remaining contractual life |  | 2.1 years |\nOptions over 1.9 million shares were granted during the year under the savings-related share option scheme at a weighted average fair value of £3.22. At 31 December 2021, 5.3 million of the savings-related share options were not exercisable.\n\nThere has been no change in the effective exercise price of any outstanding options during the year.\n\nSource: GSK, 2021 Annual Report, p. 246.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.9. Stock Options > Options outstanding",
+    "chunkIndex": 97,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "In accounting for stock options, the basic requirement is that the value of options granted to employees as compensation must be expensed ratably over the period that services are provided. Several important dates affect the accounting, including the grant date, the vesting date, the exercise date, and the expiration date. The grant date is the day that options are granted to employees. The service period is usually the period between the grant date and the vesting date.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options",
+    "chunkIndex": 98,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "to employees. The service period is usually the period between the grant date and the vesting date.\n\nThe vesting date is the date that employees can first exercise the stock options. The vesting can be immediate or over a future period. If the share-based payments vest immediately (i.e., no further period of service is required), then expense is recognized on the grant date. If the share-based awards do not vest until a specified service period is completed, compensation expense is recognized and allocated over the service period. If the share-based awards are conditional upon the achievement of a performance condition or a market condition (i.e., a target share price), then compensation expense is recognized over the estimated service period. The exercise date is the date when employees exercise the options and convert them to stock. If the options go unexercised, they may expire at some predetermined future date, commonly 5 or 10 years from the grant date.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options",
+    "chunkIndex": 99,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ised, they may expire at some predetermined future date, commonly 5 or 10 years from the grant date.\n\nThe grant date is also the date that compensation expense is measured if both the number of shares and the option price are known. If facts affecting the value of options granted depend on events after the grant date, then compensation expense is measured when those facts are known.\n\n[Figure: Example 6]",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options",
+    "chunkIndex": 100,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "[Figure: Exhibit 6: Excerpts from Note 12—Stock Compensation Plans in the Notes to Financial\n                        Statements of Coca Cola, Inc.]\nOur Company grants long-term equity awards under its stock-based compensation plans to certain employees of the Company.\n\nTotal stock-based compensation expense was $337 million, $141 million and $201 million in 2021, 2020 and 2019, respectively. In 2020, for certain employees who accepted voluntary separation from the Company as a result of our strategic realignment initiatives, the Company modified their outstanding equity awards granted prior to 2020 so that the employees",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options > Disclosure of Stock Options’ Current Compensation Expense, Vesting, and Future Compensation Expense",
+    "chunkIndex": 101,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "es, the Company modified their outstanding equity awards granted prior to 2020 so that the employees\n\nAs of December 31, 2021, we had $335 million of total unrecognized compensation cost related to nonvested stock-based compensation awards granted under our plans, which we expect to recognize over a weighted-average period of 1.9 years as stock‑based compensation expense. This expected cost does not include the impact of any future stockbased compensation awards.\n\nSource: Coca Cola, Inc. Form 10-K, filed 22 February 2022.\n\nUsing the information in Exhibit 6, from Coca Cola, Inc.’s Notes to Financial Statements, determine the following:\n\n• Total compensation expense relating to options already granted that will be recognized in future years as options vest.\n\nSolution:",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options > Disclosure of Stock Options’ Current Compensation Expense, Vesting, and Future Compensation Expense",
+    "chunkIndex": 102,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ating to options already granted that will be recognized in future years as options vest.\n\nSolution:\n\nCoca Cola, Inc. discloses that unrecognized compensation expense relating to stock options already granted, but not yet vested, totals USD335 million.\n\n• Approximate compensation expense in 2022 and 2023 relating to options already granted.\n\nSolution:\n\nThe options already granted will vest over the next 1.9 years. Compensation expense related to stock options already granted will be USD176 million (USD335/1.9 years) in 2022 and USD159 million in 2023 (USD335 total less USD176 expensed in 2022). New options granted in the future will likely raise the total reported compensation expense.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options > Disclosure of Stock Options’ Current Compensation Expense, Vesting, and Future Compensation Expense",
+    "chunkIndex": 103,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "2022). New options granted in the future will likely raise the total reported compensation expense.\n\nWhen an option is exercised, the market price of the option at the time of exercise is not relevant. The amount of expense is determined based on the fair value of the option at the grant date. The fair value amount is recognized as compensation expense over the vesting period.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options > Disclosure of Stock Options’ Current Compensation Expense, Vesting, and Future Compensation Expense",
+    "chunkIndex": 104,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "the grant date. The fair value amount is recognized as compensation expense over the vesting period.\n\nThe exercise of an option is accounted for in a similar way to the issuance of stock. Upon exercise, the company increases its cash for the exercise price of the option (paid by the option holder) and credits common stock for the par value of the stock issued. Additional paid-in capital is increased by the difference between the par value of the stock and the sum of the fair value of the option at the grant date and the cash received.\n\nIn sum, the key accounting requirements are as follows:\n\n• Recognize compensation expense based on the fair value of the award. Since no cash is exchanged upon the grant, the offsetting account for the compensation expense is additional paid in capital.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options > Disclosure of Stock Options’ Current Compensation Expense, Vesting, and Future Compensation Expense",
+    "chunkIndex": 105,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "d upon the grant, the offsetting account for the compensation expense is additional paid in capital.\n\n• The grant date fair value is recognized as compensation expense over the vesting period.\n\n• Upon exercise, the company increases equity by the fair value of the options on the grant date plus the cash provided by the employee upon exercise.\n\nAs the option expense is recognized over the relevant vesting period, the impact on the financial statements is to ultimately reduce retained earnings (as with any other expense). The offsetting entry is an increase in paid-in capital. Thus, the recognition of option expense has no net impact on total equity.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.10. Accounting for Stock Options > Disclosure of Stock Options’ Current Compensation Expense, Vesting, and Future Compensation Expense",
+    "chunkIndex": 106,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Both stock grants and stock options allow the employee to obtain ownership in the company. Other types of share-based compensation, such as stock appreciation rights (SARs) or phantom stock, compensate an employee on the basis of changes in the value of shares without requiring the employee to hold the shares. These are referred to as cash-settled share-based compensation. With SARs, an employee’s compensation is based on increases in a company’s share price. Like other forms of share-based compensation, SARs serve to motivate employees and align their interests with shareholders. The following are two additional advantages of SARs:\n\n• The potential for risk aversion is limited because employees have limited downside risk and unlimited upside potential similar to employee stock options.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.11. Other Types of Share-Based Compensation",
+    "chunkIndex": 107,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ployees have limited downside risk and unlimited upside potential similar to employee stock options.\n\n• Shareholder ownership is not diluted.\n\nSimilar to other share-based compensation, SARs are valued at fair value and compensation expense is allocated over the service period of the employee. While phantom share plans are similar to other types of share-based compensation, they differ somewhat because compensation is based on the performance of hypothetical stock rather than the company’s actual stock. Unlike SARs, phantom shares can be used by private companies or business units within a company that are not publicly traded or by highly illiquid companies.",
+    "sectionPath": "Extract from Note 20 “Retirement Benefit Plans Information on Defined Benefit Pension Plans” > 3.11. Other Types of Share-Based Compensation",
+    "chunkIndex": 108,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the financial statement presentation of and disclosures relating to long-term liabilities and share-based compensation\nThis lesson examines the presentation and disclosure requirements for leases, postretirement benefits, and share-based compensation. These disclosures are typically included as notes to the financial statements.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 109,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Both IFRS and US GAAP indicate that the objective of lease disclosure is to provide the user of the financial statement with information to assess the amount, timing and uncertainty of cash flows associated with leases.",
+    "sectionPath": "Learning Outcome > 4.1. Presentation and Disclosure of Leases",
+    "chunkIndex": 110,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "with information to assess the amount, timing and uncertainty of cash flows associated with leases.\n\nThe non-current portion of the balance sheet will typically contain a “right of use” asset and the non-current (long-term) liabilities section will typically show the lease liability. However, depending on the size of leased assets and lease obligations, some companies may not have discrete lease line items on the balance sheet and instead will report leases in “Other assets” or “Other liabilities.” In addition to amounts reported on the balance sheet, both lessees and lessors must disclose quantitative and qualitative information about its leases, significant judgments made to comply with lease accounting requirements and the amounts recognized in the financial statements relating to those leases and their location on the statements.",
+    "sectionPath": "Learning Outcome > 4.1. Presentation and Disclosure of Leases",
+    "chunkIndex": 111,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Specifically, as indicated in IFRS 16, lessee disclosures must include the following amounts for the current reporting period:\n\n• the carrying amount of right of use assets and the end of the reporting period by class of underlying asset;\n\n• total cash outflow for leases;\n\n• interest expense on lease liabilities;\n\n• depreciation charges for right-of-use assets by class of underlying asset; and\n\n• additions to right of use assets.",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure",
+    "chunkIndex": 112,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "arges for right-of-use assets by class of underlying asset; and\n\n• additions to right of use assets.\n\nIn addition, lessees should disclose a maturity analysis of lease liabilities (separately from the maturity analysis of other financial liabilities like bonds and loans) and additional quantitative and qualitative information about leasing activity to enable users of financial statements to assess the nature of the lessee’s leasing activities and future cash outflows. This analysis should include the following:\n\n• the nature of the lessee’s leasing activities;\n\n• future cash outflows to which the lessee is potentially exposed that are not reflected in the measurement of lease liabilities;\n\n• restrictions or covenants imposed by leases; and\n\n• sale and leaseback transactions.",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure",
+    "chunkIndex": 113,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "liabilities;\n\n• restrictions or covenants imposed by leases; and\n\n• sale and leaseback transactions.\n\nExhibit 7 is a reproduction of Apple’s Corp’s lease disclosure in its notes to financial statements.\n\n[Figure: Exhibit 7: Apple Corp’s 2021 Lease Note]",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure",
+    "chunkIndex": 114,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The Company has lease arrangements for certain equipment and facilities, including retail, corporate, manufacturing and data center space. These leases typically have original terms not exceeding 10 years and generally contain multiyear renewal options, some of which are reasonably certain of exercise. The Company’s lease arrangements may contain both lease and nonlease components. The Company has elected to combine and account for lease and nonlease components as a single lease component for leases of retail, corporate, and data center facilities.",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure > Note 6 - Leases",
+    "chunkIndex": 115,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "components as a single lease component for leases of retail, corporate, and data center facilities.\n\nPayments under the Company’s lease arrangements may be fixed or variable, and variable lease payments are primarily based on purchases of output of the underlying leased assets. Lease costs associated with fixed payments on the Company’s operating leases were $1.7 billion and $1.5 billion for 2021 and 2020, respectively. Lease costs associated with variable payments on the Company’s leases were $12.9 billion and $9.3 billion for 2021 and 2020, respectively. Rent expense for operating leases, as previously reported under former lease accounting standards, was $1.3 billion in 2019.",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure > Note 6 - Leases",
+    "chunkIndex": 116,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ng leases, as previously reported under former lease accounting standards, was $1.3 billion in 2019.\n\nThe Company made $1.4 billion and $1.5 billion of fixed cash payments related to operating leases in 2021 and 2020, respectively. Noncash activities involving right-of-use (“ROU”) assets obtained in exchange for lease liabilities were $3.3 billion for 2021 and $10.5 billion for 2020, including the impact of adopting FASB ASU No. 2016-02, Leases (Topic 842) in the first quarter of 2020.\n\nThe following table shows ROU assets and lease liabilities, and the associated financial statement line items, as of September 25, 2021 and September 26, 2020 (in millions of USD):",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure > Note 6 - Leases",
+    "chunkIndex": 117,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "inancial statement line items, as of September 25, 2021 and September 26, 2020 (in millions of USD):\n\n| Lease-Related Assets and Liabilities | Financial Statement Line Items | 2021 | 2020 |\n| --- | --- | --- | --- |\n| Right-of-use assets: |  |  |  |\n| Operating leases | Other non-current assets | 10,087 | 8,570 |\n| Finance leases | Property, plant and equipment, net | 861 | 629 |\n| Total right-of-use assets |  | 10,948 | 9,199 |\n|  |  |  |  |\n| Lease liabilities: |  |  |  |\n| Operating leases | Other current liabilities | 1,449 | 1,436 |\n|  | Other non-current liabilities | 9,506 | 7,745 |\n| Finance leases | Other current liabilities | 79 | 24 |\n|  | Other non-current liabilities | 769 | 637 |\n| Total lease liabilities |  | 11,803 | 9,482 |\nLease liability maturities as of 25 September 2021 are as follows (in millions of USD):",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure > Note 6 - Leases",
+    "chunkIndex": 118,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "03 | 9,482 |\nLease liability maturities as of 25 September 2021 are as follows (in millions of USD):\n\n|  | Operating Leases | Finance Leases | Total |\n| --- | --- | --- | --- |\n| 2022 | 1,629 | 104 | 1,733 |\n| 2023 | 1,560 | 123 | 1,683 |\n| 2024 | 1,499 | 99 | 1,598 |\n| 2025 | 1,251 | 46 | 1,297 |\n| 2026 | 1,061 | 26 | 1,087 |\n| Thereafter | 5,187 | 868 | 6,055 |\n| Total undiscounted liabilities | 12,187 | 1,266 | 13,453 |\n| Less: imputed interest | (1,232) | (418) | (1,650) |\n| Total lease liabilities | 10,955 | 848 | 11,803 |\nThe weighted-average remaining lease term related to the Company’s lease liabilities as of September 25, 2021 and September 26, 2020 was 10.8 years and 10.3 years, respectively.",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure > Note 6 - Leases",
+    "chunkIndex": 119,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ilities as of September 25, 2021 and September 26, 2020 was 10.8 years and 10.3 years, respectively.\n\nThe discount rate related to the Company’s lease liabilities as of both September 25, 2021 and September 26, 2020 was 2.0%. The discount rates are generally based on estimates of the Company’s incremental borrowing rate, as the discount rates implicit in the Company’s leases cannot be readily determined.\n\nAs of September 25, 2021, the Company had $1.1 billion of future payments under additional leases, primarily for corporate facilities and retail space, that had not yet commenced. These leases will commence between 2022 and 2023, with lease terms ranging from 3 years to 20 years.\n\nSource: Apple Corp. 2021 Annual Report on Form 10-K.",
+    "sectionPath": "Learning Outcome > 4.2. Lessee Disclosure > Note 6 - Leases",
+    "chunkIndex": 120,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "IFRS 16 specifies different disclosure requirements for lessors. Similar to lessees, lessors must disclose information (either in the notes or the financial statements) that enables users of financial statements to assess the effect that leases have on the financial position, performance, and cash flows of the lessor. At a minimum, lessors should disclose:\n\n• for finance leases,\n\n• the amount of selling profit or loss; and\n\n• finance income on the net investment in the lease; and income relating to variable lease payments not included in the measurement of the lease;\n\n• for operating leases, lease income with separate disclosure for income relating to variable lease payments no based on an index or rate.",
+    "sectionPath": "Learning Outcome > 4.3. Lessor Disclosure",
+    "chunkIndex": 121,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ith separate disclosure for income relating to variable lease payments no based on an index or rate.\n\nIn addition, a lessor must provide additional qualitative and quantitative information about its leasing activities, including information to help users assess the nature of the lessor’s leasing activities and how the lessor manages risk associated with any rights it retains in the underlying leased assets.\n\nFor finance leases, lessors should provide a qualitative and quantitative explanation of significant changes in the carrying amount of the net investment, along with a maturity analysis of the lease payments receivable showing undiscounted lease payments to be received on an annual basis for a minimum of each of the first five years and a total amount for any remaining years",
+    "sectionPath": "Learning Outcome > 4.3. Lessor Disclosure",
+    "chunkIndex": 122,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "nnual basis for a minimum of each of the first five years and a total amount for any remaining years\n\nFor operating leases, a lessor should disclose disaggregated information about each class of property, plant, and equipment subject to operating leases and disclose a maturity analysis of lease payments showing the undiscounted lease payments to be received on an annual basis for a minimum of each of the first five years and a total of the amounts for the remaining years.",
+    "sectionPath": "Learning Outcome > 4.3. Lessor Disclosure",
+    "chunkIndex": 123,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Disclosures for defined benefit and defined contribution pension plans are typically included as a note to the financial statements, with disclosures for defined benefit plans being far more extensive. For defined contribution plans, International Accounting Standard 19 (IAS 19) requires issuers to simply disclose the amount recognized on the income statement during the period. Regulators can require more extensive disclosures. For example, the US SEC requires issuers to file a separate annual report on Form 11-K for employee benefit plans that includes audited plan financial statements and descriptions of the plan’s structure and holdings.\n\nIAS 19 defines the following objectives for issuers’ disclosures of their defined benefit pension plans:",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans",
+    "chunkIndex": 124,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "19 defines the following objectives for issuers’ disclosures of their defined benefit pension plans:\n\n• explain the characteristics of its defined benefit plans and risks associated with them;\n\n• identify and explain the amounts in its financial statements arising from its defined benefit plans (i.e., the net pension asset or liability); and\n\n• describe how its defined benefit plans may affect the amount, timing and uncertainty of the entity’s future cash flows.\n\nWhile IAS 19 is principles-based, giving issuers discretion in how best to achieve the disclosure objectives, it does give several specific prescriptions, requiring issuers to make disclosures, such as the following:",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans",
+    "chunkIndex": 125,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "s give several specific prescriptions, requiring issuers to make disclosures, such as the following:\n\n• the nature of benefits provided, the regulatory framework in which the plan operates, governance of the plan, and risks to which the plan exposes the entity;\n\n• a reconciliation from the opening balance to the closing balance of the net pension asset or liability, with separate reconciliations for plan assets and the present value of the defined benefit obligation, showing service costs, interest income or expense, remeasurements, past service costs, contributions to the plan, and other components of the change;",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans",
+    "chunkIndex": 126,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": ", remeasurements, past service costs, contributions to the plan, and other components of the change;\n\n• a sensitivity analysis showing how changes in significant assumptions (such as the discount rate used to measure the defined benefit pension obligation) would affect the amounts reported on the financial statements;\n\n• the composition of plan assets by category, such as equity securities, fixed-income securities, and real estate; and\n\n• indications of the effect of the defined benefit pension plans on the entity’s future cash flows.",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans",
+    "chunkIndex": 127,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "• indications of the effect of the defined benefit pension plans on the entity’s future cash flows.\n\nThe disclosures in Exhibit 8 are included in the 2021 Annual Report of Roche AG, a Swiss biopharmaceutical and diagnostics company. Roche provides extensive detail on its postemployment plans in a note to its financial statements titled “Pensions and other postemployment benefits.”\n\n[Figure: Exhibit 8: Roche AG’s Pensions and Other Postemployment Benefits]",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans",
+    "chunkIndex": 128,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "[Roche AG’s] (“Group”) objective is to provide attractive and competitive post-employment benefits to employees, while at the same time ensuring that the various plans are appropriately financed and managing any potential impacts on the Group’s long-term financial position. Most employees are covered by pension plans sponsored by Group companies. The nature of such plans varies according to legal regulations, fiscal requirements and market practice in the countries in which the employees are employed. Post-employment benefit plans are classified for IFRS as ‘defined contribution plans’ if the Group pays fixed contributions into a separate fund or to a third-party financial institution and will have no further legal or constructive obligation to pay further contributions. All other plans are classified as ‘defined benefit plans’",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans > Note 26. Pensions and other post-employment benefits",
+    "chunkIndex": 129,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Defined contribution plans are funded through payments by employees and by the Group to funds administered by third parties. The Group’s expenses for these plans were CHF 419 million (2020: CHF 409 million). No assets or liabilities are recognised in the Group’s balance sheet in respect of such plans, apart from regular prepayments and accruals of the contributions withheld from employees’ wages and salaries and of the Group’s contributions. The Group’s major defined contribution plan is the US Roche 401(k) Savings Plan.",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans > Defined contribution plans",
+    "chunkIndex": 130,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Plans are usually established as trusts independent of the Group and are funded by payments from Group companies and by employees. In some cases, notably for the major defined benefit plans in Germany, the plans are unfunded and the Group pays pensions to retired employees directly from its own financial resources. Plans are usually governed by a senior governing body, such as a Board of Trustees, which is typically composed of both employee and employer representatives. Funding of these plans is determined by local regulations using independent actuarial valuations. Separate independent actuarial valuations are prepared in accordance with the requirements of IAS 19 for use in the Group’s financial statements. The Group’s major pension plans are located in Switzerland, the US and Germany, which in total account for 85% of the Group’s defined benefit obligation (2020: 85%).",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans > Defined benefit plans",
+    "chunkIndex": 131,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "S and Germany, which in total account for 85% of the Group’s defined benefit obligation (2020: 85%).\n\n[Figure: Defined Benefit Plans: Income Statement (in millions of CHF)]\n\n|  | 2021 |  | 2020 |\n| --- | --- | --- | --- |\n| Pension plans | Other post-employment benefit plans | Total expense | Pension plans | Other post-employment benefit plans | Total expense |\n| Current service cost | 695 | 13 | 708 |  | 644 | 13 | 657 |\n| Past service cost (income) | (30) | 0 | (30) |  | 1 | 0 | 1 |\n| Settlement (gain) loss | 0 | 0 | 0 |  | (2) | 0 | (2) |\n| Total operating expenses | 665 | 13 | 678 |  | 643 | 13 | 656 |\n| Net interest cost of defined benefit plans | 53 | 18 | 71 |  | 78 | 23 | 101 |\n| Total expense recognized on the income statement | 718 | 31 | 749 |  | 721 | 36 | 757 |",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans > Defined benefit plans",
+    "chunkIndex": 132,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "23 | 101 |\n| Total expense recognized on the income statement | 718 | 31 | 749 |  | 721 | 36 | 757 |\n\n[Figure: Defined Benefit Plans: Funding Status (in millions of CHF)]",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans > Defined benefit plans",
+    "chunkIndex": 133,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "31 | 749 |  | 721 | 36 | 757 |\n\n[Figure: Defined Benefit Plans: Funding Status (in millions of CHF)]\n\n|  | 2021 |  | 2020 |\n| --- | --- | --- | --- |\n| Pension plans | Other post-employment benefit plans | Total expense | Pension plans | Other post-employment benefit plans | Total expense |\n| Funded plans: |  |  |  |  |  |  |  |\n| Fair value of plan assets | 18,817 | 347 | 19,164 |  | 17,639 | 328 | 17,967 |\n| Defined benefit obligation | (17,609) | (683) | (18,292) |  | (18,290) | (757) | (19,047) |\n| Over (under) funding | 1,208 | (336) | 872 |  | (651) | (429) | (1,080) |\n| Unfunded plans: |  |  |  |  |  |  |  |\n| Defined benefit obligation | (5,211) | (371) | (5,582) |  | (5,506) | (396) | (5,902) |\n| Total funding status | (4,003) | (707) | (4,710) |  | (6,157) | (825) | (6,982) |\n| Limit on asset recognition | (3) | 0 | (3) |  | 0 | 0 | 0 |\n| Reimbursement rights | 0 | 108 | 108 |  | 0 | 118 | 118 |\n| Net recognized asset (liability) | (4,006) | (599) | (4,605) |  | (6,157) | (707) | (6,864) |",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans > Defined benefit plans",
+    "chunkIndex": 134,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "18 |\n| Net recognized asset (liability) | (4,006) | (599) | (4,605) |  | (6,157) | (707) | (6,864) |\n\n[Figure: Defined Benefit Plans: Cash Flows (in millions of CHF)]",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans > Defined benefit plans",
+    "chunkIndex": 135,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": ") |  | (6,157) | (707) | (6,864) |\n\n[Figure: Defined Benefit Plans: Cash Flows (in millions of CHF)]\n\n|  | 2021 | 2020 |\n| --- | --- | --- |\n| Employer contributions, net of reimbursements – funded plans | (413) | (410) |\n| Benefits paid – unfunded plans | (206) | (191) |\n| Total cash inflow (outflow) | (619) | (601) |\nBased on the most recent actuarial valuations, the Group expects that employer contributions for funded plans in 2022 will be approximately CHF 411 million, which includes an estimated CHF 10 million of additional voluntary contributions related to the Chugai benefit plans. Benefits paid for unfunded plans in 2022 are estimated to be approximately CHF 204 million, which mostly relate to the German defined benefit plans.\n\nSource: Roche AG 2021 Finance Report.",
+    "sectionPath": "Learning Outcome > 4.4. Presentation and Disclosure of Postemployment Plans > Defined benefit plans",
+    "chunkIndex": 136,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "Companies are required to provide disclosures about their share-based compensation programs that enable users of the financial statements to understand the nature and extent of share-based payment arrangements, including the current expected future cash flows and expenses relating to those plans. Issuers typically include these disclosures in a note to the financial statements. As specified in IFRS 2, required disclosures include the following:\n\n• A description of each type of share-based payment arrangement, including its general terms and conditions, such as vesting requirements, the maximum term of options granted and the method of settlement (i.e., cash or equity)\n\n• Details about the number and weighted average exercises price of options, including:",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation",
+    "chunkIndex": 137,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "h or equity)\n\n• Details about the number and weighted average exercises price of options, including:\n\n• the number outstanding at the beginning of the period,\n\n• granted during the period,\n\n• forfeited during the period,\n\n• exercised during the period,\n\n• expired during the period,\n\n• outstanding at the end of the period, and\n\n• exercisable at the end of the period.\n\n• For other equity instruments granted during the period (i.e., other than share options), the number and weighted average fair value of those equity instruments at the measurement date, and information on how that fair value was measured.",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation",
+    "chunkIndex": 138,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ose equity instruments at the measurement date, and information on how that fair value was measured.\n\nExhibit 9 is an excerpt of Apple Inc.’s note disclosure for its share-based compensation, which is composed of grants of RSUs and an employee stock purchase plan. Note that Apple Inc.’s share price at the last balance sheet date (25 September 2021) was USD146.10, up significantly over the prior three years, which is evident in the increase in the fair value of RSU grants. Second, Apple Inc.’s primary share-based compensation plan is named the “2014 Employee Stock Plan.” The name of these plans usually refers to the date it was approved by shareholders. A new plan, with a new date name, can be created at the discretion of the board and submitted to a shareholder vote; the company does not necessarily have to wait until all stock grants under the prior plan have been made, however. Some issuers will have several active stock compensation plans outstanding.",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation",
+    "chunkIndex": 139,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "have been made, however. Some issuers will have several active stock compensation plans outstanding.\n\n[Figure: Exhibit 9: Apple Inc. 2021 Note Disclosure on Share-Based Compensation]",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation",
+    "chunkIndex": 140,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The 2014 Employee Stock Plan (the “2014 Plan”) is a shareholder-approved plan that provides for broad-based equity grants to employees, including executive officers, and permits the granting of restricted stock units (“RSUs”), stock grants, performance-based awards, stock options and stock appreciation rights, as well as cash bonus awards. RSUs granted under the 2014 Plan generally vest over four years, based on continued employment, and are settled upon vesting in shares of the Company’s common stock on a one-for-one basis. RSUs granted under the 2014 Plan reduce the number of shares available for grant under the plan by a factor of two times the number of RSUs granted. RSUs canceled and shares withheld to satisfy tax withholding obligations increase the number of shares available for grant under the 2014 Plan utilizing a factor of two times the number of RSUs canceled or shares withheld. All RSUs granted under the 2014 Plan have dividend equivalent rights (“DERs”), which entitle holders of RSUs to the same dividend value per share as holders of common stock. DERs are subject to the same vesting and other terms and conditions as the underlying RSUs. As of September 25, 2021, approximately 760 million shares were reserved for future issuance under the 2014 Plan. Shares subject to outstanding awards under the 2003 Employee Stock Plan that expire, are canceled or otherwise terminate, or are withheld to satisfy tax withholding obligations for RSUs, will also be available for awards under the 2014 Plan.",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation > 2014 Employee Stock Plan",
+    "chunkIndex": 141,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "The Employee Stock Purchase Plan (the “Purchase Plan”) is a shareholder-approved plan under which substantially all employees may voluntarily enroll to purchase the Company’s common stock through payroll deductions at a price equal to 85% of the lower of the fair market values of the stock as of the beginning or the end of six-month offering periods. An employee’s payroll deductions under the Purchase Plan are limited to 10% of the employee’s compensation and employees may not purchase more than $25,000 of stock during any calendar year. As of September 25, 2021, approximately 96 million shares were reserved for future issuance under the Purchase Plan.",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation > Employee Stock Purchase Plan",
+    "chunkIndex": 142,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "A summary of the Company’s RSU activity and related information for 2021, 2020 and 2019, is as follows:",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation > Restricted Stock Units",
+    "chunkIndex": 143,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "ummary of the Company’s RSU activity and related information for 2021, 2020 and 2019, is as follows:\n\n|  | Number of RSUs (thousands) | Weighted-Average Grant Date Fair Value per RSU | Aggregate Fair Value (millions) |\n| --- | --- | --- | --- |\n| Balance as of 29 September, 2018 | 368,618 | 33.65 |  |\n| RSUs granted | 147,409 | 53.99 |  |\n| RSUs vested | (168,350) | 33.80 |  |\n| RSUs canceled | (21,609) | 40.71 |  |\n| Balance as of 28 September, 2019 | 326,068 | 42.30 |  |\n| RSUs granted | 156,800 | 59.20 |  |\n| RSUs vested | (157,743) | 40.29 |  |\n| RSUs canceled | (14,347) | 48.07 |  |\n| Balance as of 26 September, 2020 | 310,778 | 51.58 |  |\n| RSUs granted | 89,363 | 116.33 |  |\n| RSUs vested | (145,766) | 50.71 |  |\n| RSUs canceled | (13,948) | 68.95 |  |\n| Balance as of 25 September, 2021 | 240,427 | 75.16 | 35,324 |\nThe fair value as of the respective vesting dates of RSUs was $19.0 billion, $10.8 billion and $8.6 billion for 2021, 2020 and 2019, respectively. The majority of RSUs that vested in 2021, 2020 and 2019 were net share settled such that the Company withheld shares with a value equivalent to the employees’ obligation for the applicable income and other employment taxes, and remitted the cash to the appropriate taxing authorities. The total shares withheld were approximately 53 million, 56 million and 59 million for 2021, 2020 and 2019, respectively, and were based on the value of the RSUs on their respective vesting dates as determined by the Company’s closing stock price. Total payments for the employees’ tax obligations to taxing authorities were $6.8 billion, $3.9 billion and $3.0 billion in 2021, 2020 and 2019, respectively.",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation > Restricted Stock Units",
+    "chunkIndex": 144,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  },
+  {
+    "text": "g authorities were $6.8 billion, $3.9 billion and $3.0 billion in 2021, 2020 and 2019, respectively.\n\nAs of September 25, 2021, the total unrecognized compensation cost related to outstanding RSUs and stock options was $13.6 billion, which the Company expects to recognize over a weighted-average period of 2.5 years.\n\nSource: Apple Inc., 2021 Annual Report on Form 10-K, p. 47.",
+    "sectionPath": "Learning Outcome > 4.5. Presentation and Disclosure of Share-Based Compensation > Restricted Stock Units",
+    "chunkIndex": 145,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity"
+  }
+]

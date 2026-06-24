@@ -1,0 +1,695 @@
+[
+  {
+    "text": "Option contracts are contingent claims in which one of the counterparties determines whether and when a trade will settle. Unlike a forward commitment with a value of zero to both counterparties at inception, an option buyer pays a premium to the seller for the right to transact the underlying in the future at a pre-agreed price. The contingent nature of options affects their price as well as their value over time.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "agreed price. The contingent nature of options affects their price as well as their value over time.\n\nIn the first lesson, we explore three features unique to contingent claims related to an option’s value versus the spot price of the underlying: the exercise, or intrinsic, value; the relationship between an option’s spot price and its exercise price, referred to as “moneyness”; and the time value. We then turn to how the arbitrage and replication concepts introduced earlier for forward commitments differ when applied to contingent claims with an asymmetric payoff profile. Finally, we identify and describe factors that determine the value of an option. These lessons focus on European options, which can be exercised only at expiration.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "on European options, which can be exercised only at expiration.\n\n[Figure: Learning Module Overview]\n\n• An option’s value comprises its exercise value and its time value. The exercise value is the option’s value if it were immediately exercisable, while the time value captures the possibility that the passage of time and the variability of the underlying price will increase the profitability of exercise at maturity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "and the variability of the underlying price will increase the profitability of exercise at maturity.\n\n• Option moneyness expresses the relationship between the underlying price and the exercise price. A put or call option is “at the money” when the underlying price equals the exercise price. An option is more likely to be exercised if it is “in the money”—with an underlying price above (for a call) or below (for a put) the exercise price—and less likely to be exercised if it is “out of the money.”\n\n• Due to their asymmetric payoff profile, options are characterized by no-arbitrage price bounds. The lower bound is a function of the present value of the exercise price and the underlying price, while the upper bound is the underlying price for a call and the exercise price for a put.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ng price, while the upper bound is the underlying price for a call and the exercise price for a put.\n\n• As in the case of forward commitments, the replication of option contracts uses a combination of long (for a call) or short (for a put) positions in an underlying asset and borrowing or lending cash. The replicating transaction for an option is based on a proportion of the underlying, which is closely associated with the moneyness of the option.\n\n• The underlying price, the exercise price, the time to maturity, the risk-free rate, the volatility of the underlying price, and any income or cost associated with owning the underlying asset are key factors in determining the value of an option.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "t associated with owning the underlying asset are key factors in determining the value of an option.\n\n• Changes in the volatility of the underlying price and the time to expiration will usually have the same directional effect on put and call option values. Changes to the exercise price, the risk-free rate, and any income or cost associated with owning the underlying asset have the opposite effect on call options versus put options.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following statements correctly describes the lower bound of a call option’s value? \n\n• The underlying’s price minus the present value of the option’s exercise price",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ll option’s value? \n\n• The underlying’s price minus the present value of the option’s exercise price\n\n• The underlying’s price minus the option’s exercise price or zero, whichever is greater\n\n• The underlying’s price minus the present value of the option’s exercise price or zero, whichever is greater\n\nSolution:\n\nC is correct. The lower bound of a call price is the underlying’s price minus the present value of its exercise price or zero, whichever is greater. A is incorrect as the response omits the fact that the lower bound is zero if the underlying’s price is less than the present value of the exercise price. B is incorrect as it omits the present value term.\n\n• Match the following statements about replication strategies with their associated derivative instrument(s):",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "he following statements about replication strategies with their associated derivative instrument(s):\n\n| 1. At time t = 0, lend at the risk-free rate and sell the underlying at S0 . | A. Neither a call option nor a put option replication strategy |\n| --- | --- |\n| 2. The replication strategy is executed at inception and is settled at maturity with no adjustment over time. | B. A put option replication strategy |\n| 3. At time t = T, sell the underlying at ST and repay the loan of X. | C. A call option replication strategy if exercised |\nSolution:\n\n• B is correct. At time t = 0, a put option replication strategy involves lending at the risk-free rate and selling the underlying at S0.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "option replication strategy involves lending at the risk-free rate and selling the underlying at S0.\n\n• A is correct. As both call and put options involve a non-linear payoff profile, their replication strategy requires adjustment over time as the likelihood of exercise changes.\n\n• C is correct. A call option replication strategy if exercised involves repaying the loan of X and selling the underlying at ST at time t = T.\n\n• A European call option with three months remaining to maturity on an underlying stock with no additional cash flows has an exercise price (X) of GBP 50, a risk-free rate of 2%, and a current underlying price (St) of GBP 57.50. If the current call option price is GBP 10, which response below most closely shows the correct exercise value and the time value of the option?",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "which response below most closely shows the correct exercise value and the time value of the option?\n\n• Exercise value = GBP 7.50; Time value = GBP 2.50\n\n• Exercise value = GBP 7.75; Time value = GBP 2.25\n\n• Exercise value = GBP 0; Time value = GBP 10\n\nSolution:\n\nB is correct. An option’s value comprises its exercise value plus its time value. The exercise value of a call option is Max (0, St − PV(X)) and is calculated as follows:\n\n $Call Option Exercise Value = Max (0 , S_t − X (1 + r)^− (T − t))$ \n\nMax(0, GBP 57.50 − GBP 50(1.02)−0.25)\n\n= GBP 7.75",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ise Value = Max (0 , S_t − X (1 + r)^− (T − t))$ \n\nMax(0, GBP 57.50 − GBP 50(1.02)−0.25)\n\n= GBP 7.75\n\nThe exercise value is positive, as the current underlying price exceeds the present value of the exercise price. The time value is the difference between the option price and the exercise value, representing the possibility that the option payoff at maturity will exceed the current exercise value due to a favorable price change:\n\n $Call Option Time Value = c_t − M a x (0 , S_t − X (1 + r)^− (T − t))$ \n\n= GBP 2.25 (= GBP 10 − GBP 7.75)\n\nThe time value is always positive and declines to zero at maturity (t = T). A is incorrect as the present value term is omitted from the exercise value calculation. C is incorrect as it implies the option has zero exercise value.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "rom the exercise value calculation. C is incorrect as it implies the option has zero exercise value.\n\n• Match the following underlying price and exercise price relationships with their associated put option:\n\n| 1. ST = 100, X = 100 | A. An at-the-money put option |\n| --- | --- |\n| 2. ST = 110, X = 100 | B. An in-the-money put option |\n| 3. ST = 90, X = 100 | C. An out-of-the-money put option |\nSolution:\n\nPut options are in the money when ST < X, at the money when ST = X, and out of the money when ST > X. Therefore:\n\n• A is correct. Since ST = X = 100, this is an at-the-money put option.\n\n• C is correct. Since ST > X, this is an out-of-the-money put option.\n\n• B is correct. Since ST < X, this is an in-the-money put option.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "s an out-of-the-money put option.\n\n• B is correct. Since ST < X, this is an in-the-money put option.\n\n• Match the following changes in a factor affecting option value (holding other factors constant) with their corresponding option value change:\n\n| 1. A higher exercise price (X) | A. Decreases the value of both a call option and a put option |\n| --- | --- |\n| 2. A higher underlying price (ST ) | B. Decreases the value of a call option |\n| 3. A decline in the volatility of the underlying price | C. Decreases the value of a put option |\nSolution:\n\n• B is correct. A higher exercise price decreases the value of a call option; for a given underlying price at maturity (ST), the call option settlement value of Max (0, ST − X) will decrease for a higher X.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "at maturity (ST), the call option settlement value of Max (0, ST − X) will decrease for a higher X.\n\n• C is correct. A higher underlying price (ST) will decrease the value of a put option. Since a put option is the right to sell an underlying, the put option settlement value of Max (0, X − ST) will fall as ST rises.\n\n• A is correct. A decline in the volatility of the underlying price will decrease the value of both a call option and a put option. Lower price variability of the underlying will reduce the probability of a higher positive exercise value for a call or a put option without affecting the downside case where the option expires unexercised.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "for a call or a put option without affecting the downside case where the option expires unexercised.\n\n• Which of the following statements provides the correct description as to how a call option’s value changes if the income on the underlying declines unexpectedly, holding all else equal.\n\n• The call option value increases.\n\n• The call option value decreases.\n\n• The call option value does not change.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "increases.\n\n• The call option value decreases.\n\n• The call option value does not change.\n\nSolution:\n\nA is correct. Income or other, non-cash benefits (such as convenience yield) accrue to the owner of an underlying asset but not to the owner of a derivative, whose value is based on the underlying. A call option on an underlying with income has lower value than an identical call option on the same underlying without income. Thus, a decline in income on an underlying asset increases the value of a call option.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the exercise value, moneyness, and time value of an option\nAs shown in earlier lessons, the non-linear or asymmetric payoff profile of an option causes us to approach these derivative instruments differently than for a forward commitment. When evaluating these derivatives, whose value depends critically on whether the spot price crosses an exercise threshold at maturity, buyers and sellers frequently rely on three measures—exercise value, moneyness, and time value—to gauge an option’s value over the life of the contract. Recall from an earlier lesson that American options can be exercised at any time, while European options can be exercised only at maturity. This lesson focuses solely on European options with no additional cost or benefit of owning the underlying asset.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the exercise value, moneyness, and time value of an option\nAn option buyer will exercise a call or put option at maturity only if it returns a positive payoff—that is:\n\n• (ST − X) > 0 for a call\n\n• (X − ST) > 0 for a put\n\nIf not exercised, the option expires worthless and the option buyer’s loss equals the premium paid.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "If not exercised, the option expires worthless and the option buyer’s loss equals the premium paid.\n\nAt any time before maturity (t < T), buyers and sellers often gauge an option’s value by comparing the underlying spot price (St) with the exercise price (X) to determine the option’s exercise value at time t. This is the option contract’s value if the option were exercisable at time t. The exercise value for a call and a put option at time t incorporating the time value of money is the difference between the spot price (St) and the present value of the exercise price (PV(X)), as follows:\n\nEquation 1 \n\nCall Option Exercise Value:  $M a x (0 , S_t − X (1 + r)^− (T − t))$ \n\nEquation 2 \n\nPut Option Exercise Value:  $M a x (0 , X (1 + r)^− (T − t) − S_t)$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "+ r)^− (T − t))$ \n\nEquation 2 \n\nPut Option Exercise Value:  $M a x (0 , X (1 + r)^− (T − t) − S_t)$\n\nIf we assume an exercise price, X, equal to the forward price, F0(T), the exercise value of a call option is the same as the value of a long forward commitment at time t (Vt(T)). This forward commitment was shown earlier to equal St − PV(F0(T)), provided thatSt > PV(X). That is, for a call option where F0(T) = X:\n\nIf St > PV(X): St − PV(F0(T)) = Max (0, St − PV(X))\n\nNote that this comparison ignores the upfront call option premium paid by the option buyer (c0 at time t = 0).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "this comparison ignores the upfront call option premium paid by the option buyer (c0 at time t = 0).\n\n[Figure: Example 1]\nPut Option Exercise ValueConsider the case of a one-year put option with an exercise price (X) of EUR 1,000 and a risk-free rate of 1%. What is the exercise value of the option in six months if the spot price (St) equals EUR 950?\n\nUse Equation 2 to solve for Max (0, PV(X) − St):\n\n $X (1 + r)^− (T − t) − S_t$ \n\n= EUR 45.04 (= EUR 1,000(1.01)-0.5 − EUR 950)",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the exercise value, moneyness, and time value of an option\nAn option’s exercise value at any time t was shown to be its current payoff. The relationship between the option’s total value and its exercise price expresses the option’s moneyness. Examples of in-the-money (ITM) options include a call option whose underlying spot price is above the exercise price (X) and a put option with an underlying spot price below the exercise price. When the underlying price is equal to the exercise price, the put or call option is said to be at the money (ATM). When the underlying price is below (above) the exercise price for a call (put) option, the option is less likely to be exercised and is said to be out of the money (OTM).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ll (put) option, the option is less likely to be exercised and is said to be out of the money (OTM).\n\nAlso, the degree to which an option is in or out of the money affects the sensitivity of an option’s price to underlying price changes. For example, a so-called deep-in-the-money option, or one that is highly likely to be exercised, usually demonstrates a nearly one-to-one correspondence between option price and underlying price changes. A deep-out-of-the-money option, which is very unlikely to be exercised, demonstrates far less option price sensitivity for a given underlying price change. In contrast, relatively small price changes in the underlying for an at-the-money option often determine whether the option will be exercised. Moneyness is often used to compare options on the same underlying but with different exercise prices and/or times to maturity. Exhibit 1 shows the moneyness of a call option at maturity and summarizes these relationships.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "rity. Exhibit 1 shows the moneyness of a call option at maturity and summarizes these relationships.\n\n[Figure: Exhibit 1: Call Option Moneyness at Maturity]\n [Figure: A graph of a payoff/profit function showing the payoff or profit of a long call option. The graph is in black and green colors. The x-axis shows the stock price at expiration (S_T) and the y-axis shows the payoff or profit.] Expand / Collapse Extended DescriptionThe graph has a green dashed line that increases linearly from the origin, representing the payoff of the option. The graph also has a black horizontal line at the x-axis, representing the zero profit level. The graph has a black vertical line at the x-axis labeled X, representing the strike price of the option. The graph shows that the option holder has a positive payoff when S_T is greater than X and a zero payoff when S_T is less than X.\n| Moneyness | Call option (ct ) | Put option (pt ) |\n| --- | --- | --- |\n| In the money (ITM) | St > X | St < X |\n| At the money (ATM) | St = X | St = X |\n| Out of the money (OTM) | St < X | St > X |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "> X | St < X |\n| At the money (ATM) | St = X | St = X |\n| Out of the money (OTM) | St < X | St > X |\n\n[Figure: Example 2]\nPut Option MoneynessRecall in  Example 1 that at time t, a put option with six months remaining to maturity had an exercise price (X) of EUR 1,000 and an underlying spot price (St) of EUR 950. Describe the moneyness of the put option at time t.\n\nGiven that the underlying spot price is below the exercise price, the put option is in the money by EUR 50.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the exercise value, moneyness, and time value of an option\nWhile the exercise value of an option reflects its current payoff, an additional component of an option’s value is derived from its remaining time to maturity. Although European options can be exercised only at maturity, they can be purchased or sold prior to maturity at a price (ct or pt, for a call or put, respectively) that reflects the option’s future expected payoff. A longer time until expiration usually means a higher potential dispersion of the future underlying price for a given level of volatility. Similarly, an increase in volatility at a specific underlying price for a given time to expiration increases option value for the same reason. We will explore these factors further in a later lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "increases option value for the same reason. We will explore these factors further in a later lesson.\n\nThe time value of an option is equal to the difference between the current option price and the option’s current payoff (or exercise value):\n\nEquation 3 \n\nCall Option Time Value:  $M a x (0 , S_t − X (1 + r)^− (T − t))$ \n\nor:  $c_t = M a x (0 , S_t − X (1 + r)^− (T − t)) + Time Value$ \n\nEquation 4 \n\nPut Option Time Value:  $p_t − M a x (0 , X (1 + r)^− (T − t) − S_t)$ \n\nor:  $p_t = M a x (0 , X (1 + r)^− (T − t) − S_t) + Time Value$ \n\nThat is, the current option price is equal to the sum of its exercise value and time value. As Exhibit 2 shows, the time value of an option is always positive but declines to zero at maturity, a process referred to as time value decay.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "tion is always positive but declines to zero at maturity, a process referred to as time value decay.\n\n[Figure: Exhibit 2: Exercise Value and Time Value of a Call Option]\n [Figure: Two graphs. Relation of exercise value with respect to time value on x-axis. Two vertical lines at x-axis at T = t and T = T. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "cise value with respect to time value on x-axis. Two vertical lines at x-axis at T = t and T = T. ]\n\nExpand / Collapse Extended DescriptionLine from origin intersects vertical line t at point, X (1 + r) to the power negative (T minus t) and ends at vertical line on T on the point X = F sub 0 of T. Wavy curve with ups and downs starts from origin and ends at vertical line at t. Gap between intersection of rising line with t and wavy curve with t is labeled, exercise value. Bottom graph, distance between time = t and T is covered by concave downward sloping curve. \n[Figure: Example 3]\nPut Option Time Value Example 1 showed that a one-year put option with an exercise price (X) of EUR 1,000 had an exercise value of EUR 45.04 with six months remaining to maturity when the spot price (St) was EUR 950. If we observe a current put option price (pt) of EUR 50, what is the time value of the put option?",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": ". If we observe a current put option price (pt) of EUR 50, what is the time value of the put option?\n\nUse Equation 4 to solve for pt − Max (0, PV(X) − St):\n\n $p_t − max (0 , X (1 + r)^− (T − t) − S_t)$ \n\n= EUR 4.96 (= EUR 50 − EUR 45.04)\n\n[Figure: Question Set]\nOption Value relative to Underlying Spot Price\n• Describe the similarities and differences between the exercise value of a long put option position with an exercise price (X) equal to the forward price, F0(T), and a short forward position payoff at maturity with the same underlying details.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "F0(T), and a short forward position payoff at maturity with the same underlying details.\n\nSolution:\n\nThe exercise value of a put option with an exercise price of X = F0(T) at maturity (Max (0, X − ST)) is the same as the payoff of a short forward commitment at maturity (F0(T) − ST) as long as the exercise price is greater than the underlying price. That is, for F0(T) = X:\n\nIf X > ST: F0(T) − ST = Max (0, X − ST)\n\nThese payoff profiles will differ if ST > X, since the short forward payoff at maturity will require a payment from the seller to the buyer, while the put option owner will allow the option to expire unexercised. Note that this payoff comparison ignores the upfront option premium paid by the put option buyer (p0) at time t = 0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ayoff comparison ignores the upfront option premium paid by the put option buyer (p0) at time t = 0.\n\n• A European put option with three months remaining to maturity on an underlying stock with no additional cash flows has an exercise price (X) of GBP 50, a risk-free rate of 2%, and a current underlying price (St) of GBP 55. If the current put option price is GBP 5, calculate the exercise value and the time value and interpret the results.\n\nSolution:\n\nAn option’s value comprises its exercise value plus its time value. The exercise value of a put option is Max (0, PV(X) − St) and can be calculated as follows:\n\n $Put Option Exercise Value = M a x (0 , X (1 + r)^− (T − t) − S_t)$ \n\nMax(0, GBP 50(1.02)-0.25 − GBP 55)\n\n= 0",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "on Exercise Value = M a x (0 , X (1 + r)^− (T − t) − S_t)$ \n\nMax(0, GBP 50(1.02)-0.25 − GBP 55)\n\n= 0\n\nThe exercise value is zero, as the current underlying price exceeds the present value of the exercise price. The time value is the difference between the option price and the exercise value and represents the possibility that the likelihood and profitability of exercise at maturity may increase due to a favorable price change:\n\n $Put Option Time Value = p_t − M a x (0 , X (1 + r)^− (T − t) − S_t)$ \n\n= GBP 5 (= GBP 5 − GBP 0)\n\nThe time value is always positive and declines to zero at maturity (t = T). Since the put option is out of the money, its value consists solely of time value.\n\n• Match the following underlying price and exercise price relationships with their associated call option:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "h the following underlying price and exercise price relationships with their associated call option:\n\n| 1. ST = 60, X = 50 | A. An at-the-money call option |\n| --- | --- |\n| 2. ST = 50, X = 50 | B. An in-the-money call option |\n| 3. ST = 40, X = 50 | C. An out-of-the-money call option |\nSolution:\n\nCall options are in the money when ST > X, at the money when ST = X, and out of the money when ST < X. Therefore:\n\n• B is correct. Since ST > X, this is an in-the-money call option.\n\n• A is correct. Since ST = X = 50, this is an at-the-money call option.\n\n• C is correct. Since ST < X, this is an out-of-the-money call option.\n\n• Describe how the moneyness of an option affects how the option’s value will change for a given change in the price of the underlying.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "cts how the option’s value will change for a given change in the price of the underlying.\n\nSolution:\n\nAn increase in the moneyness of an option will increase the sensitivity of its value to changes in the underlying price. For example, an option that is very likely to be exercised will have a nearly one-to-one change in option value for a given change in the underlying price, while an option that is unlikely to be exercised will have a relatively small change in value for a given change in the underlying price.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ contrast the use of arbitrage and replication concepts in pricing forward commitments and contingent claims\nAn earlier lesson showed that riskless arbitrage opportunities arise if the “law of one price” does not hold—that is, an identical asset trades at different prices in different places at the same time. In the case of a derivative, we establish no-arbitrage conditions based on the payoff profile at maturity. As shown earlier, forward commitments with a symmetric payoff profile settle based on the difference between the forward price, F0(T), at contract inception (t = 0) and the underlying price, ST, at contract maturity (t = T), or (ST − F0(T)) for a long forward position. For an underlying with no additional cash flows, it was shown that assets with a known future price must have a spot price equal to the future price discounted at the risk-free rate, r: S0 = ST(1 + r)-T. For purposes of this lesson, we ignore any costs or benefits of owning the underlying other than the opportunity cost (or the risk-free rate, r).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "sts or benefits of owning the underlying other than the opportunity cost (or the risk-free rate, r).\n\nContingent claims are characterized by asymmetric payoff profiles, introduced earlier. In the case of European options representing the right to purchase an underlying (or call option, c) or the right to sell an underlying (or put option, p) at a given exercise price (X) at maturity, the payoff profiles at maturity for an option buyer were shown to be:\n\nEquation 5 \n\ncT = Max (0, ST − X) \n\nEquation 6 \n\npT = Max (0, X − ST)",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "tion buyer were shown to be:\n\nEquation 5 \n\ncT = Max (0, ST − X) \n\nEquation 6 \n\npT = Max (0, X − ST)\n\n[Figure: Exhibit 3: European Option Exercise at Expiration]\n [Figure: Payoffs with respect to time. Wavy curve starts from (0, 0) ends at vertical line at time = T at point X. S sub T greater than X starts from (0, 0) and above wavy curve. X greater than S sub T starts from (0, 0) and below wavy curve. ] \n\nRecall that, unlike forward commitments with an initial price of zero, the option buyer pays the seller a premium (c0 for a call and p0 for a put at time t = 0), so the option buyer’s profit at maturity was introduced earlier as follows (ignoring the time value of money):\n\nEquation 7 \n\nΠ = Max (0, ST − X) − c0\n\nEquation 8 \n\nΠ = Max (0, X − ST) − p0",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "time value of money):\n\nEquation 7 \n\nΠ = Max (0, ST − X) − c0\n\nEquation 8 \n\nΠ = Max (0, X − ST) − p0\n\nEquations 7 and 8 show the key distinction between forward commitments and contingent claims for purposes of arbitrage. The forward buyer enters into the contract with no cash paid upfront and has an unlimited gain or loss (bounded by zero for an underlying such as a stock that cannot have a negative price) at maturity as the underlying price rises or falls. The option buyer, in contrast, will exercise an option at maturity only if it is in the money. This conditional nature of option payoff profiles leads us to establish upper and lower no-arbitrage price bounds at any time t.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ption payoff profiles leads us to establish upper and lower no-arbitrage price bounds at any time t.\n\nA call option buyer will exercise only if the spot price (ST) exceeds the exercise price (X) at maturity. The lower bound of a call price is therefore the underlying’s price minus the present value of its exercise price or zero, whichever is greater. In other words, an option which trades below its exercise value violates the no-arbitrage condition. The call buyer will not pay more for the right to purchase an underlying than the price of that underlying, which is the upper bound:\n\nEquation 9 \n\n $M a x (0 , S_t − X (1 + r)^− (T − t)) < c_t ≤ S_t$ \n\nEquation 10 \n\n $c_t , L o w e r b o u n d = M a x (0 , S_t − X (1 + r)^− (T − t))$ \n\nEquation 11 \n\n $c_t , U p p e r b o u n d = S_t$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "o u n d = M a x (0 , S_t − X (1 + r)^− (T − t))$ \n\nEquation 11 \n\n $c_t , U p p e r b o u n d = S_t$\n\nA put option buyer will exercise only if the spot price, ST, is below X at maturity. The exercise price, X, therefore represents the upper bound on the put value. The lower bound is the present value of the exercise price minus the spot price or zero, whichever is greater:\n\nEquation 12 \n\n $M a x (0 , X (1 + r)^− (T − t) − S_t) < p_t ≤ X$ \n\nEquation 13 \n\n $p_t , L o w e r b o u n d = M a x (0 , X (1 + r)^− (T − t) − S_t)$ \n\nEquation 14 \n\n $p_t , U p p e r b o u n d = X$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "b o u n d = M a x (0 , X (1 + r)^− (T − t) − S_t)$ \n\nEquation 14 \n\n $p_t , U p p e r b o u n d = X$\n\n[Figure: Example 4]\nCall Option Upper and Lower BoundsConsider a one-year call option with an exercise price, X, of EUR 1,000. The underlying asset, S0, trades at EUR 990 at time t = 0 and the risk-free rate, r, is 1%. What are the no-arbitrage upper and lower bounds in six months’ time if the underlying asset price, St, equals EUR 1,050?\n\nAs the option buyer will exercise only if ST > X at t = T, the lower bound is equal to St − PV (X) or zero, whichever is greater:\n\n $c_t , L o w e r b o u n d = M a x (0 , S_t − X (1 + r)^− (T − t))$ \n\nct,Lower bound = Max(0, EUR 1,050 − EUR 1,000(1.01)-0.5)\n\nct,Lower bound = Max(0, EUR 54.96)",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "t))$ \n\nct,Lower bound = Max(0, EUR 1,050 − EUR 1,000(1.01)-0.5)\n\nct,Lower bound = Max(0, EUR 54.96)\n\nThe call buyer will not pay more than St for the right to purchase the underlying:\n\n $c_t , U p p e r b o u n d = S_t$ \n\nct, Upper bound = EUR 1,050",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ contrast the use of arbitrage and replication concepts in pricing forward commitments and contingent claims\nIn an earlier lesson, we used replication to create forward commitment cash flows, utilizing a combination of long or short positions in an underlying asset and borrowing or lending cash. The ability of market participants to use replication strategies ensures that the law of one price holds and no riskless arbitrage profit opportunities exist.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "tegies ensures that the law of one price holds and no riskless arbitrage profit opportunities exist.\n\nRecall from an earlier lesson that a call option is similar to a long forward position in that it increases in value as the underlying price rises but differs in that the call option settles only if there is a gain upon exercise. This apparent symmetry for positive outcomes is shown in Exhibit 4, where the exercise price, X, is equal to the forward price, F0(T).\n\n[Figure: Exhibit 4: Call Option versus Long Forward Position]\n [Figure: 2 graphs. S sub t on x-axis with respect to pay off or profit on y-axis. Forward profit is increasing line from third quadrant to first quadrant as it intersects x-axis at X = F sub 0 of T. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ncreasing line from third quadrant to first quadrant as it intersects x-axis at X = F sub 0 of T. ]\n\nExpand / Collapse Extended DescriptionTop graph. Option payoff line starts from origin, overlaps x-axis, intersects forward profit and rises in first quadrant. Option profit line starts below x-axis in third quadrant from origin, reaches until X = F sub 0 of T, rises to first quadrant. Bottom graph, Payoffs with respect to time. Wavy curve starts from (0, 0) ends at vertical line at time = T at point X. S sub T greater than X starts from (0, 0) and above wavy curve. X greater than S sub T starts from (0, 0) and below wavy curve.In order to replicate the call option at contract inception (t = 0), we also must borrow at the risk-free rate, r, and use the proceeds to purchase the underlying at a price of S0. At option expiration (t = T), unlike in the case of the forward commitment, there are two possible replication outcomes:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "(t = T), unlike in the case of the forward commitment, there are two possible replication outcomes:\n\n• Exercise (ST > X): Sell the underlying for ST and use the proceeds to repay X.\n\n• No exercise (ST < X): No settlement is required.\n\nIf exercise were certain, we would borrow X(1 + r)-T at inception, as in the case of the forward. However, since it is uncertain, we instead borrow a proportion of X(1 + r)-T based on the likelihood of exercise at time T, which is closely associated with the moneyness of an option. The non-linear payoff profile of an option requires that the replicating transaction be adjusted as this likelihood changes, while the replicating trades for a forward commitment remain constant. Option replication will be addressed in greater detail in later lessons.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "commitment remain constant. Option replication will be addressed in greater detail in later lessons.\n\nWe now turn our attention to put option replication. It was shown earlier that a short put position with an exercise price equal to the forward price (X = F0(T)) mirrors the outcomes for a long forward position when the underlying price at maturity is below the forward price (ST < X = F0(T)). The sold put decreases in value as the underlying price falls, but it settles only if there is a gain upon exercise. This relationship is shown in Exhibit 5, where the exercise price (X) is equal to the forward price, F0(T).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "lationship is shown in Exhibit 5, where the exercise price (X) is equal to the forward price, F0(T).\n\n[Figure: Exhibit 5: Put Option versus Short Forward Position]\n [Figure: 2 graphs. S sub t on x-axis with respect to option pay off or profit on y-axis. Forward profit is increasing line from third quadrant to first quadrant intersects x-axis at X = F sub 0 of T.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "it is increasing line from third quadrant to first quadrant intersects x-axis at X = F sub 0 of T.]\n\nExpand / Collapse Extended DescriptionTop graph. Payoff line rises from third quadrant overlapping forward profit line, overlaps x-axis. Profit line rises from third quadrant to first quadrant until intersection point of option payoff with x-axis, becomes parallel to x-axis. Bottom graph. Payoffs with respect to time. Wavy curve starts from (0, 0) ends at vertical line at time = T at point X = F sub 0 of T. S sub T greater than X starts from (0, 0), above wavy curve. X greater than S sub T starts from (0, 0), below wavy curve.In order to replicate the put option at contract inception (t = 0), we must sell the underlying short at a price of S0 and lend the proceeds at the risk-free rate, r. At option expiration (t = T), unlike in the case of the forward commitment, there are two possible replication outcomes:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "(t = T), unlike in the case of the forward commitment, there are two possible replication outcomes:\n\n• Exercise (ST < X): Purchase the underlying for ST from the proceeds of the risk-free loan.\n\n• No exercise (ST > X): No settlement is required.\n\nIf exercise were certain, we would lend X(1 + r)-T at inception, as in the case of the forward. However, as in the case of the call option, the asymmetric payoff profile requires adjustment over time based on the likelihood of exercise.\n\nIn the next lesson, we will turn our attention to the factors that drive the likelihood of option exercise prior to maturity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ll turn our attention to the factors that drive the likelihood of option exercise prior to maturity.\n\n[Figure: Question Set]\nArbitrage and Replication\n• Determine the correct answers to complete the following sentence: The lower bound of a call price is the underlying’s price ______ the present value of its ________ price or zero, whichever is greater.\n\nSolution:\n\nThe lower bound of a call price is the underlying’s price minus the present value of its exercise price or zero, whichever is greater.\n\n• A six-month European call option on an underlying stock with no additional cash flows has an exercise price (X) of GBP 50, an initial underlying price (S0) of GBP 49.75, and a risk-free rate of 2%. Calculate the lower bound of the call price in three months’ time if St = GBP 65.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "of 2%. Calculate the lower bound of the call price in three months’ time if St = GBP 65.\n\nSolution:\n\nAs the call option buyer will exercise only if ST > X at maturity, the lower bound is equal to St − PV (X) or zero in three months’ time, whichever is greater:\n\n $c_t , L o w e r b o u n d = M a x (0 , S_t − X (1 + r)^− (T − t))$ \n\nGiven St = GBP 65, X = GBP 50, r = 2%, and (T − t) = 0.25, we can solve for the call option’s lower bound as follows:\n\n $c_t , L o w e r b o u n d = M a x (0 , GBP 65 − GBP 50 (1.02)^− (0.25))$ \n\n= GBP 15.25\n\n• Match the following statements about replication strategies with their associated derivative instrument(s):",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "he following statements about replication strategies with their associated derivative instrument(s):\n\n| 1. At time t = 0, borrow at the risk-free rate and purchase the underlying at S0 . | A. Both a call option and a put option replication strategy |\n| --- | --- |\n| 2. The strategy requires adjustment over time as the likelihood of exercise changes. | B. A call option replication strategy |\n| 3. At time t = T, receive the loan repayment and purchase the underlying at ST . | C. A put option replication strategy if exercised |\nSolution:\n\n• B is correct. At time t = 0, a call option replication strategy involves borrowing at the risk-free rate and purchasing the underlying.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "option replication strategy involves borrowing at the risk-free rate and purchasing the underlying.\n\n• A is correct. As both call and put options have a non-linear payoff profile, the replication strategy requires adjustment over time as the likelihood of exercise changes.\n\n• C is correct. A put option replication strategy if exercised involves receiving the loan repayment and purchasing the underlying at ST at time t = T.\n\n• Explain the key difference between the changes in the replication of a contingent claim versus a forward commitment over the life of the contract.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "lication of a contingent claim versus a forward commitment over the life of the contract.\n\nSolution:\n\nAn option has an asymmetric payoff profile, since the option buyer will exercise only if the exercise value of the option is positive. Since the likelihood of option exercise changes over time, transactions replicating an option contract must be adjusted over time. A forward commitment has a symmetric payoff profile that will settle with certainty at a future date, and therefore the replicating transactions do not require adjustment over the contract life.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ identify the factors that determine the value of an option and describe how each factor affects the value of an option\nWe now turn our attention to identifying and describing factors that affect an option’s value. Several of these factors are common to both forward commitments and options, and a number are unique to contingent claims. Factors that determine the value of an option include the value of the underlying, the exercise price, the time to maturity, the risk-free rate, the volatility of the underlying price, and any income or cost associated with owning the underlying asset.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "Changes in the value of the underlying will have the same directional effect on the right to transact the underlying under an option contract as on the obligation to transact under a forward commitment. For example, a call option and a long forward position will both appreciate if the spot price of the underlying rises, while a put option and a short forward position will both appreciate if the spot price of the underlying falls, as shown in Exhibit 6.\n\n[Figure: Exhibit 6: Call and Put Option Value versus Underlying Value]\n [Figure: Two graphs: call option and put option. S sub t on x-axis with respect to pay off or profit on y-axis. ]",
+    "sectionPath": "Learning Outcome > 8.1. Value of the Underlying",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "raphs: call option and put option. S sub t on x-axis with respect to pay off or profit on y-axis. ]\n\nExpand / Collapse Extended DescriptionCall option graph: option value t less than T, is upward sloping curve that starts above the origin on y-axis. A line payoff at T, starts from origin, overlaps x-axis until point X and rises touching the option value curve. Put option graph: option value t less than T, is downward sloping curve that starts from y-axis toward x-axis. A line payoff at T, below the curve, falls from y-axis to point X on x-axis and overlaps x-axis.A key distinction between forward commitments and contingent claims is the magnitude of a derivative’s price change for a given change in the underlying value. For a forward commitment, the derivative’s value is a linear (one-for-one) function of the underlying price, while for an option it is a non-linear relationship that depends on the likelihood that an option buyer will exercise in the future. The more likely it is that the option buyer will exercise (e.g., when the option is in the money), the more sensitive the option’s value to the underlying price. This likelihood depends on the relationship between the value of the underlying and the exercise price, a feature unique to option contracts that we turn to next.",
+    "sectionPath": "Learning Outcome > 8.1. Value of the Underlying",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "The exercise price is the threshold that determines whether an option buyer chooses to transact at contract maturity. For a call option representing the right to buy the underlying, the exercise price represents a lower bound on the option’s exercise value at maturity, leading to a higher option value for a lower exercise price. As call options settle based on Max (0, ST − X) at expiry, a lower X will increase both the likelihood of exercise and the settlement value if exercised.",
+    "sectionPath": "Learning Outcome > 8.2. Exercise Price",
+    "chunkIndex": 62,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "piry, a lower X will increase both the likelihood of exercise and the settlement value if exercised.\n\nThe exercise price of a put option, in contrast, is an upper bound on its exercise value at maturity. A higher exercise price at which a put option buyer has the right to sell the underlying will therefore increase the value of the option. Exhibit 7 shows these differing effects of exercise price changes for both call and put options.\n\n[Figure: Exhibit 7: Call and Put Option Value versus Exercise Price]\n [Figure: Two graphs: call option and put option. S sub t on x-axis with respect to pay off or profit on y-axis. ]",
+    "sectionPath": "Learning Outcome > 8.2. Exercise Price",
+    "chunkIndex": 63,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "raphs: call option and put option. S sub t on x-axis with respect to pay off or profit on y-axis. ]\n\nExpand / Collapse Extended DescriptionTop graph. Line starts near origin, overlaps x-axis to X power negative and X and then rises. Arrows show movement of line upwards labeled payoff at T, which starts from origin, overlaps x-axis, until X power negative and then rises. Bottom graph. Line payoff at T, falls from y-axis toward x-axis, overlaps it covering X and X power positive. Arrows show movement of profit line rising going toward x-axis. The line falls from y-axis toward the x-axis until point X power positive and then it is parallel to x-axis.",
+    "sectionPath": "Learning Outcome > 8.2. Exercise Price",
+    "chunkIndex": 64,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "Recall from a prior lesson that the time value, or difference between an option’s price and its exercise value, represents the likelihood that favorable changes to the underlying price will increase the profitability of exercise. Unlike a long forward position where the buyer is equally likely to experience an increase or a decrease in the underlying price over a longer period, the one-sided (or asymmetric) payoff profile of an option allows the buyer to ignore any outcomes where the option will expire unexercised.\n\nFor a call option, a longer time to expiration will increase the option’s value in all cases. The price appreciation potential of an underlying is essentially unlimited and increases over longer periods, while the downside is limited to the loss of the premium.",
+    "sectionPath": "Learning Outcome > 8.3. Time to Expiration",
+    "chunkIndex": 65,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "limited and increases over longer periods, while the downside is limited to the loss of the premium.\n\nA put option representing the right to sell the underlying also usually benefits from the passage of time. In the case of a put option, a longer time to expiration offers greater potential for price depreciation below the exercise price, while the loss is limited to the premium if the underlying price rises. However, as put option buyers await the sale of the underlying in order to receive (X − ST) upon exercise, a longer time to expiry reduces the present value of the payoff. While less common, in some cases a longer time to expiration will lower a put’s value, especially for deep-in-the-money puts with a longer time to expiration and a higher risk-free rate of interest.",
+    "sectionPath": "Learning Outcome > 8.3. Time to Expiration",
+    "chunkIndex": 66,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "An earlier lesson showed the risk-free rate to be the opportunity cost of holding an asset, which extends to the no-arbitrage valuation of derivatives. For example, an option’s exercise value was shown to be equal to the difference between the spot price and the present value of the exercise price:\n\nCall Option Exercise Value: Max (0, (St − PV(X)))\n\nPut Option Exercise Value: Max (0, (PV(X) − St))\n\nA higher risk-free rate therefore lowers the present value of the exercise price provided an option is in the money. A higher risk-free rate will increase the exercise value of a call option and decrease the exercise value of a put option. Note that the risk-free rate does not directly affect the time value of an option.",
+    "sectionPath": "Learning Outcome > 8.4. Risk-Free Interest Rate",
+    "chunkIndex": 67,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "Volatility is a measure of the expected dispersion of an underlying asset’s future price movements. Higher price volatility of the underlying increases the likelihood of a higher positive exercise value without affecting the downside case in which the option expires unexercised, as shown in Exhibit 8. Note that this effect will be the same for both call options and put options.\n\nFor example, as volatility rises, a wider range of possible underlying prices increases an option’s time value and the likelihood that it will end up in the money. Lower volatility will reduce the time value of both put and call options.",
+    "sectionPath": "Learning Outcome > 8.5. Volatility of the Underlying",
+    "chunkIndex": 68,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "will end up in the money. Lower volatility will reduce the time value of both put and call options.\n\n[Figure: Exhibit 8: Volatility and Option Value]\n [Figure: A line rising from origin, S sub 0 to S sub t on vertical line, T on x-axis. On vertical line T, two normal distribution curves, S sub T are formed with same mean X but different standard deviations. ]",
+    "sectionPath": "Learning Outcome > 8.5. Volatility of the Underlying",
+    "chunkIndex": 69,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "In a prior lesson, the benefits and costs of owning an underlying asset over time were shown to affect the relationship of spot versus forward prices. For example, income or other, non-cash benefits (such as convenience yield) accrue to the owner of an underlying asset but not to the owner of a derivative. This effect holds for both forward commitments and contingent claims. Income or other benefits of ownership decrease the value of a call and increase the value of a put. Carry costs (such as storage and insurance for commodities) have the opposite effect, increasing the value of a call option and decreasing the value of a put. A summary of the factors that affect an option’s value is provided in Exhibit 9, with the sign on the option value referring to the impact (positive or negative) of an increase in the factor.",
+    "sectionPath": "Learning Outcome > 8.6. Income or Cost Related to Owning Underlying Asset",
+    "chunkIndex": 70,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "ign on the option value referring to the impact (positive or negative) of an increase in the factor.\n\n[Figure: Exhibit 9: Factors That Affect the Value of an Option]\n\n| Factor | Call Value | Put Value |\n| --- | --- | --- |\n| Value of the underlying | + | − |\n| Exercise price | − | + |\n| Time to expiration | + | +/− |\n| Risk-free interest rate | + | − |\n| Volatility of the underlying | + | + |\n| Income/cost related to owning the underlying | −/+ | +/− |\n\n[Figure: Question Set]\nFactors That Affect Option Value\n• Determine the correct answers to complete the following sentence: For a call option representing the right to buy the underlying, the exercise price represents a ______ bound on an option’s exercise value at maturity, leading to a ______ option value for a lower exercise price.",
+    "sectionPath": "Learning Outcome > 8.6. Income or Cost Related to Owning Underlying Asset",
+    "chunkIndex": 71,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "an option’s exercise value at maturity, leading to a ______ option value for a lower exercise price.\n\nSolution:\n\nFor a call option representing the right to buy the underlying, the exercise price represents a lower bound on an option’s exercise value at maturity, leading to a higher option value for a lower exercise price.\n\n• Match the following changes in factors affecting option value (holding other factors constant) with their corresponding option value change:\n\n| 1. A lower exercise price (X) | A. Increases the value of both a call option and a put option |\n| --- | --- |\n| 2. A lower underlying price (ST ) | B. Increases the value of a call option |\n| 3. A rise in the volatility of the underlying price | C. Increases the value of a put option |\nSolution:",
+    "sectionPath": "Learning Outcome > 8.6. Income or Cost Related to Owning Underlying Asset",
+    "chunkIndex": 72,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "rise in the volatility of the underlying price | C. Increases the value of a put option |\nSolution:\n\n• B is correct. A lower exercise price increases the value of a call option, since for a given underlying price at maturity of ST, the call option settlement value of Max (0, ST − X) will increase for a lower X.\n\n• C is correct. A lower underlying price (ST) will increase the value of a put option. Since a put option is the right to sell an underlying at the exercise price (X), the put option settlement value of Max (0, X − ST) will increase as ST declines.",
+    "sectionPath": "Learning Outcome > 8.6. Income or Cost Related to Owning Underlying Asset",
+    "chunkIndex": 73,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "exercise price (X), the put option settlement value of Max (0, X − ST) will increase as ST declines.\n\n• A is correct. A rise in the volatility of the underlying price will increase the value of both a call option and a put option. Greater price variability of the underlying will increase the probability of a higher positive exercise value for a call or a put option without affecting the downside case where the option expires unexercised.",
+    "sectionPath": "Learning Outcome > 8.6. Income or Cost Related to Owning Underlying Asset",
+    "chunkIndex": 74,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "for a call or a put option without affecting the downside case where the option expires unexercised.\n\n• Determine the correct answers to complete the following sentences: A key distinction between forward commitments and contingent claims is the __________ of a derivative’s price change for a given change in the underlying value. For a forward commitment, the derivative value is a ______ function of the underlying price, while for an option it is a _______ relationship.\n\nSolution:\n\nA key distinction between forward commitments and contingent claims is the magnitude of a derivative’s price change for a given change in the underlying value. For a forward commitment, the derivative value is a linear function of the underlying price, while for an option it is a non-linear relationship.",
+    "sectionPath": "Learning Outcome > 8.6. Income or Cost Related to Owning Underlying Asset",
+    "chunkIndex": 75,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  },
+  {
+    "text": "e is a linear function of the underlying price, while for an option it is a non-linear relationship.\n\n• Explain the effect of a decrease in the risk-free rate of interest on the value of put and call options and justify your answer.\n\nSolution:\n\nA decrease in the risk-free rate increases the present value of an option’s exercise price (PV(X)). The exercise value for an in-the-money call option will fall, since (St − PV(X)) is lower for a higher PV(X), while the exercise value for an in-the-money put option will rise, since (PV(X) − St) rises for a higher PV(X). Note that the time value of an option is not directly affected by the risk-free rate.",
+    "sectionPath": "Learning Outcome > 8.6. Income or Cost Related to Owning Underlying Asset",
+    "chunkIndex": 76,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options"
+  }
+]

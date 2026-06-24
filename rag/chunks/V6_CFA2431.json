@@ -1,0 +1,560 @@
+[
+  {
+    "text": "Fixed-income instruments, such as loans and bonds, are the most common means of financing. Fixed-income issuers include businesses, governments, and not-for-profits that promise to pay interest and repay borrowed principal to investors. Loans are commonly used between an individual or company and a bank. Bonds are more standardized fixed-income instruments designed to be more easily tradeable than loans and are commonly issued by larger companies, governments, and special purpose issuers. Bonds are a core holding for many investors, including mutual funds, pension plans, insurance companies, and central banks. This module introduces the features of fixed-income instruments and the legal contracts that govern them.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "xed-income instruments and the legal contracts that govern them.\n\n[Figure: Learning Module Overview]\n\n• Fixed-income instruments are debt instruments, such as loans and bonds, that represent a contractual agreement under which an issuer borrows money from investors in exchange for interest and future repayment of principal.\n\n• Key features of fixed-income instruments include the issuer (borrower), time to maturity, principal amount, coupon rate and frequency, seniority, and contingency provisions. These features in turn define the cash flow structure of the instrument.\n\n• A fixed-income investor (lender) receives a return or yield based on the periodic cash flows paid by the bond issuer and the change in price of the bond. A bond’s price and yield vary inversely with one another.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "ssuer and the change in price of the bond. A bond’s price and yield vary inversely with one another.\n\n• Fixed-income investors are exposed to credit risk, the risk of loss resulting from the issuer failing to make full and timely payments of interest and/or to repay principal. Investors expect to earn the lowest yield on bonds that carry little or no credit risk and expect higher yields on lower-credit-quality instruments.\n\n• A fixed-income instrument’s credit quality is affected by the underlying source of repayment, its seniority, credit provisions such as collateral backing, and the issuer’s willingness to pay.\n\n• The legal contract describing the features and other terms of a fixed-income security is known as an indenture.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "ontract describing the features and other terms of a fixed-income security is known as an indenture.\n\n• Indentures often contain covenants, or legally enforceable terms, agreed to at the time of issuance. These may either require the bond issuer to take an action or prohibit the issuer from performing some action.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• The annual coupon amount for a fixed-rate bond is calculated by:\n\n• multiplying its yield by the par value of the bond.\n\n• Multiplying its coupon rate by the price of the bond.\n\n• Multiplying its coupon rate by the par value of the bond.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "te by the price of the bond.\n\n• Multiplying its coupon rate by the par value of the bond.\n\nSolution:\n\nC is correct. On each interest payment date, a fixed-rate bond issuer pays investors a coupon payment equal to the bond’s coupon rate times its par value. For periods shorter than a year, the annual coupon amount is divided into smaller equal periodic payments. For example, a bond with a par value of 100 and a coupon rate of 6% paid quarterly would pay coupon payments of 0.06 × 100 = 60/4 = 15 four times per year.\n\n• Match each bond type in the left column with a description in the right column.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "times per year.\n\n• Match each bond type in the left column with a description in the right column.\n\n| A. Fixed-coupon bond | I. The difference between its issuance price and par value at maturity represents a cumulative interest payment at maturity. |\n| --- | --- |\n| B. Floating-rate note | II. Usually involves uniform payments that occur at monthly, quarterly, semi-annual, or annual intervals. |\n| C. Zero-coupon bond | III. Involves interest payments that reset periodically based on market factors. |\nSolution:\n\n• II is correct. Fixed-coupon bonds usually involve uniform payments that occur at monthly, quarterly, semi-annual, or annual intervals.\n\n• III is correct. Floating-rate notes (FRNs) involve interest payments that reset periodically based on market factors.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "loating-rate notes (FRNs) involve interest payments that reset periodically based on market factors.\n\n• I is correct. Zero-coupon bonds are typically issued at a discount to par; the difference between the issuance price and par value represents a cumulative interest payment at maturity.\n\n• The coupon rate for a floating rate note (FRN) is composed of a market reference rate and:\n\n• a credit rating.\n\n• an issuer-specific spread.\n\n• The yield on a fixed-rate benchmark bond.\n\nSolution:\n\nB is correct. An FRN coupon rate comprises a market reference rate (MRR) and an issuer-specific spread that is usually constant and set at the time of issuance, while the MRR resets periodically based on market factors. As the MRR changes, the FRN coupon rate and interest payment change accordingly.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "on market factors. As the MRR changes, the FRN coupon rate and interest payment change accordingly.\n\nA is incorrect. While the issuer’s credit rating may be a determinant of an FRN’s spread over the MRR, a credit rating is a letter-grade assessment of credit risk and is not directly involved in the calculation of the coupon rate.\n\nC is incorrect. The yield on a fixed-rate benchmark bond would reflect top-down factors that determine interest rates, such as real growth and expected inflation, which are already considered in the MRR.\n\n• A sovereign bond is usually a safer investment than a corporate bond of similar maturity issued within a country because:\n\n• corporate bonds are subject to inflation risk.\n\n• sovereign bonds are backed by taxation and fiscal power of the issuing government.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "nflation risk.\n\n• sovereign bonds are backed by taxation and fiscal power of the issuing government.\n\n• sovereign bonds are secured by high-quality collateral, such as property and equipment.\n\nSolution:\n\nB is correct. Sovereign bonds are backed by a national government’s taxation and fiscal power and thus usually represent the highest-credit-quality bonds in each geographic market.\n\nA is incorrect because sovereign bonds, unless specifically indexed to inflation, are also subject to inflation risk.\n\nC is incorrect because sovereign bonds are typically not secured by collateral; this is more commonly a feature of corporate bonds and asset-backed securities.\n\n• Which of the following is the appropriate order of claims in liquidation, by type of bond, in order of highest to lowest?",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "g is the appropriate order of claims in liquidation, by type of bond, in order of highest to lowest?\n\n• Junior, senior secured, senior unsecured\n\n• Senior unsecured, senior secured, junior\n\n• Senior secured, senior unsecured, junior\n\nSolution:\n\nC is correct. Senior secured debts would be the highest-priority claims to be satisfied. Senior unsecured debts would be the next to receive allocations of the liquidated asset value, and junior debts would be the lowest-priority claims to be satisfied.\n\n• Describe the purpose of a pari passu clause in a bond indenture.\n\nSolution:\n\nA pari passu (“equal footing”) clause ensures that a debt obligation is treated the same as the borrower’s other senior debt instruments.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the features of a fixed-income security\nFixed-income instruments are debt instruments, such as loans and bonds. Loans are debt instruments formed and governed by a private agreement usually between an individual or company and a financial intermediary, such as a bank. Bonds or fixed-income securities are more standardized contractual agreements between larger issuers and investors. A bond issuer borrows money most often to fund operations or capital expenditures. Bond investors are lenders who provide funds to the issuer in exchange for interest payments and future repayment of principal. While corporate issuers tend to have, at most, one or two types of equity securities outstanding, they often have many types of debt obligations outstanding, each with distinct features, such as time to maturity, seniority, and currency.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "gations outstanding, each with distinct features, such as time to maturity, seniority, and currency.\n\n[Figure: Which Liabilities Are Fixed-Income Instruments?]\nEarlier modules in corporate issuers and financial statement analysis discussed the balance sheets of corporate issuers composed of assets and the liabilities and equity that finance them. Liabilities are broadly defined by accounting standards as present obligations to transfer economic resources as a result of past events. This definition encompasses many types of obligations, including amounts that an issuer owes to suppliers, customers, employees, governments, retirees, lessors, and so on.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "s that an issuer owes to suppliers, customers, employees, governments, retirees, lessors, and so on.\n\nNot all liabilities are fixed-income instruments (or “debt”), but all fixed-income instruments are liabilities. In these modules on fixed income, from the perspective of a corporate issuer, we are focused only on loans and bonds: instruments that can be settled in cash and for which the counterparty is an investor or a bank. Other liabilities, particularly leases and pension obligations, share some characteristics with fixed-income instruments but are outside the scope of these modules.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "share some characteristics with fixed-income instruments but are outside the scope of these modules.\n\n [Figure: Company's financial structure, reflecting its assets, liabilities, and equity. It includes both short-term obligations and long-term commitments. It distinguishes between fixed income instruments like loans and bonds, which carry predictable returns.] Note that government issuers tend to be financed by bonds, not by loans, though some exceptions exist—for example, loans from supranational organizations such as the International Monetary Fund (IMF).\n\nThe committed periodic cash flows of a bond distinguish it from equity securities. Exhibit 1 shows the cash flows of a fixed-rate bond issued by Bright Wheels Automotive (BRWA) Corporation.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "t 1 shows the cash flows of a fixed-rate bond issued by Bright Wheels Automotive (BRWA) Corporation.\n\n[Figure: Exhibit 1: BRWA Corporation Bond Cash Flows]\n [Figure: Transactions between BRWA Corp and bond investor at different time periods at t = 0, at semi annual, t, and at t = T which is maturity. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "d investor at different time periods at t = 0, at semi annual, t, and at t = T which is maturity. ]\n\nExpand / Collapse Extended DescriptionDetails of transactions are: At t = 0, bond investor followed by BRWA Corp, principal (par value) paid to issuer. At semiannual (t), BRWA Corp followed by bond investor, periodic fixed coupon payment. At maturity, t = T, BRWA Corp followed by bond investor, final coupon payment plus return of principal.At issuance, investors purchased the BRWA bond in exchange for cash equal to the bond principal or the amount borrowed, which is also referred to as the bond’s par value. On each interest payment date, BRWA commits to pay bond investors an interest or coupon payment equal to the coupon rate times the par value of the bond. For periods shorter than a year, the annual coupon amount is divided into smaller equal periodic payments. On the bond’s maturity date, BRWA pays the final fixed coupon and the principal amount to investors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "On the bond’s maturity date, BRWA pays the final fixed coupon and the principal amount to investors.\n\nThe key features of each bond issue are usually summarized in a prospectus. Exhibit 2 outlines the terms of BRWA Corporation’s bond issue.\n\n[Figure: Exhibit 2: BRWA Corporation Bond: Brief Summary of Terms]\n [Figure: A prospectus summary for 3.2% BRWA Corporation Five-year notes. Details given for issuer, settlement date, maturity date, principal amount, interest, interest payment, seniority and business days.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "nt date, maturity date, principal amount, interest, interest payment, seniority and business days.]\n\nExpand / Collapse Extended DescriptionIssuer, Bright Wheels Automotive Corporation. Settlement date, T + 3 business days. Maturity date, five years from settlement date. Principal amount, USD 300 Million. Interest, 3.2% fixed coupon. Interest payment, commencing six months from settlement date to be paid semiannually with final payment on maturity date. Seniority, notes are unsecured and unsubordinated obligations of BRWA Corporation, will rank pari passu with unsecured and unsubordinated indebtedness. Business days, New York.Key bond features include the issuer, time to maturity, principal amount, coupon rate and frequency, seniority, and contingency provisions.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "A bond issuer can be any legal entity and is liable for all interest and principal payments. Government sector issuers include national (also termed sovereign) or local governments, supranational organizations (such as the World Bank), and quasi-government entities (agencies owned or sponsored by governments, such as postal services or national railways). Because sovereign bonds are backed by the taxation and fiscal power of the issuing government, they usually represent the lowest-credit-risk bond in each region. Private sector issuers include corporate issuers and special purpose entities created to take ownership in such assets as loans or receivables, financed by asset-backed securities (ABS) issued to investors, which will be discussed in detail in later lessons.",
+    "sectionPath": "Learning Outcome > 2.1. Issuer",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "A bond’s maturity is the date of the final payment the issuer makes to investors, and the tenor refers to the remaining time to maturity. Fixed-income securities with a tenor one year or less at issuance are known as money market securities, examples of which include government Treasury bills and commercial paper issued by corporations. Bonds with tenors longer than one year at issuance are called capital market securities. Perpetual bonds are a less common bond type with no stated maturity. Public sector entities were the first issuers of perpetual bonds, and current examples include local governments and local authorities, as well as certain bonds issued by banks to meet regulatory capital requirements. Perpetual bonds are still distinct from equities, however, in that they have contractually defined cash flows, no voting rights, and greater seniority in the capital structure.",
+    "sectionPath": "Learning Outcome > 2.2. Maturity",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "contractually defined cash flows, no voting rights, and greater seniority in the capital structure.\n\n[Figure: Airport Authority Hong Kong’s Perpetual Bonds]\nAirport Authority Hong Kong (AAHK) is a statutory body responsible for operating and developing Hong Kong International Airport, one of the world’s busiest cargo airports and a major passenger hub connecting to over 200 global destinations. In late 2020, following a sharp decline in passenger volume during the COVID-19 pandemic, AAHK announced a two-part, USD1.5 billion perpetual bond issue to fund construction of a third runway and for general corporate purposes. Asian and European investors demonstrated confidence in the airport’s recovery of passenger volume, placing orders totaling more than 10× the offer amount.",
+    "sectionPath": "Learning Outcome > 2.2. Maturity",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "The principal, par value, or face value is the amount an issuer agrees to repay to investors at maturity. In the BRWA Corporation example, the principal amount of USD300 million is repaid at maturity, which is five years from issuance. Certain instruments may repay the principal in equal or variable increments over time. A common example is a mortgage loan, for which borrowers make a monthly payment composed of both principal repayment and interest. The principal is repaid over time and not in a lump sum at maturity.",
+    "sectionPath": "Learning Outcome > 2.3. Principal (Par or Face Value)",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "A bond’s interest can be paid as\n\n• a fixed coupon paid on specified dates,\n\n• a variable coupon determined and paid on specified dates, or\n\n• part of a single payment with the principal at maturity.\n\nFixed-coupon bond payments usually involve uniform payments at monthly, quarterly, semi-annual, or annual intervals. Corporate bonds tend to pay semiannually.",
+    "sectionPath": "Learning Outcome > 2.4. Coupon Rate and Frequency",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "s at monthly, quarterly, semi-annual, or annual intervals. Corporate bonds tend to pay semiannually.\n\nBonds with variable interest payments are called floating-rate notes (FRNs). An FRN coupon is determined as a combination of a market reference rate (MRR) and an issuer-specific spread referred to as the credit spread. The MRR is a standard borrowing or lending rate for issuers with the highest creditworthiness or lowest default risk for different currencies and maturities. MRRs were historically determined by a poll of lenders (Libor) but transitioned to an average of observed market transaction rates.",
+    "sectionPath": "Learning Outcome > 2.4. Coupon Rate and Frequency",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "ed by a poll of lenders (Libor) but transitioned to an average of observed market transaction rates.\n\nThe credit spread is set at the time of FRN issuance, is usually constant over the bond’s life, and is expressed in basis points (bps), or hundredths of a percentage point. The higher an issuer’s credit quality, the lower the spread. In contrast, the MRR resets periodically throughout the bond’s life based on market factors. As the MRR changes, the FRN coupon rate and interest payment change accordingly.",
+    "sectionPath": "Learning Outcome > 2.4. Coupon Rate and Frequency",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "on market factors. As the MRR changes, the FRN coupon rate and interest payment change accordingly.\n\nBonds that do not pay periodic interest and instead pay interest as part of a single payment with principal at maturity are termed zero-coupon bonds or pure discount bonds. Zero-coupon bonds are typically issued at a discount to par; the difference between the issuance price and par value represents a cumulative interest payment at maturity.",
+    "sectionPath": "Learning Outcome > 2.4. Coupon Rate and Frequency",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "A debt issue’s seniority or priority of repayment among all issuer obligations is an important determinant of risk. Senior debt has priority over other debt claims in the case of bankruptcy or liquidation. Junior debt, or subordinated debt, claims have a lower priority than senior debt and are paid only once senior claims are satisfied. The BRWA Corporation bonds are senior debt and would be repaid before any BRWA subordinated debt in the event of bankruptcy.",
+    "sectionPath": "Learning Outcome > 2.5. Seniority",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "A contingency provision is a clause in a legal agreement that allows for an action if an event or circumstance occurs. The most common contingency provision for bonds involves embedded options—specifically, call, put, and conversion to equity options. These resemble option contracts but cannot be traded separately from the bond itself. However, the value of these embedded options may be established by comparing the value of a bond with a contingency provision with that of an otherwise similar standard bond from the same issuer. The BRWA bond does not contain any contingency provisions, but this feature will be explored in depth in later lessons.",
+    "sectionPath": "Learning Outcome > 2.6. Contingency Provisions",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "not contain any contingency provisions, but this feature will be explored in depth in later lessons.\n\nWe can use the features of a bond issue to model its cash flows. Exhibit 3 illustrates the cash flows over the life of the five-year, fixed-coupon BRWA Corporation bond described earlier.\n\n[Figure: Exhibit 3: BRWA Corporation Bond Cash Flows]\n [Figure: Lowest bar, negative 300 at Year 0, BRWA Corp receives par value of bond upon issuance. Coupon payment of 4.8 every six months throughout years. Highest bar, 304.8 at Year 5, investors receive final coupon and principal payment.] \n\nAt the time of issuance, investors purchase the bond and pay cash to BRWA Corporation equal to the USD300 million in par value. BRWA investors receive periodic interest payments as follows:",
+    "sectionPath": "Learning Outcome > 2.6. Contingency Provisions",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "al to the USD300 million in par value. BRWA investors receive periodic interest payments as follows:\n\nAnnual interest expense = Bond par value × Coupon rate.\n\nAnnual interest expense = USD300,000,000 × 3.2%.\n\nAnnual interest expense = USD9,600,000.\n\nSemiannual interest expense = USD9,600,000/2 = USD4,800,000.\n\nAt the end of the fifth year on the maturity date, BRWA Corporation pays investors the final semiannual coupon payment plus the par value of USD300 million for a total of USD304.8 million.",
+    "sectionPath": "Learning Outcome > 2.6. Contingency Provisions",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "Given a bond’s expected cash flows and its price, return or yield measures can be calculated. One simple measure is the current yield (CY), equal to the bond’s annual coupon divided by the bond’s price and expressed as a percentage. For example, if the five-year BRWA bond were trading at a price of USD101 per USD100 in face value at time t, its current yield would be\n\nCYt = Annual coupont/Bond pricet = 3.2%/1.01 = 3.168%.\n\nThe current yield is analogous to the dividend yield for an equity security.",
+    "sectionPath": "Learning Outcome > 2.7. Yield Measures",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "= 3.2%/1.01 = 3.168%.\n\nThe current yield is analogous to the dividend yield for an equity security.\n\nA more complex but far more common yield measure is the yield-to-maturity (YTM), which is the internal rate of return (IRR) calculated using the bond’s price and its expected cash flows to maturity. YTM is usually quoted as an annual rate. An investor’s rate of return on a bond will equal the bond’s YTM at the time of purchase as long as the investor\n\n• receives all promised interest and principal payments as scheduled (i.e., no default),\n\n• holds the bond until maturity, and\n\n• reinvests all periodic cash flows at the YTM.",
+    "sectionPath": "Learning Outcome > 2.7. Yield Measures",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "no default),\n\n• holds the bond until maturity, and\n\n• reinvests all periodic cash flows at the YTM.\n\nNotice that these are the same IRR assumptions discussed in earlier modules. If any of these assumptions do not hold, the investor’s rate of return on the bond investment will differ from the YTM. If the five-year BRWA bond were trading at a price of USD101 per USD100 in face value immediately after issuance, its YTM is the rate, r, in the following equation (recall that the 3.2% coupon is paid semiannually, or 1.6 in each of 10 periods per USD100 in face value):\n\n101 = 1.6/(1 + r)1 + 1.6/(1 + r)2 + . . . + 101.6/(1 + r)10.\n\nr = 1.49% on a semiannual basis, or 1.49% × 2 = 2.98% annualized.\n\nThe YTM calculation is covered in depth in later modules.",
+    "sectionPath": "Learning Outcome > 2.7. Yield Measures",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "Most fixed-income issuers have many debt instruments outstanding. A useful way of evaluating the YTM on one issue is to graph all an issuer’s debt instruments with identical features by their YTM and times to maturity. This graphical depiction results in a yield curve. BRWA has six bond issues outstanding, shown in Exhibit 4. The 3.2%, five-year bond is the third point from the left.\n\n[Figure: Exhibit 4: BRWA Corporation Bond Yield Curve]\n [Figure: Maturity in years on x-axis and yield-to-maturity in percent on y-axis. A rising curve, BRWA Corporation, passes through different points. One point is labeled as (5, 3.2). 5y is shown on the x-axis and 3.2% is shown on the y-axis.]",
+    "sectionPath": "Learning Outcome > 2.8. Yield Curves",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "ints. One point is labeled as (5, 3.2). 5y is shown on the x-axis and 3.2% is shown on the y-axis.]\n\nIn this example, the BRWA bonds with longer maturities have higher YTMs, indicating that investors are demanding higher expected returns to compensate for higher risk associated with longer-maturity bonds of the same issuer. A way to measure the credit risk (one type of investment risk of fixed-income securities) for a bond is to compare an issuer’s yield curve to that of comparable sovereign bonds, which have little or no credit risk. Exhibit 5 shows the yield curve for BRWA bonds versus the yield curve for comparable sovereign bonds in the United States, which are US Treasuries.",
+    "sectionPath": "Learning Outcome > 2.8. Yield Curves",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "versus the yield curve for comparable sovereign bonds in the United States, which are US Treasuries.\n\n[Figure: Exhibit 5: BRWA Corporation Yield Curve vs. Treasuries]\n [Figure: Maturity in years on x-axis and yield-to-maturity in % on y-axis. A rising curve, BRWA Corp, passes through different points. One point is labeled as (5y, 3.2%). Another curve, Government Issuer, is below BRWA curve and passes through (5y, 2.3%).] \n\nThe yield-to-maturity difference between the five-year BRWA bond and the five-year US Treasury bond is 90 bps (= 3.2% − 2.3%), which reflects compensation that investors demand for taking the additional credit risk associated with the BRWA bonds.\n\n[Figure: Question Set]\n\n• Match the fixed-income instrument type in the left column with its description in the right column.",
+    "sectionPath": "Learning Outcome > 2.8. Yield Curves",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "Match the fixed-income instrument type in the left column with its description in the right column.\n\n| A. Money market securities | I. Public and private bonds with a time to maturity of greater than one year |\n| --- | --- |\n| B. Capital market securities | II. Fixed-income instruments with maturities of less than one year, such as commercial paper |\n| C. Perpetual bonds | III. Bonds that have no stated maturity date |\nSolution:\n\n• II is correct. Money market securities are fixed-income instruments with maturities of less than one year, such as commercial paper.\n\n• I is correct. Capital market securities are public and private bonds with a time to maturity of greater than one year.\n\n• III is correct. Perpetual bonds have no stated maturity date.",
+    "sectionPath": "Learning Outcome > 2.8. Yield Curves",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "maturity of greater than one year.\n\n• III is correct. Perpetual bonds have no stated maturity date.\n\n• Calculate the coupon payment on a 2.5% coupon bond with GBP100,000 par value and a semiannual payment frequency.\n\nSolution:\n\nThe correct answer is GBP1,250.\n\nThe annual coupon on a bond is calculated by multiplying the coupon rate and the par value. For this bond, the coupon rate of 2.5% and par value of GBP100,000 results in a GBP2,500 annual coupon. However, since the payment frequency is semiannual (twice a year), each coupon payment is GBP1,250.",
+    "sectionPath": "Learning Outcome > 2.8. Yield Curves",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "However, since the payment frequency is semiannual (twice a year), each coupon payment is GBP1,250.\n\n• Determine the appropriate FRN coupon and interest payable in the following example: A European corporation issues a EUR10 million FRN that pays quarterly interest equal to the three-month MRR plus 125 bps. If three-month MRR is –0.50%, what is the corporation’s FRN coupon interest payable on the FRN for the period?\n\nSolution:\n\nThe answer is EUR18,750.\n\nAn FRN coupon comprises MRR plus the issuer-specific spread.\n\nFRN coupon = MRR + Spread.\n\nFRN coupon = –0.50% + 1.25%.\n\nFRN coupon = 0.75%.\n\nAnnual interest = Principal × FRN coupon.\n\nAnnual interest = €10,000,000 × 0.75%.\n\nAnnual interest = €75,000, or €18,750 on a quarterly basis.",
+    "sectionPath": "Learning Outcome > 2.8. Yield Curves",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "Annual interest = €10,000,000 × 0.75%.\n\nAnnual interest = €75,000, or €18,750 on a quarterly basis.\n\n• Fill in the blanks. The current yield is equal to a bond’s annual _____ divided by the bond’s price expressed as a percentage. If the bond’s price were to fall, we would expect the current yield to ____.\n\nSolution:\n\nThe current yield is equal to a bond’s annual coupon divided by the bond’s price expressed as a percentage. If the bond’s price were to fall, we would expect the current yield to rise.\n\n• Fill in the blanks. A downward-sloping yield curve indicates that yields-to-maturity on an issuer’s longer-term bonds are __________ than yields-to-maturity on that issuer’s shorter-term bonds.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.8. Yield Curves",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "er-term bonds are __________ than yields-to-maturity on that issuer’s shorter-term bonds.\n\nSolution:\n\nA downward-sloping yield curve indicates that yields-to-maturity on an issuer’s longer-term bonds are lower than yields-to-maturity on that issuer’s shorter-term bonds.",
+    "sectionPath": "Learning Outcome > 2.8. Yield Curves",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "Fixed-income security features outlined in the prior lesson are included in a legal contract that describes the form of the bond, the obligations of the issuer, and the rights of the bondholders. This legal contract is referred to as the bond indenture. In addition to specifying a bond’s features, an indenture identifies the issuer’s sources of repayment, any commitments made by the issuer to bondholders, as well as any provisions that support or enhance the issuer’s ability to repay its debt in full.",
+    "sectionPath": "Learning Outcome > 3.1. Bond Indentures",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "The sources of bond repayment vary among issuers and are a key factor in determining a bond’s relative risk. For example, national governments have the sovereign right to tax economic activity (and, in some cases, print currency), which results in their bonds often holding the highest credit quality in a given region. Sovereign bonds in developed markets are often considered to have no default risk and are used as the benchmark for relative bond market risk.\n\nLocal or regional governments may either use their taxing authority as the source of bond repayment or consider fees from infrastructure projects, such as bridges, toll roads or public transit systems, to repay interest and principal on an associated bond issue.",
+    "sectionPath": "Learning Outcome > 3.2. Sources of Repayment",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": ", toll roads or public transit systems, to repay interest and principal on an associated bond issue.\n\nInvestors in corporate bonds usually rely on the operating cash flows of the firm as their primary source for interest and principal payments. As shown in later lessons, investors use such factors as profitability and leverage to gauge the expected variability of corporate cash flows available to service debt. Corporate bonds for issuers of higher credit quality are usually unsecured, which means these cash flows are the sole source of repayment, as in the earlier BRWA Corporation example. Corporate issuers with less stable operating cash flows usually face more credit provisions and restrictions and may offer investors a legal claim (or lien or pledge) on specific assets as a secondary source of debt repayment in what are referred to as secured bonds. In liquidation, the secured debtholders may receive the value of the designated assets while unsecured debtholders would only receive any funds remaining after this allocation. A junior unsecured bondholder would be the last creditor in line to receive the asset value of an issuer in default, because all secured debts and senior unsecured debts would have higher-priority claims.",
+    "sectionPath": "Learning Outcome > 3.2. Sources of Repayment",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "in default, because all secured debts and senior unsecured debts would have higher-priority claims.\n\nInvestors evaluate operating cash flows as well as these secondary claims (referred to as collateral) when assessing an issuer’s credit quality, which may include physical assets; cash flows, such as licensing fees; or financial guarantees from a third party. Issuers must weigh the benefit of providing these credit enhancements (lower borrowing costs) with the costs in terms of reduced operating flexibility.",
+    "sectionPath": "Learning Outcome > 3.2. Sources of Repayment",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "redit enhancements (lower borrowing costs) with the costs in terms of reduced operating flexibility.\n\n[Figure: Exhibit 6: Sovereign Bond and Corporate Bond Sources of Repayment]\n [Figure: Tax revenues lead to sovereign bonds. Operating cash flows lead to unsecured corporate bonds. Operating cash flows and sale lead to secured corporate bonds. All of these bond types are then bought by bond investors.]",
+    "sectionPath": "Learning Outcome > 3.2. Sources of Repayment",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "d sale lead to secured corporate bonds. All of these bond types are then bought by bond investors.]\n\nAs the name suggests, the source of repayment for asset-backed securities (ABS) are the cash flows from a group of loans or receivables owned by the special purpose issuer. A later module will show in detail how an ABS transaction recreates an entire capital structure of asset-based cash flow claims across investor classes with different priority claims to these cash flows. These different classes shown in Exhibit 7 are referred to as tranches.\n\n[Figure: Exhibit 7: Asset-Backed Security Sources of Repayment]\n [Figure: Illustration showing transformation of loans or receivable cash flows into asset-backed securities that are then divided into different segments called tranches.]",
+    "sectionPath": "Learning Outcome > 3.2. Sources of Repayment",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "flows into asset-backed securities that are then divided into different segments called tranches.]\n\nFor example, Tranche A notes might have a priority claim to periodic cash flows followed by Tranche B. Tranche C investors would receive cash flows only after Tranche A and B investors.",
+    "sectionPath": "Learning Outcome > 3.2. Sources of Repayment",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "Bondholders have limited influence over an issuer as compared to equity investors, who have voting rights. One exception to this is legally enforceable rules or bond covenants that borrowers and lenders agree on at the time a bond is issued or a loan is made. Affirmative covenants specify what issuers are required to do, whereas negative covenants specify what issuers are prohibited from doing.\n\nAffirmative covenants are typically administrative in nature. For example, common affirmative covenants include the use of proceeds from the bond issue, the provision of timely financial reports, and permitting bondholders to redeem their bonds at a premium to par if the issuer is acquired.",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "rts, and permitting bondholders to redeem their bonds at a premium to par if the issuer is acquired.\n\nOther affirmative covenant examples include a pari passu clause (or “equal footing” clause), which ensures that a debt obligation is treated the same as the borrower’s other debt obligations with similar seniority. A cross-default clause specifies that borrowers are considered in default if they default on another debt obligation. These covenants typically neither impose additional costs on an issuer nor materially constrain the issuer’s discretion in operating its business.\n\nExhibit 8 provides the covenants faced by BRWA Corporation for its senior unsecured bonds from the prior example.\n\n[Figure: Exhibit 8: BRWA Bond: Brief Summary of Indenture Terms]",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "ured bonds from the prior example.\n\n[Figure: Exhibit 8: BRWA Bond: Brief Summary of Indenture Terms]\n\n| 3.2% BRWA Corporation Five-Year Notes Prospectus Summary (Continued) |\n| --- |\n| Issuer: | Bright Wheels Automotive Corporation |\n| Use of Proceeds: | We will use the net proceeds from the Notes for general corporate purposes |\n| Seniority: | The Notes are unsecured and unsubordinated obligations of BRWA Corporation and will rank pari passu with all other unsecured and unsubordinated indebtedness. |\n| Limitation on Liens: | The Indenture restricts our ability to pledge some of our assets as security for other debt. |\n| Limitation on Sales and Leasebacks: | The Indenture prohibits us from selling and leasing back any plant for a term of more than [X] years |\n| Merger and Consolidation: | The Indenture prohibits us from merging or consolidating with any company or selling all or substantially all of our assets to any company if after doing so the surviving company would violate the limitation on liens or sales and leasebacks discussed above. |\nAs a senior unsecured issuer, BRWA’s use of proceeds is broadly defined, and it faces few negative covenants limiting its business decisions. The limitations of liens and sale and leaseback, as well as merger and consolidation restrictions, all protect bondholders from the dilution of their claims as senior bondholders.",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "ation restrictions, all protect bondholders from the dilution of their claims as senior bondholders.\n\nIssuers of lower credit quality often face additional covenants established to protect bondholders if an issuer’s financial condition deteriorates. For example, consider the case of Vivivyu Inc., a digital media corporation that has issued senior secured callable bonds, as shown in Exhibit 9.\n\n[Figure: Exhibit 9: Vivivyu Inc. Summary of Bond and Indenture Terms]",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "bonds, as shown in Exhibit 9.\n\n[Figure: Exhibit 9: Vivivyu Inc. Summary of Bond and Indenture Terms]\n\n| 6.5% Vivivyu Inc. (VIVU) Seven-Year Callable Notes (The “Notes”) Prospectus Summary |\n| --- |\n| Issuer: | Vivivyu Incorporated |\n| Settlement Date: | [T + 3 Business Days] |\n| Maturity Date: | [Seven Years from Settlement Date] |\n| Principal Amount: | USD400 million |\n| Interest: | 6.5% fixed coupon |\n| Interest Payment: | Starting six months from [Settlement Date] to be paid semiannually with final payment on [Maturity Date] |\n| Seniority: | The Notes are secured and unsubordinated obligations of VIVU and rank pari passu with all other secured and unsubordinated debt |\n| Call Provision: | The Issuer may redeem some or all of the Notes on any Business Day before [Maturity] starting three years after [Settlement] based on the Call Price Schedule as a percentage of the Principal Amount plus accrued interest |\n| Call Price Schedule: | 103.25% [Three to Four Years after Settlement]102.50% [Four to Five Years after Settlement]101.75% [Five to Six Years after Settlement]101.00% [Six to Seven Years after Settlement] |\nIn the case of Vivivyu, bondholders are protected by a set of covenants which closely monitor certain financial ratios and restrict its ability to pay dividends to shareholders, repurchase shares, and / or take on additional debt unless tighter financial restrictions are met under what is referred to as an incurrence test (see Exhibit 10).",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "ter financial restrictions are met under what is referred to as an incurrence test (see Exhibit 10).\n\n[Figure: Exhibit 10: VIVU Bond: Brief Summary of Indenture Terms]",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "| 6. 5% Vivivyu Inc.  (VIVU) Seven-Year Callable Notes (The “Notes”) Prospectus Summary (continued) |\n| --- |\n| Issuer: | Vivivyu Incorporated |\n| Transaction Security: | The Notes are secured by a pledge of certain assets as identified in the Indenture.  |\n| Restriction on Additional Debt: | Unless the Incurrence Test is met, the Issuer shall not issue additional debt unless it is (a) subordinated or (b) a working capital facility up to 20% of the Principal Amount of Notes outstanding.  |\n| Restrictions on Dividends and Distributions: | The Issuer shall not (i) pay any dividend in respect of its shares, (ii) repurchase any of its own shares, or (iii) reduce share capital with repayment to shareholders unless the Incurrence Test is met.",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "res, or (iii) reduce share capital with repayment to shareholders unless the Incurrence Test is met. |\n| Debt Restriction Test: | Issuer must maintain (a) Net Interest Bearing Debt to EBITDA not greater than 5. 00× and (b) Interest Coverage Ratio greater than 2. 50× for each financial reporting period.  |\n| Incurrence Test: | Test is met if issuer has (a) Net Interest Bearing Debt to EBITDA not greater than 4. 50× and (b) Interest Coverage Ratio greater than 3. 0× for each financial reporting period.  |\nOther negative covenants include limitations on investments, the disposal of assets, or issuance of debt senior to existing obligations under what is known as a negative pledge clause.",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "or issuance of debt senior to existing obligations under what is known as a negative pledge clause. Negative covenants seek to ensure that an issuer maintains the ability to make interest and principal payments.  Highly restrictive covenants may not be in the bondholders’ best interest if they force an issuer to default when it may be avoided.  For example, strict debt restrictions may prevent an issuer from raising new funds necessary to meet contractual obligations.  Covenant violations can provide bondholders recourse in several possible ways, including a change in financial terms, such as an increase in a bond’s interest rate, accelerated debt payments, or termination of the debt agreement.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "erest rate, accelerated debt payments, or termination of the debt agreement.\n\n[Figure: Question Set]\n\n• Explain the difference in the sources of repayment for a secured and an unsecured corporate bond.\n\nSolution:\n\nThe sole source of repayment for unsecured corporate bonds is typically operating cash flows of the issuer, while secured corporate bonds also include specific assets as a secondary source of debt repayment in addition to the issuer’s operating cash flows.\n\n• Describe the source of repayment for asset-backed securities.\n\nSolution:\n\nThe source of repayment for asset-backed securities are cash flows from the group of loans or receivables owned by the special purpose issuer.\n\n• Match the bond covenant type in the left column with the examples in the right column.",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "se issuer.\n\n• Match the bond covenant type in the left column with the examples in the right column.\n\n| A. Affirmative Covenant | I. Additional Debt Restriction |\n| --- | --- |\n| B. Negative Covenant | II. Cross-Default Clause |\n|  | III. Interest Coverage Minimum |\nSolution:\n\n• II is correct. A cross-default clause specifies that borrowers are considered in default if they default on another debt obligation and is an affirmative covenant.\n\n• I and III are correct. An additional debt restriction clause limits an increase in issuer debt and is a negative covenant. An interest coverage minimum limits the amount of leverage relative to an issuer’s operating income or EBITDA.\n\n• Describe the difference between affirmative and negative bond covenants.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  },
+  {
+    "text": "me or EBITDA.\n\n• Describe the difference between affirmative and negative bond covenants.\n\nSolution:\n\nAffirmative covenants specify what issuers are required to do, whereas negative covenants specify what issuers are prohibited from doing.\n\n• Fill in the blanks. Covenant violations provide bondholders recourse in several possible ways, including a change in _________ terms, such as an increase in a bond’s interest rate or security, ___________ debt payments, or ___________ of the debt agreement.\n\nSolution:\n\nCovenant violations provide bondholders recourse in several possible ways, including a change in financial terms, such as an increase in a bond’s interest rate or security, accelerated debt payments, or termination of the debt agreement.",
+    "sectionPath": "Learning Outcome > 3.3. Bond Covenants",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features"
+  }
+]

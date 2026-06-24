@@ -1,0 +1,614 @@
+[
+  {
+    "text": "Modern portfolio theory makes frequent use of the idea that investment opportunities can be evaluated using expected return as a measure of reward and variance of return as a measure of risk. In Lesson 1, we will develop an understanding of portfolio return and risk metrics. The forecast expected return and variance of return are functions of the returns on the individual portfolio holdings. To begin, the expected return on a portfolio is a weighted average of the expected returns on the securities in the portfolio. When we have estimated the expected returns on the individual securities, we immediately have portfolio expected return. Lesson 2 focuses on forecasting certain portfolio metrics, such as correlations and covariances by looking at the risk and return on the individual components of a portfolio. Lesson 3 introduces various portfolio risk metrics widely used in portfolio management.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "a portfolio. Lesson 3 introduces various portfolio risk metrics widely used in portfolio management.\n\n[Figure: Learning Module Overview]\n\n• A portfolio’s variance measures its expected investment risk and is defined as σ2(Rp) = E{[RpE(Rp)]2}. A portfolio’s expected return (E(Rp)) is a weighted average of the expected returns (R1 to Rn) on the component securities using their respective proportions of the portfolio in currency units as weights (w1 to wn):\n\n $[(E(R_p)=E(w_1 R_1 + w_2 R_2 + … + w_n R_n)); (=w_1E(R_1)+w_2E(R_2)+…+w_nE(R_n))]$ \n\n• Portfolio variance is affected by both the risk of the individual component assets and their combined risks together as measured by their covariance, which is defined as\n\n $σ^2 (R_p) = ∑_i = 1^n ∑_j = 1^n w_i w_j Cov (R_i , R_j) .$",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "their covariance, which is defined as\n\n $σ^2 (R_p) = ∑_i = 1^n ∑_j = 1^n w_i w_j Cov (R_i , R_j) .$\n\n• Covariance of returns can be negative (an average negative relationship between returns), zero if returns on the assets are unrelated, or positive (an average positive relationship between returns). Correlation, like covariance, measures linear association and ranges between –1 (strongly inverse) to +1 (strongly direct), with 0 indicating no relationship.\n\n• The covariance of portfolio returns can be estimated using a joint probability function of random variables. Defined on variables X and Y, as P(X,Y), which gives the probability of joint occurrences of their values. For example, P(X=3, Y=2), is the probability X equals 3 and Y equals 2.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "occurrences of their values. For example, P(X=3, Y=2), is the probability X equals 3 and Y equals 2.\n\n• A formula for computing the covariance between random variables RA and RB, such as the different assets of a portfolio, is\n\n $Cov (R_A , R_B) = ∑i ∑j P (R_A , i , R_B , j) (R_A , i − E R_A) (R_B , j − E R_B) .$ \n\nThe value is derived by summing all possible deviation cross-products weighted by the appropriate joint probability.\n\n• The joint probability function simplifies for independent variables, defined for two random variables X and Y if and only if P(X,Y) = P(X)P(Y). The expected value of the product of both independent and uncorrelated random variables is the product of their expected values.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "oduct of both independent and uncorrelated random variables is the product of their expected values.\n\n• An application of normal distribution theory to practical investment problems involves safety-first rules. These focus on reducing the shortfall risk, defined as portfolio value (or portfolio return) falling below some minimum acceptable level over some time horizon,\n\n• The safety-first ratio is defined as (SFRatio = [E(RP) − RL]/σP, where E(RP) is expected portfolio return, RL is a predetermined minimum threshold level for a variable of interest like portfolio return, and σP is portfolio standard deviation. When RL is the risk-free rate, the safety-first ratio is equivalent to the Sharpe ratio.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "deviation. When RL is the risk-free rate, the safety-first ratio is equivalent to the Sharpe ratio.\n\n• Roy’s safety-first criterion states that the optimal portfolio minimizes the probability that portfolio return, RP, will fall below RL. For a portfolio with a given safety-first ratio (SFratio), the probability that its return will be less than RL is Normal(–SFRatio), and the safety-first optimal portfolio has the lowest such probability. The criterion is implemented by first calculating each potential portfolio’s SFRatio and then choosing the portfolio with the highest SFRatio.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the expected value, variance, standard deviation, covariances, and correlations of portfolio returns\nThe expected return on the portfolio (E(Rp)) is a weighted average of the expected returns (R1 to Rn) on the component securities using their respective proportions of the portfolio in currency units as weights (w1 to wn):\n\nEquation 1 \n\n $[(E(R_p)=E(w_1 R_1 + w_2 R_2 + … + w_n R_n)); (=w_1E(R_1)+w_2E(R_2)+…+w_nE(R_n))]$  .\n\nSuppose we have estimated expected returns on assets in the three-asset portfolio shown in Exhibit 1.\n\n[Figure: Exhibit 1: Weights and Expected Returns of Sample Portfolio]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "portfolio shown in Exhibit 1.\n\n[Figure: Exhibit 1: Weights and Expected Returns of Sample Portfolio]\n\n| Asset Class | Weight | Expected Return (%) |\n| --- | --- | --- |\n| S&P 500 | 0.50 | 13 |\n| US long-term corporate bonds | 0.25 | 6 |\n| MSCI EAFE | 0.25 | 15 |\nWe calculate the expected return on the portfolio as 11.75 percent:\n\n $[(E(R_p)=w_1E(R_1)+w_2E(R_2)+w_3E(R_3)); (=0.50(13 %)+0.25(6 %)+0.25(15 %)=11.75%)]$  .\n\nHere we are interested in portfolio variance of return as a measure of investment risk. Accordingly, portfolio variance is as follows:\n\nEquation 2 \n\nσ2(Rp) = E{[Rp - E(Rp)]2}.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "stment risk. Accordingly, portfolio variance is as follows:\n\nEquation 2 \n\nσ2(Rp) = E{[Rp - E(Rp)]2}.\n\nThis is expected variance or variance in a forward-looking sense. To implement this definition of portfolio variance, we use information about the individual assets in the portfolio, but we also need the concept of covariance. To avoid notational clutter, we write ERp for E(Rp).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "Given two random variables Ri and Rj, the covariance between Ri and Rj is as follows:\n\nEquation 3 \n\nCov(Ri,Rj) = E[(Ri − ERi)(Rj − ERj)].\n\nAlternative notations are σ(Ri,Rj) and σij. Equation 3 states that the covariance between two random variables is the probability-weighted average of the cross-products of each random variable’s deviation from its own expected value. The previous measure is the population covariance and is forward-looking. The sample covariance between two random variables Ri and Rj, based on a sample of past data of size n is as follows:\n\nEquation 4 \n\n $Cov (R_i , R_j) = (∑_n = 1^n (R_i , t − Rbar_i) (R_j , t − E Rbar_j))/((n − 1))$  .",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 9,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "Equation 4 \n\n $Cov (R_i , R_j) = (∑_n = 1^n (R_i , t − Rbar_i) (R_j , t − E Rbar_j))/((n − 1))$  .\n\nStart with the definition of variance for a three-asset portfolio and see how it decomposes into three variance terms and six covariance terms. Dispensing with the derivation, the result is Equation 5:\n\nEquation 5 \n\n $[(σ^2(R_p)=E[(R_p − E R_p)^2]); (=E{[w_1 R_1 + w_2 R_2 + w_3 R_3 − E (w_1 R_1 + w_2 R_2 + w_3 R_3)]^2}); (=E{[w_1 R_1 + w_2 R_2 + w_3 R_3 − w_1 E R_1 − w_2 E R_2 − w_3 E R_3]^2}.)]$ \n\n $[(=w_1^2σ^2(R_1)+w_1w_2Cov(R_1 , R_2)+w_1w_3Cov(R_1 , R_3)); (+w_1w_2Cov(R_1 , R_2)+w_2^2σ^2(R_2)+w_2w_3Cov(R_2 , R_3)); (+w_1w_3Cov(R_1 , R_3)+w_2w_3Cov(R_2 , R_3)+w_2^3σ^2(R_3).)]$",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 10,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "+w_2^2σ^2(R_2)+w_2w_3Cov(R_2 , R_3)); (+w_1w_3Cov(R_1 , R_3)+w_2w_3Cov(R_2 , R_3)+w_2^3σ^2(R_3).)]$\n\nNoting that the order of variables in covariance does not matter, for example, Cov(R2,R1) = Cov(R1,R2), and that diagonal variance terms σ2(R1), σ2(R2), and σ2(R3) can be expressed as Cov(R1,R1), Cov(R2,R2), and Cov(R3,R3), respectively, the most compact way to state Equation 5 is \n\n $σ^2 (R_p) = ∑_i = 1^3 ∑_j = 1^3 w_i w_j Cov (R_i , R_j) .$ \n\nMoreover, this expression generalizes for a portfolio of any size n to\n\nEquation 6 \n\n $σ^2 (R_p) = ∑_i = 1^n ∑_j = 1^n w_i w_j Cov (R_i , R_j) .$",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 11,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "rtfolio of any size n to\n\nEquation 6 \n\n $σ^2 (R_p) = ∑_i = 1^n ∑_j = 1^n w_i w_j Cov (R_i , R_j) .$\n\nEquation 6 shows that individual variances of return constitute part, but not all, of portfolio variance. The three variances are outnumbered by the six covariance terms off the diagonal. If there are 20 assets, there are 20 variance terms and 20(20) − 20 = 380 off-diagonal covariance terms. A first observation is that as the number of holdings increases, covariance becomes increasingly important, all else equal.\n\nThe covariance terms capture how the co-movements of returns affect aggregate portfolio variance. From the definition of covariance, we can establish two essential observations about covariance.\n\n• We can interpret the sign of covariance as follows:",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 12,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "two essential observations about covariance.\n\n• We can interpret the sign of covariance as follows:\n\n• Covariance of returns is negative if, when the return on one asset is above its expected value, the return on the other asset tends to be below its expected value (an average inverse relationship between returns).\n\n• Covariance of returns is 0 if returns on the assets are unrelated.\n\nCovariance of returns is positive when the returns on both assets tend to be on the same side (above or below) their expected values at the same time (an average positive relationship between returns). The covariance of a random variable with itself (own covariance) is its own variance: Cov(R,R) = E{[RE(R)][RE(R)]} = E{[RE(R)]2} = σ2(R).",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 13,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "ith itself (own covariance) is its own variance: Cov(R,R) = E{[RE(R)][RE(R)]} = E{[RE(R)]2} = σ2(R).\n\nExhibit 2 summarizes the inputs for portfolio expected return (Panel A) and variance of return (Panel B). A complete list of the covariances constitutes all the statistical data needed to compute portfolio variance of return as shown in the covariance matrix in Panel B.\n\n[Figure: Exhibit 2: Inputs to Portfolio Expected Return and Variance]\n\n| A. Inputs to Portfolio Expected Return |\n| --- |\n| Asset | A | B | C |\n|  | E(RA) | E(RB) | E(RC) |",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 14,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "A. Inputs to Portfolio Expected Return |\n| --- |\n| Asset | A | B | C |\n|  | E(RA) | E(RB) | E(RC) |\n\n| B. Covariance Matrix: The Inputs to Portfolio Variance of Return |\n| --- |\n| Asset | A | B | C |\n| A | Cov(R A R A,R A R A) | Cov(R A,R B) | Cov(R A,R C) |\n| B | Cov(R B,R A) | Cov(R B R B,R B R B) | Cov(R B,R C) |\n| C | Cov(R C,R A) | Cov(R C,R B) | Cov(R C R C,R C R C) |\nWith three assets, the covariance matrix has 32 = 3 × 3 = 9 entries, but the diagonal terms, the variances (bolded in Exhibit 2), are treated separately from the off-diagonal terms. So, there are 9 − 3 = 6 covariances, excluding variances. But Cov(RB,RA) = Cov(RA,RB), Cov(RC,RA) = Cov(RA,RC), and Cov(RC,RB) = Cov(RB,RC). The covariance matrix below the diagonal is the mirror image of the covariance matrix above the diagonal, so you only need to use one (i.e., either below or above the diagonal). As a result, there are only 6/2 = 3 distinct covariance terms to estimate. In general, for n securities, there are n(n − 1)/2 distinct covariances and n variances to estimate.",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 15,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "In general, for n securities, there are n(n − 1)/2 distinct covariances and n variances to estimate.\n\nSuppose we have the covariance matrix shown in Exhibit 3 with returns expressed as a percentage. The table entries are shown as return percentages squared (%2). The terms 38%2 and 400%2 are 0.0038 and 0.0400, respectively, stated as decimals; the correct usage of percents and decimals leads to identical answers.\n\n[Figure: Exhibit 3: Covariance Matrix]\n\n|  | S&P 500 | US Long-Term Corporate Bonds | MSCI EAFE |\n| --- | --- | --- | --- |\n| S&P 500 | 400 | 45 | 189 |\n| US long-term corporate bonds | 45 | 81 | 38 |\n| MSCI EAFE | 189 | 38 | 441 |\nTaking Equation 5 and grouping variance terms together produces the following:",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 16,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "FE | 189 | 38 | 441 |\nTaking Equation 5 and grouping variance terms together produces the following:\n\n $[(σ^2(R_p)=w_1^2σ^2(R_1)+w_2^2σ^2(R_2)+w_2^3σ^2(R_3)+2w_1w_2Cov(R_1 , R_2)); (+2w_1w_3Cov(R_1 , R_3)+2w_2w_3Cov(R_2 , R_3)); (=(0.50)^2(400)+(0.25)^2(81)+(0.25)^2(441)); (+2(0.50)(0.25)(45)+2(0.50)(0.25)(189)); (+2(0.25)(0.25)(38)); (=100+5.0625+27.5625+11.25+47.25+4.75=195.875.)]$ \n\nThe variance is 195.875. Standard deviation of return is 195.8751/2 = 14%. To summarize, the portfolio has an expected annual return of 11.75 percent and a standard deviation of return of 14 percent.",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 17,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "lio has an expected annual return of 11.75 percent and a standard deviation of return of 14 percent.\n\nLooking at the first three terms in the calculation above, their sum (100 + 5.0625 + 27.5625) is 132.625, the contribution of the individual variances to portfolio variance. If the returns on the three assets were independent, covariances would be 0 and the standard deviation of portfolio return would be 132.6251/2 = 11.52 percent as compared to 14 percent before, so a less risky portfolio. If the covariance terms were negative, then a negative number would be added to 132.625, so portfolio variance and risk would be even smaller, while expected return would not change. For the same expected portfolio return, the portfolio has less risk. This risk reduction is a diversification benefit, meaning a risk-reduction benefit from holding a portfolio of assets. The diversification benefit increases with decreasing covariance. This observation is a key insight of modern portfolio theory. This insight is even more intuitively stated when we can use the concept of correlation.",
+    "sectionPath": "Learning Outcome > 2.1. Covariance",
+    "chunkIndex": 18,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "The correlation between two random variables, Ri and Rj, is defined as follows:\n\nEquation 7 \n\nρ(Ri,Rj) = Cov(Ri,Rj)/[σ(Ri)σ(Rj)].\n\nAlternative notations are Corr(Ri,Rj) and ρij.\n\nThe above definition of correlation is forward-looking because it involves dividing the forward-looking covariance by the product of forward-looking standard deviations. Frequently, covariance is substituted out using the relationship Cov(Ri,Rj) = ρ(Ri,Rj)σ(Ri)σ(Rj). Like covariance, the correlation coefficient is a measure of linear association. However, the division in the definition makes correlation a pure number (without a unit of measurement) and places bounds on its largest and smallest possible values, which are +1 and –1, respectively.",
+    "sectionPath": "Learning Outcome > 2.2. Correlation",
+    "chunkIndex": 19,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "t) and places bounds on its largest and smallest possible values, which are +1 and –1, respectively.\n\nIf two variables have a strong positive linear relation, then their correlation will be close to +1. If two variables have a strong negative linear relation, then their correlation will be close to –1. If two variables have a weak linear relation, then their correlation will be close to 0. Using the previous definition, we can state a correlation matrix from data in the covariance matrix alone. Exhibit 4 shows the correlation matrix.\n\n[Figure: Exhibit 4: Correlation Matrix of Returns]",
+    "sectionPath": "Learning Outcome > 2.2. Correlation",
+    "chunkIndex": 20,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "x alone. Exhibit 4 shows the correlation matrix.\n\n[Figure: Exhibit 4: Correlation Matrix of Returns]\n\n|  | S&P 500 | US Long-Term Corporate Bonds | MSCI EAFE |\n| --- | --- | --- | --- |\n| S&P 500 | 1.00 | 0.25 | 0.45 |\n| US long-term corporate bonds | 0.25 | 1.00 | 0.20 |\n| MSCI EAFE | 0.45 | 0.20 | 1.00 |\nFor example, from Exhibit 3, we know the covariance between long-term bonds and MSCI EAFE is 38. The standard deviation of long-term bond returns is 811/2 = 9 percent, that of MSCI EAFE returns is 4411/2 = 21 percent, from diagonal terms in Exhibit 3. The correlation ρ(Rlong-term bonds, REAFE) is 38/[(9%)(21%)] = 0.201, rounded to 0.20. The correlation of the S&P 500 with itself equals 1: The calculation is its own covariance divided by its standard deviation squared.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.2. Correlation",
+    "chunkIndex": 21,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "Anna Cintara is constructing different portfolios from the following two stocks:\n\n[Figure: Exhibit 5: Description of Two-Stock Portfolio]\n\n|  | Stock 1 | Stock 2 |\n| --- | --- | --- |\n| Expected return | 4% | 8% |\n| Standard deviation | 6% | 15% |\n| Current portfolio weights | 0.40 | 0.60 |\n| Correlation between returns | 0.30 |\n\n• Calculate the covariance between the returns on the two stocks.\n\nSolution:\n\nThe correlation between two stock returns is ρ(Ri,Rj) = Cov(Ri,Rj)/[σ(Ri) σ(Rj)], so the covariance is Cov(Ri,Rj) = ρ(Ri,Rj) σ(Ri) σ(Rj). For these two stocks, the covariance is Cov(R1,R2) = ρ(R1,R2) σ(R1) σ(R2) = 0.30 (6) (15) = 27.",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 22,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "Rj). For these two stocks, the covariance is Cov(R1,R2) = ρ(R1,R2) σ(R1) σ(R2) = 0.30 (6) (15) = 27.\n\n• What is the portfolio expected return and standard deviation if Cintara puts 100 percent of her investment in Stock 1 (w1 = 1.00 and w2 = 0.00)? What is the portfolio expected return and standard deviation if Cintara puts 100 percent of her investment in Stock 2 (w1 = 0.00 and w2 = 1.00)? \n\nSolution:\n\nIf the portfolio is 100 percent invested in Stock 1, the portfolio has an expected return of 4 percent and a standard deviation of 6 percent. If the portfolio is 100 percent invested in Stock 2, the portfolio has an expected return of 8 percent and a standard deviation of 15 percent.\n\n• What are the portfolio expected return and standard deviation using the current portfolio weights?",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 23,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "What are the portfolio expected return and standard deviation using the current portfolio weights?\n\nSolution:\n\nFor the current 40/60 portfolio, the expected return is\n\nE(Rp) = w1E(R1) + (1 − w1)E(R2) = 0.40(4%) + 0.60(8%) = 6.4%\n\nThe portfolio variance and standard deviation are as follows:\n\n $[(σ^2(R_p)=w_1^2σ^2(R_1)+w_2^2σ^2(R_2)+2w_1w_2Cov(R_1 , R_2)); (=(^0.40)^2(36)+(^0.60)^2(225)+2(0.40)(0.60)(27)); (=5.76+81+12.96=99.72)]$ \n\nσ(Rp) = 99.72½\n\n= 9.99%",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 24,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "=(^0.40)^2(36)+(^0.60)^2(225)+2(0.40)(0.60)(27)); (=5.76+81+12.96=99.72)]$ \n\nσ(Rp) = 99.72½\n\n= 9.99%\n\n• Calculate the expected return and standard deviation of the portfolios when w1 goes from 0.00 to 1.00 in 0.10 increments (and w2 = 1 – w1). Place the results (stock weights, portfolio expected return, and portfolio standard deviation) in a table, and then sketch a graph of the results with the standard deviation on the horizontal axis and expected return on the vertical axis. \n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 25,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "the standard deviation on the horizontal axis and expected return on the vertical axis. \n\nSolution:\n\nThe portfolio expected returns, variances, and standard deviations for the different sets of portfolio weights are given in the following table. Three of the rows are already computed in the solutions to 2 and 3, and the other rows are computed using the same expected return, variance, and standard deviation formulas as in the solution to 3:",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 26,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "d using the same expected return, variance, and standard deviation formulas as in the solution to 3:\n\n| Stock 1 weight | Stock 2 weight | Expected return (%) | Variance (%2) | Standard deviation (%) |\n| --- | --- | --- | --- | --- |\n| 1.00 | 0.00 | 4.00 | 36.00 | 6.00 |\n| 0.90 | 0.10 | 4.40 | 36.27 | 6.02 |\n| 0.80 | 0.20 | 4.80 | 40.68 | 6.38 |\n| 0.70 | 0.30 | 5.20 | 49.23 | 7.02 |\n| 0.60 | 0.40 | 5.60 | 61.92 | 7.87 |\n| 0.50 | 0.50 | 6.00 | 78.75 | 8.87 |\n| 0.40 | 0.60 | 6.40 | 99.72 | 9.99 |\n| 0.30 | 0.70 | 6.80 | 124.83 | 11.17 |\n| 0.20 | 0.80 | 7.20 | 154.08 | 12.41 |\n| 0.10 | 0.90 | 7.60 | 187.47 | 13.69 |\n| 0.00 | 1.00 | 8.00 | 225.00 | 15.00 |\nThe graph of the expected return and standard deviation follows:",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 27,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "00 | 1.00 | 8.00 | 225.00 | 15.00 |\nThe graph of the expected return and standard deviation follows:\n\n [Figure: Standard deviation in percent on x-axis from 0 to 16 and expected return in percent on y-axis from 0 to 9. A curve passes from (6, 4), (8, 5.5), (10, 6) and (14, 7.8).] \n\n[Figure: Question Set]\n\n• US and Spanish bonds returns measured in the same currency units have standard deviations of 0.64 and 0.56, respectively. If the correlation between the two bonds is 0.24, the covariance of returns is closest to:\n\n• 0.086.\n\n• 0.335.\n\n• 0.390.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 28,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "two bonds is 0.24, the covariance of returns is closest to:\n\n• 0.086.\n\n• 0.335.\n\n• 0.390.\n\nSolution:\n\nA is correct. The covariance is the product of the standard deviations and correlation using the formula Cov(US bond returns, Spanish bond returns) = σ(US bonds) × σ (Spanish bonds) × ρ(US bond returns, Spanish bond returns) = 0.64 × 0.56 × 0.24 = 0.086.\n\n• The covariance of returns is positive when the returns on two assets tend to:\n\n• have the same expected values.\n\n• be above their expected value at different times.\n\n• be on the same side of their expected value at the same time.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 29,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "alue at different times.\n\n• be on the same side of their expected value at the same time.\n\nSolution:\n\nC is correct. The covariance of returns is positive when the returns on both assets tend to be on the same side (above or below) their expected values at the same time, indicating an average positive relationship between returns.\n\n• Which of the following correlation coefficients indicates the weakest linear relationship between two variables?\n\n• –0.67\n\n• –0.24\n\n• 0.33\n\nSolution:\n\nB is correct. Correlations near +1 exhibit strong positive linearity, whereas correlations near –1 exhibit strong negative linearity. A correlation of 0 indicates an absence of any linear relationship between the variables. The closer the correlation is to 0, the weaker the linear relationship.",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 30,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "nship between the variables. The closer the correlation is to 0, the weaker the linear relationship.\n\n• An analyst develops the following covariance matrix of returns:\n\n|  | Hedge Fund | Market Index |\n| --- | --- | --- |\n| Hedge fund | 256 | 110 |\n| Market index | 110 | 81 |\nThe correlation of returns between the hedge fund and the market index is closest to:\n\n• 0.005.\n\n• 0.073.\n\n• 0.764.\n\nSolution:\n\nC is correct. The correlation between two random variables Ri and Rj is defined as ρ(Ri,Rj) = Cov(Ri,Rj)/[σ(Ri)σ(Rj)]. Using the subscript i to represent hedge funds and the subscript j to represent the market index, the standard deviations are σ(Ri) = 2561/2 = 16 and σ(Rj) = 811/2 = 9. Thus, ρ(Ri,Rj) = Cov(Ri,Rj)/[σ(Ri) σ(Rj)] = 110/(16 × 9) = 0.764.",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 31,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "2561/2 = 16 and σ(Rj) = 811/2 = 9. Thus, ρ(Ri,Rj) = Cov(Ri,Rj)/[σ(Ri) σ(Rj)] = 110/(16 × 9) = 0.764.\n\n• All else being equal, as the correlation between two assets approaches +1.0, the diversification benefits:\n\n• decrease.\n\n• stay the same.\n\n• increase.\n\nSolution:\n\nA is correct. As the correlation between two assets approaches +1, diversification benefits decrease. In other words, an increasingly positive correlation indicates an increasingly strong positive linear relationship and fewer diversification benefits.\n\n• Given a portfolio of five stocks, how many unique covariance terms, excluding variances, are required to calculate the portfolio return variance?\n\n• 10\n\n• 20\n\n• 25\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 32,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "ing variances, are required to calculate the portfolio return variance?\n\n• 10\n\n• 20\n\n• 25\n\nSolution:\n\nA is correct. A covariance matrix for five stocks has 5 × 5 = 25 entries. Subtracting the 5 diagonal variance terms results in 20 off-diagonal entries. Because a covariance matrix is symmetrical, only 10 entries are unique (20/2 = 10).\n\n• Which of the following statements is most accurate? If the covariance of returns between two assets is 0.0023, then the:\n\n• assets’ risk is near zero.\n\n• asset returns are unrelated.\n\n• asset returns have a positive relationship.\n\nSolution:\n\nC is correct. The covariance of returns is positive when the returns on both assets tend to be on the same side (above or below) their expected values at the same time.",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 33,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "on both assets tend to be on the same side (above or below) their expected values at the same time.\n\n• A two-stock portfolio includes stocks with the following characteristics:\n\n|  | Stock 1 | Stock 2 |\n| --- | --- | --- |\n| Expected return | 7% | 10% |\n| Standard deviation | 12% | 25% |\n| Portfolio weights | 0.30 | 0.70 |\n| Correlation | 0.20 |\nWhat is the standard deviation of portfolio returns?\n\n• 14.91 percent\n\n• 18.56 percent\n\n• 21.10 percent\n\nSolution:\n\nB is correct. The covariance between the returns for the two stocks is Cov(R1,R2) = ρ(R1,R2) σ(R1) σ(R2) = 0.20 (12) (25) = 60. The portfolio variance is\n\n $[(σ^2(R_p)=w_1^2σ^2(R_1)+w_2^2σ^2(R_2)+2w_1w_2Cov(R_1 , R_2)); (=(0.30)^2(12)^2+(0.70)^2(25)^2+2(0.30)(0.70)(60)); (=12.96+306.25+25.2=344.41.)]$",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 34,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "Cov(R_1 , R_2)); (=(0.30)^2(12)^2+(0.70)^2(25)^2+2(0.30)(0.70)(60)); (=12.96+306.25+25.2=344.41.)]$\n\nThe portfolio standard deviation is\n\nσ2(Rp) = 344.41½ = 18.56%.\n\n• Lena Hunziger has designed the following three-asset portfolio:\n\n|  | Asset 1 | Asset 2 | Asset 3 |\n| --- | --- | --- | --- |\n| Expected return | 5% | 6% | 7% |\n| Portfolio weight | 0.20 | 0.30 | 0.50 |\n\n| Variance-Covariance Matrix |\n| --- |\n|  | Asset 1 | Asset 2 | Asset 3 |\n| Asset 1 | 196 | 105 | 140 |\n| Asset 2 | 105 | 225 | 150 |\n| Asset 3 | 140 | 150 | 400 |\nHunziger estimated the portfolio return to be 6.3 percent. What is the portfolio standard deviation?\n\n• 13.07 percent\n\n• 13.88 percent\n\n• 14.62 percent\n\nSolution:\n\nC is correct. For a three-asset portfolio, the portfolio variance is",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 35,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "nt\n\n• 14.62 percent\n\nSolution:\n\nC is correct. For a three-asset portfolio, the portfolio variance is\n\n $[(σ^2(R_p)=w_1^2σ^2(R_1)+w_2^2σ^2(R_2)+w_3^2σ^2(R_3)+2w_1w_2Cov(R_1 , R_2)); (+2w_1w_3Cov(R_1 , R_3)+2w_2w_3Cov(R_2 , R_3)); (=(0.20)^2(196)+(0.30)^2(225)+(0.50)^2(400)+2(0.20)(0.30)(105)); (+2(0.20)(0.50)(140)+2(0.30)(0.50)(150)); (=7.84+20.25+100+12.6+28+45=213.69.)]$ \n\nThe portfolio standard deviation is\n\n $σ^2 (R_p) = 213.69^1 / 2 = 14.62 %$  .",
+    "sectionPath": "Learning Outcome > 2.2. Correlation > Portfolio Expected Return and Variance of Return with Varying Portfolio Weights",
+    "chunkIndex": 36,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the covariance and correlation of portfolio returns using a joint probability function for returns\nHow do we estimate return covariance and correlation? Frequently, we make forecasts on the basis of historical covariance or use other methods such as a market model regression based on historical return data. We can also calculate covariance using the joint probability function of the random variables, if that can be estimated. The joint probability function of two random variables X and Y, denoted P(X,Y), gives the probability of joint occurrences of values of X and Y. For example, P(X=3, Y=2), is the probability that X equals 3 and Y equals 2.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "s of values of X and Y. For example, P(X=3, Y=2), is the probability that X equals 3 and Y equals 2.\n\nSuppose that the joint probability function of the returns on BankCorp stock (RA) and the returns on NewBank stock (RB) has the simple structure given in Exhibit 6.\n\n[Figure: Exhibit 6: Joint Probability Function of BankCorp and NewBank Returns (Entries Are\n               Joint Probabilities)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "obability Function of BankCorp and NewBank Returns (Entries Are\n               Joint Probabilities)]\n\n|  | RB = 20% | RB = 16% | RB = 10% |\n| --- | --- | --- | --- |\n| RA = 25% | 0.20 | 0 | 0 |\n| RA = 12% | 0 | 0.50 | 0 |\n| RA = 10% | 0 | 0 | 0.30 |\nThe expected return on BankCorp stock is 0.20(25%) + 0.50(12%) + 0.30(10%) = 14%. The expected return on NewBank stock is 0.20(20%) + 0.50(16%) + 0.30(10%) = 15%. The joint probability function above might reflect an analysis based on whether banking industry conditions are good, average, or poor. Exhibit 7 presents the calculation of covariance.\n\n[Figure: Exhibit 7: Covariance Calculations]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "oor. Exhibit 7 presents the calculation of covariance.\n\n[Figure: Exhibit 7: Covariance Calculations]\n\n| Banking Industry Condition | Deviations BankCorp | Deviations NewBank | Product of Deviations | Probability of Condition | Probability-Weighted Product |\n| --- | --- | --- | --- | --- | --- |\n| Good | 25−14 | 20−15 | 55 | 0.20 | 11 |\n| Average | 12−14 | 16−15 | −2 | 0.50 | −1 |\n| Poor | 10−14 | 10−15 | 20 | 0.30 | 6 |\n|  |  |  |  |  | Cov(RA,RB) = 16 |\nNote: Expected return for BankCorp is 14% and for NewBank, 15%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "|\n|  |  |  |  |  | Cov(RA,RB) = 16 |\nNote: Expected return for BankCorp is 14% and for NewBank, 15%.\n\nThe first and second columns of numbers show, respectively, the deviations of BankCorp and NewBank returns from their mean or expected value. The next column shows the product of the deviations. For example, for good industry conditions, (25 − 14)(20 − 15) = 11(5) = 55. Then, 55 is multiplied or weighted by 0.20, the probability that banking industry conditions are good: 55(0.20) = 11. The calculations for average and poor banking conditions follow the same pattern. Summing up these probability-weighted products, we find Cov(RA,RB) = 16.\n\nA formula for computing the covariance between random variables RA and RB is\n\nEquation 8",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "RB) = 16.\n\nA formula for computing the covariance between random variables RA and RB is\n\nEquation 8\n\n $Cov (R_A , R_B) = ∑_i ∑_j P (R_A , i , R_B , j) (R_A , i − E R_A) (R_B , j − E R_B)$  .\n\nThe formula tells us to sum all possible deviation cross-products weighted by the appropriate joint probability.\n\nNext, we take note of the fact that when two random variables are independent, their joint probability function simplifies.\n\nTwo random variables X and Y are independent if and only if P(X,Y) = P(X)P(Y).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "function simplifies.\n\nTwo random variables X and Y are independent if and only if P(X,Y) = P(X)P(Y).\n\nFor example, given independence, P(3,2) = P(3)P(2). We multiply the individual probabilities to get the joint probabilities. Independence is a stronger property than uncorrelatedness because correlation addresses only linear relationships. The following condition holds for independent random variables and, therefore, also holds for uncorrelated random variables.\n\nThe expected value of the product of uncorrelated random variables is the product of their expected values.\n\nE(XY) = E(X)E(Y) if X and Y are uncorrelated.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "om variables is the product of their expected values.\n\nE(XY) = E(X)E(Y) if X and Y are uncorrelated.\n\nMany financial variables, such as revenue (price times quantity), are the product of random quantities. When applicable, the previous rule simplifies the calculation of the expected value of a product of random variables.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "Isabel Vasquez is reviewing the correlations between four of the asset classes in her company portfolio. In Exhibit 8, she plots 24 recent monthly returns for large-cap US stocks versus for large-cap world ex-US stocks (Panel 1) and the 24 monthly returns for intermediate-term corporate bonds versus long-term corporate bonds (Panel 2). Vasquez presents the returns, variances, and covariances in decimal form instead of percentage form. Note the different ranges of their vertical axes (Return %).",
+    "sectionPath": "Learning Outcome > Covariances and Correlations of Security Returns",
+    "chunkIndex": 45,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "ecimal form instead of percentage form. Note the different ranges of their vertical axes (Return %).\n\n[Figure: Exhibit 8: Monthly Returns for Four Asset Classes]\n [Figure: Graphs compare equity monthly returns: U S large cap (solid) to global large cap ex-U S (dotted). Also, corporate bond returns: intermediate (solid) versus long-term (dotted). Illustrating performance differences between sectors and bond types.] \n\n• Selected data for the four asset classes are shown in Exhibit 9.\n\n[Figure: Exhibit 9: Selected Data for Four Asset Classes]",
+    "sectionPath": "Learning Outcome > Covariances and Correlations of Security Returns",
+    "chunkIndex": 46,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "our asset classes are shown in Exhibit 9.\n\n[Figure: Exhibit 9: Selected Data for Four Asset Classes]\n\n| Asset Classes | Large-Cap US Equities | World (ex US) Equities | Intermediate Corp Bonds | Long-Term Corp Bonds |\n| --- | --- | --- | --- | --- |\n| Variance | 0.001736 | 0.001488 | 0.000174 | 0.000699 |\n| Standard deviation | 0.041668 | 0.038571 | 0.013180 | 0.026433 |\n| Covariance | 0.001349 | 0.000318 |\n| Correlation | 0.87553 | 0.95133 |\nVasquez noted, as shown in Exhibit 9, that although the two equity classes had much greater variances and covariance than the two bond classes, the correlation between the two equity classes was lower than the correlation between the two bond classes. She also noted that long-term bonds were more volatile (higher variance) than intermediate-term bonds; however, long- and intermediate-term bond returns still had a high correlation.",
+    "sectionPath": "Learning Outcome > Covariances and Correlations of Security Returns",
+    "chunkIndex": 47,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define shortfall risk, calculate the safety-first ratio, and identify an optimal portfolio using Roy’s safety-first criterion\nModern portfolio theory (MPT) often involves valuing investment opportunities using mean return and variance of return measures. In economic theory, mean–variance analysis holds exactly when investors are risk averse; when they choose investments to maximize expected utility or satisfaction; and when either (assumption 1) returns are normally distributed or (assumption 2) investors have quadratic utility functions (a concept used in economics for a mathematical representation of risk and return trade-offs). Mean–variance analysis, however, can still be useful—that is, it can hold approximately—when either assumption 1 or 2 is violated. Because practitioners prefer to work with observables, such as returns, the proposition that returns are at least approximately normally distributed has played a key role in much of MPT.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "n that returns are at least approximately normally distributed has played a key role in much of MPT.\n\nTo illustrate this concept, assume an investor is saving for retirement. Although her goal is to earn the highest real return possible, she believes that the portfolio should at least achieve real capital preservation over the long term. Assuming a long-term expected inflation rate of 2 percent, the minimum acceptable return would be 2 percent. Exhibit 10 compares three investment alternatives in terms of their expected returns and standard deviation of returns. The probability of falling below 2 percent is calculated on basis of the assumption of normally distributed returns. In Exhibit 10, we see that Portfolio II, which combines the highest expected return and the lowest volatility, has the lowest probability of earning less than 2 percent (or equivalently, the highest probability of earning at least 2 percent). This also can be seen in Panel B, which shows that Portfolio II has the smallest shaded area to the left of 2 percent (the probability of earning less than the minimum acceptable return).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "area to the left of 2 percent (the probability of earning less than the minimum acceptable return).\n\n[Figure: Exhibit 10: Probability of Earning a Minimum Acceptable Return]\nPanel A: Alternative Portfolio Characteristics\n| Portfolio | I | II | II |\n| --- | --- | --- | --- |\n| Expected return | 5% | 8% | 5% |\n| Standard deviation of return | 8% | 8% | 12% |\n| Probability of earning < 2% [P(x < 2)] | 37.7% | 24.6% | 41.7% |\n| Probability of earning ≥ 2% [P(x ≥ 2)] | 62.3% | 75.4% | 58.3% |\nPanel B: Likelihoods of Attainting Minimal Acceptable Return [Figure: Three investment alternatives are compared in terms of minimum expected return standard deviation. The probability of falling below 2 percent is calculated on the basis of normally distributed returns.  ] Mean–variance analysis generally considers risk symmetrically in the sense that standard deviation captures variability both above and below the mean. An alternative approach evaluates only downside risk. We discuss one such approach, safety-first rules, because they provide an excellent illustration of the application of normal distribution theory to practical investment problems. Safety-first rules focus on shortfall risk, the risk that portfolio value (or portfolio return) will fall below some minimum acceptable level over some time horizon. The risk that the assets in a defined benefit plan will fall below plan liabilities is an example of a shortfall risk.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "assets in a defined benefit plan will fall below plan liabilities is an example of a shortfall risk.\n\nSuppose an investor views any return below a level of RL as unacceptable. Roy’s safety-first criterion (Roy 1952) states that the optimal portfolio minimizes the probability that portfolio return, RP, will fall below the threshold level, RL. That is, the investor’s objective is to choose a portfolio that minimizes P(RP < RL). When portfolio returns are normally distributed, we can calculate P(RP < RL) using the number of standard deviations that RL lies below the expected portfolio return, E(RP). The portfolio for which E(RP) − RL is largest relative to standard deviation minimizes P(RP < RL). Therefore, if returns are normally distributed, the safety-first optimal portfolio maximizes the safety-first ratio (SFRatio), as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "tributed, the safety-first optimal portfolio maximizes the safety-first ratio (SFRatio), as follows:\n\nEquation 9 \n\nSFRatio = [E(RP) − RL]/σP.\n\nThe quantity E(RP) − RL is the distance from the mean return to the shortfall level. Dividing this distance by σP gives the distance in units of standard deviation. When choosing among portfolios using Roy’s criterion (assuming normality), follow these two steps:\n\n• Calculate each portfolio’s SFRatio.\n\n• Choose the portfolio with the highest SFRatio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "two steps:\n\n• Calculate each portfolio’s SFRatio.\n\n• Choose the portfolio with the highest SFRatio.\n\nFor a portfolio with a given safety-first ratio, the probability that its return will be less than RL is Normal(–SFRatio), and the safety-first optimal portfolio has the lowest such probability. For example, suppose an investor’s threshold return, RL, is 2 percent. He is presented with two portfolios. Portfolio 1 has an expected return of 12 percent, with a standard deviation of 15 percent. Portfolio 2 has an expected return of 14 percent, with a standard deviation of 16 percent. The SFRatios, using Equation 9, are 0.667 = (12 − 2)/15 and 0.75 = (14 − 2)/16 for Portfolios 1 and 2, respectively. For the superior Portfolio 2, the probability that portfolio return will be less than 2 percent is N(−0.75) = 1 − N(0.75) = 1 − 0.7734 = 0.227, or about 23 percent, assuming that portfolio returns are normally distributed.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "= 1 − 0.7734 = 0.227, or about 23 percent, assuming that portfolio returns are normally distributed.\n\nYou may have noticed the similarity of the SFRatio to the Sharpe ratio. If we substitute the risk-free rate, RF, for the critical level RL, the SFRatio becomes the Sharpe ratio. The safety-first approach provides a new perspective on the Sharpe ratio: When we evaluate portfolios using the Sharpe ratio, the portfolio with the highest Sharpe ratio is the one that minimizes the probability that portfolio return will be less than the risk-free rate (given a normality assumption).\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "You are researching asset allocations for a client in Canada with a CAD800,000 portfolio. Although her investment objective is long-term growth, at the end of a year, she may want to liquidate CAD30,000 of the portfolio to fund educational expenses. If that need arises, she would like to be able to take out the CAD30,000 without invading the initial capital of CAD800,000. Exhibit 11 shows three alternative allocations.\n\n[Figure: Exhibit 11: Mean and Standard Deviation for Three Allocations (in Percent)]\n\n| Allocation | A | B | C |\n| --- | --- | --- | --- |\n| Expected annual return | 25 | 11 | 14 |\n| Standard deviation of return | 27 | 8 | 20 |\nAddress these questions (assume normality for Questions 2 and 3):",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 56,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "eviation of return | 27 | 8 | 20 |\nAddress these questions (assume normality for Questions 2 and 3):\n\n• Given the client’s desire not to invade the CAD800,000 principal, what is the shortfall level, RL? Use this shortfall level to answer question 2. \n\nSolution:\n\nBecause CAD30,000/CAD800,000 is 3.75 percent, for any return less than 3.75 percent the client will need to invade principal if she takes out CAD30,000. So, RL = 3.75%.\n\n• According to the safety-first criterion, which of the three allocations is the best?\n\n(Hint, to decide which of the three allocations is safety-first optimal, select the alternative with the highest ratio [E(RP) − RL]/σP.)\n\n• 0.787037 = (25 − 3.75)/27\n\n• 0.90625 = (11 − 3.75)/8\n\n• 0.5125 = (14 − 3.75)/20\n\nSolution:",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 57,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "]/σP.)\n\n• 0.787037 = (25 − 3.75)/27\n\n• 0.90625 = (11 − 3.75)/8\n\n• 0.5125 = (14 − 3.75)/20\n\nSolution:\n\nB is correct. Allocation B, with the largest ratio (0.90625), is the best alternative according to the safety-first criterion.\n\n• What is the probability that the return on the safety-first optimal portfolio will be less than the shortfall level? \n\nSolution:",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 58,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "the return on the safety-first optimal portfolio will be less than the shortfall level? \n\nSolution:\n\nTo answer this question, note that P(RB < 3.75) = Normal(−0.90625). We can round 0.90625 to 0.91 for use with tables of the standard normal CDF. First, we calculate Normal(−0.91) = 1 − Normal(0.91) = 1 − 0.8186 = 0.1814, or about 18.1 percent. Using a spreadsheet function for the standard normal CDF on −0.90625 without rounding, we get 0.182402, or about 18.2 percent. The safety-first optimal portfolio has a roughly 18 percent chance of not meeting a 3.75 percent return threshold. This can be seen in the following graphic, in which Allocation B has the smallest area under the distribution curve to the left of 3.75 percent.",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 59,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "n which Allocation B has the smallest area under the distribution curve to the left of 3.75 percent.\n\n [Figure: Distribution curve for three portfolio allocations A, B and C are denoted. Target return is 3.75 percent. Curve B peaks at 0.10 on the y-axis, curve C at 0.04, and curve A peaks between 0.02 and 0.04.] Several points are worth noting. First, if the inputs were slightly different, we could get a different ranking. For example, if the mean return on B were 10 percent rather than 11 percent, Allocation A would be superior to B. Second, if meeting the 3.75 percent return threshold were a necessity rather than a wish, CAD830,000 in one year could be modeled as a liability. Fixed-income strategies, such as cash flow matching, could be used to offset or immunize the CAD830,000 quasi-liability.",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 60,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "ies, such as cash flow matching, could be used to offset or immunize the CAD830,000 quasi-liability.\n\nIn many investment contexts besides Roy’s safety-first criterion, we use the normal distribution to estimate a probability. Another arena in which the normal distribution plays an important role is financial risk management. Financial institutions, such as investment banks, security dealers, and commercial banks, have formal systems to measure and control financial risk at various levels, from trading positions to the overall risk for the firm. Two mainstays in managing financial risk are value at risk (VaR) and stress testing/scenario analysis. Stress testing and scenario analysis refer to a set of techniques for estimating losses in extremely unfavorable combinations of events or scenarios. Value at risk (VaR) is a money measure of the minimum value of losses expected over a specified time period (e.g., a day, a quarter, or a year) at a given level of probability (often 0.05 or 0.01). Suppose we specify a one-day time horizon and a level of probability of 0.05, which would be called a 95 percent one-day VaR. If this VaR equaled EUR5 million for a portfolio, there would be a 0.05 probability that the portfolio would lose EUR5 million or more in a single day (assuming our assumptions were correct). One of the basic approaches to estimating VaR, the variance–covariance or analytical method, assumes that returns follow a normal distribution.",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 61,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "aR, the variance–covariance or analytical method, assumes that returns follow a normal distribution.\n\n[Figure: Question Set]\nA client has a portfolio of common stocks and fixed-income instruments with a current value of GBP1,350,000. She intends to liquidate GBP50,000 from the portfolio at the end of the year to purchase a partnership share in a business. Furthermore, the client would like to be able to withdraw the GBP50,000 without reducing the initial capital of GBP1,350,000. The following table shows four alternative asset allocations.\n\n[Figure: Mean and Standard Deviation for Four Allocations (in Percent)]\n\n|  | A | B | C | D |\n| --- | --- | --- | --- | --- |\n| Expected annual return | 16 | 12 | 10 | 9 |\n| Standard deviation of return | 24 | 17 | 12 | 11 |",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 62,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "|\n| Expected annual return | 16 | 12 | 10 | 9 |\n| Standard deviation of return | 24 | 17 | 12 | 11 |\n\n• Address the following questions (assume normality for Parts B and C): \n\n• Given the client’s desire not to invade the GBP1,350,000 principal, what is the shortfall level, RL? Use this shortfall level to answer Question 2.\n\n• According to the safety-first criterion, which of the allocations is the best?\n\n• What is the probability that the return on the safety-first optimal portfolio will be less than the shortfall level, RL?\n\nSolution:\n\n• Because GBP50,000/GBP1,350,000 is 3.7 percent, for any return less than 3.7 percent the client will need to invade principal if she takes out GBP50,000. So RL = 3.7 percent.",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 63,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": ".7 percent the client will need to invade principal if she takes out GBP50,000. So RL = 3.7 percent.\n\n• To decide which of the allocations is safety-first optimal, select the alternative with the highest ratio [E(RP) − RL]/σP:\n\n• Allocation 1\n\n0.5125 = (16 – 3.7)/24.\n\n• Allocation 2\n\n0.488235 = (12 – 3.7)/17.\n\n• Allocation 3\n\n0.525 = (10 – 3.7)/12.\n\n• Allocation 4\n\n0.481818 = (9 – 3.7)/11.\n\nAllocation C, with the largest ratio (0.525), is the best alternative according to the safety-first criterion.",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 64,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "C, with the largest ratio (0.525), is the best alternative according to the safety-first criterion.\n\n• To answer this question, note that P(RC < 3.7) = N(0.037 – 0.10)/0.12) = Normal(−0.525). By using Excel’s NORM.S.DIST() function, we get NORM.S.DIST((0.037 – 0.10)/0.12) = 29.98%, or about 30 percent. The safety-first optimal portfolio has a roughly 30 percent chance of not meeting a 3.7 percent return threshold.\n\n• A client holding a GBP2,000,000 portfolio wants to withdraw GBP90,000 in one year without invading the principal. According to Roy’s safety-first criterion, which of the following portfolio allocations is optimal?",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 65,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "According to Roy’s safety-first criterion, which of the following portfolio allocations is optimal?\n\n|  | Allocation A | Allocation B | Allocation C |\n| --- | --- | --- | --- |\n| Expected annual return | 6.5% | 7.5% | 8.5% |\n| Standard deviation of returns | 8.35% | 10.21% | 14.34% |\n\n• Allocation A\n\n• Allocation B\n\n• Allocation C\n\nSolution:\n\nB is correct. Allocation B has the highest safety-first ratio. The threshold return level, RL, for the portfolio is GBP90,000/GBP2,000,000 = 4.5 percent; thus, any return less than RL = 4.5% will invade the portfolio principal. To compute the allocation that is safety-first optimal, select the alternative with the highest ratio:\n\n $([E (R_P − R_L)])/(σ_P) .$ \n\n $Allocation A = (6.5 − 4.5)/(8.35) = 0.240.$",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 66,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  },
+  {
+    "text": "th the highest ratio:\n\n $([E (R_P − R_L)])/(σ_P) .$ \n\n $Allocation A = (6.5 − 4.5)/(8.35) = 0.240.$\n\n $Allocation B = (7.5 − 4.5)/(10.21) = 0.294.$ \n\n $Allocation C = (8.5 − 4.5)/(14.34) = 0.279.$",
+    "sectionPath": "Learning Outcome > The Safety-First Optimal Portfolio for a Client",
+    "chunkIndex": 67,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics"
+  }
+]

@@ -1,0 +1,731 @@
+[
+  {
+    "text": "The choice of inventory valuation method (also known as the cost formula or cost flow assumption) can have a significant impact on inventory carrying amounts and cost of sales. These items in turn affect other financial statement items, such as current assets, total assets, gross profit, and net income. A company’s financial statements and accompanying notes provide important information about its inventory accounting policies that the analyst needs to correctly assess financial performance and compare it with that of other companies.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "nancial performance and compare it with that of other companies.\n\n[Figure: Learning Module Overview]\n\n• Inventories are a major factor in the analysis of merchandising and manufacturing companies. Such companies generate their sales and profits through inventory transactions on a regular basis. An important consideration in determining profits for these companies is measuring the cost of sales when inventories are sold.\n\n• The choice of inventory method affects the financial statements and any financial ratios that are based on them. As a consequence, the analyst must carefully consider inventory valuation method differences when evaluating a company’s performance over time or in comparison to industry data or industry competitors.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "luating a company’s performance over time or in comparison to industry data or industry competitors.\n\n• Under International Financial Reporting Standards (IFRS), inventories are measured at the lower of cost and net realizable value. Net realizable value is the estimated selling price in the ordinary course of business less the estimated costs necessary to make the sale. Under US GAAP, inventories are measured at the lower of cost, market value, or net realizable value depending upon the inventory method used. Market value is defined as the current replacement cost subject to an upper limit of net realizable value and a lower limit of net realizable value less a normal profit margin. Reversals of previous write-downs are permissible under IFRS but not under US GAAP.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "l profit margin. Reversals of previous write-downs are permissible under IFRS but not under US GAAP.\n\n• Reversals of inventory write-downs may occur under IFRS but are not allowed under US GAAP.\n\n• Changes in the carrying amounts within inventory classifications (such as raw materials, work-in-process, and finished goods) may provide signals about a company’s future sales and profits. Relevant information with respect to inventory management and future sales may be found in the management discussion and analysis or similar section within the annual or quarterly reports, industry news and publications, and industry economic data.\n\n• The inventory turnover ratio, number of days of inventory ratio, and gross profit margin ratio are useful in evaluating the management of a company’s inventory.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "tio, and gross profit margin ratio are useful in evaluating the management of a company’s inventory.\n\n• Financial statement disclosures provide information regarding the accounting policies adopted in measuring inventories, the principal uncertainties regarding the use of estimates related to inventories, and details of the inventory carrying amounts and costs. This information can greatly assist analysts in their evaluation of a company’s inventory management.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 5,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the measurement of inventory at the lower of cost and net realisable value and its implications for financial statements and ratios\nSignificant financial risk can result from the holding of inventory. The cost of inventory may not be recoverable due to spoilage, obsolescence, or declines in selling prices. IFRS states that inventories shall be measured (and carried on the balance sheet) at the lower of cost and net realizable value.1 Net realizable value is the estimated selling price in the ordinary course of business, less the estimated costs necessary to make the sale and estimated costs to get the inventory in condition for sale. The assessment of net realizable value is typically done item by item or by groups of similar or related items. In the event that the value of inventory declines below the carrying amount on the balance sheet, the inventory carrying amount must be written down to its net realizable value2 and the loss (reduction in value) recognized as an expense on the income statement. This expense may be included as part of cost of sales or reported separately.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "the income statement. This expense may be included as part of cost of sales or reported separately.\n\nIn each subsequent period, a new assessment of net realizable value is made. Reversal (limited to the amount of the original write-down) is required for a subsequent increase in value of inventory previously written down. The reversal of any write-down of inventories is recognized as a reduction in cost of sales (reduction in the amount of inventories recognized as an expense).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "d as a reduction in cost of sales (reduction in the amount of inventories recognized as an expense).\n\nUS GAAP used to specify the lower of cost or market to value inventories.3 For fiscal years beginning after 15 December 2016, inventories measured using other than last-in, first-out (LIFO) and retail inventory methods are measured at the lower of cost or net realizable value. This is broadly consistent with IFRS with one major difference: US GAAP prohibits the reversal of write-downs. For inventories measured using LIFO and retail inventory methods, market value is defined as current replacement cost subject to upper and lower limits. Market value cannot exceed net realizable value (i.e., the selling price less reasonably estimated costs of completion and disposal). The lower limit of market value is net realizable value less a normal profit margin. Any write-down to market value or net realizable value reduces the value of the inventory, and the loss in value (expense) generally is reflected in the income statement in the cost of goods sold.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "he loss in value (expense) generally is reflected in the income statement in the cost of goods sold.\n\nAn inventory write-down reduces both profit and the carrying amount of inventory on the balance sheet and thus has a negative effect on profitability, liquidity, and solvency ratios. However, activity ratios (e.g., inventory turnover and total asset turnover) will be positively affected by a write-down because the asset base (denominator) is reduced. The negative impact on some key ratios, due to the decrease in profit, may result in the reluctance by some companies to record inventory write-downs unless evidence is strong that the decline in the value of inventory is permanent. This is especially true under US GAAP, in which case reversal of a write-down is prohibited.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "manent. This is especially true under US GAAP, in which case reversal of a write-down is prohibited.\n\nInternational Accounting Standards 2 (IAS 2), Inventories, does not apply to the inventories of producers of agricultural and forest products and minerals and mineral products, nor to commodity broker–traders. These inventories may be measured at net realizable value (fair value less costs to sell and complete) according to well-established industry practices. If an active market exists for these products, the quoted market price in that market is the appropriate basis for determining the fair value of that asset. If an active market does not exist, a company may use market determined prices or values (such as the most recent market transaction price) when available for determining fair value. Changes in the value of inventory (increase or decrease) are recognized in profit or loss in the period of the change. US GAAP is similar to IFRS in its treatment of inventories of agricultural and forest products and mineral ores. Mark-to-market inventory accounting is allowed for bullion.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "al and forest products and mineral ores. Mark-to-market inventory accounting is allowed for bullion.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "Hatsumei Enterprises, a hypothetical company, manufactures computers and prepares its financial statements in accordance with IFRS. In 2017, the cost of ending inventory was EUR5.2 million, but its net realizable value was EUR4.9 million. The current replacement cost of the inventory is EUR4.7 million. This figure exceeds the net realizable value less a normal profit margin. In 2018, the net realizable value of Hatsumei’s inventory was EUR0.5 million greater than the carrying amount.\n\n• What was the effect of the write-down on Hatsumei’s 2017 financial statements? What was the effect of the recovery on Hatsumei’s 2018 financial statements?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Accounting for Declines and Recoveries of Inventory Value",
+    "chunkIndex": 12,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "statements? What was the effect of the recovery on Hatsumei’s 2018 financial statements?\n\nSolution:\n\nFor 2017, Hatsumei would write down its inventory to EUR4.9 million and record the change in value of EUR0.3 million as an expense on the income statement. For 2018, Hatsumei would increase the carrying amount of its inventory and reduce the cost of sales by EUR0.3 million (the recovery is limited to the amount of the original write-down).\n\n• Under US GAAP, if Hatsumei used the LIFO method, what would be the effects of the write-down on Hatsumei’s 2017 financial statements and of the recovery on Hatsumei’s 2018 financial statements?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Accounting for Declines and Recoveries of Inventory Value",
+    "chunkIndex": 13,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "’s 2017 financial statements and of the recovery on Hatsumei’s 2018 financial statements?\n\nSolution:\n\nUnder US GAAP, for 2017, Hatsumei would write down its inventory to EUR4.7 million and typically include the change in value of EUR0.5 million in cost of goods sold on the income statement. For 2018, Hatsumei would not reverse the write-down.\n\n• What would be the effect of the recovery on Hatsumei’s 2018 financial statements if Hatsumei’s inventory were agricultural products instead of computers?\n\nSolution:\n\nIf Hatsumei’s inventory were agricultural products instead of computers, inventory would be measured at net realizable value and Hatsumei, therefore, would increase inventory and record a gain of EUR0.5 million for 2018.",
+    "sectionPath": "Learning Outcome > Accounting for Declines and Recoveries of Inventory Value",
+    "chunkIndex": 14,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "alue and Hatsumei, therefore, would increase inventory and record a gain of EUR0.5 million for 2018.\n\nAnalysts should consider the possibility of an inventory write-down because the impact on a company’s financial ratios may be substantial. The potential for inventory write-downs can be high for companies in industries in which technological obsolescence of inventories is a significant risk. Analysts should carefully evaluate prospective inventory impairments (as well as other potential asset impairments) and their potential effects on the financial ratios when debt covenants include financial ratio requirements. The breaching of debt covenants can have a significant impact on a company.",
+    "sectionPath": "Learning Outcome > Accounting for Declines and Recoveries of Inventory Value",
+    "chunkIndex": 15,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "cial ratio requirements. The breaching of debt covenants can have a significant impact on a company.\n\nCompanies that use specific identification, weighted average cost, or FIFO methods are more likely to incur inventory write-downs than companies that use the LIFO method. Under the LIFO method, the oldest costs are reflected in the inventory carrying amount on the balance sheet. Given increasing inventory costs, the inventory carrying amounts under the LIFO method are already conservatively presented at the oldest and lowest costs. Thus, it is far less likely that inventory write-downs will occur under LIFO—and if a write-down does occur, it is likely to be of a lesser magnitude.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > Accounting for Declines and Recoveries of Inventory Value",
+    "chunkIndex": 16,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "The Volvo Group, based in Göteborg, Sweden, is a leading supplier of commercial transport products, such as construction equipment, trucks, busses, and drive systems for marine and industrial applications as well as aircraft engine components.4 Excerpts from Volvo’s consolidated financial statements are shown in Exhibit 1 and Exhibit 2. Notes pertaining to Volvo’s inventories are presented in Exhibit 3.\n\n[Figure: Exhibit 1: Volvo Group Consolidated Income Statements (Swedish krona in millions,\n                     except per share data)]",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 17,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "solidated Income Statements (Swedish krona in millions,\n                     except per share data)]\n\n| For the years ended 31 December | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| Net sales | 334,748 | 301,914 | 312,515 |\n| Cost of sales | (254,581) | (231,602) | (240,653) |\n| Gross income | 80,167 | 70,312 | 71,862 |\n| ⁝ | ⁝ | ⁝ | ⁝ |\n| Operating income | 30,327 | 20,826 | 23,318 |\n| Interest income and similar credits | 164 | 240 | 257 |\n| Income expenses and similar charges | (1,852) | (1,847) | (2,366) |\n| Other financial income and expenses | (386) | 11 | (792) |\n| Income after financial items | 28,254 | 19,230 | 20,418 |\n| Income taxes | (6,971) | (6,008) | (5,320) |\n| Income for the period | 21,283 | 13,223 | 15,099 |\n| Attributable to: |  |  |  |\n| Equity holders of the parent company | 20,981 | 13,147 | 15,058 |\n| Minority interests | 302 | 76 | 41 |\n| Profit | 21,283 | 13,223 | 15,099 |",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 18,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "981 | 13,147 | 15,058 |\n| Minority interests | 302 | 76 | 41 |\n| Profit | 21,283 | 13,223 | 15,099 |\n\n[Figure: Exhibit 2: Volvo Group Consolidated Balance Sheets (Swedish krona in millions)]",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 19,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "| 15,099 |\n\n[Figure: Exhibit 2: Volvo Group Consolidated Balance Sheets (Swedish krona in millions)]\n\n| 31 December | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| Assets |  |  |  |\n| Total non-current assets | 213,455 | 218,465 | 203,478 |\n| Current assets: |  |  |  |\n| Inventories | 52,701 | 48,287 | 44,390 |\n| ⁝ | ⁝ | ⁝ | ⁝ |\n| Cash and cash equivalents | 36,092 | 23,949 | 21,048 |\n| Total current assets | 199,039 | 180,301 | 170,687 |\n| Total assets | 412,494 | 398,916 | 374,165 |\n|  |  |  |  |\n| Shareholders’ equity and liabilities |  |  |  |\n| Equity attributable to equity holders of the parent company | 107,069 | 96,061 | 83,810 |\n| Minority interests | 1,941 | 1,703 | 1,801 |\n| Total shareholders’ equity | 109,011 | 97,764 | 85,610 |\n| Total non-current provisions | 29,147 | 29,744 | 26,704 |\n| Total non-current liabilities | 96,213 | 104,873 | 91,814 |\n| Total current provisions | 10,806 | 11,333 | 14,176 |\n| Total current liabilities | 167,317 | 155,202 | 155,860 |\n| Total shareholders’ equity and liabilities | 412,404 | 398,916 | 374,165 |",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 20,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "7 | 155,202 | 155,860 |\n| Total shareholders’ equity and liabilities | 412,404 | 398,916 | 374,165 |\n\n[Figure: Exhibit 3: Volvo Group Selected Notes to Consolidated Financial Statements]\nNote 17. Inventories\n\nAccounting Policy",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 21,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "o Group Selected Notes to Consolidated Financial Statements]\nNote 17. Inventories\n\nAccounting Policy\n\nInventories are reported at the lower of cost and net realizable value. The cost is established using the first-in, first-out principle (FIFO) and is based on the standard cost method, including costs for all direct manufacturing expenses and the attributable share of capacity and other related manufacturing-related costs. The standard costs are tested regularly and adjustments are made based on current conditions. Costs for research and development, selling, administration and financial expenses are not included. Net realizable value is calculated as the selling price less costs attributable to the sale.\n\nSources of Estimation Uncertainty\n\nInventory obsolescence",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 22,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "rice less costs attributable to the sale.\n\nSources of Estimation Uncertainty\n\nInventory obsolescence\n\nIf the net realizable value is lower than cost, a valuation allowance is established for inventory obsolescence. The total inventory value, net of inventory obsolescence allowance, was SEK52,701 (in millions) as of December 2017, and SEK48,287 as of 31 December 2016.\n\n[Figure: Panel A: Inventory]\n\n| 31 December (millions of krona) | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| Finished products | 32,304 | 31,012 | 27,496 |\n| Production materials, etc. | 20,397 | 17,275 | 16,894 |\n| Total | 52,701 | 48,287 | 44,390 |\n\n[Figure: Panel B: Increase (decrease) in allowance for inventory obsolescence]",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 23,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "| 48,287 | 44,390 |\n\n[Figure: Panel B: Increase (decrease) in allowance for inventory obsolescence]\n\n| 31 December (millions of krona) | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| Opening balance | 3,683 | 3,624 | 3,394 |\n| Change in allowance for inventory obsolescence charged to income | 304 | 480 | 675 |\n| Scrapping | (391) | (576) | (435) |\n| Translation differences | (116) | 177 | (29) |\n| Reclassifications, etc. | 8 | (23) | 20 |\n| Allowance for inventory obsolescence as of 31 December | 3,489 | 3,683 | 3,624 |\n\n• What inventory values would Volvo have reported for 2017, 2016, and 2015 if it had no allowance for inventory obsolescence? \n\nSolution:",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 24,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ave reported for 2017, 2016, and 2015 if it had no allowance for inventory obsolescence? \n\nSolution:\n\n| 31 December (Swedish krona in millions) | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| Total inventories, net | 52,701 | 48,287 | 44,390 |\n| From Note 17. (Allowance for obsolescence) | 3,489 | 3,683 | 3,624 |\n| Total inventories (without allowance) | 56,190 | 51,970 | 48,014 |\n\n• Assuming that any changes to the allowance for inventory obsolescence are reflected in the cost of sales, what amount would Volvo’s cost of sales be for 2017 and 2016 if it had not recorded inventory write-downs in 2017 and 2016? \n\nSolution:",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 25,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ales be for 2017 and 2016 if it had not recorded inventory write-downs in 2017 and 2016? \n\nSolution:\n\n| 31 December (Swedish krona in millions) | 2017 | 2016 |\n| --- | --- | --- |\n| Cost of sales | 254,581 | 231,602 |\n| (Increase) decrease in allowance for obsolescence* | 194 | (59) |\n| Cost of sales without allowance | 254,775 | 231,543 |\n* From Note 17, the decrease in the allowance for obsolescence for 2017 is 194 (3,489 – 3,683) and the increase for 2016 is 59 (3,683 – 3,624).\n\n• What amount would Volvo’s profit (net income) be for 2017 and 2016 if it had not recorded inventory write-downs in 2017 and 2016? Volvo’s effective income tax rate was reported as 25 percent for 2017 and 31 percent for 2016. \n\nSolution:",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 26,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "s effective income tax rate was reported as 25 percent for 2017 and 31 percent for 2016. \n\nSolution:\n\n| 31 December (Swedish krona in millions) | 2017 | 2016 |\n| --- | --- | --- |\n| Profit (Net income) | 21,283 | 13,223 |\n| Increase (reduction) in cost of sales | (194) | 59 |\n| Taxes (tax reduction) on operating profit* | 49 | (18) |\n| Profit (without allowance) | 21,138 | 13,264 |\n* Taxes (tax deductions) on the operating profit are assumed to be 49 (194 x 25%) for 2017 and –18 (–59 x 31%) for 2016.\n\n• What would Volvo’s 2017 profit (net income) have been if it had reversed all past inventory write-downs in 2017? This question is independent of 1, 2, and 3. The effective income tax rate was 25 percent for 2017. \n\nSolution:",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 27,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "on is independent of 1, 2, and 3. The effective income tax rate was 25 percent for 2017. \n\nSolution:\n\n| 31 December (Swedish krona in millions) | 2017 |\n| --- | --- |\n| Profit (Net income) | 21,283 |\n| Reduction in cost of sales (increase in operating profit) | 3,489 |\n| Taxes on increased operating profit* | −872 |\n| Profit (after recovery of previous write-downs) | 23,900 |\n* Taxes on the increased operating profit are assumed to be 872 (3,489 × 25%) for 2017.\n\n• Compare the following for 2017 based on the numbers as reported and those assuming no allowance for inventory obsolescence as in questions 1, 2, and 3: inventory turnover ratio, days of inventory on hand, gross profit margin, and net profit margin.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 28,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ry turnover ratio, days of inventory on hand, gross profit margin, and net profit margin.\n\nSolution:\n\nThe Volvo Group’s financial ratios for 2017 with the allowance for inventory obsolescence and without the allowance for inventory obsolescence are as follows:\n\n|  | With Allowance (As Reported) | Without Allowance (Adjusted) |\n| --- | --- | --- |\n| Inventory turnover ratio | 5.04 | 4.71 |\n| Days of inventory on hand | 72.4 | 77.5 |\n| Gross profit margin | 23.95% | 23.89% |\n| Net profit margin | 6.36% | 6.31% |\nInventory turnover ratio = Cost of sales ÷ Average inventory\n\nWith allowance (as reported) = 5.04 = 254,581 ÷ [(52,701 + 48,287) ÷ 2]\n\nWithout allowance (adjusted) = 4.71 = 254,775 ÷ [(56,190 + 51,970) ÷ 2]",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 29,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "1 ÷ [(52,701 + 48,287) ÷ 2]\n\nWithout allowance (adjusted) = 4.71 = 254,775 ÷ [(56,190 + 51,970) ÷ 2]\n\nInventory turnover is higher based on the numbers as reported because inventory carrying amounts will be lower with an allowance for inventory obsolescence. The company might appear to manage its inventory more efficiently when it has inventory write-downs.\n\nDays of inventory on hand = Number of days in period ÷ Inventory turnover ratio\n\nWith allowance (as reported) = 72.4 days = (365 days ÷ 5.04)\n\nWithout allowance (adjusted) = 77.5 days = (365 days ÷ 4.71)",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 30,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "orted) = 72.4 days = (365 days ÷ 5.04)\n\nWithout allowance (adjusted) = 77.5 days = (365 days ÷ 4.71)\n\nDays of inventory on hand are lower based on the numbers as reported because the inventory turnover is higher. A company with inventory write-downs might appear to manage its inventory more effectively. This is primarily the result of the lower inventory carrying amounts.\n\nGross profit margin = Gross profit ÷ Net sales\n\nWith allowance (as reported) = 23.95% = (80,167 ÷ 334,748)\n\nWithout allowance (adjusted) = 23.89% = [(80,167 − 194) ÷ 334,748]",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 31,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "d) = 23.95% = (80,167 ÷ 334,748)\n\nWithout allowance (adjusted) = 23.89% = [(80,167 − 194) ÷ 334,748]\n\nIn this instance, the gross profit margin is slightly higher with inventory write-downs because the cost of sales is lower (due to the reduction in the allowance for inventory obsolescence). This assumes that inventory write-downs (and inventory write-down recoveries) are reported as part of cost of sales.\n\nNet profit margin = Profit ÷ Net sales\n\nWith allowance (as reported) = 6.36% = (21,283 ÷ 334,748)\n\nWithout allowance (adjusted) = 6.31% = (21,138 ÷ 334,748)",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 32,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "as reported) = 6.36% = (21,283 ÷ 334,748)\n\nWithout allowance (adjusted) = 6.31% = (21,138 ÷ 334,748)\n\nIn this instance, the net profit margin is higher with inventory write-downs because the cost of sales is lower (due to the reduction in the allowance for inventory obsolescence). The absolute percentage difference is less than that of the gross profit margin because of the income tax reduction on the decreased income without write-downs.",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 33,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "gross profit margin because of the income tax reduction on the decreased income without write-downs.\n\nThe profitability ratios (gross profit margin and net profit margin) for Volvo Group would have been slightly lower for 2017 if the company had not recorded inventory write-downs. The activity ratio (inventory turnover ratio) would appear less attractive without the write-downs. The inventory turnover ratio is slightly better (higher) with inventory write-downs because inventory write-downs decrease the average inventory (denominator), making inventory management appear more efficient with write-downs.",
+    "sectionPath": "Learning Outcome > Effect of Inventory Write-Downs on Financial Ratios",
+    "chunkIndex": 34,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and explain how inflation and deflation of inventory costs affect the financial statements and ratios of companies that use different inventory valuation methods\nThe allocation of the total cost of goods available for sale to cost of sales on the income statement and to ending inventory on the balance sheet varies under the different inventory valuation methods. In an environment of declining inventory unit costs and constant or increasing inventory quantities, first-in, first-out (FIFO) (in comparison with weighted average cost or LIFO) will allocate a higher amount of the total cost of goods available for sale to cost of sales on the income statement and a lower amount to ending inventory on the balance sheet. Accordingly, because cost of sales will be higher under FIFO, a company’s gross profit, operating profit, and income before taxes will be lower.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "igher under FIFO, a company’s gross profit, operating profit, and income before taxes will be lower.\n\nConversely, in an environment of rising inventory unit costs and constant or increasing inventory quantities, FIFO (in comparison with weighted average cost or LIFO) will allocate a lower amount of the total cost of goods available for sale to cost of sales on the income statement and a higher amount to ending inventory on the balance sheet. Accordingly, because cost of sales will be lower under FIFO, a company’s gross profit, operating profit, and income before taxes will be higher.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ower under FIFO, a company’s gross profit, operating profit, and income before taxes will be higher.\n\nThe carrying amount of inventories under FIFO will more closely reflect current replacement values because inventories are assumed to consist of the most recently purchased items. The cost of sales under LIFO will more closely reflect current replacement value. LIFO ending inventory amounts typically are not reflective of current replacement value because the ending inventory is assumed to be the oldest inventory and costs are allocated accordingly. Example 3 illustrates the different results obtained by using either the FIFO or LIFO methods to account for inventory.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "Company L and Company F are identical in all respects except that Company L uses the LIFO method and Company F uses the FIFO method. Each company has been in business for five years and maintains a base inventory of 2,000 units each year. Each year, except the first year, the number of units purchased equaled the number of units sold. Over the five year period, unit sales increased 10 percent each year and the unit purchase and selling prices increased at the beginning of each year to reflect inflation of 4 percent per year. In the first year, 20,000 units were sold at a price of USD15.00 per unit and the unit purchase price was USD8.00.\n\n• What was the end-of-year inventory, sales, cost of sales, and gross profit for each company for each of the five years?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 39,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "tory, sales, cost of sales, and gross profit for each company for each of the five years?\n\nSolution:\n\n| Company L using LIFO (in USD) | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- |\n| Ending inventorya | 16,000 | 16,000 | 16,000 | 16,000 | 16,000 |\n| Salesb | 300,000 | 343,200 | 392,621 | 449,158 | 513,837 |\n| Cost of salesc | 160,000 | 183,040 | 209,398 | 239,551 | 274,046 |\n| Gross profit | 140,000 | 160,160 | 183,223 | 209,607 | 239,791 |\na Inventory is unchanged at USD16,000 each year (2,000 units × USD8). 2,000 of the units acquired in the first year are assumed to remain in inventory.\n\nb Sales Year X = (20,000 × USD15)(1.10)X–1(1.04)X–1. The quantity sold increases by 10 percent each year and the selling price increases by 4 percent each year.",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 40,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ntity sold increases by 10 percent each year and the selling price increases by 4 percent each year.\n\nc Cost of sales Year X = (20,000 × USD8)(1.10)X–1(1.04)X–1. In Year 1, 20,000 units are sold with a cost of USD8. In subsequent years, the number of units purchased equals the number of units sold and the units sold are assumed to be those purchased in the year. The quantity purchased increases by 10 percent each year and the purchase price increases by 4 percent each year.",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 41,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "purchased increases by 10 percent each year and the purchase price increases by 4 percent each year.\n\nIf the company sold more units than it purchased in a year, inventory would decrease. This is referred to as LIFO liquidation. The cost of sales of the units sold in excess of those purchased would reflect the inventory carrying amount. In this example, each unit sold in excess of those purchased would have a cost of sales of USD8 and a higher gross profit.",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 42,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "unit sold in excess of those purchased would have a cost of sales of USD8 and a higher gross profit.\n\n| Company F using FIFO (in US dollars) | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- |\n| Ending inventorya | 16,000 | 16,640 | 17,306 | 17,998 | 18,718 |\n| Salesb | 300,000 | 343,200 | 392,621 | 449,158 | 513,837 |\n| Cost of salesc | 160,000 | 182,400 | 208,732 | 238,859 | 273,326 |\n| Gross profit | 140,000 | 160,800 | 183,889 | 210,299 | 240,511 |\na Ending Inventory Year X = 2,000 units × Cost in Year X = 2,000 units [USD8 × (1.04)X–1]; 2,000 units of the units acquired in Year X are assumed to remain in inventory.\n\nb Sales Year X = (20,000 x USD15)(1.10)X-1(1.04)X-1.",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 43,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "in Year X are assumed to remain in inventory.\n\nb Sales Year X = (20,000 x USD15)(1.10)X-1(1.04)X-1.\n\nc Cost of sales Year 1 = USD160,000 (= 20,000 units × USD8). There was no beginning inventory.\n\nCost of sales Year X (where X ≠ 1) = Beginning inventory plus purchases less ending inventory\n\n= (Inventory at Year X–1) + [(20,000 × USD8)(1.10)X–1(1.04)X–1] − (Inventory at Year X)\n\n= 2,000(USD8)(1.04)X–2 + [(20,000 × USD8)(1.10)X–1(1.04)X–1] – [2,000 (USD8)(1.04)X–1].\n\nFor example, cost of sales Year 2 = 2,000(USD8) + [(20,000 x USD8)(1.10)(1.04)] – [2,000(USD8)(1.04)]\n\n= USD16,000 + USD183,040 – USD16,640 = USD182,400.\n\n• Compare the inventory turnover ratios (based on ending inventory carrying amounts) and gross profit margins over the five-year period and between companies.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 44,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "rrying amounts) and gross profit margins over the five-year period and between companies.\n\nSolution:\n\n| Year | Company L |  | Company F |\n| --- | --- | --- | --- |\n| 1 | 2 | 3 | 4 | 5 | 1 | 2 | 3 | 4 | 5 |\n| Inventory turnover | 10.0 | 11.4 | 13.1 | 15.0 | 17.1 |  | 10.0 | 11.0 | 12.1 | 13.3 | 14.6 |\n| Gross profit margin (%) | 46.7 | 46.7 | 46.7 | 46.7 | 46.7 |  | 46.7 | 46.9 | 46.8 | 46.8 | 46.8 |\nInventory turnover ratio = Cost of sales ÷ Ending inventory.",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 45,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "| 46.7 | 46.9 | 46.8 | 46.8 | 46.8 |\nInventory turnover ratio = Cost of sales ÷ Ending inventory.\n\nThe inventory turnover ratio increased each year for both companies because the units sold increased, whereas the units in ending inventory remained unchanged. The increase in the inventory turnover ratio is higher for Company L because Company L’s cost of sales is increasing for inflation, but the inventory carrying amount is unaffected by inflation. It might appear that a company using the LIFO method manages its inventory more effectively, but this is deceptive. Both companies have identical quantities and prices of purchases and sales and only differ in the inventory valuation method used.\n\nGross profit margin = Gross profit ÷ Sales.",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 46,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "nd only differ in the inventory valuation method used.\n\nGross profit margin = Gross profit ÷ Sales.\n\nThe gross profit margin is stable under LIFO because both sales and cost of sales increase at the same rate of inflation. The gross profit margin is slightly higher under the FIFO method after the first year because a proportion of the cost of sales reflects an older purchase price.",
+    "sectionPath": "Learning Outcome > Impact of Inflation Using LIFO Compared to FIFO",
+    "chunkIndex": 47,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the presentation and disclosures relating to inventories and explain issues that analysts should consider when examining a company’s inventory disclosures and other sources of information\nThe choice of inventory valuation method affects the financial statements. The financial statement items affected include cost of sales, gross profit, net income, inventories, current assets, and total assets. Therefore, the choice of inventory valuation method also affects financial ratios that contain these items. Ratios such as current ratio, return on assets, gross profit margin, and inventory turnover also are affected. As a consequence, analysts must carefully consider inventory valuation method differences when evaluating a company’s performance over time or when comparing its performance with the performance of the industry or industry competitors. Additionally, the financial statement items and ratios may be affected by adjustments of inventory carrying amounts to net realizable value or current replacement cost.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "IFRS requires the following financial statement disclosures concerning inventory:\n\n• the accounting policies adopted in measuring inventories, including the cost formula (inventory valuation method) used;\n\n• the total carrying amount of inventories and the carrying amount in classifications (e.g., merchandise, raw materials, production supplies, work in progress, and finished goods) appropriate to the entity;\n\n• the carrying amount of inventories carried at fair value less costs to sell;\n\n• the amount of inventories recognized as an expense during the period (cost of sales);\n\n• the amount of any write-down of inventories recognized as an expense in the period;\n\n• the amount of any reversal of any write-down that is recognized as a reduction in cost of sales in the period;",
+    "sectionPath": "Learning Outcome > 4.1. Presentation and Disclosure",
+    "chunkIndex": 50,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "of any reversal of any write-down that is recognized as a reduction in cost of sales in the period;\n\n• the circumstances or events that led to the reversal of a write-down of inventories; and\n\n• the carrying amount of inventories pledged as security for liabilities.\n\nInventory-related disclosures under US GAAP are similar to these disclosures, except that requirements (f) and (g) are not relevant because US GAAP does not permit the reversal of prior-year inventory write-downs. US GAAP also requires the disclosure of significant estimates applicable to inventories and of any material amount of income resulting from the liquidation of LIFO inventory.",
+    "sectionPath": "Learning Outcome > 4.1. Presentation and Disclosure",
+    "chunkIndex": 51,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "Three ratios often used to evaluate the efficiency and effectiveness of inventory management are inventory turnover, days of inventory on hand, and gross profit margin.5 These ratios are directly affected by a company’s choice of inventory valuation method. Analysts should be aware, however, that many other ratios are also affected by the choice of inventory valuation method, although less directly. These include the current ratio, because inventory is a component of current assets; the return-on-assets ratio, because cost of sales is a key component in deriving net income and inventory is a component of total assets; and even the debt-to-equity ratio, because the cumulative measured net income from the inception of a business is an aggregate component of retained earnings.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios",
+    "chunkIndex": 52,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "measured net income from the inception of a business is an aggregate component of retained earnings.\n\nThe inventory turnover ratio measures the number of times during the year a company sells (i.e., turns over) its inventory. The higher the turnover ratio, the more times that inventory is sold during the year and the lower the relative investment of resources in inventory. Days of inventory on hand can be calculated as days in the period divided by inventory turnover. Thus, inventory turnover and days of inventory on hand are inversely related. It may be that inventory turnover, however, is calculated using average inventory in the year, whereas days of inventory on hand is based on the ending inventory amount. In general, inventory turnover and the number of days of inventory on hand should be benchmarked against industry norms and compared across years.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios",
+    "chunkIndex": 53,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "of days of inventory on hand should be benchmarked against industry norms and compared across years.\n\nA high inventory turnover ratio and a low number of days of inventory on hand might indicate highly effective inventory management. Alternatively, a high inventory ratio and a low number of days of inventory on hand could indicate that the company does not carry an adequate amount of inventory or that the company has written down inventory values. Inventory shortages could potentially result in lost sales or production problems in the case of the raw materials inventory of a manufacturer. To assess which explanation is more likely, analysts can compare the company’s inventory turnover and sales growth rate with those of the industry and review financial statement disclosures. Slower growth combined with higher inventory turnover could indicate inadequate inventory levels. Write-downs of inventory could reflect poor inventory management. Minimal write-downs and sales growth rates at or above the industry’s growth rates would support the interpretation that the higher turnover reflects greater efficiency in managing inventory.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios",
+    "chunkIndex": 54,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "pport the interpretation that the higher turnover reflects greater efficiency in managing inventory.\n\nA low inventory turnover ratio and a high number of days of inventory on hand relative to industry norms could be an indicator of slow-moving or obsolete inventory. Again, comparing the company’s sales growth across years and with the industry and reviewing financial statement disclosures can provide additional insight.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios",
+    "chunkIndex": 55,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "and with the industry and reviewing financial statement disclosures can provide additional insight.\n\nThe gross profit margin, the ratio of gross profit to sales, indicates the percentage of sales being contributed to net income as opposed to covering the cost of sales. Firms in highly competitive industries generally have lower gross profit margins than firms in industries with fewer competitors. A company’s gross profit margin may be a function of its type of product. A company selling luxury products generally will have higher gross profit margins than a company selling staple products. The inventory turnover of the company selling luxury products, however, is likely to be much lower than the inventory turnover of the company selling staple products.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios",
+    "chunkIndex": 56,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "Selected excerpts from the consolidated financial statements and notes to consolidated financial statements for Jollof Inc., a hypothetical telecommunications company providing networking and communications solutions. Exhibit 4 contains excerpts from the consolidated income statements, and Exhibit 5 contains excerpts from the consolidated balance sheets. Exhibit 6 contains excerpts from three of the notes to consolidated financial statements.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 57,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ce sheets. Exhibit 6 contains excerpts from three of the notes to consolidated financial statements.\n\nNote 1(a) discloses that Jollof’s finished goods inventories and work in progress are valued at the lower of cost or net realizable value. Note 2(a) discloses that the impact of inventory and work in progress write-downs on Jollof’s income before tax was a net reduction of EUR239 million in 2017, a net reduction of EUR156 million in 2016, and a net reduction of EUR65 million in 2015. The inventory impairment loss amounts steadily increased from 2015 to 2017 and are included as a component, (additions)/reversals, of Jollof’s change in valuation allowance as disclosed in Note 3(b) from Exhibit 6. Observe also that Jollof discloses its valuation allowance at 31 December 2017, 2016, and 2015 in Note 3(b) and details on the allocation of the allowance are included in Note 3(a). The EUR549 million valuation allowance is the total of a EUR528 million allowance for inventories and a EUR21 million allowance for work in progress on construction contracts. Finally, observe that the EUR1,845 million net value for inventories (excluding construction contracts) at 31 December 2017 in Note 3(a) reconciles with the balance sheet amount for inventories and work in progress, net, on 31 December 2017, as presented in Exhibit 5.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 58,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "et amount for inventories and work in progress, net, on 31 December 2017, as presented in Exhibit 5.\n\nThe inventory valuation allowance represents the total amount of inventory write-downs taken for the inventory reported on the balance sheet (which is measured at the lower of cost or net realizable value). Therefore, an analyst can determine the historical cost of the company’s inventory by adding the inventory valuation allowance to the reported inventory carrying amount on the balance sheet. The valuation allowance increased in magnitude and as a percentage of gross inventory values from 2015 to 2017.\n\n[Figure: Exhibit 4: Alcatel-Lucent Consolidated Income Statements (in millions of euros)]",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 59,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "to 2017.\n\n[Figure: Exhibit 4: Alcatel-Lucent Consolidated Income Statements (in millions of euros)]\n\n| For years ended 31 December | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| Revenues | 14,267 | 14,945 | 10,317 |\n| Cost of sales | (9,400) | (10,150) | (6,900) |\n| Gross profit | 4,867 | 4,795 | 3,417 |\n| Administrative and selling expenses | (2,598) | (2,908) | (1,605) |\n| Research and development costs | (2,316 | (2,481) | (1,235) |\n| Income from operating activities before restructuring costs, impairment of assets, gain/(loss) on disposal of consolidated entities, and post-retirement benefit plan amendments | (47) | (594) | 577 |\n| Restructuring costs | (472) | (719) | (594) |\n| Impairment of assets | (3,969) | (2,473) | (118) |\n| Gain/(loss) on disposal of consolidated entities | (6) | — | 13 |\n| Post-retirement benefit plan amendments | 39 | 217 | — |\n| Income (loss) from operating activities | (4,455) | (3,569) | (122) |\n| ⁝ | ⁝ | ⁝ | ⁝ |\n| Income (loss) from continuing operations | (4,373) | (3,433) | (184) |\n| Income (loss) from discontinued operations | 28 | 512 | 133 |\n| Net income (loss) | (4,345) | (2,921) | 51 |",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 60,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "loss) from discontinued operations | 28 | 512 | 133 |\n| Net income (loss) | (4,345) | (2,921) | 51 |\n\n[Figure: Exhibit 5: Alcatel-Lucent Consolidated Balance Sheets (in millions of euros)]",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 61,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "| 31 December | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| ⁝ | ⁝ | ⁝ | ⁝ |\n| Total non-current assets | 10,703 | 16,913 | 21,559 |\n| Inventories and work in progress, net | 1,845 | 1,877 | 1,898 |\n| Amounts due from customers on construction contracts | 416 | 591 | 517 |\n| Trade receivables and related accounts, net | 3,637 | 3,497 | 3,257 |\n| Advances and progress payments | 83 | 92 | 73 |\n| ⁝ | ⁝ | ⁝ | ⁝ |\n| Total current assets | 12,238 | 11,504 | 13,629 |\n| Total assets | 22,941 | 28,417 | 35,188 |\n| ⁝ | ⁝ | ⁝ | ⁝ |\n| Retained earnings, fair value, and other reserves | (7,409) | (3,210) | (2,890) |\n| ⁝ | ⁝ | ⁝ | ⁝ |\n| Total shareholders’ equity | 4,388 | 9,830 | 13,711 |\n| Pensions, retirement indemnities, and other post-retirement benefits | 4,038 | 3,735 | 4,577 |\n| Bonds and notes issued, long-term | 3,302 | 3,794 | 4,117 |\n| Other long-term debt | 56 | 40 | 123 |\n| Deferred tax liabilities | 968 | 1,593 | 2,170 |\n| Other non-current liabilities | 372 | 307 | 232 |\n| Total non-current liabilities | 8,736 | 9,471 | 11,219 |\n| Provisions | 2,036 | 2,155 | 1,987 |\n| Current portion of long-term debt | 921 | 406 | 975 |\n| Customers’ deposits and advances | 780 | 711 | 654 |\n| Amounts due to customers on construction contracts | 158 | 342 | 229 |\n| Trade payables and related accounts | 3,840 | 3,792 | 3,383 |\n| Liabilities related to disposal groups held for sale | — | — | 1,349 |\n| Current income tax liabilities | 155 | 59 | 55 |\n| Other current liabilities | 1,926 | 1,651 | 1,625 |\n| Total current liabilities | 9,817 | 9,117 | 10,257 |\n| Total liabilities and shareholders’ equity | 22,941 | 28,417 | 35,188 |",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 62,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "| 9,817 | 9,117 | 10,257 |\n| Total liabilities and shareholders’ equity | 22,941 | 28,417 | 35,188 |\n\n[Figure: Exhibit 6: \n                        Jollof Inc. Selected Notes to Consolidated Financial Statements]\nNote 1. Summary of Significant Accounting Policies\n\n(a) Inventories and work in progress\n\nInventories and work in progress are valued at the lower of cost (including indirect production costs where applicable) or net realizable value. Net realizable value is the estimated sales revenue for a normal period of activity less expected completion and selling costs.\n\nNote 2. Principal uncertainties regarding the use of estimates\n\n(a) Valuation allowance for inventories and work in progress",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 63,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ainties regarding the use of estimates\n\n(a) Valuation allowance for inventories and work in progress\n\nInventories and work in progress are measured at the lower of cost or net realizable value. Valuation allowances for inventories and work in progress are calculated based on an analysis of foreseeable changes in demand, technology, or the market, in order to determine obsolete or excess inventories and work in progress.\n\nThe valuation allowances are accounted for in cost of sales or in restructuring costs, depending on the nature of the amounts concerned.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 64,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ed for in cost of sales or in restructuring costs, depending on the nature of the amounts concerned.\n\n| (millions of euros) | 31 December |\n| --- | --- |\n| 2017 | 2016 | 2015 |\n| Valuation allowance for inventories and work in progress on construction contracts | (549) | (432) | 318 |\n| Impact of inventory and work in progress write-downs on income (loss) before income tax related reduction of goodwill and discounted operations | (239) | (156) | (65) |\nNote 3. Inventories and work in progress\n\n(a) Analysis of net value",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 65,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "rations | (239) | (156) | (65) |\nNote 3. Inventories and work in progress\n\n(a) Analysis of net value\n\n| (millions of euros) | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| Raw materials and goods | 545 | 474 | 455 |\n| Work in progress excluding construction contracts | 816 | 805 | 632 |\n| Finished goods | 1,011 | 995 | 1,109 |\n| Gross value (excluding construction contracts) | 2,373 | 2,274 | 2,196 |\n| Valuation allowance | (528) | (396) | (298) |\n| Net value (excluding construction contracts) | 1,845 | 1,877 | 1,898 |\n| Work in progress on construction contracts, gross* | 184 | 228 | 291 |\n| Valuation allowance | (21) | (35) | (19) |\n| Work in progress on construction contracts, net | 163 | 193 | 272 |\n| Total, net | 2,008 | 2,071 | 2,170 |\n* Included in the amounts due from/to construction contracts.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 66,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "| Total, net | 2,008 | 2,071 | 2,170 |\n* Included in the amounts due from/to construction contracts.\n\n(b) Change in valuation allowance\n\n| (millions of euros) | 2017 | 2016 | 2015 |\n| --- | --- | --- | --- |\n| At 1 January | (432) | (318) | (355) |\n| (Additions)/reversals | (239) | (156) | (65) |\n| Utilization | 58 | 32 | 45 |\n| Changes in consolidation group |  |  | 45 |\n| Net effect of exchange rate changes and other changes | 63 | 10 | 12 |\n| At 31 December | (549) | (432) | (318) |\nRounding differences may result in totals that are slightly different from the sum and from corresponding numbers in the note.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 67,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "esult in totals that are slightly different from the sum and from corresponding numbers in the note.\n\n• Calculate Jollof’s inventory turnover, number of days of inventory on hand, gross profit margin, current ratio, debt-to-equity ratio, and return on total assets for 2017 and 2016 based on the numbers reported. Use an average for inventory and total asset amounts and year-end numbers for other ratio items. For debt, include only bonds and notes issued, long-term; other long-term debt; and current portion of long-term debt.\n\nSolution:\n\nThe financial ratios are as follows:",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 68,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "g-term debt; and current portion of long-term debt.\n\nSolution:\n\nThe financial ratios are as follows:\n\n|  | 2017 | 2016 |\n| --- | --- | --- |\n| Inventory turnover ratio | 5.05 | 5.38 |\n| Number of days of inventory on hand | 72.3 days | 67.8 days |\n| Gross profit margin | 34.1% | 32.1% |\n| Current ratio | 1.25 | 1.26 |\n| Debt-to-equity ratio | 0.98 | 0.43 |\n| Return on total assets | –16.9% | –9.2% |\nInventory turnover ratio = Cost of sales ÷ Average inventory\n\n2017 inventory turnover ratio = 5.05 = 9,400 ÷ [(1,845 + 1,877) ÷ 2]\n\n2016 inventory turnover ratio = 5.38 = 10,150 ÷ [(1,877 + 1,898) ÷ 2]\n\nNumber of days of inventory = 365 days ÷ Inventory turnover ratio\n\n2017 number of days of inventory = 72.3 days = 365 days ÷ 5.05\n\n2016 number of days of inventory = 67.8 days = 365 days ÷ 5.38",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 69,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "entory = 72.3 days = 365 days ÷ 5.05\n\n2016 number of days of inventory = 67.8 days = 365 days ÷ 5.38\n\nGross profit margin = Gross profit ÷ Total revenue\n\n2017 gross profit margin = 34.1% = 4,867 ÷ 14,267\n\n2016 gross profit margin = 32.1% = 4,795 ÷ 14,945\n\nCurrent ratio = Current assets ÷ Current liabilities\n\n2017 current ratio = 1.25 = 12,238 ÷ 9,817\n\n2016 current ratio = 1.26 = 11,504 ÷ 9,117\n\nDebt-to-equity ratio = Total debt ÷ Total shareholders’ equity\n\n2017 debt-to-equity ratio = 0.98 = (3,302 + 56 + 921) ÷ 4,388\n\n2016 debt-to-equity ratio = 0.43 = (3,794 + 40 + 406) ÷ 9,830\n\nReturn on assets = Net income ÷ Average total assets\n\n2017 return on assets = –16.9% = –4,345 ÷ [(22,941 + 28,417) ÷ 2]\n\n2016 return on assets = –9.2% = –2,921 ÷ [(28,417 + 35,188) ÷ 2]",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 70,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "= –4,345 ÷ [(22,941 + 28,417) ÷ 2]\n\n2016 return on assets = –9.2% = –2,921 ÷ [(28,417 + 35,188) ÷ 2]\n\n• Based on the answer to question 1, comment on the changes from 2016 to 2017.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 71,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "188) ÷ 2]\n\n• Based on the answer to question 1, comment on the changes from 2016 to 2017.\n\nSolution:\n\nFrom 2016 to 2017, the inventory turnover ratio declined and the number of days of inventory increased by 4.5 days. Jollof appears to be managing inventory less efficiently. The gross profit margin improved by 2.0 percent, from 32.1 percent in 2016 to 34.1 percent in 2017. The current ratio is relatively unchanged from 2016 to 2017. The debt-to-equity ratio has risen significantly in 2017 compared to 2016. Although Jollof’s total debt has been relatively stable during this time period, the company’s equity has been declining rapidly because of the cumulative effect of its net losses on retained earnings.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 72,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "has been declining rapidly because of the cumulative effect of its net losses on retained earnings.\n\nThe return on assets is negative and deteriorated in 2017 compared to 2016. A larger net loss and lower total assets in 2017 resulted in a higher negative return on assets. The analyst should investigate the underlying reasons for the sharp decline in Jollof’s return on assets. From Exhibit 4, it is apparent that Jollof’s gross profit margins were insufficient to cover the administrative and selling expenses and research and development costs in 2016 and 2017. Large restructuring costs and asset impairment losses contributed to the loss from operating activities in both 2016 and 2017.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 73,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "and asset impairment losses contributed to the loss from operating activities in both 2016 and 2017.\n\n• If Jollof had used the weighted average cost method instead of the FIFO method during 2017, 2016, and 2015, what would be the effect on Jollof’s reported cost of sales and inventory carrying amounts? What would be the directional impact on the financial ratios that were calculated for Jollof in Question 1?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 74,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "directional impact on the financial ratios that were calculated for Jollof in Question 1?\n\nSolution:\n\nIf inventory replacement costs were increasing during 2015, 2016, and 2017 (and inventory quantity levels were stable or increasing), Jollof’s cost of sales would have been higher and its gross profit margin would have been lower under the weighted average cost inventory method than what was reported under the FIFO method (assuming no inventory write-downs that otherwise would neutralize the differences between the inventory valuation methods). FIFO allocates the oldest inventory costs to cost of sales; the reported cost of sales would be lower under FIFO given increasing inventory costs. Inventory carrying amounts would be higher under the FIFO method than under the weighted average cost method because the more recently purchased inventory items would be included in inventory at their higher costs (again assuming no inventory write-downs that otherwise would neutralize the differences between the inventory valuation methods). Consequently, Jollof’s reported gross profit, net income, and retained earnings would also be higher for those years under the FIFO method.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 75,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "rofit, net income, and retained earnings would also be higher for those years under the FIFO method.\n\nThe effects on ratios are as follows:\n\n• The inventory turnover ratios would all be higher under the weighted average cost method because the numerator (cost of sales) would be higher and the denominator (inventory) would be lower than what was reported by Jollof under the FIFO method.\n\n• The number of days of inventory would be lower under the weighted average cost method because the inventory turnover ratios would be higher.\n\n• The gross profit margin ratios would all be lower under the weighted average cost method because cost of sales would be higher under the weighted average cost method than under the FIFO method.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 76,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "use cost of sales would be higher under the weighted average cost method than under the FIFO method.\n\n• The current ratios would all be lower under the weighted average cost method because inventory carrying values would be lower than under the FIFO method (current liabilities would be the same under both methods).",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 77,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "ould be lower than under the FIFO method (current liabilities would be the same under both methods).\n\n• The return-on-assets ratios would all be lower under the weighted average cost method because the incremental profit added to the numerator (net income) has a greater impact than the incremental increase to the denominator (total assets). By way of example, assume that a company has EUR3 million in net income and EUR100 million in total assets using the weighted average cost method. If the company reports another EUR1 million in net income by using FIFO instead of weighted average cost, it would then also report an additional EUR1 million in total assets (after tax). Based on this example, the return on assets is 3.00 percent (EUR3/EUR100) under the weighted average cost method and 3.96 percent (EUR4/EUR101) under the FIFO method.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 78,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "EUR100) under the weighted average cost method and 3.96 percent (EUR4/EUR101) under the FIFO method.\n\n• The debt-to-equity ratios would all be higher under the weighted average cost method because retained earnings would be lower than under the FIFO method (again assuming no inventory write-downs that otherwise would neutralize the differences between the inventory valuation methods).",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 79,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  },
+  {
+    "text": "rite-downs that otherwise would neutralize the differences between the inventory valuation methods).\n\n• Conversely, if inventory replacement costs were decreasing during 2015, 2016, and 2017 (and inventory quantity levels were stable or increasing), Jollof’s cost of sales would have been lower and its gross profit and inventory would have been higher under the weighted average cost method than were reported under the FIFO method (assuming no inventory write-downs that otherwise would neutralize the differences between the inventory valuation methods). As a result, the ratio assessment that was performed above would result in directly opposite conclusions.",
+    "sectionPath": "Learning Outcome > 4.2. Inventory Ratios > Single Company Illustration",
+    "chunkIndex": 80,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories"
+  }
+]

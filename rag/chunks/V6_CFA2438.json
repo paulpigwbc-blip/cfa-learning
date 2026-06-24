@@ -1,0 +1,587 @@
+[
+  {
+    "text": "Prior lessons covered pricing, yields, and spreads for bonds with fixed coupon rates and times-to-maturity of one year or longer. The next two lessons broaden the discussion to include instruments with variable rather than fixed coupons, known as floating-rate instruments, and those with original maturities of one year or less, known as money market instruments. Both types of instrument are important for investors and issuers. Floating-rate instruments, by adjusting cash flows to changes in interest rates, bear less price risk than fixed-rate instruments and are used to hedge certain exposures and to match asset and liability cash flows. Most loans are floating-rate instruments. Money market instruments are a significant source of short-term financing for many types of issuers. A short time-to-maturity means that investors can reinvest and issuers can refinance relatively quickly, which reduces interest rate risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "vestors can reinvest and issuers can refinance relatively quickly, which reduces interest rate risk.\n\nMost of the examples and exhibits used throughout the reading can be downloaded as a Microsoft Excel workbook. Each worksheet in the workbook is labeled with the corresponding example or exhibit number in the text.\n\n[Figure: Learning Module Overview]\n\n• A floating-rate instrument is a debt instrument with interest determined by an observed market reference rate (MRR) plus a quoted margin. Interest payments are reset, capturing any change in the MRR, on predetermined dates.\n\n• The quoted margin is a specified spread over or under the reference rate. The required margin, also known as the discount margin, is the spread required by investors.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "e rate. The required margin, also known as the discount margin, is the spread required by investors.\n\n• The required margin reflects “bottom-up” or issuer- and security-specific risks and is analogous to a yield spread for a fixed-rate bond discussed in prior lessons. If a floater trades at par, the quoted and required margins are equal.\n\n• Money market instruments have original maturities of one year or less and are quoted using different conventions from those of longer-dated securities. Quotes are made on a discount rate or add-on rate basis.\n\n• Money market discount rates are interest income divided by the face value (maturity value). They understate the investor’s rate of return if the purchase price is below the face value and vice versa.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "derstate the investor’s rate of return if the purchase price is below the face value and vice versa.\n\n• Conventional money market measures can be converted to enhance comparability to longer-term securities.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of the learning module.\n\n• The following information relates to three floating-rate notes (FRNs) issued at par value that have the three-month MRR as their reference rate. \n\n| Floating-Rate Note | Quoted Margin | Discount Margin |\n| --- | --- | --- |\n| FRN 1 | 140 bps | 128 bps |\n| FRN 2 | 145 bps | 145 bps |\n| FRN 3 | 150 bps | 165 bps |\nBased on the information provided, identify which FRN will be priced at a discount on the next reset date.\n\n• FRN 1",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "formation provided, identify which FRN will be priced at a discount on the next reset date.\n\n• FRN 1\n\n• FRN 2\n\n• FRN 3\n\nSolution:\n\nC is correct. FRN 3 will be priced at a discount on the next reset date since its quoted margin of 150 bps is less than its discount margin of 165 bps. The discount amount is the present value of the deficient future interest payments of 15 bps per quarter (150 bps – 165 bps).\n\nB is incorrect because FRN 2 will be priced at par value on the next reset date since its quoted margin is equal to its discount margin.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "priced at par value on the next reset date since its quoted margin is equal to its discount margin.\n\nA is incorrect because FRN 1 will be priced at a premium because its quoted margin of 140 bps is greater than its discount margin of 128 bps. The premium amount is the present value of the extra, or “excess,” interest payments of 12 bps each quarter (140 bps – 128 bps).\n\n• On a reset date, if the required margin falls to 30 bps because of a change in the issuer’s credit risk, an FRN that has a quoted margin of 50 bps will be priced at a: \n\n• discount.\n\n• premium.\n\n• discount or premium, depending on its duration.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "priced at a: \n\n• discount.\n\n• premium.\n\n• discount or premium, depending on its duration.\n\nSolution:\n\nB is correct. The required margin reflects the credit risk of the issuer. It declined, meaning that the credit risk of the issuer improved; in other words, the market demands a lower spread. The required margin is below the quoted margin, so this floater will be priced at a premium.\n\n• A 365-day year bank certificate of deposit has an initial principal amount of USD96.5 million and a redemption amount due at maturity of USD100 million. The number of days between settlement and maturity is 270. The add-on rate of the certificate of deposit is closest to: \n\n• 3.63%.\n\n• 4.82%.\n\n• 4.90%.\n\nSolution:\n\nC is correct. The add-on rate is closest to 4.90%. The add-on rate is calculated as",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "90%.\n\nSolution:\n\nC is correct. The add-on rate is closest to 4.90%. The add-on rate is calculated as\n\n $[(AOR=(Y e a r)/(D a y s)×(F V − P V)/(P V).); (); (AOR=(365)/(270)×(100 − 96.5)/(96.5).); (); (AOR=0.04903=4.90%.)]$ \n\n• A 90-day commercial paper instrument is quoted at a discount rate of 0.120%, assuming a 360-day year. Given that the price of the instrument is paid 100 per face value, its bond equivalent yield rate is closest to: \n\n• 0.107%.\n\n• 0.120%.\n\n• 0.135%.\n\nSolution:\n\nB is correct. The bond equivalent yield is closest to 0.120%. First, we need to calculate the price of the instrument. Then, we can calculate the AOR or its bond equivalent yield.\n\nThe price (PV) of the commercial paper instrument is",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "alculate the AOR or its bond equivalent yield.\n\nThe price (PV) of the commercial paper instrument is\n\n $[(PV=FV×(1−(D a y s)/(Y e a r)×DR).); (); (PV=100×(1−(90)/(360)×0.0012).); (); (PV=99.97.)]$ \n\nPV is used to calculate the add-on rate or bond equivalent yield:\n\n $[(AOR=(Y e a r)/(D a y s)×(F V − P V)/(P V).); (); (AOR=(360)/(90)×(100 − 99.97)/(99.97).); (); (AOR=0.0012=0.12%.)]$ \n\n• A fixed-income analyst is evaluating two instruments: \n\n• A 180-day Thai bank certificate of deposit (CD) quoted at a discount rate of 5.95%, assuming a 360-day year and a bond equivalent yield of 6.218%\n\n• A 180-day Thai corporate commercial paper (CP) quoted as an add-on rate of 6.10%, assuming a 365-day year and a bond equivalent yield of 6.100%.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "P) quoted as an add-on rate of 6.10%, assuming a 365-day year and a bond equivalent yield of 6.100%.\n\nAssuming the six-month Thai T-bill is quoted at 4.36%, which instrument most likely has higher credit risk?\n\nSolution:\n\nThe Thai CD. The spreads over the Thai T-bill for the CD and CP are 186 bps and 174 bps, respectively. We use the bond equivalent yield measure to compare the return of each instrument and derive the spread of each one over the Thai T-bill.\n\nThe Thai bank CD has a spread of\n\n6.218% – 4.36% = 186 bps.\n\nAnd the Thai corporate CP has a spread of\n\n6.10% – 4.36% = 174 bps.\n\nTherefore, the Thai bank CD has a higher credit risk than the Thai corporate CP.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret yield spread measures for floating-rate instruments",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "Floating-rate instruments, including floating-rate notes (FRNs or floaters) and most loans, are different from fixed-rate bonds. Rather than fixed coupon payments, they vary from period to period depending on the current level of a reference interest rate. The intent is to both automatically adjust a borrower’s base rate to market conditions and offer an investor or lender less price risk when market interest rates fluctuate. In principle, a floater has a stable price even in a period of volatile interest rates because cash flows adjust with changes in interest rates. With a traditional fixed-income security, constant future cash flows result in price changes in response to interest rate volatility.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ecurity, constant future cash flows result in price changes in response to interest rate volatility.\n\nExhibit 1 shows the term sheet for four-year FRNs issued by Antelas AG, the German emerging technology company focused on manufacturing process design, introduced in an earlier lesson.\n\n[Figure: Exhibit 1: Antelas AG Floating-Rate Note Issue]",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "s design, introduced in an earlier lesson.\n\n[Figure: Exhibit 1: Antelas AG Floating-Rate Note Issue]\n\n| Antelas AG Four-Year Floating-Rate Notes (the “Notes”) Prospectus Summary |\n| --- |\n| Issuer: | Antelas AG |\n| Settlement Date: | [T + 5 Business Days] |\n| Maturity Date: | [Four Years from Settlement Date] |\n| Principal Amount: | EUR250 million |\n| Interest: Interest Payment: | MRR plus 250 bps p.a.MRR is reset quarterly and interest is paid quarterlyCommencing three months from [Settlement Date] to be paid quarterly with final payment on [Maturity Date] |\n| Seniority: | The Notes are secured and unsubordinated obligations of Antelas AG and will rank pari passu with all other secured and unsubordinated indebtedness |\n| Business Days: | Frankfurt |\nNotice how the interest is stated “MRR plus 250 bps p.a.” The market reference rate (MRR) on an FRN or loan usually is a short-term money market rate. Typically, the reference rate is determined at the beginning of the period, and the interest payment is made at the end of the period. This payment structure is called “in arrears.” The most common day-count conventions for calculating accrued interest on floaters are actual/360 and actual/365. For the Antelas FRN, the MRR is reset quarterly and interest is paid quarterly.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "/360 and actual/365. For the Antelas FRN, the MRR is reset quarterly and interest is paid quarterly.\n\nFor most FRNs and loans, a specified spread is added to or subtracted from the market reference rate. For the Antelas FRN, the spread over the MRR is 250 bps, and this is known as the quoted margin on the FRN. The role of the quoted margin is to compensate the investor for the difference in the credit risk of the issuer and that implied by the reference rate. Firms with very low credit risk may be able to obtain a negative quoted margin.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "the reference rate. Firms with very low credit risk may be able to obtain a negative quoted margin.\n\nThe required margin is the yield spread over or under the reference rate such that the FRN is priced at par value on a rate reset date. It is determined by the market. Suppose that a floater is issued at par value and pays MRR plus 0.50%. The quoted margin is 50 bps. If there is no change in the credit risk of the issuer, the required margin remains at 50 bps. On each quarterly reset date, the floater will be priced at par value. Between coupon dates, its flat price will be at a premium or discount to par value if MRR goes, respectively, down or up. However, if the required margin continues to be the same as the quoted margin, the flat price is “pulled to par” as the next reset date nears. At the reset date, any change in MRR is included in the interest payment for the next period.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "nears. At the reset date, any change in MRR is included in the interest payment for the next period.\n\nChanges in the required margin usually come from changes in the issuer’s credit risk. Changes in liquidity or tax status can also affect the required margin. Note that these are the same factors that affect the yield spread for fixed-rate bonds. Suppose that on a reset date, the required margin increases to 75 bps because of a downgrade in the issuer’s credit rating. If the quoted margin is 50 bps, the issuer now pays its investors a “deficient” interest payment. This FRN will be priced at a discount below par value. The amount of the discount is the present value of the deficient future cash flows. That annuity is 25 bps per period for the remaining life of the bond. It is the difference between the required and quoted margins. If the required margin instead fell to 40 bps, perhaps from a decrease in the issuer’s credit risk, the FRN would be priced at a premium. The amount of the premium is the present value of the 10 bp annuity for the “excess” interest payment each period.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "the premium is the present value of the 10 bp annuity for the “excess” interest payment each period.\n\nFixed-rate and floating-rate bonds are essentially the same with respect to changes in credit risk. With fixed-rate bonds, the premium or discount arises from a difference in the fixed coupon rate and the required yield-to-maturity. With floating-rate bonds, the premium or discount arises from a difference in the fixed quoted margin and the required margin. However, fixed-rate and floating-rate bonds are very different with respect to changes in benchmark interest rates.\n\nThe valuation of a floating-rate note requires a pricing model. Recall that the price for a fixed-rate bond given a market discount rate r and a coupon per period PMT is",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "l that the price for a fixed-rate bond given a market discount rate r and a coupon per period PMT is\n\n $P V = (P M T)/(( 1 + r )^1) + (P M T)/(( 1 + r )^2) + ... + (P M T + F V)/(( 1 + r )^N) .$ \n\nFor an FRN, PMT is a function of the MRR and the quoted margin and r is a function of the MRR and the discount margin. We can use this intuition to derive Equation 1, a simplified FRN pricing model.\n\nEquation 1 \n\n $P V = ((( M R R + Q M ) × F V)/(m))/(( 1 + (M R R + D M)/(m) )^1) + ((( M R R + Q M ) × F V)/(m))/(( 1 + (M R R + D M)/(m) )^2) + ... + ((( M R R + Q M ) × F V)/(m) + F V)/(( 1 + (M R R + D M)/(m) )^N) ,$ \n\nwhere\n\nPV = present value, or the price of the floating-rate note\n\nMRR = the market reference rate, stated as an annual percentage rate (it is sometimes known generically as Index)",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ket reference rate, stated as an annual percentage rate (it is sometimes known generically as Index)\n\nQM = the quoted margin, stated as an annual percentage rate\n\nFV = the future value paid at maturity, or the par value of the bond\n\nm = the periodicity of the floating-rate note, the number of payment periods per year\n\nDM = the discount margin = required margin stated as an annual percentage rate\n\nN = the number of evenly spaced periods to maturity\n\nNotice that in Equation 1, because we are using annual rates for MRR, QM, and DM, we must divide by m periods in the year.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "n 1, because we are using annual rates for MRR, QM, and DM, we must divide by m periods in the year.\n\nThis is a simplified model for several reasons. First, PV is as of a rate reset date when there are N evenly spaced periods to maturity. There is no accrued interest, so the flat price is the full price. Second, the model assumes a 30/360 day-count convention, to make sure the periodicity, m, is an integer. However, in practice, most floaters use actual/360 day counts. Third, and most important, the same MRR is used for all cash flows. More complex FRN pricing models use projected future rates in the numerators and spot rates in the denominators. Therefore, the calculation for DM depends on the simplifying assumptions in the pricing model.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "tors. Therefore, the calculation for DM depends on the simplifying assumptions in the pricing model.\n\nSuppose that we are pricing a two-year, semi-annual FRN that pays MRR plus 0.50%. Assume MRR is 1.25% and the yield spread required by investors is 40 bps. For Equation 1, we have the following inputs:\n\nMRR = 0.0125,\n\nQM = 0.0050,\n\nFV = 100,\n\nm = 2,\n\nDM = 0.0040, and\n\nN = 4.\n\nUsing Equation 1 for N = 4, the FRN is priced at 100.196 per 100 of par value. This floater is priced at a premium above par value because the quoted margin is greater than the discount margin.\n\n $P V = ((( M R R + Q M ) × F V)/(m))/(( 1 + (M R R + D M)/(m) )^1) + ((( M R R + Q M ) × F V)/(m))/(( 1 + (M R R + D M)/(m) )^2) + ... + ((( M R R + Q M ) × F V)/(m) + F V)/(( 1 + (M R R + D M)/(m) )^N) .$",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "(M R R + D M)/(m) )^2) + ... + ((( M R R + Q M ) × F V)/(m) + F V)/(( 1 + (M R R + D M)/(m) )^N) .$\n\n $P V = ((( 0.0125 + 0.0050 ) × 100)/(2))/(( 1 + (0.0125 + 0.0040)/(2) )^1) + ((( 0.0125 + 0.0050 ) × 100)/(2))/(( 1 + (0.0125 + 0.0040)/(2) )^2) + ((( 0.0125 + 0.0050 ) × 100)/(2))/(( 1 + (0.0125 + 0.0040)/(2) )^3) + ((( 0.0125 + 0.0050 ) × 100)/(2) + 100)/(( 1 + (0.0125 + 0.0040)/(2) )^4)$ \n\nPV = 100.196\n\nIf we have the market price of an FRN, we can also use Equation 1 to estimate the discount margin. Suppose that a two-year FRN pays MRR plus 0.75% on a semiannual basis. Currently, MRR is 1.10% and the price of the floater is 95.50 per 100 of par value, a discount to par, because of worsening credit risk. For Equation 1, we have the following inputs:\n\nPV = 95.50,\n\nMRR = 0.0110,",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "of worsening credit risk. For Equation 1, we have the following inputs:\n\nPV = 95.50,\n\nMRR = 0.0110,\n\nQM = 0.0075,\n\nFV = 100,\n\nm = 2, and\n\nN = 4.\n\nUsing the Solver add-in for Microsoft Excel, we find DM = 3.12%, or 312 bps, by setting the price (sum of present values of cash flows) equal to 95.50 as the objective and DM as the change variable. Please see the candidate learning ecosystem online for a spreadsheet demonstrating the calculation in the downloadable Excel workbook.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ecosystem online for a spreadsheet demonstrating the calculation in the downloadable Excel workbook.\n\nIf this FRN was issued at par value, investors required at that time a spread of only 75 bps over MRR. Now, after the credit downgrade, investors require an estimated discount margin of 312 bps. The floater trades at a discount because the quoted margin remains fixed at 75 bps, so is “deficient” by 237 bps (312-75) per period The discount margin is an estimate because it is based on a simplified FRN pricing model.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "per period The discount margin is an estimate because it is based on a simplified FRN pricing model.\n\nThe FRN pricing model in Equation 1 similarly applies to adjustable-rate loans made by banks and other fixed-income instruments based on MRR. Because a significant portion of bank funding comes from short-term deposits and other floating-rate sources, banks prefer to make floating-rate loans to businesses and individuals, as opposed to fixed-rate loans, to help maintain a match between assets and liabilities on the balance sheet.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "Suppose that the MRR for the Antelas AG four-year floating-rate note is on a three-month basis and the quoted margin is 250 bps. The floater is priced at 97 per 100 of par value. Calculate the discount margin for the floater assuming that three-month MRR is constant at –0.55%. Assume a 30/360 day-count convention and evenly spaced periods.\n\nSolution:\n\nWe can use the Solver add-in in Microsoft Excel to quickly solve for DM = 3.29%, or 329 bps, in the same manner as in the prior example. Please see the candidate learning ecosystem online for a spreadsheet demonstrating the calculation in the downloadable Excel workbook.\n\nAlternatively, we can use the RATE function in Microsoft Excel, Google Sheets, or a financial calculator by first solving for PMT, the numerators in Equation 1.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "el, Google Sheets, or a financial calculator by first solving for PMT, the numerators in Equation 1.\n\n $P M T = (( M R R + Q M ) × F V)/(m) .$ \n\n $P M T = (( − 0.0055 + 0.0250 ) × 100)/(4) .$ \n\n $P M T = 0.4875.$ \n\nThen, using PV = –97, FV = 100, PMT = 0.4875, and N = 16, we can solve for the discount rate per period of 0.686122%. We use this to solve for DM.\n\n $r = (M R R + D M)/(m) .$ \n\n $0.00686122 = (− 0.0055 + D M)/(4) .$ \n\n $D M = 0.0329 = 3.29 % .$ \n\nThe quoted margin is 250 bps over the reference rate. Using the simplified FRN pricing model, the discount margin (the spread investors require for the floater to be priced at par) is 329 bps.\n\n[Figure: Question Set]\n\n• Fill in the blanks using one of the words in each set of parentheses:",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ps.\n\n[Figure: Question Set]\n\n• Fill in the blanks using one of the words in each set of parentheses:\n\nFloaters with longer reset periods may be __________ (more, less) exposed to interest rate and price volatility.\n\nThe __________ (shorter, longer) the reset period, the more a floater will behave similarly to a short-dated fixed-rate security and the __________ (less, more) its price will potentially fluctuate.\n\nSolution:\n\nFloaters with longer reset periods may be more exposed to interest rate and price volatility. The longer the reset period, the more a floater will behave similarly to a short-dated fixed-rate security and the more its price will potentially fluctuate.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ve similarly to a short-dated fixed-rate security and the more its price will potentially fluctuate.\n\n• For a five-year floating-rate security, if market interest rates change by 0.5%, the change in the price of the security will most likely be: \n\n• zero.\n\n• like an otherwise identical fixed-rate security.\n\n• related to the security’s coupon reset frequency.\n\nSolution:\n\nC is correct. The interest rate sensitivity of a floating-rate security comes typically from the time remaining until its next coupon reset date.\n\nA is incorrect: when the interest rates changes, the discount rate of the floating rate security also changes, changing the present value of the security when discounting the cashflows.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "te security also changes, changing the present value of the security when discounting the cashflows.\n\nB is incorrect: with a fixed-rate security, interest rates changes affect the price more than an identical (same-term) floating-rate security, due to its fixed coupon payments and a higher duration.\n\n• Identify the relationship between required margin and a floater’s price at the reset date: \n\n| 1. Required margin > Quoted margin | A. Floater priced at par |\n| --- | --- |\n| 2. Required margin = Quoted margin | B. Floater priced at a discount |\n| 3. Required margin < Quoted margin | C. Floater priced at a premium |\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ed at a discount |\n| 3. Required margin < Quoted margin | C. Floater priced at a premium |\nSolution:\n\n| 1. Required margin > Quoted margin | B. Floater priced at a discount |\n| --- | --- |\n| 2. Required margin = Quoted margin | A. Floater priced at par |\n| 3. Required margin < Quoted margin | C. Floater priced at a premium |\nFor Required margin > Quoted margin, B is correct. Changes in the required margin usually come from changes in the issuer’s credit risk. If the required margin increases and is above the quoted margin at the reset date, the floater pays a “deficient” interest payment. The floater will be priced at a discount below par value.",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "oater pays a “deficient” interest payment. The floater will be priced at a discount below par value.\n\nFor Required margin = Quoted margin, A is correct. If the required margin continues to be the same as the quoted margin, the flat price is “pulled to par” as the next reset date nears.\n\nFor Required margin < Quoted margin, C is correct. If the required margin decreases and is below the quoted margin, the floater will be priced at a premium.\n\n• A two-year Italian floating-rate note pays three-month Euribor of –0.50% plus 250 bp. The floater is priced at 99 per 100 of par value. Assuming the 30/360 day-count convention and evenly spaced periods, the discount margin for the floater is closest to: \n\n• 201 bps.\n\n• 251 bps.\n\n• 300 bps.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": ", the discount margin for the floater is closest to: \n\n• 201 bps.\n\n• 251 bps.\n\n• 300 bps.\n\nSolution:\n\nC is correct. The discount margin for the floater is closest to 300 bps. Using the information provided, the periodic PMT is equal to\n\n $(( M R R + Q M ) × F V)/(m) = (( − 0.005 + 0.0025 ) × 100)/(4) = 0.5.$ \n\nUsing the RATE function in Microsoft Excel, Google Sheets, or a financial calculator using PV = –99, FV = 100, PMT = 0.5, and N = 8, we solve for the discount rate per period of 0.628562%. The discount margin can be estimated by solving for DM:\n\n $r = (M R R + D M)/(m) .$ \n\n $0.00628562 = (− 0.005 + D M)/(4) .$ \n\n $D M = 0.03014 = 3.014 % .$",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "$r = (M R R + D M)/(m) .$ \n\n $0.00628562 = (− 0.005 + D M)/(4) .$ \n\n $D M = 0.03014 = 3.014 % .$\n\n• The Antelas AG four-year floating-rate note pays three-month MRR of –0.55% plus 250 bps. The floater is priced at 102 per 100 of par value. Assuming the 30/360 day-count convention and evenly spaced periods, calculate the discount margin for the floating-rate note. \n\nSolution:\n\nThe estimated discount margin is 199 bps.\n\nUsing the information provided, the periodic PMT is equal to\n\n $(( M R R + Q M ) × F V)/(m) = (( − 0.0055 + 0.025 ) × 100)/(4) = 0.4875.$",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "riodic PMT is equal to\n\n $(( M R R + Q M ) × F V)/(m) = (( − 0.0055 + 0.025 ) × 100)/(4) = 0.4875.$\n\nUsing the RATE function in Microsoft Excel, Google Sheets, or a financial calculator using PV = –102, FV = 100, PMT = 0.4875, and N = 16, we solve for the discount rate per period of 0.358655%. The discount margin can then be estimated by solving for DM:\n\n $r = (M R R + D M)/(m) .$ \n\n $0.00358655 = (− 0.0055 + D M)/(4) .$ \n\n $D M = 0.019846 = 1.99 % .$",
+    "sectionPath": "Learning Outcome > 2.1. Yield and Yield Spread Measures for Floating-Rate Instruments > Calculating the Discount Margin for a Floating-Rate Note",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret yield measures for money market instruments\nMoney market instruments are debt securities with original maturities of one year or less. There are many types, including overnight sale and repurchase agreements (repos), bank certificates of deposit, commercial paper, Treasury bills (government securities issued with a maturity of one year or less), bankers’ acceptances, and time deposits based on market reference rates. There are mutual funds that invest solely in eligible money market securities, known as money market mutual funds, which are sometimes considered as an alternative to bank deposits.\n\nThere are several important differences in yield measures quoted for money market instruments versus bonds:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "re several important differences in yield measures quoted for money market instruments versus bonds:\n\n• Bond yields-to-maturity are annualized and compounded. Yield measures in the money market are annualized but not compounded; the return on a money market instrument is stated on a simple interest basis.\n\n• Bond yields-to-maturity usually are stated for a common periodicity for all times-to-maturity. Money market instruments with different times-to-maturity have different periodicities for the annual rate.\n\n• Bond yields-to-maturity can be calculated using standard time-value-of-money analysis. Money market instruments are often quoted using non-standard interest rates and require different pricing equations than those used for bonds.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "using non-standard interest rates and require different pricing equations than those used for bonds.\n\nIn general, quoted money market rates are either discount rates or add-on rates. Although market conventions vary around the world, commercial paper, Treasury bills, and bankers’ acceptances often are quoted on a discount rate basis. Bank certificates of deposit, repos, and market reference rate indexes are quoted on an add-on rate basis. While discount rate usually means “interest rate used to calculate a present value,” in the money market, the discount rate involves an instrument for which interest is included in the face value of the instrument. An add-on rate, in contrast, involves interest that is added to the principal or investment amount. Some examples will clarify this point.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "interest that is added to the principal or investment amount. Some examples will clarify this point.\n\nEquation 2 is the pricing formula for money market instruments quoted on a discount rate basis.\n\nEquation 2 \n\n $P V = F V × ( 1 − (Days)/(Year) × D R ) ,$ \n\nwhere\n\nPV = present value, or the price of the money market instrument\n\nFV = the future value paid at maturity, or the face value of the money market instrument\n\nDays = the number of days between settlement and maturity\n\nYear = the number of days in the year\n\nDR = the discount rate, stated as an annual percentage rate\n\nSuppose that a 91-day Indian Treasury bill (T-bill) with a face value of INR10 million is quoted at a discount rate of 3.45% for an assumed 360-day year. The price of the Indian rupee T-bill is INR9,912,792.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "unt rate of 3.45% for an assumed 360-day year. The price of the Indian rupee T-bill is INR9,912,792.\n\n $P V = F V × ( 1 − (Days)/(Year) × D R ) .$ \n\n $P V = 10,000,000 × ( 1 − (91)/(360) × 0.0345 ) .$ \n\n $P V = 9,912 , 791.67.$ \n\nThe unique characteristics of a money market discount rate can be examined with Equation 3, which transforms Equation 2 algebraically to isolate the DR term.\n\nEquation 3 \n\n $D R = (Year)/(Days) × (( F V − P V ))/(F V) .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "lgebraically to isolate the DR term.\n\nEquation 3 \n\n $D R = (Year)/(Days) × (( F V − P V ))/(F V) .$\n\nThe first term, Year/Days, is the periodicity of the annual rate. The second term reveals the odd character of a money market discount rate. The numerator, FV – PV, is the interest earned on the rupee T-bill, INR87,208 (= 10,000,000 – 9,912,792), over the 91 days to maturity. However, the denominator is FV, not PV. In theory, an interest rate is the amount earned divided by the investment amount (PV), not the maturity value (FV), which includes the earnings. Therefore, by design, a money market discount rate understates the rate of return to the investor, and it understates the cost of borrowed funds to the issuer. That is because PV is less than FV if DR is greater than zero.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "cost of borrowed funds to the issuer. That is because PV is less than FV if DR is greater than zero.\n\nEquation 4 is the pricing formula for money market instruments quoted on an add-on rate basis.\n\nEquation 4 \n\n $P V = (F V)/(( 1 + (Days)/(Year) × A O R )) ,$ \n\nwhere\n\nPV = present value, the principal amount, or the price of the money market instrument\n\nFV = the future value, or the redemption amount paid at maturity including interest\n\nDays = the number of days between settlement and maturity\n\nYear = the number of days in the year\n\nAOR = the add-on rate, stated as an annual percentage rate\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "Commercial Finance Partners AG (CFP Bank) issues 90-day certificates of deposit (CDs) to fund its floating-rate loans made to customers. The objective is to maintain a match between the bank’s assets (floating-rate loans) and its funding sources. The quoted add-on rate for its 90-day CD is 0.12%, assuming a 365-day year. If the initial principal amount is EUR20 million, the redemption amount due at maturity is found by rearranging Equation 4 and entering PV = 20,000,000, Days = 90, Year = 365, and AOR = 0.0012.\n\n $F V = 20,000,000 + ( 20,000,000 × (90)/(365) × 0.0012 ) .$ \n\n $F V = 20,005,918 .$",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "AOR = 0.0012.\n\n $F V = 20,000,000 + ( 20,000,000 × (90)/(365) × 0.0012 ) .$ \n\n $F V = 20,005,918 .$\n\nAt maturity, CFP Bank pays EUR20,005,918, the principal of EUR20,000,000 plus interest of EUR5,918. The interest is calculated as the principal times the fraction of the year times the annual add-on rate. It is added to the principal to determine the redemption amount.\n\nSuppose that after 45 days, the CD investor sells the CD to a dealer. At that time, the quoted add-on rate for a 45-day CD is 0.06%. The sale price for the CD can be calculated using Equation 4 for FV = 20,004,918, Days = 45, Year = 365, and AOR = 0.0012. The sale price is EUR20,002,958.\n\n $P V = (F V)/(( 1 + (Days)/(Year) × A O R )) .$ \n\n $P V = (20,005,918)/(( 1 + (45)/(365) × 0.0006 )) .$ \n\n $P V = 20,003 , 438.$",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ear) × A O R )) .$ \n\n $P V = (20,005,918)/(( 1 + (45)/(365) × 0.0006 )) .$ \n\n $P V = 20,003 , 438.$\n\nThe characteristics of an add-on rate can be examined with Equation 5, which transforms Equation 4 algebraically to isolate the AOR term.\n\nEquation 5 \n\n $A O R = (Year)/(Days) × (F V − P V)/(P V) .$ \n\nThe first term, Year/Days, is the periodicity of the annual rate. The second term is the interest earned (FV – PV) divided by the amount invested (PV).\n\nCFP Bank’s rate of return on its 45-day investment in the certificates of deposit can be calculated with Equation 5.\n\n $A O R = (Year)/(Days) × (F V − P V)/(P V) .$ \n\n $A O R = (365)/(45) × (20,002,958 − 20,000,000)/(20,000,000) .$ \n\n $A O R = 0.0012.$",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "V)/(P V) .$ \n\n $A O R = (365)/(45) × (20,002,958 − 20,000,000)/(20,000,000) .$ \n\n $A O R = 0.0012.$\n\nThe rate of return, stated on a 365-day add-on rate basis, is 0.12%. This result is an annual rate for a periodicity of 8.11 (= 365/45). Implicitly, this assumes that the investment can be replicated 8.11 times over the year.",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "(= 365/45). Implicitly, this assumes that the investment can be replicated 8.11 times over the year.\n\nInvestment analysis is more challenging for money market securities because (1) some instruments are quoted on a discount rate basis while others on an add-on rate basis and (2) some assume a 360-day year and others use a 365-day year. Another difference is that the “amount” of a money market instrument quoted by traders on a discount rate basis typically is the face value paid at maturity. However, the “amount” when quoted on an add-on rate basis usually is the price at issuance. Exhibit 2 summarizes these conventions.\n\n[Figure: Exhibit 2: Summary of Money Market Yield Measures]",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "Exhibit 2 summarizes these conventions.\n\n[Figure: Exhibit 2: Summary of Money Market Yield Measures]\n\n| Conventions and Instruments | Description |\n| --- | --- |\n| Quote Basis | Discount Rate (DR) | Add-on Rate (AOR) |\n| Equation | DR = (Year/Days) × [(FV – PV)/FV]. | AOR = (Year/Days) × [(FV – PV)/PV]. |\n| Quoted Amount | Face Value at Maturity (FV) | Price at Issuance (PV) |\n| Typical Instruments | Commercial Paper, Treasury Bills, Bankers’ Acceptances | Bank Certificates of Deposit, Repurchase Agreements (Repos), Market Reference Rates (MRRs) |\nTo make money market investment decisions, it is essential to compare instruments on a common basis. The following example illustrates this point.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "Suppose that an investor is comparing the following two money market instruments. Which offers the higher expected rate of return, assuming that credit risks are the same?\n\n• A 90-day commercial paper (CP) issued by Bright Wheel Automotive Corporation (BRWA), quoted at a discount rate of 0.100% for a 360-day year\n\n• A 90-day certificate of deposit issued by CFP Bank, quoted at an add-on rate of 0.120% for a 365-day year\n\nThe price of the commercial paper is 99.975 per 100 of face value, calculated using Equation 2 and entering FV = 100, Days = 90, Year = 360, and DR = 0.0010.\n\n $P V = F V × ( 1 − (Days)/(Year) × D R ) .$ \n\n $P V = 100 × ( 1 − (90)/(360) × 0.0010 ) .$ \n\n $P V = 99.975.$",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "× ( 1 − (Days)/(Year) × D R ) .$ \n\n $P V = 100 × ( 1 − (90)/(360) × 0.0010 ) .$ \n\n $P V = 99.975.$\n\nNext, use Equation 5 to solve for AOR for a 365-day year, where Year = 365, Days = 90, FV = 100, and PV = 99.975.\n\n $A O R = (Year)/(Days) × (F V − P V)/(P V) .$ \n\n $A O R = (365)/(90) × (100 − 99.975)/(99.975) .$ \n\n $A O R = 0.00122.$ \n\nThe 90-day commercial paper discount rate of 0.10% converts to an add-on rate for a 365-day year of 0.1014%. This converted rate is called a bond equivalent yield, or sometimes just an “investment yield.” A bond equivalent yield is a money market rate stated on a 365-day add-on rate basis. If the risks are the same, BRWA’s CP offers 0.2 bps more in annual return than CFP Bank’s CD.",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "basis. If the risks are the same, BRWA’s CP offers 0.2 bps more in annual return than CFP Bank’s CD.\n\nExhibit 3 summarizes the process just illustrated for comparing money market instruments on a common, bond equivalent yield basis.\n\n[Figure: Exhibit 3: Comparing Money Market Instruments on Bond Equivalent Yield Basis]\n [Figure: Three steps. 1, For a MM instrument quoted on discount rate basis. 2, Determine add-on rate for this MM instrument using PV from Step 1. 3, Bond equivalent yield is a MM rate stated on a 365-day AOR basis.]",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "trument using PV from Step 1. 3, Bond equivalent yield is a MM rate stated on a 365-day AOR basis.]\n\nExpand / Collapse Extended Description1, Determine price per 100 of par (PV). PV = FV times left parenthesis 1 minus left bracket days over year right bracket times DR right parenthesis. 2, AOR = left parenthesis 365 over days right parenthesis times left parenthesis left bracket FV minus PV right bracket over PV right parenthesis. 3, This instrument is now comparable with other MM instruments expressed on a BEY basis.\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > Yield Measures on Bank Certificates of Deposit",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "A money market investor observes quoted rates on four 180-day money market instruments: A, B, C, and D.\n\n| Money Market Instrument | Quotation Basis | Assumed Number of Days in the Year | Quoted Rate |\n| --- | --- | --- | --- |\n| A | Discount Rate | 360 | 4.33% |\n| B | Discount Rate | 365 | 4.36% |\n| C | Add-On Rate | 360 | 4.35% |\n| D | Add-On Rate | 365 | 4.45% |\nUsing a spreadsheet, we can calculate the bond equivalent yield for each instrument so that rates of return can be compared. Bond A offers the highest rate of return (4.487%) and Bond C offers the lowest rate of return (4.410%) on a bond equivalent yield basis. Please refer to the candidate learning ecosystem online for a spreadsheet demonstrating the calculation in the downloadable Excel workbook.",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ecosystem online for a spreadsheet demonstrating the calculation in the downloadable Excel workbook.\n\n|  | Money market Instrument | A | B | C | D |\n| --- | --- | --- | --- | --- | --- |\n| Input | Quotation Basis | Discount Rate | Discount Rate | Add-On Rate | Add-On Rate |\n| Number of Days in the Year | 360 | 365 | 360 | 365 |\n| Quoted Rated (%) | 4.33% | 4.36% | 4.35% | 4.45% |\n| Output | PV/FV | 97.835 | 97.850 | 102.175 | 102.195 |\n| Add-On-Rate | 0.04487 | 0.04456 | 0.04410 | 0.04450 |\n| Bond Equivalent Yield (%) | 4.487% | 4.456% | 4.410% | 4.450% |\nAnother important difference between yield measures in the money market and the bond market is the periodicity of the annual rate. Because bond yields-to-maturity are computed using interest rate compounding, there is a well-defined periodicity. For instance, bond yields-to-maturity for semiannual compounding are annualized for a periodicity of two. Money market rates are computed using simple interest without compounding. In the money market, the periodicity is the number of days in the year divided by the number of days to maturity. Therefore, money market rates for different times-to-maturity have different periodicities.",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "aturity. Therefore, money market rates for different times-to-maturity have different periodicities.\n\nSuppose that an analyst prefers to convert money market rates to a semiannual bond basis so that the rates are directly comparable to yields on bonds that make semiannual coupon payments. The quoted rate for a 91-day Indian rupee T-bill is 3.50%, quoted as a bond equivalent yield, which means its periodicity is 365/91. We use the periodicity conversion formula covered in a previous lesson to convert from a periodicity m of 365/91 to n of 2:\n\n $(1 + (A P R_m)/(m))^m = (1 + (A P R_n)/(n))^n .$ \n\n $(1 + (0.035)/((365)/(91)))^(365)/(91) = (1 + (A P R_2)/(2))^2 .$ \n\n $A P R_2 = 0.03515 = 3.515 % .$",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "(1 + (0.035)/((365)/(91)))^(365)/(91) = (1 + (A P R_2)/(2))^2 .$ \n\n $A P R_2 = 0.03515 = 3.515 % .$\n\nTherefore, 3.50% for a periodicity of 365/91 corresponds to 3.515% for a periodicity of 2. The difference is –1.5 bps. In general, the difference depends on the level of the annual percentage rate. When interest rates are lower, the difference between the annual rates for any two periodicities is reduced.\n\n[Figure: Question Set]\n\n• Identify the correct relationship for a money market instrument quoted on a discount rate basis: \n\n•  $P V = F V × ( 1 − (Days)/(Year) × D R ) .$ \n\n•  $F V = P V × ( 1 − (Year)/(Days) × D R ) .$ \n\n•  $P V = (F V)/(( 1 + D R )^(D a y s)/(Y e a r)) .$ \n\nSolution:",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "× ( 1 − (Year)/(Days) × D R ) .$ \n\n•  $P V = (F V)/(( 1 + D R )^(D a y s)/(Y e a r)) .$ \n\nSolution:\n\nA is correct. In the money market, the discount rate is a specific type of quoted rate. Hence, the price or the present value of a money market instrument is determined by\n\n $P V = F V × ( 1 − (Days)/(Year) × D R ) ,$ \n\nwhere\n\nPV = present value, or the price of the money market instrument\n\nFV = the future value paid at maturity, or the face value of the money market instrument\n\nDays = the number of days between settlement and maturity\n\nYear = the number of days in the year\n\nDR = the discount rate, stated as an annual percentage rate\n\n• True or false: Yield measures in money market instruments are annualized and compounded. \n\n• True\n\n• False\n\nSolution:",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "eld measures in money market instruments are annualized and compounded. \n\n• True\n\n• False\n\nSolution:\n\nFalse. Bond yields-to-maturity are annualized and compounded. However, yield measures in money markets are annualized but not compounded.\n\n• True or false: Money market instruments use the standard time value of money, such as discount rates or add-on rates. \n\n• True\n\n• False\n\nSolution:\n\nFalse. Bond yields-to-maturity are calculated using the standard time value of money. Money market instruments are often quoted using non-standard interest rates, such as discount rates or add-on rates.\n\n• True or false: Money market instruments with different times-to-maturity have different periodicities. \n\n• True \n\n• False\n\nSolution:",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ruments with different times-to-maturity have different periodicities. \n\n• True \n\n• False\n\nSolution:\n\nTrue. Money market instruments with different times-to-maturities have different periodicities. However, bond yields-to-maturity are given for a common periodicity for all times-to-maturity.\n\n• Explain the concept of a bond equivalent yield for a money market instrument. \n\nSolution:\n\nA bond equivalent yield is the rate of return on a money market instrument that is calculated with reference to the purchase price of the instrument based on a 365-day year. The converted rate or yield can be used to compare the return earned on the money market instrument with a similar return earned by a bond.",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "to compare the return earned on the money market instrument with a similar return earned by a bond.\n\n• A portfolio manager has asked you to evaluate the following Thai baht–denominated 180 days money market instruments with equivalent credit risk. \n\n| Money Market Instrument | Quotation Basis | Number of Days in the Year | Quoted Rate |\n| --- | --- | --- | --- |\n| Short-Term Thai T-Bills | Discount Rate | 360 | 4.78% |\n| Thai Bank Certificate of Deposit | Discount Rate | 365 | 4.81% |\n| Thai Corporate Commercial Paper | Add-On Rate | 365 | 4.85% |\nWhich instrument has the highest rate of return on a bond equivalent yield basis?\n\n• Short-term Thai T-bills\n\n• Thai bank certificate of deposit\n\n• Thai corporate commercial paper\n\nSolution:",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "-term Thai T-bills\n\n• Thai bank certificate of deposit\n\n• Thai corporate commercial paper\n\nSolution:\n\nA is correct. The bond equivalent yield for each instrument is most easily calculated using a spreadsheet. Please refer to the candidate learning ecosystem online for a spreadsheet demonstrating the calculations in the downloadable Excel workbook. The short-term Thai T-bills offer the highest return of 4.965% on a bond equivalent yield basis.",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "ok. The short-term Thai T-bills offer the highest return of 4.965% on a bond equivalent yield basis.\n\n|  | Money Market Instrument | Short-Term Thai T-Bill | Thai Bank CD | Thai Corporate CP |\n| --- | --- | --- | --- | --- |\n| Input | Quotation Basis | Discount Rate | Discount Rate | Add-On Rate |\n| Number of Days in the Year | 360 | 365 | 365 |\n| Quoted Rated (%) | 4.78% | 4.81% | 4.85% |\n| Output | PV/FV | 97.610 | 97.628 | 102.392 |\n| Add-On-Rate | 0.04965 | 0.04927 | 0.04850 |\n| Bond Equivalent Yield (%) | 4.965% | 4.927% | 4.850% |\n\nThe following information relates to questions 7-8\n\nA German insurance company buys a 91-day certificate of deposit with a quoted add-on rate of 0.40% for a 365-day year.",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "company buys a 91-day certificate of deposit with a quoted add-on rate of 0.40% for a 365-day year.\n\n• If the initial payment amount is EUR20 million, calculate the redemption amount due at maturity. \n\nSolution:\n\nThe redemption amount can be calculated using Equation 4:\n\n $P V = (F V)/(( 1 + (Days)/(Year) × A O R )) .$ \n\n $20,000,000 = (F V)/(( 1 + (91)/(365) × 0.0040 )) .$ \n\n $F V = 20,019 , 945.$ \n\n• Suppose that after 31 days, the insurance company sells the CD. At the time of the sale, the quoted add-on rate for a 60-day CD is 0.21%. Calculate the sale price for the CD. \n\nSolution:\n\nAfter 31 days, the sale price of the certificate of deposit is also calculated using Equation 4:\n\n $P V = (F V)/(( 1 + (Days)/(Year) × A O R )) .$ \n\n $P V = (20,019,945)/(( 1 + (60)/(365) × 0.0021 )) .$",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  },
+  {
+    "text": "= (F V)/(( 1 + (Days)/(Year) × A O R )) .$ \n\n $P V = (20,019,945)/(( 1 + (60)/(365) × 0.0021 )) .$\n\n $P V = 20,013 , 036.$",
+    "sectionPath": "Learning Outcome > Comparing Money Market Instruments Based on Bond Equivalent Yields",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments"
+  }
+]

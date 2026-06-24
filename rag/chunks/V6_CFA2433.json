@@ -1,0 +1,677 @@
+[
+  {
+    "text": "Fixed-income instruments and markets are often categorized by issuer type, credit quality, time to maturity, and, sometimes, additional features, such as currency, geography, and environmental, social, and governance (ESG) characteristics. Fixed-income indexes are categorized in a similar manner and serve important functions, like the role of equity market indexes in stock markets. Like other financial markets, fixed-income markets are composed of primary markets in which issuers raise financing from investors with new issues and secondary markets where investors trade existing instruments with other investors. Given bonds’ finite maturities and other features, there are important distinctions in fixed-income markets from the primary and secondary markets for equities.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "important distinctions in fixed-income markets from the primary and secondary markets for equities.\n\n[Figure: Learning Module Overview]\n\n• Fixed-income instruments and markets are typically categorized along three dimensions: issuer type (i.e., sector), credit quality, and time to maturity.\n\n• Fixed-income investors have corresponding positions along the credit and maturity spectrum as they seek exposures to certain risks and attempt to match the cash flows of known future obligations.\n\n• Similar to equity market indexes, fixed-income indexes track the returns of groups of securities that meet their inclusion criteria. Indexes are used to evaluate market performance, benchmark the performance of investments and investment managers, and form the basis of indexed investment strategies.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ormance of investments and investment managers, and form the basis of indexed investment strategies.\n\n• Fixed-income indexes can be classified as broad-based, aggregate indexes with a vast number of constituents or narrower indexes that focus on criteria such as issuer type, credit quality, and time to maturity.\n\n• Primary bond markets are markets in which an issuer sells a new bond or bonds to investors to raise financing, whereas secondary bond markets are markets in which existing bonds are traded among investors.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Discuss two ways that an investor could seek to increase her expected return on a fixed-income portfolio.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "that an investor could seek to increase her expected return on a fixed-income portfolio.\n\nSolution:\n\nInvestors could increase credit risk with instruments with lower credit ratings. Second, provided that the yield curve is upward sloping, investors may also increase expected returns with longer-term bonds.\n\n• Which of the following statements about fixed-income and equity indexes is correct?\n\n• There is more turnover in equity indexes than in fixed-income indexes.\n\n• Fixed-income indexes often have more constituent securities than equity indexes.\n\n• Fixed-income index constituents are typically equally weighted, while equity index constituents are typically weighted by issuers’ market capitalization.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "while equity index constituents are typically weighted by issuers’ market capitalization.\n\nSolution:\n\nB is correct. Fixed-income indexes often have more constituent securities than equity indexes because issuers tend to have many types of instruments outstanding, and governments issue large amounts of fixed-income securities but not equity securities. The finite maturity of bonds and the higher frequency of new issuance lead to far more turnover in fixed-income indexes than in equity indexes. Fixed-income index constituents are usually weighted by market value of debt outstanding, whereas equity indexes are weighted by issuers’ market capitalizations.\n\n• The Bloomberg Barclays Global Aggregate Index includes:\n\n• all issuer sizes.\n\n• issuers in multiple currencies.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "rg Barclays Global Aggregate Index includes:\n\n• all issuer sizes.\n\n• issuers in multiple currencies.\n\n• high-yield and unrated issuers.\n\nSolution:\n\nB is correct. The Bloomberg Barclays Global Aggregate Index includes fixed-coupon capital market securities from all major issuer types in 28 developed and emerging markets that meet the inclusion criteria. However, the index excludes high-yield and unrated debt instruments and those that do not meet minimum issuance size.\n\n• A debut issuer seeking to sell its bonds only to a select group of investors will most likely undertake a:\n\n• public offering.\n\n• shelf registration.\n\n• private placement.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "most likely undertake a:\n\n• public offering.\n\n• shelf registration.\n\n• private placement.\n\nSolution:\n\nC is correct. Bonds can be sold via a private placement, in which only a select group of investors or a single investor purchases the bonds. Bonds can also be sold in a public offering in which any member of the public may buy the bonds. Frequent bond issuers use a shelf registration, which is updated regularly and may be used for a range of future bond issuances.\n\n• A frequent bond issuer that seeks flexibility to issue bonds opportunistically when market conditions are favorable would most likely use a:\n\n• reopening.\n\n• shelf offering.\n\n• private placement.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "favorable would most likely use a:\n\n• reopening.\n\n• shelf offering.\n\n• private placement.\n\nSolution:\n\nB is correct. Frequent issuers of bonds have ready access to the bond market and often choose issuance timing on an opportunistic basis, when market conditions are most favorable. Frequent bond issuers use a shelf registration or a broad, all-encompassing offering circular that is updated regularly and may be used for a range of future bond issuances. A less common strategy is to increase the size of an existing bond with a price significantly different from par, which is referred to as the reopening of an existing bond. In a private placement, only a selected investor or group of investors may buy the bonds.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe fixed-income market segments and their issuer and investor participants\nFixed-income instruments and markets are typically categorized along three dimensions: issuer type (often known as sector), credit quality, and time to maturity. Sometimes, instruments and markets are additionally classified by issuers’ geography, currency, and ESG characteristics.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ts and markets are additionally classified by issuers’ geography, currency, and ESG characteristics.\n\nIn contrast to equities, where issuers typically issue just one or two instruments, issuers often have many fixed-income instruments outstanding. For example, a corporate issuer may have loans or both loans and bonds, either on a short-term basis to finance working capital or a long-term basis for capital investment. Some large companies also issue commercial paper, a type of short-term bond to finance working capital needs that can be collateralized by specific assets. These debt instruments may be in varying currencies to hedge exposures and broaden access to investors. For example, at the end of 2021, Apple Inc. had over 80 fixed-income instruments but a single equity instrument (common stock) outstanding.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "Inc. had over 80 fixed-income instruments but a single equity instrument (common stock) outstanding.\n\nExhibit 1 illustrates typical issuers and instrument types across credit and time-to-maturity segments.\n\n[Figure: Exhibit 1: Issuers across the Credit and Maturity Spectrums: Issuers and Instrument\n               Types]\n [Figure: Years to maturity from short term to intermediate term to long term and credit quality from default risk free to investment grade to high yield. Short term is 1 year, intermediate term is 1 to 10 years and long term is 10 years. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "o high yield. Short term is 1 year, intermediate term is 1 to 10 years and long term is 10 years. ]\n\nExpand / Collapse Extended DescriptionShort term, default risk free includes Treasury bills. Short term investment grade includes, Repo commercial paper, A B C P. Intermediate term default risk fee includes, Treasury notes. Intermediate term investment grade includes, Unsecured corporate bonds, A B S. Intermediate term high yield includes secured corporate bonds, leveraged bonds. Long term default risk fee includes, treasury bonds. Long term investment grade includes, unsecured corporate bonds, MB S. Note: ABCP is asset-backed commercial paper.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "stment grade includes, unsecured corporate bonds, MB S. Note: ABCP is asset-backed commercial paper.\n\nFixed-income investors have corresponding positions along the credit and maturity spectrums as they seek to gain exposures to certain risks and to match the cash flows of known future obligations. Near-term obligations and the desire for liquid cash alternatives are often met with money market securities, while investors may assume greater interest rate risk with long-term bonds to meet obligations further in the future or pursue higher expected returns. Pension funds and insurance companies with long investment time horizons favor fixed-income instruments with fixed periodic coupon cash flows and a maturity profile that matches their long-term liabilities. Additionally, investors may take credit risk at any point on the maturity spectrum to augment returns. Exhibit 2 illustrates common investor positions across the credit and maturity spectrums.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "t returns. Exhibit 2 illustrates common investor positions across the credit and maturity spectrums.\n\n[Figure: Exhibit 2: Investors across the Credit and Maturity Spectrums: Investors]\n [Figure: A diagram showing the relationship between financial intermediaries, central banks, pension funds, insurance companies, bond ETFs and asset managers, hedge funds, distressed debt, and corporate issuers.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ance companies, bond ETFs and asset managers, hedge funds, distressed debt, and corporate issuers.]\n\nExpand / Collapse Extended DescriptionInvestment grade bonds have a low risk of default and a high rating from credit rating agencies. High yield bonds have a high risk of default and a low rating from credit rating agencies. Short-term bonds have a maturity of less than one year, intermediate-term bonds have a maturity of one to ten years, and long-term bonds have a maturity of more than ten years.A common measure of credit quality is a credit rating. Credit ratings are letter-grade, qualitative measures of an issuer’s ability to meet its debt obligations based on both the probability of default and the expected loss under a default scenario. Credit ratings are given and maintained by credit rating agencies for both short-term and long-term debt and for issuers and specific bond issues. Two of the largest credit rating agencies are Standard & Poor’s (S&P) and Moody’s. Many investors are restricted to instruments with credit ratings, with a limited percentage of their portfolio invested in unrated instruments. Credit risk and credit ratings will be discussed in detail in later lessons.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "in unrated instruments. Credit risk and credit ratings will be discussed in detail in later lessons.\n\n[Figure: S&P Credit Ratings]\nS&P ratings range from AAA for the highest credit quality to D for default, with ratings in descending order of credit quality as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "hest credit quality to D for default, with ratings in descending order of credit quality as follows:\n\n| Investment Grade | AAA | Extremely strong capacity to meet financial commitments; highest rating |\n| --- | --- | --- |\n|  | AA | Very strong capacity to meet financial commitments |\n|  | A | Strong capacity to meet financial commitments but somewhat susceptible to adverse economic conditions and changes in circumstances |\n|  | BBB | Adequate capacity to meet financial commitments but more subject to adverse economic conditions |\n|  | BBB- | Considered lowest investment grade by market participants |\n| Speculative Grade or High Yield | BB+ | Considered highest speculative grade by market participants |\n|  | BB | Less vulnerable in the near term but faces major ongoing uncertainties to adverse business, financial, and economic conditions |\n|  | B | More vulnerable to adverse business, financial, and economic conditions but currently has the capacity to meet financial commitments |\n|  | CCC | Currently vulnerable and dependent on favorable business, financial, and economic conditions to meet financial commitments |\n|  | CC | Highly vulnerable; default has not yet occurred but is expected to be a virtual certainty |\n|  | C | Currently highly vulnerable to non-payment, and ultimate recovery is expected to be lower than that of higher-rated obligations |\n|  | D | Payment default on a financial commitment or breach of an imputed promise; also used when a bankruptcy petition has been filed or similar action taken |\nSource: S&P Global Ratings.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "used when a bankruptcy petition has been filed or similar action taken |\nSource: S&P Global Ratings.\n\nDeveloped market (DM) sovereign issuers usually represent the most creditworthy borrowers within a market and often carry a AAA rating. Because investors often assume they will receive all promised interest and principal payments on DM sovereign bonds, they comprise the “default risk free” category in Exhibit 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "incipal payments on DM sovereign bonds, they comprise the “default risk free” category in Exhibit 1.\n\nIssuers rated BBB- (Baa3 on Moody’s scale) or higher are considered investment grade. Issuers rated BB+ (Ba1 on Moody’s scale) or lower are referred to as high yield, speculative grade, or junk. High-yield issuers include new issuers for which investors are more likely to require collateral due to less stable operating cash flows, as well as formerly investment-grade issuers whose credit quality has deteriorated since the time of issuance (known as “fallen angels”).\n\nThe participation of issuers and investors in heterogeneous fixed-income markets is illustrated in the following examples.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "[Figure: A bar graph showing the debt outstanding and availability for a company with various types of debt: unsecured 364 day facility, 3-year unsecured revolving credit facility, and 3.95 percent BRWA fifteen-year notes and so on.] BRWA is an example of an investment-grade corporate issuer with ready access to unsecured debt across maturities and markets as well as in different currencies either directly or through its affiliates. It uses commercial paper to meet its short-term or seasonal working capital needs, intermediate-term debt to cover more permanent working capital or medium-term investments, and long-term debt to match the longer useful life of capital investments, such as new manufacturing equipment or factories. BRWA pays a fee to a group (or syndicate) of banks for two credit facilities, which are loan agreements with pre-specified terms and limits but with fluctuating balances based on borrower-specific needs at different points in time, analogous to a credit card. The first is a 364-day facility which backs the commercial paper program, and the second is a longer-term revolving credit facility.",
+    "sectionPath": "Learning Outcome > BRWA Corporation Debt Profile",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "which backs the commercial paper program, and the second is a longer-term revolving credit facility.\n\nThe combination of domestic and cross-border operating, financing, and leasing activities in Example 1 leads many of BRWA’s real-world industry peers to have hundreds of unique debt instruments outstanding across all affiliates. We may contrast the BRWA example with VIVU, the digital media company introduced in an earlier module that has fewer fixed assets, less stable operating cash flows, and, therefore, limited access to fixed-income markets.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > BRWA Corporation Debt Profile",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "[Figure: Insights into the maturity profile of the entity's debt and how much outstanding debt it has relative to the time until that debt matures. It helps investors, analysts, and stakeholders understand the entity's debt obligations.] VIVU is an example of a high-yield corporate issuer that has limited access to secured debt across shorter maturities. VIVU has no access to the unsecured commercial paper market but, rather, relies on partially drawn secured working capital and credit facilities from banks to meet its short-term needs. VIVU has a fully drawn loan (Term Loan A) that has a floating-rate coupon equal to MRR plus a fixed credit spread. VIVU also has seven-year callable notes outstanding under which it has the right to redeem the notes at a fixed price starting three years from issuance.",
+    "sectionPath": "Learning Outcome > VIVU Fixed-Income Issuance",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "nder which it has the right to redeem the notes at a fixed price starting three years from issuance.\n\nSovereign government issuers typically have the lowest credit risk (highest credit rating) in each market, due to sovereign governments’ right to tax economic activity. Developed market sovereign bonds are often widely held by both foreign investors and foreign central banks seeking to hold reserves in the developed market’s currency in the form of an interest-bearing asset. Sovereign bonds also serve important functions in the domestic financial system. Central banks often use domestic sovereign bonds to conduct monetary policy, borrowing or lending these securities to increase or decrease monetary reserves.",
+    "sectionPath": "Learning Outcome > VIVU Fixed-Income Issuance",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ct monetary policy, borrowing or lending these securities to increase or decrease monetary reserves.\n\nInvestment-grade bond investors expect more stable cash flows, and defaults among investment-grade issuers are relatively rare. Expected returns are therefore lower than those for high-yield bonds and usually comparable or modestly higher than those of sovereign bonds. High-yield investors expect greater return for assuming a higher probability of default and often compare returns to those of equity investments.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > VIVU Fixed-Income Issuance",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "Baywhite Financial manages its Core Bond Fund with the objectives of long-run capital appreciation with a relatively low tolerance for credit risk. The fund invests in investment-grade intermediate- and long-term bonds, including BRWA’s 5- and 15-year notes. The composition of the fund’s holdings, which include 3,601 positions, is as follows:\n\nBaywhite Core Bond Fund Holdings by Credit Rating\n\n [Figure: A pie chart illustrating the credit rating of different investments of a portfolio. 55 percent for A A A, 4 percent for A A, 13 percent for A, 19 percent for B B B and 9 percent for not rated.] Baywhite Core Bond Fund Holdings by Issuer Type",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": ", 19 percent for B B B and 9 percent for not rated.] Baywhite Core Bond Fund Holdings by Issuer Type\n\n [Figure: A pie chart showing the percentage of different types of securities in a portfolio.  33% of the portfolio securities are corporate securities. The least being other asset backed securities which form 16 percent of the portfolio.] Baywhite Core Bond Fund Holdings by Time to Maturity",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "rities which form 16 percent of the portfolio.] Baywhite Core Bond Fund Holdings by Time to Maturity\n\n [Figure: A bar graph showing the percentages of years to maturity for different securities. The x-axis is labeled “Years to Maturity”. The highest percentage is 23 percent for the 3-5 years category. ] Baywhite also manages the Short-Term Bond Fund as a liquid cash alternative for investors, and it takes minimal credit and interest rate risk by investing in investment-grade, short-term bonds, such as BRWA’s commercial paper. The composition of the Short-Term Bond Fund’s holdings, which include 451 positions, is as follows:\n\nBaywhite Short-Term Bond Fund Holdings by Credit Rating",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "which include 451 positions, is as follows:\n\nBaywhite Short-Term Bond Fund Holdings by Credit Rating\n\n [Figure: The distribution of credit ratings for a portfolio of bonds or securities. Each category represents a specific credit rating, and the percentages indicate the proportion of the portfolio that each rating category represents.] Baywhite Short-Term Bond Fund Holdings by Issuer Type",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "rtfolio that each rating category represents.] Baywhite Short-Term Bond Fund Holdings by Issuer Type\n\n [Figure: A pie chart showing the percentage of different types of securities in a portfolio.  The highest being corporate securities. The least being other asset backed securities.] Expand / Collapse Extended DescriptionCorporate makes up 56 percent of the portfolio which implies that more than half of the portfolio consists of corporate securities, which are issued by companies to raise funds. Followed by mortgage backed securities accounting to almost one fifth of the portfolio. Sovereign securities make 13 percent of the portfolio. About one eighth of the portfolio consists of other asset backed securitiesBaywhite Short-Term Bond Fund Holdings by Time to Maturity",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "consists of other asset backed securitiesBaywhite Short-Term Bond Fund Holdings by Time to Maturity\n\n [Figure: An insights into the investment strategy and risk profile of the portfolio. The relatively high concentration in the one to three year range suggests a focus on short-to medium-term investments.] Neither of these funds would invest in VIVU’s seven-year callable notes, because both are restricted to owning investment-grade debt.\n\n[Figure: Question Set]\n\n• A fixed-income mutual fund that is required to invest in only investment-grade bonds would most likely invest in:\n\n• B rated bonds.\n\n• BB+ rated bonds.\n\n• BBB- rated bonds.\n\nSolution:\n\nC is correct. Both B and BB+ rated bonds are considered high-yield bonds. A BBB- rated bond is considered the lowest investment-grade bond.",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "s are considered high-yield bonds. A BBB- rated bond is considered the lowest investment-grade bond.\n\n• New issuers for which investors are likely to require collateral due to more volatile operating cash flows are best categorized as:\n\n• fallen angels.\n\n• high-yield issuers.\n\n• investment-grade issuers.\n\nSolution:\n\nB is correct. High-yield issuers (not investment-grade issuers) include new issuers for which investors are more likely to require collateral due to less stable operating cash flows. Investment-grade issuers whose credit quality has deteriorated since the time of issuance are known as fallen angels.\n\n• A corporate issuer seeking to fund working capital needs would most likely issue:\n\n• commercial paper.\n\n• intermediate-term debt.\n\n• long-term debt.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "uld most likely issue:\n\n• commercial paper.\n\n• intermediate-term debt.\n\n• long-term debt.\n\nSolution:\n\nB is correct. A corporate issuer would use commercial paper to meet its short-term or seasonal working capital needs, intermediate-term debt to cover more medium-term investments, and long-term debt or equity to match the longer useful life of capital investments.\n\n• A high-yield corporate issuer would most likely finance its operations using:\n\n• secured term loans.\n\n• long-term callable bonds.\n\n• unsecured commercial paper.\n\nSolution:\n\nA is correct. A high-yield corporate issuer has limited access to secured debt across shorter maturities but has no access to unsecured commercial paper or the long-term bond market. (See Example 2.)",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ities but has no access to unsecured commercial paper or the long-term bond market. (See Example 2.)\n\n• Identify the following statement as true or false. Justify your answer.\n\nForeign investors in emerging market debt have an expected return that is similar to that of developed market sovereign bonds.\n\nSolution:\n\nFalse. Foreign investors in emerging market debt expect a return above that of developed market sovereign bonds in exchange for holding bonds with lower credit quality and higher risk related to currency fluctuations.",
+    "sectionPath": "Learning Outcome > Baywhite Financial’s Bond Funds",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe types of fixed-income indexes\nAn earlier module highlighted the role of market indexes in tracking the broad risk and return of different security markets, which enable the evaluation of market performance, benchmarking the performance of investments and investment managers, and forming the basis for indexed investment strategies. Fixed-income indexes perform a similar function in bond markets as equity indexes in stock markets but differ in three important ways from their equity counterparts.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "s equity indexes in stock markets but differ in three important ways from their equity counterparts.\n\n• A single issuer may have many individual fixed-income securities outstanding. All bonds that meet index eligibility requirements are included in indexes, causing fixed-income indexes to have many more constituent securities than equity indexes have. Some indexes have over 10,000 constituents.\n\n• The finite maturity of bonds and the higher frequency of new issuance lead to far more changes in constituents (turnover) in fixed-income indexes than in equity indexes. Bond indexes are usually rebalanced each month to both add new issues and remove those that fall below a minimum maturity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ly rebalanced each month to both add new issues and remove those that fall below a minimum maturity.\n\n• Analogous to equity indexes weighted by issuers’ market capitalization, bond index constituents are usually weighted by market value of debt outstanding. Since bonds are issued by many types of issuers, broad bond indexes will reflect changes to bond market composition over time—for example, increases in public versus private issuer debt, longer maturities, and deterioration in credit quality. Government issuers are large bond issuers, so many broad bond indexes have high weights of government debt.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ent issuers are large bond issuers, so many broad bond indexes have high weights of government debt.\n\nIf a bond fund aims to match the returns of a specific index, it will typically hold a representative sample of constituent securities in order to match index returns because the complexity of bond indexes makes it impossible to purchase all the constituent securities.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "cause the complexity of bond indexes makes it impossible to purchase all the constituent securities.\n\nFixed-income indexes can be classified as aggregate indexes, with a vast number of constituents, or narrower indexes, based on criteria such as sector, credit quality, time to maturity, geography, and ESG considerations. The choice of index for investment manager performance evaluation is important and will be discussed in detail later in the curriculum, but generally speaking, the index chosen to evaluate an investment manager or fund should correspond to that manager’s or fund’s investment strategy. For example, Baywhite’s Short-Term Bond Fund invests in short-term, investment-grade bonds. To evaluate the fund, its returns should be compared to an index of instruments with similar maturity and credit quality.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "its returns should be compared to an index of instruments with similar maturity and credit quality.\n\nThe following three exhibits illustrate fixed-income indexes and their use by investors.\n\n[Figure: Exhibit 3: Global Aggregate Bond Index]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "| Bloomberg Barclays Global Aggregate Index Brief Summary of Inclusion Criteria |\n| --- |\n| Issuers: | Fixed-rate bonds from sovereign, government, corporate, and securitized issuers based in DM and EM markets |\n| Currencies: | 28 eligible currencies across the Americas, EMEA, and Asia Pacific |\n| Credit Quality: | Investment-grade rating or equivalent |\n| Coupon: | Fixed rate, zero coupon, and step-up coupon (if step-up dates are predetermined) |\n| Amount Outstanding: | Minimum issuance size by market, for example:—CAD150 m—USD300 m, EUR300 m, CHF300 m, AUD300 m—CNY 5 bn (Treasury and bank debt)—RUB20 bn—JPY35 bn |\n| Maturity: | At least one year to final maturity or average weighted maturity |\n| Rebalancing Rules: | At each month end, the composition of the fixed set of bonds for the following monthly index return is established.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "nd, the composition of the fixed set of bonds for the following monthly index return is established. Bonds that no longer meet maturity, rating, size, or other criteria are removed, and new issues where security reference information and pricing are available are included.  |\n| Reinvestment of Cash Flows: | Intra-month interest and principal payments contribute to monthly index returns and are reinvested into the index on the following rebalancing date.  |\n| Market of Issue: | Global and regional public markets |\n| Seniority of Debt: | Senior and subordinated issues |\n| Taxability: | Only fully taxable issues are eligible.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "of Debt: | Senior and subordinated issues |\n| Taxability: | Only fully taxable issues are eligible. |\nThe Bloomberg Barclays Global Aggregate Index includes fixed-coupon capital market securities from all major issuer types in 28 developed and emerging markets that meet the above inclusion criteria.  However, the index excludes high-yield and unrated debt instruments and those that do not meet minimum issuance size.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "x excludes high-yield and unrated debt instruments and those that do not meet minimum issuance size.\n\nThe index sponsor prices all bonds at a predetermined time each business day to calculate the index value. Mutual funds and ETFs that track this benchmark index offer comprehensive exposure to many fixed-income markets with no active security selection and portfolio turnover limited solely to either new issuance or issues no longer meeting inclusion criteria. Similar subindexes are available by market or region, and returns may include gains or losses due to currency fluctuations (unhedged returns) or may offset these currency-based changes using currency forwards on rebalancing dates (hedged returns).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "y offset these currency-based changes using currency forwards on rebalancing dates (hedged returns).\n\nThe Bloomberg Barclays Global Aggregate Index might be appropriate to use to evaluate Baywhite Financial’s Core Bond Fund since it includes investment-grade, longer-term bonds from a variety of sectors. However, if Baywhite invests in only a single market, such as Japan, a more appropriate benchmark would be the Bloomberg Barclays Japanese Aggregate Index.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "uch as Japan, a more appropriate benchmark would be the Bloomberg Barclays Japanese Aggregate Index.\n\nThe J.P. Morgan EMBI+ Index in Exhibit 4 is a more narrowly defined fixed-income index that includes US dollar–denominated debt of sovereign governments at or below a certain credit quality of a minimum issuance size and maturity. The focus on foreign debt of lower credit quality targets a higher US dollar–based return than for developed market sovereign bonds while assuming the external debt risk of issuer countries.\n\n[Figure: Exhibit 4: Emerging Markets Bond Index]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "suming the external debt risk of issuer countries.\n\n[Figure: Exhibit 4: Emerging Markets Bond Index]\n\n| J.P. Morgan Emerging Markets Bond Index Plus (EMBI+) Brief Summary of Inclusion Criteria |\n| --- |\n| Issuers: | Emerging market sovereign issuers of US dollar debt |\n| Currencies: | Only US dollar–denominated bonds are included. Bonds with a coupon or redemption payment linked to an exchange rate are not eligible. |\n| Credit Quality: | Sovereign rating of Baa1/BBB+/BBB+ or below by Moody’s/S&P/Fitch Ratings |\n| Coupon: | Fixed rate, zero coupon, and step-up coupon (if step-up dates are predetermined) |\n| Amount Outstanding: | Issues with a current face amount outstanding of USD500 million or more |\n| Maturity: | Only instruments with at least 2.5 years until maturity are considered. At each month-end, instruments that will fall below 12 months to maturity during the upcoming month will be excluded. |\n| Return Calculation: | Index total return is calculated as a weighted average of bond returns using bid side prices. |\n| Rebalancing: | Occurs on the final US business day of each month |\n| Reinvestment of Cash Flows: | All coupons received are immediately reinvested into the index |\nBond investors seeking to incorporate ESG considerations into fixed-income investment decisions frequently use bond indexes that regularly screen for and exclude issuers that fail to meet certain minimum ESG criteria. For example, the Bloomberg Barclays MSCI Euro Corporate Sustainable SRI Index (see Exhibit 5) filters by sector, currency, credit quality, time to maturity, and ESG considerations, such as a minimum ESG rating and exclusion of issuers involved in certain business activities.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ions, such as a minimum ESG rating and exclusion of issuers involved in certain business activities.\n\n[Figure: Exhibit 5: Corporate Sustainable Socially Responsible Investment (SRI) Bond Index]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "vities.\n\n[Figure: Exhibit 5: Corporate Sustainable Socially Responsible Investment (SRI) Bond Index]\n\n| Bloomberg Barclays MSCI Euro Corporate Sustainable SRI Index Brief Summary of Inclusion Criteria |\n| --- |\n| Issuers: | Corporate (industrial, utility, and financial institution) issuers |\n| Currencies: | Only euro-denominated bonds are included. |\n| Credit Quality: | Security rating of Baa3/BBB-/BBB- or above by Moody’s/S&P/Fitch or equivalent |\n| Coupon: | Fixed rate, zero coupon, and step-up coupon (if step-up dates are predetermined) |\n| Amount Outstanding: | EUR300 million minimum par amount outstanding |\n| Maturity: | At least one year to final maturity, with fixed-to-floating perpetual bonds excluded one year prior to conversion. Fixed-rate perpetual bonds are excluded. |\n| Return Calculation: | Index total return is calculated as a weighted average of bond returns using bid side prices. |\n| Rebalancing: | Occurs on the final US business day of each month |\n| Reinvestment of Cash Flows: | Intra-month interest and principal payments contribute to monthly index returns and are reinvested into the index on the following rebalancing date. |\n| ESG Rules: | Must have an MSCI ESG rating of BBB or higher Excludes issuers involved in the following business lines/activities: Alcohol Tobacco Gambling Adult Entertainment Genetically Modified Organisms (GMOs) Nuclear Power Civilian Firearms Military Weapons Thermal Coal Generation of Thermal Coal Oil Sands Excludes issuers with a “Red” MSCI Controversies score measuring issuer involvement in major ESG controversies and adherence to international norms and principles |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "issuer involvement in major ESG controversies and adherence to international norms and principles |\n\n[Figure: Question Set]\n\n• Which of the following indexes would be most suitable for evaluating Baywhite’s Short-Term Bond Fund?\n\nAn index composed primarily of:\n\n• high-yield short-term bonds.\n\n• investment-grade short-term bonds.\n\n• investment-grade bonds with more than five years to maturity.\n\nSolution:\n\nB is correct. Baywhite’s Short-Term Bond Fund invests in investment-grade, short-term bonds. To evaluate this fund, its returns should be compared to those of an index of similar maturity and credit instruments.\n\n• Match the characteristics on the right with the indexes on the left.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "rity and credit instruments.\n\n• Match the characteristics on the right with the indexes on the left.\n\n| A. Broad equity index | I. Includes sovereign issuers |\n| --- | --- |\n| B. Broad bond index | II. Less frequent rebalancing |\n|  | III. Easier to fully replicate |\n|  | IV. Larger number of constituents |\nSolution:\n\n• II and III\n\n• I and IV\n\n• Relative to equity indexes, fixed-income indexes exhibit more turnover due to:\n\n• annual rebalancing.\n\n• the finite maturity of bonds.\n\n• the lower frequency of new issues.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "nnual rebalancing.\n\n• the finite maturity of bonds.\n\n• the lower frequency of new issues.\n\nSolution:\n\nB is correct. The finite maturity of bonds and the higher frequency of new issuance leads to far more turnover in fixed-income indexes than in equity indexes. Bond indexes are usually rebalanced each month to both add new issues and remove those that fall below a minimum maturity.\n\n• The composition of broad bond indexes will most likely change due to changes in:\n\n• the maturity mix of issuers only.\n\n• the proportion of public versus private issuers only.\n\n• both the maturity mix of issuers and the proportion of public versus private issuers.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "• both the maturity mix of issuers and the proportion of public versus private issuers.\n\nSolution:\n\nC is correct. Since bonds are issued by many types of issuers, broad bond indexes will reflect changes to bond market composition over time—for example, increases in public versus private issuer debt, longer maturities, and deterioration in credit quality.\n\n• Identify the following statement as true or false. Justify your answer.\n\nThe Bloomberg Barclays MSCI Euro Corporate Sustainable SRI Index requires an MSCI ESG rating of AAA and excludes all emerging market issuers.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "le SRI Index requires an MSCI ESG rating of AAA and excludes all emerging market issuers.\n\nSolution:\n\nFalse. The Bloomberg Barclays MSCI Euro Corporate Sustainable SRI Index requires an MSCI ESG rating of BBB or higher and excludes certain business lines/activities, including alcohol, tobacco, gambling, and thermal coal. Emerging market issuers are not excluded.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare primary and secondary fixed-income markets to equity markets",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "Primary bond markets are markets in which an issuer sells a new bond or bonds to investors to raise capital. In contrast, secondary bond markets are markets in which existing bonds are traded among investors. As in the case of an IPO for equity investors, an issuer approaching the bond market for the first time (often referred to as a debut issuer) represents the first opportunity for a fixed-income investor to purchase an issuer’s bonds. Bonds can be sold via a public offering, in which any member of the public may buy the bonds, or via a private placement, in which only a selected investor or group of investors may buy the bonds. Similar to primary equity issuance, which typically involves a transfer from private to public ownership, a debut issuer is often replacing private debt, such as a bank loan, with bonds. Examples of debut bond issuers include",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ften replacing private debt, such as a bank loan, with bonds. Examples of debut bond issuers include\n\n• new corporate legal entities formed after a merger, acquisition, or divestiture, which usually refinance all existing debt outstanding;\n\n• companies that reach a more mature stage of the life cycle with more predictable cash flows and begin issuing debt; and\n\n• sovereign governments that raise external foreign currency debt for the first time.\n\nFor debut issuers that must complete the respective domestic market or Eurobond registration process, the underwriters usually conduct roadshows and other information sessions for a period of several weeks prior to issuance to familiarize potential investors with the new entity and its uses of and sources for repayment for the new bond.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "potential investors with the new entity and its uses of and sources for repayment for the new bond.\n\nFor repeat issuers of fixed-income securities, the process is far more abbreviated than for debut issuers and for follow-on offerings of equities. Whereas publicly traded companies that return to the equity market to increase their shares outstanding do so under an identical instrument, fixed-income issuers usually issue a new security priced at or close to par. A less common strategy is to increase the size of an existing bond with a price significantly different from par, which is referred to as the reopening of an existing bond.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "a price significantly different from par, which is referred to as the reopening of an existing bond.\n\nFor example, unsecured investment-grade issuance of new corporate bonds usually takes place within a several-hour period, as shown in the diagram and timeline in Exhibit 6.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "[Figure: Exhibit 6: Investment-Grade Corporate Bond Issuance Timeline]\n [Figure: The order book size (representing the volume of buy and sell orders) over the course of a trading day.  The time points correspond to significant events throughout the day. ] Expand / Collapse Extended DescriptionThe sequence of events in a transaction process within the financial markets provides insights into how the order book size, investor engagement, and price determination evolve over the course of the day.  Market participants, analysts, and professionals make use of this to understand the dynamics of the transaction process and its key milestones. Illustrative Timeline:\n| 9:00 a. m.  | Underwriters and issuer agree to launch transaction |\n| --- | --- |\n| 9:15 a. m.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ne:\n| 9:00 a. m.  | Underwriters and issuer agree to launch transaction |\n| --- | --- |\n| 9:15 a. m. | Transaction announced (size, spread, and maturities TBD)Electronic roadshow releasedOrder book opens to investors |\n| 10:30 a. m.  | Investor conference call with issuer and underwriters |\n| 12:00 p. m.  | Price guidance, size, and maturities subject to changeOrder book closed to investors |\n| 1:00 p. m.  | Transaction launched with final size, pricing, and maturities |\n| 1:00–3:00 p. m.  | Underwriters allocate transaction to investors |\n| 3:00 p. m.  | Transaction priced (government benchmark and coupon set) |\n| 4:00 p. m.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "investors |\n| 3:00 p. m.  | Transaction priced (government benchmark and coupon set) |\n| 4:00 p. m. | Final term sheet delivered, bonds free to trade same or next day |\nExhibit 6 is an example of an underwritten bond offering in which one or more financial intermediaries (or underwriters) guarantee the sale of the bond issue at an offering price that is negotiated with the issuer.  Investors in such bonds (e. g. , Baywhite) are usually very familiar with the bond indenture and financial statements of these frequent issuers.  As in the case of BRWA earlier in this module, issuers of such bonds have ready access to the bond market and often choose issuance timing on an opportunistic basis when market conditions are most favorable.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "nd often choose issuance timing on an opportunistic basis when market conditions are most favorable. Underwriters seek to manage the bond order book to ensure the greatest availability to large institutional investors at the lowest possible spread across maturities.  Frequent bond issuers use a shelf registration or a broad, all-encompassing offering circular that is updated regularly and may be used for a range of future bond issuances.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "ng offering circular that is updated regularly and may be used for a range of future bond issuances.\n\nSecured bond issuance among corporate high-yield, some special purpose entities, and other issuers (e.g., VIVU) is usually a longer and more involved process than for unsecured investment-grade bonds. Investors must familiarize themselves with unique and more complex covenants, as well as the use of both operating cash flows and collateral as sources of bond repayment. For bonds of lower credit quality, the financial intermediary does not guarantee the sale and may serve only as a broker in a best-efforts offering. That is, it tries to sell the bond issue on a commission basis at the negotiated price only if it can do so.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "it tries to sell the bond issue on a commission basis at the negotiated price only if it can do so.\n\nIn instances where the bond size is small, the issuer is less well known, or the terms are more customized, a bond might take the form of a private placement or non-underwritten, unregistered offering of bonds sold only to a small group of investors.\n\nPrimary market issuance of sovereign debt usually takes the form of a public auction led by the national treasury or finance ministry, which are discussed in detail in a later module.",
+    "sectionPath": "Learning Outcome > 4.1. Primary Fixed-Income Markets",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "While progress continues to be made by various electronic marketplace platforms, such as MarketAxess and Tradeweb, fixed-income markets are mostly quote-driven or over-the-counter (OTC) markets. Major participants in secondary bond market trading include institutional investors (such as the Baywhite funds introduced earlier), financial intermediaries, and central banks.\n\nSecondary bond market liquidity varies widely across fixed-income market segments and even among bonds outstanding from a single issuer. The bid–offer spread or difference in price at which a dealer will buy (or bid) from a customer and sell (or offer) to a customer is a key liquidity measure. This spread is often quoted in basis points in fixed-income markets.",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "mer is a key liquidity measure. This spread is often quoted in basis points in fixed-income markets.\n\nThe most recently issued, or on-the-run, developed market sovereign bonds are typically the most liquid fixed-income securities, with primary dealers making active markets in large size with bid–offer spreads equal to a fraction of a basis point. In some markets, such as Australia, domestic sovereign government bonds are traded on an exchange. Among corporate issuers, recently issued corporate bonds from frequent issuers of higher credit quality usually exhibit the greatest liquidity and tightest bid–offer spreads. Underwriters and other dealers are more likely to hold trading inventory in recent issues and may therefore quote bid-offer spreads of a few basis points. Bonds of less frequent corporate issuers or more seasoned bonds of frequent issuers are rarely traded, leading dealers to quote bid–offer spreads of at least 10–20 basis points or more for small sizes. One exception that can increase trading frequency of a seasoned issue is a significant deterioration in a bond’s credit quality, as in the following example.",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "asoned issue is a significant deterioration in a bond’s credit quality, as in the following example.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "Hertz Global Holdings Inc. (Hertz) is a US-based car rental company that filed for Chapter 11 bankruptcy protection in May 2020 amid the initial outbreak of COVID-19 in the United States. Hertz’s bonds maturing in 2022 and 2028 were trading at an average of less than 10% of par value, a decline of more than 90% from three months earlier. However, a year later, the bonds rose back to their pre-pandemic price as the company exited bankruptcy through a reorganization with outside investors that kept these bonds intact.\n\nSource: Bloomberg News",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets > Hertz Corporation",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "hrough a reorganization with outside investors that kept these bonds intact.\n\nSource: Bloomberg News\n\nBonds of issuers believed to be very close to or in bankruptcy, as in the previous example, are referred to as distressed debt. Distressed debt typically trades in the secondary market at a price well below par, because bondholders are unlikely to receive all promised future interest and principal payments. Investors with policies limiting their bond investments to highly rated securities may be forced to sell distressed debt, while hedge funds and other opportunistic investors seeking more equity-like returns (from price appreciation) are often the buyers of distressed bonds. Distressed debt is traded until either the corporate issuer has liquidated its assets or its outstanding bonds have been restructured. In contrast, an equity security may be removed or delisted from secondary trading on an exchange if it fails to meet the listing requirements of the exchange, which often include minimum share prices, net worth, and free float. By the time an issuer’s debt has become distressed, its equity securities will likely have already been delisted.",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets > Hertz Corporation",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "n issuer’s debt has become distressed, its equity securities will likely have already been delisted.\n\nFinally, many bond issues do not trade at all on a regular basis. Price quotes from dealers or on platforms such as Bloomberg for illiquid bonds often rely on estimates derived from more liquid bonds of similar credit quality and maturity, a process covered in a later module.\n\n[Figure: Question Set]\n\n• A bond issuance by a company after it has reached a more mature stage of the life cycle with more predictable cash flows would be best considered a:\n\n• private placement.\n\n• primary fixed-income market transaction.\n\n• secondary fixed-income market transaction.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets > Hertz Corporation",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "• primary fixed-income market transaction.\n\n• secondary fixed-income market transaction.\n\nSolution:\n\nB is correct. Primary bond markets are markets in which an issuer sells a new bond or bonds to investors to raise capital. Secondary bond markets are markets in which existing bonds are traded among investors. Bonds can be sold via a private placement, in which only a selected investor or group of investors may buy the bonds.\n\n• Which of the following statements about debut issuers is correct?\n\n• A debut issuer typically replaces bank loans with bonds.\n\n• Debut issuers transfer ownership from public to private markets.\n\n• Debut issuers offer bonds in a public offering, not a private placement.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets > Hertz Corporation",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "vate markets.\n\n• Debut issuers offer bonds in a public offering, not a private placement.\n\nSolution:\n\nA is correct. Similar to primary equity issuance, which typically involves a transfer from private to public ownership, a first-time bond issuer is often replacing private debt, such as a bank loan, with bonds.\n\nB is incorrect. Fixed-income securities have no voting or control rights, and debut issues represent a private to public (not public to private) transition.\n\nC is incorrect. A debut issuer can offer bonds in either a public offering or a private placement.\n\n• Relative to unsecured issuers, secured issuers most likely experience an issuance timeline that is:\n\n• shorter.\n\n• the same.\n\n• longer.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets > Hertz Corporation",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "most likely experience an issuance timeline that is:\n\n• shorter.\n\n• the same.\n\n• longer.\n\nSolution:\n\nC is correct. Secured bond issuance among corporate high-yield, some special purpose entities, and other issuers (e.g., VIVU) is usually a longer and more involved process than for unsecured investment-grade bonds. Investors must familiarize themselves with unique and more complex covenants, as well as the use of both operating cash flows and collateral as sources of bond repayment.\n\n• Identify the following statement as true or false. Justify your answer.\n\nSecondary fixed-income markets consist mostly of quote-driven or over-the-counter markets, while secondary trading for listed equity markets primarily occurs on an electronic exchange.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets > Hertz Corporation",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "e secondary trading for listed equity markets primarily occurs on an electronic exchange.\n\nSolution:\n\nTrue. Unlike listed equities, for which secondary trading largely occurs on an electronic exchange, fixed-income markets consist mostly of quote-driven or over-the-counter markets.\n\n• For a firm in distress, its bonds will most likely stop trading:\n\n• before the firm’s equity.\n\n• at the same time as the firm’s equity.\n\n• after the firm’s equity.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets > Hertz Corporation",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  },
+  {
+    "text": "the firm’s equity.\n\n• at the same time as the firm’s equity.\n\n• after the firm’s equity.\n\nSolution:\n\nC is correct. Distressed debt is traded until either the corporate issuer has liquidated its assets or its outstanding bonds have been restructured. In contrast, an equity security may be removed or delisted from secondary trading on an exchange if it fails to meet the listing requirements of the exchange, which often include minimum share prices, net worth, and free float. By the time an issuer’s debt has become distressed, its equity securities will likely have already been delisted.",
+    "sectionPath": "Learning Outcome > 4.2. Secondary Fixed-Income Markets > Hertz Corporation",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading"
+  }
+]

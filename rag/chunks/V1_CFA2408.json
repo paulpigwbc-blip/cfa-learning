@@ -1,0 +1,1532 @@
+[
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe a simple linear regression model, how the least squares criterion is used to estimate regression coefficients, and the interpretation of these coefficients\nFinancial analysts often need to examine whether a variable is useful for explaining another variable. For example, the analyst may want to know whether earnings or cash flow growth help explain a company’s market value. Regression analysis is a tool for examining this type of issue.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 0,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "lp explain a company’s market value. Regression analysis is a tool for examining this type of issue.\n\nLinear regression allows us to test hypotheses about the relationship between two variables by quantifying the strength of the relationship between the two variables, and to use one variable to make predictions about the other variable. Our focus is on linear regression with a single independent variable—that is, simple linear regression.\n\n[Figure: Learning Module Overview]\n\n• Simple linear regression is a mathematical process for determining how the variation in one variable can explain the variation in another variable.\n\n• The variable we wish to explain is called the dependent variable, and the variable that we use to explain the dependent variable is called the independent variable.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 1,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": ", and the variable that we use to explain the dependent variable is called the independent variable.\n\n• Simple linear regression uses the ordinary least squares approach to calculate the slope and intercept parameters that characterize a linear relationship between the two variables.\n\n• Simple linear regression requires that we make four assumptions: linearity, homoskedasticity, independence, and normality.\n\n• Linearity requires that the regression residuals be random and that the independent variable not be random. Homoskedasticity, which refers to variance being constant across observations, cannot be assumed when we see residuals clustering in multiple groups because the clustering indicates multiple regimes with different variances within our time period.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 2,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "s because the clustering indicates multiple regimes with different variances within our time period.\n\n• Independence means that the X-Y pairs are uncorrelated; a pattern in a plot of the residuals (e.g., seasonality) suggests that there is autocorrelation across observations and that we cannot assume independence. Normality means that residuals must be normally distributed and does not require that the data itself be normally distributed. Non-normality is of particular concern for small sample sizes, but for large sample sizes, the central limit theorem tells us that we may be able to relax the normality requirement.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 3,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "le sizes, the central limit theorem tells us that we may be able to relax the normality requirement.\n\n• The total variation in the dependent variable, called the sum of squares total (SST), can be decomposed into two parts: the explained variation, called the sum of squares regression (SSR), and the unexplained variation, called the sum of squares error (SSE).\n\n• There are several ways to measure a regression model’s goodness of fit. These include the coefficient of determination, the F-statistic for the test of fit, and the standard error of the regression.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 4,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ent of determination, the F-statistic for the test of fit, and the standard error of the regression.\n\n• Hypothesis testing can be used to determine, at a specified confidence level, whether the slope or intercept differs from zero or another specified value, or whether the slope is positive or negative. We can use indicator variables to determine whether our regression parameters differ between data points that either have or do not have a particular characteristic (e.g., monthly price data in cases in which only some months have earnings announcements).\n\n• An analysis of variance (ANOVA) table presents the sums of squares, degrees of freedom, mean squares, and F-statistic for a regression model.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 5,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "sents the sums of squares, degrees of freedom, mean squares, and F-statistic for a regression model.\n\n• The standard error of the estimate is a measure of the distance between the observed values of the dependent variable and those predicted from the estimated regression. The smaller this value, the better the fit of the model.\n\n• The standard error of the forecast is used to provide an interval estimate around the estimated regression line. It is necessary because the regression line does not describe the relationship between the dependent and independent variables perfectly.\n\n• The simple linear regression model on non-linear data can be adjusted by using different functional forms that transform the dependent or independent variables.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "adjusted by using different functional forms that transform the dependent or independent variables.\n\n• Three common functional forms for transforming data include the log-lin model, the lin-log model, and the log-log model.\n\n• The key to fitting the appropriate functional form of a simple linear regression is examining the goodness-of-fit measures—the coefficient of determination (R2), the F-statistic, and the standard error of the estimate (se)—as well as examining whether there are patterns in the residuals.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe a simple linear regression model, how the least squares criterion is used to estimate regression coefficients, and the interpretation of these coefficients",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Suppose an analyst is examining the return on assets (ROA) for an industry and observes the ROA for the six companies shown in Exhibit 1. The average of these ROAs is 12.5 percent, but the range is from 4 percent to 20 percent.\n\n[Figure: Exhibit 1: Return on Assets of Selected Companies]",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 9,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "range is from 4 percent to 20 percent.\n\n[Figure: Exhibit 1: Return on Assets of Selected Companies]\n\n| Company | ROA (%) |\n| --- | --- |\n| A | 6.0 |\n| B | 4.0 |\n| C | 15.0 |\n| D | 20.0 |\n| E | 10.0 |\n| F | 20.0 |\nIn trying to understand why the ROAs differ among these companies, we could look at why the ROA of Company A differs from that of Company B, why the ROA of Company A differs from that of Company D, why the ROA of Company F differs from that of Company C, and so on, comparing each pair of ROAs. We can simplify this exercise by instead comparing each company’s ROA to the mean ROA of 12.5 percent. To do this, we look at the sum of the squared deviations of the observations from the mean to capture variations in ROA from their mean. Let Y represent the variable that we would like to explain, which in this case is the ROA. Let  $Y_i$  represent an observation of a company’s ROA, and let  $Ybar$  represent the mean ROA for the sample of size n. We can describe the variation of the ROAs as follows:",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 10,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "present the mean ROA for the sample of size n. We can describe the variation of the ROAs as follows:\n\nEquation 1 \n\n $Variation of Y = ∑_i = 1^n (Y_i − Ybar)^2 .$ \n\nOur goal is to understand what drives these ROAs or, in other words, what explains the variation of Y. The variation of Y is often referred to as the sum of squares total (SST), or the total sum of squares.",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 11,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "variation of Y is often referred to as the sum of squares total (SST), or the total sum of squares.\n\nWe now ask whether it is possible to explain the variation of the ROA using another variable that also varies among the companies; note that if this other variable is constant or random, it would not explain the ROA differences. Suppose the analyst believes that the capital expenditures in the previous period, scaled by the prior period’s beginning property, plant, and equipment, are a driver for the ROA variable. Let us represent this scaled capital expenditures variable as CAPEX, as we show in Exhibit 2.\n\n[Figure: Exhibit 2: Return on Assets and Scaled Capital Expenditures]",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 12,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "PEX, as we show in Exhibit 2.\n\n[Figure: Exhibit 2: Return on Assets and Scaled Capital Expenditures]\n\n| Company | ROA (%) | CAPEX (%) |\n| --- | --- | --- |\n| A | 6.0 | 0.7 |\n| B | 4.0 | 0.4 |\n| C | 15.0 | 5.0 |\n| D | 20.0 | 10.0 |\n| E | 10.0 | 8.0 |\n| F | 20.0 | 12.5 |\n|  |  |  |\n| Arithmetic mean | 12.5 | 6.1 |\nLet X represent the explanatory variable, in this case, CAPEX. Then  $X_i$  will represent an observation of our explanatory variable, and  $Xbar$  will represent the mean value for the explanatory variable, that is, the mean of all of our CAPEX values. The variation of X is calculated as follows:\n\nEquation 2 \n\n $Variation of X = ∑_i = 1^n (X_i − Xbar)^2 .$",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 13,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "riation of X is calculated as follows:\n\nEquation 2 \n\n $Variation of X = ∑_i = 1^n (X_i − Xbar)^2 .$\n\nWe can see the relation between ROA and CAPEX in the scatter plot (or scattergram) in Exhibit 3, which represents the two variables in two dimensions. Typically, we present the variable whose variation we want to explain along the vertical axis and the variable whose variation we want to use to explain that variation along the horizontal axis. Each point in this scatter plot represents a paired observation that consists of CAPEX and ROA. From a casual visual inspection, a positive relation is apparent between ROA and CAPEX: Companies with higher CAPEX tend to have a higher ROA.",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 14,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "e relation is apparent between ROA and CAPEX: Companies with higher CAPEX tend to have a higher ROA.\n\n[Figure: Exhibit 3: Scatter Plot of ROA and CAPEX]\n [Figure: Relationship between Return On Assets (percent) and Capital Expenditure (percent). Data illustrates their dynamic relationship in business context.]",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 15,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "nd Capital Expenditure (percent). Data illustrates their dynamic relationship in business context.]\n\nIn the ROA example, we use the capital expenditures to explain the ROAs. We refer to the variable whose variation is being explained as the dependent variable, or the explained variable; it is typically denoted by Y. We refer to the variable whose variation is being used to explain the variation of the dependent variable as the independent variable, or the explanatory variable; it is typically denoted by X. Therefore, in our example, the ROA is the dependent variable (Y) and CAPEX is the independent variable (X).",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 16,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "re, in our example, the ROA is the dependent variable (Y) and CAPEX is the independent variable (X).\n\nA common method used to relate the dependent and independent variables is through the estimation of a linear relationship, which implies describing the relation between the two variables as represented by a straight line. If we have only one independent variable, we refer to the method as simple linear regression (SLR), or linear regression; if we have more than one independent variable, we refer to the method as multiple regression.\n\nLinear regression allows us to test hypotheses about the relationship between two variables by quantifying the strength of the relationship between the two variables and to use one variable to make predictions about the other variable.",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 17,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ship between the two variables and to use one variable to make predictions about the other variable.\n\n[Figure: Identifying the Dependent and Independent Variables in a Regression]\nAn analyst is researching the relationship between corporate earnings growth and stock returns. Specifically, she is interested in whether earnings revisions are correlated with stock price returns in the same period. She collects five years of monthly data on earnings per share (EPS) revisions and stock price returns for a sample of 100 companies.\n\n• What are the dependent and independent variables in her model?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 18,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ample of 100 companies.\n\n• What are the dependent and independent variables in her model?\n\nSolution:\n\nThe dependent variable is monthly stock price returns, and the independent variable is EPS revisions. In the analyst’s model, the variation in monthly stock price returns is being explained by the variation in EPS revisions.",
+    "sectionPath": "Learning Outcome > 2.1. Introduction to Linear Regression",
+    "chunkIndex": 19,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Regression analysis begins with the dependent variable, the variable whose variation you are seeking to explain. The independent variable is the variable whose variation you are using to explain changes in the dependent variable. For example, you might try to explain small-stock returns (the dependent variable) using returns to the S&P 500 Index (the independent variable). Or you might try to explain a country’s inflation rate (the dependent variable) as a function of growth in its money supply (the independent variable).",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.1. The Basics of Simple Linear Regression",
+    "chunkIndex": 20,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ate (the dependent variable) as a function of growth in its money supply (the independent variable).\n\nAs the name implies, linear regression assumes a linear relationship between the dependent and the independent variables. The goal is to fit a line to the observations on Y and X to minimize the squared deviations from the line; this is the least squares criterion—hence, the name least squares regression. Because of its common use, linear regression is often referred to as ordinary least squares (OLS) regression.\n\nUsing notation, the linear relation between the dependent and independent variables is described as follows:\n\nEquation 3 \n\nYi = b0 + b1Xi + εi, i = 1, . . . , n.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.1. The Basics of Simple Linear Regression",
+    "chunkIndex": 21,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "independent variables is described as follows:\n\nEquation 3 \n\nYi = b0 + b1Xi + εi, i = 1, . . . , n.\n\nEquation 3 is a model that does not require that every (X, Y) pair for an observation fall on the regression line. This equation states that the dependent variable, Y, is equal to the intercept, b0, plus a slope coefficient, b1, multiplied by the independent variable, X, plus an error term, ε. The error term, or simply the error, represents the difference between the observed value of Y and that expected from the true underlying population relation between Y and X. We refer to the intercept, b0, and the slope coefficient, b1, as the regression coefficients? A way that we often describe this simple linear regression relation is that Y is regressed on X.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.1. The Basics of Simple Linear Regression",
+    "chunkIndex": 22,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ts? A way that we often describe this simple linear regression relation is that Y is regressed on X.\n\nConsider the ROA and CAPEX scatter diagram from Exhibit 3, which we elaborate on in Exhibit 4 by including the fitted regression line. This line represents the average relationship between ROA and CAPEX; not every observation falls on the line, but the line describes the mean relation between ROA and CAPEX.\n\n[Figure: Exhibit 4: Fitted Regression Line of ROA and CAPEX]\n [Figure: Graph displays Return On Assets  on y-axis (percent) and Capital Expenditure (Capex) on x-axis (percent). The graph visually highlights the correlation between R O A and Capex.]",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.1. The Basics of Simple Linear Regression",
+    "chunkIndex": 23,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "We cannot observe the population parameter values b0 and b1 in a regression model. Instead, we observe only  $b^^_0$  and  $b^^_1$ , which are estimates (as indicated by the “hats” above the coefficients) of the population parameters based on the sample. Thus, predictions must be based on the parameters’ estimated values, and testing is based on estimated values in relation to the hypothesized population values.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 24,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "values, and testing is based on estimated values in relation to the hypothesized population values.\n\nWe estimate the regression line as the line that best fits the observations. In simple linear regression, the estimated intercept,  $b^^_0$ , and slope,  $b^^_1$ , are such that the sum of the squared vertical distances from the observations to the fitted line is minimized. The focus is on the sum of the squared differences between the observations on Yi and the corresponding estimated value,  $Y^^_i$ , on the regression line.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 25,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "een the observations on Yi and the corresponding estimated value,  $Y^^_i$ , on the regression line.\n\nWe represent the value of the dependent variable for the ith observation that falls on the line as  $Y^^_i$ , which is equal to  $b^^_0 + b^^_1 X_i$ .  $Y^^_i$  is what the estimated value of the Y variable would be for the ith observation based on the mean relationship between Y and X. The residual for the ith observation, ei, is how much the observed value of Yi differs from the  $Y^^_i$  estimated using the regression line:  $e_i = Y_i − Y^^_i$ . Note the subtle difference between the error term and the residual: The error term refers to the true underlying population relationship, whereas the residual refers to the fitted linear relation based on the sample.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 26,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ulation relationship, whereas the residual refers to the fitted linear relation based on the sample.\n\nFitting the line requires minimizing the sum of the squared residuals, the sum of squares error (SSE), also known as the residual sum of squares:\n\nEquation 4 \n\n $[(Sum of squares error=∑_i = 1^n ( Y_i−Y^^_i)^2); (=∑_i = 1^n [Y_i − ( b^^_0 + b^^_1 X_i )]^2); (=∑_i = 1^n e_i^2.)]$ \n\nUsing least squares regression to estimate the values of the population parameters of b0 and b1, we can fit a line through the observations of X and Y that explains the value that Y takes for any particular value of X.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 27,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ough the observations of X and Y that explains the value that Y takes for any particular value of X.\n\nAs seen in Exhibit 5, the residuals are represented by the vertical distances from the fitted line (see the third and fifth observations, Companies C and E, respectively) and are, therefore, in the units of measurement represented by the dependent variable. The residual is in the same unit of measurement as the dependent variable: If the dependent variable is in euros, the error term is in euros, and if the dependent variable is in growth rates, the error term is in growth rates.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 28,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "rm is in euros, and if the dependent variable is in growth rates, the error term is in growth rates.\n\n[Figure: Exhibit 5: Residuals of the Linear Regression]\n [Figure: Graph portrays R O A (y-percent), Capex (x-percent). Solid dots represent observed Y, hollow circles represent predicted Y. Dotted regression line shows trend. Displays Company C and Company E residuals. ] \n\nHow do we calculate the intercept ( $b^^_0$ ) and the slope ( $b^^_1$ ) for a given sample of (Y, X) pairs of observations? The slope is the ratio of the covariance between Y and X to the variance of X, where  $Ybar$  is the mean of the Y variable and  $Xbar$  is the mean of X variable:",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 29,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "variance of X, where  $Ybar$  is the mean of the Y variable and  $Xbar$  is the mean of X variable:\n\n $b^^_1 = (Covariance of Y and X)/(Variance of X) = ((∑_i = 1^n (Y_i − Ybar) (X_i − Xbar))/(n − 1))/((∑_i = 1^n (X_i − Xbar)^2)/(n − 1)) .$ \n\nSimplifying,\n\nEquation 5 \n\n $b^^_1 = (∑_i = 1^n (Y_i − Ybar) (X_i − Xbar))/(∑_i = 1^n (X_i − Xbar)^2) .$ \n\nOnce we estimate the slope, we can then estimate the intercept using the mean of Y and the mean of X:\n\nEquation 6 \n\n $b^^_0 = Ybar − b^^_1 Xbar .$ \n\nIncremental values to calculate the slope and the intercept are in Exhibit 6.\n\n[Figure: Exhibit 6: Estimating Slope and Intercept for the ROA Model]",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 30,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "e intercept are in Exhibit 6.\n\n[Figure: Exhibit 6: Estimating Slope and Intercept for the ROA Model]\n\n| Company | ROA (Yi) | CAPEX (Xi) | $(Y_i − Ybar)^2$ | $(X_i − Xbar)^2$ | $(Y_i − Ybar) (X_i − Xbar)$ |\n| --- | --- | --- | --- | --- | --- |\n| A | 6.0 | 0.7 | 42.25 | 29.16 | 35.10 |\n| B | 4.0 | 0.4 | 72.25 | 32.49 | 48.45 |\n| C | 15.0 | 5.0 | 6.25 | 1.21 | −2.75 |\n| D | 20.0 | 10.0 | 56.25 | 15.21 | 29.25 |\n| E | 10.0 | 8.0 | 6.25 | 3.61 | −4.75 |\n| F | 20.0 | 12.5 | 56.25 | 40.96 | 48.00 |\n| Sum | 75.0 | 36.6 | 239.50 | 122.64 | 153.30 |\n| Arithmetic mean | 12.5 | 6.1 |  |  |  |\nSlope coefficient:  $b^^_1 = (153.30)/(122.64) = 1.25.$ \n\nIntercept:  $b^^_0 = 12.5 − ( 1.25 × 6.10 ) = 4.875.$ \n\nROW regression model:  $Y^^_i = 4.875 + 1.25 X_i + ε_i .$",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 31,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "^^_0 = 12.5 − ( 1.25 × 6.10 ) = 4.875.$ \n\nROW regression model:  $Y^^_i = 4.875 + 1.25 X_i + ε_i .$\n\nNotice the similarity of the formula for the slope coefficient and that of the pairwise correlation. The sample correlation, r, is the ratio of the covariance to the product of the standard deviations:\n\nEquation 7 \n\n $r = (Covariance of Y and X)/((Standard deviation of Y ) (Standard deviation of X ))$ \n\nThe subtle difference between the slope and the correlation formulas is in the denominator: For the slope, this is the variance of the independent variable, but for the correlation, the denominator is the product of the standard deviations. For our ROA and CAPEX analysis,\n\nCovariance of Y and X:  $cov_X Y = (∑_i = 1^n ( Y_i − Ybar ) (X_i − Xbar))/(n − 1) = (153.30)/(5) = 30.6600.$",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 32,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "of Y and X:  $cov_X Y = (∑_i = 1^n ( Y_i − Ybar ) (X_i − Xbar))/(n − 1) = (153.30)/(5) = 30.6600.$\n\nStandard deviation of Y and X:\n\n $[(S_Y = sqrt((∑_i = 1^n ( Y_i − Ybar )^2)/(n − 1)) = sqrt((239.50)/(5)) = 6.9210 ;); (S_X = sqrt((∑_i = 1^n ( X_i − Xbar )^2)/(n − 1)) = sqrt((122.64)/(5)) = 4.9526.)]$ \n\n $r = (30.66)/((6.9210) (4.9526)) = 0.8945.$ \n\nBecause the denominators of both the slope and the correlation are positive, the sign of the slope and the correlation are driven by the numerator: If the covariance is positive, both the slope and the correlation are positive, and if the covariance is negative, both the slope and the correlation are negative.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line",
+    "chunkIndex": 33,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Typically, an analyst will use the data analysis functions on a spreadsheet, such as Microsoft Excel, or a statistical package in the R or Python programming languages to perform linear regression analysis. The following are some of the more common choices in practice.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line > How Do Analysts Perform Simple Linear Regression?",
+    "chunkIndex": 34,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "• Excel: Use the INTERCEPT, SLOPE functions.\n\n• R: Use the lm function.\n\n• Python: Use the sm.OLS function in the statsmodels package.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line > Simple Linear Regression: Intercept and Slope",
+    "chunkIndex": 35,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "• Excel: Use the CORREL function.\n\n• R: Use the cor function in the stats library.\n\n• Python: Use the corrcoef function in the numpy library.\n\nNote that in R and Python, there are many choices for regression and correlation analysis.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.2. Estimating the Regression Line > Correlations",
+    "chunkIndex": 36,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "What is the meaning of the regression coefficients? The intercept is the value of the dependent variable if the value of the independent variable is zero. Importantly, this does not make sense in some contexts, especially if it is unrealistic that the independent variable would be zero. For example, if we have a model in which money supply explains GDP growth, the intercept has no meaning because, practically speaking, zero money supply is not possible. If the independent variable were money supply growth, however, the intercept is meaningful. The slope is the change in the dependent variable for a one-unit change in the independent variable. If the slope is positive, then the change in the independent variable and that of the dependent variable will be in the same direction; if the slope is negative, the change in the independent variable and that of the dependent variable will be in opposite directions.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.3. Interpreting the Regression Coefficients",
+    "chunkIndex": 37,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "hange in the independent variable and that of the dependent variable will be in opposite directions.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.3. Interpreting the Regression Coefficients",
+    "chunkIndex": 38,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Suppose the dependent variable (Y) is in millions of euros and the independent variable (X) is in millions of US dollars.\n\n• If the slope is positive 1.2, then\n\n• ↑ USD1 million → ↑ EUR1.2 million\n\n• ↓ USD1 million → ↓ EUR1.2 million\n\n• If the slope is negative 1.2, then\n\n• ↑ USD1 million → ↓ EUR1.2 million\n\n• ↓ USD1 million → ↑ EUR1.2 million\n\nUsing the ROA regression model from Exhibit 6, we would interpret the estimated coefficients as follows:\n\n• The return on assets for a company is 4.875% if the company makes no capital expenditures.\n\n• If CAPEX increases by one unit—say, from 4% to 5%—ROA increases by 1.25%.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.3. Interpreting the Regression Coefficients > Interpreting Positive and Negative Slopes",
+    "chunkIndex": 39,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "o capital expenditures.\n\n• If CAPEX increases by one unit—say, from 4% to 5%—ROA increases by 1.25%.\n\nUsing the estimated regression coefficients, we can determine the values of the dependent variable if they follow the average relationship between the dependent and independent variables. A result of the mathematics of the least squares fitting of the regression line is that the expected value of the residual term is zero: E(ε) = 0.\n\nWe show the calculation of the predicted dependent variable and residual term for each observation in the ROA example in Exhibit 7. Note that the sum and average of Yi and  $Y^^_1$  are the same, and the sum of the residuals is zero.\n\n[Figure: Exhibit 7: Calculation of the Dependent Variable and Residuals for the ROA and CAPEX\n                     Model]",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.3. Interpreting the Regression Coefficients > Interpreting Positive and Negative Slopes",
+    "chunkIndex": 40,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "alculation of the Dependent Variable and Residuals for the ROA and CAPEX\n                     Model]\n\n| Company | (1) | (2) | (3) | (4) |\n| --- | --- | --- | --- | --- |\n| ROA (Yi) | CAPEX(Xi) | Predicted ROA $(Y^^_i)$ | (1) − (3) (2) Residual (ei) |\n| A | 6.0 | 0.7 | 5.750 | 0.250 |\n| B | 4.0 | 0.4 | 5.375 | −1.375 |\n| C | 15.0 | 5.0 | 11.125 | 3.875 |\n| D | 20.0 | 10.0 | 17.375 | 2.625 |\n| E | 10.0 | 8.0 | 14.875 | −4.875 |\n| F | 20.0 | 12.5 | 20.500 | −0.500 |\n| Sum | 75.0 | 36.6 | 75.000 | 0.000 |\n| Average | 12.5 | 6.1 | 12.5 | 0.000 |\nFor Company C (i = 3),\n\n $Y^^_i = b^^_0 + b^^_1 X_i + ε_i = 4.875 + 1.25 X_i + ε_i$ \n\n $Y^^_i = 4.875 + ( 1.25 × 5.0 ) = 4.875 + 6.25 = 11.125$ \n\n $Y_i − Y^^_i = e_i = 15.0 − 11.125 = 3.875 , the vertical distance in Exhibit 5 .$",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.3. Interpreting the Regression Coefficients > Interpreting Positive and Negative Slopes",
+    "chunkIndex": 41,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": ".25 = 11.125$ \n\n $Y_i − Y^^_i = e_i = 15.0 − 11.125 = 3.875 , the vertical distance in Exhibit 5 .$\n\nWhereas the sum of the residuals must equal zero by design, the focus of fitting the regression line in a simple linear regression is minimizing the sum of the squared residual terms.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.3. Interpreting the Regression Coefficients > Interpreting Positive and Negative Slopes",
+    "chunkIndex": 42,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Regression analysis uses two principal types of data: cross sectional and time series. A cross-sectional regression involves many observations of X and Y for the same time period. These observations could come from different companies, asset classes, investment funds, countries, or other entities, depending on the regression model. For example, a cross-sectional model might use data from many companies to test whether predicted EPS growth explains differences in price-to-earnings ratios during a specific time period. Note that if we use cross-sectional observations in a regression, we usually denote the observations as i = 1, 2, . . . , n.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.4. Cross-Sectional versus Time-Series Regressions",
+    "chunkIndex": 43,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "s-sectional observations in a regression, we usually denote the observations as i = 1, 2, . . . , n.\n\nTime-series data use many observations from different time periods for the same company, asset class, investment fund, country, or other entity, depending on the regression model. For example, a time-series model might use monthly data from many years to test whether a country’s inflation rate determines its short-term interest rates. If we use time-series data in a regression, we usually denote the observations as t = 1, 2, . . . , T. Note that in the sections that follow, we primarily use the notation i = 1, 2, . . . , n, even for time series.",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.4. Cross-Sectional versus Time-Series Regressions",
+    "chunkIndex": 44,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "n the sections that follow, we primarily use the notation i = 1, 2, . . . , n, even for time series.\n\n[Figure: Question Set]\nAn analyst is exploring the relationship between a company’s net profit margin and research and development expenditures. He collects data for an industry and calculates the ratio of research and development expenditures to revenues (RDR) and the net profit margin (NPM) for eight companies. Specifically, he wants to explain the net profit margin variation by using the variation observed in the companies’ research and development spending. He reports the data in Exhibit 8.\n\n[Figure: Exhibit 8: Observations on NPM and RDR for Eight Companies]",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.4. Cross-Sectional versus Time-Series Regressions",
+    "chunkIndex": 45,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "reports the data in Exhibit 8.\n\n[Figure: Exhibit 8: Observations on NPM and RDR for Eight Companies]\n\n| Company | NPM (%) | RDR (%) |\n| --- | --- | --- |\n| 1 | 4 | 8 |\n| 2 | 5 | 10 |\n| 3 | 10 | 6 |\n| 4 | 9 | 5 |\n| 5 | 5 | 7 |\n| 6 | 6 | 9 |\n| 7 | 12 | 5 |\n| 8 | 3 | 10 |\n\n• What is the slope coefficient for this simple linear regression model?\n\nSolution:\n\nThe slope coefficient for the regression model is −1.3, and the details for the inputs to this calculation are in Exhibit 9.\n\n[Figure: Exhibit 9: Details of Calculation of Slope of NPM Regressed on RDR]",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.4. Cross-Sectional versus Time-Series Regressions",
+    "chunkIndex": 46,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "tion are in Exhibit 9.\n\n[Figure: Exhibit 9: Details of Calculation of Slope of NPM Regressed on RDR]\n\n| Company | NPM (%)(Yi) | RDR (%)(Xi) | $Y_i − Ybar$ | $X_i − Xbar$ | $(Y_i − Ybar)^2$ | $(X_i − Xbar)^2$ | $(Y_i − Ybar) (X_i − Xbar)$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | 4 | 8 | −2.8 | 0.5 | 7.5625 | 0.25 | −1.375 |\n| 2 | 5 | 10 | −1.8 | 2.5 | 3.0625 | 6.25 | −4.375 |\n| 3 | 10 | 6 | 3.3 | −1.5 | 10.5625 | 2.25 | −4.875 |\n| 4 | 9 | 5 | 2.3 | −2.5 | 5.0625 | 6.25 | −5.625 |\n| 5 | 5 | 7 | −1.8 | −0.5 | 3.0625 | 0.25 | 0.875 |\n| 6 | 6 | 9 | −0.8 | 1.5 | 0.5625 | 2.25 | −1.125 |\n| 7 | 12 | 5 | 5.3 | −2.5 | 27.5625 | 6.25 | −13.125 |\n| 8 | 3 | 10 | −3.8 | 2.5 | 14.0625 | 6.25 | −9.375 |\n| Sum | 54 | 60 | 0.0 | 0.0 | 71.5000 | 30.00 | −39.000 |\n| Average | 6.75 | 7.5 |  |  |  |  |  |\nSlope coefficient:  $b^^_1 = (− 39)/(30) = − 1.3.$",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.4. Cross-Sectional versus Time-Series Regressions",
+    "chunkIndex": 47,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "39.000 |\n| Average | 6.75 | 7.5 |  |  |  |  |  |\nSlope coefficient:  $b^^_1 = (− 39)/(30) = − 1.3.$\n\n• What is the intercept for this regression model?\n\nSolution:\n\nThe intercept of the regression model is 16.5:\n\nIntercept:  $b^^_0 = 6.75 − (− 1.3 × 7.5) = 6.75 + 9.75 = 16.5$ \n\n• How is this estimated linear regression model represented?\n\nSolution:\n\nThe regression model is represented by  $Y^^_i = 16.5 − 1.3 X_i + ε_i .$ \n\n• What is the pairwise correlation between NPM and RDR?\n\nSolution:\n\nThe pairwise correlation is −0.8421:\n\n $r = ((− 39)/(7))/(sqrt((71.5)/(7)) sqrt((30)/(7))) = (− 5.5714)/((3.1960) (2.0702)) = − 0.8421.$",
+    "sectionPath": "Learning Outcome > 2.2. Estimating the Parameters of a Simple Linear Regression > 2.2.4. Cross-Sectional versus Time-Series Regressions",
+    "chunkIndex": 48,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the assumptions underlying the simple linear regression model, and describe how residuals and residual plots indicate if these assumptions may have been violated\nWe have discussed how to interpret the coefficients in a simple linear regression model. Now we turn to the statistical assumptions underlying this model. Suppose that we have n observations of both the dependent variable, Y, and the independent variable, X, and we want to estimate the simple linear regression of Y regressed on X. We need to make the following four key assumptions to be able to draw valid conclusions from a simple linear regression model:\n\n• Linearity: The relationship between the dependent variable, Y, and the independent variable, X, is linear.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ity: The relationship between the dependent variable, Y, and the independent variable, X, is linear.\n\n• Homoskedasticity: The variance of the regression residuals is the same for all observations.\n\n• Independence: The observations, pairs of Ys and Xs, are independent of one another. This implies the regression residuals are uncorrelated across observations.\n\n• Normality: The regression residuals are normally distributed.\n\nNow we take a closer look at each of these assumptions and introduce the “best practice” of examining residual plots of regression results to identify potential violations of these key assumptions.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "We are fitting a linear model, so we must assume that the true underlying relationship between the dependent and independent variables is linear. If the relationship between the independent and dependent variables is nonlinear in the parameters, estimating that relation with a simple linear regression model will produce invalid results: The model will be biased, because it will under- and overestimate the dependent variable at certain points. For example,  $Y_i = b_0 e^b_1 X_i + ε_i$  is nonlinear in b1, so we should not apply the linear regression model to it. Exhibit 10 shows an example of this exponential model, with a regression line indicated. You can see that this line does not fit this relationship well: For lower and higher values of X, the linear model underestimates the Y, whereas for the middle values, the linear model overestimates Y.",
+    "sectionPath": "Learning Outcome > 3.1. Assumption 1: Linearity",
+    "chunkIndex": 51,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "linear model underestimates the Y, whereas for the middle values, the linear model overestimates Y.\n\n[Figure: Exhibit 10: Illustration of Nonlinear Relationship Estimated as a Linear Relationship]\n [Figure: Scatter plot is a collection of varying-sized teal points, devoid of axis labels. Alongside, a dotted teal line of best fit traverses through heart of these points. This portrayal unveils a positive linear correlation between the paired variables.]",
+    "sectionPath": "Learning Outcome > 3.1. Assumption 1: Linearity",
+    "chunkIndex": 52,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "f these points. This portrayal unveils a positive linear correlation between the paired variables.]\n\nExpand / Collapse Extended DescriptionThe correlation between two variables using a scatter plot and a line of best fit. The scatter plot has no axis labels, but it shows a set of teal-colored points that vary in size. The line of best fit is a dotted teal line that passes through the middle of the points. The scatter plot and the line of best fit suggest that there is a strong positive linear relationship between the two variables, meaning that as one variable increases, the other variable also increases.Another implication of this assumption is that the independent variable, X, must not be random; that is, it is non-stochastic. If the independent variable is random, there would be no linear relation between the dependent and independent variables. Although we may initially assume that the independent variable in the regression model is not random, that assumption may not always be true.",
+    "sectionPath": "Learning Outcome > 3.1. Assumption 1: Linearity",
+    "chunkIndex": 53,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "independent variable in the regression model is not random, that assumption may not always be true.\n\nWhen we look at the residuals of a model, what we would like to see is that the residuals are random. The residuals should not exhibit a pattern when plotted against the independent variable. As we show in Exhibit 11, the residuals from the Exhibit 10 linear regression do not appear to be random but, rather, they exhibit a relationship with the independent variable, X, falling for some range of X and rising in another.",
+    "sectionPath": "Learning Outcome > 3.1. Assumption 1: Linearity",
+    "chunkIndex": 54,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "a relationship with the independent variable, X, falling for some range of X and rising in another.\n\n[Figure: Exhibit 11: Illustration of Residuals in a Nonlinear Relationship Estimated as a Linear\n                  Relationship]\n [Figure: Connection between variables X and Y in scatter plot. The scatter plot has 16 teal-colored circles as data points. There is no clear correlation between X and Y,  spread out in non-linear pattern. The scatter plot does not have a title or a legend.]",
+    "sectionPath": "Learning Outcome > 3.1. Assumption 1: Linearity",
+    "chunkIndex": 55,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Assumption 2, that the variance of the residuals is the same for all observations, is known as the homoskedasticity assumption. In terms of notation, this assumption relates to the squared residuals:\n\nEquation 8 \n\n $E (ε_i^2) = σ_ε^2$  , i = 1, . . . , n.\n\nIf the residuals are not homoskedastic, that is, if the variance of residuals differs across observations, then we refer to this as heteroskedasticity.",
+    "sectionPath": "Learning Outcome > 3.2. Assumption 2: Homoskedasticity",
+    "chunkIndex": 56,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "the variance of residuals differs across observations, then we refer to this as heteroskedasticity.\n\nSuppose you are examining a time series of short-term interest rates as the dependent variable and inflation rates as the independent variable over 16 years. We may believe that short-term interest rates (Y) and inflation rates (X) should be related (i.e., interest rates are higher with higher rates of inflation). If this time series spans many years, with different central bank actions that force short-term interest rates to be (artificially) low for the last eight years of the series, then it is likely that the residuals in this estimated model will appear to come from two different models. We will refer to the first eight years as Regime 1 (normal rates) and the second eight years as Regime 2 (low rates). If the model fits differently in the two regimes, the residuals and their variances will be different.",
+    "sectionPath": "Learning Outcome > 3.2. Assumption 2: Homoskedasticity",
+    "chunkIndex": 57,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "the model fits differently in the two regimes, the residuals and their variances will be different.\n\nYou can see this situation in Exhibit 12, which shows a scatter plot with an estimated regression line. The slope of the regression line over all 16 years is 1.1979.\n\n[Figure: Exhibit 12: Scatter Plot of Interest Rates (Y) and Inflation Rates (X)]\n [Figure: Short-Term Interest Rate plotted against Rate of Inflation. Dotted line represents regression trend. Solid dots represent S T I R data points. The graph illustrates the relationship between S T I R and inflation rate.]",
+    "sectionPath": "Learning Outcome > 3.2. Assumption 2: Homoskedasticity",
+    "chunkIndex": 58,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "nt S T I R data points. The graph illustrates the relationship between S T I R and inflation rate.]\n\nWe plot the residuals of this model in Exhibit 13 against the years. In this plot, we indicate the distance that is two standard deviations from zero (the mean of the residuals) for the first eight years’ residuals and then do the same for the second eight years. As you can see, the residuals appear different for the two regimes: the variation in the residuals for the first eight years is much smaller than the variation for the second eight years.\n\n[Figure: Exhibit 13: Residual Plot for Interest Rates (Y) vs. Inflation Rates (X) Model]\n [Figure: Illustration of the distribution of residuals over time for both regime 1 and regime 2, with boundaries representing deviations.]",
+    "sectionPath": "Learning Outcome > 3.2. Assumption 2: Homoskedasticity",
+    "chunkIndex": 59,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "on of residuals over time for both regime 1 and regime 2, with boundaries representing deviations.]\n\nExpand / Collapse Extended DescriptionThe red dashed line in this graph represents 2 standard deviations above the zero and blue dashed line represents 2 standard deviations below zero. The red dashed lines are parallel to x-axis at values 0.2 and 0.8. While as the blue dashed lines are parallel to x-axis at values negative 0.2 and negative 0.8. The residuals are mostly clustered around 0 percent.Why does this happen? The model seems appropriate, but when we examine the residuals (Exhibit 13), an important step in assessing the model fit, we see that the model fits better in some years compared with others. The difference in variance of residuals between the two regimes is apparent from the much wider band around residuals for Regime 2 (the low-rate period). This indicates a clear violation of the homoskedasticity assumption.",
+    "sectionPath": "Learning Outcome > 3.2. Assumption 2: Homoskedasticity",
+    "chunkIndex": 60,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Regime 2 (the low-rate period). This indicates a clear violation of the homoskedasticity assumption.\n\nIf we estimate a regression line for each regime, we can see that the model for the two regimes is quite different, as we show in Exhibit 14. In the case of Regime 1 (normal rates), the slope is 1.0247, whereas in Regime 2 (low rates) the slope is −0.2805. In sum, the clustering of residuals in two groups with much different variances clearly indicates the existence of distinct regimes for the relationship between short-term interest rates and the inflation rate.",
+    "sectionPath": "Learning Outcome > 3.2. Assumption 2: Homoskedasticity",
+    "chunkIndex": 61,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "e of distinct regimes for the relationship between short-term interest rates and the inflation rate.\n\n[Figure: Exhibit 14: Fitted Regression Lines for the Two Regimes]\n [Figure: Short-Term Interest Rate versus Rate of inflation for two regimes . Regime one and Regime two displayed with regression lines. Depicts relationship between S T I R and R O I in two regimes.]",
+    "sectionPath": "Learning Outcome > 3.2. Assumption 2: Homoskedasticity",
+    "chunkIndex": 62,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "We assume that the observations (Y and X pairs) are uncorrelated with one another, meaning they are independent. If there is correlation between observations (i.e., autocorrelation), they are not independent and the residuals will be correlated. The assumption that the residuals are uncorrelated across observations is also necessary for correctly estimating the variances of the estimated parameters of  $b_0$  and  $b_1$  (i.e.,  $b^^_0$  and  $b^^_1$ ) that we use in hypothesis tests of the intercept and slope, respectively. It is important to examine whether the residuals exhibit a pattern, suggesting a violation of this assumption. Therefore, we need to visually and statistically examine the residuals for a regression model.",
+    "sectionPath": "Learning Outcome > 3.3. Assumption 3: Independence",
+    "chunkIndex": 63,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "tion. Therefore, we need to visually and statistically examine the residuals for a regression model.\n\nConsider the quarterly revenues of a company regressed over 40 quarters, as shown in Exhibit 15, with the regression line included. It is clear that these revenues display a seasonal pattern, an indicator of autocorrelation.\n\n[Figure: Exhibit 15: Regression of Quarterly Revenues vs. Time (40 Quarters)]\n [Figure: The quarterly comparison between revenues (in million pounds) reveals potential variations in revenue trends between the quarters. The graph provides insights into quarterly revenue dynamics and possible seasonal or temporal influences.]",
+    "sectionPath": "Learning Outcome > 3.3. Assumption 3: Independence",
+    "chunkIndex": 64,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ph provides insights into quarterly revenue dynamics and possible seasonal or temporal influences.]\n\nExpand / Collapse Extended DescriptionThe graph shows observed quarterly revenues for first to third quarter with solid green dots and the revenues for the fourth quarter in hollow green circles. The fourth quarter revenues peak at 140,000 million pounds and the revenues for first to third quarter peak at 130,000 million pounds. A green dotted line starting at 110,000 million pounds with positive slope runs through the solid points. The hollow circles stay above this line throughout.In Exhibit 16, we plot the residuals from this model and see that there is a pattern. These residuals are correlated, specifically jumping up in Quarter 4 and then falling back the subsequent quarter. In sum, the patterns in both Exhibit 15 and Exhibit 16 indicate a violation of the assumption of independence.",
+    "sectionPath": "Learning Outcome > 3.3. Assumption 3: Independence",
+    "chunkIndex": 65,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "e patterns in both Exhibit 15 and Exhibit 16 indicate a violation of the assumption of independence.\n\n[Figure: Exhibit 16: Residual Plot for Quarterly Revenues vs. Time Model]\n [Figure: A graph illustrating the relationship between residuals in million pounds and quarters. The graph includes solid dots, representing residuals for the first to third quarters, and hollow dots, representing residuals for the fourth quarter.]",
+    "sectionPath": "Learning Outcome > 3.3. Assumption 3: Independence",
+    "chunkIndex": 66,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The assumption of normality requires that the residuals be normally distributed. This does not mean that the dependent and independent variables must be normally distributed; it only means that the residuals from the model are normally distributed. However, in estimating any model, it is good practice to understand the distribution of the dependent and independent variables to explore for outliers. An outlier in either or both variables can substantially influence the fitted line such that the estimated model will not fit well for most of the other observations.",
+    "sectionPath": "Learning Outcome > 3.4. Assumption 4: Normality",
+    "chunkIndex": 67,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "the fitted line such that the estimated model will not fit well for most of the other observations.\n\nWith normally distributed residuals, we can test a particular hypothesis about a linear regression model. For large sample sizes, we may be able to drop the assumption of normality by appealing to the central limit theorem; asymptotic theory (which deals with large samples) shows that in many cases, the test statistics produced by standard regression programs are valid even if the model’s residuals are not normally distributed.",
+    "sectionPath": "Learning Outcome > 3.4. Assumption 4: Normality",
+    "chunkIndex": 68,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "y standard regression programs are valid even if the model’s residuals are not normally distributed.\n\n[Figure: Question Set]\nAn analyst is investigating a company’s revenues and estimates a simple linear time-series model by regressing revenues against time, where time—1, 2, . . . , 15—is measured in years. She plots the company’s observed revenues and the estimated regression line, as shown in Exhibit 17. She also plots the residuals from this regression model, as shown in Exhibit 18.\n\n[Figure: Exhibit 17: Revenues vs. Time Using Simple Linear Regression]\n [Figure: The visual comparison of observed revenues (in million pounds) and linear prediction of revenues over a period of 15 years, showcases how actual revenues almost align with the linear trend over time.]",
+    "sectionPath": "Learning Outcome > 3.4. Assumption 4: Normality",
+    "chunkIndex": 69,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "a period of 15 years, showcases how actual revenues almost align with the linear trend over time.]\n\n[Figure: Exhibit 18: Residual Plot for Revenues vs. Time]\n [Figure: Residual plot for revenues to time. X-axis represents years from year 1 to 15. Revenues in million Euros are represented on the y-axis from negative 100 to 150 increasing in steps of 50. The value declines till year 8 and rises again from there on.] \n\n• Based on Exhibit 17 and Exhibit 18, describe which assumption(s) of simple linear regression the analyst’s model may be violating.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.4. Assumption 4: Normality",
+    "chunkIndex": 70,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ibe which assumption(s) of simple linear regression the analyst’s model may be violating.\n\nSolution:\n\nThe correct model is not linear, as evident from the pattern of the revenues in Exhibit 17. In the earlier years (i.e., 1 and 2) and later years (i.e., 14 and 15), the linear model underestimates revenues, whereas for the middle years (i.e., 7–11), the linear model overestimates revenues. Moreover, the curved pattern of residuals in Exhibit 18 indicates potential heteroskedasticity (residuals have unequal variances), lack of independence of observations, and non-normality (a concern given the small sample size of n = 15). In sum, the analyst should be concerned that her model violates all the assumptions governing simple linear regression (linearity, homoskedasticity, independence, and normality).",
+    "sectionPath": "Learning Outcome > 3.4. Assumption 4: Normality",
+    "chunkIndex": 71,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret measures of fit and formulate and evaluate tests of fit and of regression coefficients in a simple linear regression",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 72,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The simple linear regression model sometimes describes the relationship between two variables quite well, but sometimes it does not. We must be able to distinguish between these two cases to use regression analysis effectively. Remember our goal is to explain the variation of the dependent variable. So, how well has this goal been achieved, given our choice of independent variable?",
+    "sectionPath": "Learning Outcome > 4.1. Analysis of Variance",
+    "chunkIndex": 73,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "We begin with the sum of squares total and then break it down into two parts: the sum of squares error and the sum of squares regression (SSR). The sum of squares regression is the sum of the squared differences between the predicted value of the dependent variable,  $Y^^_i$ , based on the estimated regression line, and the mean of the dependent variable,  $Ybar$ :\n\nEquation 9 \n\n $∑_i = 1^n (Y^^_i − Ybar)^2 .$ \n\nWe have already defined the sum of squares total, which is the total variation in Y, and the sum of squares error, the unexplained variation in Y. Note that the sum of squares regression is the explained variation in Y. So, as illustrated in Exhibit 19, SST = SSR + SSE, meaning total variation in Y equals explained variation in Y plus unexplained variation in Y.",
+    "sectionPath": "Learning Outcome > 4.1. Analysis of Variance > 4.1.1. Breaking Down the Sum of Squares Total into Its Components",
+    "chunkIndex": 74,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "+ SSE, meaning total variation in Y equals explained variation in Y plus unexplained variation in Y.\n\n[Figure: Exhibit 19: Breakdown of Variation of Dependent Variable]\n [Figure: The S S T, representing the total variability of data points from their mean, decomposes into S S R, reflecting the variability explained by the regression model's predictions, and S S E, representing the unexplained variability or residuals.] \n\nWe show the breakdown of the sum of squares total formula for our ROA regression example in Exhibit 20. The total variation of ROA that we want to explain (SST) is 239.50. This number includes the variation unexplained (SSE), 47.88, and the variation explained (SSR), 191.63. These sum of squares values are important inputs into measures of the fit of the regression line.",
+    "sectionPath": "Learning Outcome > 4.1. Analysis of Variance > 4.1.1. Breaking Down the Sum of Squares Total into Its Components",
+    "chunkIndex": 75,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "3. These sum of squares values are important inputs into measures of the fit of the regression line.\n\n[Figure: Exhibit 20: Breakdown of the Sum of Squares Total for ROA Model]",
+    "sectionPath": "Learning Outcome > 4.1. Analysis of Variance > 4.1.1. Breaking Down the Sum of Squares Total into Its Components",
+    "chunkIndex": 76,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "t of the regression line.\n\n[Figure: Exhibit 20: Breakdown of the Sum of Squares Total for ROA Model]\n\n| Company | ROA (Yi) | CAPEX (Xi) | Predicted ROA $(Y^^)$ | Variation to Be Explained $(Y_i − Ybar)^2$ | Variation Unexplained $(Y_i − Y^^_i)^2$ | Variation Explained $(Y^^_i − Ybar)^2$ |\n| --- | --- | --- | --- | --- | --- | --- |\n| A | 6.0 | 0.7 | 5.750 | 42.25 | 0.063 | 45.563 |\n| B | 4.0 | 0.4 | 5.375 | 72.25 | 1.891 | 50.766 |\n| C | 15.0 | 5.0 | 11.125 | 6.25 | 15.016 | 1.891 |\n| D | 20.0 | 10.0 | 17.375 | 56.25 | 6.891 | 23.766 |\n| E | 10.0 | 8.0 | 14.875 | 6.25 | 23.766 | 5.641 |\n| F | 20.0 | 12.5 | 20.500 | 56.25 | 0.250 | 64.000 |\n|  |  |  |  | 239.50 | 47.88 | 191.625 |\n| Mean | 12.50 |  |  |  |  |  |\nSum of squares total = 239.50.\n\nSum of squares error = 47.88.",
+    "sectionPath": "Learning Outcome > 4.1. Analysis of Variance > 4.1.1. Breaking Down the Sum of Squares Total into Its Components",
+    "chunkIndex": 77,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": ".625 |\n| Mean | 12.50 |  |  |  |  |  |\nSum of squares total = 239.50.\n\nSum of squares error = 47.88.\n\nSum of squares regression = 191.63.",
+    "sectionPath": "Learning Outcome > 4.1. Analysis of Variance > 4.1.1. Breaking Down the Sum of Squares Total into Its Components",
+    "chunkIndex": 78,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "We can use several measures to evaluate goodness of fit—that is, how well the regression model fits the data. These include the coefficient of determination, the F-statistic for the test of fit, and the standard error of the regression.\n\nThe coefficient of determination (R2), also referred to as the R-squared or R2, is the percentage of the variation of the dependent variable that is explained by the independent variable:\n\nEquation 10 \n\n $[(Coefficient of determination = (Sum of squares regression)/(Sum of squares total)); (Coefficient of determination = (∑_i = 1^n ( Y_i^^ − Ybar )^2)/(∑_i = 1^n ( Y_i − Ybar )^2) .)]$",
+    "sectionPath": "Learning Outcome > 4.2. Measures of Goodness of Fit",
+    "chunkIndex": 79,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "); (Coefficient of determination = (∑_i = 1^n ( Y_i^^ − Ybar )^2)/(∑_i = 1^n ( Y_i − Ybar )^2) .)]$\n\nBy construction, the coefficient of determination ranges from 0 percent to 100 percent. In our ROA example, the coefficient of determination is 191.625 ÷ 239.50, or 0.8001, so 80.01 percent of the variation in ROA is explained by CAPEX. In a simple linear regression, the square of the pairwise correlation is equal to the coefficient of determination:\n\nEquation 11 \n\n $r^2 = (∑_i = 1^n (Y_i^^ − Ybar)^2)/(∑_i = 1^n (Y_i − Ybar)^2) = R^2 .$ \n\nIn our earlier ROA regression analysis, r = 0.8945, so we now see that r2 is indeed equal to the coefficient of determination (R2), since (0.8945)2 = 0.8001.",
+    "sectionPath": "Learning Outcome > 4.2. Measures of Goodness of Fit",
+    "chunkIndex": 80,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "now see that r2 is indeed equal to the coefficient of determination (R2), since (0.8945)2 = 0.8001.\n\nWhereas the coefficient of determination—the portion of the variation of the dependent variable explained by the independent variable—is descriptive, it is not a statistical test. To see if our regression model is likely to be statistically meaningful, we will need to construct an F-distributed test statistic.\n\nIn general, we use an F-distributed test statistic to compare two variances. In regression analysis, we can use an F-distributed test statistic to test whether the slopes in a regression are equal to zero, with the slopes designated as bi, against the alternative hypothesis that at least one slope is not equal to zero:\n\nH0: b1 = b2 = b3 =. . . = bk= 0.",
+    "sectionPath": "Learning Outcome > 4.2. Measures of Goodness of Fit",
+    "chunkIndex": 81,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ternative hypothesis that at least one slope is not equal to zero:\n\nH0: b1 = b2 = b3 =. . . = bk= 0.\n\nHa: At least one bk is not equal to zero.\n\nFor simple linear regression, these hypotheses simplify to\n\nH0: b1 = 0.\n\nHa: b1 ≠ 0.\n\nThe F-distributed test statistic is constructed by using the sum of squares regression and the sum of squares error, each adjusted for degrees of freedom; in other words, it is the ratio of two variances. We divide the sum of squares regression by the number of independent variables, represented by k. In the case of a simple linear regression, k = 1, so we arrive at the mean square regression (MSR), which is the same as the sum of squares regression:\n\nEquation 12 \n\n $MSR = (Sum of squares regression)/(k) = (∑_i = 1^n ( Y_i^^ − Ybar )^2)/(1) .$",
+    "sectionPath": "Learning Outcome > 4.2. Measures of Goodness of Fit",
+    "chunkIndex": 82,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ion:\n\nEquation 12 \n\n $MSR = (Sum of squares regression)/(k) = (∑_i = 1^n ( Y_i^^ − Ybar )^2)/(1) .$\n\nSo, for simple linear regression,\n\nEquation 13 \n\n $MSR = ∑_i = 1^n ( Y_i^^ − Ybar )^2 .$ \n\nNext, we calculate the mean square error (MSE), which is the sum of squares error divided by the degrees of freedom, which are n − k − 1. In simple linear regression, n − k − 1 becomes n − 2:\n\n $MSE = (Sum of squares error)/(n − k − 1)$  ,\n\nEquation 14 \n\n $MSE = (∑_i = 1^n ( Y_i − Y_i^^ )^2)/(n − 2) .$ \n\nTherefore, the F-distributed test statistic (MSR/MSE) is\n\n $F = ((Sum of squares regression)/(k))/((Sum of squares error)/(n − k − 1)) = (MSR)/(MSE)$  ,\n\nEquation 15 \n\n $F = ((∑_i = 1^n (Y^^_i − Ybar)^2)/(1))/((∑_i = 1^n (Y_i − Y^^_i)^2)/(n − 2))$  ,",
+    "sectionPath": "Learning Outcome > 4.2. Measures of Goodness of Fit",
+    "chunkIndex": 83,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": ",\n\nEquation 15 \n\n $F = ((∑_i = 1^n (Y^^_i − Ybar)^2)/(1))/((∑_i = 1^n (Y_i − Y^^_i)^2)/(n − 2))$  ,\n\nwhich is distributed with 1 and n − 2 degrees of freedom in simple linear regression. The F-statistic in regression analysis is one sided, with the rejection region on the right side, because we are interested in whether the variation in Y explained (the numerator) is larger than the variation in Y unexplained (the denominator).",
+    "sectionPath": "Learning Outcome > 4.2. Measures of Goodness of Fit",
+    "chunkIndex": 84,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "We can use the F-statistic to test for the significance of the slope coefficient (i.e., whether it is significantly different from zero), but we also may want to perform other hypothesis tests for the slope coefficient—for example, testing whether the population slope is different from a specific value or whether the slope is positive. We can use a t-distributed test statistic to test such hypotheses about a regression coefficient.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 85,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "e. We can use a t-distributed test statistic to test such hypotheses about a regression coefficient.\n\nSuppose we want to check a stock’s valuation using the market model; we hypothesize that the stock has an average systematic risk (i.e., risk similar to that of the market), as represented by the coefficient on the market returns variable. Or we may want to test the hypothesis that economists’ forecasts of the inflation rate are unbiased (i.e., on average, not overestimating or underestimating actual inflation rates). In each case, does the evidence support the hypothesis? Such questions as these can be addressed with hypothesis tests on the regression slope. To test a hypothesis about a slope, we calculate the test statistic by subtracting the hypothesized population slope (B1) from the estimated slope coefficient ( $b^^_1$ ) and then dividing this difference by the standard error of the slope coefficient,  $s_b^^_1$ :",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 86,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "_1$ ) and then dividing this difference by the standard error of the slope coefficient,  $s_b^^_1$ :\n\nEquation 16 \n\n $t = (b^^_1 − B_1)/(s_b^^_1) .$ \n\nThis test statistic is t-distributed with n − k − 1 or n − 2 degrees of freedom because two parameters (an intercept and a slope) were estimated in the regression.\n\nThe standard error of the slope coefficient ( $s_b^^_1$ ) for a simple linear regression is the ratio of the model’s standard error of the estimate (se), introduced later, to the square root of the variation of the independent variable:\n\nEquation 17 \n\n $s_b^^_1 = (s_e)/(sqrt(∑_i = 1^n (X_i − Xbar)^2)) .$",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 87,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "n of the independent variable:\n\nEquation 17 \n\n $s_b^^_1 = (s_e)/(sqrt(∑_i = 1^n (X_i − Xbar)^2)) .$\n\nWe compare the calculated t-statistic with the critical values to test hypotheses. Note that the greater the variability of the independent variable, the lower the standard error of the slope (Equation 17) and hence the greater the calculated t-statistic (Equation 16). If the calculated t-statistic is outside the bounds of the critical t-values, we reject the null hypothesis, but if the calculated t-statistic is within the bounds of the critical values, we fail to reject the null hypothesis. Similar to tests of the mean, the alternative hypothesis can be two sided or one sided.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 88,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "hypothesis. Similar to tests of the mean, the alternative hypothesis can be two sided or one sided.\n\nConsider our previous simple linear regression example with ROA as the dependent variable and CAPEX as the independent variable. Suppose we want to test whether the slope coefficient of CAPEX is different from zero to confirm our intuition of a significant relationship between ROA and CAPEX. We can test the hypothesis concerning the slope using the six-step process, as we show in Exhibit 21. As a result of this test, we conclude that the slope is different from zero; that is, CAPEX is a significant explanatory variable of ROA.\n\n[Figure: Exhibit 21: Test of the Slope for the Regression of ROA on CAPEX]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 89,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "anatory variable of ROA.\n\n[Figure: Exhibit 21: Test of the Slope for the Regression of ROA on CAPEX]\n\n| Step 1 | State the hypotheses. | H 0: b 1 = 0 versus Ha : b 1 ≠ 0 |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $t = (b^^_1 − B_1)/(s_b^^_1)$ with 6 − 2 = 4 degrees of freedom. |\n| Step 3 | Specify the level of significance. | α = 5%. |\n| Step 4 | State the decision rule. | Critical t-values = ±2.776.We can determine this from |\n| Excel |\n| Lower: T.INV(0.025,4) |\n| Upper: T.INV(0.975,4) |\n| R: qt(c(.025,.975),4) |\n| Python: from scipy.stats import t |\n| Lower: t.ppf(.025,4) |\n| Upper: t.ppf(.975,4) |\n| We reject the null hypothesis if the calculated t-statistic is less than −2.776 or greater than +2.776. |\n| Step 5 | Calculate the test statistic. | The slope coefficient is 1.25 (Exhibit 6).The mean square error is 11.96875 (Exhibit 39).The variation of CAPEX is 122.640 (Exhibit 6). $s_e = sqrt(11.96875) = 3.459588.$ $s_b^^_1 = (3.459588)/(sqrt(122.640)) = 0.312398.$ $t = (1.25 − 0)/(0.312398) = 4.00131.$ |\n| Step 6 | Make a decision. | Reject the null hypothesis of a zero slope. There is sufficient evidence to indicate that the slope is different from zero. |\nA feature of simple linear regression is that the t-statistic used to test whether the slope coefficient is equal to zero and the t-statistic to test whether the pairwise correlation is zero (i.e., H0: ρ = 0 versus Ha: ρ ≠ 0) are the same value. Just as with a test of a slope, both two-sided and one-sided alternatives are possible for a test of a correlation—for example, H0: ρ ≤ 0 versus Ha: ρ > 0. The test-statistic to test whether the correlation is equal to zero is as follows:",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 90,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "versus Ha: ρ > 0. The test-statistic to test whether the correlation is equal to zero is as follows:\n\nEquation 18 \n\n $t = (r sqrt(n − 2))/(sqrt(1 − r^2)) .$ \n\nIn our example of ROA regressed on CAPEX, the correlation (r) is 0.8945. To test whether this correlation is different from zero, we perform a test of hypothesis, shown in Exhibit 22. As you can see, we draw a conclusion similar to that for our test of the slope, but it is phrased in terms of the correlation between ROA and CAPEX: There is a significant correlation between ROA and CAPEX.\n\n[Figure: Exhibit 22: Test of the Correlation between ROA and CAPEX]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 91,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "relation between ROA and CAPEX.\n\n[Figure: Exhibit 22: Test of the Correlation between ROA and CAPEX]\n\n| Step 1 | State the hypotheses. | H 0: ρ = 0 versus Ha : ρ ≠ 0 |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $t = (r sqrt(n − 2))/(sqrt(1 − r^2)) .$ with 6 − 2 = 4 degrees of freedom. |\n| Step 3 | Specify the level of significance. | α = 5%. |\n| Step 4 | State the decision rule. | Critical t-values = ±2.776. Reject the null if the calculated t-statistic is less than −2.776 or greater than +2.776. |\n| Step 5 | Calculate the test statistic. | $t = (0.8945 sqrt(4))/(sqrt(1 − 0.8001)) = 4.00163.$ |\n| Step 6 | Make a decision. | Reject the null hypothesis of no correlation. There is sufficient evidence to indicate that the correlation between ROA and CAPEX is different from zero. |\nAnother interesting feature of simple linear regression is that the test-statistic used to test the fit of the model (i.e., the F-distributed test statistic) is related to the calculated t-statistic used to test whether the slope coefficient is equal to zero: t2 = F; therefore, 4.001312 = 16.0104.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 92,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "used to test whether the slope coefficient is equal to zero: t2 = F; therefore, 4.001312 = 16.0104.\n\nWhat if instead we want to test whether there is a one-to-one relationship between ROA and CAPEX, implying a slope coefficient of 1.0. The hypotheses become H0: b1 = 1 and Ha: b1 ≠ 1. The calculated t-statistic is as follows:\n\n $t = (1.25 − 1)/(0.312398) = 0.80026.$ \n\nThis calculated test statistic falls within the bounds of the critical values, ±2.776, so we fail to reject the null hypothesis: There is not sufficient evidence to indicate that the slope is different from 1.0.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 93,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "null hypothesis: There is not sufficient evidence to indicate that the slope is different from 1.0.\n\nWhat if instead we want to test whether there is a positive slope or positive correlation, as our intuition suggests? In this case, all the steps are the same as in Exhibit 21 and Exhibit 22 except the critical values because the tests are one sided. For a test of a positive slope or positive correlation, the critical value for a 5 percent level of significance is +2.132. We show the test of hypotheses for a positive slope and a positive correlation in Exhibit 23. Our conclusion is that evidence is sufficient to support both a positive slope and a positive correlation.\n\n[Figure: Exhibit 23: One-Sided Tests for the Slope and Correlation]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 94,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ope and a positive correlation.\n\n[Figure: Exhibit 23: One-Sided Tests for the Slope and Correlation]\n\n|  |  | Test of the Slope | Test of the Correlation |\n| --- | --- | --- | --- |\n| Step 1 | State the hypotheses. | H 0: b 1 ≤ 0 versus Ha : b 1 > 0 | H 0: ρ ≤ 0 versus Ha : ρ > 0 |\n| Step 2 | Identify the appropriate test statistic. | $t = (b^^_1 − B_1)/(s_b^^_1)$ with 6 − 2 = 4 degrees of freedom. | $t = (r sqrt(n − 2))/(sqrt(1 − r^2)) .$ with 6 − 2 = 4 degrees of freedom. |\n| Step 3 | Specify the level of significance. | α = 5%. | α = 5%. |\n| Step 4 | State the decision rule. | Critical t-value = 2.132. Reject the null if the calculated t-statistic is greater than 2.132. | Critical t-value = 2.132. Reject the null if the calculated t-statistic is greater than 2.132. |\n| Step 5 | Calculate the test statistic. | $t = (1.25 − 0)/(0.312398) = 4.00131$ | $t = (0.8945 sqrt(4))/(sqrt(1 − 0.8001)) = 4.00131$ |\n| Step 6 | Make a decision. | Reject the null hypothesis. Evidence is sufficient to indicate that the slope is greater than zero. | Reject the null hypothesis. Evidence is sufficient to indicate that the correlation is greater than zero. |",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.1. Hypothesis Tests of the Slope Coefficient",
+    "chunkIndex": 95,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "We may want to test whether the population intercept is a specific value. As a reminder on how to interpret the intercept, consider the simple linear regression with a company’s revenue growth rate as the dependent variable (Y), and the GDP growth rate of its home country as the independent variable (X). The intercept is the company’s revenue growth rate if the GDP growth rate is 0 percent.\n\nThe equation for the standard error of the intercept,  $s_b^^_0$ , is as follows:\n\nEquation 19 \n\n $s_b^^_0 = S_e sqrt((1)/(n) + (Xbar^2)/(∑_i = 1^n (X_i − Xbar)^2)) .$ \n\nWe can test whether the intercept is different from the hypothesized value, B0, by comparing the estimated intercept ( $b^^_0$ ) with the hypothesized intercept and then dividing the difference by the standard error of the intercept:",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.2. Hypothesis Tests of the Intercept",
+    "chunkIndex": 96,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "the hypothesized intercept and then dividing the difference by the standard error of the intercept:\n\nEquation 20 \n\n $t_intercept = (b^^_0 − B_0)/(s_b^^_0) = (b^^_0 − B_0)/(S sqrt((1)/(n) + (Xbar^2)/(∑_i - 1^n (X_i − Xbar)^2))) .$ \n\nIn the ROA regression example, the intercept is 4.875 percent. Suppose we want to test whether the intercept is greater than 3 percent. The one-sided hypothesis test is shown in Exhibit 24. As you can see, we reject the null hypothesis. In other words, evidence is sufficient that if there are no capital expenditures (CAPEX = 0), ROA is greater than 3 percent.\n\n[Figure: Exhibit 24: Test of Hypothesis for Intercept for Regression of ROA on CAPEX]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.2. Hypothesis Tests of the Intercept",
+    "chunkIndex": 97,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "an 3 percent.\n\n[Figure: Exhibit 24: Test of Hypothesis for Intercept for Regression of ROA on CAPEX]\n\n| Step 1 | State the hypotheses. | H 0: b 0 ≤ 3% versus Ha : b 0 > 3% |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $t_i n t e r c e p t = (b^^_0 − B_0)/(s_b^^_0)$ with 6 − 2 = 4 degrees of freedom. |\n| Step 3 | Specify the level of significance. | α = 5%. |\n| Step 4 | State the decision rule. | Critical t-value = 2.132. Reject the null if the calculated t-statistic is greater than 2.132. |\n| Step 5 | Calculate the test statistic. | $t_intercept = (4.875 − 3.0)/(3.4596 × sqrt((1)/(6) + (6.1^2)/(122.64))) = (1.875)/(3.4596 × 0.68562) = 0.7905$ |\n| Step 6 | Make a decision. | Do not reject the null hypothesis. There is not sufficient evidence to indicate that the intercept is greater than 3%. |",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.2. Hypothesis Tests of the Intercept",
+    "chunkIndex": 98,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Suppose we want to examine whether a company’s quarterly earnings announcements influence its monthly stock returns. In this case, we could use an indicator variable, or dummy variable, that takes on only the values 0 or 1 as the independent variable. Consider the case of a company’s monthly stock returns over a 30-month period. A simple linear regression model for investigating this question would be monthly returns, RET, regressed on the indicator variable, EARN, that takes on a value of 0 if there is no earnings announcement that month and 1 if there is an earnings announcement:\n\nEquation 21 \n\n $RET_i = b_0 + b_1 EARN_i + ε_i .$",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.3. Hypothesis Tests of Slope When the Independent Variable Is an Indicator Variable",
+    "chunkIndex": 99,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "onth and 1 if there is an earnings announcement:\n\nEquation 21 \n\n $RET_i = b_0 + b_1 EARN_i + ε_i .$\n\nThis regression setup allows us to test whether there are different returns for earnings-announcement months versus non-earnings-announcement months. The observations and regression results are shown graphically in Exhibit 25.\n\n[Figure: Exhibit 25: Earnings Announcements, Dummy Variable, and Stock Returns]\n [Figure: The regression results for monthly return in percent versus month graph showcasing return for announcement months and return for months without announcements.]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.3. Hypothesis Tests of Slope When the Independent Variable Is an Indicator Variable",
+    "chunkIndex": 100,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "month graph showcasing return for announcement months and return for months without announcements.]\n\nExpand / Collapse Extended DescriptionThe hollow circles indicate returns for announcement months. The shaded circles show returns for months without announcements. The dotted line represents the mean return for announcement months, and the dashed line represents the mean return for non-announcement months. The return for months without announcements stay between 0 and 1 percent while as the return for non-announcement months stay between 1.5 to 2.5 percent.Clearly there are some months in which the returns are different from other months, and these correspond to months in which there was an earnings announcement. We estimate the simple linear regression model and perform hypothesis testing in the same manner as if the independent variable were a continuous variable. In a simple linear regression, the interpretation of the intercept is the predicted value of the dependent variable if the indicator variable is zero. Moreover, the slope when the indicator variable is 1 is the difference in the means if we grouped the observations by the indicator variable. The results of the regression are given in Panel A of Exhibit 26.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.3. Hypothesis Tests of Slope When the Independent Variable Is an Indicator Variable",
+    "chunkIndex": 101,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "vations by the indicator variable. The results of the regression are given in Panel A of Exhibit 26.\n\n[Figure: Exhibit 26: Regression and Test of Differences Using an Indicator Variable]\nA. Regression Estimation Results\n|  | Estimated Coefficients | Standard Error of Coefficients | Calculated Test Statistic |\n| --- | --- | --- | --- |\n| Intercept | 0.5629 | 0.0560 | 10.0596 |\n| EARN | 1.2098 | 0.1158 | 10.4435 |\nRegression Estimation Results\n\nDegrees of freedom = 28.\n\nCritical t-values = +2.0484 (5% significance).",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.3. Hypothesis Tests of Slope When the Independent Variable Is an Indicator Variable",
+    "chunkIndex": 102,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ression Estimation Results\n\nDegrees of freedom = 28.\n\nCritical t-values = +2.0484 (5% significance).\n\nB. Test of Differences in Means\n|  | RET for Earnings- Announcement Months | RET for Non-Earnings- Announcement Months | Difference in Means |\n| --- | --- | --- | --- |\n| Mean | 1.7727 | 0.5629 | 1.2098 |\n| Variance | 0.1052 | 0.0630 |  |\n| Observations | 7 | 23 |  |\n|  |  |  |  |\n| Pooled variance |  |  | 0.07202 |\n| Calculated test statistic |  |  | 10.4435 |\nTest of Differences in Means\n\nDegrees of freedom = 28.\n\nCritical t-values = +2.0484 (5% significance).\n\nWe can see the following from Panel A of Exhibit 26:\n\n• The intercept (0.5629) is the mean of the returns for non-earnings-announcement months.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.3. Hypothesis Tests of Slope When the Independent Variable Is an Indicator Variable",
+    "chunkIndex": 103,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "hibit 26:\n\n• The intercept (0.5629) is the mean of the returns for non-earnings-announcement months.\n\n• The slope coefficient (1.2098) is the difference in means of returns between earnings-announcement and non-earnings-announcement months.\n\n• We reject the null hypothesis that the slope coefficient on EARN is equal to zero. We also reject the null hypothesis that the intercept is zero. The reason is that in both cases, the calculated test statistic exceeds the critical t-value.\n\nWe could also test whether the mean monthly return is the same for both the non-earnings-announcement months and the earnings-announcement months by testing the following:\n\n $H_0 : μ_R E T e a r n i n g s = μ_R E T N o n − e a r n i n g s and H_a : μ_R E T e a r n i n g s ≠ μ_R E T N o n − e a r n i n g s$",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.3. Hypothesis Tests of Slope When the Independent Variable Is an Indicator Variable",
+    "chunkIndex": 104,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "_R E T N o n − e a r n i n g s and H_a : μ_R E T e a r n i n g s ≠ μ_R E T N o n − e a r n i n g s$\n\nThe results of this hypothesis test are gleaned from Panel B of Exhibit 26. As you can see, we reject the null hypothesis that there is no difference in the mean RET for the earnings-announcement and non-earnings-announcements months at the 5 percent level of significance, because the calculated test statistic (10.4435) exceeds the critical value (2.0484).",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.3. Hypothesis Tests of Slope When the Independent Variable Is an Indicator Variable",
+    "chunkIndex": 105,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The choice of significance level in hypothesis testing is always a matter of judgment. Analysts often choose the 0.05 level of significance, which indicates a 5 percent chance of rejecting the null hypothesis when, in fact, it is true (a Type I error, or false positive). Of course, decreasing the level of significance from 0.05 to 0.01 decreases the probability of a Type I error, but it also increases the probability of a Type II error—failing to reject the null hypothesis when, in fact, it is false (i.e., a false negative).",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 106,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "II error—failing to reject the null hypothesis when, in fact, it is false (i.e., a false negative).\n\nThe p-value is the smallest level of significance at which the null hypothesis can be rejected. The smaller the p-value, the smaller the chance of making a Type I error (i.e., rejecting a true null hypothesis), so the greater the likelihood the regression model is valid. For example, if the p-value is 0.005, we reject the null hypothesis that the true parameter is equal to zero at the 0.5 percent significance level (99.5 percent confidence). In most software packages, the p-values provided for regression coefficients are for a test of null hypothesis that the true parameter is equal to zero against the alternative that the parameter is not equal to zero.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 107,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "the true parameter is equal to zero against the alternative that the parameter is not equal to zero.\n\nIn our ROA regression example, the calculated t-statistic for the test of whether the slope coefficient is zero is 4.00131. The p-value corresponding to this test statistic is 0.016, which means that, assuming the null hypothesis is true, there is a 1.6% chance of observing a test statistic as extreme as the one observed, or more extreme. Comparing this p-value with the level of significance of 5 percent (and critical values of ±2.776) leads us to easily reject the null hypothesis of H0: b1 = 0.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 108,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "percent (and critical values of ±2.776) leads us to easily reject the null hypothesis of H0: b1 = 0.\n\nHow do we determine the p-values? Because this is the area in the distribution outside the calculated test statistic, we need to resort to software tools. For the p-value corresponding to the t = 4.00131 from the ROA regression example, we could use the following:\n\n• Excel (1-T.DIST(4.00131,4,TRUE))*2\n\n• R (1-pt(4.00131,4))*2\n\n• Python from scipy.stats import t and (1 - t.cdf(4.00131,4))*2\n\n[Figure: Question Set]\nThe following applies to questions 1–3:",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 109,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "mport t and (1 - t.cdf(4.00131,4))*2\n\n[Figure: Question Set]\nThe following applies to questions 1–3:\n\nJulie Moon is an energy analyst examining electricity, oil, and natural gas consumption in different regions over different seasons. She ran a simple regression explaining the variation in energy consumption as a function of temperature. The total variation of the dependent variable was 140.58, and the explained variation was 60.16. She had 60 monthly observations.\n\n• Calculate the coefficient of determination.\n\nSolution:\n\nThe coefficient of determination is 0.4279:\n\n $(Explained variation)/(Total variation) = (60.16)/(140.58) = 0.4279.$ \n\n• Calculate the F-statistic to test the fit of the model.\n\nSolution:\n\n $F = ((60.16)/(1))/(((140.58 − 60.16))/((60 − 2))) = (60.16)/(1.3866) = 43.3882.$",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 110,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "del.\n\nSolution:\n\n $F = ((60.16)/(1))/(((140.58 − 60.16))/((60 − 2))) = (60.16)/(1.3866) = 43.3882.$\n\n• Calculate the sample standard deviation of monthly energy consumption.\n\nSolution:\n\nThe sample variance of the dependent variable uses the total variation of the dependent variable and divides it by the number of observations less one:\n\n $∑_i = 1^n ((Y_i − Ybar)^2)/(n − 1) = (Total variation)/(n − 1) = (140.58)/(60 − 1) = 2.3827.$ \n\nThe sample standard deviation of the dependent variable is the square root of the variance, or  $sqrt(2.3827) = 1.544$ .\n\nThe following applies to questions 4–6:",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 111,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "e square root of the variance, or  $sqrt(2.3827) = 1.544$ .\n\nThe following applies to questions 4–6:\n\nAn analyst is interested in interpreting the results of and performing tests of hypotheses for the market model estimation that regresses the daily return on ABC stock on the daily return on the fictitious Europe–Asia–Africa (EAA) Equity Index, his proxy for the stock market. He has generated the regression results presented in Exhibit 27.\n\n[Figure: Exhibit 27: Hypothesis Testing of Simple Linear Regression Results Selected Results\n                           of Estimation of Market Model for ABC Stock]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 112,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ion Results Selected Results\n                           of Estimation of Market Model for ABC Stock]\n\n| Standard error of the estimate (se) | 1.26 |\n| --- | --- |\n| Standard deviation of ABC stock returns | 0.80 |\n| Standard deviation of EAA Equity Index returns | 0.70 |\n| Number of observations | 1,200 |\n|  |  |\n|  | Coefficients |\n| Intercept | 0.010 |\n| Slope of EAA Equity Index returns | 0.982 |\n\n• If the critical t-values are ±1.96 (at the 5 percent significance level), is the slope coefficient different from zero?\n\nSolution:\n\nFirst, we calculate the variation of the independent variable using the standard deviation of the independent variable:\n\n $∑_i = 1^n (X_i − Xbar)^2 = (∑_i = 1^n (X_i − Xbar)^2)/(n − 1) × (n − 1) .$ \n\nSo,\n\n $∑_i = 1^n (X_i − Xbar)^2 = 0.70^2 × 1,199 = 587.51.$",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 113,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "(X_i − Xbar)^2)/(n − 1) × (n − 1) .$ \n\nSo,\n\n $∑_i = 1^n (X_i − Xbar)^2 = 0.70^2 × 1,199 = 587.51.$\n\nNext, the standard error of the estimated slope coefficient is\n\n $s_b^^_1 = (s_e)/(sqrt(∑_i = 1^n (X_i − Xbar)^2)) = (1.26)/(sqrt(587.51)) = 0.051983 ,$ \n\nand the test statistic is\n\n $t = (b^^_1 − B_1)/(s_b^^_1) = (0.982 − 0)/(0.051983) = 18.8907$  .\n\nThe calculated test statistic is outside the bounds of ±1.96, so we reject the null hypothesis of a slope coefficient equal to zero.\n\n• If the critical t-values are ±1.96 (at the 5 percent significance level), is the slope coefficient different from 1.0?\n\nSolution:\n\nThe calculated test statistic for the test of whether the slope coefficient is equal to 1.0 is\n\n $t = (0.982 − 1)/(0.051983) = − 0.3463.$",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 114,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "test of whether the slope coefficient is equal to 1.0 is\n\n $t = (0.982 − 1)/(0.051983) = − 0.3463.$\n\nThe calculated test statistic is within the bounds of ±1.96, so we fail to reject the null hypothesis of a slope coefficient equal to 1.0, which is evidence that the true population slope may be 1.0.\n\n• An economist collected the monthly returns for KDL’s portfolio and a diversified stock index. The data collected are shown in Exhibit 28:\n\n[Figure: Exhibit 28: Monthly Returns for KDL]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 115,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ck index. The data collected are shown in Exhibit 28:\n\n[Figure: Exhibit 28: Monthly Returns for KDL]\n\n| Month | Portfolio Return (%) | Index Return (%) |\n| --- | --- | --- |\n| 1 | 1.11 | −0.59 |\n| 2 | 72.10 | 64.90 |\n| 3 | 5.12 | 4.81 |\n| 4 | 1.01 | 1.68 |\n| 5 | −1.72 | −4.97 |\n| 6 | 4.06 | −2.06 |\nThe economist calculated the correlation between the two returns and found it to be 0.996. The regression results with the portfolio return as the dependent variable and the index return as the independent variable are given in Exhibit 29:\n\n[Figure: Exhibit 29: Regression Results]\n\n| Regression Statistics |  |  |\n| --- | --- | --- |\n| R 2 | 0.9921 |  |\n| Standard error | 2.8619 |  |\n| Observations | 6 |  |",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 116,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "|  |\n| --- | --- | --- |\n| R 2 | 0.9921 |  |\n| Standard error | 2.8619 |  |\n| Observations | 6 |  |\n\n| Source | df | Sum of Squares | Mean Square | F | p-Value |\n| --- | --- | --- | --- | --- | --- |\n| Regression | 1 | 4,101.6205 | 4,101.6205 | 500.7921 | 0.0000 |\n| Residual | 4 | 32.7611 | 8.1903 |  |  |\n| Total | 5 | 4,134.3815 |  |  |  |",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 117,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "| 500.7921 | 0.0000 |\n| Residual | 4 | 32.7611 | 8.1903 |  |  |\n| Total | 5 | 4,134.3815 |  |  |  |\n\n|  | Coefficients | Standard Error | t-Statistic | p-Value |\n| --- | --- | --- | --- | --- |\n| Intercept | 2.2521 | 1.2739 | 1.7679 | 0.1518 |\n| Index return (%) | 1.0690 | 0.0478 | 22.3784 | 0.0000 |\nWhen reviewing the results, Andrea Fusilier suspected that they were unreliable. She found that the returns for Month 2 should have been 7.21 percent and 6.49 percent, instead of the large values shown in the first table. Correcting these values resulted in a revised correlation of 0.824 and the revised regression results in Exhibit 30:\n\n[Figure: Exhibit 30: Revised Regression Results]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 118,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "and the revised regression results in Exhibit 30:\n\n[Figure: Exhibit 30: Revised Regression Results]\n\n| Regression Statistics |  |  |\n| --- | --- | --- |\n| R 2 | 0.6784 |  |\n| Standard error | 2.0624 |  |\n| Observations | 6 |  |\n\n| Source | df | Sum of Squares | Mean Square | F | p-Value |\n| --- | --- | --- | --- | --- | --- |\n| Regression | 1 | 35.8950 | 35.8950 | 8.4391 | 0.044 |\n| Residual | 4 | 17.0137 | 4.2534 |  |  |\n| Total | 5 | 52.91 |  |  |  |\n\n|  | Coefficients | Standard Error | t-Statistic | p-Value |\n| --- | --- | --- | --- | --- |\n| Intercept | 2.2421 | 0.8635 | 2.5966 | 0.060 |\n| Slope | 0.6217 | 0.2143 | 2.9050 | 0.044 |\nExplain how the bad data affected the results.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 119,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Slope | 0.6217 | 0.2143 | 2.9050 | 0.044 |\nExplain how the bad data affected the results.\n\nSolution:\n\nThe Month 2 data point is an outlier, lying far away from the other data values. Because this outlier was caused by a data entry error, correcting the outlier improves the validity and reliability of the regression. In this case, revised R2 is lower (from 0.9921 to 0.6784). The outliers created the illusion of a better fit from the higher R2; the outliers altered the estimate of the slope. The standard error of the estimate is lower when the data error is corrected (from 2.8619 to 2.0624), as a result of the lower mean square error. At a 0.05 level of significance, both models fit well. The difference in the fit is illustrated in Exhibit 31.",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 120,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "level of significance, both models fit well. The difference in the fit is illustrated in Exhibit 31.\n\n[Figure: Exhibit 31: Fit of the Model with and without Data Errors]\n [Figure: Two graphs depicting the impact of data error correction on Portfolio Returns versus Index Return. The first graph shows the portfolio return before the data errors are corrected and the second one after the data error are corrected. ]",
+    "sectionPath": "Learning Outcome > 4.3. Hypothesis Testing of Individual Regression Coefficients > 4.3.4. Test of Hypotheses: Level of Significance and p-Values",
+    "chunkIndex": 121,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the use of analysis of variance (ANOVA) in regression analysis, interpret ANOVA results, and calculate and interpret the standard error of estimate in a simple linear regression\n\n• ☐ calculate and interpret the predicted value for the dependent variable, and a prediction interval for it, given an estimated linear regression model and a value for the independent variable",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 122,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "We often represent the sums of squares from a regression model in an analysis of variance (ANOVA) table, as shown in Exhibit 32, which presents the sums of squares, the degrees of freedom, the mean squares, and the F-statistic. Notice that the variance of the dependent variable is the ratio of the sum of squares total to n − 1.\n\n[Figure: Exhibit 32: Analysis of Variance Table for Simple Linear Regression]",
+    "sectionPath": "Learning Outcomes > 5.1. ANOVA and Standard Error of Estimate in Simple Linear Regression",
+    "chunkIndex": 123,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "uares total to n − 1.\n\n[Figure: Exhibit 32: Analysis of Variance Table for Simple Linear Regression]\n\n| Source | Sum of Squares | Degrees of Freedom | Mean Square | F-Statistic |\n| --- | --- | --- | --- | --- |\n| Regression | $SSR = ∑_i = 1^n (Y^^_i − Ybar)^2$ | 1 | $MSR = (∑_i = 1^n (Y^^_i − Ybar)^2)/(1)$ | $F = (MSR)/(MSE) = ((∑_i = 1^n (Y^^_i − Ybar)^2)/(1))/((∑_i = 1^n (Y_i − Y^^_i)^2)/(n − 2))$ |\n| Error | $SSE = ∑_i = 1^n (Y_i − Y^^_i)^2$ | n − 2 | $MSE = (∑_i = 1^n (Y_i − Y^^_i)^2)/(n − 2)$ |  |\n| Total | $SST = ∑_i = 1^n (Y_i − Ybar)^2$ | n − 1 |  |  |\nFrom the ANOVA table, we can also calculate the standard error of the estimate (se), which is also known as the standard error of the regression or the root mean square error. The se is a measure of the distance between the observed values of the dependent variable and those predicted from the estimated regression—the smaller the se, the better the fit of the model. The se, along with the coefficient of determination and the F-statistic, is a measure of the goodness of the fit of the estimated regression line. Unlike the coefficient of determination and the F-statistic, which are relative measures of fit, the standard error of the estimate is an absolute measure of the distance of the observed dependent variable from the regression line. Thus, the se is an important statistic used to evaluate a regression model and is used to calculate prediction intervals and to perform tests on the coefficients. The calculation of se is straightforward once we have the ANOVA table because it is the square root of the MSE:",
+    "sectionPath": "Learning Outcomes > 5.1. ANOVA and Standard Error of Estimate in Simple Linear Regression",
+    "chunkIndex": 124,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "tion of se is straightforward once we have the ANOVA table because it is the square root of the MSE:\n\nEquation 22 \n\nStandard error of the estimate  $(s_e) = sqrt(MSE) = sqrt((∑_i = 1^n (Y_i − Y^^_i)^2)/(n − 2)) .$ \n\nWe show the ANOVA table for our ROA regression example in Exhibit 32, using the information from Exhibit 33. For a 5 percent level of significance, the critical F-value for the test of whether the model is a good fit (i.e., whether the slope coefficient is different from zero) is 7.71. We can get this critical value in the following ways:\n\n• Excel [F.INV(0.95,1,4)]\n\n• R [qf(.95,1,4)]\n\n• Python [from scipy.stats import f and f.ppf(.95,1,4)]",
+    "sectionPath": "Learning Outcomes > 5.1. ANOVA and Standard Error of Estimate in Simple Linear Regression",
+    "chunkIndex": 125,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Excel [F.INV(0.95,1,4)]\n\n• R [qf(.95,1,4)]\n\n• Python [from scipy.stats import f and f.ppf(.95,1,4)]\n\nWith a calculated F-statistic of 16.0104 and a critical F-value of 7.71, we reject the null hypothesis and conclude that the slope of our simple linear regression model for ROA is different from zero.\n\n[Figure: Exhibit 33: ANOVA Table for ROA Regression Model]",
+    "sectionPath": "Learning Outcomes > 5.1. ANOVA and Standard Error of Estimate in Simple Linear Regression",
+    "chunkIndex": 126,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "on model for ROA is different from zero.\n\n[Figure: Exhibit 33: ANOVA Table for ROA Regression Model]\n\n| Source | Sum of Squares | Degrees of Freedom | Mean Square | F-Statistic |\n| --- | --- | --- | --- | --- |\n| Regression | 191.625 | 1 | 191.625 | 16.0104 |\n| Error | 47.875 | 4 | 11.96875 |  |\n| Total | 239.50 | 5 |  |  |\nThe calculations to derive the ANOVA table and ultimately to test the goodness of fit of the regression model can be time consuming, especially for samples with many observations. However, statistical packages, such as SAS, SPSS Statistics, and Stata, as well as software, such as Excel, R, and Python, produce the ANOVA table as part of the output for regression analysis.",
+    "sectionPath": "Learning Outcomes > 5.1. ANOVA and Standard Error of Estimate in Simple Linear Regression",
+    "chunkIndex": 127,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Financial analysts often want to use regression results to make predictions about a dependent variable. For example, we might ask, “How fast will the sales of XYZ Corporation grow this year if real GDP grows by 4 percent?” But we are not merely interested in making these forecasts; we also want to know how certain we can be about the forecasts’ results. A forecasted value of the dependent variable,  $Y^^_f$ , is determined using the estimated intercept and slope, as well as the expected or forecasted independent variable, Xf:\n\nEquation 23 \n\n $Y^^_f = b^^_0 + b^^_1 X_f$  .\n\nIn our ROA regression model, if we forecast a company’s CAPEX to be 6 percent, the forecasted ROA based on our estimated equation is 12.375 percent:\n\n $Y^^_f = 4.875 + (1.25 × 6) = 12.375$  .",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 128,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ed ROA based on our estimated equation is 12.375 percent:\n\n $Y^^_f = 4.875 + (1.25 × 6) = 12.375$  .\n\nHowever, we need to consider that the estimated regression line does not describe the relation between the dependent and independent variables perfectly; it is an average of the relation between the two variables. This is evident because the residuals are not all zero.\n\nTherefore, an interval estimate of the forecast is needed to reflect this uncertainty. The estimated variance of the prediction error,  $s_f^2$ , of Y, given X, is\n\n $s_f^2 = s_e^2 [1 + (1)/(n) + ((X_f − Xbar)^2)/((n − 1) s_X^2)] = s_e^2 [1 + (1)/(n) + ((X_f − Xbar)^2)/(∑_i = 1^n (X_i − Xbar)^2)] ,$ \n\nand the standard error of the forecast is\n\nEquation 24",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 129,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "− Xbar)^2)/(∑_i = 1^n (X_i − Xbar)^2)] ,$ \n\nand the standard error of the forecast is\n\nEquation 24\n\n $s_f = s_e sqrt(1 + (1)/(n) + ((X_f − Xbar)^2)/(∑_i = 1^n (X_i − Xbar)^2) .)$ \n\nThe standard error of the forecast depends on the following:\n\n• the standard error of the estimate, se;\n\n• the number of observations, n;\n\n• the forecasted value of the independent variable, Xf, used to predict the dependent variable and its deviation from the estimated mean,  $Xbar$ ; and\n\n• the variation of the independent variable.\n\nWe can see the following from the equation for the standard error of the forecast:\n\n• The better the fit of the regression model, the smaller the standard error of the estimate (se) and, therefore, the smaller standard error of the forecast.",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 130,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "the standard error of the estimate (se) and, therefore, the smaller standard error of the forecast.\n\n• The larger the sample size (n) in the regression estimation, the smaller the standard error of the forecast.\n\n• The closer the forecasted independent variable (Xf) is to the mean of the independent variable  $(Xbar)$  used in the regression estimation, the smaller the standard error of the forecast.\n\nOnce we have this estimate of the standard error of the forecast, determining a prediction interval around the predicted value of the dependent variable  $(Y^^_f)$  is very similar to estimating a confidence interval around an estimated parameter. The prediction interval is\n\n $Y^^_f ± t_c r i t i c a l f o r α / 2 s_f .$",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 131,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "an estimated parameter. The prediction interval is\n\n $Y^^_f ± t_c r i t i c a l f o r α / 2 s_f .$\n\nWe outline the steps for developing the prediction interval in Exhibit 34.\n\n[Figure: Exhibit 34: Creating a Prediction Interval around the Predicted Dependent Variable]\n [Figure: This algorithm focuses on predictive modeling. It starts by forecasting y using x's forecasted value. After a series of steps, it calculates prediction intervals for y, enhancing predictive insights with the consideration of uncertainties.]",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 132,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "prediction intervals for y, enhancing predictive insights with the consideration of uncertainties.]\n\nExpand / Collapse Extended Description The process of computing a prediction interval for a linear regression model is done in five steps. Step One: Predict the value of Y. Step two: Choose a significance level. Step Three: Determine the critical value. Step Four: Compute the standard error. Step five: Compute the lower and upper bounds of the interval.For our ROA regression model, given that the forecasted value of CAPEX is 6.0, the predicted value of Y is 12.375:\n\n $Y^^_f = 4.875 + 1.25 X_f = 4.875 + (1.25 × 6.0) = 12.375.$ \n\nAssuming a 5 percent significance level (α), two sided, with n − 2 degrees of freedom (so, df = 4), the critical values for the prediction interval are ±2.776.",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 133,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "h n − 2 degrees of freedom (so, df = 4), the critical values for the prediction interval are ±2.776.\n\nThe standard error of the forecast is\n\n $s_f = 3.459588 sqrt(1 + (1)/(6) + ((6 − 6.1)^2)/(122.640)) = 3.459588 sqrt(1.166748) = 3.736912.$ \n\nThe 95 percent prediction interval then becomes\n\n $12.375 ± 2.776 (3.736912)$ \n\n $12.375 ± 10.3737$ \n\n ${ 2.0013 < Y^^_f < 22.7487 }$",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 134,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "then becomes\n\n $12.375 ± 2.776 (3.736912)$ \n\n $12.375 ± 10.3737$ \n\n ${ 2.0013 < Y^^_f < 22.7487 }$\n\nFor our ROA regression example, we can see how the standard error of the forecast (sf) changes as our forecasted value of the independent variable gets farther from the mean of the independent variable  $(X_f − Xbar)$  in Exhibit 35. The mean of CAPEX is 6.1 percent, and the band that represents one standard error of the forecast, above and below the forecast, is minimized at that point and increases as the independent variable gets farther from  $Xbar$ .",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 135,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "st, is minimized at that point and increases as the independent variable gets farther from  $Xbar$ .\n\n[Figure: Exhibit 35: ROA Forecasts and Standard Error of the Forecast]\n [Figure: Forecasted R O A in percent and standard error of the forecast plot. The x-axis represents the forecasted CAPEX in percent and the y-axis represents the forecasted R O A in percent.] \n\n[Figure: Question Set]\nSuppose you run a cross-sectional regression for 100 companies, where the dependent variable is the annual return on stock and the independent variable is the lagged percentage of institutional ownership (INST). The results of this simple linear regression estimation are shown in Exhibit 36. Evaluate the model by answering questions 1–4.",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 136,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "linear regression estimation are shown in Exhibit 36. Evaluate the model by answering questions 1–4.\n\n[Figure: Exhibit 36: ANOVA Table for Annual Stock Return Regressed on Institutional Ownership]\n\n| Source | Sum of Squares | Degrees of Freedom | Mean Square |\n| --- | --- | --- | --- |\n| Regression | 576.1485 | 1 | 576.1485 |\n| Error | 1,873.5615 | 98 | 19.1180 |\n| Total | 2,449.7100 |  |  |\n\n• What is the coefficient of determination for this regression model?\n\nSolution:\n\nThe coefficient of determination is sum of squares regression/sum of squares total: 576.148 ÷ 2,449.71 = 0.2352, or 23.52 percent.\n\n• What is the standard error of the estimate for this regression model?\n\nSolution:\n\nThe standard error of the estimate is the square root of the mean square error:  $sqrt(19.1180) = 4.3724$ .",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 137,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ndard error of the estimate is the square root of the mean square error:  $sqrt(19.1180) = 4.3724$ .\n\n• At a 5 percent level of significance, do we reject the null hypothesis of the slope coefficient equal to zero if the critical F-value is 3.938?\n\nSolution:\n\nUsing a six-step process for testing hypotheses, we get the following:",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 138,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "F-value is 3.938?\n\nSolution:\n\nUsing a six-step process for testing hypotheses, we get the following:\n\n| Step 1 | State the hypotheses. | H 0: b 1 = 0 versus Ha : b 1 ≠ 0 |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $F = (MSR)/(MSE)$ with 1 and 98 degrees of freedom. |\n| Step 3 | Specify the level of significance. | α = 5% (one tail, right side). |\n| Step 4 | State the decision rule. | Critical F-value = 3.938.Reject the null hypothesis if the calculated F-statistic is greater than 3.938. |\n| Step 5 | Calculate the test statistic. | $F = (576.1485)/(19.1180) = 30.1364$ |\n| Step 6 | Make a decision. | Reject the null hypothesis because the calculated F-statistic is greater than the critical F-value. Evidence is sufficient to indicate that the slope coefficient is different from 0.0. |",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 139,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "ical F-value. Evidence is sufficient to indicate that the slope coefficient is different from 0.0. |\n\n• Based on your answers to the preceding questions, evaluate this simple linear regression model.\n\nSolution:\n\nThe coefficient of determination indicates that variation in the independent variable explains 23.52 percent of the variation in the dependent variable. Also, the F-statistic test confirms that the model’s slope coefficient is different from 0 at the 5 percent level of significance. In sum, the model seems to fit the data reasonably well.",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals",
+    "chunkIndex": 140,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "Suppose we want to forecast a company’s net profit margin (NPM) based on its research and development expenditures scaled by revenues (RDR), using the model estimated in Example 2 and the details provided in Exhibit 8. The regression model was estimated using data on eight companies as\n\n $Y^^_f = 16.5 − 1.3 X_f ,$ \n\nwith a standard error of the estimate (se) of 1.8618987 and variance of RDR,  $(∑_i = 1^n (X_i − Xbar)^2)/((n − 1))$ , of 4.285714, as given.\n\n• What is the predicted value of NPM if the forecasted value of RDR is 5?\n\nSolution:\n\nThe predicted value of NPM is 10: 16.5 − (1.3 × 5) = 10.\n\n• What is the standard error of the forecast (sf) if the forecasted value of RDR is 5?\n\nSolution:",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals > The following applies to questions 5-10",
+    "chunkIndex": 141,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": ".\n\n• What is the standard error of the forecast (sf) if the forecasted value of RDR is 5?\n\nSolution:\n\nTo derive the standard error of the forecast (sf), we first have to calculate the variation of RDR. Then, we have all the pieces to calculate sf:\n\n $∑_i = 1^n (X_i − Xbar)^2 = 4.285714 × 7 = 30.$ \n\n $s_f = 1.8618987 sqrt(1 + (1)/(8) + ((5 − 7.5)^2)/(30)) = 2.1499.$ \n\n• What is the 95 percent prediction interval for the predicted value of NPM using critical t-values (df = 6) of ±2.447?\n\nSolution:\n\nThe 95 percent prediction interval for the predicted value of NPM is\n\n ${10 ± 2.447 (2.1499)}$  ,\n\n ${ 4.7392 < Y^^_f < 15.2608 }$  .\n\n• What is the predicted value of NPM if the forecasted value of RDR is 15?\n\nSolution:\n\nThe predicted value of NPM is −3: 16.5 − (1.3 × 15) = −3.",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals > The following applies to questions 5-10",
+    "chunkIndex": 142,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "forecasted value of RDR is 15?\n\nSolution:\n\nThe predicted value of NPM is −3: 16.5 − (1.3 × 15) = −3.\n\n• Referring to exhibit 9, what is the standard error of the forecast if the forecasted value of RDR is 15?\n\nSolution:\n\nTo derive the standard error of the forecast, we first must calculate the variation of RDR. Then, we can calculate sf:\n\n $∑_i = 1^n (X_i − Xbar)^2 = 4.285714 × 7 = 30.$ \n\n $s_f = 1.8618987 sqrt(1 + (1)/(8) + ((15 − 7.5)^2)/(30)) = 3.2249.$ \n\n• What is the 95 percent prediction interval for the predicted value of NPM using critical t-values (df = 6) of ±2.447?\n\nSolution:\n\nThe 95 percent prediction interval for the predicted value of NPM is\n\n ${− 3 ± 2.447 (3.2249)}$  ,\n\n ${ − 10.8913 < Y^^_f < 4.8913 }$  .",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals > The following applies to questions 5-10",
+    "chunkIndex": 143,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "You are examining the results of a regression estimation that attempts to explain the unit sales growth of a business you are researching. The analysis of variance output for the regression is given in the Exhibit 37. The regression was based on five observations (n = 5).\n\n[Figure: Exhibit 37: ANOVA Output]\n\n| Source | df | Sum of Squares | Mean Square | F | p-Value |\n| --- | --- | --- | --- | --- | --- |\n| Regression | 1 | 88.0 | 88.0 | 36.667 | 0.00904 |\n| Residual | 3 | 7.2 | 2.4 |  |  |\n| Total | 4 | 95.2 |  |  |  |\n\n• Calculate the sample variance of the dependent variable using information in the table.\n\nSolution:",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals > The following applies to questions 11-15",
+    "chunkIndex": 144,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "• Calculate the sample variance of the dependent variable using information in the table.\n\nSolution:\n\nThe sample variance of the dependent variable is the sum of squares total divided by its degrees of freedom (n − 1 = 5 − 1 = 4, as given). Thus, the sample variance of the dependent variable is 95.2 ÷ 4 = 23.8.\n\n• Calculate the coefficient of determination for this estimated model.\n\nSolution:\n\nThe coefficient of determination = 88.0 ÷ 95.2 = 0.92437.\n\n• What hypothesis does the F-statistic test?\n\nSolution:\n\nThe F-statistic tests whether all the slope coefficients in a linear regression are equal to zero.\n\n• Is the F-test significant at the 0.05 significance level?\n\nSolution:",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals > The following applies to questions 11-15",
+    "chunkIndex": 145,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "egression are equal to zero.\n\n• Is the F-test significant at the 0.05 significance level?\n\nSolution:\n\nThe calculated value of the F-statistic is 36.667, as shown in Exhibit 32. The corresponding p-value is less than 0.05, so you reject the null hypothesis of a slope equal to zero.\n\n• Calculate the standard error of the estimate.\n\nSolution:\n\nThe standard error of the estimate is the square root of the mean square error:  $s_e = sqrt(2.4)$  = 1.54919.",
+    "sectionPath": "Learning Outcomes > 5.2. Prediction Using Simple Linear Regression and Prediction Intervals > The following applies to questions 11-15",
+    "chunkIndex": 146,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe different functional forms of simple linear regressions\nNot every set of independent and dependent variables has a linear relation. In fact, we often see non-linear relationships in economic and financial data. Consider the revenues of a company over time illustrated in Exhibit 38, with revenues as the dependent (Y) variable and time as the independent (X) variable. Revenues grow at a rate of 15 percent per year for several years, but then the growth rate eventually declines to just 5 percent per year. Estimating this relationship as a simple linear model would understate the dependent variable, revenues, and, for some ranges of the independent variable, time, and would overstate it for other ranges of the independent variable.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 147,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "the independent variable, time, and would overstate it for other ranges of the independent variable.\n\n[Figure: Exhibit 38: Company Revenues over Time]\n [Figure: The graph depicts Revenues on the y-axis versus time on the x-axis. Alongside, R-squared value is given as 0.9478 indicates how well data fits the regression line. The F-statistic value given as 508.9017 measures model significance.] \n\nWe can still use the simple linear regression model, but we need to modify either the dependent or the independent variables to make it work well. This is the case with many different financial or economic data that you might use as dependent and independent variables in your regression analysis.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 148,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "economic data that you might use as dependent and independent variables in your regression analysis.\n\nSeveral different functional forms can be used to potentially transform the data to enable their use in linear regression. These transformations include using the log (i.e., natural logarithm) of the dependent variable, the log of the independent variable, the reciprocal of the independent variable, the square of the independent variable, or the differencing of the independent variable. We illustrate and discuss three often-used functional forms, each of which involves log transformation:\n\n• the log-lin model, in which the dependent variable is logarithmic but the independent variable is linear;",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 149,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "og-lin model, in which the dependent variable is logarithmic but the independent variable is linear;\n\n• the lin-log model, in which the dependent variable is linear but the independent variable is logarithmic; and\n\n• the log-log model, in which both the dependent and independent variables are in logarithmic form.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 150,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "In the log-lin model, the dependent variable is in logarithmic form and the independent variable is not, as follows:\n\nEquation 25 \n\n $ln Y_i = b_0 + b_1 X_i .$ \n\nThe slope coefficient in this model is the relative change in the dependent variable for an absolute change in the independent variable. We can transform the Y variable (revenues) in Exhibit 38 into its natural log (ln) and then fit the regression line, as shown in Exhibit 39. From this chart, we see that the log-lin model is a better-fitting model than the simple linear regression model.",
+    "sectionPath": "Learning Outcome > 6.1. The Log-Lin Model",
+    "chunkIndex": 151,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "rt, we see that the log-lin model is a better-fitting model than the simple linear regression model.\n\n[Figure: Exhibit 39: Log-Lin Model Applied to Company Revenues over Time]\n [Figure: Visualization of logarithmic revenue trends over time. R-squared given as 0.9808 assesses model fit, F-statistic equals 1429.5473 and gauges model significance. Graph informs about log-linear relationship and model quality.]",
+    "sectionPath": "Learning Outcome > 6.1. The Log-Lin Model",
+    "chunkIndex": 152,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "5473 and gauges model significance. Graph informs about log-linear relationship and model quality.]\n\nIt is important to note that in working with a log-lin model, you must take care when making a forecast. For example, suppose the estimated regression model is ln Y = −7 + 2X. If X is 2.5 percent, then the forecasted value of ln Y is −2. In this case, the predicted value of Y is the antilog of −2, or e−2 = 0.135335. Another caution is that you cannot directly compare a log-lin model with a lin-lin model (i.e., the regression of Y on X without any transformation) because the dependent variables are not in the same form—we would have to transform the R2 and F-statistic to enable a comparison. Looking at the residuals, however, is helpful:",
+    "sectionPath": "Learning Outcome > 6.1. The Log-Lin Model",
+    "chunkIndex": 153,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The lin-log model is similar to the log-lin model, but only the independent variable is in logarithmic form:\n\nEquation 26 \n\nYi = b0 + b1 lnXi.\n\nThe slope coefficient in this regression model provides the absolute change in the dependent variable for a relative change in the independent variable.",
+    "sectionPath": "Learning Outcome > 6.2. The Lin-Log Model",
+    "chunkIndex": 154,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "des the absolute change in the dependent variable for a relative change in the independent variable.\n\nSuppose an analyst is examining the cross-sectional relationship between operating profit margin, the dependent variable (Y), and unit sales, the independent variable (X), and gathers data on a sample of 30 companies. The scatter plot and regression line for these observations are shown in Exhibit 40. Although the slope is different from zero at the 5 percent level (the calculated t-statistic on the slope is 5.8616, compared with critical t-values of ±2.048), given the R2 of 55.10 percent, the issue is whether we can get a better fit by using a different functional form.",
+    "sectionPath": "Learning Outcome > 6.2. The Lin-Log Model",
+    "chunkIndex": 155,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "of 55.10 percent, the issue is whether we can get a better fit by using a different functional form.\n\n[Figure: Exhibit 40: Relationship between Operating Profit Margin and Unit Sales]\n [Figure: The relationship between Operating Profit Margin and Unit Sales. It calculates the Y value, R-square for model fit assessment, S underscore e to gauge residuals' standard error, and F-statistic to evaluate the model's significance. ]",
+    "sectionPath": "Learning Outcome > 6.2. The Lin-Log Model",
+    "chunkIndex": 156,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "score e to gauge residuals' standard error, and F-statistic to evaluate the model's significance. ]\n\nIf instead we use the natural log of the unit sales as the independent variable in our model, we get a very different picture, as shown in Exhibit 41. The R2 for the model of operating profit margin regressed on the natural log of unit sales jumps to 97.17 percent. Because the dependent variable is the same in both the original and transformed models, we can compare the standard error of the estimate: 2.2528 with the original independent variable and a much lower 0.5629 with the transformed independent variable. Clearly the log-transformed explanatory variable has resulted in a better-fitting model.",
+    "sectionPath": "Learning Outcome > 6.2. The Lin-Log Model",
+    "chunkIndex": 157,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "t variable. Clearly the log-transformed explanatory variable has resulted in a better-fitting model.\n\n[Figure: Exhibit 41: Relationship Between Operating Profit Margin and Natural Logarithm of\n                  Unit Sales]\n [Figure: A graph displaying the relationship between operating profit margin and the natural logarithm of unit sales (Ln of X).  A linear-log regression line is also shown.]",
+    "sectionPath": "Learning Outcome > 6.2. The Lin-Log Model",
+    "chunkIndex": 158,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "in and the natural logarithm of unit sales (Ln of X).  A linear-log regression line is also shown.]\n\nExpand / Collapse Extended DescriptionA graph displaying the relationship between operating profit margin and the natural logarithm of unit sales (Ln of X). The graph's trendline is represented by the equation Y equals 2.6286 plus 1.1797 times natural log of X. The coefficient of determination R-squared is 0.9717, indicating a strong correlation. The standard error (S sub e) is 0.5659, and the F-statistic is 960.1538.",
+    "sectionPath": "Learning Outcome > 6.2. The Lin-Log Model",
+    "chunkIndex": 159,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The log-log model, in which both the dependent variable and the independent variable are linear in their logarithmic forms, is also referred to as the double-log model:\n\nEquation 27 \n\nln Yi = b0 + b1 ln Xi.\n\nThis model is useful in calculating elasticities because the slope coefficient is the relative change in the dependent variable for a relative change in the independent variable. Consider a cross-sectional model of company revenues (the Y variable) regressed on advertising spending as a percentage of selling, general, and administrative expenses, ADVERT (the X variable). As shown in Exhibit 42, a simple linear regression model results in a shallow regression line, with a coefficient of determination of just 20.89 percent.",
+    "sectionPath": "Learning Outcome > 6.3. The Log-Log Model",
+    "chunkIndex": 160,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "del results in a shallow regression line, with a coefficient of determination of just 20.89 percent.\n\n[Figure: Exhibit 42: Fitting a Linear Relation Between Revenues and Advertising Spending]\n [Figure: The graph of Revenues versus Advertising as a Percentage of S G and A with R-squared equal to 0.2089 and F-statistic equal to 7.3924 suggests a relatively weak linear relationship between these variables.]",
+    "sectionPath": "Learning Outcome > 6.3. The Log-Log Model",
+    "chunkIndex": 161,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "-statistic equal to 7.3924 suggests a relatively weak linear relationship between these variables.]\n\nIf instead we use the natural logarithms of both the revenues and ADVERT, we get a much different picture of this relationship. As shown in Exhibit 43, the estimated regression line has a significant positive slope; the log-log model’s R2 increases by more than four times, from 20.89 percent to 84.91 percent; and the F-statistic jumps from 7.39 to 157.52. So, using the log-log transformation dramatically improves the regression model fit relative to our data.",
+    "sectionPath": "Learning Outcome > 6.3. The Log-Log Model",
+    "chunkIndex": 162,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "sing the log-log transformation dramatically improves the regression model fit relative to our data.\n\n[Figure: Exhibit 43: Fitting a Log-Log Model of Revenues and Advertising Spending]\n [Figure: A log-log graph illustrating the relationship between natural logarithm of revenues (Ln Y) and the natural logarithm of advertising as a percentage of S G and A (Ln of X).] \n\nExpand / Collapse Extended DescriptionThe log-log regression line is depicted by the equation natural log of Y equals 5.3109 plus 1.3686 times natural log of X. The coefficient of determination (R squared) is 0.8491, indicating a moderately strong correlation. The F-statistic is 157.5208.",
+    "sectionPath": "Learning Outcome > 6.3. The Log-Log Model",
+    "chunkIndex": 163,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "The key to fitting the appropriate functional form of a simple linear regression is examining the goodness-of-fit measures—the coefficient of determination (R2), the F-statistic, and the standard error of the estimate (se)—as well as examining whether there are patterns in the residuals. In addition to fit statistics, most statistical packages provide plots of residuals as part of the regression output, which enables you to visually inspect the residuals. To reiterate an important point, what you want to see in these plots is random residuals.",
+    "sectionPath": "Learning Outcome > 6.4. Selecting the Correct Functional Form",
+    "chunkIndex": 164,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "residuals. To reiterate an important point, what you want to see in these plots is random residuals.\n\nAs an example, consider the relationship between the monthly returns on DEF stock and the monthly returns of the EAA Equity Index, as depicted in Panel A of Exhibit 44, with the regression line indicated. Using the equation for this regression line, we calculate the residuals and plot them against the EAA Equity Index, as shown in Panel B of Exhibit 44. The residuals appear to be random, bearing no relation to the independent variable. The distribution of the residuals, shown in Panel C of Exhibit 44, shows that the residuals are approximately normal. Using statistical software, we can investigate further by examining the distribution of the residuals, including using a normal probability plot or statistics to test for normality of the residuals.",
+    "sectionPath": "Learning Outcome > 6.4. Selecting the Correct Functional Form",
+    "chunkIndex": 165,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "als, including using a normal probability plot or statistics to test for normality of the residuals.\n\n[Figure: Exhibit 44: Monthly Returns on DEF Stock Regressed on Returns on the EAA Index]\n [Figure: A scatterplot of returns on D E F stock and return on the E A A index, residuals and the returns on the E A A index and a histogram of residuals.]",
+    "sectionPath": "Learning Outcome > 6.4. Selecting the Correct Functional Form",
+    "chunkIndex": 166,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "urn on the E A A index, residuals and the returns on the E A A index and a histogram of residuals.]\n\nExpand / Collapse Extended DescriptionPanel A shows the relationship between the monthly returns on D E F stock and the monthly returns of the E A A Equity Index with the regression line indicated. In Panel B, residuals are plotted against the E A A Equity Index. The residuals appear to be random, bearing no relation to the independent variable. The panel C shows the approximate normal distribution of the residuals.\n[Figure: Question Set]\nAn analyst is investigating the relationship between the annual growth in consumer spending (CONS) in a country and the annual growth in the country’s GDP (GGDP). The analyst estimates the two models in Exhibit 45.\n\n[Figure: Exhibit 45: Model Estimates]",
+    "sectionPath": "Learning Outcome > 6.4. Selecting the Correct Functional Form",
+    "chunkIndex": 167,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "P (GGDP). The analyst estimates the two models in Exhibit 45.\n\n[Figure: Exhibit 45: Model Estimates]\n\n|  | Model 1 | Model 2 |\n| --- | --- | --- |\n|  | GGDPi = b 0 + b 1CONSi + εi | GGDPi = b 0 + b 1ln(CONSi) + εi |\n| Intercept | 1.040 | 1.006 |\n| Slope | 0.669 | 1.994 |\n| R 2 | 0.788 | 0.867 |\n| Standard error of the estimate | 0.404 | 0.320 |\n| F-statistic | 141.558 | 247.040 |\n\n• Identify the functional form used in these models.\n\nSolution:\n\nModel 1 is a simple linear regression model with no variable transformation, whereas Model 2 is a lin-log model with the natural log of the variable CONS as the independent variable.\n\n• Explain which model has better goodness of fit with the sample data.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 6.4. Selecting the Correct Functional Form",
+    "chunkIndex": 168,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  },
+  {
+    "text": "pendent variable.\n\n• Explain which model has better goodness of fit with the sample data.\n\nSolution:\n\nThe lin-log model, Model 2, fits the data better. Since the dependent variable is the same for the two models, we can compare the fit of the models using either the relative measures (R2 or F-statistic) or the absolute measure of fit, the standard error of the estimate. The standard error of the estimate is lower for Model 2, whereas the R2 and F-statistic are higher for Model 2 compared with Model 1.",
+    "sectionPath": "Learning Outcome > 6.4. Selecting the Correct Functional Form",
+    "chunkIndex": 169,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression"
+  }
+]

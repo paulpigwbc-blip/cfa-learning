@@ -1,0 +1,578 @@
+[
+  {
+    "text": "The understanding and application of probability distributions is a critical component of forecasting financial variables and asset prices. This learning module provides a foundation for understanding important concepts related to probability distributions. Regarding the application of probability distributions, this learning module explains how to construct and interpret a Monte Carlo simulation analysis. Bootstrapping, with some similarities to Monte Carlo simulations, is also demonstrated to illustrate the use and application of this statistical sampling approach.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "e the use and application of this statistical sampling approach.\n\n[Figure: Learning Module Overview]\n\n• The lognormal distribution is widely used for modeling the probability distribution of financial asset prices because the distribution is bounded from below by 0 as asset prices and usually describes accurately the statistical distribution properties of financial assets prices. Lognormal distribution is typically skewed to the right.\n\n• Continuously compounded returns play a role in many asset pricing models, as well as in risk management.\n\n• Monte Carlo simulation is widely used to estimate risk and return in investment applications. Specifically, it is commonly used to value securities with complex features, such as embedded options, where no analytic pricing formula is available",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ties with complex features, such as embedded options, where no analytic pricing formula is available\n\n• A Monte Carlo simulation generates a large number of random samples from a specified probability distribution or a series of distributions to obtain the likelihood of a range of results.\n\n• Bootstrapping mimics the process of performing random sampling from a population to construct the sampling distribution by treating the randomly drawn sample as if it were the population.\n\n• Because a random sample offers a good representation of the population, bootstrapping can simulate sampling from the population by sampling from the observed sample.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the relationship between normal and lognormal distributions and why the lognormal distribution is used to model asset prices when using continuously compounded asset returns",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 3,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "Closely related to the normal distribution, the lognormal distribution is widely used for modeling the probability distribution of share and other asset prices. For example, the lognormal distribution appears in the Black–Scholes–Merton option pricing model. The Black–Scholes–Merton model assumes that the price of the asset underlying the option is lognormally distributed.\n\nA random variable Y follows a lognormal distribution if its natural logarithm, ln Y, is normally distributed. The reverse is also true: If the natural logarithm of random variable Y, ln Y, is normally distributed, then Y follows a lognormal distribution. If you think of the term lognormal as “the log is normal,” you will have no trouble remembering this relationship.",
+    "sectionPath": "Learning Outcome > 2.1. The Lognormal Distribution",
+    "chunkIndex": 4,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "f the term lognormal as “the log is normal,” you will have no trouble remembering this relationship.\n\nThe two most noteworthy observations about the lognormal distribution are that it is bounded below by 0 and it is skewed to the right (it has a long right tail). Note these two properties in the graphs of the probability density functions (pdfs) of two lognormal distributions in Exhibit 1. Asset prices are bounded from below by 0. In practice, the lognormal distribution has been found to be a usefully accurate description of the distribution of prices for many financial assets. However, the normal distribution is often a good approximation for returns. For this reason, both distributions are very important for finance professionals.",
+    "sectionPath": "Learning Outcome > 2.1. The Lognormal Distribution",
+    "chunkIndex": 5,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ation for returns. For this reason, both distributions are very important for finance professionals.\n\n[Figure: Exhibit 1: Two Lognormal Distributions]\n [Figure: A comparison of two normal distributions with different means and standard deviations. The graph illustrates that the two distributions have different shapes and heights, and that they do not overlap completely.]",
+    "sectionPath": "Learning Outcome > 2.1. The Lognormal Distribution",
+    "chunkIndex": 6,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "the two distributions have different shapes and heights, and that they do not overlap completely.]\n\nExpand / Collapse Extended DescriptionA comparison of two normal distributions with different means and standard deviations. The solid blue shows a normal distribution with one point five and standard deviations of zero point five. The dotted blue line shows normal distribution with two point five and standard deviation of zero point 75. x-axis represents the values and the y-axis represents the probability. The graph illustrates that the two distributions have different shapes and heights, and that they do not overlap completely.Like the normal distribution, the lognormal distribution is completely described by two parameters. Unlike many other distributions, a lognormal distribution is defined in terms of the parameters of a different distribution. The two parameters of a lognormal distribution are the mean and standard deviation (or variance) of its associated normal distribution: the mean and variance of ln Y, given that Y is lognormal. So, we must keep track of two sets of means and standard deviations (or variances): (1) the mean and standard deviation (or variance) of the associated normal distribution (these are the parameters) and (2) the mean and standard deviation (or variance) of the lognormal variable itself.",
+    "sectionPath": "Learning Outcome > 2.1. The Lognormal Distribution",
+    "chunkIndex": 7,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "parameters) and (2) the mean and standard deviation (or variance) of the lognormal variable itself.\n\nTo illustrate this relationship, we simulated 1,000 scenarios of yearly asset returns, assuming that returns are normally distributed with 7 percent mean and 12 percent standard deviation. For each scenario i, we converted the simulated continuously compounded returns (ri) to future asset prices with the formula Price(1 year later)i = USD1 × exp(ri), where exp is the exponential function and assuming that the asset’s price is USD1 today. In Exhibit 2, Panel A shows the distribution of the simulated returns together with the fitted normal pdf, whereas Panel B shows the distribution of the corresponding future asset prices together with the fitted lognormal pdf. Again, note that the lognormal distribution of future asset prices is bounded below by 0 and has a long right tail.",
+    "sectionPath": "Learning Outcome > 2.1. The Lognormal Distribution",
+    "chunkIndex": 8,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "t the lognormal distribution of future asset prices is bounded below by 0 and has a long right tail.\n\n[Figure: Exhibit 2: Simulated Returns (Normal PDF) and Asset Prices (Lognormal PDF)]\n [Figure: Comparison of actual yearly return histogram with fitted normal curve and the second one depicts long-normal P D F, showing investment's U S D 1 value a year later.]",
+    "sectionPath": "Learning Outcome > 2.1. The Lognormal Distribution",
+    "chunkIndex": 9,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "rve and the second one depicts long-normal P D F, showing investment's U S D 1 value a year later.]\n\nExpand / Collapse Extended DescriptionGraph one: Compares actual yearly return histogram with fitted normal curve, assessing data distribution conformity to normality in finance. Graph two: Depicts long-normal P D F, showing investment's U S D one value a year later. Histogram and fit visualize investment potential over time.The expressions for the mean and variance of the lognormal variable are challenging. Suppose a normal random variable X has expected value μ and variance σ2. Define Y = exp(X). Remember that the operation indicated by exp(X) or eX (where e ≈ 2.7183) is the opposite operation from taking logs. Because ln Y = ln [exp(X)] = X is normal (we assume X is normal), Y is lognormal. What is the expected value of Y = exp(X)? A guess might be that the expected value of Y is exp(μ). The expected value is actually exp(μ + 0.50σ2), which is larger than exp(μ) by a factor of exp(0.50 σ2) > 1. To get some insight into this concept, think of what happens if we increase σ2. The distribution spreads out; it can spread upward, but it cannot spread downward past 0. As a result, the center of its distribution is pushed to the right: The distribution’s mean increases.",
+    "sectionPath": "Learning Outcome > 2.1. The Lognormal Distribution",
+    "chunkIndex": 10,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "a result, the center of its distribution is pushed to the right: The distribution’s mean increases.\n\nThe expressions for the mean and variance of a lognormal variable are summarized below, where μ and σ2 are the mean and variance of the associated normal distribution (refer to these expressions as needed, rather than memorizing them):\n\n• Mean (μL) of a lognormal random variable = exp(μ + 0.50σ2).\n\n• Variance (σL2) of a lognormal random variable = exp(2μ + σ2) × [exp(σ2) − 1].",
+    "sectionPath": "Learning Outcome > 2.1. The Lognormal Distribution",
+    "chunkIndex": 11,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "We now explore the relationship between the distribution of stock return and stock price. In this section, we show that if a stock’s continuously compounded return is normally distributed, then future stock price is necessarily lognormally distributed. Furthermore, we show that stock price may be well described by the lognormal distribution even when continuously compounded returns do not follow a normal distribution. These results provide the theoretical foundation for using the lognormal distribution to model asset prices.\n\nShowing that the stock price at some future time T, PT, equals the current stock price, P0, multiplied by e raised to power r0,T, the continuously compounded return from 0 to T:\n\nPT = P0exp(r0,T).",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return",
+    "chunkIndex": 12,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "iplied by e raised to power r0,T, the continuously compounded return from 0 to T:\n\nPT = P0exp(r0,T).\n\nWe showed in an earlier lesson that r0,T, the continuously compounded return to time T, is the sum of the one-period continuously compounded returns, as follows:\n\nEquation 1 \n\nr0,T = rT−1,T + rT−2,T−1 + . . . + r0,1.\n\nIf these shorter-period returns are normally distributed, then r0,T is normally distributed (given certain assumptions) or approximately normally distributed (not making those assumptions). As PT is proportional to the log of a normal random variable, PT is lognormal.",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return",
+    "chunkIndex": 13,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "g those assumptions). As PT is proportional to the log of a normal random variable, PT is lognormal.\n\nA key assumption in many investment applications is that returns are independently and identically distributed (i.i.d.). Independence captures the proposition that investors cannot predict future returns using past returns. Identical distribution captures the assumption of stationarity, a property implying that the mean and variance of return do not change from period to period.\n\nAssume that the one-period continuously compounded returns (such as r0,1) are i.i.d. random variables with mean μ and variance σ2 (but making no normality or other distributional assumption). Then,\n\nEquation 2 \n\nE(r0,T) = E(rT−1,T) + E(rT−2,T−1) + . . . + E(r0,1) = μT,\n\n(we add up μ for a total of T times), and",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return",
+    "chunkIndex": 14,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "E(r0,T) = E(rT−1,T) + E(rT−2,T−1) + . . . + E(r0,1) = μT,\n\n(we add up μ for a total of T times), and\n\nEquation 3 \n\nσ2(r0,T) = σ2T\n\n(as a consequence of the independence assumption).\n\nThe variance of the T holding period continuously compounded return is T multiplied by the variance of the one-period continuously compounded return; also, σ(r0,T) =  $σ sqrt(T)$ . If the one-period continuously compounded returns on the right-hand side of Equation 1 are normally distributed, then the T holding period continuously compounded return, r0,T, is also normally distributed with mean μT and variance σ2T. This is because a linear combination of normal random variables is also a normal random variable.",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return",
+    "chunkIndex": 15,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "T. This is because a linear combination of normal random variables is also a normal random variable.\n\nEven if the one-period continuously compounded returns are not normal, their sum, r0,T, is approximately normal according to the central limit theorem. Now compare PT = P0exp(r0,T) to Y = exp(X), where X is normal and Y is lognormal (as we discussed previously). Clearly, we can model future stock price PT as a lognormal random variable because r0,T should be at least approximately normal. This assumption of normally distributed returns is the basis in theory for the lognormal distribution as a model for the distribution of prices of shares and other financial assets.",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return",
+    "chunkIndex": 16,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "gnormal distribution as a model for the distribution of prices of shares and other financial assets.\n\nContinuously compounded returns play a role in many asset pricing models, as well as in risk management. Volatility measures the standard deviation of the continuously compounded returns on the underlying asset; by convention, it is stated as an annualized measure. In practice, we often estimate volatility using a historical series of continuously compounded daily returns. We gather a set of daily holding period returns, convert them into continuously compounded daily returns and then compute the standard deviation of the continuously compounded daily returns and annualize that number using Equation 3.",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return",
+    "chunkIndex": 17,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "d deviation of the continuously compounded daily returns and annualize that number using Equation 3.\n\nAnnualizing is typically done based on 250 days in a year, the approximate number of business days that financial markets are typically open for trading. Thus, if daily volatility were 0.01, we would state volatility (on an annual basis) as  $0.01 sqrt(250) = 0.1581$ . Example 1 illustrates the estimation of volatility for the shares of Astra International.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return",
+    "chunkIndex": 18,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "Suppose you are researching Astra International (Indonesia Stock Exchange: ASII) and are interested in Astra’s price action in a week in which international economic news had significantly affected the Indonesian stock market. You decide to use volatility as a measure of the variability of Astra shares during that week. Exhibit 3 shows closing prices during that week.\n\n[Figure: Exhibit 3: Astra International Daily Closing Prices]\n\n| Day | Closing Price (Indonesian rupiah, IDR) |\n| --- | --- |\n| Monday | 6,950 |\n| Tuesday | 7,000 |\n| Wednesday | 6,850 |\n| Thursday | 6,600 |\n| Friday | 6,350 |\nUse the data provided to do the following:\n\n• Estimate the volatility of Astra shares. (Annualize volatility on the basis of 250 trading days in a year.)\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return > Volatility of Share Price",
+    "chunkIndex": 19,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ility of Astra shares. (Annualize volatility on the basis of 250 trading days in a year.)\n\nSolution:\n\nFirst, calculate the continuously compounded daily returns; then, find their standard deviation in the usual way. In calculating sample variance, to get sample standard deviation, the divisor is sample size minus 1.\n\nln(7,000/6,950) = 0.007168.\n\nln(6,850/7,000) = −0.021661.\n\nln(6,600/6,850) = −0.037179.\n\nln(6,350/6,600) = −0.038615.\n\nSum = −0.090287.\n\nMean = −0.022572.\n\nVariance = 0.000452.\n\nStandard deviation = 0.021261.",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return > Volatility of Share Price",
+    "chunkIndex": 20,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "0.038615.\n\nSum = −0.090287.\n\nMean = −0.022572.\n\nVariance = 0.000452.\n\nStandard deviation = 0.021261.\n\nThe standard deviation of continuously compounded daily returns is 0.021261. Equation 3 states that  $σ^^ ( r_0 , T ) = σ^^ sqrt(T)$ . In this example,  $σ^^$  is the sample standard deviation of one-period continuously compounded returns. Thus,  $σ^^$  refers to 0.021261. We want to annualize, so the horizon T corresponds to one year. Because  $σ^^$  is in days, we set T equal to the number of trading days in a year (250).\n\nTherefore, we find that annualized volatility for Astra stock that week was 33.6 percent, calculated as  $0.021261 sqrt(250) = 0.336165$ .\n\n• Calculate an estimate of the expected continuously compounded annual return for Astra.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return > Volatility of Share Price",
+    "chunkIndex": 21,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "• Calculate an estimate of the expected continuously compounded annual return for Astra.\n\nSolution:\n\nNote that the sample mean, −0.022572 (from the Solution to 1), is a sample estimate of the mean, μ, of the continuously compounded one-period or daily returns. The sample mean can be translated into an estimate of the expected continuously compounded annual return using Equation 2,  $μ^^ T = - 0.022572 ( 250 )$  (using 250 to be consistent with the calculation of volatility).\n\n• Discuss why it may not be prudent to use the sample mean daily return to estimate the expected continuously compounded annual return for Astra.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return > Volatility of Share Price",
+    "chunkIndex": 22,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "an daily return to estimate the expected continuously compounded annual return for Astra.\n\nSolution:\n\nFour daily return observations are far too few to estimate expected returns. Further, the variability in the daily returns overwhelms any information about expected return in a series this short.\n\n• Identify the probability distribution for Astra share prices if continuously compounded daily returns follow the normal distribution.\n\nSolution:\n\nAstra share prices should follow the lognormal distribution if the continuously compounded daily returns on Astra shares follow the normal distribution.",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return > Volatility of Share Price",
+    "chunkIndex": 23,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ibution if the continuously compounded daily returns on Astra shares follow the normal distribution.\n\nWe have shown that the distribution of stock price is lognormal, given certain assumptions. Earlier we gave bullet-point expressions for the mean and variance of a lognormal random variable. In the context of a stock price, the  $μ^^ and σ^^^2$  in these expressions would refer to the mean and variance of the T horizon, not the one-period, continuously compounded returns compatible with the horizon of PT.",
+    "sectionPath": "Learning Outcome > 2.2. Continuously Compounded Rates of Return > Volatility of Share Price",
+    "chunkIndex": 24,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe Monte Carlo simulation and explain how it can be used in investment applications\nAfter gaining an understanding of probability distributions used to characterize asset prices and asset returns, we explore a technique called Monte Carlo simulation in which probability distributions play an integral role. A characteristic of Monte Carlo simulation is the generation of a very large number of random samples from a specified probability distribution or distributions to obtain the likelihood of a range of results.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "specified probability distribution or distributions to obtain the likelihood of a range of results.\n\nMonte Carlo simulation is widely used to estimate risk and return in investment applications. In this setting, we simulate the portfolio’s profit and loss performance for a specified time horizon, either on an asset-by-asset basis or an aggregate, portfolio basis. Repeated trials within the simulation, each trial involving a draw of random observations from a probability distribution, produce a simulated frequency distribution of portfolio returns from which performance and risk measures are derived.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ed frequency distribution of portfolio returns from which performance and risk measures are derived.\n\nAnother important use of Monte Carlo simulation in investments is as a tool for valuing complex securities for which no analytic pricing formula is available. For other securities, such as mortgage-backed securities with complex embedded options, Monte Carlo simulation is also an important modeling resource. Because we control the assumptions when we carry out a simulation, we can run a model for valuing such securities through a Monte Carlo simulation to examine the model’s sensitivity to a change in key assumptions.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "through a Monte Carlo simulation to examine the model’s sensitivity to a change in key assumptions.\n\nTo understand the technique of Monte Carlo simulation, we present the process as a series of steps; these can be viewed as providing an overview rather than a detailed recipe for implementing a Monte Carlo simulation in its many varied applications.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "er than a detailed recipe for implementing a Monte Carlo simulation in its many varied applications.\n\nTo illustrate the steps, we use Monte Carlo simulation to value an option, contingent claim, whose value is based on some other underlying security. For this option, no analytic pricing formula is available. For our purposes, the value of this contingent claim (an Asian option), equals the difference between the underlying stock price at that maturity and the average stock price during the life of the contingent claim or USD 0, whichever is greater. For instance, if the final underlying stock price is USD 34 and the average value over the life of the claim is USD 31, the value of the contingent claim at its maturity is USD 3 (the greater of USD 34 – USD 31 = USD 3 and USD 0).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "of the contingent claim at its maturity is USD 3 (the greater of USD 34 – USD 31 = USD 3 and USD 0).\n\nAssume that the maturity of the claim is one year from today; we will simulate stock prices in monthly steps over the next 12 months and will generate 1,000 scenarios to value this claim. The payoff diagram of this contingent claim security is depicted in Panel A of Exhibit 4, a histogram of simulated average and final stock prices is shown in Panel B, and a histogram of simulated payoffs of the contingent claim is presented in Panel C.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "wn in Panel B, and a histogram of simulated payoffs of the contingent claim is presented in Panel C.\n\nThe payoff diagram (Panel A) is a snapshot of the contingent claim at maturity. If the stock’s final price is less than or equal to its average over the life of the contingent claim, then the payoff would be zero. However, if the final price exceeds the average price, the payoff is equal to this difference. Panel B shows histograms of the simulated final and average stock prices. Note that the simulated final price distribution is wider than the simulated average price distribution. Also, note that the contingent claim’s value depends on the difference between the final and average stock prices, which cannot be directly inferred from these histograms.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "between the final and average stock prices, which cannot be directly inferred from these histograms.\n\n[Figure: Exhibit 4: Payoff Diagram, Histogram of Simulated Average, and Final Stock Prices,\n               and Histogram of Simulated Payoffs for Contingent Claim]\n [Figure: Graph one showing potential gains. Graph two offers insight into price distribution based on trials. Graph three depicts payoff range and frequency from trials.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "to price distribution based on trials. Graph three depicts payoff range and frequency from trials.]\n\nExpand / Collapse Extended DescriptionGraph one: Contingent claim payoff diagram displays \"final price minus average price\" versus payoff in U S D. Curve starts rising at zero, showing potential gains. Graph two: Histogram shows simulated \"average\" and \"final stock price\" vs. trial count. Offers insight into price distribution based on trials. Graph three: Histogram presents simulated \"contingent claim payoffs\" vs. trial count. Depicts payoff range and frequency from trials.Finally, Panel C shows the histogram of the contingent claim’s simulated payoffs. In 654 of 1,000 total trials, the final stock price was less than or equal to the average price, so in 65.4 percent of the trials the contingent claim paid off zero. In the remaining 34.6 percent of the trials, however, the claim paid the positive difference between the final and average prices, with the maximum payoff being USD 11.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "the positive difference between the final and average prices, with the maximum payoff being USD 11.\n\nThe process flowchart in Exhibit 5 shows the steps for implementing the Monte Carlo simulation for valuing this contingent claim. Steps 1 through 3 of the process describe specifying the simulation; Steps 4 through 6 describe running the simulation.\n\n[Figure: Exhibit 5: Steps in Implementing the Monte Carlo Simulation]\n [Figure: Six steps for implementing the Monte Carlo simulation for valuing the contingent claim. Step 1 through step 3 correspond to specifying the simulation while as step 3 to step 6 correspond to running the simulation over the specified number of trials.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "hile as step 3 to step 6 correspond to running the simulation over the specified number of trials.]\n\nExpand / Collapse Extended DescriptionStep 1 is to specify the quantity of interest in terms of underlying variables. Step 2 is to specify a time grid split into number of sub-periods equal to K. Step 3 is to specify the method for generating the data used in the simulation. In step 4, simulated values are used to produce stock prices. Step 5 involves calculating the average stock price and the value of the contingent claim. Step 6 involves iteration of steps 4 and 5 over the required number of trials.The mechanics of implementing the Monte Carlo simulation for valuing the contingent claim using the six-step process are described as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "rlo simulation for valuing the contingent claim using the six-step process are described as follows:\n\n• Specify the quantity of interest in terms of underlying variables. The quantity of interest is the contingent claim value, and the underlying variable is the stock price. Then, specify the starting value(s) of the underlying variable(s).\n\nWe use CiT to represent the value of the claim at maturity, T. The subscript i in CiT indicates that CiT is a value resulting from the ith simulation trial, each simulation trial involving a drawing of random values (an iteration of Step 4).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "mulation trial, each simulation trial involving a drawing of random values (an iteration of Step 4).\n\n• Specify a time grid. Take the horizon in terms of calendar time and split it into a number of subperiods—say, K in total. Calendar time divided by the number of subperiods, K, is the time increment, Δt. In our example, calendar time is one year and K is 12, so Δt equals one month.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "e time increment, Δt. In our example, calendar time is one year and K is 12, so Δt equals one month.\n\n• Specify the method for generating the data used in the simulation. This step will require that distributional assumptions be made for the key risk factors that drive the underlying variables. For example, stock price is the underlying variable for the contingent claim, so we need a model for stock price movement, effectively a period return. We choose the following model for changes in stock price, where Zk stands for the standard normal random variable:\n\nΔStock price = (μ × Prior stock price × Δt) + (σ × Prior stock price × Zk).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "normal random variable:\n\nΔStock price = (μ × Prior stock price × Δt) + (σ × Prior stock price × Zk).\n\nThe term Zk is the key risk factor in the simulation. Through our choice of μ (mean) and σ (standard deviation), we control the distribution of the stock price variable. Although this example has one key risk factor, a given simulation may have multiple key risk factors.\n\nThen, using a computer program or spreadsheet function, draw K random values of each risk factor. In our example, the spreadsheet function would produce a draw of K (= 12) values of the standard normal variable Zk: Z1, Z2, Z3, . . ., ZK. We will discuss generating standard normal random numbers (or, in fact, random numbers with any kind of distribution) after describing the sequence of simulation steps.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ct, random numbers with any kind of distribution) after describing the sequence of simulation steps.\n\n• Use the simulated values to produce stock prices used to value the contingent claim. This step will convert the standard normal random numbers generated in Step 3 into stock price changes (ΔStock price) by using the model of stock price dynamics from Step 3. The result is K observations on possible changes in stock price over the K subperiods (remember, K = 12). An additional calculation is needed to convert those changes into a sequence of K stock prices, with the initial stock price as the starting value over the K subperiods. This is an important step: we rely on the distributional assumptions of the Monte Carlo simulation to randomly create a very large number of stock price processes.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "tions of the Monte Carlo simulation to randomly create a very large number of stock price processes.\n\n• Calculate the average stock price and the value of the contingent claim. This calculation produces the average stock price during the life of the contingent claim (the sum of K stock prices divided by K). Then, compute the value of the contingent claim at maturity, CiT, and then calculate its present value, Ci0, by discounting this terminal value using an appropriate interest rate as of today. (The subscript i in Ci0 stands for the ith simulation trial, as it does in CiT.) We have now completed one simulation trial.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "stands for the ith simulation trial, as it does in CiT.) We have now completed one simulation trial.\n\n• Repeat steps 4 and 5 over the required number of trials. Iteratively, go back to Step 4 until the specified number of trials, I, is completed. Finally, produce summary values and statistics for the simulation. The quantity of interest in our example is the mean value of Ci0 for the total number of simulation trials (I = 1,000). This mean value is the Monte Carlo estimate of the value of our contingent claim.\n\nIn Example 2, we continue with the application of Monte Carlo simulation to value another type of contingent claim.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "A standard lookback contingent claim on a stock has a value at maturity equal to (Value of the stock at maturity − Minimum value of stock during the life of the claim prior to maturity) or USD 0, whichever is greater. If the minimum value reached prior to maturity was USD 20.11 and the value of the stock at maturity is USD 23, for example, the contingent claim is worth USD 23 – USD 20.11 = USD 2.89.\n\nHow might you use Monte Carlo simulation in valuing a lookback contingent claim?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Valuing a Lookback Contingent Claim Using Monte Carlo Simulation",
+    "chunkIndex": 43,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "D 2.89.\n\nHow might you use Monte Carlo simulation in valuing a lookback contingent claim?\n\nSolution:\n\nWe previously described how to use Monte Carlo simulation to value a certain type of contingent claim. Just as we can calculate the average value of the stock over a simulation trial to value that claim, for a lookback contingent claim, we can also calculate the minimum value of the stock over a simulation trial. Then, for a given simulation trial, we can calculate the terminal value of the claim, given the minimum value of the stock for the simulation trial. We can then discount this terminal value back to the present to get the value of the claim today (t = 0). The average of these t = 0 values over all simulation trials is the Monte Carlo simulated value of the lookback contingent claim.",
+    "sectionPath": "Learning Outcome > Valuing a Lookback Contingent Claim Using Monte Carlo Simulation",
+    "chunkIndex": 44,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "lues over all simulation trials is the Monte Carlo simulated value of the lookback contingent claim.\n\nFinally, note that Monte Carlo simulation is a complement to analytical methods. It provides only statistical estimates, not exact results. Analytical methods, where available, provide more insight into cause-and-effect relationships. However, as financial product innovations proceed, the applications for Monte Carlo simulation in investment management continue to grow.\n\n[Figure: Question Set]\n\n• Define Monte Carlo simulation and explain its use in investment management.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Valuing a Lookback Contingent Claim Using Monte Carlo Simulation",
+    "chunkIndex": 45,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "stion Set]\n\n• Define Monte Carlo simulation and explain its use in investment management.\n\nSolution:\n\nA Monte Carlo simulation generates of a large number of random samples from a specified probability distribution (or distributions) to represent the role of risk in the system. Monte Carlo simulation is widely used to estimate risk and return in investment applications. In this setting, we simulate the portfolio’s profit and loss performance for a specified time horizon. Repeated trials within the simulation produce a simulated frequency distribution of portfolio returns from which performance and risk measures are derived. Another important use of Monte Carlo simulation in investments is as a tool for valuing complex securities for which no analytic pricing formula is available. It is also an important modeling resource for securities with complex embedded options.",
+    "sectionPath": "Learning Outcome > Valuing a Lookback Contingent Claim Using Monte Carlo Simulation",
+    "chunkIndex": 46,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "s available. It is also an important modeling resource for securities with complex embedded options.\n\n• Compared with analytical methods, what are the strengths and weaknesses of using Monte Carlo simulation for valuing securities?\n\nSolution:\n\n• Strengths: Monte Carlo simulation can be used to price complex securities for which no analytic expression is available, particularly European-style options.\n\n• Weaknesses: Monte Carlo simulation provides only statistical estimates, not exact results. Analytic methods, when available, provide more insight into cause-and-effect relationships than does Monte Carlo simulation.\n\n• A Monte Carlo simulation can be used to:\n\n• directly provide precise valuations of call options.\n\n• simulate a process from historical records of returns.",
+    "sectionPath": "Learning Outcome > Valuing a Lookback Contingent Claim Using Monte Carlo Simulation",
+    "chunkIndex": 47,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "rovide precise valuations of call options.\n\n• simulate a process from historical records of returns.\n\n• test the sensitivity of a model to changes in assumptions—for example, on distributions of key variables.\n\nSolution:\n\nC is correct. A characteristic feature of Monte Carlo simulation is the generation of a large number of random samples from a specified probability distribution or distributions to represent the role of risk in the system. Therefore, it is very useful for investigating the sensitivity of a model to changes in assumptions—for example, on distributions of key variables.\n\n• A limitation of Monte Carlo simulation is:\n\n• its failure to do “what if” analysis.\n\n• that it requires historical records of returns.",
+    "sectionPath": "Learning Outcome > Valuing a Lookback Contingent Claim Using Monte Carlo Simulation",
+    "chunkIndex": 48,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "tion is:\n\n• its failure to do “what if” analysis.\n\n• that it requires historical records of returns.\n\n• its inability to independently specify cause-and-effect relationships.\n\nSolution:\n\nC is correct. Monte Carlo simulation is a complement to analytical methods. Monte Carlo simulation provides statistical estimates and not exact results. Analytical methods, when available, provide more insight into cause-and-effect relationships.",
+    "sectionPath": "Learning Outcome > Valuing a Lookback Contingent Claim Using Monte Carlo Simulation",
+    "chunkIndex": 49,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the use of bootstrap resampling in conducting a simulation based on observed data in investment applications\nEarlier, we demonstrated how to find the standard error of the sample mean, which can be computed based on the central limit theorem. We now introduce a computational tool called resampling, which repeatedly draws samples from the original observed data sample for the statistical inference of population parameters. Bootstrap, one of the most popular resampling methods, uses computer simulation for statistical inference without using an analytical formula such as a z-statistic or t-statistic.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "for statistical inference without using an analytical formula such as a z-statistic or t-statistic.\n\nThe idea behind bootstrap is to mimic the process of performing random sampling from a population to construct the sampling distribution. The difference lies in the fact that we have no knowledge of what the population looks like, except for a sample with size n drawn from the population. Because a random sample offers a good representation of the population, we can simulate sampling from the population by sampling from the observed sample. In other words, the bootstrap mimics the process by treating the randomly drawn sample as if it were the population.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "the bootstrap mimics the process by treating the randomly drawn sample as if it were the population.\n\nBoth the bootstrap and the Monte Carlo simulation build on repetitive sampling. Bootstrapping resamples a dataset as the true population, and infers from the sampling statistical distribution parameter values (i.e., mean, variance, skewness, and kurtosis) for the population. Monte Carlo simulation builds on generating random data with certain known statistical distribution of parameter values.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "on builds on generating random data with certain known statistical distribution of parameter values.\n\nThe right-hand side of Exhibit 6 illustrates the process. In bootstrap, we repeatedly draw samples from the original sample, and each resample is of the same size as the original sample. Note that each item drawn is replaced for the next draw (i.e., the identical element is put back into the group so that it can be drawn more than once). Although some items may appear several times in the resamples, other items may not appear at all.\n\n[Figure: Exhibit 6: Bootstrap Resampling]\n [Figure: Depiction of bootstrap sampling distribution vs true sampling distribution. The steps involve collection of samples and then making an estimate.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "s true sampling distribution. The steps involve collection of samples and then making an estimate.]\n\nThe mechanics of implementing the simulation for valuing the contingent claim used in the previous lesson using the bootstrap differ only in the source of the random variable used. Instead of being drawn from a probability distribution, under bootstrapping, the random variable is drawn from the sample as described in the discussion related to Exhibit 6. Exhibit 7 shows the steps for the bootstrap process highlighting the differences between the bootstrap process and the Monte Carlo simulation from Exhibit 6.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ighting the differences between the bootstrap process and the Monte Carlo simulation from Exhibit 6.\n\n[Figure: Exhibit 7: Steps in Implementing Simulation using Bootstrapping]\n [Figure: A flow chart diagram that compares the steps of a simulation process and a bootstrap simulation process. The diagram has two columns, one for each process.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ion process and a bootstrap simulation process. The diagram has two columns, one for each process.]\n\nExpand / Collapse Extended DescriptionThe simulation process has six steps, such as specifying the simulation, the contingent claim, and the quantity of interest. The bootstrap simulation process has two steps, such as specifying the observed empirical distribution, resampling from it, and calculating the summary statistics. The diagram shows how the bootstrap simulation process is based on the empirical distribution obtained from the simulation process.The steps in using bootstrap to simulate the contingent claim are then (with the first two steps and the last three steps) the same for bootstrapping as they are for the Monte Carlo simulation:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "eps and the last three steps) the same for bootstrapping as they are for the Monte Carlo simulation:\n\n• Specify the quantity of interest in terms of underlying variables. The quantity of interest is the contingent claim value, and the underlying variable is the stock price. Then, specify the starting value(s) of the underlying variable(s).\n\nWe use CiT to represent the value of the claim at maturity, T. The subscript i in CiT indicates that CiT is a value resulting from the ith simulation trial, each simulation trial involving a drawing of random values (an iteration of Step 4).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "mulation trial, each simulation trial involving a drawing of random values (an iteration of Step 4).\n\n• Specify a time grid that is consistent with the periodicity of the sample observations. Take the horizon in terms of calendar time and split it into a number of subperiods—say, K in total. Calendar time divided by the number of subperiods, K, is the time increment, Δt. In the example, calendar time was one year, and K is 12, so Δt equals one month.\n\n• Specify the method for generating the data used in the simulation. In our example, stock price is the underlying variable for the contingent claim, so we use the observed changes in stock price as our empirical distribution. We use the observed historical behavior of stock price processes: price changes or price returns.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "n. We use the observed historical behavior of stock price processes: price changes or price returns.\n\n• Use the simulated values to produce stock prices used to value the contingent claim. Using a computer program or spreadsheet function, draw K random values of stock process from the empirical distribution using the bootstrap procedure. Then, convert the stock price changes (ΔStock price) from Step 3 into the stock price dynamics. The calculation is necessary to convert those changes into a sequence of K stock prices, with the initial stock price as the starting value over the K subperiods. This is an important step: we rely on the distribution of the bootstrapped trials drawn from observed, historical stock price processes.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "n the distribution of the bootstrapped trials drawn from observed, historical stock price processes.\n\n• Calculate the average stock price and the value of the contingent claim. Another calculation produces the average stock price during the life of the contingent claim (the sum of K stock prices divided by K). Then, compute the value of the contingent claim at maturity, CiT, and then calculate its present value, Ci0, by discounting this terminal value using an appropriate interest rate as of today. (The subscript i in Ci0 stands for the ith simulation trial, as it does in CiT.) We have now completed one simulation trial.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "stands for the ith simulation trial, as it does in CiT.) We have now completed one simulation trial.\n\n• Repeat steps 4 and 5 over the required number of trials. Iteratively, go back to Step 4 until the specified number of trials, I, is completed. Finally, produce summary values and statistics for the simulation. The quantity of interest in our example is the mean value of Ci0 for the total number of bootstrapping runs (I = 1,000). This mean value is the bootstrap estimate of the value of our contingent claim based on the observed empirical distribution.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "ootstrap estimate of the value of our contingent claim based on the observed empirical distribution.\n\nAgain, note that bootstrap simulation is a complement to analytical methods. It provides only statistical estimates based on the empirical distribution created by the bootstrapping process from observed, historical prices and price processes; these are not exact results. Analytical methods, where available, provide more insight into cause-and-effect relationships.\n\n[Figure: Question Set]\nWhat are the main strengths and weaknesses of bootstrapping?\n\nSolution:\n\nStrengths:\n\n• Bootstrapping is simple to perform.\n\n• Bootstrapping offers a good representation of the statistical features of the population and can simulate sampling from the population by sampling from the observed sample.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  },
+  {
+    "text": "f the population and can simulate sampling from the population by sampling from the observed sample.\n\nWeaknesses:\n\n• Bootstrapping provides only statistical estimates, not exact results.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 63,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods"
+  }
+]

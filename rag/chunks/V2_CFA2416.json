@@ -1,0 +1,542 @@
+[
+  {
+    "text": "The foreign exchange market facilitates international currency and trade flows, and it is important to understand how currency exchange rates are calculated. Market participants can also derive cross-rates to expand trading opportunities by determining quotes for currencies not directly traded. Understanding the concept of arbitrage relationships in the foreign exchange market provides a basis for understanding the interrelationships between four key market inputs. Global entities trade currencies for a wide variety of purposes and understanding the relationships between the market factors affecting spot and forward rates is crucial. These interactions are reinforced by the calculations in the second lesson.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "actions are reinforced by the calculations in the second lesson.\n\n[Figure: Learning Module Overview]\n\n• An exchange rate between two currencies that are not expressly quoted on the market is known as a cross-rate and can be calculated using conventional currency quotes.\n\n• Three conventional currency market quotes can be used with one inversion to calculate a cross-rate.\n\n• Discrepancies in exchange rates can create arbitrage opportunities but they are rare due to market efficiencies.\n\n• The premium of a forward exchange rate over a spot rate is quoted in terms of forward points, which are also called swap points.\n\n• Forward rates are directly proportional to currency spot rates, the interest rate differential, and the maturity of the forward contract.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "al to currency spot rates, the interest rate differential, and the maturity of the forward contract.\n\n• As a result of the interrelationship among these four variables, any variable can be calculated by using the other three as inputs.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret currency cross-rates\nGlobal currencies are bought, sold, and exchanged in the foreign exchange (FX) market. In this decentralized market, participants trade currencies utilizing exchange rates, which typically reflect an efficient market. This section will cover the use of cross exchange rate relationships (cross-rates) to calculate exchange rates between two currencies using a third currency. It also will introduce calculations used in the FX market to trade currencies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 3,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "ing a third currency. It also will introduce calculations used in the FX market to trade currencies.\n\nGiven two exchange rates involving three currencies, it is possible to back out the cross-rate. For example, as we have seen in a prior lesson, the FX market convention is to quote the exchange rate between the US dollar and the euro as euro–dollar (USD/EUR). The FX market also quotes the exchange rate between the Canadian dollar and US dollar as dollar–Canada (CAD/USD). Given these two exchange rates, it is possible to back out the cross-rate between the euro and the Canadian dollar, which according to market convention is quoted as euro–Canada (CAD/EUR). This calculation is shown as follows:\n\n $(CAD)/(USD) × (USD)/(EUR) = (CAD)/(USD) × (USD)/(EUR) = (CAD)/(EUR) .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 4,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "tion is shown as follows:\n\n $(CAD)/(USD) × (USD)/(EUR) = (CAD)/(USD) × (USD)/(EUR) = (CAD)/(EUR) .$\n\nHence, to get a euro–Canada (CAD/EUR) quote, we must multiply the dollar–Canada (CAD/USD) quote by the euro–dollar (USD/EUR) quote. For example, assume the exchange rate for dollar–Canada is 1.3020 and the exchange rate for euro–dollar is 1.1701. Using these spot exchange rates, the euro–Canada cross-rate equals:\n\n1.3020 × 1.1701 = 1.5235 CAD per EUR.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 5,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "these spot exchange rates, the euro–Canada cross-rate equals:\n\n1.3020 × 1.1701 = 1.5235 CAD per EUR.\n\nThe professional FX market does not use the convention of direct or indirect quotes because these conventions depend on one’s location to determine the domestic versus foreign currencies. Instead, the market uses rate quotes on defined conventional currency pairs. Sometimes, to get a cross-rate using several currency quotes, it is necessary to invert a quote to get an intermediary currency that can be canceled out in the equation to obtain the cross-rate. For example, to get a Canada–yen (JPY/CAD) quote, one typically uses the dollar–Canada (CAD/USD) rate and dollar–yen (JPY/USD) rate, which are the market conventions. This Canada–yen calculation requires that the dollar–Canada rate (CAD/USD) be inverted to a Canada–dollar (USD/CAD) quote for the calculations to work, as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "e (CAD/USD) be inverted to a Canada–dollar (USD/CAD) quote for the calculations to work, as follows:\n\n $((CAD)/(USD))^− 1 × (JPY)/(USD) = (USD)/(CAD) × (JPY)/(USD) = (USD)/(CAD) × (JPY)/(USD) = (JPY)/(CAD) .$ \n\nHence, to get a Canada–yen (JPY/CAD) quote, we must first invert the dollar–Canada (CAD/USD) quote before multiplying by the dollar–yen (JPY/USD) quote. Market quotes for most currencies are quoted to four decimal places; however, the Japanese yen exchange rate is quoted to two decimal places. For example, assume that we have spot exchange rates of 1.3020 for dollar–Canada (CAD/USD) and 111.94 for dollar–yen (JPY/USD). The dollar–Canada rate of 1.3020 inverts to 0.7680; multiplying this value by the dollar–yen quote of 111.94 gives the following Canada–yen quote:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "7680; multiplying this value by the dollar–yen quote of 111.94 gives the following Canada–yen quote:\n\n0.7680 × 111.94 = 85.97 JPY per CAD.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "llar–yen quote of 111.94 gives the following Canada–yen quote:\n\n0.7680 × 111.94 = 85.97 JPY per CAD.\n\nMarket participants asking for a quote in a cross-rate currency pair typically will not need to do this calculation themselves: Either the dealer or the electronic trading platform will provide a quote in the specified currency pair. (For example, a client asking for a quote in Canada–yen will receive that quote from the dealer; he will not be given separate dollar–Canada and dollar–yen quotes to do the calculation.) Dealers providing the quotes often have to do this calculation themselves if only because the dollar–Canada and dollar–yen currency pairs often trade on different trading desks and involve different traders. Electronic dealing machines used in both the interbank market and bank-to-client markets often provide this mathematical operation to calculate cross-rates automatically.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "-to-client markets often provide this mathematical operation to calculate cross-rates automatically.\n\nBecause market participants can receive both a cross-rate quote (e.g., Canada–yen) as well as the component underlying exchange rate quotes (e.g., dollar–Canada and dollar–yen), these cross-rate quotes must be consistent with the previous equation; otherwise, the market will arbitrage the mispricing. Extending our example, we calculate a Canada–yen (JPY/CAD) rate of 85.97 based on underlying dollar–Canada (CAD/USD) and dollar–yen (JPY/USD) rates of 1.3020 and 111.94, respectively. Now suppose that at the same time a misguided dealer quotes a Canada–yen rate of 86.20. This is a different price in Canada–yen for an identical service—that is, converting yen into Canadian dollars. Hence, any trader could buy CAD1 at the lower price of JPY85.97and then turn around and sell CAD1 at JPY86.20 (recall our earlier discussion of how price and base currencies are defined). The riskless arbitrage profit is JPY0.23 per CAD1. The arbitrage—called triangular arbitrage (we use “tri-” because it involves three currencies—would continue until the price discrepancy was removed.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "“tri-” because it involves three currencies—would continue until the price discrepancy was removed.\n\nIn reality, however, these discrepancies in cross-rates rarely occur because both human traders and automatic trading algorithms are constantly on alert for any pricing inefficiencies. In practice, and for the purposes of this lesson, we can consider cross-rates as being consistent with their underlying exchange rate quotes and can assume that given any two exchange rates involving three currencies, we can back out the third cross-rate.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "A research report produced by a dealer includes the following spot rate quotes:\n\n| Currency | Spot Rate | Expected Spot Rate in One Year |\n| --- | --- | --- |\n| USD/EUR | 1.1701 | 1.1619 |\n| CHF/USD | 0.9900 | 0.9866 |\n| USD/GBP | 1.3118 | 1.3066 |\n\n• The spot CHF/EUR cross-rate is closest to: \n\n• 0.8461.\n\n• 0.8546.\n\n• 1.1584.\n\nSolution:\n\nC is correct:\n\n $(CHF)/(EUR) = (USD)/(EUR) × (CHF)/(USD) = 1.1701 × 0.9900 = 1.1584$ \n\n• The spot GBP/EUR cross-rate is closest to: \n\n• 0.8920.\n\n• 1.1211.\n\n• 1.4653.\n\nSolution:\n\nA is correct:\n\n $(GBP)/(EUR) = (USD)/(EUR) × ((USD)/(GBP))^− 1 = (USD)/(EUR) × (GBP)/(USD) = (1.1701)/(1.3118) = 0.8920$ \n\n• Based on the research report, the euro is expected to appreciate by how much against the US dollar over the next year? \n\n• –0.7 percent\n\n• +0.7 percent",
+    "sectionPath": "Learning Outcome > Cross-Rates and Percentage Changes",
+    "chunkIndex": 12,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "to appreciate by how much against the US dollar over the next year? \n\n• –0.7 percent\n\n• +0.7 percent\n\n• +1.0 percent\n\nSolution:\n\nA is correct. The euro is the base currency in the USD/EUR quote, and the expected decrease in the USD/EUR rate indicates that the euro is depreciating. In one year, it will cost less, in US dollars, to buy one euro. Mathematically:\n\n $(1.1619)/(1.1701) − 1 = − 0.7 %$ \n\n• Based on the research report, how much is the US dollar expected to appreciate against the British pound sterling over the next year? \n\n• +0.6 percent\n\n• –0.4 percent\n\n• +0.4 percent\n\nSolution:",
+    "sectionPath": "Learning Outcome > Cross-Rates and Percentage Changes",
+    "chunkIndex": 13,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "itish pound sterling over the next year? \n\n• +0.6 percent\n\n• –0.4 percent\n\n• +0.4 percent\n\nSolution:\n\nC is correct. The British pound is the base currency in the USD/GBP quote, and the expected decrease in the USD/GBP rate means that the British pound is expected to depreciate against the US dollar. Or equivalently, the US dollar is expected to appreciate against the British pound. Mathematically:\n\n $((1.3066)/(1.3118))^− 1 − 1 = (1.3118)/(1.3066) − 1 = + 0.4 %$ \n\n• Over the next year, the Swiss franc is expected to: \n\n• depreciate against the British pound.\n\n• depreciate against the euro.\n\n• appreciate against the British pound, euro, and US dollar.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Cross-Rates and Percentage Changes",
+    "chunkIndex": 14,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "epreciate against the euro.\n\n• appreciate against the British pound, euro, and US dollar.\n\nSolution:\n\nC is correct: Because the question does not require calculating the magnitude of the appreciation or depreciation, we can use the Swiss franc as either the price currency or the base currency. In this case, it is easier to use the Swiss franc as the price currency. CHF/USD is expected to decline from 0.9900 to 0.9866, so the Swiss franc is expected to be stronger (i.e., it should appreciate against the US dollar). CHF/EUR is currently 1.1584 (see the solution to problem 1) and is expected to be 1.1463 (= 0.9866 × 1.1619), so the Swiss franc is expected to appreciate against the euro. CHF/GBP is currently 1.2987 (= 0.9900 × 1.3118) and is expected to be 1.2891 (= 0.9866 × 1.3066), so the Swiss franc is also expected to appreciate against the British pound.",
+    "sectionPath": "Learning Outcome > Cross-Rates and Percentage Changes",
+    "chunkIndex": 15,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "91 (= 0.9866 × 1.3066), so the Swiss franc is also expected to appreciate against the British pound.\n\nAlternatively, we can derive this answer intuitively. According to the research report, the CHF/USD rate is expected to decline: That is, the US dollar is expected to depreciate against the Swiss franc, or alternatively, the Swiss franc is expected to appreciate against the US dollar. The USD/EUR and USD/GBP rates are also decreasing, meaning that the euro and British pound are expected to depreciate against the US dollar, or alternatively, the US dollar is expected to appreciate against the euro and British pound. If the Swiss franc is expected to appreciate against the US dollar and the US dollar is expected to appreciate against both the euro and British pound, it follows that the Swiss franc is expected to appreciate against both the euro and British pound.",
+    "sectionPath": "Learning Outcome > Cross-Rates and Percentage Changes",
+    "chunkIndex": 16,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": ", it follows that the Swiss franc is expected to appreciate against both the euro and British pound.\n\n• Based on the research report, which of the following lists the three currencies from strongest to weakest over the next year? \n\n• US dollar, British pound, euro\n\n• US dollar, euro, British pound\n\n• Euro, US dollar, British pound\n\nSolution:\n\nA is correct. USD/EUR is expected to decline from 1.1701 to 1.1619, while USD/GBP is expected to decline from 1.3118 to 1.3066. So, the US dollar is expected to be stronger than both the euro and British pound. GBP/EUR is currently 0.8920 [= (1.3118)–1 × 1.1701] and is expected to be 0.8893 [= (1.3066)–1 × 1.1619], so the British pound is expected to be stronger than the euro.",
+    "sectionPath": "Learning Outcome > Cross-Rates and Percentage Changes",
+    "chunkIndex": 17,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "to be 0.8893 [= (1.3066)–1 × 1.1619], so the British pound is expected to be stronger than the euro.\n\n• Based on the research report, which of the following lists the three currencies in order of appreciating the most to appreciating the least (in percentage terms) against the US dollar over the next year? \n\n• British pound, Swiss franc, euro\n\n• Swiss franc, British pound, euro\n\n• Euro, Swiss franc, British pound\n\nSolution:",
+    "sectionPath": "Learning Outcome > Cross-Rates and Percentage Changes",
+    "chunkIndex": 18,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "Swiss franc, euro\n\n• Swiss franc, British pound, euro\n\n• Euro, Swiss franc, British pound\n\nSolution:\n\nB is correct. The USD/EUR rate depreciates by –0.7 percent (= [1.1619/1.1701] – 1), which is the depreciation of the base currency euro against the US dollar. The USD/GBP rate declines –0.4 percent (= [1.3066/1.3118] – 1), which is the depreciation of the British pound against the US dollar. Inverting the CHF/USD rate to a USD/CHF convention shows that the base currency Swiss franc appreciates by +0.35 percent against the US dollar (= [1.0136/1.0101] – 1).",
+    "sectionPath": "Learning Outcome > Cross-Rates and Percentage Changes",
+    "chunkIndex": 19,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the arbitrage relationship between spot and forward exchange rates and interest rates, calculate a forward rate using points or in percentage terms, and interpret a forward discount or premium\nThis lesson continues the previous discussion of the FX market by considering the interactions between spot and forward rates, interest rates, and maturities, which exist because of arbitrage relationships. The relationships among these four factors are maintained because of market efficiencies, and any one factor can be determined using the other three as inputs. In addition, this lesson covers the methods of calculating forward rates in point and percentage terms as well as forward discounts and premiums for these rate relationships.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "n point and percentage terms as well as forward discounts and premiums for these rate relationships.\n\nIn professional FX markets, forward exchange rates typically are quoted in terms of points (also sometimes referred to as “pips”). The points on a forward rate quote are simply the difference between the forward exchange rate quote and the spot exchange rate quote, with the points scaled so that they can be related to the last decimal in the spot quote. When the forward rate is higher than the spot rate, the points are positive and the base currency is said to be trading at a forward premium. Conversely, if the forward rate is less than the spot rate, the points (forward rate minus spot rate) are negative and the base currency is said to be trading at a forward discount. Of course, if the base currency is trading at a forward premium, then the price currency is trading at a forward discount, and vice versa.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "ding at a forward premium, then the price currency is trading at a forward discount, and vice versa.\n\nThis can best be explained by means of an example. Assume the spot euro–dollar exchange rate (USD/EUR) is 1.15885 and the one-year forward rate is 1.19532. Hence, the forward rate is trading at a premium to the spot rate (the forward rate is larger than the spot rate) and the one-year forward points are quoted as +364.7. This +364.7 comes from the following calculation:\n\n1.19532 – 1.15885 = +0.03647.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "e quoted as +364.7. This +364.7 comes from the following calculation:\n\n1.19532 – 1.15885 = +0.03647.\n\nRecall that most non-yen exchange rates are quoted to four decimal places. In this case, we would scale up by four decimal places (multiply by 10,000) so that this +0.03647 would be represented as +364.7 points. Notice that the points are scaled to the size of the last digit in the spot exchange rate quote—usually the fourth decimal place. Notice as well that points typically are quoted to one (or more) decimal places, meaning that the forward rate will typically be quoted to five or more decimal places. The exception among the major currencies is the yen, which is typically quoted to two decimal places for spot rates. Here, forward points are scaled up by two decimal places—the last digit in the spot rate quote—by multiplying the difference between forward and spot rates by 100.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "st digit in the spot rate quote—by multiplying the difference between forward and spot rates by 100.\n\nTypically, quotes for forward rates are shown as the number of forward points at each maturity, the time between spot settlement and the settlement of the forward contract. These forward points are also called swap points because an FX swap consists of simultaneous spot and forward transactions. In our example, a trader would have faced a spot rate and forward points in the euro–dollar (USD/EUR) currency pair similar to those in Exhibit 1,\n\n[Figure: Exhibit 1: Sample Spot and Forward Quotes]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "R) currency pair similar to those in Exhibit 1,\n\n[Figure: Exhibit 1: Sample Spot and Forward Quotes]\n\n| Maturity | Spot Rate or Forward Points |\n| --- | --- |\n| Spot | 1.15885 |\n| One week | +5.6 |\n| One month | +27.1 |\n| Three months | +80.9 |\n| Six months | +175.6 |\n| Twelve months | +364.7 |\nNotice that the absolute number of points generally increases with maturity. This is because the number of points is proportional to the yield differential between the two countries (the Eurozone and the United States, in this case) scaled by the term to maturity. Given the interest rate differential, the longer the term to maturity, the greater the absolute number of forward points. Similarly, given the term to maturity, a wider interest rate differential implies a greater absolute number of forward points. (This relationship will be explained and demonstrated in more detail later in this lesson.)",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "points. (This relationship will be explained and demonstrated in more detail later in this lesson.)\n\nTo convert any of these quoted forward points into a forward rate, one would divide the number of points by 10,000 (to scale down to the fourth decimal place, the last decimal place in the spot quote) and then add the result to the spot exchange rate quote. (As mentioned previously, exchange rates for the Japanese yen, such as the JPY/USD exchange rate, are quoted to two decimal places only, so forward points for the dollar–yen currency pair are divided by 100.) For example, using the data in Exhibit 1 for USD/EUR, the three-month forward rate in this case would be as follows:\n\n $1.15885 + ((+ 80.9)/(10,000)) = 1.15885 + 0.00809 = 1.16694$  .",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "in this case would be as follows:\n\n $1.15885 + ((+ 80.9)/(10,000)) = 1.15885 + 0.00809 = 1.16694$  .\n\nOccasionally, one will see the forward rate or forward points represented as a percentage of the spot rate rather than as an absolute number of points. Continuing the previous example, the three-month forward rate for USD/EUR can be represented as follows:\n\n $(1.15885 + 0.00809)/(1.15885) − 1 = ((1.16694)/(1.15885)) − 1 = + 0.698 %$  .",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "esented as follows:\n\n $(1.15885 + 0.00809)/(1.15885) − 1 = ((1.16694)/(1.15885)) − 1 = + 0.698 %$  .\n\nThis shows that either the forward rate or the forward points can be used to calculate the percentage discount (or premium) in the forward market—in this case, +0.698 percent rounding to three decimal places. To convert a spot quote into a forward quote when the points are shown as a percentage, one simply multiplies the spot rate by one plus the percentage premium or discount:\n\n1.15885 × (1 + 0.698%) = 1.15885 × (1.0000 + 0.00698) ≈ 1.16694.\n\nNote that, rounded to the fifth decimal place, this is equal to our previous calculation. However, it is typically the case in professional FX markets that forward rates will be quoted in terms of pips rather than percentages.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "We now turn to the interaction between spot rates, forward rates, and interest rates and how their relationship is derived.  Forward exchange rates are based on an arbitrage relationship that equates the investment return on two alternative but equivalent investments.  Consider the case of an investor with funds to invest.  For simplicity, we will assume that one unit of the investor’s domestic currency will be invested for one period.  One alternative is to invest for one period at the domestic risk-free rate (rd); at the end of the period, the amount of funds held is equal to (1 + rd).  An alternative investment is to convert this one unit of domestic currency to foreign currency using the spot rate of Sf/d (number of units of foreign currency per one unit of domestic currency).",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 29,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "using the spot rate of Sf/d (number of units of foreign currency per one unit of domestic currency). This can be invested for one period at the foreign risk-free rate; at the end of the period, the investor would have Sf/d(1 + rf) units of foreign currency.  These funds must then be converted back to the investor’s domestic currency.  If the exchange rate to be used for this end-of-period conversion was pre-contracted at the start of the period (i. e. , a forward rate was used), it would eliminate any FX risk from converting at a future, unknown spot rate.  Given the assumed exchange rate convention (foreign/domestic), the investor would obtain (1/Ff/d) units of the domestic currency for each unit of foreign currency sold forward.",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 30,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "would obtain (1/Ff/d) units of the domestic currency for each unit of foreign currency sold forward. Note that this process of converting domestic funds in the spot FX market, investing at the foreign risk-free rate, and then converting back to the domestic currency with a forward rate is termed “swap financing.\n\nHence, we have two alternative investments—both are risk free because both are invested at risk-free interest rates and because any FX risk was eliminated (hedged) by using a forward rate. Because these two investments are equal in risk characteristics, they must have the same return. Bearing in mind that the currency quoting convention is the number of foreign currency units per single domestic unit (f/d), this relationship can be stated as follows:",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 31,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "f foreign currency units per single domestic unit (f/d), this relationship can be stated as follows:\n\n $(1 + r_d) = S_f / d (1 + r_f) ((1)/(F_f / d))$  .\n\nThis is an arbitrage relationship because it describes two alternative investments (one on either side of the equal sign) that should have equal returns. If they do not, a riskless arbitrage opportunity exists because an investor can sell short the investment with the lower return and invest the funds in the investment with the higher return; the difference between the two returns is pure profit. It is because of this arbitrage relationship that the all-in financing rate using swap financing is close to the domestic interest rate.",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 32,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "tionship that the all-in financing rate using swap financing is close to the domestic interest rate.\n\nThis formula is perhaps the easiest and most intuitive way to remember the formula for the forward rate because this formula is based directly on the underlying intuition (the arbitrage relationship of two alternative but equivalent investments, one on either side of the equal sign). Also, the right-hand side of the equation, for the hedged foreign investment alternative, is arranged in proper time sequence: (1) convert domestic to foreign currency; then (2) invest the foreign currency at the foreign interest rate; and finally (3) convert the foreign currency back to the domestic currency. Recall that this equation is based on an f/d exchange rate quoting convention. If the exchange rate data were presented in d/f form, one could either invert these quotes back to f/d form and use the previous equation or use the following equivalent equation:",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 33,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "hese quotes back to f/d form and use the previous equation or use the following equivalent equation:\n\n(1 + rd) = (1/Sd/f)(1 + rf)Fd/f.\n\nIf this latter equation were used, remember that forward and spot exchange rates are now being quoted on a d/f convention.\n\nThis arbitrage equation can be rearranged as needs require. For example, to get the formula for the forward rate, the previous equation can be restated as follows:\n\n $F_f / d = S_f / d ((1 + r_f)/(1 + r_d))$  .",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 34,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "te, the previous equation can be restated as follows:\n\n $F_f / d = S_f / d ((1 + r_f)/(1 + r_d))$  .\n\nGiven the spot exchange rate and the domestic and foreign risk-free interest rates, the forward rate is the value that completes this equation and eliminates any arbitrage opportunity. For example, let’s assume that the spot exchange rate (Sf/d) is 1.6535, the domestic 12-month risk-free rate is 3.50 percent, and the foreign 12-month risk-free rate is 5.00 percent. The 12-month forward rate (Ff/d) must then be equal to:\n\n $1.6535 ((1.0500)/(1.0350)) = 1.6775$  .",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 35,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": ". The 12-month forward rate (Ff/d) must then be equal to:\n\n $1.6535 ((1.0500)/(1.0350)) = 1.6775$  .\n\nSuppose instead that, with the spot exchange rate and interest rates unchanged, you were given a quote on the 12-month forward rate (Ff/d) of 1.6900. Because this misquoted forward rate does not agree with the arbitrage equation, it would present a riskless arbitrage opportunity. This can be calculated by using the arbitrage equation to compute the return on the two alternative investment strategies. The return on the domestic-only investment approach is the domestic risk-free rate (3.50 percent). In contrast, the return on the hedged foreign investment when this misquoted forward rate is put into the arbitrage equation equals:",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 36,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "edged foreign investment when this misquoted forward rate is put into the arbitrage equation equals:\n\n $S_f / d (1 + r_f) ((1)/(F_f / d)) = 1.6535 (1.05) ((1)/(1.6900)) = 1.0273$  .",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 37,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "ge equation equals:\n\n $S_f / d (1 + r_f) ((1)/(F_f / d)) = 1.6535 (1.05) ((1)/(1.6900)) = 1.0273$  .\n\nThis results in a return of 2.73 percent. Hence, the investor could make riskless arbitrage profits by borrowing at the higher foreign risk-free rate, selling the foreign currency at the spot exchange rate, hedging the currency exposure (buying the foreign currency back) at the misquoted forward rate, investing the funds at the lower domestic risk-free rate, and thereby getting a profit of 77 basis points (3.50% – 2.73%) for each unit of domestic currency involved—all with no upfront commitment of the investor’s own capital. Any such opportunity in real-world financial markets would be quickly “arbed” away. In this example, the investor actually borrows at the higher of the two interest rates but makes a profit because the foreign currency is underpriced in the forward market.",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 38,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "interest rates but makes a profit because the foreign currency is underpriced in the forward market.\n\nThe underlying arbitrage equation can also be rearranged to show the forward rate as a percentage of the spot rate:\n\n $(F_f / d)/(S_f / d) = ((1 + r_f)/(1 + r_d))$  .\n\nThis shows that, given an f/d quoting convention, the forward rate will be higher than (be at a premium to) the spot rate if foreign interest rates are higher than domestic interest rates. More generally, and regardless of the quoting convention, the currency with the higher (lower) interest rate will always trade at a discount (premium) in the forward market.\n\nOne context in which forward rates are quoted as a percentage of spot rates occurs when forward rates are interpreted as expected future spot rates, as follows:",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 39,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "e of spot rates occurs when forward rates are interpreted as expected future spot rates, as follows:\n\n $F_t = S_t + 1$  .\n\nSubstituting this expression into the previous equation and doing some rearranging leads to the following:\n\n $(S_t + 1)/(S_t) − 1 = % Δ S_t + 1 = ((r_f − r_d)/(1 + r_d)) .$ \n\nThis shows that if forward rates are interpreted as expected future spot rates, the expected percentage change in the spot rate is proportional to the interest rate differential (rf – rd).",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 40,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "cted percentage change in the spot rate is proportional to the interest rate differential (rf – rd).\n\nIt is intuitively appealing to see forward rates as expected future spot rates. However, this interpretation of forward rates should be used cautiously. The direction of the expected change in spot rates is somewhat counterintuitive. All else being equal, an increase in domestic interest rates (e.g., the central bank tightens monetary policy) would typically be expected to lead to an increase in the value of the domestic currency. In contrast, the previous equation indicates that, all else equal, a higher domestic interest rate implies slower expected appreciation (or greater expected depreciation) of the domestic currency (recall that this equation is based on an f/d quoting convention).",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 41,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "More important, historical data show that forward rates are poor predictors of future spot rates.  Although various econometric studies suggest that forward rates may be unbiased predictors of future spot rates (i. e. , they do not systematically over- or under-estimate future spot rates), this is not particularly useful information because the margin of error for these forecasts is so large.  As mentioned in the Introduction, the FX market is far too complex and dynamic to be captured by a single variable, such as the level of the yield differential between countries.  Moreover, according to the formula for the forward rate, forward rates are based on domestic and foreign interest rates.",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 42,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "to the formula for the forward rate, forward rates are based on domestic and foreign interest rates. This means that anything that affects the level and shape of the yield curve in either the domestic or foreign market will also affect the relationship between spot and forward exchange rates.  In other words, FX markets do not operate in isolation but rather reflect almost all factors affecting other markets globally; anything that affects expectations or risk premia in these other markets will reverberate in forward exchange rates as well.  Although the level of the yield differential is one factor that the market may look at in forming spot exchange rate expectations, it is only one of many factors.",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 43,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "t the market may look at in forming spot exchange rate expectations, it is only one of many factors. (Many traders look to the trend in the yield differential rather than the level of the differential. ) Moreover, a lot of noise in FX markets makes almost any model—no matter how complex—a relatively poor predictor of spot rates at any given point in the future.  In practice, FX traders and market strategists do not base either their currency expectations or trading strategies solely on forward rates.",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 44,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "egists do not base either their currency expectations or trading strategies solely on forward rates.\n\nFor the purposes of this lesson, it is best to understand forward exchange rates simply as a product of the arbitrage equation outlined earlier and forward points as being related to the (time-scaled) interest rate differential between the two countries. Reading any more than that into forward rates or interpreting them as the “market forecast” can be potentially misleading.",
+    "sectionPath": "Learning Outcome > 3.1. Arbitrage Relationships",
+    "chunkIndex": 45,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "We now continue our discussion of forward discounts and premiums based on spot and interest rates and add the impact of maturity. To understand the relationship between maturity and forward points, we need to generalize our arbitrage formula slightly. Suppose the investment horizon is a fraction, τ, of the period for which the interest rates are quoted. Then the interest earned in the domestic and foreign markets would be (rd τ) and (rf τ), respectively. Substituting this into our arbitrage relationship and solving for the difference between the forward and spot exchange rates gives the following:\n\n $F_f / d − S_f / d = S_f / d ((r_f − r_d)/(1 + r_d τ)) τ$  .",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums",
+    "chunkIndex": 46,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "t exchange rates gives the following:\n\n $F_f / d − S_f / d = S_f / d ((r_f − r_d)/(1 + r_d τ)) τ$  .\n\nThis equation shows that forward points (appropriately scaled) are proportional to the spot exchange rate and to the interest rate differential and approximately (but not exactly) proportional to the horizon of the forward contract.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums",
+    "chunkIndex": 47,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "ifferential and approximately (but not exactly) proportional to the horizon of the forward contract.\n\nFor example, suppose that we wanted to determine the 30-day forward exchange rate given a 30-day domestic risk-free interest rate of 2.00 percent per year, a 30-day foreign risk-free interest rate of 3.00 percent per year, and a spot exchange rate (Sf/d) of 1.6555. The risk-free assets used in this arbitrage relationship are typically bank deposits quoted using the London Interbank Offered Rate (Libor) for the currencies involved. The day count convention for Libor deposits is actual/360. Incorporating the fractional period (τ) and inserting the data into the forward rate equation leads to the following 30-day forward rate:",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums",
+    "chunkIndex": 48,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "τ) and inserting the data into the forward rate equation leads to the following 30-day forward rate:\n\n $F_f / d = S_f / d ((1 + r_f τ)/(1 + r_d τ)) = 1.6555 ((1 + 0.0300 [(30)/(360)])/(1 + 0.0200 [(30)/(360)])) = 1.6569$  .\n\nThis means that, for a 30-day term, forward rates are trading at a premium of 14 pips (1.6569 – 1.6555). This can also be calculated using the previous formula for swap points:\n\n $F_f / d − S_f / d = S_f / d ((r_f − r_d)/(1 + r_d τ)) τ = 1.6555 ((0.0300 − 0.0200)/(1 + 0.0200 [(30)/(360)])) [(30)/(360)] = 0.0014$  .",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums",
+    "chunkIndex": 49,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "r_d)/(1 + r_d τ)) τ = 1.6555 ((0.0300 − 0.0200)/(1 + 0.0200 [(30)/(360)])) [(30)/(360)] = 0.0014$  .\n\nAs should be clear from this expression, the absolute number of swap points will be closely related to the term of the forward contract (i.e., approximately proportional to τ = actual/360). For example, leaving the spot exchange rate and interest rates unchanged, and setting the term of the forward contract to 180 days, we obtain the following:\n\n $F_f / d − S_f / d = 1.6555 ((0.0300 − 0.0200)/(1 + 0.0200 [(180)/(360)])) [(180)/(360)] = 0.0082$  .",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums",
+    "chunkIndex": 50,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "F_f / d − S_f / d = 1.6555 ((0.0300 − 0.0200)/(1 + 0.0200 [(180)/(360)])) [(180)/(360)] = 0.0082$  .\n\nThis leads to the forward rate trading at a premium of 82 pips. The increase in the number of forward points is approximately proportional to the increase in the term of the contract (from 30 days to 180 days). Note that although the term of the 180-day forward contract is six times longer than that of a 30-day contract, the number of forward points is not exactly six times larger: 6 × 14 = 84.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums",
+    "chunkIndex": 51,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "hat of a 30-day contract, the number of forward points is not exactly six times larger: 6 × 14 = 84.\n\nSimilarly, the number of forward points is proportional to the spread between foreign and domestic interest rates (rf – rd). For example, with reference to the original 30-day forward contract, let’s set the foreign interest rate to 4.00 percent leaving the domestic interest rate and spot exchange rate unchanged. This doubles the interest rate differential (rf – rd) from 1.00 percent to 2.00 percent; it also doubles the forward points (rounding to four decimal places), as follows:\n\n $F_f / d − S_f / d = 1.6555 ((0.0400 − 0.0200)/(1 + 0.0200 [(30)/(360)])) [(30)/(360)] = 0.0028$  .\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums",
+    "chunkIndex": 52,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "A French company recently finalized a sale of goods to a UK-based client and expects to receive a payment of GBP50 million in 32 days. The corporate treasurer at the French company wants to hedge the FX risk of this transaction and receives the following exchange rate information from a dealer:\n\n| GBP/EUR spot rate | 0.8752 |\n| --- | --- |\n| One-month forward points | –1.4 |\n\n• According to the exchange rate information, the treasurer could hedge the FX risk by: \n\n• buying euro (selling British pounds) at a forward rate of 0.87380.\n\n• buying euro (selling British pounds) at a forward rate of 0.87506.\n\n• selling euro (buying British pounds) at a forward rate of 0.87506.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums > Forward Rate Calculations",
+    "chunkIndex": 53,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "rd rate of 0.87506.\n\n• selling euro (buying British pounds) at a forward rate of 0.87506.\n\nSolution:\n\nB is correct. The French company would want to convert the British pound to its domestic currency, the euro (it wants to sell British pounds and buy euros). The forward rate would be equal to: 0.8752 + (–1.4/10,000) = 0.87506.\n\n• According to the exchange rate information, the best interpretation of the forward discount shown is that: \n\n• the euro is expected to depreciate over the next 30 days.\n\n• one-month UK interest rates are higher than those in the Eurozone.\n\n• one-month Eurozone interest rates are higher than those in the United Kingdom.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums > Forward Rate Calculations",
+    "chunkIndex": 54,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "rozone.\n\n• one-month Eurozone interest rates are higher than those in the United Kingdom.\n\nSolution:\n\nC is correct. A forward discount indicates that interest rates in the base currency country (France, in this case, which uses the euro) are higher than those in the price currency country (the United Kingdom).\n\n• According to the exchange rate information, if the 12-month forward rate is 0.87295 GBP/EUR, then the 12-month forward points are closest to: \n\n• –22.5.\n\n• –2.25.\n\n• –0.00225.\n\nSolution:\n\nA is correct. The number of forward points is equal to the scaled difference between the forward rate and the spot rate. In this case: 0.87295 – 0.87520 = –0.00225. This is then multiplied by 10,000 to convert to the number of forward points.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums > Forward Rate Calculations",
+    "chunkIndex": 55,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "– 0.87520 = –0.00225. This is then multiplied by 10,000 to convert to the number of forward points.\n\n• If a second dealer quotes GBP/EUR at a 12-month forward discount of 0.30 percent on the same spot rate, the French company could: \n\n• trade with either dealer because the 12-month forward quotes are equivalent.\n\n• lock in a profit in 12 months by buying euros from the second dealer and selling it to the original dealer.\n\n• lock in a profit in 12 months by buying euros from the original dealer and selling it to the second dealer.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums > Forward Rate Calculations",
+    "chunkIndex": 56,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "n 12 months by buying euros from the original dealer and selling it to the second dealer.\n\nSolution:\n\nB is correct. A 0.30 percent discount means that the second dealer will sell euros 12 months forward at 0.8752 × (1 – 0.0030) = 0.87257, a lower price per euro than the original dealer’s quote of 0.87295. Buying euros at the cheaper 12-month forward rate (0.87257) and selling the same amount of euros 12 months forward at the higher 12-month forward rate (0.87295) means a profit of (0.87295 – 0.87257 = GBP0.00038) per euro transacted, receivable when both forward contracts settle in 12 months.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums > Forward Rate Calculations",
+    "chunkIndex": 57,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "87257 = GBP0.00038) per euro transacted, receivable when both forward contracts settle in 12 months.\n\n• If the 270-day Libor rates (annualized) for the euro and British pound are 1.370 percent and 1.325 percent, respectively, and the spot GBP/EUR exchange rate is 0.8489, then the number of forward points for a 270-day forward rate (FGBP/EUR) is closest to: \n\n• –22.8.\n\n• –3.8.\n\n• –2.8.\n\nSolution:\n\nC is correct, because the forward rate is calculated as:\n\n $F_(G B P)/(E U R) = S_(G B P)/(E U R) ((1 + r_G B P [(A c t u a l)/(360)])/(1 + r_E U R [(A c t u a l)/(360)])) = 0.8489 ((1 + 0.01325 [(270)/(360)])/(1 + 0.01370 [(270)/(360)])) = 0.84862$  .",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums > Forward Rate Calculations",
+    "chunkIndex": 58,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  },
+  {
+    "text": "c t u a l)/(360)])) = 0.8489 ((1 + 0.01325 [(270)/(360)])/(1 + 0.01370 [(270)/(360)])) = 0.84862$  .\n\nThis shows that the forward points are at a discount of: 0.84862 – 0.84890 = –0.00028, or –2.8 points. This can also be seen using the swap points formula:\n\n $F_(G B P)/(E U R) − S_(G B P)/(E U R) = 0.8489 ((0.01325 − 0.01370)/(1 + 0.01370 [(270)/(360)])) [(270)/(360)] = − 0.00028$  .\n\nThe calculation of –3.8 points omits the day count (270/360), and –22.8 points gets the scaling wrong.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Discounts and Premiums > Forward Rate Calculations",
+    "chunkIndex": 59,
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations"
+  }
+]

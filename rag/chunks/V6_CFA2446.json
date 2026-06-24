@@ -1,0 +1,920 @@
+[
+  {
+    "text": "In this learning module, we focus on the relative creditworthiness of non-financial corporate borrowers, building on earlier learning modules on corporate issuers as well as the earlier fixed-income module on credit risk and its components.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "s on corporate issuers as well as the earlier fixed-income module on credit risk and its components.\n\nIn particular, we assess a company’s activities, or its business model, and how this affects the company’s ability to meet its debt obligations. While a company’s probability of default (POD) and loss given default (LGD) are not directly observable, in the first lesson we consider qualitative and quantitative factors that affect these credit risk components. Financial statement analysis and cash flow projections are important tools used to conduct corporate credit analysis. The second lesson applies these tools to calculate and interpret a variety of financial ratios, including profitability, leverage, and coverage metrics, to assess an issuer’s probability of default. The seniority rankings of specific debt issues and use of collateral are of particular importance in determining credit ratings for a corporate issue and assessing the LGD in an event of default, which is addressed in the third and final lesson.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ssue and assessing the LGD in an event of default, which is addressed in the third and final lesson.\n\n[Figure: Learning Module Overview]\n\n• The credit risk of a borrower can be evaluated using qualitative and quantitative criteria that affect a company’s likelihood of default and the investor’s loss in the event of a default.\n\n• Qualitative factors important in gauging creditworthiness include a company’s business model, its industry, and its competitive position and business risks, as well as its corporate governance\n\n• Quantitative factors in measuring creditworthiness involve financial statement analysis and forecasts, which use profitability, liquidity, leverage, and coverage measures to gauge a company’s ability to meet its fixed debt obligations.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ty, leverage, and coverage measures to gauge a company’s ability to meet its fixed debt obligations.\n\n• Financial ratios are a critical tool used to assess the financial health of a company, identify trends over time, and compare companies within and across industries.\n\n• Seniority rankings determine the priority of claims on an issuer’s assets and are important determinants of the loss given default for a specific issue. Rating agencies typically provide both issuer and issue ratings for corporate credit.\n\n• While an issuer credit rating captures the probability of default or expected loss of the issuer’s senior unsecured bonds, an issue rating refers to specific financial obligations of an issuer and takes such factors as seniority into account.\n\n[Figure: Learning Module Self-Assessment]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "issuer and takes such factors as seniority into account.\n\n[Figure: Learning Module Self-Assessment]\n\n• Which of the following is not a characteristic of higher corporate creditworthiness?\n\n• Lower leverage\n\n• Higher coverage\n\n• Lower liquidity\n\nSolution:\n\nThe correct answer is C. All else held equal, a company with higher liquidity has a greater ability to meet its short-term obligations, including debt interest and principal.\n\n• All else being equal, a borrower will have higher capacity to repay its debt in an industry where the:\n\n• barriers to entry are higher.\n\n• threat of substitutes is higher.\n\n• bargaining power of buyers is higher.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "are higher.\n\n• threat of substitutes is higher.\n\n• bargaining power of buyers is higher.\n\nSolution:\n\nThe correct answer is A. An industry with higher barriers to entry tend to have lower threat of new entrants and lower competition. All else being equal, a borrower in such an industry has higher capacity to support its debt.\n\n• Identify the key credit metrics used in credit analysis:\n\nEBIT margin.\n\nDebt/EBITDA.\n\nEBIT/interest expense.\n\n| 1. Coverage metric |  |\n| --- | --- |\n| 2. Leverage metric |  |\n| 3. Profitability metric |  |\nSolution:\n\n| 1. Coverage metric | C. EBIT/interest expense |\n| --- | --- |\n| 2. Leverage metric | B. Debt/EBITDA |\n| 3. Profitability metric | A. EBIT margin |\n\n• Companies X, Y, and Z belong to the same industry with the following financial ratios:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "T margin |\n\n• Companies X, Y, and Z belong to the same industry with the following financial ratios:\n\n|  | Company X | Company Y | Company Z |\n| --- | --- | --- | --- |\n| EBITDA margin | 15% | 18% | 18% |\n| Free cash flow (FCF) after dividends/debt | 10% | 10% | 8% |\n| Debt/EBITDA | 1.5 | 1.5 | 1.8 |\n| Debt/capital | 35% | 35% | 38% |\n| EBITDA/interest | 5.6 | 6.2 | 6.2 |\nBased on the following financial ratios only, which company has the lowest credit risk?\n\n• Company X\n\n• Company Y\n\n• Company Z\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "os only, which company has the lowest credit risk?\n\n• Company X\n\n• Company Y\n\n• Company Z\n\nSolution:\n\nThe correct answer is B. Compared to Company X, Company Y has similar leverage metrics but better profitability and coverage. Compared to Company Z, Company Y has similar profitability and coverage but better leverage ratios. Also, when viewing all the metrics, Company Y has either the same value or better than the other two companies. Therefore, Company Y has the lowest credit risk among the three companies.\n\n• Rank the recovery rate of the following bonds in the capital structure of a company in bankruptcy from the highest to the lowest:\n\n• Junior subordinated debt\n\n• Senior unsecured debt\n\n• Subordinated debt\n\n• Second lien debt\n\n• First lien debt\n\nSolution:\n\n• First lien debt",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "cured debt\n\n• Subordinated debt\n\n• Second lien debt\n\n• First lien debt\n\nSolution:\n\n• First lien debt\n\n• Second lien debt\n\n• Senior unsecured debt\n\n• Subordinated debt\n\n• Junior subordinated debt\n\n• Two senior unsecured bonds of the same issuer of different maturities have the same:\n\n• issue credit rating only.\n\n• issuer credit rating only.\n\n• issuer and issue credit rating.\n\nSolution:\n\nThe correct answer is C. An issuer rating usually applies to its senior unsecured debt and is meant to address an obligor’s overall creditworthiness.\n\nAll senior unsecured bonds are treated as one class and rank pari passu irrespective of maturity. Therefore, both the issuer and the issue credit ratings are the same.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the qualitative and quantitative factors used to evaluate a corporate borrower’s creditworthiness\nA company’s creditworthiness depends primarily on its ability to generate profits and cash flow sufficient to meet interest and principal payments. Analysts rely on both qualitative and quantitative factors to evaluate both the likelihood of corporate default as well as an investor’s loss in the event of a default. While several different analytical models measure credit risk, here we focus on broad qualitative and quantitative factors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "Earlier Corporate Issuer learning modules covered many of the key qualitative factors used to gauge a company’s ability to satisfy its debt obligations, which include a company’s business model and the industry within which it operates, as well as the competitive forces and business risks it faces. These factors are summarized in Exhibit 1.\n\n[Figure: Exhibit 1: Qualitative Factors in Corporate Creditworthiness]\n [Figure: Corporate governance, business model, industry and competition, business risk, issuer, industry-specific, and external factors are all interconnected and play a crucial role in shaping a company's success.]",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "nd external factors are all interconnected and play a crucial role in shaping a company's success.]\n\nExpand / Collapse Extended DescriptionEffective corporate governance ensures that the business model is aligned with industry and competition dynamics, mitigates business risks, and addresses issuer-specific challenges. The specific factors and external influences helps the company adapt and thrive in a competitive market.Financial analysts evaluating a company’s business model, its industry, and its competitive position and business risks from a debtholder’s perspective must not only consider whether a firm generates an acceptable return over its cost of capital, but also whether the timing and size of cash flows are sufficient to adequately cover debt obligations.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "also whether the timing and size of cash flows are sufficient to adequately cover debt obligations.\n\nEstablished firms with a business model characterized by stable and predictable cash flows, low business risk, and less-competitive pressures have a higher capacity to use debt in their capital structure and a lower likelihood of default than those firms with lower and less stable cash flows, higher business risk, and/or greater competition. In contrast to an equity analyst’s valuation of all future cash flows, fixed-income analysts often focus on how a company’s creditworthiness may change over time given the finite nature of short- and long-term debt claims, as shown in the following example.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "Bright Wheel Automotive (BRWA), a hypothetical auto manufacturing firm mentioned in an earlier lesson, has a product line based on traditional internal combustion engine (“ICE”) technology. Having introduced its first electric vehicle (EV) two years ago, which comprises 5% of current revenue, BRWA’s management has ambitious plans to convert over half of its models to all-electric over the coming decade, while adopting hybrid (ICE and electric) technology for its remaining fleet over the same period. BRWA’s debt profile as an investment-grade corporate issuer is as follows:",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Qualitative Factors Affecting BRWA Creditworthiness",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "eet over the same period. BRWA’s debt profile as an investment-grade corporate issuer is as follows:\n\n [Figure: Years on x axis; debt outstanding or availability on y axis. Highest, Unsecured 364 day facility followed by unsecured 3 year revolving credit facility, 3.2% B R W A 5 year notes, 3.95% B R W A 15 year notes, 0.12% B R W A 150 day commercial paper.] Qualitative factors, including BRWA’s business model, industry, and competition and business risk, affect the creditworthiness of its outstanding 150-day commercial paper, five-year notes and fifteen-year notes.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Qualitative Factors Affecting BRWA Creditworthiness",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "reditworthiness of its outstanding 150-day commercial paper, five-year notes and fifteen-year notes.\n\nBRWA’s planned shift to a mostly EV-based product line over the next decade mirrors changes announced by other global automobile producers as policymakers seek to reduce vehicle emissions in the wake of climate change. The impact of BRWA’s business model, industry, and competitive forces and business risk on its outstanding debt may be described as follows:\n\n• Business Model: BRWA’s established customer base and acclaimed ICE vehicle lineup have enabled it to maintain stable revenue growth and profitability to date, but the company’s technology and products must evolve over time to meet EV market demand. This business model change results in higher business risk.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Qualitative Factors Affecting BRWA Creditworthiness",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "olve over time to meet EV market demand. This business model change results in higher business risk.\n\n• Industry and Competitive Environment: BRWA faces growing competition within a fragmented global auto industry, with some competitors moving faster in establishing EV market share. Competition will intensify as other traditional ICE producers pursue a similar EV strategy amid potentially lower barriers to entry for pure EV companies, such as Tesla and software technology companies.\n\n• Business Risk: The execution risk of the EV strategy significantly increases BRWA’s business risk. This is because the EV technology platform is not based on ICE technology, but rather on the integration of batteries, hardware, and software, increasing the bargaining power of BRWA’s supplier base.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Qualitative Factors Affecting BRWA Creditworthiness",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ation of batteries, hardware, and software, increasing the bargaining power of BRWA’s supplier base.\n\nConsider BRWA’s debt outstanding as follows:\n\n• Commercial Paper: Commercial paper investors face little to no exposure to BRWA’s long-term business strategy given the very short tenor of this debt. Investors will primarily focus on the company’s liquidity position based upon its existing ICE revenue base when assessing credit risk.\n\n• Five-Year Notes: Investors in BRWA’s medium-term bonds face growing exposure to the greater competitive pressures and business risk associated with BRWA’s EV strategy, but the company expects to generate most of its revenue from its traditional ICE customer base when the bond matures.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Qualitative Factors Affecting BRWA Creditworthiness",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "xpects to generate most of its revenue from its traditional ICE customer base when the bond matures.\n\n• Fifteen-Year Notes: Investors in BRWA’s long-term bonds face the greatest risk to the company’s EV strategy and the associated competitive pressures and elevated business risk, as the company will make later interest and principal payments from cash flows that depend upon a successful EV transition.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Qualitative Factors Affecting BRWA Creditworthiness",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "e later interest and principal payments from cash flows that depend upon a successful EV transition.\n\nThe BRWA debt issues highlighted in Example 1 are for general, unsecured claims where company cash flows are the primary source of repayment. Secured debt, on the other hand, designates specific company assets as collateral as a secondary source of interest and principal payments. While the quality of a company’s assets is an important factor for both unsecured and secured debt, secured lenders prefer to have tangible (or hard collateral) rather than intangible (or soft collateral) assets promised or pledged to secure debt. The value of collateral is most relevant for companies with lower credit quality and of greatest importance to creditworthiness when a borrower’s POD rises to a level where the collateral is necessary to protect the exposure. Tangible assets are identifiable physical assets like property, plant and equipment, inventory, cash, and marketable securities, whereas intangible assets include patents, intellectual property rights, and goodwill. The use of collateral and secured debt can either reduce the cost of borrowing versus unsecured alternatives or offer corporate issuers access to debt markets that may otherwise not be available at all, as in the case of the following example.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Qualitative Factors Affecting BRWA Creditworthiness",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "to debt markets that may otherwise not be available at all, as in the case of the following example.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Qualitative Factors Affecting BRWA Creditworthiness",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "In the wake of the COVID-19 pandemic, Royal Caribbean Cruises Ltd. (RCL) suspended its cruise operations in March 2020. Given the uncertainty surrounding the length and severity of the health crisis, RCL took immediate steps to enhance liquidity, preserve cash, and obtain additional financing.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Royal Caribbean Cruise Lines Secured Debt",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "isis, RCL took immediate steps to enhance liquidity, preserve cash, and obtain additional financing.\n\nThe first of several RCL financings in that year took place in May 2020, when the company initiated a private offering of $3.3 billion in senior secured notes due in 2023 and 2025. The notes were secured by 28 of Royal Caribbean’s fleet of over 60 vessels and also included material intellectual property of the company. RCL used the proceeds of the bond to repay a $2.35 billion 364-day senior secured term loan agreement, with the remainder of the bond proceeds available for general corporate purposes. While the continued suspension of cruises due to the ongoing pandemic led to subsequent RCL convertible bond and equity issuances later in the year, the initial issuance of secured debt at the outset of the COVID-19 crisis represented a cost-effective alternative for the company to preserve liquidity and financial flexibility in the near term by pledging its tangible assets as collateral. Despite the increase in RCL’s POD due to the pandemic, investors were willing to provide debt financing in part due to the reduced LGD of the secured notes.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Royal Caribbean Cruise Lines Secured Debt",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "nvestors were willing to provide debt financing in part due to the reduced LGD of the secured notes.\n\nCorporate governance is an important qualitative factor to consider when evaluating corporate creditworthiness. While the assessment of an individual borrower’s character is a common element of consumer credit analysis, it is more difficult in practice to evaluate management’s character and the expected treatment of debtholders for a publicly owned corporation or one that is privately held by investors and private equity firms. Unlike equity investors with voting rights on important company matters, debtholders seek to specify the use of debt proceeds as well as any borrower restrictions at the time of issuance.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Royal Caribbean Cruise Lines Secured Debt",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ek to specify the use of debt proceeds as well as any borrower restrictions at the time of issuance.\n\nHighly rated issuers of unsecured debt are usually able to raise debt proceeds for general corporate purposes with few restrictions that usually include affirmative covenants only, such as compliance with applicable laws and regulations, maintaining current lines of business, insuring and maintaining company assets, and paying taxes. Credit analysts must evaluate management signals to make appropriate judgments about the treatment of debtholders versus shareholders and the potential for dilution.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Royal Caribbean Cruise Lines Secured Debt",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ate judgments about the treatment of debtholders versus shareholders and the potential for dilution.\n\nFor high-yield issuers of secured debt, investors usually impose additional restrictions to protect bondholders if an issuer’s financial condition deteriorates, including covenants restricting dividends or additional debt as well as financial covenants. Management’s past track record in the treatment of bondholders is an important consideration. For example, if management pursued business or financial strategies that resulted in major credit rating downgrades—such as an overleveraged debt-financed acquisition, a large debt-financed special dividend to shareholders, or a major debt-financed stock buyback program—credit analysts should look closely at the borrower’s character.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Royal Caribbean Cruise Lines Secured Debt",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "debt-financed stock buyback program—credit analysts should look closely at the borrower’s character.\n\nAs in the case of equity analysts, credit analysts should also evaluate accounting policies. Aggressive accounting policies mask the performance and the risk of the underlying business and are potential warning flags to the true character of the business and its leaders. Examples may include the use of significant off-balance-sheet financing, the preference for capitalizing versus immediately expensing items, and early and premature revenue recognition. Perhaps the most important red flag is changing auditors or CFOs frequently. These potential warning flags, as well as any evidence of fraud or malfeasance, may signal other behaviors or actions that may adversely impact an issuer’s creditworthiness. A well-known example of accounting fraud is provided below in Example 3.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Royal Caribbean Cruise Lines Secured Debt",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "issuer’s creditworthiness. A well-known example of accounting fraud is provided below in Example 3.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Royal Caribbean Cruise Lines Secured Debt",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "Wirecard AG, a German payments firm that processed credit card and online payments, enjoyed a meteoric rise following its 2005 listing on the Frankfurt Stock Exchange. It joined the DAX index of the 30 most valuable companies in Germany and reached a peak market capitalization of over EUR27 billion in 2018 before filing for insolvency in June 2020.\n\nA qualitative analysis of its management strategy and accounting policy in the years prior to insolvency raises the following red flags about the company’s character:\n\nAfter Wirecard received a banking license in 2006, it showed a significant revenue growth and a rapid international expansion through acquiring legitimate existing businesses, such as Citibank’s Asia-Pacific credit card processing arm.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Wirecard AG’s Accounting Fraud",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "cquiring legitimate existing businesses, such as Citibank’s Asia-Pacific credit card processing arm.\n\nWirecard’s opaque and overly complex business model masked rapidly rising revenue and profit figures, giving rise to market rumors of suspicious transactions and money laundering.\n\nWhile the company claimed thousands of small and medium-sized business customers and dozens of partners globally as sources of revenue growth, just three third-party partner companies provided a large share of Wirecard’s reported revenue and most of its profits. Additionally, many of the firm’s assets were held through external offshore trust accounts.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Wirecard AG’s Accounting Fraud",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "profits. Additionally, many of the firm’s assets were held through external offshore trust accounts.\n\nWirecard used its bank subsidiary as a lender to fintech partner companies, as evidenced by the following excerpt from its half-year financial report dated 30 June 2019:\n\n“Wirecard does not only provide risk management, technology, and banking services (to its fintech partner companies) but also sometimes provides the financing based on detailed individual assessments and suitable security measures – often in the form of cash securities. This enables the Group, on the one hand, to increase the added value from its cooperation with FinTech companies and, on the other, to also significantly increase interest income.”",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Wirecard AG’s Accounting Fraud",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "operation with FinTech companies and, on the other, to also significantly increase interest income.”\n\nThe company filed for insolvency in June 2020 when auditors could not confirm the existence of EUR1.9 billion in cash, which comprised the bulk of Wirecard’s profits. It was later discovered that Wirecard’s revenue was deposited in escrow accounts held by third-party trustees, rather than paid to the company itself.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Wirecard AG’s Accounting Fraud",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "s deposited in escrow accounts held by third-party trustees, rather than paid to the company itself.\n\nAfter Wirecard was declared insolvent with debts of EUR3.2 billion, its share price immediately fell by over 70% and the price of its unsecured bonds fell to 20 cents per EUR. CEO Markus Braun was arrested and later charged with fraud, breach of trust, and accounting manipulation following a criminal investigation. It was the biggest accounting fraud and bankruptcy in Germany’s post-World War II corporate history.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > Wirecard AG’s Accounting Fraud",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "Financial statement modeling and forecasting are a quantitative expression of analyst expectations for a company’s future performance. Model inputs are based on an understanding of a company’s fundamental business drivers and an assessment of future risks and opportunities. These inputs are derived using a top-down, macroeconomic or a bottom-up, issuer-specific approach at the company level. In contrast to equity models, which seek to value a firm’s stock based upon all cash flows available to shareholders, quantitative credit analysis aims to estimate the likelihood that a company can meet its debt obligations in the future. Exhibit 2 summarizes key quantitative factors used to measure a corporate issuer’s credit risk.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ure. Exhibit 2 summarizes key quantitative factors used to measure a corporate issuer’s credit risk.\n\n[Figure: Exhibit 2: Quantitative Approaches in Corporate Credit Risk Assessment]\n [Figure: The macro approach is a broad view of the overall market or economy, considering factors like interest rates, inflation, and global economic trends.]",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "market or economy, considering factors like interest rates, inflation, and global economic trends.]\n\nExpand / Collapse Extended DescriptionHybrid approach diagram combines macro and issuer-specific factors for investment decisions. Macro approach is top down approach that includes, Macroeconomy, industry and event risk. Issuer specific approach is bottom up approach that includes balance sheet, income statement and cash flow statement. Issuer specific approach diagram focuses on specific characteristics of individual issuers, like financial health and industry position.Top-down analysis typically begins with a macroeconomic forecast, gauging a company’s growth relative to GDP, addressing a firm’s addressable market and market share, and assessing the likelihood and impact of possible adverse events that may be incorporated in a scenario analysis. For example, the economic cycle has a relationship with the timing and severity of the credit cycle; thus, the credit cycle’s expected impact on a specific company or industry is commonly used to gauge credit risk on a macro level. Bottom-up analysis involves forecasting key revenue drivers and balance sheet positions, while a hybrid approach might combine expected cyclicality with changing bottom-up features to forecast a company’s cash flows. The goal of quantitative analysis is to identify key factors that drive a corporate issuer’s POD and how they change over the credit cycle. These include the following factors:",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "rporate issuer’s POD and how they change over the credit cycle. These include the following factors:\n\n• Profitability: Strong and stable earnings are important in generating the cash flows that are a primary source of debt repayment. Analysts gauging a company’s ability to make periodic fixed debt payments typically focus on operating profits and recurring revenues as opposed to non-recurring or one-time gains. Macro factors, such as an expected economic downturn for cyclical companies or a declining market share, can adversely impact future profitability.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "nturn for cyclical companies or a declining market share, can adversely impact future profitability.\n\n• Leverage: Financial leverage measures a company’s relative reliance on debt financing in its operations. Measures of leverage typically compare the total level of debt to a firm’s resources as gauged by assets, capital, or a measure of profitability or cash flow. Given the fixed nature of debt claims, debt investors prefer lower leverage—that is, more resources per unit of debt—while equity investors usually benefit from more debt and higher financial leverage.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "er unit of debt—while equity investors usually benefit from more debt and higher financial leverage.\n\n• Coverage: Lenders gauge creditworthiness by comparing periodic income measures or cash flows to debt service (interest and principal), interest, or debt-like payments, which include leases. Greater coverage means that debt investors benefit from higher income or cash flows from which fixed debt obligations can be paid.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "bt investors benefit from higher income or cash flows from which fixed debt obligations can be paid.\n\n• Liquidity: Debtholders evaluating near-term debt obligations for issuers with less stable cash flows often consider the availability of short-term resources to pay interest or principal. While a firm may be solvent (i.e., have assets in excess of liabilities and equity), it may nevertheless fail to meet its fixed obligations if it lacks cash or assets that can be readily converted into cash, such as marketable securities. Measures of liquidity also include committed bank facilities if a corporate borrower has the contractual right to draw down cash for the period in question.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ties if a corporate borrower has the contractual right to draw down cash for the period in question.\n\nThe calculation and interpretation of these quantitative factors using financial ratios is addressed in the next lesson. While investors in senior unsecured investment-grade debt are almost solely focused on POD, high-yield investors in companies that use subordination in their debt structure and/or collateral as a secondary source of repayment also consider historical LGD rates and other factors in assessing credit risk, which is the subject of the third lesson.\n\n[Figure: Question Set]\n\n• Match the key quantitative factors:\n\n• Coverage\n\n• Leverage\n\n• Liquidity",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "[Figure: Question Set]\n\n• Match the key quantitative factors:\n\n• Coverage\n\n• Leverage\n\n• Liquidity\n\n| Relative reliance on debt to finance operations |  |\n| --- | --- |\n| Borrower ability to meet short-term obligations |  |\n| Comparison of periodic earnings or cash flow to debt service |  |\n\nSolution:\n\n| Relative reliance on debt to finance operations | Leverage |\n| --- | --- |\n| Borrower ability to meet short-term obligations | Liquidity |\n| Comparison of periodic earnings or cash flow to debt service | Coverage |\n\n• Determine the correct answers to fill in the blanks: Secured lenders prefer to have _______ assets (or _____ collateral) rather than _______ assets (or _____ collateral) promised or pledged to secure debt.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ral) rather than _______ assets (or _____ collateral) promised or pledged to secure debt.\n\nSolution:\n\nSecured lenders prefer to have tangible assets (or hard collateral) rather than intangible assets (or soft collateral) promised or pledged to secure debt.\n\n• Which of the following statements about shareholders and debtholders is not true?\n\n• Both shareholders and debtholders benefit from higher profitability.\n\n• Shareholders generally benefit from higher leverage, while debtholders prefer lower leverage.\n\n• Both shareholders and debtholders benefit from lower coverage.\n\nSolution:\n\nThe correct answer is C. Both shareholders and debtholders benefit from higher coverage, which is the income or cash flow available to pay debt service.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "olders benefit from higher coverage, which is the income or cash flow available to pay debt service.\n\n• Determine the correct answers to fill in the blanks: Firms with a business model characterized by stable and predictable cash flows, _____ business risk, and _____ competitive pressures have a higher capacity to use debt in their capital structure and a lower likelihood of default.\n\nSolution:\n\nFirms with a business model characterized by stable and predictable cash flows, low business risk, and less competitive pressures have a higher capacity to use debt in their capital structure and a lower likelihood of default.",
+    "sectionPath": "Learning Outcome > 2.1. Qualitative Factors > 2.1.1. Quantitative Factors",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret financial ratios used in credit analysis\nThe use of financial ratios based upon the quantitative factors outlined in the prior lesson allows credit analysts to assess the relative financial health of a company, identify trends over time, and compare companies within and across industries with a focus on profitability, coverage, and leverage. Common financial ratios used to evaluate a corporate issuer’s credit risk are outlined in Exhibit 3.\n\n[Figure: Exhibit 3: Key Financial Ratios for Corporate Creditworthiness]\n [Figure: Profitability, coverage, and leverage are important financial metrics. Profitability measures a company's ability to generate profits from its operations.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ncial metrics. Profitability measures a company's ability to generate profits from its operations.]\n\nIn general, credit risk analysis using profitability, coverage, and leverage ratios seeks to establish a firm’s ability to service cash flows from operating activities, as opposed to asset disposals or financing activities. Cash flow measures used in credit analysis, such as free cash flow (FCF, or net income less working capital increases, investment in fixed assets, and net interest paid), funds from operations (FFO, or net income from continuing operations, depreciation and amortization, deferred income tax, and other non-cash items), or retained cash flow (RCF, or net cash flow from operating activities less dividends paid) are more conservative than others because they make certain adjustments for cash used in managing and maintaining the business or distributed to shareholders. Debt and interest expense measures used in credit analysis also may be adjusted for operating leases, debt-like fixed lease payments, and/or other fixed off-balance-sheet obligations that impact a company’s ability to service its debt.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "nd/or other fixed off-balance-sheet obligations that impact a company’s ability to service its debt.\n\nThese measures and the ratios developed based upon these measures are non-IFRS in the sense that they do not have official IFRS definitions; the concepts, names, and definitions given should be viewed as one usage among several possible, in most cases.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "s, names, and definitions given should be viewed as one usage among several possible, in most cases.\n\nEBIT Margin: Credit analysts focus on EBIT (earnings before interest and taxes) to determine a company’s operating performance prior to capital costs and taxes, since interest expense is paid before income taxes are calculated. In some cases, EBITDA (or earnings before interest, taxes, depreciation, and amortization expense) is used as a broader measure, which adds back (non-cash) depreciation and amortization expense. Higher EBIT margins increase profits available to service debt.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "preciation and amortization expense. Higher EBIT margins increase profits available to service debt.\n\nEBIT to Interest Expense: This measures the degree to which operating profit covers periodic interest payments, with a higher coverage ratio representing less credit risk. In some cases, the numerator is changed to include depreciation and amortization (EBITDA) as well as rental expense (EBITDAR), while the denominator may be increased to include lease payments or reduced by interest earned on marketable securities and cash.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "increased to include lease payments or reduced by interest earned on marketable securities and cash.\n\nDebt to EBITDA: Leverage ratios are often expressed with debt either in the numerator or denominator, so care must be taken to reflect whether a greater or lesser number reflects increased leverage. For example, a higher debt-to-EBITDA ratio represents higher leverage, and debt may be adjusted to reflect operating leases or off-balance-sheet commitments. Rating agencies often use it as a trigger for rating actions, and banks reference it in loan covenants. A higher ratio indicates more leverage and thus higher credit risk. Note that this ratio can be very volatile for companies with high cash flow variability, such as those in cyclical industries and with high operating leverage (fixed costs).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ow variability, such as those in cyclical industries and with high operating leverage (fixed costs).\n\nRetained Cash Flow (RCF) to Net Debt: Use of cash flow rather than earnings measures is also common in measuring leverage, while here the debt measure is reduced by available cash. A higher RCF to net debt measure implies lower leverage.\n\nWhile financial ratios used in credit analysis vary across industries, the values of financial ratios themselves for a given rating or level of credit quality may also range widely across industries due to different business models, competitive pressures, and other factors.\n\nCredit analysts use financial modeling to evaluate how these ratios might change over time as revenue drivers change, as in the following example:\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "A credit analyst has created a financial statement model to evaluate the credit risk of Bowstream Corporation, a mid-sized, investment-grade consumer durables company. While Bowstream’s most recent financial results show a solid 10% sales growth and a robust 35% operating profit margin, the analyst would like to assess Bowstream’s performance under a downside scenario where the company’s production and interest costs rise due to inflation amid slower sales growth. Model assumptions used for Bowstream’s sales growth, cost of goods sold as a percentage of sales, interest rates, and debt growth over the next five years are as follows:",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "d as a percentage of sales, interest rates, and debt growth over the next five years are as follows:\n\n|  | Reported Year 0 | Projected Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Sales growth | 10% | 5% | 5% | 5% | 5% | 5% |\n| Cost of goods sold/Sales | 65% | 70% | 75% | 80% | 85% | 85% |\n| Interest rate on debt | 6% | 7% | 7% | 7% | 8% | 8% |\n| Debt growth rate | 10% | 10% | 10% | 10% | 10% | 10% |\nSelected financial data and projections from these three-statement model results based on these assumptions and stable ratios of balance sheet and other positions to sales are as follows:",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "on these assumptions and stable ratios of balance sheet and other positions to sales are as follows:\n\n| Income Statement | Year 0 | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Sales | 5,225 | 5,486 | 5,761 | 6,049 | 6,351 | 6,669 |\n| Cost of goods sold | (3,396) | (3,840) | (4,320) | (4,839) | (5,398) | (5,668) |\n| Gross profit | 1,829 | 1,646 | 1,440 | 1,210 | 953 | 1,000 |\n| Gross profit (%) | 35% | 30% | 25% | 20% | 15% | 15% |\n| Selling, general, and administrative | (499) | (524) | (550) | (577) | (606) | (637) |\n| Interest payments on debt | (38) | (46) | (51) | (56) | (72) | (83) |\n| Interest earned on cash and mktable sec | 12 | 12 | 12 | 12 | 12 | 12 |\n| Depreciation | (400) | (467) | (517) | (547) | (559) | (552) |\n| Profit before tax | 905 | 621 | 335 | 41 | (273) | (259) |\n| Taxes | (317) | (217) | (117) | (14) | 95 | 90 |\n| Net income | 588 | 404 | 218 | 27 | (177) | (168) |\n| Net income (% of sales) | 11% | 7% | 4% | 0% | −3% | −3% |\n| Dividends | (118) | (81) | (44) | (5) | — | — |\n| Retained earnings | 470 | 323 | 174 | 21 | (177) | (168) |",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "s | (118) | (81) | (44) | (5) | — | — |\n| Retained earnings | 470 | 323 | 174 | 21 | (177) | (168) |\n\n| Balance Sheet | Year 0 | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Cash and marketable securities | 400 | 400 | 400 | 400 | 400 | 400 |\n| Current assets | 627 | 658 | 691 | 726 | 762 | 800 |\n| Fixed assets |  |  |  |  |  |  |\n| Cost basis | 5,993 | 6,840 | 7,594 | 8,233 | 8,735 | 9,256 |\n| Accumulated depreciation | (2,400) | (2,867) | (3,383) | (3,931) | (4,490) | (5,042) |\n| Net fixed assets | 3,593 | 3,973 | 4,211 | 4,303 | 4,244 | 4,214 |\n| Total assets: | 4,620 | 5,032 | 5,302 | 5,428 | 5,407 | 5,414 |\n|  |  |  |  |  |  |  |\n| Current liabilities | 523 | 549 | 576 | 605 | 635 | 667 |\n| Debt | 627 | 690 | 759 | 835 | 960 | 1,104 |\n| Stock (225 shares issued @ 10) | 2,250 | 2,250 | 2,250 | 2,250 | 2,250 | 2,250 |\n| Accumulated retained earnings | 1,220 | 1,543 | 1,718 | 1,739 | 1,562 | 1,394 |\n| Total liabilities and equity | 4,620 | 5,032 | 5,302 | 5,428 | 5,407 | 5,414 |",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "9 | 1,562 | 1,394 |\n| Total liabilities and equity | 4,620 | 5,032 | 5,302 | 5,428 | 5,407 | 5,414 |\n\n| Consolidated Statement of Cash Flows | Year 0 | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Net cash from operating activities | 978 | 866 | 729 | 568 | 376 | 377 |\n| Net cash used in investing activities | (918) | (847) | (754) | (639) | (501) | (521) |\n| Net cash from financing activities | (61) | (18) | 25 | 71 | 125 | 144 |\nThe analyst uses data from these three-statement model results to solve for recent and projected profitability, coverage, and leverage ratios in Exhibit 3:",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "results to solve for recent and projected profitability, coverage, and leverage ratios in Exhibit 3:\n\n|  | Year 0 | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |\n| --- | --- | --- | --- | --- | --- | --- |\n| EBIT | 1,330 | 1,122 | 890 | 632 | 346 | 364 |\n| EBITDA | 1,730 | 1,589 | 1,407 | 1,180 | 906 | 916 |\n| FFO (Net cash from operating activities) | 978 | 866 | 729 | 568 | 376 | 377 |\n| RCF (FFO − Dividends) | 861 | 785 | 685 | 563 | 376 | 377 |\n|  |  |  |  |  |  |  |\n| EBIT margin | 25% | 20% | 15% | 10% | 5% | 5% |\n| EBIT to Interest expense | 51.9 | 32.9 | 23.0 | 14.4 | 5.8 | 5.2 |\n| Debt to EBITDA | 0.36 | 0.43 | 0.54 | 0.71 | 1.06 | 1.21 |\n| RCF to Net debt | 379% | 271% | 191% | 130% | 67% | 54% |\nUnder this scenario, Bowstream faces declining profitability (as EBIT margin falls), weaker debt coverage (lower EBIT-to-interest expense), and increased leverage (a higher debt to EBITDA and lower RCF to net debt), which is likely to lead to wider credit spreads and a potential ratings downgrade.",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "RCF to net debt), which is likely to lead to wider credit spreads and a potential ratings downgrade.\n\nIn order to measure these changes, analysts often compare existing and projected ratios to industry and credit rating peers to determine expected future credit quality changes as categorized by expected rating. For example, consider the following comparisons based upon Moody’s ratings methodology and these ratios for consumer durables:\n\n [Figure: Relationship between time and E B I T margin. The graph has four sections that indicate different credit ratings: A a, A, B a a, B a and B. The graph has a yellow line that slopes downward from the top left to the bottom right, crossing all sections.]",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "s a yellow line that slopes downward from the top left to the bottom right, crossing all sections.]\n\n [Figure: A line graph showing the relationship between time and EBIT to Interest Expense Coverage, a measure of how well a company can pay its interest expenses.]",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "EBIT to Interest Expense Coverage, a measure of how well a company can pay its interest expenses.]\n\nExpand / Collapse Extended DescriptionThe graph represents the E B I T to Interest Expense Coverage for companies with a credit rating of Aaa, Aa, A, Baa, Ba, and B; and the E B I T to Interest Expense Coverage for companies with a credit rating of Ba and B. The x-axis is labeled Time and has six points from t to t plus 5. The y-axis is labeled E B I T to Interest Expense Coverage. The graph shows that companies with a higher credit rating have a higher E B I T to Interest Expense Coverage than companies with a lower credit rating. [Figure: A line graph showing the relationship between time and Retained Cash Flow to Net Debt, a measure of how well a company can repay its debt from its cash flow.]",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ined Cash Flow to Net Debt, a measure of how well a company can repay its debt from its cash flow.]\n\nExpand / Collapse Extended DescriptionThe graph has a blue shaded area and a yellow line. The x-axis is labeled Time and has six points from t to t + 5. The y-axis is labeled R C F to Net Debt and has four points from 0 percent to 300 percent. The blue shaded area represents the range of values for different credit ratings: Aaa, Aa, A, Baa, Ba, and B. The yellow line represents the Leverage rating. The graph shows that the Leverage rating decreases over time. [Figure: A line graph showing the debt to E B I T D A ratio of a company over time. The x-axis is labeled Time and has six points from t to t plus 5. The y-axis is labeled Debt to E B I T D A. The graph shows an upward trend throughout.]",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "o t plus 5. The y-axis is labeled Debt to E B I T D A. The graph shows an upward trend throughout.]\n\nSource: Moody’s Investors Service, “Methodology Announcement: Moody’s Updates Its Methodology for Rating Consumer Durables Companies” (10 September 2021).\n\n[Figure: Question Set]\n\n• Identify the key credit analysis ratios that correspond to the types of metrics: \n\n• RCF/Debt\n\n• EBITDA/Interest Expense\n\n• Debt/Capital\n\n• EBITDA\n\n• Debt/EBITDA\n\n• FCF\n\n• EBIT/Interest Expense\n\n• Profitability and cash flow metrics\n\n• Leverage metrics\n\n• Coverage metrics\n\nSolution:\n\n• Profitability and cash flow metrics: D, F\n\n• Leverage metrics: A, C, E\n\n• Coverage metrics: B, G",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "• Profitability and cash flow metrics: D, F\n\n• Leverage metrics: A, C, E\n\n• Coverage metrics: B, G\n\n• State true or false to the following statement and explain your reasoning: The higher the coverage ratios, the higher the credit risk of the borrower.\n\nSolution:\n\nFalse. Coverage ratios measure an issuer’s ability to cover its interest payments. The higher the coverage ratios, the lower the credit risk of the borrower.\n\n• Calculate FFO/debt based on the following financial information:\n\n| Net income from continuing operations | 180 |\n| --- | --- |\n| Depreciation & amortization | 30 |\n| Deferred income taxes | 18 |\n| Other non-cash items | 28 |\n| Increase in working capital | (52) |\n| Dividend paid | (60) |\n| Capital expenditure | (100) |\n| Debt | 1,280 |\nSolution:",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "capital | (52) |\n| Dividend paid | (60) |\n| Capital expenditure | (100) |\n| Debt | 1,280 |\nSolution:\n\nFFO = Net income from continuing operations + Depreciation & amortization + Deferred income taxes + Other non-cash items = 180 + 30 + 18 + 28 = 256.\n\nFFO/debt = 256/1,280 = 0.2 or 20%.\n\n• Company X and Company Y operate in the same industry. Based on the financial information below, which company has lower credit risk?\n\n|  | Company X | Company Y |\n| --- | --- | --- |\n| EBITDA margin | 15% | 15% |\n| FCF | (20) | 20 |\n| FCF before dividends | (45) | 18 |\n| Debt/EBITDA | 2.5 | 1.6 |\n| EBITDA/interest expense | 3.0 | 3.5 |\nSolution:",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ividends | (45) | 18 |\n| Debt/EBITDA | 2.5 | 1.6 |\n| EBITDA/interest expense | 3.0 | 3.5 |\nSolution:\n\nCompany Y has lower credit risk. While Company X and Company Y have the same EBITDA margin, Company Y has positive FCF and FCF before dividends, a lower leverage ratio, and a higher coverage ratio than Company X.",
+    "sectionPath": "Learning Outcome > Bowstream Corporation Credit Risk Assessment",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the seniority rankings of debt, secured versus unsecured debt and the priority of claims in bankruptcy, and their impact on credit ratings\nThe debt obligations of a corporate borrower often have different seniority rankings. Some companies and industries have straightforward capital structures, with all the debt equally ranked and issued by one main operating entity. Other companies and industries, due to acquisitions and divestitures (e.g., media companies or conglomerates) or regulation (e.g., banks and utilities), have more complex debt structures. Firms in these industries often have many different subsidiaries, or operating companies, that have their own debt outstanding and parent holding companies that also issue debt with different seniority levels.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "A seniority ranking refers to the priority of payment, with the most senior or highest-ranking debt having the first claim on the cash flows and assets of the issuer. The level of seniority affects the value of an investor’s claim in the event of default and restructuring. Secured debt involves a debtholder claim—a pledge from the issuer—to certain assets and their associated cash flows. This collateral reduces the lender’s potential loss in the event of default, as the lender may take possession of and sell these assets to offset their losses. Seniority rankings involving secured and unsecured debt are shown in Exhibit 4.",
+    "sectionPath": "Learning Outcome > 4.1. Seniority Rankings",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "offset their losses. Seniority rankings involving secured and unsecured debt are shown in Exhibit 4.\n\n[Figure: Exhibit 4: Seniority Rankings]\n [Figure: A diagram showing the seniority ranking of different types of debt. First Lien, senior secured, junior secured are highest ranking in terms of seniority. Senior unsecured, senior subordinated, subordinated and junior subordinated are lowest ranking.]",
+    "sectionPath": "Learning Outcome > 4.1. Seniority Rankings",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "First mortgage and first lien debt are ranked highest among secured creditors in terms of priority of repayment. First mortgage debt or loan refers to the pledge of specific property (e.g., a power plant for a utility). First lien debt or loan refers to a pledge of certain assets that could include buildings but might also include property and equipment, licenses, patents, brands, or inventory. As the name implies, second lien secured debt has a secured interest in the pledged assets that ranks below first lien debt in both collateral protection and priority of payment. Most second lien loans are senior secured obligations of the borrower, which rank above junior secured obligations.",
+    "sectionPath": "Learning Outcome > 4.2. Secured versus Unsecured Debt",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "n loans are senior secured obligations of the borrower, which rank above junior secured obligations.\n\nUnsecured bondholders have only a general claim on an issuer’s assets and cash flows. In the event of default, unsecured debtholders’ claims rank below (i.e., get paid after) those of secured creditors under what is known as the priority of claims.\n\nThe highest-ranked unsecured debt is senior unsecured debt. It is the most common type of corporate bond, ranking below senior secured debt but above subordinated debt. Other, lower-ranked debt includes subordinated debt and junior subordinated debt. Among the various creditor classes, these obligations have the lowest priority of claims and frequently have little or no recovery in the event of default (i.e., an LGD of 100%).",
+    "sectionPath": "Learning Outcome > 4.2. Secured versus Unsecured Debt",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "of claims and frequently have little or no recovery in the event of default (i.e., an LGD of 100%).\n\nDifferent seniority rankings satisfy the needs and demands of both issuers and investors. Issuers seek to optimize their cost of capital—in some cases offering secured debt to meet investor requirements, as in the earlier Royal Caribbean example, and in other cases offering subordinated debt, which is less costly than equity and non-dilutive. The seniority of debt drives decisions in the case of bankruptcy or liquidation. Senior creditors with a secured claim have the right to the value of specific assets before any other claim. If the value of the pledged property is less than the amount of the claim, then the difference becomes a senior unsecured claim. Senior unsecured creditors take priority over all subordinated creditors, who in turn have the right to be paid in full before shareholders receive any compensation. Example 5 shows differences in repayment seniority.",
+    "sectionPath": "Learning Outcome > 4.2. Secured versus Unsecured Debt",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ll before shareholders receive any compensation. Example 5 shows differences in repayment seniority.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 4.2. Secured versus Unsecured Debt",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "The 6.5% VIVU seven-year callable notes were introduced earlier in the curriculum.\n\n| 6.5% Vivivyu Inc. (VIVU) 7-Year Callable Notes |\n| --- |\n| Issuer: | Vivivyu Incorporated |\n| Maturity Date: | 7 Years |\n| Principal Amount: | USD400 million |\n| Interest: Interest Payment: | 6.5% fixed couponSemi-annual |\n| Seniority: | The Notes are secured and unsubordinated obligations of VIVU and rank pari passu with all other secured and unsubordinated debt. |\n| Security: | The Notes are secured by a pledge of certain assets as identified in the Indenture. |\nAssume VIVU also has a 10-year subordinated bond outstanding with the following terms:",
+    "sectionPath": "Learning Outcome > 4.2. Secured versus Unsecured Debt > VIVU Bond",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "Indenture. |\nAssume VIVU also has a 10-year subordinated bond outstanding with the following terms:\n\n| 10.0% Vivivyu Inc. (VIVU) 10-Year Subordinated Notes |\n| --- |\n| Issuer: | Vivivyu Incorporated |\n| Maturity Date: | 10 years |\n| Principal Amount: | USD300 million |\n| Interest: Interest Payment: | 10.0% fixed couponSemi-annual |\n| Seniority: | The Notes will constitute direct, unsecured, and subordinated obligations of the Issuer and shall rank pari passu and without any preference among themselves. |\n| Security: | None |\nWhile the 6.5% notes are senior secured debts, the 10.0% notes are unsecured subordinated debt.",
+    "sectionPath": "Learning Outcome > 4.2. Secured versus Unsecured Debt > VIVU Bond",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ne |\nWhile the 6.5% notes are senior secured debts, the 10.0% notes are unsecured subordinated debt.\n\nIn an insolvency or a restructuring event, the 6.5% notes rank highest in the payment priority as they are backed by certain specified assets as a secondary source of repayment. If the value of the collateral falls short of the total amount of pari passu secured debt, the balance will rank pari passu with senior unsecured creditors in insolvency or restructuring.\n\nThe 10.0% subordinated notes rank below senior secured and senior unsecured debt in the priority of claims, but above junior subordinated debts (if any) and shareholders. These notes have among the lowest priority of claims in an event of default and often have the lowest recovery rate.",
+    "sectionPath": "Learning Outcome > 4.2. Secured versus Unsecured Debt > VIVU Bond",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "All creditors at the same debt seniority level are treated as one class; thus, a senior unsecured bondholder whose debt is due in 30 years has the same pro rata (pari passu) claim in bankruptcy as one whose debt matures in six months. Defaulted debt often continues to trade near the expected recovery rate for bonds expected to enter bankruptcy or liquidation. Recovery rates vary by seniority ranking based upon the priority of claims.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "nkruptcy or liquidation. Recovery rates vary by seniority ranking based upon the priority of claims.\n\nHistorical default data provide statistically meaningful recovery rates by seniority ranking. Exhibit 5 shows recovery rates by seniority ranking for North American non-financial companies. For example, as shown in Exhibit 5, investors recovered 45.9% of the value of defaulted senior secured debt in 2019 but only 31.3% of defaulted senior unsecured issues that year.\n\n[Figure: Exhibit 5: Average Corporate Debt Recovery Rates (%)]",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "d senior unsecured issues that year.\n\n[Figure: Exhibit 5: Average Corporate Debt Recovery Rates (%)]\n\n| Priority Position | Emergence Year |  | Default Year |\n| --- | --- | --- | --- |\n| 2020 | 2019 | 1987–2020 | 2020 | 2019 | 1987–2020 |\n| Term Loans* | 48.5 | 58.1 | 72.6 |  | 50.1 | 52.7 | 86.3 |\n| Senior Secured Bonds | 34.8 | 45.9 | 61.4 |  | 34.8 | 44.6 | 61.4 |\n| Senior Unsecured Bonds | 8.6 | 31.3 | 46.9 |  | 8.6 | 40.5 | 46.9 |\n| Subordinated Bonds | 0.9 | 24.7 | 27.9 |  | 0.9 | 24.7 | 27.9 |\n* Includes all types of term loans: first, second-lien, unsecured.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "7 | 27.9 |  | 0.9 | 24.7 | 27.9 |\n* Includes all types of term loans: first, second-lien, unsecured.\n\nNotes: Emergence year is typically the year the defaulted company emerges from bankruptcy. Default year data refer to the recovery rate of debt that defaulted in that year (i.e., 2019 and 2020) or range of years (i.e., 1987–2020). Data are for North American nonfinancial companies.\n\nSource: Moody’s Investors Service, “Default Trends — Global: Annual Default Study: Following a Sharp Rise in 2020, Corporate Defaults Will Drop in 2021” (28 January 2021).\n\nRecovery rates:\n\n• vary widely by industry,\n\n• vary depending on when they occur in the cycle, and\n\n• represent averages across industries and companies.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "epending on when they occur in the cycle, and\n\n• represent averages across industries and companies.\n\nCompanies entering bankruptcy in industries in secular decline usually have lower recovery rates than those merely facing cyclical economic downturn. Exhibit 6 shows the distribution of selected recovery rates between 1983 and 2020 across industries and debt seniority levels.\n\n[Figure: Exhibit 6: Recovery Rates across Selected Industries, 1983–2020, Measured by Trading\n                  Prices before Default (%)]",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "oss Selected Industries, 1983–2020, Measured by Trading\n                  Prices before Default (%)]\n\n| Industry Groups | 1st Lien Bond | Senior Unsecured Bond | Subordinated Bond |\n| --- | --- | --- | --- |\n| Automotive | 57.94 | 46.08 | 49.46 |\n| Capital Equipment | 62.34 | 36.69 | 45.48 |\n| Energy: Electricity | 81.48 | 58.24 | 39.45 |\n| Energy: Oil & Gas | 56.55 | 36.33 | 39.10 |\n| Environmental | 13.00 | 29.73 | 5.44 |\n| Finance | 47.60 | 45.68 | 27.80 |\n| High-Tech Industries | 53.51 | 33.08 | 23.71 |\n| Retail | 57.78 | 36.30 | 21.68 |\n| Services: Business | 71.14 | 46.83 | 46.22 |\n| Telecommunications | 56.80 | 26.22 | 31.61 |\n|  |  |  |  |\n| Average recovery rate* | 53.04 | 41.80 | 34.69 |\n| Highest recovery rate* | 96.25 | 92.00 | 63.56 |\n| Lowest recovery rate* | 7.00 | 22.18 | 1.47 |\n* Calculated for all the 33 industries identified by Moody’s.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "recovery rate* | 7.00 | 22.18 | 1.47 |\n* Calculated for all the 33 industries identified by Moody’s.\n\nNote: Average defaulted corporate bond and loan recoveries by selected industries, 1983–2020.\n\nSource: Moody’s Investors Service, “Default Trends — Global: Annual Default Study: Following a Sharp Rise in 2020, Corporate Defaults Will Drop in 2021” (28 January 2021).\n\nRecovery rates also vary depending upon when they occur in the credit cycle. When the economy is strong or improving, robust markets exist for the resale of collateral and recovery rates are therefore higher. Conversely, when the economy is weak or weakening, lenders’ ability to liquidate assets at or near the original value is diminished and recovery rates fall.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "rs’ ability to liquidate assets at or near the original value is diminished and recovery rates fall.\n\nImportantly, these recovery rates are averages, with high variability across industries and companies within a given industry. Factors include the composition and proportion of debt across an issuer’s capital structure. An abundance of secured debt will lead to smaller recovery rates on lower-ranked debt. Understanding recovery rates is important because they are a key component of credit analysis and risk, as shown in the following knowledge check.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "use they are a key component of credit analysis and risk, as shown in the following knowledge check.\n\n[Figure: Knowledge Check: Expected Loss]\nThe one-year forward default rate for an issuer in the automotive industry is expected to be 0.8%. What is the expected percentage credit loss of the issuer’s bonds under the historical recovery rate assumptions (see Exhibit 5)?\n\n| Senior secured bond | 58% |\n| --- | --- |\n| Senior unsecured bond | 46% |\n| Subordinated bond | 23% |\nSolution:\n\nRecall from an earlier lesson that:\n\nExpected loss (EL) = POD × LGD\n\nSenior secured bond: EL = 0.008 × (1 – 0.58) = 0.00336 = 0.336%\n\nSenior unsecured bond: EL = 0.008 × (1 – 0.46) = 0.00432 = 0.432%\n\nSubordinated bond: EL = 0.008 × (1 – 0.23) = 0.00616 = 0.616%",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "0.008 × (1 – 0.46) = 0.00432 = 0.432%\n\nSubordinated bond: EL = 0.008 × (1 – 0.23) = 0.00616 = 0.616%\n\nThe priority of claims in bankruptcy under which the highest-ranked creditors get paid out first, followed by the next level, and so on, is a well-established legal standard. However, creditors with lower seniority and even shareholders may receive consideration without more senior creditors being satisfied in full, since bankruptcy resolution takes time. By compensating subordinated debt holders, senior debt holders can accelerate the bankruptcy process.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "y compensating subordinated debt holders, senior debt holders can accelerate the bankruptcy process.\n\nDuring bankruptcy, legal and accounting fees can be substantial, and the company value may decline as key employees and customers leave and competitors actively gain market share. Claimants therefore have an incentive to negotiate and compromise, leading to creditors with lower seniority and other claimants receiving more consideration than they are legally entitled to.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "lower seniority and other claimants receiving more consideration than they are legally entitled to.\n\nWhile a bias in the United States toward reorganization and recovery of companies in bankruptcy exists, elsewhere it is more common to liquidate companies in bankruptcy and maximize value to bank lenders and other senior creditors. Since bankruptcy and bankruptcy laws are very complex and can vary greatly by country, it is difficult to generalize how creditors will fare under a default scenario.",
+    "sectionPath": "Learning Outcome > 4.3. Recovery Rates",
+    "chunkIndex": 87,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "Rating agencies typically provide both issuer and issue ratings for corporate debt. Terminology used to distinguish between issuer and issue ratings includes corporate family rating (CFR) and corporate credit rating (CCR), or issuer credit rating and individual issue credit rating. An issuer rating usually applies to its senior unsecured debt and addresses an obligor’s overall creditworthiness. On the other hand, an individual issue rating refers to specific financial obligations of an issuer and takes such factors as seniority into account. While the probability of default (POD) for an issuer and its issues may be the same due to cross-default provisions, issuer ratings may differ due to loss given default (LGD) differences because of seniority, subordination, and sources of repayment. This rating adjustment methodology is known as notching.",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings",
+    "chunkIndex": 88,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "y, subordination, and sources of repayment. This rating adjustment methodology is known as notching.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings",
+    "chunkIndex": 89,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "As the COVID-19 pandemic began to subside and Royal Caribbean (RCL) announced its resumption of cruise operations in 2021, the company once again approached the debt markets in March, this time with a $1.5 billion 7-year unsecured note issuance used primarily to repay existing debt and to raise cash for other debt maturities. At the time of issuance, RCL had a Moody’s B1 corporate family rating (CFR), while the new unsecured debt issue was rated B2. The company’s senior secured notes, on the other hand, were rated three notches higher, or Ba2, due to the vessels and intellectual property used as collateral, as described in Example 2.",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Royal Caribbean Unsecured Debt",
+    "chunkIndex": 90,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "or Ba2, due to the vessels and intellectual property used as collateral, as described in Example 2.\n\nWhile POD and LGD are the primary factors in assigning ratings, another factor considered by rating agencies is structural subordination, which can arise when a corporation with a holding company structure has debt at both its parent holding company and operating subsidiaries. Operating subsidiary debt is serviced by the cash flow and assets of the subsidiaries before funds can be passed (“upstreamed”) to the holding company to service parent level debt.",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Royal Caribbean Unsecured Debt",
+    "chunkIndex": 91,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "aries before funds can be passed (“upstreamed”) to the holding company to service parent level debt.\n\nDifferent payment priorities and possible higher (or lower) LGDs give rise to a rating agency notching process where issue credit ratings are moved up or down from the issuer rating. Generally, the higher the senior unsecured rating, the smaller the notching adjustment due to a lower perceived risk of default. That is, the need to “notch” the rating to capture the potential difference in loss severity is greatly reduced. For lower-rated credits, however, the risk of default is greater and thus the potential LGD difference in loss from a lower (or higher) priority ranking carries greater weight in assessing an issue’s credit riskiness. Thus, the rating agencies will typically apply larger rating adjustments. Rating agencies differ in their approaches, as discussed in Example 7 below.",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Royal Caribbean Unsecured Debt",
+    "chunkIndex": 92,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "ger rating adjustments. Rating agencies differ in their approaches, as discussed in Example 7 below.\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Royal Caribbean Unsecured Debt",
+    "chunkIndex": 93,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "While all the major rating agencies consider POD and EL in assigning their credit ratings, which ultimately reflect the agencies’ forward-looking opinion of the relative level of credit risk, nuanced differences exist between credit rating agencies.\n\nFor example, Moody’s defines credit risk as “the risk that an entity may not meet its contractual financial obligations as they come due and any estimated financial loss in the event of default or impairment.” In so doing, the rating agency considers recovery as a rating factor in evaluating the creditworthiness of debt (especially for speculative-grade debt). In other words, its rating scale principally reflects EL.",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Different Approaches to Credit Ratings",
+    "chunkIndex": 94,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "t (especially for speculative-grade debt). In other words, its rating scale principally reflects EL.\n\nOn the other hand, S&P Global Ratings assigns credit ratings that primarily reflect POD. The agency issues separate recovery ratings in addition to rating specific debt issues. These recovery ratings consider the relative seniority and loss severity of particular issues in the event of default. S&P may also consider recovery ratings in making its notching adjustments.\n\nFitch Ratings takes a similar approach to S&P. Fitch assigns Issuer Default Ratings (“IDRs”) reflecting a POD view. Notching adjustments then apply to issue ratings by considering recovery expectations for specific issues.\n\n(Sources: Moody’s, S&P, and Fitch.)\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Different Approaches to Credit Ratings",
+    "chunkIndex": 95,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "overy expectations for specific issues.\n\n(Sources: Moody’s, S&P, and Fitch.)\n\n[Figure: Question Set]\n\n• A company with the following simplified balance sheet faces impairment on its net current assets (other than cash) of USD90. Identify the potential recovery of the company’s debt according to the priority of claims in an event of default:\n\n| Assets | USD | Liabilities & Equity | USD |\n| --- | --- | --- | --- |\n| Cash | 40 | Secured bank loans (secured by cash collateral) | 30 |\n| Net Current Assets (other than Cash) | 100 | Unsecured bonds | 90 |\n| Net Fixed Assets | 60 | Subordinated bonds | 10 |\n|  |  | Common shares | 40 |\n|  |  | Retained earnings | 30 |\n| Total Assets | 200 | Total Liabilities & Equity | 200 |",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Different Approaches to Credit Ratings",
+    "chunkIndex": 96,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "es | 40 |\n|  |  | Retained earnings | 30 |\n| Total Assets | 200 | Total Liabilities & Equity | 200 |\n\n• Shareholders and subordinated debtholders receive zero recovery, while unsecured bondholders receive partial recovery.\n\n• Unsecured debtholders receive zero recovery as the impairment equals the amount of unsecured debt outstanding.\n\n• Subordinated and unsecured bondholders both face partial recovery, as the impairment is greater than the sum of these bonds outstanding.\n\nSolution:\n\nA is correct. The seniority ranking of the capital structure is as follows:\n\nSecured bank loans > Unsecured bonds > Subordinated bonds > Equity",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Different Approaches to Credit Ratings",
+    "chunkIndex": 97,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "capital structure is as follows:\n\nSecured bank loans > Unsecured bonds > Subordinated bonds > Equity\n\nThe USD90 impairment will initially be absorbed by the company’s most junior claim, equity (including common shares and retained earnings), with a total equity value of USD70 (40 + 30 = 70).\n\nThe remaining USD20 (USD90 – USD70) impairment balance will be borne by the next junior claim, subordinated bonds. As subordinated bonds total just USD10, they have zero recovery.\n\nThe remaining USD10 impairment is allocated to the unsecured bonds. The USD10 impairment reduces the recovery to USD80 (USD90 – USD10). The USD30 bank loans secured by cash collateral are unaffected, as the cash collateral value of USD40 fully covers this loan.",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Different Approaches to Credit Ratings",
+    "chunkIndex": 98,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "red by cash collateral are unaffected, as the cash collateral value of USD40 fully covers this loan.\n\n• State true/false to the following statement and explain your reasoning: Notching is the rating adjustment process whereby the credit rating of a corporate issuer can be moved up or down from the sovereign credit rating.\n\nSolution:\n\nFalse. Notching is the rating adjustment process whereby the credit rating of a bond can be moved up or down from the issuer credit rating.\n\n• Why is the probability of default likely to be the same for all unsubordinated bonds of an issuer?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Different Approaches to Credit Ratings",
+    "chunkIndex": 99,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "e probability of default likely to be the same for all unsubordinated bonds of an issuer?\n\nSolution:\n\nCross-default provisions exist where an event of default on one bond triggers default on all outstanding debt, implying the same default probability for all issues. However, issue ratings may differ due to LGD differences.\n\n• An issuer credit rating assigned by the rating agencies reflects the:\n\n• recovery rate of a specific debt of the issuer.\n\n• expected credit loss of all the issuer’s outstanding debt.\n\n• probability of default of the issuer’s senior unsecured debt.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Different Approaches to Credit Ratings",
+    "chunkIndex": 100,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  },
+  {
+    "text": "suer’s outstanding debt.\n\n• probability of default of the issuer’s senior unsecured debt.\n\nSolution:\n\nThe correct answer is C. An issuer credit rating usually applies to the issuer’s senior unsecured debt and is meant to address the issuer’s overall creditworthiness in the form of probability of default (and for some rating agencies, both probability of default and expected recovery).",
+    "sectionPath": "Learning Outcome > 4.4. Issuer and Issue Ratings > Different Approaches to Credit Ratings",
+    "chunkIndex": 101,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers"
+  }
+]

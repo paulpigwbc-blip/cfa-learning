@@ -1,0 +1,1244 @@
+[
+  {
+    "text": "Earlier lessons addressed a firm’s short-term activities and longer-term capital investment decisions. We now turn to the last part of the balance sheet: long-term debt and equity financing, known as a firm’s capital structure. The first lesson introduces the basic objective of most managers when choosing a capital structure: minimizing the firm’s weighted-average cost of capital. The second lesson considers the internal and external factors that influence a firm’s choice of—and investors’ willingness to offer—debt versus equity financing. While capital structure seems like an important decision for boards and managers, it is the present value of future cash flows, rather than a firm’s capital structure, that primarily drives a firm’s value, a central insight in the influential work of Franco Modigliani and Merton Miller. In the third lesson, we explore the simplifying assumptions used by Modigliani and Miller to demonstrate the irrelevance of capital structure to firm value, and then we relax these assumptions to show the impact of both taxes and the cost of financial distress. In the final lesson, we discuss optimal and target capital structures for issuers.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "nancial distress. In the final lesson, we discuss optimal and target capital structures for issuers.\n\n[Figure: Learning Module Overview]\n\n• An issuer’s cost of capital is composed of its cost of debt and equity, which are defined as its investors’ required rates of return on debt and equity financing. An issuer’s cost of capital is estimated using a weighted average of the costs of debt and equity, using either current market value or management’s target weights of each type of financing as the weights.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "either current market value or management’s target weights of each type of financing as the weights.\n\n• Issuers generally aim to minimize their weighted-average cost of capital and to match the duration of their assets and financing. Managements’ target capital structures are usually stated using book values or indirectly through financial leverage ratios, such as a maximum ratio of debt or net debt to EBITDA or a minimum credit rating.\n\n• While management has some influence, the total amount and type of financing needed or the weights in the WACC calculation often depends on the issuer’s business model (e.g., capital intensive or capital light) and on the company’s life cycle stage.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "r’s business model (e.g., capital intensive or capital light) and on the company’s life cycle stage.\n\n• The component costs of debt and equity are determined by top-down factors, such as financial market and industry conditions, and by issuer-specific factors, including the stability of revenues and operating and financial leverage.\n\n• Modigliani and Miller (MM) showed, under a restrictive set of assumptions including no taxes, that an issuer’s capital structure is irrelevant to firm value. MM relaxed the assumptions by considering corporate taxes, financial distress, and bankruptcy costs and showed that capital structure does matter, although far less than an issuer’s future cash flows, for firm value.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "capital structure does matter, although far less than an issuer’s future cash flows, for firm value.\n\n• Under MM’s static trade-off theory of capital structure, the optimal capital structure occurs where the tax benefit of debt equals the financial distress costs associated with debt.\n\n• The pecking order theory of capital structure is an alternative to the static theory and suggests that a firm will use internal financing as much as possible. If external financing is needed, the firm prefers private debt over public debt and will limit the use of equity financing if possible.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "uestions are intended to help you gauge your current level of understanding of this learning module.\n\n• In computing WACC, the cost of equity is higher than the cost of debt because the:\n\n• cost of debt is set by management.\n\n• distributions to shareholders are tax deductible.\n\n• debt investors take less risk than equity investors.\n\nSolution:\n\nC is correct. Debt is less risky than equity because it has a priority, contractual claim on the firm’s cash flow. Additionally, some debt is secured with an underlying asset. In contrast, equity is a residual claim.\n\nA is incorrect because an issuer’s cost of debt, like its cost of equity, is determined by financial market participants.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "e an issuer’s cost of debt, like its cost of equity, is determined by financial market participants.\n\nB is incorrect because, generally, distributions to shareholders, such as dividends, are not tax deductible while interest expense is tax deductible in many jurisdictions.\n\n• Nutry, Inc., has a capital structure of 30% debt and 70% equity, and interest expense is tax deductible. Debt investors require a before-tax return of 5%, and equity investors’ required return is 10%. If the marginal corporate tax rate is 20%, the WACC is closest to:\n\n• 5.9%.\n\n• 8.2%.\n\n• 8.5%.\n\nSolution:\n\nB is correct. Nutry’s WACC is calculated as follows:\n\nWACC = (Weighting of debt × Cost of debt) + (Weighting of equity × Cost of equity)\n\n= (0.3)(5%)(1 – 0.2) + (0.70)(10%) = 8.2%.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "× Cost of debt) + (Weighting of equity × Cost of equity)\n\n= (0.3)(5%)(1 – 0.2) + (0.70)(10%) = 8.2%.\n\nThus, the WACC for Nutry is 8.2%. The cost of debt is stated on an after-tax basis because interest expense is tax deductible in Nutry’s jurisdiction.\n\n• The optimal capital structure is determined where the benefit of the debt tax shield is offset by the cost of financial distress under the:\n\n• pecking order theory.\n\n• free cash flow hypothesis.\n\n• static trade-off theory of capital structure.\n\nSolution:\n\nC is correct. The static trade-off theory of capital structure incorporates both the value-enhancing effect of the tax shield and the value-reducing impact of the costs of financial distress. At the optimal level of debt, the financial distress cost equals the tax benefit of debt.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "distress. At the optimal level of debt, the financial distress cost equals the tax benefit of debt.\n\nThe pecking order theory states that firms use internally generated funds first because there are no floatation costs or negative signals. If more funds are needed, firms issue debt and only as a last resort will they issue equity. There is no optimal capital structure.\n\nThe free cash flow hypothesis argues that higher debt levels discipline managers by forcing them to manage the company efficiently and use cash wisely so the company can make its interest and principal payments.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "company efficiently and use cash wisely so the company can make its interest and principal payments.\n\n• True or False: Managers cannot precisely estimate the optimal capital structure, but they often establish a target capital structure. An issuer’s actual capital structure may differ from its target based on business and financial market conditions.\n\n• True\n\n• False\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "iffer from its target based on business and financial market conditions.\n\n• True\n\n• False\n\nSolution:\n\nA is correct. Since management cannot estimate the optimal capital structure in practice, it instead sets a target capital structure. The actual capital structure may deviate from the target for several reasons. First, the firm may be able to issue debt at a favorable rate, so management takes advantage of these opportunities. Second, changing market values of the firm’s debt and equity may cause the firm’s actual capital structure to differ from its target. Transaction costs make it costly to constantly adjust to the changing market values.\n\n• The amount and type of financing needed or the weights in the WACC calculation depend on the issuer’s:\n\n• business model.\n\n• financial leverage.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "he weights in the WACC calculation depend on the issuer’s:\n\n• business model.\n\n• financial leverage.\n\n• proportion of fixed cost to total costs.\n\nSolution:\n\nA is correct. The amount and type of financing needed or the weights in the WACC calculation depend on the business model and the stage in the company’s life cycle. Some businesses require large amounts of assets and are capital intensive. Other business models require less assets and are capital light.\n\nB and C are incorrect because the proportion of fixed assets to total costs (operating leverage) and financial leverage are issuer-specific factors that influence the component costs of debt and equity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "inancial leverage are issuer-specific factors that influence the component costs of debt and equity.\n\n• Under Modigliani and Miller (MM), if one assumes no taxes and no financial distress cost, among other assumptions, the value of the company is:\n\n• determined by its capital structure.\n\n• determined solely by its expected future cash flows.\n\n• set so the value of levered company is greater than that of the unlevered company.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ws.\n\n• set so the value of levered company is greater than that of the unlevered company.\n\nSolution:\n\nB is correct. MM showed that under a set of restrictive assumptions, including zero taxes, the firm’s value is unaffected by its financing mix or capital structure. It is the firm’s cash flow that is the primary determinant of value. If the market value of the company is not affected by its financing mix, then the value of the levered firm is equal to the value of the unlevered firm.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 13,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the weighted-average cost of capital for a company\nAs discussed in prior lessons, issuers make capital investments that are expected to have a return on investment greater than the required rate of return. An issuer’s required rate of return on its capital investments is derived from its investors’ required rates of return, adjusted for specific risks in the project. If the issuer has exhausted its positive-NPV project opportunities, it should return capital to investors so they can invest elsewhere and earn their required rate of return. Not doing so would destroy value for investors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "st elsewhere and earn their required rate of return. Not doing so would destroy value for investors.\n\nFor an issuer, its required rate of return is also known as its cost of capital. Since issuers use both debt and equity, the cost of capital is composed of the cost of debt and the cost of equity. As described in prior lessons, debt is less risky than equity for investors because it is a priority, fixed claim on a firm’s cash flows while equity is a residual claim of indeterminate length. Additionally, debt is sometimes secured with an underlying asset that would be transferred to the debtholder in the event of default, further reducing risk for the debt investor. Therefore, debt investors have lower required rates of return than equity investors because they take less risk; equivalently, an issuer’s cost of debt is lower than its cost of equity financing.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "y take less risk; equivalently, an issuer’s cost of debt is lower than its cost of equity financing.\n\nAn issuer’s weighted-average cost of capital (WACC) blends its costs of debt and equity to obtain a single cost of capital. The WACC, after adjusting for any project-specific risks, is what issuers use as r in NPV analysis and as the hurdle rate for IRR analysis.\n\nThe calculation of WACC is shown in Equation 1:\n\nEquation 1 \n\nWACC = (Cost of debt × Weighting of debt) + (Cost of equity × Weighting of equity).\n\nThe estimation of each component of Equation 1 will be covered in much greater detail in lessons on fixed income and equity later in the curriculum. For now, note the following observations.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "essons on fixed income and equity later in the curriculum. For now, note the following observations.\n\n• The cost of debt for an issuer is debt investors’ required rate of return on debt financing. The interest rate on existing unsecured loans and bonds is typically a good starting point. However, if we want a forward-looking measure, meaning the interest rate on new debt raised to finance a new project, we might instead look to what interest rates similarly situated companies have recently borrowed at. Additionally, in jurisdictions where interest expense is tax deductible, we reduce the nominal cost of debt by multiplying by (1 – Tax rate) to obtain an after-tax amount.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": ", we reduce the nominal cost of debt by multiplying by (1 – Tax rate) to obtain an after-tax amount.\n\n• The weightings of debt and equity are either their market value proportions or target weights provided by management, which are typically on a book value basis. Market value weights are more commonly used because book values reflect historical prices of debt and equity, while investors’ opportunity costs are based on current market prices of debt and equity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "nd equity, while investors’ opportunity costs are based on current market prices of debt and equity.\n\n• The cost of equity for an issuer is equity investors’ required rate of return. Unlike the cost of debt, we do not have a historical interest rate to observe as a starting point. We do know that the cost of equity is higher than the cost of debt because of equity’s riskiness and because distributions to shareholders are not tax deductible.\n\nOne simplistic approach is to simply observe the historical returns on equities in general—because perhaps equity investors are expecting a similar rate of return going forward—and adjust that rate for the company-specific considerations we will discuss in the next lesson, such as how stable a company’s cash flows are.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ic considerations we will discuss in the next lesson, such as how stable a company’s cash flows are.\n\nOne long-running broad market index of stocks has increased by a compound annual growth rate (CAGR) of 10% from 1928 to 2021, so 10% is a starting estimate for the cost of equity we’ll use for these lessons. Expected and required rates of return for equity investors are rich topics that will be discussed in more detail later in the curriculum.\n\n• If an issuer has additional types of financing with different risk and return characteristics from those of debt and equity—for example, preferred stock and non-controlling interests—the weighted-average after-tax cost of that financing needs to be added to Equation 1 as well.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "rests—the weighted-average after-tax cost of that financing needs to be added to Equation 1 as well.\n\n[Figure: Knowledge Check: Computing WACC]\nAssume that ABC Corporation is financed with 40% debt and 60% equity. Also assume that interest expense is tax deductible. ABC Corporation wishes to maintain these proportions as it raises new funds.\n\nABC’s debt investors’ required rate of return, measured before taxes, is 4%, and its equity investors’ required rate of return is 10%. If the company’s marginal tax rate is 23%, what is ABC’s weighted-average cost of capital?\n\nSolution:\n\nABC’s weighted-average cost of capital is 7.23%:\n\nWACC = [(1 – Tax rate) × Pre-tax cost of debt × Weighting of debt] + (Cost of equity × Weighting of equity).\n\nWACC = [0.04 × (1 – 0.23) × 0.40] + (0.10 × 0.60).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "debt] + (Cost of equity × Weighting of equity).\n\nWACC = [0.04 × (1 – 0.23) × 0.40] + (0.10 × 0.60).\n\nWACC = 7.23%.\n\n[Figure: Discussion]\nIf ABC’s management maintains the company’s current mix of financing (40% debt, 60% equity), what would happen to ABC’s weighted-average cost of capital if its cost of debt decreases by 1%? If its cost of equity increases by 1%? What about if the company’s tax rate changes? Write your responses on this lesson’s discussion board on the LES.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "f the company’s tax rate changes? Write your responses on this lesson’s discussion board on the LES.\n\nAs demonstrated in the prior module, capital investments increase firm value if their returns exceed required rates of return. The prior module focused on the return on investment as the main driver of value, but it is also clear that a lower required rate of return would increase NPV, too, or at least provide a lower threshold for value-creative investments. This forms the basis for one of the most common objectives for managers in capital structure decisions, the mix of debt and equity financing: Choose whichever one leads to the lowest WACC. However, the cost of debt and equity are not chosen by management but, rather, are determined in financial markets by investors, so it is a dynamic and non-trivial endeavor. The second objective of management in choosing a capital structure is, where possible and economical, matching the liquidity or time horizon with that of its capital investments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ossible and economical, matching the liquidity or time horizon with that of its capital investments.\n\n[Figure: Question Set]\n\n• XYZ corporation has a capital structure of 30% debt and 70% equity, and interest expense is tax deductible. Debt investors require a before-tax return of 6%, and equity investors’ required return is 12%. If the marginal corporate tax rate rises from 20% to 25%, the change in the WACC is closest to:\n\n• –0.09%.\n\n• 0.09%.\n\n• 0.30%.\n\nSolution:\n\nA is correct. XYZ’s WACC at a tax rate of 20% is calculated as follows:\n\nWACC = (Weighting of debt × Cost of debt) + (Weighting of equity × Cost of equity)\n\n= (0.3)(6%)(1 – 0.2) + (0.70)(12%) = 9.84%.\n\nXYZ’s WACC at a tax rate of 25% is calculated as follows:\n\nWACC = (0.3)(6%)(1 – 0.25) +(0.70)(12%) = 9.75%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ACC at a tax rate of 25% is calculated as follows:\n\nWACC = (0.3)(6%)(1 – 0.25) +(0.70)(12%) = 9.75%.\n\nThus, WACC declines by 0.09% as the after after-tax cost of debt declines from 4.8% to 4.5%.\n\n• True or False: Since the cost of debt and equity are controlled by the firm, managers can lower the cost of capital for the firm by reduce reducing the cost of debt and equity used in their capital allocation process. \n\n• True\n\n• False\n\nSolution:\n\nB is correct. This statement is false because the costs of debt and equity are not selected by management but are determined in financial markets by investors, though they are influenced by management’s actions.\n\nQuestions 3 and 4 relate to the following information:\n\nCompany X has the following on the right-hand side of its balance sheet:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "the following information:\n\nCompany X has the following on the right-hand side of its balance sheet:\n\n| Bonds $400,000 |\n| --- |\n| Common stock (40,000 shares) $600,000 |\n| Total liabilities and equity $1,000,000 |\nThe price of Company X stock is currently $20 per share. The required return before tax on debt is 5%, and the required return on equity is 10%.\n\n• In calculating WACC for Company X, the weight for debt using book values for the balance sheet components is likely to be ________________ than the weight for debt using market values for the balance sheet components.\n\n• lower\n\n• the same\n\n• higher\n\nSolution:\n\nC is correct.\n\nThe book value weights are computed as follows:\n\nWd = $400,000/$1,000,000 = 0.40.\n\nWe = $600,000/$1,000,000 = 0.60.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "weights are computed as follows:\n\nWd = $400,000/$1,000,000 = 0.40.\n\nWe = $600,000/$1,000,000 = 0.60.\n\nThe market value of equity is equal to $20 × 40,000 shares = $800,000.\n\nThe market value weights are computed as follows:\n\nWd = $400,000/$1,200,000 = 0.33.\n\nWe = $800,000/$1,200,000 = 0.67.\n\nThus, the book value weight for debt (0.40) is higher than the market value weight (0.33).\n\n• If the marginal corporate tax rate is 20% and the stock price increases to $25, the WACC for Company X is closest to:\n\n• 7.60%.\n\n• 8.26%.\n\n• 8.55%.\n\nSolution:\n\nB is correct.\n\nThe book value weights are computed as follows:\n\nWd = $400,000/$1,000,000 = 0.40.\n\nWe = $600,000/$1,000,000 = 0.60.\n\nThe market value of equity is equal to $25 × 40,000 shares = $1,000,000.\n\nThe market value weights are computed as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ity is equal to $25 × 40,000 shares = $1,000,000.\n\nThe market value weights are computed as follows:\n\nWd = $400,000/$1,400,000 = 0.29.\n\nWe = $1,000,000/$1,400,000 = 0.71.\n\nThe appropriate weights for the WACC calculation are the market weights\n\nCompany X’s WACC, using the market weights, is calculated as follows:\n\nWACC = (weighting of debt * cost of debt) + (weighting of equity * cost of equity)\n\n= (0.29) (5%)(1-0.2) +(0.71)(10%) = 8.26%\n\n• Fill in the blanks using the following two terms:\n\n• higher\n\n• lower\n\nShareholder value is increased by a ________________ return on investment and a capital structure that results in a ________________ WACC.\n\nSolution:\n\nShareholder value is increased by a higher return on investment and a capital structure that results in a lower WACC.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain factors affecting capital structure and the weighted-average cost of capital\nIssuers desire a capital structure that minimizes its weighted-average cost of capital and generally matches the duration of its assets. The total amount and type of financing needed are generally determined by the issuer’s business model and its position in the corporate life cycle. The costs of debt and equity are determined in financial markets by top-down factors that affect debt and equity markets generally, as well as investors’ assessments of issuer-specific risk factors, as summarized in Exhibit 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ally, as well as investors’ assessments of issuer-specific risk factors, as summarized in Exhibit 1.\n\n[Figure: Exhibit 1: Factors Affecting Capital Structure]\n [Figure: A chart illustrates different types of assets and liabilities in a business and how they are influenced by internal and external factors.] \n\nExpand / Collapse Extended DescriptionShort-term liabilities, long-term debt, and equity point to both internal and external factors. Internal factors influencing the structure include business model, stage in life cycle, cash flow and profitability, types of assets and ownership. External factors include capital markets and economic conditions, regulatory constraints, industry factors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "The total amount and type of financing needed (thus, the weightings in the WACC calculation) generally depend on the issuer’s business model and its position in the corporate life cycle.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed",
+    "chunkIndex": 31,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Some businesses require a lot of assets—for example, those in utilities; transportation; real estate; some types of manufacturing, such as semiconductors; and natural resource production. These are known as capital-intensive businesses. This need for lots of assets is evident from low asset turnover (low sales-to-total-assets ratio), high capital expenditures to sales, and high net-working-capital-to-sales ratios.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.1. Capital-Intensive Businesses",
+    "chunkIndex": 32,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "tal-assets ratio), high capital expenditures to sales, and high net-working-capital-to-sales ratios.\n\nWhile many businesses were once vertically integrated and more capital intensive, many have separated into multiple, focused companies where the capital-intensive business is separate from the customer-facing brand or service businesses. The businesses then have contractual rather than ownership relations. For example, Hilton Worldwide, one of the world’s largest hotel companies, operates almost all its hotel rooms through long-term franchise or management agreements, with the hotels themselves owned by others. Similarly, NVIDIA designs and tests its products but does not manufacture semiconductor wafers; that capital-intensive activity is instead done by Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.1. Capital-Intensive Businesses",
+    "chunkIndex": 33,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "instead done by Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.1. Capital-Intensive Businesses",
+    "chunkIndex": 34,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Many business models require fungible and tangible assets, such as\n\n• office space,\n\n• data centers,\n\n• IT devices, such as PCs, phones, and tablets,\n\n• aircraft, and\n\n• automobiles.\n\nWhile companies could buy these assets for cash or borrow cash and buy them, a more common approach is to lease them from a lessor, such as a bank or specialized asset lessor—for example, AerCap Holdings N.V., which leases over 1,000 aircraft to airlines.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.1. Capital-Intensive Businesses > Leases as Debt Financing",
+    "chunkIndex": 35,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "alized asset lessor—for example, AerCap Holdings N.V., which leases over 1,000 aircraft to airlines.\n\nA lease is like a loan, but rather than receiving cash in exchange for interest and principal payments, the borrower (lessee) receives an asset in exchange for lease payments. Implicit in the lease is an interest rate that is often much lower than what the lessee would have been lent cash for, because the leased asset is collateral and because lessors are often large companies that can borrow cheaply.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.1. Capital-Intensive Businesses > Leases as Debt Financing",
+    "chunkIndex": 36,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "he leased asset is collateral and because lessors are often large companies that can borrow cheaply.\n\nAnother similar approach to financing fungible and tangible assets is through secured debt. By using the asset as collateral for a loan or bond, the issuer may be able to obtain a far lower cost of debt than on an unsecured basis. This is true of a downtown office building but probably not for a highly specialized factory in a remote location or a consumable asset that has little value to investors as collateral.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.1. Capital-Intensive Businesses > Leases as Debt Financing",
+    "chunkIndex": 37,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "factory in a remote location or a consumable asset that has little value to investors as collateral.\n\nThe capital structures of some firms can be regulated by governments. For example, banks must adhere to regulatory capital standards by maintaining a certain percentage of equity as a proportion of assets. Similarly, regulatory oversight of public utility companies by local governments can influence their capital structures through rules and regulations relating to setting pricing/rates. This generally increases WACC because it results in higher equity financing.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.1. Capital-Intensive Businesses > Leases as Debt Financing",
+    "chunkIndex": 38,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Some business models—notably in the technology sector, as well as service businesses that have shed their capital-intensive businesses—have low capital needs (i.e., high fixed asset turnover and/or low capital-expenditures-to-sales-ratios), known as capital-light businesses, or asset-light businesses. Their assets might be primarily composed of excess cash and some intangibles. This reflects several factors:\n\n• They simply operate a network for others that own assets and thus do not need to seek financing for them from financial markets. For example, Uber and Airbnb operate global ridesharing and hospitality networks, respectively, that connect drivers and hosts who own the automobile and real estate assets with riders and guests. The companies earn commissions and fees from network users.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.2. “Capital-Light” Businesses",
+    "chunkIndex": 39,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "al estate assets with riders and guests. The companies earn commissions and fees from network users.\n\n• The company may charge its customers upfront for services or have a very short or negative cash conversion cycle, thus obviating the need for external financing for working capital.\n\n• The company may compensate employees and management primarily with stock, which the employees and management are happy to accept based on a rising stock price, again obviating the need for cash. This is technically a form of equity financing, but from employees rather than formal financial markets.\n\n• If the company is profitable from an early stage and is capital light, it may not need to raise significant external financing unless management intends to expand quickly.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.2. “Capital-Light” Businesses",
+    "chunkIndex": 40,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Besides the business model determining the amount of financing needed, a large determinant of the type of financing (debt versus equity) used is based on the company’s life cycle stage. Rather than a static capital structure, most firms have a capital structure that changes over time. The framework in Exhibit 2 describes the relationship between a company’s life cycle stage, its cash flow characteristics, and its ability to support debt.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.3. Corporate Life Cycle",
+    "chunkIndex": 41,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "etween a company’s life cycle stage, its cash flow characteristics, and its ability to support debt.\n\n[Figure: Exhibit 2: Capital Structure and Company Life Cycle]\n [Figure: The cash flow increases from negative to positive from the startup to growth phase and stabilizes in the maturity phase. The company starts making revenue in the growth phase and the revenue generated stabilizes in the maturity phase.] \n| Feature / Phase | Startup | Growth | Mature |\n| --- | --- | --- | --- |\n| Revenue Growth | Initial | Rising | Slowing |\n| Free Cash Flow | Negative | Rising | Stable |\n| Business Risk | High | Medium | Low |\n| Debt Availability | Little or None | Rising | High |\n| Debt Type | Convertible | Secured | Unsecured |",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.3. Corporate Life Cycle",
+    "chunkIndex": 42,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "bt Availability | Little or None | Rising | High |\n| Debt Type | Convertible | Secured | Unsecured |\n\nAs companies mature, business risk typically declines and a firm’s cash flows turn positive and stabilize, allowing for greater use of debt financing on better terms and at lower cost. Note that the framework considers free cash flow, which is net of capital investment. Profitable, high-growth businesses may have negative free cash flow once greater investments are considered. While the life cycle stages of a company often mirror those of an industry, both startup and growth companies can often be found in mature industries. Examples include restaurants and apparel, with new concepts, formats, and fashions appearing regularly, as well as technology-driven disruption of established industries, such as advertising (TikTok and Douyin), retail (Shopify), and automobiles (Tesla and BYD).",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.3. Corporate Life Cycle",
+    "chunkIndex": 43,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "• Early in its life, a company requires funding to develop and launch its first product or service. Revenues are zero or minimal, and the risk of business failure is high. The uncertain prospects and negative free cash flow lead most startups to seek equity rather than debt financing. Many stock exchanges have minimum size and profitability requirements and costly regulatory requirements, so equity financing for startups is usually sourced from founders, employees, and venture capital investors rather than through an IPO.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.3. Corporate Life Cycle > Early Stage/Startup",
+    "chunkIndex": 44,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "usually sourced from founders, employees, and venture capital investors rather than through an IPO.\n\n• At this early stage, the only types of debt financing that might be available are leases and convertible debt. Leased assets commonly include office or retail real estate that can be leased at a low cost. Second, in some cases, startups may be able to raise convertible debt, or debt that offers investors the right to convert the debt to equity in the future at a predetermined price, while usually deferring interest payments until maturity. Convertible debt and other instruments combining debt and equity features are covered later in the curriculum.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.3. Corporate Life Cycle > Early Stage/Startup",
+    "chunkIndex": 45,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "• As a company emerges from the startup stage, product demand may result in rising revenue and accelerating growth, but further investment is needed to support growth and build scale. This includes sales and marketing expenses, growth-related capital expenditures, and working capital. Free cash flow is still likely negative, but visibility is improving as the firm establishes its customer and supplier base.\n\n• As business risk declines and free cash flow improves, the business becomes more attractive to lenders. Many growth companies use debt conservatively to preserve operational and financial flexibility and minimize the risk of financial distress. Equity remains the predominant source of financing.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.3. Corporate Life Cycle > Growth",
+    "chunkIndex": 46,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "• As a firm reaches maturity, revenue growth slows but also becomes more predictable. A mature firm usually generates reliable and positive free cash flow and likely has an established customer and supplier base. There is typically a decline or a deceleration in growth-related investment spending. Consistent free cash flow allows the company to borrow more cheaply, which is usually more attractive than higher-cost equity.\n\n• In practice, large, mature public companies commonly use significant debt in their capital structures, although many seek to maintain an investment-grade credit rating to preserve maximum financial flexibility and minimize the cost of debt. Mature companies may elect to distribute capital to shareholders by increasing dividends or repurchasing shares.",
+    "sectionPath": "Learning Outcome > 3.1. Determinants of the Amount and Type of Financing Needed > 3.1.3. Corporate Life Cycle > Mature Phase",
+    "chunkIndex": 47,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "The costs of debt and equity are determined in financial markets by top-down factors that affect debt and equity markets generally, as well as investors’ assessments of issuer-specific factors. While the cost of debt is lower than the cost of equity, these costs are influenced by the same risk factors and thus tend to move together because they are claims on the same cash flows.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity",
+    "chunkIndex": 48,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Top-down factors affecting the cost of capital include financial market conditions and industry conditions.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.1. Top-Down Factors",
+    "chunkIndex": 49,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "n factors affecting the cost of capital include financial market conditions and industry conditions.\n\nEconomic conditions can significantly influence debt and equity investors’ expected returns, whether in private or public markets. Debt investors can invest on a nearly risk-free basis in sovereign government debt and will demand a spread over that as compensation for assuming the issuer-specific risks. Macroeconomic and country-specific factors (real growth, inflation, monetary policy, and exchange rate changes) can increase both interest rates on sovereign governments debt and credit spreads across issuers. As recession risk increases, debt investors may charge borrowers much higher spreads, owing to the increasing possibility of default. This effect is often more pronounced among firms in cyclical sectors, such as mining, materials, or industrials, in which revenues and cash flows vary widely through the economic cycle. The same is true for equity investors; companies ideally want to borrow when interest rates are low, and they want to issue equity when stock prices are high. This tends to follow the same conditions as when credit spreads are low.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.1. Top-Down Factors",
+    "chunkIndex": 50,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "when stock prices are high. This tends to follow the same conditions as when credit spreads are low.\n\nThe industry in which a firm operates is likely to have a significant effect as well. Exposure to economic factors is generally based on the products or services the issuer sells. For example, higher oil prices might lead to lower credit spreads and greater investor willingness to increase financial leverage for oil producers, while the opposite may happen for airlines, for which fuel is a significant expense.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.1. Top-Down Factors",
+    "chunkIndex": 51,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Debt and equity investors consider the risk and return profile of an issuer and adjust their required rates of return relative to base rates or broad averages by evaluating risk factors, including the following:\n\n• Sales risks\n\n• Profitability risks (operating leverage)\n\n• Financial leverage and interest coverage\n\n• Collateral/type of assets owned by the firm.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 52,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "everage)\n\n• Financial leverage and interest coverage\n\n• Collateral/type of assets owned by the firm.\n\nInvestors are more confident, all else equal, in firms with stable, predictable, and growing revenues and so will extend financing at lower costs to these types of firms. This is generally the result of size and the characteristics of the firm’s products and services. For example, established firms in the telecommunications or software industries have stable cash flow streams from recurring subscription-based revenues from many customers, so no single customer represents more than a small fraction of total revenues. In contrast, such industries as automobile and construction equipment manufacturing have more volatile cash flows that are highly sensitive to economic conditions, increasing the risk of default should business conditions worsen.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 53,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "sensitive to economic conditions, increasing the risk of default should business conditions worsen.\n\nBesides stability of revenues, stability of profit margins is also an important factor, which is determined by a company’s proportion of fixed versus variable costs. This is often measured using a firm’s operating leverage, or its proportion of fixed costs to total costs:\n\nEquation 2 \n\nOperating leverage = Fixed costs/Total costs.\n\nCompanies with higher operating leverage experience a greater change in cash flow and profitability for a given change in revenue than firms with low operating leverage, as shown in the following example.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 54,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "a given change in revenue than firms with low operating leverage, as shown in the following example.\n\n[Figure: Knowledge Check: Fixed vs. Variable Cost and Firm Profitability]\nConsider two companies fully financed by equity. Each firm has revenue of 100 over a particular period and expenses of 70.\n\n• The first company (FirmFC+) has fixed costs (FC) of 50 and variable costs (VC) equal to 20% of sales, or 20.\n\n• The second company (FirmFC–) has fixed costs of 20 and variable costs equal to 50% of sales.\n\n• Calculate profit (revenue – total costs) for each firm, and compare their returns on equity (profit/total equity).\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 55,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "– total costs) for each firm, and compare their returns on equity (profit/total equity).\n\nSolution:\n\nSolve for profit by subtracting fixed costs (FC) and variable costs from revenue and dividing the profit by total equity to calculate the one-period return on equity:\n\n| Firm FC + (Primarily Fixed Cost) |  | Firm FC – (Primarily Variable Cost) |  |\n| --- | --- | --- | --- |\n| Revenue | 100 | Revenue | 100 |\n| Less: Fixed Costs | –50 | Less: Fixed Costs | –20 |\n| Variable Cost (20%) | –20 | Variable Cost (50%) | –50 |\n| Profit | 30 | Profit | 30 |\n| Total Equity | 100 | Total Equity | 100 |\n| Return on Equity | 30% | Return on Equity | 30% |\n\n• Calculate the return on equity (ROE) for each firm if both firms experience a 25% increase in sales.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 56,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "he return on equity (ROE) for each firm if both firms experience a 25% increase in sales.\n\nSolution:\n\n| Firm FC + (Primarily Fixed Cost) | 25% Sales Decline | Base Case | 25% Sales Rise |\n| --- | --- | --- | --- |\n| Revenue | 75 | 100 | 125 |\n| Less: Fixed Costs | 50 | 50 | 50 |\n| Variable Cost (20%) | 15 | 20 | 25 |\n| Profit | 10 | 30 | 50 |\n| Total Equity | 100 | 100 | 100 |\n| Return on Equity | 10% | 30% | 50% |\n\n| Firm FC – (Primarily Variable Cost) | 25% Sales Decline | Base Case | 25% Sales Rise |\n| --- | --- | --- | --- |\n| Revenue | 75 | 100 | 125 |\n| Less: Fixed Costs | 20 | 20 | 20 |\n| Variable Cost (50%) | 37.5 | 50 | 62.5 |\n| Profit | 17.5 | 30 | 42.5 |\n| Total Equity | 100 | 100 | 100 |\n| Return on Equity | 18% | 30% | 43% |",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 57,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "rofit | 17.5 | 30 | 42.5 |\n| Total Equity | 100 | 100 | 100 |\n| Return on Equity | 18% | 30% | 43% |\n\n• Calculate the ROE for each firm if both firms experience a 25% decrease in sales.\n\nSolution:\n\n| Firm FC + (Primarily Fixed Cost) | 25% Sales Decline | Base Case | 25% Sales Rise |\n| --- | --- | --- | --- |\n| Revenue | 75 | 100 | 125 |\n| Less: Fixed Costs | 50 | 50 | 50 |\n| Variable Cost (20%) | 15 | 20 | 25 |\n| Profit | 10 | 30 | 50 |\n| Total Equity | 100 | 100 | 100 |\n| Return on Equity | 10% | 30% | 50% |",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 58,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "| Profit | 10 | 30 | 50 |\n| Total Equity | 100 | 100 | 100 |\n| Return on Equity | 10% | 30% | 50% |\n\n| Firm FC – (Primarily Variable Cost) | 25% Sales Decline | Base Case | 25% Sales Rise |\n| --- | --- | --- | --- |\n| Revenue | 75 | 100 | 125 |\n| Less: Fixed Costs | 20 | 20 | 20 |\n| Variable Cost (50%) | 37.5 | 50 | 62.5 |\n| Profit | 17.5 | 30 | 42.5 |\n| Total Equity | 100 | 100 | 100 |\n| Return on Equity | 18% | 30% | 43% |\n\n• Which firm might debt investors be willing to extend credit to at a lower cost of debt? Explain your answer.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 59,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "bt investors be willing to extend credit to at a lower cost of debt? Explain your answer.\n\nSolution:\n\nBased on the information provided, debt investors might be willing to extend credit at a lower cost of debt to FirmFC– because its profits and profitability are more stable, especially in the downside case of a 25% decline in sales. The firm’s stability of profits makes it more likely than FirmFC+ to be able to make promised interest and principal payments even if sales decline. The stability of profits results from a higher percentage of costs that are variable; in other words, it has lower operating leverage.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 60,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "rom a higher percentage of costs that are variable; in other words, it has lower operating leverage.\n\nIn practice, debt investors would, among other things, evaluate the stability of sales and develop an outlook for sales growth for both firms. While FirmFC– has lower operating leverage, it could have greater sales risk than FirmFC+.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 61,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "th firms. While FirmFC– has lower operating leverage, it could have greater sales risk than FirmFC+.\n\nFinancial leverage and interest coverage are important considerations because a company with significant indebtedness already is less able to support incremental debt because it has already committed to interest and principal payments. Additionally, for equity investors, high levels of indebtedness mean that there are significant priority claims ahead of them. Financial leverage, covered in a prior lesson, is often measured using a ratio of either total debt or debt net of cash and marketable securities to a profit measure, such as operating income, or to total equity. Interest coverage measures an issuer’s ability to make interest payments from its core business profits:\n\nEquation 3",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 62,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "measures an issuer’s ability to make interest payments from its core business profits:\n\nEquation 3\n\nInterest coverage = Profit before interest and taxes/Interest expense.\n\n[Figure: Knowledge Check: Financial Leverage and Firm Profitability]\nConsider two companies both with assets of 100. \n\n• Firm A is financed with 80 in equity and 20 in debt, while Firm B is financed with 40 equity and 60 debt.\n\n• Each firm has revenue of 100 over a particular period and non-interest expenses of 70. Firm A has interest expense of 2, while Firm B has interest expense of 9. Ignore income taxes.\n\n• Calculate profit, interest coverage, and ROE for each firm.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 63,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "of 9. Ignore income taxes.\n\n• Calculate profit, interest coverage, and ROE for each firm.\n\nSolution:\n\n| Firm A (Majority Equity) |  | Firm B (Majority Debt) |  |\n| --- | --- | --- | --- |\n| Revenue | 100 | Revenue | 100 |\n| Less: Operating expenses | –70 | Less: Operating expenses | –70 |\n| Operating income | 30 | E | 30 |\n| Less: Interest expense | –2 | Less: Interest expense | –9 |\n| Interest coverage | 15 | Interest coverage | 3.3 |\n| Profit | 28 | Profit | 21 |\n| Total Equity | 80 | Total Equity | 40 |\n| Return on Equity | 35% | Return on Equity | 53% |\n\n• Calculate ROE and interest coverage for each firm if both experience a 25% increase in operating income. \n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 64,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "d interest coverage for each firm if both experience a 25% increase in operating income. \n\nSolution:\n\n| Firm A (Majority Equity) | 25% OI Decline | Base Case | 25% OI Rise |\n| --- | --- | --- | --- |\n| Operating income | 22.5 | 30 | 37.5 |\n| Less: Interest expense | –2 | –2 | –2 |\n| Interest coverage | 11 | 15 | 19 |\n| Profit | 20.5 | 28 | 35.5 |\n| Total Equity | 80 | 80 | 80 |\n| Return on Equity | 26% | 35% | 44% |\n\n| Firm B (Majority Debt) | 25% OI Decline | Base Case | 25% OI Rise |\n| --- | --- | --- | --- |\n| Operating income | 22.5 | 30 | 37.5 |\n| Less: Interest expense | –9 | –9 | –9 |\n| Interest coverage | 2.5 | 3.3 | 4.2 |\n| Profit | 13.5 | 21 | 28.5 |\n| Total Equity | 40 | 40 | 40 |\n| Return on Equity | 34% | 53% | 71% |",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 65,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "| Profit | 13.5 | 21 | 28.5 |\n| Total Equity | 40 | 40 | 40 |\n| Return on Equity | 34% | 53% | 71% |\n\n• Calculate ROE and interest coverage for each firm if both experience a 25% decrease in operating income.\n\nSolution:\n\n| Firm A (Majority Equity) | 25% OI Decline | Base Case | 25% OI Rise |\n| --- | --- | --- | --- |\n| Operating income | 22.5 | 30 | 37.5 |\n| Less: Interest expense | –2 | –2 | –2 |\n| Interest coverage | 11 | 15 | 19 |\n| Profit | 20.5 | 28 | 35.5 |\n| Total Equity | 80 | 80 | 80 |\n| Return on Equity | 26% | 35% | 44% |",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 66,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "| Profit | 20.5 | 28 | 35.5 |\n| Total Equity | 80 | 80 | 80 |\n| Return on Equity | 26% | 35% | 44% |\n\n| Firm B (Majority Debt) | 25% OI Decline | Base Case | 25% OI Rise |\n| --- | --- | --- | --- |\n| Operating income | 22.5 | 30 | 37.5 |\n| Less: Interest expense | –9 | –9 | –9 |\n| Interest coverage | 2.5 | 3.3 | 4.2 |\n| Profit | 13.5 | 21 | 28.5 |\n| Total Equity | 40 | 40 | 40 |\n| Return on Equity | 34% | 53% | 71% |\n\n• Which firm might investors require lower rates of return for on debt and equity? Explain your answer.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 67,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ight investors require lower rates of return for on debt and equity? Explain your answer.\n\nSolution:\n\nFirm A, which is primarily financed with equity. While Firm B has greater profitability (ROE) in the base case and higher upside for equity investors if operating income increases, it has a much wider range of outcomes owing to its substantially higher leverage. Even in the downside case, Firm A’s interest coverage ratio is over 10; therefore, it can withstand a >90% decline in operating income before its ability to make interest payments is seriously imperiled.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 68,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "90% decline in operating income before its ability to make interest payments is seriously imperiled.\n\nIn practice, investors would, among other things, evaluate the stability of sales and operating leverage in developing an outlook for both firms. So while Firm A has lower financial leverage and higher interest coverage, it could have greater operating leverage and higher sales risk than Firm B.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 69,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "igher interest coverage, it could have greater operating leverage and higher sales risk than Firm B.\n\nFinally, the underlying assets associated with a firm’s business model are also an important consideration. In general, assets that support the greater use of debt include those that are considered strong collateral, generate cash, or are fungible or liquid, such as real estate, automobiles, aircraft, and receivables from creditworthy customers. Secured debt and leases are covered in detail later in the curriculum.\n\n[Figure: Question Set]\n\n• Match each of the following phases of the company life cycle with the debt type:\n\n| Phase of company life cycle | Likely debt type |\n| --- | --- |\n| A. Startup | i. Unsecured |\n| B. Growth | ii. Convertible |\n| C. Mature | iii. Secured |\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 70,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "| A. Startup | i. Unsecured |\n| B. Growth | ii. Convertible |\n| C. Mature | iii. Secured |\nSolution:\n\n• ii. Convertible: In the early stages of the corporate life cycle, the only types of debt available are leases and convertible debt.\n\n• iii. Secured: Business risk declines and free cash flow improves in the growth phase but is still likely negative, so secured debt financing is most likely.\n\n• i. Unsecured: Free cash is now positive and predictable. The firm is able to use a significant amount of debt, including unsecured debt.\n\n• The cost of debt and equity is likely to be higher for a firm with\n\n• stable revenue growth.\n\n• high operating leverage.\n\n• high interest coverage.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 71,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "irm with\n\n• stable revenue growth.\n\n• high operating leverage.\n\n• high interest coverage.\n\nSolution:\n\nB is correct. Operating leverage is the firm’s proportion of fixed costs to total costs and measures the stability of profits. Firms with high operating leverage experience a greater change in operating profits for a given change in revenues. Thus, firms with high operating margins are riskier and likely to have higher debt and equity costs.\n\nA and C are incorrect. Stable revenue growth and high interest coverage suggest a lower risk profile for the firm and a lower cost of debt and equity. A high interest coverage ratio indicates the firm has lower financial leverage and less risk.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 72,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "quity. A high interest coverage ratio indicates the firm has lower financial leverage and less risk.\n\nJason Jayman, a financial analyst, is preparing a report on two companies. Newtech is an early-stage company with a primarily variable operating cost structure, and its assets are largely cash and intangibles. Oldtech is a mature company with high fixed costs, low capital turnover, and a high capital expenditure to sales ratio. Jayman expects GDP growth to slow over the next year, which will lower the growth rate of revenues for both companies.\n\n• Newtech will likely finance activity by issuing:\n\n• unsecured debt.\n\n• equity through an IPO.\n\n• equity sourced from founders and employees.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 73,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "unsecured debt.\n\n• equity through an IPO.\n\n• equity sourced from founders and employees.\n\nSolution:\n\nC is correct. Newtech is in the early stages of its corporate life cycle. Equity financing for early-stage firms is sourced from founders, employees through share-based compensation, and venture capital. Generally, the only sources of debt financing available for these firms are leases and convertible debt. Equity financing through an IPO is unlikely given that most stock exchanges have minimum size and profitability requirements.\n\n• Given the forecast of deteriorating business conditions, which company will experience a greater change in cash flow and profitability?\n\n• Newtech\n\n• No difference\n\n• Oldtech\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 74,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "e a greater change in cash flow and profitability?\n\n• Newtech\n\n• No difference\n\n• Oldtech\n\nSolution:\n\nC is correct. With revenue growth slowing, Oldtech is likely to experience a greater change in cash flow and profitability. Despite being in the mature phase of the corporate life cycle, during which one would expect stable profits, Oldtech has high operating leverage given its high degree of fixed cost. This will result in a greater change in profits for a given change in revenues. In contrast, Newtech’s costs are variable, with low operating leverage.\n\n• The business model used by Oldtech can best be described as:\n\n• capital light.\n\n• capital intensive.\n\n• contractual rather than ownership relationships.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 75,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "capital light.\n\n• capital intensive.\n\n• contractual rather than ownership relationships.\n\nSolution:\n\nB is correct. Oldtech’s business model can best be described as capital intensive given its high fixed costs, low capital turnover, and high capital-expenditure-to-sales ratio. The firm requires a lot of assets and has significant financing requirements. Newtech is capital light since most of its costs are variable and its assets are largely cash and intangibles.",
+    "sectionPath": "Learning Outcome > 3.2. Determinants of the Costs of Debt and Equity > 3.2.2. Issuer-Specific Factors",
+    "chunkIndex": 76,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the Modigliani–Miller propositions regarding capital structure\nIn a classic 1958 paper, Nobel Prize–winning economists Franco Modigliani and Merton Miller argued that under certain assumptions, a company’s choice of capital structure does not affect (or is “irrelevant” in determining) its value, where firm value is equal to the present value of the firm’s expected future cash flows, discounted by its weighted-average cost of capital. In short, managers cannot change a company’s value by simply changing its capital structure. The assumptions used by Modigliani and Miller (MM) are shown in Exhibit 3.\n\n[Figure: Exhibit 3: Modigliani–Miller Assumptions]\n [Figure: images/CFA2132-R-s04-EXH3.png]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 77,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "bit 3.\n\n[Figure: Exhibit 3: Modigliani–Miller Assumptions]\n [Figure: images/CFA2132-R-s04-EXH3.png]\n\nModigliani and Miller then relaxed their assumptions to show how taxes and financial distress costs do result in capital structure having an impact on firm value, though relatively modest in practice. While their assumptions do not hold in practice—which ultimately does alter MM’s original conclusion of capital structure irrelevance—their theoretical framework remains a popular starting point for considering the use of debt in a company’s capital structure. What is clear is that it’s a firm’s future cash flows that are the primary driver of value, not capital structure.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 78,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Modigliani and Miller demonstrated that changing the capital structure does not affect firm value based on investors being able to create any capital structure they wish for a company by simply borrowing and lending themselves in addition to owning a firm’s shares. This “homemade” leverage argument relies on the assumption that investors can lend and borrow at the risk-free rate.",
+    "sectionPath": "Learning Outcome > 4.1. Capital Structure Irrelevance (MM Proposition I without Taxes)",
+    "chunkIndex": 79,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "leverage argument relies on the assumption that investors can lend and borrow at the risk-free rate.\n\nSay, for example that a company has a capital structure consisting of 50% debt and 50% equity and that an individual investor would prefer that the company’s capital structure be 70% debt and 30% equity. The investor could borrow money to finance her share purchases so that her ownership of company assets would reflect her preferred 70% debt financing. This action would be equivalent to buying stock on margin and would have no effect on either the company’s expected operating cash flows or company value.",
+    "sectionPath": "Learning Outcome > 4.1. Capital Structure Irrelevance (MM Proposition I without Taxes)",
+    "chunkIndex": 80,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "gin and would have no effect on either the company’s expected operating cash flows or company value.\n\nModigliani and Miller used the concept of arbitrage to demonstrate their point: If the value of an unlevered company (i.e., a company without any debt) is not equal to that of a levered company, investors could make a riskless arbitrage profit at no cost by selling shares of the overvalued company and using the proceeds to buy shares of the undervalued company, forcing their values to become equal. The value of a firm is thus determined not by how it finances itself but, rather, by its expected future cash flows. Their conclusion is summarized next.",
+    "sectionPath": "Learning Outcome > 4.1. Capital Structure Irrelevance (MM Proposition I without Taxes)",
+    "chunkIndex": 81,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "finances itself but, rather, by its expected future cash flows. Their conclusion is summarized next.\n\n[Figure: MM Proposition I without Taxes]\nIf the market value of a company is not affected by the company’s capital structure, then the following is true:\n\n• The value of the levered company (VL) is equal to the value of the unlevered company (VU), or VL = VU.\n\n• The value of a company is determined solely by its expected future cash flows (not its relative use of debt versus equity capital).\n\n• In the absence of taxes, the weighted-average cost of capital is unaffected by capital structure.",
+    "sectionPath": "Learning Outcome > 4.1. Capital Structure Irrelevance (MM Proposition I without Taxes)",
+    "chunkIndex": 82,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Debt is less costly than equity because debtholders have a priority claim. Therefore, one might expect a company’s WACC to decline by increasing the proportion of debt in its capital structure. However, adding financial leverage increases risk, because more debt increases the probability of bankruptcy. As a result, equity investors will demand a higher return on equity to offset the increase in risk.",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes)",
+    "chunkIndex": 83,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "As a result, equity investors will demand a higher return on equity to offset the increase in risk.\n\nMM Proposition II without taxes tells us that adding any amount of lower-cost debt capital to the capital structure is always perfectly offset by an increase in the cost of equity, resulting in no change in the company’s WACC. MM Proposition II explains why investors require higher returns on levered equity; their required returns should match the increased risk from leverage. Specifically, MM Proposition II without taxes implies that a firm’s equity cost is a linear function of its debt-to-equity ratio (D/E):\n\nEquation 4 \n\n $r_e = r_0 + ( r_0 − r_d ) (D)/(E) ,$",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes)",
+    "chunkIndex": 84,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ar function of its debt-to-equity ratio (D/E):\n\nEquation 4 \n\n $r_e = r_0 + ( r_0 − r_d ) (D)/(E) ,$\n\nwhere re is the cost of equity, r0 is the cost of capital for a company financed only with equity, rd is the cost of debt, D is the market value of debt, and E is the market value of equity. Exhibit 4 shows this relationship.\n\n[Figure: Exhibit 4: Equity Cost as a Function of the Debt-to-Equity Ratio]\n [Figure: images/CFA2132-R-s04-EXH4.png] \n\nNote that re increases with the debt-to-equity ratio with an intercept equal to r0 and slope equal to the quantity (r0 − rd), while the WACC (rWACC) does not change as debt levels change.",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes)",
+    "chunkIndex": 85,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "slope equal to the quantity (r0 − rd), while the WACC (rWACC) does not change as debt levels change.\n\nGiven that capital structure changes do not affect the company’s future cash flow stream and the company’s weighted-average cost of capital remains unchanged for any chosen capital structure, there is no change in the value of the company. Note that Modigliani and Miller did not assume away the possibility of bankruptcy but simply assumed it occurs at zero cost.\n\n[Figure: MM Proposition II without Taxes]\nIf the cost of equity is assumed to be a linear function of the company’s debt-to-equity ratio, then the following is true:\n\n• Higher leverage raises the cost of equity but does not change firm value or WACC.",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes)",
+    "chunkIndex": 86,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "lowing is true:\n\n• Higher leverage raises the cost of equity but does not change firm value or WACC.\n\n• The increase in the cost of equity must exactly offset the greater use of lower-cost debt.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes)",
+    "chunkIndex": 87,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Assume that Gerhardt Corporation has an all-equity capital structure. Gerhardt has expected annual cash flows (or CFe) of EUR5,000 and a cost of equity of 10%, which is also its WACC since equity is the firm’s only source of capital. For simplicity, we assume that all cash flows are perpetual. Therefore, Gerhardt’s value is equal to\n\n $V = (C F_e)/(r_w a c c) = (EUR5,000)/(0.10) = EUR50,000 .$ \n\nNow suppose that Gerhardt plans to issue EUR15,000 in debt at a cost of 5% and use the proceeds to buy back and reduce its outstanding equity by EUR15,000. This action leaves total invested capital unchanged at EUR50,000.",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes) > Gerhardt Corporation Cost of Equity",
+    "chunkIndex": 88,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "s outstanding equity by EUR15,000. This action leaves total invested capital unchanged at EUR50,000.\n\nUnder MM Proposition I, VL = VU, the value of Gerhardt must remain the same at EUR50,000 after the change in capital structure. Under MM Proposition II, after the change in capital structure, the cost of equity for Gerhardt—now with EUR15,000 in debt capital and EUR35,000 in equity capital—increases to 12.143%:\n\n $r_e = 0.10 + ( 0.10 − 0.05 ) (EUR15,000)/(EUR35,000) ≈ 0.12143 = 12.143 % .$ \n\nTo prove that Gerhardt’s firm value is unchanged under the new capital structure, we must show its WACC remains unchanged at 10%. With the new cost of equity, Gerhardt’s WACC is now calculated as\n\n $r_w a c c = ((EUR15,000)/(EUR50,000)) 0.05 + ((EUR35,000)/(EUR50,000)) 0.12143 = 0.10 = 10 % .$",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes) > Gerhardt Corporation Cost of Equity",
+    "chunkIndex": 89,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "$r_w a c c = ((EUR15,000)/(EUR50,000)) 0.05 + ((EUR35,000)/(EUR50,000)) 0.12143 = 0.10 = 10 % .$\n\nGerhardt’s WACC is still 10%, because the move to lower-cost debt was perfectly offset by an increase in the cost of equity. Thus, consistent with MM Proposition I, the value of the firm remains unchanged, at EUR50,000. Furthermore, the value of Gerhardt must equal the sum of the present values of cash flows to debtholders (CFd) and shareholders (CFe). With EUR15,000 debt at a cost of 5% (rd), Gerhardt makes the following debtholder and shareholder payments:\n\nCFd = D × rd.\n\nEUR750 = EUR15,000 × 5%.\n\nThis leaves EUR5,000 − EUR750 = EUR4,250 remaining for shareholders (CFe). Therefore, the total value of the company can also be expressed as",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes) > Gerhardt Corporation Cost of Equity",
+    "chunkIndex": 90,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "remaining for shareholders (CFe). Therefore, the total value of the company can also be expressed as\n\n $[(V=D+E); (V=(C F_d)/(r_d)+(C F_e)/(r_e)); (V=(EUR750)/(0.05)+(EUR4,250)/(0.12143)=EUR50,000.)]$",
+    "sectionPath": "Learning Outcome > 4.2. Higher Financial Leverage Raises the Cost of Equity (MM Proposition II without Taxes) > Gerhardt Corporation Cost of Equity",
+    "chunkIndex": 91,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "In most jurisdictions, interest expense is deductible from a company’s income for tax purposes. In other words, debt provides a tax shield for companies that are earning profits, and the money saved in taxes enhances the value of the company. Ignoring other factors, such as the costs of financial distress and bankruptcy, for now, let us explore the two MM propositions when we relax the assumption of no corporate taxes.\n\nThe value of the company increases with increasing levels of debt, and the actual cost of debt is reduced by the amount of the tax benefit:\n\nAfter-tax cost of debt = Before-tax cost of debt × (1 − Marginal tax rate).",
+    "sectionPath": "Learning Outcome > 4.3. Firm Value with Taxes (MM Proposition I with Taxes)",
+    "chunkIndex": 92,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "unt of the tax benefit:\n\nAfter-tax cost of debt = Before-tax cost of debt × (1 − Marginal tax rate).\n\nModigliani and Miller’s Proposition I with corporate taxes states that in the presence of corporate taxes (but not personal taxes), the value of the levered company is greater than that of the all-equity company by an amount equal to the tax rate multiplied by the value of the debt (tD), defined as the present value of the debt tax shield:\n\nEquation 5 \n\nVL = VU + tD,\n\nwhere t is the marginal tax rate and tD is the present value of the debt tax shield. When there are corporate taxes, a profitable company can increase its value by using debt financing, as shown in Exhibit 5.\n\n[Figure: Exhibit 5: Firm Value with Corporate Taxes and Debt]\n [Figure: images/CFA2132-R-s04-EXH5.png]",
+    "sectionPath": "Learning Outcome > 4.3. Firm Value with Taxes (MM Proposition I with Taxes)",
+    "chunkIndex": 93,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "gure: Exhibit 5: Firm Value with Corporate Taxes and Debt]\n [Figure: images/CFA2132-R-s04-EXH5.png]\n\nAs noted in Proposition I with corporate taxes, the increase in firm value, V, is solely attributable to the tax shield. Taken to its (unrealistic) extreme, Equation 5 predicts a value-maximizing capital structure of 100% debt.\n\n[Figure: MM Proposition I with Corporate Taxes]\nIf the market value of a levered company is equal to the value of an unlevered company plus the value of the debt tax shield, then the following is true:\n\n• In the presence of taxes, a profitable company can increase its value (V) by using debt.\n\n• The higher the tax rate, the greater the benefit of using debt in the capital structure.",
+    "sectionPath": "Learning Outcome > 4.3. Firm Value with Taxes (MM Proposition I with Taxes)",
+    "chunkIndex": 94,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "If the value of the company increases as it uses more debt, the company’s WACC must decrease as it uses more debt. That is, in the earlier propositions without corporate taxes, the lower cost of debt was fully offset by an increase in the cost of equity. Now, in the presence of corporate taxes, the cost of debt is further lowered by the tax benefit such that the lower debt cost outweighs the increase in the cost of equity and results in a lower WACC.\n\nTo demonstrate this idea, let’s begin with the revised cost of equity under MM Proposition II with corporate taxes:\n\nEquation 6 \n\n $r_e = r_0 + (r_0 − r_d) (1 − t) (D)/(E) .$",
+    "sectionPath": "Learning Outcome > 4.4. Cost of Capital (MM Proposition II with Taxes)",
+    "chunkIndex": 95,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "MM Proposition II with corporate taxes:\n\nEquation 6 \n\n $r_e = r_0 + (r_0 − r_d) (1 − t) (D)/(E) .$\n\nNotice that the only difference between Equation 6 and Equation 4 (MM Proposition II with no taxes) is the presence of the term (1 − t). When t is zero, the two equations are identical. When t is not zero, the term (1 − t) is less than 1 and serves to reduce the cost of levered equity. The cost of equity still rises as the company increases the amount of debt in its capital structure, but it rises at a slower rate than in the no-tax case. as shown in Exhibit 6.\n\n[Figure: Exhibit 6: Equity Cost, Debt-to-Equity Ratio, and WACC with Taxes]\n [Figure: images/CFA2132-R-s04-EXH6.png]",
+    "sectionPath": "Learning Outcome > 4.4. Cost of Capital (MM Proposition II with Taxes)",
+    "chunkIndex": 96,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "6: Equity Cost, Debt-to-Equity Ratio, and WACC with Taxes]\n [Figure: images/CFA2132-R-s04-EXH6.png]\n\nConsequently, as debt increases, the company’s rWACC decreases and the company’s value increases. This result implies that when there are taxes (and no financial distress or bankruptcy costs), debt financing is highly advantageous. Taken to an extreme, this result also suggests that a company’s optimal capital structure is 100% debt—a conclusion that is at odds with reality and a direct result of Modigliani and Miller’s restrictive assumptions.\n\n[Figure: MM Proposition II with Corporate Taxes]\nIf the cost of equity is a linear function of the company’s debt-to-equity ratio with an adjustment for the tax rate, then the following is true:",
+    "sectionPath": "Learning Outcome > 4.4. Cost of Capital (MM Proposition II with Taxes)",
+    "chunkIndex": 97,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "the company’s debt-to-equity ratio with an adjustment for the tax rate, then the following is true:\n\n• In the presence of taxes, the cost of equity rises as the company uses more debt but at a slower rate than in the no-tax case.\n\n• As the company’s use of debt increases, its WACC decreases and its value increases.\n\n• In the presence of taxes (but no financial distress or bankruptcy costs), the use of debt is value enhancing and, at the extreme, 100% debt is optimal.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 4.4. Cost of Capital (MM Proposition II with Taxes)",
+    "chunkIndex": 98,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Recall from the previous example that annual cash flows to Gerhardt shareholders were EUR5,000 and the cost of equity (and WACC) was 10%. As before, Gerhardt is planning to issue EUR15,000 of 5% debt to buy back an equivalent amount of equity. Now, however, assume that Gerhardt pays corporate taxes at a rate of 25%.\n\nSince the company does not currently have debt, the after-tax cash flows are now EUR5,000(1 − 0.25), or EUR3,750. Because the cash flows are assumed to be perpetual, the value of the company is EUR37,500 (= EUR3,750/0.10), considerably less than the amount when there were no corporate taxes, EUR50,000.",
+    "sectionPath": "Learning Outcome > 4.4. Cost of Capital (MM Proposition II with Taxes) > Gerhardt Corporation under Corporate Taxes",
+    "chunkIndex": 99,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "(= EUR3,750/0.10), considerably less than the amount when there were no corporate taxes, EUR50,000.\n\nNow, suppose Gerhardt proceeds to issue EUR15,000 of debt and uses the proceeds to repurchase equity. According to MM Proposition II with corporate taxes (i.e., Equation 5), the value of the company is\n\nVL = VU + tD = EUR37,500 + 0.25(EUR15,000) = EUR41,250.\n\nThe total company value is now EUR41,250, consisting of debt of EUR15,000 and equity of EUR26,250 (= EUR41,250 − EUR15,000).\n\nAccording to MM Proposition II with corporate taxes (Equation 6), the new cost of equity for Gerhardt is\n\n $r_e = 0.10 + ( 0.10 − 0.05 ) ( 1 − 0.25 ) (EUR15,000)/(EUR26,250) = 0.12143 = 12.143 % .$ \n\nUsing this new cost of equity, we can compute the new WACC:",
+    "sectionPath": "Learning Outcome > 4.4. Cost of Capital (MM Proposition II with Taxes) > Gerhardt Corporation under Corporate Taxes",
+    "chunkIndex": 100,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "0)/(EUR26,250) = 0.12143 = 12.143 % .$ \n\nUsing this new cost of equity, we can compute the new WACC:\n\n $[(r_w a c c=(EUR15,000)/(EUR41,250)(0.05)(1−0.25)+(EUR26,250)/(EUR41,250)(0.12143)); (=0.09091=9.091%.)]$ \n\nUnlike the previous example, where Gerhardt’s WACC did not change with the change in capital structure, Gerhardt’s WACC decreased in this example from 10% to 9.091%. This reduction in WACC resulted in an increase in company value to EUR41,250:\n\n $V_L = (C F_e ( 1 − t ))/(WACC) = (EUR5,000 ( 1 − 0.25 ))/(0.09091) ≈ EUR41,250 .$ \n\nAs shown in the previous example, the value of the company must also equal the present value of cash flows to debtholders and shareholders:",
+    "sectionPath": "Learning Outcome > 4.4. Cost of Capital (MM Proposition II with Taxes) > Gerhardt Corporation under Corporate Taxes",
+    "chunkIndex": 101,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "alue of the company must also equal the present value of cash flows to debtholders and shareholders:\n\n $[(V_L=D+E=(r_d D)/(r_d)+(( C F_e − r_d D ) ( 1 − t ))/(r_e)); (V=(EUR750)/(0.05)+((EUR5,000 − EUR750)( 1 − 0.25 ))/(0.12143)≈EUR41,250.)]$ \n\nOf course, in the real world, taxes are not the only factor affecting the value of a levered company. The analysis becomes more complex when we consider the costs of financial distress, among other real-world considerations.",
+    "sectionPath": "Learning Outcome > 4.4. Cost of Capital (MM Proposition II with Taxes) > Gerhardt Corporation under Corporate Taxes",
+    "chunkIndex": 102,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Financial distress refers to the heightened uncertainty regarding a company’s ability to meet its obligations because of diminished earnings power or actual current losses. Operating and financial leverage can magnify profits but also increase losses and the likelihood of financial distress. Even before filing for bankruptcy, companies under financial distress may lose customers, creditors, suppliers, and employees.\n\nDirect costs of financial distress are cash expenses associated with bankruptcy, such as legal and administrative fees, while indirect costs include forgone business and investment opportunities, reputational risk, and costs arising from conflicts of interest between managers and debtholders, or agency costs of debt, when a firm is near or in bankruptcy.",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress",
+    "chunkIndex": 103,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "est between managers and debtholders, or agency costs of debt, when a firm is near or in bankruptcy.\n\nCosts of financial distress are lower for firms whose assets have a ready secondary market. Airlines, shipping companies, and some manufacturers have tangible assets that can be easily sold. Technology, pharmaceutical, and information technology firms, as well as those in the service sector, usually lack such assets and have higher costs associated with financial distress. The probability of financial distress and bankruptcy rises with more debt in the capital structure, higher sales risk and operating leverage, and lower liquidity. The task of optimizing a firm’s capital structure by taking these and other factors into consideration is the subject of the next lesson.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress",
+    "chunkIndex": 104,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Rite Aid Corporation, listed on the NYSE, operates over 2,000 retail pharmacies in the United States. The company has a highly leveraged balance sheet, with a ratio of net debt to annual earnings before interest, taxes, depreciation, and amortization over 5.0 for many years. During the COVID-19 pandemic, the company performed well, exceeding profit expectations largely due to brisk COVID-19 testing and vaccine revenues. However, as the pandemic entered its third year, vaccine and testing revenue began to fall, and other issues, such as pricing declines from insurance companies and wage pressures, accelerated. Owing to its high financial leverage, the ensuing reduction in analysts’ profit estimates resulted in large declines in the prices of Rite Aid debt and equity: Over the first five months of 2022, the price of its 02/15/2027 unsecured notes fell from 94 to 60 and its stock price fell from $15 to $6 per share. By May 2022, Rite Aid’s cost of debt exceeded 20%.",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress > The Costs of Financial Distress",
+    "chunkIndex": 105,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "nd its stock price fell from $15 to $6 per share. By May 2022, Rite Aid’s cost of debt exceeded 20%.\n\nIn April 2022, one equity analyst lowered the estimated fair value of Rite Aid stock from $16 to $1 and warned that the stock may in fact be worthless. According to the analyst, the company faced $200 million per year in interest expenses and another $225 million per year in maintenance capital expenditures. The analyst estimated that next fiscal year, the company would achieve only $370 million in earnings before interest, taxes, depreciation, and amortization, and the analyst warned that it faces considerable challenges in growing beyond that. Continued net losses would render the stock worthless and likely require the company to restructure its obligations with its bondholders.",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress > The Costs of Financial Distress",
+    "chunkIndex": 106,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "stock worthless and likely require the company to restructure its obligations with its bondholders.\n\nDuring its quarterly earnings call, management was upbeat, but it intends to close 145 underperforming stores to lower its expenses and further cut corporate costs to improve profitability.\n\n[Figure: Question Set]\n\n• The view that debt financing is highly advantageous and the optimal capital structure is 100% debt is consistent with:\n\n• MM without taxes.\n\n• MM with taxes and financial distress costs.\n\n• MM with taxes and no financial distress cost.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress > The Costs of Financial Distress",
+    "chunkIndex": 107,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "with taxes and financial distress costs.\n\n• MM with taxes and no financial distress cost.\n\nSolution:\n\nC is correct. MM with taxes and no distress cost leads to the conclusion that the optimal capital structure is 100% debt. This is because tax law favors debt financing over equity financing since the interest expense on debt financing is tax deductible. Ignoring financial distress costs, the value of the company increases with increasing levels of debt. The value of the levered firm (VL) is greater than that of the unlevered one (VU) by the amount equal to the tax rate multiplied by the level of debt (tD).\n\n• True or False: What is clear from MM is that the primary driver of firm value is capital structure.\n\n• True\n\n• False\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress > The Costs of Financial Distress",
+    "chunkIndex": 108,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "r from MM is that the primary driver of firm value is capital structure.\n\n• True\n\n• False\n\nSolution:\n\nB is correct. This statement is false since it is future cash flows that are the primary driver of value. Under a set of restrictive assumptions, MM’s conclusion of capital structure irrelevance is obtained. Relaxing these assumptions, MM showed that capital structure does impact value, but it has only a modest impact compared to future cash flows.\n\n• MM Proposition II without taxes differs from MM Proposition I without taxes since it concludes that:\n\n• WACC is unaffected by capital structure.\n\n• the value of the levered firm is equal to that of the unlevered firm.\n\n• higher leverage raises the cost of equity, which exactly offsets the lower cost of debt.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress > The Costs of Financial Distress",
+    "chunkIndex": 109,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "higher leverage raises the cost of equity, which exactly offsets the lower cost of debt.\n\nSolution:\n\nC is correct. MM Proposition II without taxes differs from MM Proposition I without taxes in that the cost of equity will rise with leverage and completely offset the lower cost of debt. Debt has a lower cost relative to equity because debtholders have a priority claim on the cash flow of the firm. So, one would expect WACC to decline with more debt. MM Proposition II without taxes argues that the cost of equity is a linear function of the debt-to-equity ratio. The addition of more low-cost debt to the capital structure will increase the debt-to-equity ratio and raise the cost of equity, offsetting the lower debt cost. As a result, the firm’s WACC is unchanged.",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress > The Costs of Financial Distress",
+    "chunkIndex": 110,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "raise the cost of equity, offsetting the lower debt cost. As a result, the firm’s WACC is unchanged.\n\nCompany Y has an unlevered WACC of 10%. It has a cost of debt equal to 5.5% and a debt-to-equity ratio of 0.75. The corporate tax rate is 25%.\n\n• Fill in the blanks: The cost of equity for Company Y will be _____________ if it pays no corporate taxes and _____________ if it pays corporate taxes.\n\nSolution:\n\nThe cost of equity for Company Y will be 13.37% if it pays no corporate taxes and 12.53% if it pays corporate taxes.\n\nThe cost of equity is a linear function of its debt-to-equity ratio and without taxes is calculated as follows:\n\n $r_e = r_0 + (r_0 − r_d) (D)/(E)$ \n\n= 10% + (10% – 5.5%)(0.75) = 13.37%.\n\nThe cost of equity with taxes is calculated as",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress > The Costs of Financial Distress",
+    "chunkIndex": 111,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "r_d) (D)/(E)$ \n\n= 10% + (10% – 5.5%)(0.75) = 13.37%.\n\nThe cost of equity with taxes is calculated as\n\n $r_e = r_0 + (r_0 − r_d) (1 − t) (D)/(E)$ \n\n= 10% + (10% – 5.5%)(1 – 0.25)(0.75) = 12.53%.\n\n• If Company Y is an all-equity-financed firm, its cost of equity will be ________ its WACC.\n\n• greater than\n\n• equal to\n\n• lower than\n\nSolution:\n\nB is correct. Since Company Y is an unlevered firm and has no debt in its capital structure, the cost of equity will be the same as WACC. Since the weighting of debt is zero, the WACC formula is simply\n\nWACC = Weighting of equity × Cost of equity.",
+    "sectionPath": "Learning Outcome > 4.5. Cost of Financial Distress > The Costs of Financial Distress",
+    "chunkIndex": 112,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe optimal and target capital structures\nWhile the Modigliani–Miller propositions offer an initial framework for capital structure decisions, a company’s managers facing capital structure choices must address trade-offs simultaneously while incorporating those factors outlined in prior lessons. For example, consider a more real-world-appropriate scenario with both corporate taxes and bankruptcy/financial distress costs. The value-enhancing effect of the tax shield from leverage is offset by the value-reducing impact of the present value of expected (or probability-weighted) costs of financial distress or bankruptcy. We can show this trade-off by incorporating the potential cost of financial distress or bankruptcy into the value of a levered firm:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 113,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "corporating the potential cost of financial distress or bankruptcy into the value of a levered firm:\n\nEquation 7 \n\nVL = VU + tD − PV(Costs of financial distress).\n\nEquation 7 represents what is sometimes referred to as the static trade-off theory of capital structure, which is illustrated in Exhibit 7.\n\n[Figure: Exhibit 7: Static Trade-Off Theory of Capital Structure]\n [Figure: images/CFA2132-R-s05-EXH7.png]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 114,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": ": Exhibit 7: Static Trade-Off Theory of Capital Structure]\n [Figure: images/CFA2132-R-s05-EXH7.png]\n\nVU represents the value of an unlevered or all-equity firm. As debt is added to the capital structure, the new levered firm value is derived from Equation 7. At low debt levels, the tax benefit of debt usually outweighs potential financial distress costs, resulting in a higher firm value. However, as debt increases, the present value of expected financial distress costs begins to rise and offset the tax benefit of debt, with the optimal amount of debt D* at the point at which the marginal benefit of the tax shield equals the marginal cost of expected financial distress. Beyond this point, greater leverage reduces firm value, as the increased present value of expected financial distress costs outweighs the marginal tax benefit. The debt level corresponding to D*, which maximizes firm value, and the associated level of equity are referred to as the optimal capital structure.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 115,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "zes firm value, and the associated level of equity are referred to as the optimal capital structure.\n\nManagers cannot precisely estimate D* in practice but, rather, establish a target capital structure based on these two considerations, as well as the internal and external factors outlined in earlier lessons. There are several reasons why a firm’s actual capital structure may differ from its target. For example, management may exploit short-term opportunities in a particular financing source. A company able to issue debt at attractive rates, for instance, may borrow more than planned in response to strong investor demand. Also, changing market values of the company’s debt and equity securities can cause the firm’s actual capital structure to deviate from a target. Transaction costs and minimum deal sizes make it impractical for firms to constantly align capital structure to a specific number. As a result, firm managers usually set an optimal capital range: for example, 30%–50% debt rather than 40%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 116,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "sult, firm managers usually set an optimal capital range: for example, 30%–50% debt rather than 40%.\n\nWhile prior WACC calculations and debt and equity weights were made with the market value of equity and debt, target capital structure is often expressed using the book value of equity and debt for the following reasons:\n\n• Market values can fluctuate substantially and seldom impact the appropriate level of borrowing. On the contrary, a company whose share price has risen rapidly may take advantage of this by raising equity capital rather than debt to maintain a certain debt-to-equity ratio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 117,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ntage of this by raising equity capital rather than debt to maintain a certain debt-to-equity ratio.\n\n• For management, the primary concern is the amount and types of capital invested by the company, not in the company. This perspective includes how working capital and capital projects will be funded. It differs from that of a shareholder who has purchased shares at the prevailing market price seeking a return on that investment.\n\n• Capital structure policy is aligned to measures used by third parties. Since lenders, debt investors, and rating agencies generally focus on the book value of debt and equity for their calculation measures, firm managers take this fact into account in determining their capital structure policies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 118,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "measures, firm managers take this fact into account in determining their capital structure policies.\n\nAlthough it is common for target capital structures to be expressed in terms of book values, managers pay close attention to the price and market interest rates on their equity and debt outstanding to gauge when to raise capital and how much and what type to raise.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 119,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "In the first lesson, when computing WACC, we used the current market values of debt and equity to compute the weights. An alternative approach would be to use the target capital structure, especially if management discloses it. Independent analysts unaware of the firm’s target may estimate it using one of several methods:\n\n• Assume the company’s current capital structure, at market value weights for the components, represents the company’s target capital structure.\n\n• Examine capital structure trends or management statements regarding capital structure policy to infer a company’s target capital structure.\n\n• Use averages of comparable companies’ capital structures as the target.",
+    "sectionPath": "Learning Outcome > 5.1. Target Weights and WACC",
+    "chunkIndex": 120,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "target capital structure.\n\n• Use averages of comparable companies’ capital structures as the target.\n\nNote that a simple way of transforming a debt-to-equity ratio (D/E) into a weight—that is, D/(D + E)—is to divide D/E by 1 + D/E.\n\n[Figure: Knowledge Check Estimating Proportions of Capital for Gerhardt Corporation]\nA financial analyst seeks to estimate Gerhardt Corporation’s weighted-average cost of capital using the following information:\n\n• Market value of debt: EUR50 million\n\n• Market value of equity: EUR60 million\n\nPrimary competitors and their capital structures (in millions):\n\n| Competitor | Market Value of Debt | Market Value of Equity |\n| --- | --- | --- |\n| A | EUR25 | EUR50 |\n| B | EUR101 | EUR190 |\n| C | GBP40 | GBP60 |",
+    "sectionPath": "Learning Outcome > 5.1. Target Weights and WACC",
+    "chunkIndex": 121,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "of Equity |\n| --- | --- | --- |\n| A | EUR25 | EUR50 |\n| B | EUR101 | EUR190 |\n| C | GBP40 | GBP60 |\n\n• Calculate the proportions of debt and equity for the WACC analysis using Gerhardt’s current capital structure.\n\nSolution:\n\nCurrent capital structure:\n\n $[(w_d=(€ 50 million)/(€50 million + €60 million)=0.4545.); (w_e=(€ 60 million)/(€ 50 million + € 60 million)=0.5454.)]$ \n\n• Calculate the proportions of debt and equity for the WACC analysis using the capital structure of Gerhardt’s competitors.\n\nSolution:\n\nCompetitors’ capital structure:\n\n $[(w_d=(((€ 25)/(€ 25 + € 50)) + ((€ 101)/(€ 101 + € 190)) + ((£ 40)/(£ 40 + £ 60)))/(3)=0.3601.); (w_e=(((€ 50)/(€ 25 + € 50)) + ((€ 190)/(€ 101 + € 190)) + ((£ 60)/(£ 40 + £ 60)))/(3)=0.6399.)]$",
+    "sectionPath": "Learning Outcome > 5.1. Target Weights and WACC",
+    "chunkIndex": 122,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "; (w_e=(((€ 50)/(€ 25 + € 50)) + ((€ 190)/(€ 101 + € 190)) + ((£ 60)/(£ 40 + £ 60)))/(3)=0.6399.)]$\n\n• Calculate the proportions of debt and equity for the WACC analysis if Gerhardt announces that a debt-to-equity ratio of 0.7 reflects its target capital structure.\n\nSolution:\n\nA debt-to-equity ratio of 0.7 represents a weight on debt of 0.7/1.7 = 0.4118, so wd = 0.4118 and we = 1 − 0.4118 = 0.5882. These would be the preferred weights to use in a cost-of-capital calculation.",
+    "sectionPath": "Learning Outcome > 5.1. Target Weights and WACC",
+    "chunkIndex": 123,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "Investors and issuers have asymmetric information. Issuer management has access to more information about its business and its prospects than is publicly available, and managers are likely to use this information to their advantage when seeking financing. Debt and equity investors demand higher returns from companies with higher information asymmetry because they may be concerned that new securities are overpriced; that is, a company will either issue equity when its shares are expensive or issue new debt when the firm’s creditworthiness is about to deteriorate.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs",
+    "chunkIndex": 124,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "its shares are expensive or issue new debt when the firm’s creditworthiness is about to deteriorate.\n\nSince investors often closely watch manager behavior for insight into a company’s prospects, managers consider what their actions might signal to outsiders. The signaling model of capital structure suggests a hierarchy (or pecking order) of methods for financing new investments.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs",
+    "chunkIndex": 125,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "capital structure suggests a hierarchy (or pecking order) of methods for financing new investments.\n\nThe pecking order theory, developed by Stewart C. Myers and Nicholas S. Majluf in 1984, suggests that managers give first preference to financing methods with the least potential information content (internally generated funds) and last preference to methods with the most potential information content (public equity offerings). Public equity offerings often raise skepticism among investors because existing owners would seem less likely to want to share ownership of a company with strong future prospects. As a result, managers prefer internal financing, and if external financing is needed, they prefer private debt to public debt and prefer equity issuance least of all.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs",
+    "chunkIndex": 126,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "inancing is needed, they prefer private debt to public debt and prefer equity issuance least of all.\n\nAnother implication of the work of Myers and Majluf is that issuers tend to issue equity when management believes the stock is overvalued and are reluctant to issue equity if they believe the stock is undervalued, potentially choosing instead to repurchase shares. Thus, additional issuance of equity, usually to finance an acquisition, is often interpreted by investors as a negative signal. The issuance of debt commits the company to future interest and principal payments, which (along with recurring dividends) may be interpreted as a sign of management confidence in the company’s future ability to make such payments. These signals are considered too costly for poorly performing companies to afford.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs",
+    "chunkIndex": 127,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ke such payments. These signals are considered too costly for poorly performing companies to afford.\n\nAlternatively, the signal of issuing equity at the bottom of the pecking order holds other clues. If, for instance, the company’s cost of capital increases after an equity issuance, we can interpret this effect as an indication that management needs capital beyond what comes cheaply; in other words, this is a negative signal regarding the company’s prospects. Managers may hesitate to issue new equity when they believe the company’s shares are underpriced, because they wish to avoid signaling that they believe the shares are overpriced and also to avoid the cost and effort involved with new equity issuance.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs",
+    "chunkIndex": 128,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "e the shares are overpriced and also to avoid the cost and effort involved with new equity issuance.\n\nAgency costs were introduced in an earlier lesson as the incremental costs arising from conflicts of interest between managers, shareholders, and bondholders. In the case of capital structure decisions, savings in the agency costs of equity may arise with the increased use of debt. Similarly, the more financially leveraged a company, the less freedom for managers to either take on more debt or spend cash unwisely. This is the foundation of Michael Jensen’s (1986) free cash flow hypothesis: Higher debt levels discipline managers by forcing them to manage the company efficiently and use cash wisely so the company can make its interest and principal payments.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs",
+    "chunkIndex": 129,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "CLP AG, a small, listed biopharmaceutical company, is conducting a clinical trial of its drug, which is already approved for treatment of an autoimmune disorder, to be used in a new application for which it was not originally intended: treatment of a type of viral infection. Management hopes this new application for the drug will result in a big increase in sales and the value of the company. The company has been consistently profitable and debt free. The following events occur:\n\n• In July, management receives notice from the clinical trial investigators that results look promising. Anticipating that it might have to scale up production quickly, the company negotiates and announces a large increase in its credit line.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs > Agency Costs, Asymmetric Information, and Signaling",
+    "chunkIndex": 130,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ale up production quickly, the company negotiates and announces a large increase in its credit line.\n\n• In August, CLP announces successful test results by public press release. CLP shares increase by 35%.\n\nExplain how asymmetric information and signaling are represented here.\n\n• Asymmetric information\n\nSolution",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs > Agency Costs, Asymmetric Information, and Signaling",
+    "chunkIndex": 131,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "n how asymmetric information and signaling are represented here.\n\n• Asymmetric information\n\nSolution\n\nAsymmetric information is represented by management's knowledge of the positive trial results in July, before they were publicly announced in August. Signaling is represented by the company's announcement in July that it was increasing its credit line. The announcement could reasonably be taken as a signal of management's confidence that the trial results will be positive and that the company will need to expand production capacity. This is true whether or not the signaling is intentional.\n\n[Figure: Question Set]\n\n• True or False: Under the pecking order theory, the firm has no optimal capital structure and a firm’s capital structure reflects its historic need for external financing.\n\n• True",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs > Agency Costs, Asymmetric Information, and Signaling",
+    "chunkIndex": 132,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "structure and a firm’s capital structure reflects its historic need for external financing.\n\n• True\n\n• False\n\nSolution:\n\nA is correct. The pecking order theory is based on asymmetric information held by investors and issuers and the idea that managers consider what their actions may signal to investors. The signaling model suggests a hierarchy in methods in financing the firm. Internal funds are used first, then debt is used, and finally, reluctantly, firms use equity. There is no optimal capital structure, and a firm’s capital structure reflects its historic need for external financing.\n\n• Company Z announces that a debt-to-equity ratio of 1.2 is consistent with its target capital structure. Given this value, the weight for equity in the WACC calculation is:\n\n• 45%.\n\n• 55%.\n\n• 83%.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs > Agency Costs, Asymmetric Information, and Signaling",
+    "chunkIndex": 133,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "ructure. Given this value, the weight for equity in the WACC calculation is:\n\n• 45%.\n\n• 55%.\n\n• 83%.\n\nSolution:\n\nA is correct. A simple way of transforming a debt-to-equity ratio (D/E) into a weight—that is, D/(D + E)—is to divide D/E by 1 + D/E. Therefore, a debt-to-equity ratio of 1.2 represents a weight on debt of 1.2/2.2 = 0.5455,\n\nso wd = 0.5455 and we = 1 − 0.5455 = 0.4545. Thus, the weight for equity in the WACC calculation is 45%.\n\n• Match each of the following concepts on the left with a capital structure theory/hypothesis on the right:",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs > Agency Costs, Asymmetric Information, and Signaling",
+    "chunkIndex": 134,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "each of the following concepts on the left with a capital structure theory/hypothesis on the right:\n\n| Concepts | Capital Structure Theory/Hypothesis |\n| --- | --- |\n| 1. Optimal capital structure | A. Free cash flow hypothesis |\n| 2. Agency costs | B. Pecking order theory |\n| 3. Asymmetric information | C. Static trade-off theory of capital structure |\nSolution:\n\n• C. The static trade-off theory of capital structure determines the optimal capital structure.\n\n• A. The free cash flow hypothesis is based on agency costs and the idea that higher debt levels impose discipline on managers to avoid perks and non-value-adding acquisitions.\n\n• B. The pecking order theory is based on asymmetric information held by investors and issuers and the important role of signaling.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs > Agency Costs, Asymmetric Information, and Signaling",
+    "chunkIndex": 135,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "s based on asymmetric information held by investors and issuers and the important role of signaling.\n\n• The value-reducing impact of financial distress or bankruptcy increases if the firm has:\n\n• higher business risk.\n\n• lower operating and financial leverage.\n\n• assets with a ready secondary market.\n\nSolution:\n\nA is correct. The probability and cost of financial distress rise for firms with higher business risk and more debt in the capital structure. In contrast, the cost of financial distress is lower for firms with lower operating and financial leverage and for firms with assets that have a secondary market and can be easily sold.\n\n• True or False: The target capital structure should be estimated using the market value of equity and debt in calculating WACC.\n\n• True\n\n• False\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs > Agency Costs, Asymmetric Information, and Signaling",
+    "chunkIndex": 136,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  },
+  {
+    "text": "estimated using the market value of equity and debt in calculating WACC.\n\n• True\n\n• False\n\nSolution:\n\nB is correct. Target capital structure is often estimated using book values because market values can fluctuate significantly and are unlikely to impact borrowing capacity. Issuers will often aim for a certain credit rating, such as investment grade, which is strongly influenced by the issuer’s (book value) level of indebtedness relative to cash flows.",
+    "sectionPath": "Learning Outcome > 5.2. Pecking Order Theory and Agency Costs > Agency Costs, Asymmetric Information, and Signaling",
+    "chunkIndex": 137,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure"
+  }
+]

@@ -1,0 +1,1091 @@
+[
+  {
+    "text": "Investors gather and analyze vast amounts of information about security markets on a continual basis. Because this work can be both time consuming and data intensive, investors often use a single measure that consolidates this information and reflects the performance of an entire security market.\n\nSecurity market indexes were first introduced as a simple measure to reflect the performance of the US stock market. Since then, security market indexes have evolved into important multi-purpose tools that help investors track the performance of various security markets, estimate risk, and evaluate the performance of investment managers. They also form the basis for new investment products.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "aluate the performance of investment managers. They also form the basis for new investment products.\n\nin·dex, noun (pl.in·dex·es or in·di·ces) Latin indic-, index, from indicare to indicate: an indicator, sign, or measure of something.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "di·ces) Latin indic-, index, from indicare to indicate: an indicator, sign, or measure of something.\n\n[Figure: Origin of Market Indexes]\nInvestors had access to regularly published data on individual security prices in London as early as 1698, but nearly 200 years passed before they had access to a simple indicator to reflect security market information. To give readers a sense of how the US stock market in general performed on a given day, publishers Charles H. Dow and Edward D. Jones introduced the Dow Jones Average, the world’s first security market index, in 1884. The index, which appeared in The Customers’ Afternoon Letter, consisted of the stocks of nine railroads and two industrial companies. It eventually became the Dow Jones Transportation Average. Convinced that industrial companies, rather than railroads, would be “the great speculative market” of the future, Dow and Jones introduced a second index in May 1896—the Dow Jones Industrial Average (DJIA). It had an initial value of 40.94 and consisted of 12 stocks from major US industries. Today, investors can choose from among thousands of indexes to measure and monitor different security markets and asset classes.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "from among thousands of indexes to measure and monitor different security markets and asset classes.\n\nThis reading is organized as follows. Section 2 defines a security market index and explains how to calculate the price return and total return of an index for a single period and over multiple periods. Section 3 describes how indexes are constructed and managed. Section 4 discusses the use of market indexes. Sections 5, 6, and 7 discuss various types of indexes, and the final section summarizes the reading. Practice problems follow the conclusions and summary.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe a security market index\n\n• ☐ calculate and interpret the value, price return, and total return of an index\nA security market index represents a given security market, market segment, or asset class. Most indexes are constructed as portfolios of marketable securities.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 4,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "market segment, or asset class. Most indexes are constructed as portfolios of marketable securities.\n\nThe value of an index is calculated on a regular basis using either the actual or estimated market prices of the individual securities, known as constituent securities, within the index. For each security market index, investors may encounter two versions of the same index (i.e., an index with identical constituent securities and weights): one version based on price return and one version based on total return. As the name suggests, a price return index, also known as a price index, reflects only the prices of the constituent securities within the index. A total return index, in contrast, reflects not only the prices of the constituent securities but also the reinvestment of all income received since inception.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 5,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ices of the constituent securities but also the reinvestment of all income received since inception.\n\nAt inception, the values of the price and total return versions of an index are equal. As time passes, however, the value of the total return index, which includes the reinvestment of all dividends and/or interest received, will exceed the value of the price return index by an increasing amount. A look at how the values of each version are calculated over multiple periods illustrates why.\n\nThe value of a price return index is calculated as:\n\nEquation 1 \n\n $V_P R I = (∑_i = 1^N n_i P_i)/(D)$ \n\nwhere\n\nVPRI = the value of the price return index\n\nni = the number of units of constituent security i held in the index portfolio\n\nN = the number of constituent securities in the index",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 6,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ituent security i held in the index portfolio\n\nN = the number of constituent securities in the index\n\nPi = the unit price of constituent security i\n\nD = the value of the divisor\n\nThe divisor is a number initially chosen at inception. It is frequently chosen so that the price index has a convenient initial value, such as 1,000. The index provider then adjusts the value of the divisor as necessary to avoid changes in the index value that are unrelated to changes in the prices of its constituent securities. For example, when changing index constituents, the index provider may adjust the divisor so that the value of the index with the new constituents equals the value of the index prior to the changes.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 7,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "the value of the index with the new constituents equals the value of the index prior to the changes.\n\nIndex return calculations, like calculations of investment portfolio returns, may measure price return or total return. Price return measures only price appreciation or percentage change in price. Total return measures price appreciation plus interest, dividends, and other distributions.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 8,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "For a security market index, price return can be calculated in two ways: either the percentage change in value of the price return index, or the weighted average of price returns of the constituent securities. The price return of an index can be expressed as:\n\nEquation 2 \n\n $PR_I = (V_P R I 1 − V_P R I 0)/(V_P R I 0)$ \n\nwhere\n\nPRI = the price return of the index portfolio (as a decimal number, i.e., 12 percent is 0.12)\n\nVPRI1 = the value of the price return index at the end of the period\n\nVPRI0 = the value of the price return index at the beginning of the period\n\nSimilarly, the price return of each constituent security can be expressed as: \n\nEquation 3 \n\n $PR_i = (P_i 1 − P_i 0)/(P_i 0)$ \n\nwhere\n\nPRi = the price return of constituent security i (as a decimal number)",
+    "sectionPath": "Learning Outcomes > 2.1. Calculation of Single-Period Returns",
+    "chunkIndex": 9,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "1 − P_i 0)/(P_i 0)$ \n\nwhere\n\nPRi = the price return of constituent security i (as a decimal number)\n\nPi1 = the price of constituent security i at the end of the period\n\nPi0 = the price of constituent security i at the beginning of the period\n\nBecause the price return of the index equals the weighted average of price returns of the individual securities, we can write: \n\nEquation 4 \n\n $PR_I = ∑_i = 1^N w_i PR_i = ∑_i = 1^N w_i ( (P_i 1 − P_i 0)/(P_i 0) )$ \n\nwhere:\n\nPRI = the price return of index portfolio (as a decimal number)\n\nPRi = the price return of constituent security i (as a decimal number)\n\nN = the number of individual securities in the index\n\nwi = the weight of security i (the fraction of the index portfolio allocated to security i)",
+    "sectionPath": "Learning Outcomes > 2.1. Calculation of Single-Period Returns",
+    "chunkIndex": 10,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "e index\n\nwi = the weight of security i (the fraction of the index portfolio allocated to security i)\n\nPi1 = the price of constituent security i at the end of the period\n\nPi0 = the price of constituent security i at the beginning of the period\n\nEquation 4 can be rewritten simply as: \n\nEquation 5 \n\nPRI = w1PR1 + w2PR2 + … + wNPRN\n\nwhere\n\nPRI = the price return of index portfolio (as a decimal number)\n\nPRi = the price return of constituent security i (as a decimal number)\n\nwi = the weight of security i (the fraction of the index portfolio allocated to security i)\n\nN = the number of securities in the index",
+    "sectionPath": "Learning Outcomes > 2.1. Calculation of Single-Period Returns",
+    "chunkIndex": 11,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "fraction of the index portfolio allocated to security i)\n\nN = the number of securities in the index\n\nTotal return measures price appreciation plus interest, dividends, and other distributions. Thus, the total return of an index is the price appreciation, or change in the value of the price return index, plus income (dividends and/or interest) over the period, expressed as a percentage of the beginning value of the price return index. The total return of an index can be expressed as:\n\nEquation 6 \n\n $TR_I = (V_P R I 1 − V_P R I 0 + I n c_I)/(V_P R I 0)$ \n\nwhere\n\nTRI = the total return of the index portfolio (as a decimal number)\n\nVPRI1= the value of the price return index at the end of the period\n\nVPRI0 = the value of the price return index at the beginning of the period",
+    "sectionPath": "Learning Outcomes > 2.1. Calculation of Single-Period Returns",
+    "chunkIndex": 12,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "at the end of the period\n\nVPRI0 = the value of the price return index at the beginning of the period\n\nIncI = the total income (dividends and/or interest) from all securities in the index held over the period\n\nThe total return of an index can also be calculated as the weighted average of total returns of the constituent securities. The total return of each constituent security in the index is calculated as:\n\nEquation 7 \n\n $TR_i = (P_1 i − P_0 i + I n c_i)/(P_0 i)$ \n\nwhere\n\nTRi = the total return of constituent security i (as a decimal number)\n\nP1i = the price of constituent security i at the end of the period\n\nP0i = the price of constituent security i at the beginning of the period\n\nInci = the total income (dividends and/or interest) from security i over the period",
+    "sectionPath": "Learning Outcomes > 2.1. Calculation of Single-Period Returns",
+    "chunkIndex": 13,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "g of the period\n\nInci = the total income (dividends and/or interest) from security i over the period\n\nBecause the total return of an index can be calculated as the weighted average of total returns of the constituent securities, we can express total return as:\n\nEquation 8 \n\n $TR_I = ∑_i = 1^N w_i TR_i = ∑_i = 1^N w_i ( (P_1 i − P_0 i + I n c_i)/(P_0 i) )$ \n\nEquation 8 can be rewritten simply as\n\nEquation 9 \n\nTRI = w1TR1 + w2TR2 + … + wNTRN\n\nwhere\n\nTRI = the total return of the index portfolio (as a decimal number)\n\nTRi = the total return of constituent security i (as a decimal number)\n\nwi = the weight of security i (the fraction of the index portfolio allocated to security i)\n\nN = the number of securities in the index",
+    "sectionPath": "Learning Outcomes > 2.1. Calculation of Single-Period Returns",
+    "chunkIndex": 14,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The calculation of index values over multiple time periods requires geometrically linking the series of index returns. With a series of price returns for an index, we can calculate the value of the price return index with the following equation:\n\nEquation 10 \n\nVPRIT = VPRI 0(1 + PRI 1)(1 + PRI 2)…(1 + PRIT) \n\nwhere\n\nVPRI 0 = the value of the price return index at inception\n\nVPRIT = the value of the price return index at time t\n\nPRIT = the price return (as a decimal number) on the index over period t, t = 1, 2, …, T\n\nFor an index with an inception value set to 1,000 and price returns of 5 percent and 3 percent for Periods 1 and 2 respectively, the values of the price return index would be calculated as follows:",
+    "sectionPath": "Learning Outcomes > 2.2. Calculation of Index Values over Multiple Time Periods",
+    "chunkIndex": 15,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "r Periods 1 and 2 respectively, the values of the price return index would be calculated as follows:\n\n| Period | Return (%) | Calculation | Ending Value |\n| --- | --- | --- | --- |\n| 0 |  | 1,000(1.00) | 1,000.00 |\n| 1 | 5.00 | 1,000(1.05) | 1,050.00 |\n| 2 | 3.00 | 1,000(1.05)(1.03) | 1,081.50 |\nSimilarly, the series of total returns for an index is used to calculate the value of the total return index with the following equation:\n\nEquation 11 \n\nVTRIT = VTRI 0(1 + TRI 1)(1 + TRI 2)…(1 + TRIT) \n\nwhere\n\nVTRI 0 = the value of the index at inception\n\nVTRIT = the value of the total return index at time t\n\nTRIT = the total return (as a decimal number) on the index over period t, t = 1, 2, …, T",
+    "sectionPath": "Learning Outcomes > 2.2. Calculation of Index Values over Multiple Time Periods",
+    "chunkIndex": 16,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "at time t\n\nTRIT = the total return (as a decimal number) on the index over period t, t = 1, 2, …, T\n\nSuppose that the same index yields an additional 1.5 percent return from income in Period 1 and an additional 2.0 percent return from income in Period 2, bringing the total returns for Periods 1 and 2, respectively, to 6.5 percent and 5 percent. The values of the total return index would be calculated as follows:",
+    "sectionPath": "Learning Outcomes > 2.2. Calculation of Index Values over Multiple Time Periods",
+    "chunkIndex": 17,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": ", to 6.5 percent and 5 percent. The values of the total return index would be calculated as follows:\n\n| Period | Return (%) | Calculation | Ending Value |\n| --- | --- | --- | --- |\n| 0 |  | 1,000(1.00) | 1,000.00 |\n| 1 | 6.50 | 1,000(1.065) | 1,065.00 |\n| 2 | 5.00 | 1,000(1.065)(1.05) | 1,118.25 |\nAs illustrated above, as time passes, the value of the total return index, which includes the reinvestment of all dividends and/or interest received, exceeds the value of the price return index by an increasing amount.",
+    "sectionPath": "Learning Outcomes > 2.2. Calculation of Index Values over Multiple Time Periods",
+    "chunkIndex": 18,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the choices and issues in index construction and management\n\n• ☐ compare the different weighting methods used in index construction\n\n• ☐ calculate and analyze the value and return of an index given its weighting method\nConstructing and managing a security market index is similar to constructing and managing a portfolio of securities. Index providers must decide the following:\n\n• Which target market should the index represent?\n\n• Which securities should be selected from that target market?\n\n• How much weight should be allocated to each security in the index?\n\n• When should the index be rebalanced?\n\n• When should the security selection and weighting decision be re-examined?",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 19,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The first decision in index construction is identifying the target market, market segment, or asset class that the index is intended to represent. The target market may be defined very broadly or narrowly. It may be based on asset class (e.g., equities, fixed income, real estate, commodities, hedge funds); geographic region (e.g., Japan, South Africa, Latin America, Europe); the exchange on which the securities are traded (e.g., Shanghai, Toronto, Tokyo), and/or other characteristics (e.g., economic sector, company size, investment style, duration, or credit quality).",
+    "sectionPath": "Learning Outcomes > 3.1. Target Market and Security Selection",
+    "chunkIndex": 20,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "haracteristics (e.g., economic sector, company size, investment style, duration, or credit quality).\n\nThe target market determines the investment universe and the securities available for inclusion in the index. Once the investment universe is identified, the number of securities and the specific securities to include in the index must be determined. The constituent securities could be nearly all those in the target market or a representative sample of the target market. Some equity indexes, such as the S&P 500 Index and the FTSE 100, fix the number of securities included in the index and indicate this number in the name of the index. Other indexes allow the number of securities to vary to reflect changes in the target market or to maintain a certain percentage of the target market. For example, the Tokyo Stock Price Index (TOPIX) represents and includes all of the largest stocks, known as the First Section, listed on the Tokyo Stock Exchange. To be included in the First Section—and thus the TOPIX—stocks must meet certain criteria, such as the number of shares outstanding, the number of shareholders, and market capitalization. Stocks that no longer meet the criteria are removed from the First Section and also the TOPIX. Objective or mechanical rules determine the constituent securities of most, but not all, indexes. The S&P Bombay Stock Exchange Sensitive Index, also called the S&P BSE SENSEX and the S&P 500, for example, use a selection committee and more subjective decision-making rules to determine constituent securities.",
+    "sectionPath": "Learning Outcomes > 3.1. Target Market and Security Selection",
+    "chunkIndex": 21,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The weighting decision determines how much of each security to include in the index and has a substantial impact on an index’s value. Index providers use a number of methods to weight the constituent securities in an index. Indexes can be price weighted, equal weighted, market-capitalization weighted, or fundamentally weighted. Each weighting method has its advantages and disadvantages.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting",
+    "chunkIndex": 22,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The simplest method to weight an index and the one used by Charles Dow to construct the Dow Jones Industrial Average is price weighting. In price weighting, the weight on each constituent security is determined by dividing its price by the sum of all the prices of the constituent securities. The weight is calculated using the following formula:\n\nEquation 12 \n\n $w_i^P = (P_i)/(∑_i = 1^N P_i)$",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.1. Price Weighting",
+    "chunkIndex": 23,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "e weight is calculated using the following formula:\n\nEquation 12 \n\n $w_i^P = (P_i)/(∑_i = 1^N P_i)$\n\nExhibit 1 illustrates the values, weights, and single-period returns following inception of a price-weighted equity index with five constituent securities. The value of the price-weighted index is determined by dividing the sum of the security values (101.50) by the divisor, which is typically set at inception to equal the initial number of securities in the index. Thus, in our example, the divisor is 5 and the initial value of the index is calculated as 101.50 ÷ 5 = 20.30.\n\n[Figure: Exhibit 1: Example of a Price-Weighted Equity Index]",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.1. Price Weighting",
+    "chunkIndex": 24,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "is calculated as 101.50 ÷ 5 = 20.30.\n\n[Figure: Exhibit 1: Example of a Price-Weighted Equity Index]\n\n| Security | Shares in Index | BOP Price | Value (Shares × BOP Price) | BOP Weight (%) | EOP Price | Dividends Per Share | Value (Shares × EOP Price) | Total Dividends | Price Return (%) | Total Return (%) | BOP Weight × Price Return (%) | BOP Weight × Total Return (%) | EOP Weight (%) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 1 | 50.00 | 50.00 | 49.26 | 55.00 | 0.75 | 55.00 | 0.75 | 10.00 | 11.50 | 4.93 | 5.66 | 52.38 |\n| B | 1 | 25.00 | 25.00 | 24.63 | 22.00 | 0.10 | 22.00 | 0.10 | −12.00 | −11.60 | −2.96 | −2.86 | 20.95 |\n| C | 1 | 12.50 | 12.50 | 12.32 | 8.00 | 0.00 | 8.00 | 0.00 | −36.00 | −36.00 | −4.43 | −4.43 | 7.62 |\n| D | 1 | 10.00 | 10.00 | 9.85 | 14.00 | 0.05 | 14.00 | 0.05 | 40.00 | 40.50 | 3.94 | 3.99 | 13.33 |\n| E | 1 | 4.00 | 4.00 | 3.94 | 6.00 | 0.00 | 6.00 | 0.00 | 50.00 | 50.00 | 1.97 | 1.97 | 5.72 |\n| Total |  |  | 101.50 | 100.00 |  |  | 105.00 | 0.90 |  |  | 3.45 | 4.33 | 100.00 |\n| Index Value |  |  | 20.30 |  |  |  | 21.00 | 0.18 | 3.45 | 4.33 |  |  |  |\n| Divisor = 5 |\n| BOP = Beginning of period |\n| EOP = End of period |",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.1. Price Weighting",
+    "chunkIndex": 25,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "0.18 | 3.45 | 4.33 |  |  |  |\n| Divisor = 5 |\n| BOP = Beginning of period |\n| EOP = End of period |\n\n| Type of Index | BOP Value | Return (%) | EOP Value |  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Price Return | 20.30 | 3.45 | 21.00 |  |  |  |  |  |  |  |  |  |  |\n| Total Return | 20.30 | 4.33 | 21.18 |  |  |  |  |  |  |  |  |  |  |\nAs illustrated in this exhibit, Security A, which has the highest price, also has the highest weighting and thus will have the greatest impact on the return of the index. Note how both the price return and the total return of the index are calculated on the basis of the corresponding returns on the constituent securities.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.1. Price Weighting",
+    "chunkIndex": 26,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "of the index are calculated on the basis of the corresponding returns on the constituent securities.\n\nA property unique to price-weighted indexes is that a stock split on one constituent security changes the weights on all the securities in the index.1 To prevent the stock split and the resulting new weights from changing the value of the index, the index provider must adjust the value of the divisor as illustrated in Exhibit 2. Given a 2-for-1 split in Security A, the divisor is adjusted by dividing the sum of the constituent prices after the split (77.50) by the value of the index before the split (21.00). This adjustment results in changing the divisor from 5 to 3.69 so that the index value is maintained at 21.00.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.1. Price Weighting",
+    "chunkIndex": 27,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "tment results in changing the divisor from 5 to 3.69 so that the index value is maintained at 21.00.\n\nThe primary advantage of price weighting is its simplicity. The main disadvantage of price weighting is that it results in arbitrary weights for each security. In particular, a stock split in any one security causes arbitrary changes in the weights of all the constituents’ securities.\n\n[Figure: Exhibit 2: Impact of 2-for-1 Split in Security A]",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.1. Price Weighting",
+    "chunkIndex": 28,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "hts of all the constituents’ securities.\n\n[Figure: Exhibit 2: Impact of 2-for-1 Split in Security A]\n\n| Security | Price before Split | Weight before Split (%) | Price after Split | Weight after Split (%) |\n| --- | --- | --- | --- | --- |\n| A | 55.00 | 52.38 | 27.50 | 35.48 |\n| B | 22.00 | 20.95 | 22.00 | 28.39 |\n| C | 8.00 | 7.62 | 8.00 | 10.32 |\n| D | 14.00 | 13.33 | 14.00 | 18.07 |\n| E | 6.00 | 5.72 | 6.00 | 7.74 |\n| Total | 105.00 | 100.00 | 77.50 | 100.00 |\n| Divisor | 5.00 |  | 3.69 |  |\n| Index Value | 21.00 |  | 21.00 |  |",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.1. Price Weighting",
+    "chunkIndex": 29,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Another simple index weighting method is equal weighting. This method assigns an equal weight to each constituent security at inception. The weights are calculated as:\n\nEquation 13 \n\n $w_i^E = (1)/(N)$ \n\nwhere\n\nwi = fraction of the portfolio that is allocated to security i or weight of security i\n\nN = number of securities in the index",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.2. Equal Weighting",
+    "chunkIndex": 30,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "folio that is allocated to security i or weight of security i\n\nN = number of securities in the index\n\nTo construct an equal-weighted index from the five securities in Exhibit 1, the index provider allocates one-fifth (20 percent) of the value of the index (at the beginning of the period) to each security. Dividing the value allocated to each security by each security’s individual share price determines the number of shares of each security to include in the index. Unlike a price-weighted index, where the weights are arbitrarily determined by the market prices, the weights in an equal-weighted index are arbitrarily assigned by the index provider.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.2. Equal Weighting",
+    "chunkIndex": 31,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "arket prices, the weights in an equal-weighted index are arbitrarily assigned by the index provider.\n\nExhibit 3 illustrates the values, weights, and single-period returns following inception of an equal-weighted index with the same constituent securities as those in Exhibit 1. This example assumes a beginning index portfolio value of 10,000 (i.e., an investment of 2,000 in each security). To set the initial value of the index to 1,000, the divisor is set to 10 (10,000 ÷ 10 = 1,000).\n\n[Figure: Exhibit 3: Example of an Equal-Weighted Equity Index]",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.2. Equal Weighting",
+    "chunkIndex": 32,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "is set to 10 (10,000 ÷ 10 = 1,000).\n\n[Figure: Exhibit 3: Example of an Equal-Weighted Equity Index]\n\n| Security | Shares in Index | BOP Price | Value (Shares × BOP Price) | Weight (%) | EOP Price | Dividends Per Share | Value (Shares × EOP Price) | Total Dividends | Price Return (%) | Total Return (%) | Weight × Price Return (%) | Weight × Total Return (%) | EOP Weight (%) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 40 | 50.00 | 2,000 | 20.00 | 55.00 | 0.75 | 2,200 | 30 | 10.00 | 11.50 | 2.00 | 2.30 | 19.93 |\n| B | 80 | 25.00 | 2,000 | 20.00 | 22.00 | 0.10 | 1,760 | 8 | −12.00 | −11.60 | −2.40 | −2.32 | 15.94 |\n| C | 160 | 12.50 | 2,000 | 20.00 | 8.00 | 0.00 | 1,280 | 0 | −36.00 | −36.00 | −7.20 | −7.20 | 11.60 |\n| D | 200 | 10.00 | 2,000 | 20.00 | 14.00 | 0.05 | 2,800 | 10 | 40.00 | 40.50 | 8.00 | 8.10 | 25.36 |\n| E | 500 | 4.00 | 2,000 | 20.00 | 6.00 | 0.00 | 3,000 | 0 | 50.00 | 50.00 | 10.00 | 10.00 | 27.17 |\n| Total |  |  | 10,000 | 100.00 |  |  | 11,040 | 48 |  |  | 10.40 | 10.88 | 100.00 |\n| Index Value |  |  | 1,000 |  |  |  | 1,104 | 4.80 | 10.40 | 10.88 |  |  |  |\n| Divisor = 10 |\n| BOP = Beginning of period |\n| EOP = End of period |",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.2. Equal Weighting",
+    "chunkIndex": 33,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "80 | 10.40 | 10.88 |  |  |  |\n| Divisor = 10 |\n| BOP = Beginning of period |\n| EOP = End of period |\n\n| Type of Index | BOP Value | Return (%) | EOP Value |  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Price Return | 1,000.00 | 10.40 | 1,104.00 |  |  |  |  |  |  |  |  |  |  |\n| Total Return | 1,000.00 | 10.88 | 1,108.80 |  |  |  |  |  |  |  |  |  |  |\nExhibit 1 and Exhibit 3 demonstrate how different weighting methods result in different returns. The 10.4 percent price return of the equal-weighted index shown in Exhibit 3 differs significantly from the 3.45 percent price return of the price-weighted index in Exhibit 1.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.2. Equal Weighting",
+    "chunkIndex": 34,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "3 differs significantly from the 3.45 percent price return of the price-weighted index in Exhibit 1.\n\nLike price weighting, the primary advantage of equal weighting is its simplicity. Equal weighting, however, has a number of disadvantages. First, securities that constitute the largest fraction of the target market value are underrepresented, and securities that constitute a small fraction of the target market value are overrepresented. Second, after the index is constructed and the prices of constituent securities change, the index is no longer equally weighted. Therefore, maintaining equal weights requires frequent adjustments (rebalancing) to the index.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.2. Equal Weighting",
+    "chunkIndex": 35,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "In market-capitalization weighting, or value weighting, the weight on each constituent security is determined by dividing its market capitalization by the total market capitalization (the sum of the market capitalization) of all the securities in the index. Market capitalization or value is calculated by multiplying the number of shares outstanding by the market price per share.\n\nThe market-capitalization weight of security i is:\n\nEquation 14 \n\n $w_i^M = (Q_i P_i)/(∑_j = 1^N Q_j P_j)$ \n\nwhere\n\nwi = fraction of the portfolio that is allocated to security i or weight of security i\n\nQi = number of shares outstanding of security i\n\nPi = share price of security i\n\nN = number of securities in the index",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting",
+    "chunkIndex": 36,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "res outstanding of security i\n\nPi = share price of security i\n\nN = number of securities in the index\n\nExhibit 4 illustrates the values, weights, and single-period returns following inception of a market-capitalization-weighted index for the same five-security market. Security A, with 3,000 shares outstanding and a price of 50 per share, has a market capitalization of 150,000 or 26.29 percent (150,000/570,500) of the entire index portfolio. The resulting index weights in the exhibit reflect the relative value of each security as measured by its market capitalization.\n\n[Figure: Exhibit 4: Example of a Market-Capitalization-Weighted\n                     Equity Index]",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting",
+    "chunkIndex": 37,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "[Figure: Exhibit 4: Example of a Market-Capitalization-Weighted\n                     Equity Index]\n\n| Stock | Shares Out-standing | BOP Price | BOP Market Cap | BOP Weight (%) | EOP Price | Dividends Per Share | EOP Market Cap | Total Dividends | Price Return (%) | Total Return (%) | BOP Weight × Price Return (%) | BOP Weight × Total Return (%) | EOP Weight (%) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 3,000 | 50.00 | 150,000 | 26.29 | 55.00 | 0.75 | 165,000 | 2,250 | 10.00 | 11.50 | 2.63 | 3.02 | 28.50 |\n| B | 10,000 | 25.00 | 250,000 | 43.82 | 22.00 | 0.10 | 220,000 | 1,000 | −12.00 | −11.60 | −5.26 | −5.08 | 38.00 |\n| C | 5,000 | 12.50 | 62,500 | 10.96 | 8.00 | 0.00 | 40,000 | 0 | −36.00 | −36.00 | −3.95 | −3.95 | 6.91 |\n| D | 8,000 | 10.00 | 80,000 | 14.02 | 14.00 | 0.05 | 112,000 | 400 | 40.00 | 40.50 | 5.61 | 5.68 | 19.34 |\n| E | 7,000 | 4.00 | 28,000 | 4.91 | 6.00 | 0.00 | 42,000 | 0 | 50.00 | 50.00 | 2.46 | 2.46 | 7.25 |\n| Total |  |  | 570,500 | 100.00 |  |  | 579,000 | 3,650 |  |  | 1.49 | 2.13 | 100.00 |\n| Index Value |  |  | 1,000 |  |  |  | 1,014.90 | 6.40 | 1.49 | 2.13 |  |  |  |\n| Divisor = 570.50 |\n| BOP = Beginning of period |\n| EOP = End of period |",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting",
+    "chunkIndex": 38,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "| 1.49 | 2.13 |  |  |  |\n| Divisor = 570.50 |\n| BOP = Beginning of period |\n| EOP = End of period |\n\n| Type of Index | BOP Value | Return (%) | EOP Value |  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Price Return | 1,000.00 | 1.49 | 1,014.90 |  |  |  |  |  |  |  |  |  |  |\n| Total Return | 1,000.00 | 2.13 | 1,021.30 |  |  |  |  |  |  |  |  |  |  |\nAs shown in Exhibit 1, Exhibit 3, and Exhibit 4, the weighting method affects the index’s returns. The price and total returns of the market-capitalization index in Exhibit 4 (1.49 percent and 2.13 percent, respectively) differ significantly from those of the price-weighted (3.45 percent and 4.33 percent, respectively) and equal-weighted (10.40 percent and 10.88 percent respectively) indexes. To understand the source and magnitude of the difference, compare the weights and returns of each security under each of the weighting methods. The weight of Security A, for example, ranges from 49.26 percent in the price-weighted index to 20 percent in the equal-weighted index. With a price return of 10 percent, Security A contributes 4.93 percent to the price return of the price-weighted index, 2.00 percent to the price return of the equal-weighted index, and 2.63 percent to the price return of the market-capitalization-weighted index. With a total return of 11.50 percent, Security A contributes 5.66 percent to the total return of the price-weighted index, 2.30 percent to the total return of the equal-weighted index, and 3.02 percent to the total return of the market-capitalization-weighted index.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting",
+    "chunkIndex": 39,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "In float-adjusted market-capitalization weighting, the weight on each constituent security is determined by adjusting its market capitalization for its market float. Typically, market float is the number of shares of the constituent security that are available to the investing public. For companies that are closely held, only a portion of the shares outstanding are available to the investing public (the rest are held by a small group of controlling investors). In addition to excluding shares held by controlling shareholders, most float-adjusted market-capitalization-weighted indexes also exclude shares held by other corporations and governments. Some providers of indexes that are designed to represent the investment opportunities of global investors further reduce the number of shares included in the index by excluding shares that are not available to foreigner investors. The index providers may refer to these indexes as “free-float-adjusted market-capitalization-weighted indexes.”",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting > 3.2.3.1. Float-Adjusted Market-Capitalization Weighting",
+    "chunkIndex": 40,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "roviders may refer to these indexes as “free-float-adjusted market-capitalization-weighted indexes.”\n\nFloat-adjusted market-capitalization-weighted indexes reflect the shares available for public trading by multiplying the market price per share by the number of shares available to the investing public (i.e., the float-adjusted market capitalization) rather than the total number of shares outstanding (total market capitalization). Currently, most market-capitalization-weighted indexes are float adjusted. Therefore, unless otherwise indicated, for the remainder of this reading, “market-capitalization” weighting refers to float-adjusted market-capitalization weighting.\n\nThe float-adjusted market-capitalization weight of security i is calculated as:\n\nEquation 15",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting > 3.2.3.1. Float-Adjusted Market-Capitalization Weighting",
+    "chunkIndex": 41,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ting.\n\nThe float-adjusted market-capitalization weight of security i is calculated as:\n\nEquation 15\n\n $w_i^M = (f_i Q_i P_i)/(∑_j = 1^N f_j Q_j P_j)$ \n\nwhere\n\nfi = fraction of shares outstanding in the market float\n\nwi = fraction of the portfolio that is allocated to security i or weight of security i\n\nQi = number of shares outstanding of security i\n\nPi = share price of security i\n\nN = number of securities in the index\n\nExhibit 5 illustrates the values, weights, and single-period returns following inception of a float-adjusted market-capitalization-weighted equity index using the same five securities as before. The low percentage of shares of Security D in the market float compared with the number of shares outstanding indicates that the security is closely held.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting > 3.2.3.1. Float-Adjusted Market-Capitalization Weighting",
+    "chunkIndex": 42,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "et float compared with the number of shares outstanding indicates that the security is closely held.\n\n[Figure: Exhibit 5: Example of Float-Adjusted\n                        Market-Capitalization-Weighted Equity\n                        Index]",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting > 3.2.3.1. Float-Adjusted Market-Capitalization Weighting",
+    "chunkIndex": 43,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "djusted\n                        Market-Capitalization-Weighted Equity\n                        Index]\n\n| Stock | Shares Out-standing | % Shares in Market Float | Shares in Index | BOP Price | BOP Float-Adjusted Market Cap | BOP Weight (%) | EOP Price | Dividends Per Share | Ending Float-Adjusted Market Cap | Total Dividends | Price Return (%) | Total Return (%) | BOP Weight × Price Return (%) | BOP Weight × Total Return (%) | EOP Weight (%) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| A | 3,000 | 100 | 3,000 | 50.00 | 150,000 | 35.40 | 55.00 | 0.75 | 165,000 | 2,250 | 10.00 | 11.50 | 3.54 | 4.07 | 39.61 |\n| B | 10,000 | 70 | 7,000 | 25.00 | 175,000 | 41.31 | 22.00 | 0.10 | 154,000 | 700 | −12.00 | −11.60 | −4.96 | −4.79 | 36.97 |\n| C | 5,000 | 90 | 4,500 | 12.50 | 56,250 | 13.28 | 8.00 | 0.00 | 36,000 | 0 | −36.00 | −36.00 | −4.78 | −4.78 | 8.64 |\n| D | 8,000 | 25 | 2,000 | 10.00 | 20,000 | 4.72 | 14.00 | 0.05 | 28,000 | 100 | 40.00 | 40.50 | 1.89 | 1.91 | 6.72 |\n| E | 7,000 | 80 | 5,600 | 4.00 | 22,400 | 5.29 | 6.00 | 0.00 | 33,600 | 0 | 50.00 | 50.00 | 2.65 | 2.65 | 8.06 |\n| Total |  |  |  |  | 423,650 | 100.00 |  |  | 416,600 | 3,050 |  |  | −1.66 | −0.94 | 100.00 |\n| Index Value |  |  |  |  | 1,000 |  |  |  | 983.36 | 7.20 | −1.66 | −0.94 |  |  |  |\n| Divisor = 423.65 |\n| BOP = Beginning of period |\n| EOP = End of period |",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting > 3.2.3.1. Float-Adjusted Market-Capitalization Weighting",
+    "chunkIndex": 44,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "−1.66 | −0.94 |  |  |  |\n| Divisor = 423.65 |\n| BOP = Beginning of period |\n| EOP = End of period |\n\n| Type of Index | Initial Value | Return (%) | Ending Value |  |  |  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Price Return | 1,000.00 | −1.66 | 983.36 |  |  |  |  |  |  |  |  |  |  |  |  |\n| Total Return | 1,000.00 | −0.94 | 990.56 |  |  |  |  |  |  |  |  |  |  |  |  |\nThe primary advantage of market-capitalization weighting (including float adjusted) is that constituent securities are held in proportion to their value in the target market. The primary disadvantage is that constituent securities whose prices have risen the most (or fallen the most) have a greater (or lower) weight in the index (i.e., as a security’s price rises relative to other securities in the index, its weight increases; and as its price decreases in value relative to other securities in the index, its weight decreases). This weighting method leads to overweighting stocks that have risen in price (and may be overvalued) and underweighting stocks that have declined in price (and may be undervalued). The effect of this weighting method is similar to a momentum investment strategy in that over time, the securities that have risen in price the most will have the largest weights in the index.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.3. Market-Capitalization Weighting > 3.2.3.1. Float-Adjusted Market-Capitalization Weighting",
+    "chunkIndex": 45,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Fundamental weighting attempts to address the disadvantages of market-capitalization weighting by using measures of a company’s size that are independent of its security price to determine the weight on each constituent security. These measures include book value, cash flow, revenues, earnings, dividends, and number of employees.\n\nSome fundamental indexes use a single measure, such as total dividends, to weight the constituent securities, whereas others combine the weights from several measures to form a composite value that is used for weighting.\n\nLetting Fi denote a given fundamental size measure of company i, the fundamental weight on security i is:\n\nEquation 16 \n\n $w_i^F = (F_i)/(∑_j = 1^N F_j)$",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.4. Fundamental Weighting",
+    "chunkIndex": 46,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "company i, the fundamental weight on security i is:\n\nEquation 16 \n\n $w_i^F = (F_i)/(∑_j = 1^N F_j)$\n\nRelative to a market-capitalization-weighted index, a fundamental index with weights based on such an item as earnings will result in greater weights on constituent securities with earnings yields (earnings divided by price) that are higher than the earnings yield of the overall market-weighted portfolio. Similarly, stocks with earnings yields less than the yield on the overall market-weighted portfolio will have lower weights. For example, suppose there are two stocks in an index. Stock A has a market capitalization of €200 million, Stock B has a market capitalization of €800 million, and their aggregate market capitalization is €1 billion (€1,000 million). Both companies have earnings of €20 million and aggregate earnings of €40 million. Thus, Stock A has an earnings yield of 10 percent (20/200) and Stock B has an earnings yield of 2.5 percent (20/800). The earnings weight of Stock A is 50 percent (20/40), which is higher than its market-capitalization weight of 20 percent (200/1,000). The earnings weight of Stock B is 50 percent (20/40), which is less than its market-capitalization weight of 80 percent (800/1,000). Relative to the market-cap-weighted index, the earnings-weighted index over-weights the high-yield Stock A and under-weights the low-yield Stock B.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.4. Fundamental Weighting",
+    "chunkIndex": 47,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "earnings-weighted index over-weights the high-yield Stock A and under-weights the low-yield Stock B.\n\nThe most important property of fundamental weighting is that it leads to indexes that have a “value” tilt. That is, a fundamentally weighted index has ratios of book value, earnings, dividends, etc. to market value that are higher than its market-capitalization-weighted counterpart. Also, in contrast to the momentum “effect” of market-capitalization-weighted indexes, fundamentally weighted indexes generally will have a contrarian “effect” in that the portfolio weights will shift away from securities that have increased in relative value and toward securities that have fallen in relative value whenever the portfolio is rebalanced.",
+    "sectionPath": "Learning Outcomes > 3.2. Index Weighting > 3.2.4. Fundamental Weighting",
+    "chunkIndex": 48,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe rebalancing and reconstitution of an index\nSo far, we have discussed index construction. Index management entails the two remaining questions:\n\n• When should the index be rebalanced?\n\n• When should the security selection and weighting decisions be re-examined?",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Rebalancing refers to adjusting the weights of the constituent securities in the index. To maintain the weight of each security consistent with the index’s weighting method, the index provider rebalances the index by adjusting the weights of the constituent securities on a regularly scheduled basis (rebalancing dates)—usually quarterly. Rebalancing is necessary because the weights of the constituent securities change as their market prices change. Note, for example, that the weights of the securities in the equal-weighted index ( Exhibit 3) at the end of the period are no longer equal (i.e., 20 percent):",
+    "sectionPath": "Learning Outcome > 4.1. Rebalancing",
+    "chunkIndex": 50,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "e equal-weighted index ( Exhibit 3) at the end of the period are no longer equal (i.e., 20 percent):\n\n| Security A | 19.93% |\n| --- | --- |\n| Security B | 15.94 |\n| Security C | 11.60 |\n| Security D | 25.36 |\n| Security E | 27.17 |\nIn rebalancing the index, the weights of Securities D and E (which had the highest returns) would be decreased and the weights of Securities A, B, and C (which had the lowest returns) would be increased. Thus, rebalancing creates turnover within an index.",
+    "sectionPath": "Learning Outcome > 4.1. Rebalancing",
+    "chunkIndex": 51,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "hich had the lowest returns) would be increased. Thus, rebalancing creates turnover within an index.\n\nPrice-weighted indexes are not rebalanced because the weight of each constituent security is determined by its price. For market-capitalization-weighted indexes, rebalancing is less of a concern because the indexes largely rebalance themselves. In our market-capitalization index, for example, the weight of Security C automatically declined from 10.96 percent to 6.91 percent, reflecting the 36 percent decline in its market price. Market-capitalization weights are only adjusted to reflect mergers, acquisitions, liquidations, and other corporate actions between rebalancing dates.",
+    "sectionPath": "Learning Outcome > 4.1. Rebalancing",
+    "chunkIndex": 52,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Reconstitution is the process of changing the constituent securities in an index. It is similar to a portfolio manager deciding to change the securities in his or her portfolio. Reconstitution is part of the rebalancing cycle. The reconstitution date is the date on which index providers review the constituent securities, re-apply the initial criteria for inclusion in the index, and select which securities to retain, remove, or add. Constituent securities that no longer meet the criteria are replaced with securities that do meet the criteria. Once the revised list of constituent securities is determined, the weighting method is re-applied. Indexes are reconstituted to reflect changes in the target market (bankruptcies, de-listings, mergers, acquisitions, etc.) and/or to reflect the judgment of the selection committee.",
+    "sectionPath": "Learning Outcome > 4.2. Reconstitution",
+    "chunkIndex": 53,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "de-listings, mergers, acquisitions, etc.) and/or to reflect the judgment of the selection committee.\n\nReconstitution creates turnover in a number of different ways, particularly for market-capitalization-weighted indexes. When one security is removed and another is added, the index provider has to change the weights of the other securities in order to maintain the market-capitalization weighting of the index.",
+    "sectionPath": "Learning Outcome > 4.2. Reconstitution",
+    "chunkIndex": 54,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ights of the other securities in order to maintain the market-capitalization weighting of the index.\n\nThe frequency of reconstitution is a major issue for widely used indexes and their constituent securities. The Russell 2000 Index, for example, reconstitutes annually. It is used as a benchmark by numerous investment funds, and each year, prior to the index’s reconstitution, the managers of these funds buy stocks they think will be added to the index—driving those stocks’ prices up—and sell stocks they think will be deleted from the index—driving those stocks’ prices down. Exhibit 6 illustrates a historical example of the potential impact of these decisions. Beginning in late April 2009, some managers began acquiring and bidding up the price of Uranium Energy Corporation (UEC) because they believed that it would be included in the reconstituted Russell 2000 Index. On 12 June, Russell listed UEC as a preliminary addition to the Russell 2000 Index and the Russell 3000 Index.2 By that time, the stock value had increased by more than 300 percent. Investors continued to bid up the stock price in the weeks following the announcement, and the stock closed on the reconstitution date of 30 June at USD2.90, up nearly 400 percent for the quarter.",
+    "sectionPath": "Learning Outcome > 4.2. Reconstitution",
+    "chunkIndex": 55,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "tock closed on the reconstitution date of 30 June at USD2.90, up nearly 400 percent for the quarter.\n\n[Figure: Exhibit 6: Three-Month Performance of Uranium Energy Corporation\n                  and NASDAQ April through June 2009]\n [Figure: The figure is a line graph of the performance of Uranium Energy stock and the NASDAQ index in 2009.\n\nRumors in April of the stock's inclusion in the Russel indexes at the end of June were correct and the stock rose sharply by 400% for the period with the index barely changing.]",
+    "sectionPath": "Learning Outcome > 4.2. Reconstitution",
+    "chunkIndex": 56,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "une were correct and the stock rose sharply by 400% for the period with the index barely changing.]\n\nExpand / Collapse Extended DescriptionThe figure is a line graph of the performance of Uranium Energy stock and the NASDAQ index for the 6 months ending August 2009. The X-axis is time and the Y-axis is the percentage change in stock price and index from -100% to 600% in increments of 200%. A bar chart of daily stock volume is shown with the Y-axis in millions of shares, ranging from 0 to 8 million, in increments of 2 million shares. At the start of April, the stock was rumored to be added to the Russell Indexes by the end of June. By the end of May, the share price gained about 200%. Russell confirmed the stock's inclusion in the indexes by mid-June with the stock gaining about 400%. By the end of June, the stock had risen by 600%, ending the period with a 400% gain. Share volume rose between May and the end of June, peaking at about 6 million shares. After inclusion daily volume returned to about half a million shares per day. The NASDAQ changed very little over the period.Source: Yahoo! Finance and Capital IQ.",
+    "sectionPath": "Learning Outcome > 4.2. Reconstitution",
+    "chunkIndex": 57,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe uses of security market indexes\nIndexes were initially created to give a sense of how a particular security market performed on a given day. With the development of modern financial theory, their uses in investment management have expanded significantly. Some of the major uses of indexes include:\n\n• gauges of market sentiment;\n\n• proxies for measuring and modeling returns, systematic risk, and risk-adjusted performance;\n\n• proxies for asset classes in asset allocation models;\n\n• benchmarks for actively managed portfolios; and\n\n• model portfolios for such investment products as index funds and exchange-traded funds (ETFs).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "nd\n\n• model portfolios for such investment products as index funds and exchange-traded funds (ETFs).\n\nInvestors using security market indexes must be familiar with how various indexes are constructed in order to select the index or indexes most appropriate for their needs.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The original purpose of stock market indexes was to provide a gauge of investor confidence or market sentiment. As indicators of the collective opinion of market participants, indexes reflect investor attitudes and behavior. The Dow Jones Industrial Average has a long history, is frequently quoted in the media, and remains a popular gauge of market sentiment. It may not accurately reflect the overall attitude of investors or the “market,” however, because the index consists of only 30 of the thousands of US stocks traded each day.",
+    "sectionPath": "Learning Outcome > 5.1. Gauges of Market Sentiment",
+    "chunkIndex": 60,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The capital asset pricing model (CAPM) defines beta as the systematic risk of a security with respect to the entire market. The market portfolio in the CAPM consists of all risky securities. To represent the performance of the market portfolio, investors use a broad index. For example, the Tokyo Price Index (TOPIX) and the S&P 500 often serve as proxies for the market portfolio in Japan and the United States, respectively, and are used for measuring and modeling systematic risk and market returns.",
+    "sectionPath": "Learning Outcome > 5.2. Proxies for Measuring and Modeling Returns, Systematic Risk, and Risk-Adjusted Performance",
+    "chunkIndex": 61,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ed States, respectively, and are used for measuring and modeling systematic risk and market returns.\n\nSecurity market indexes also serve as market proxies when measuring risk-adjusted performance. The beta of an actively managed portfolio allows investors to form a passive alternative with the same level of systematic risk. For example, if the beta of an actively managed portfolio of global stocks is 0.95 with respect to the MSCI World Index, investors can create a passive portfolio with the same systematic risk by investing 95 percent of their portfolio in a MSCI World Index fund and holding the remaining 5 percent in cash. Alpha, the difference between the return of the actively managed portfolio and the return of the passive portfolio, is a measure of risk-adjusted return or investment performance. Alpha can be the result of manager skill (or lack thereof), transaction costs, and fees.",
+    "sectionPath": "Learning Outcome > 5.2. Proxies for Measuring and Modeling Returns, Systematic Risk, and Risk-Adjusted Performance",
+    "chunkIndex": 62,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Because indexes exhibit the risk and return profiles of select groups of securities, they play a critical role as proxies for asset classes in asset allocation models. They provide the historical data used to model the risks and returns of different asset classes.",
+    "sectionPath": "Learning Outcome > 5.3. Proxies for Asset Classes in Asset Allocation Models",
+    "chunkIndex": 63,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Investors often use indexes as benchmarks to evaluate the performance of active portfolio managers. The index selected as the benchmark should reflect the investment strategy used by the manager. For example, an active manager investing in global small-capitalization stocks should be evaluated using a benchmark index, such as the FTSE Global Small Cap Index, which includes approximately 4,400 liquid small-capitalization stocks across 47 countries as of August 2018.",
+    "sectionPath": "Learning Outcome > 5.4. Benchmarks for Actively Managed Portfolios",
+    "chunkIndex": 64,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "cludes approximately 4,400 liquid small-capitalization stocks across 47 countries as of August 2018.\n\nThe choice of an index to use as a benchmark is important because an inappropriate index could lead to incorrect conclusions regarding an active manager’s investment performance. Suppose that the small-cap manager underperformed the small-cap index but outperformed a broad equity market index. If investors use the broad market index as a benchmark, they might conclude that the small-cap manager is earning his or her fees and should be retained or given additional assets to invest. Using the small-cap index as a benchmark might lead to a very different conclusion.",
+    "sectionPath": "Learning Outcome > 5.4. Benchmarks for Actively Managed Portfolios",
+    "chunkIndex": 65,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Indexes also serve as the basis for the development of new investment products. Using indexes as benchmarks for actively managed portfolios has led some investors to conclude that they should invest in the benchmarks instead. Based on the CAPM’s conclusion that investors should hold the market portfolio, broad market index funds have been developed to function as proxies for the market portfolio.\n\nInvestment management firms initially developed and managed index portfolios for institutional investors. Eventually, mutual fund companies introduced index funds for individual investors. Subsequently, investment management firms introduced exchange-traded funds, which are managed the same way as index mutual funds but trade like stocks.",
+    "sectionPath": "Learning Outcome > 5.5. Model Portfolios for Investment Products",
+    "chunkIndex": 66,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "d exchange-traded funds, which are managed the same way as index mutual funds but trade like stocks.\n\nThe first ETFs were based on existing indexes. As the popularity of ETFs increased, index providers created new indexes for the specific purpose of forming ETFs, leading to the creation of numerous narrowly defined indexes with corresponding ETFs. The VanEck Vectors Vietnam ETF, for example, allows investors to invest in the equity market of Vietnam. \n\nThe choice of indexes to meet the needs of investors is extensive. Index providers are constantly looking for opportunities to develop indexes to meet the needs of investors.",
+    "sectionPath": "Learning Outcome > 5.5. Model Portfolios for Investment Products",
+    "chunkIndex": 67,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe types of equity indexes\n\n• ☐ compare types of security market indexes\nA wide variety of equity indexes exist, including broad market, multi-market, sector, and style indexes.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 68,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "A broad equity market index, as its name suggests, represents an entire given equity market and typically includes securities representing more than 90 percent of the selected market. For example, the Shanghai Stock Exchange Composite Index (SSE) is a market-capitalization-weighted index of all shares that trade on the Shanghai Stock Exchange. In the United States, the Wilshire 5000 Total Market Index is a market-capitalization-weighted index that includes all US equities with readily available prices and is designed to represent the entire US equity market.3 The Russell 3000, consisting of the largest 3,000 stocks by market capitalization, represents approximately 98 percent of the US equity market.",
+    "sectionPath": "Learning Outcomes > 6.1. Broad Market Indexes",
+    "chunkIndex": 69,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Multi-market indexes usually comprise indexes from different countries and regions and are designed to represent multiple security markets. Multi-market indexes may represent multiple national markets, geographic regions, economic development groups, and, in some cases, the entire world. World indexes are of importance to investors who take a global approach to equity investing without any particular bias toward a particular country or region. A number of index providers publish families of multi-market equity indexes.",
+    "sectionPath": "Learning Outcomes > 6.2. Multi-Market Indexes",
+    "chunkIndex": 70,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ular country or region. A number of index providers publish families of multi-market equity indexes.\n\nMSCI offers a number of multi-market indexes. As shown in Exhibit 7, MSCI classifies countries and regions along two dimensions: level of economic development and geographic region. Developmental groups, which MSCI refers to as market classifications, include developed markets, emerging markets, and frontier markets. The geographic regions are largely divided by longitudinal lines of the globe: the Americas, Europe with Africa, and Asia with the Pacific. MSCI provides country- and region-specific indexes for each of the developed and emerging markets within its multi-market indexes. MSCI periodically reviews the classifications of markets in its indexes for movement from frontier markets to emerging markets and from emerging markets to developed markets and reconstitutes the indexes accordingly.",
+    "sectionPath": "Learning Outcomes > 6.2. Multi-Market Indexes",
+    "chunkIndex": 71,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ng markets and from emerging markets to developed markets and reconstitutes the indexes accordingly.\n\n[Figure: Exhibit 7: MSCI Global Investable Market Indexes (as of October\n                  2018)]\n\n| Developed Markets |\n| --- |\n| Americas | Europe and Middle East | Pacific |\n| Canada, United States | Austria, Belgium, Denmark, Finland, France, Germany, Ireland, Israel, Italy, Netherlands, Norway, Portugal, Spain, Sweden, Switzerland, United Kingdom | Australia, Hong Kong SAR, Japan, New Zealand, Singapore |",
+    "sectionPath": "Learning Outcomes > 6.2. Multi-Market Indexes",
+    "chunkIndex": 72,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ain, Sweden, Switzerland, United Kingdom | Australia, Hong Kong SAR, Japan, New Zealand, Singapore |\n\n| Emerging Markets |\n| --- |\n| Americas | Europe, Middle East, Africa | Asia |\n| Brazil, Chile, Colombia, Mexico, Peru | Czech Republic, Egypt, Greece, Hungary, Poland, Qatar, Russia, South Africa, Turkey, United Arab Emirates | Chinese mainland, India, Indonesia, South Korea, Malaysia, Pakistan, Philippines, Taiwan region, Thailand |\n\n| Frontier Markets |\n| --- |\n| Americas | Europe & CIS | Africa | Middle East | Asia |\n| Argentina | Croatia, Estonia, Lithuania, Kazakhstan, Romania, Serbia, Slovenia | Kenya, Mauritius, Morocco, Nigeria, Tunisia, WAEMU1 | Bahrain, Jordan, Kuwait, Lebanon, Oman | Bangladesh, Sri Lanka, Vietnam |",
+    "sectionPath": "Learning Outcomes > 6.2. Multi-Market Indexes",
+    "chunkIndex": 73,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Nigeria, Tunisia, WAEMU1 | Bahrain, Jordan, Kuwait, Lebanon, Oman | Bangladesh, Sri Lanka, Vietnam |\n\n| MSCI Standalone Market Indexes2 |\n| --- |\n| Europe, Middle East, and Africa | Americas | Europe and CIS | Africa | Middle East |\n| Saudi Arabia | Jamaica, Panama,3 Trinidad & Tobago | Bosnia Herzegovina, Bulgaria, Ukraine | Botswana, Ghana, Zimbabwe | Palestine |\n1 The West African Economic and Monetary Union (WAEMU) consists of the following countries: Benin, Burkina Faso, Ivory Coast, Guinea-Bissau, Mali, Niger, Senegal, and Togo. Currently the MSCI WAEMU Indexes include securities classified in Senegal, Ivory Coast, and Burkina Faso.",
+    "sectionPath": "Learning Outcomes > 6.2. Multi-Market Indexes",
+    "chunkIndex": 74,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ntly the MSCI WAEMU Indexes include securities classified in Senegal, Ivory Coast, and Burkina Faso.\n\n2 The MSCI Standalone Market Indexes are not included in the MSCI Emerging Markets Index or MSCI Frontier Markets Index. However, these indexes use either the Emerging Markets or the Frontier Markets methodological criteria concerning size and liquidity.\n\n3 MSCI Panama Index has been launched as a Standalone Market Index.\n\nSource: adapted from MSCI (https://www.msci.com/en/market-cap-weighted-indexes), October 2018.",
+    "sectionPath": "Learning Outcomes > 6.2. Multi-Market Indexes",
+    "chunkIndex": 75,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Some index providers weight the securities within each country/region by market capitalization and then weight each country/region in the overall index in proportion to its relative GDP, effectively creating fundamental weighting in multi-market indexes. GDP-weighted indexes were some of the first fundamentally weighted indexes created. Introduced in 1987 by MSCI to address the 60 percent weight of Japanese equities in the market-capitalization-weighted MSCI EAFE Index at the time, GDP-weighted indexes reduced the allocation to Japanese equities by half.4",
+    "sectionPath": "Learning Outcomes > 6.2. Multi-Market Indexes > 6.2.1. Fundamental Weighting in Multi-Market Indexes",
+    "chunkIndex": 76,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Sector indexes represent and track different economic sectors—such as consumer goods, energy, finance, health care, and technology—on either a national, regional, or global basis. Because different sectors of the economy behave differently over the course of the business cycle, some investors may seek to overweight or underweight their exposure to particular sectors.\n\nSector indexes are organized as families; each index within the family represents an economic sector. Typically, the aggregation of a sector index family is equivalent to a broad market index. Economic sector classification can be applied on a global, regional, or country-specific basis, but no universally agreed upon sector classification method exists.",
+    "sectionPath": "Learning Outcomes > 6.3. Sector Indexes",
+    "chunkIndex": 77,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "onal, or country-specific basis, but no universally agreed upon sector classification method exists.\n\nSector indexes play an important role in performance analysis because they provide a means to determine whether a portfolio manager is more successful at stock selection or sector allocation. Sector indexes also serve as model portfolios for sector-specific ETFs and other investment products.",
+    "sectionPath": "Learning Outcomes > 6.3. Sector Indexes",
+    "chunkIndex": 78,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Style indexes represent groups of securities classified according to market capitalization, value, growth, or a combination of these characteristics. They are intended to reflect the investing styles of certain investors, such as the growth investor, value investor, and small-cap investor.",
+    "sectionPath": "Learning Outcomes > 6.4. Style Indexes",
+    "chunkIndex": 79,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Market-capitalization indexes represent securities categorized according to the major capitalization categories: large cap, midcap, and small cap. With no universal definition of these categories, the indexes differ on the distinctions between large cap and midcap and between midcap and small cap, as well as the minimum market-capitalization size required to be included in a small-cap index. Classification into categories can be based on absolute market capitalization (e.g., below €100 million) or relative market capitalization (e.g., the smallest 2,500 stocks).",
+    "sectionPath": "Learning Outcomes > 6.4. Style Indexes > 6.4.1. Market Capitalization",
+    "chunkIndex": 80,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Some indexes represent categories of stocks based on their classifications as either value or growth stocks. Different index providers use different factors and valuation ratios (low price-to-book ratios, low price-to-earnings ratios, high dividend yields, etc.) to distinguish between value and growth equities.",
+    "sectionPath": "Learning Outcomes > 6.4. Style Indexes > 6.4.2. Value/Growth Classification",
+    "chunkIndex": 81,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Combining the three market-capitalization groups with value and growth classifications results in six basic style index categories:\n\n| Large-Cap Value | Large-Cap Growth |\n| --- | --- |\n| Mid-Cap Value | Mid-Cap Growth |\n| Small-Cap Value | Small-Cap Growth |\nBecause indexes use different size and valuation classifications, the constituents of indexes designed to represent a given style, such as small-cap value, may differ—sometimes substantially.\n\nBecause valuation ratios and market capitalizations change over time, stocks frequently migrate from one style index category to another on reconstitution dates. As a result, style indexes generally have much higher turnover than do broad market indexes.",
+    "sectionPath": "Learning Outcomes > 6.4. Style Indexes > 6.4.3. Market Capitalization and Value/Growth Classification",
+    "chunkIndex": 82,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe types of fixed-income indexes\n\n• ☐ compare types of security market indexes\nA wide variety of fixed-income indexes exists, but the nature of the fixed-income markets and fixed-income securities leads to some very important challenges to fixed-income index construction and replication. These challenges are the number of securities in the fixed-income universe, the availability of pricing data, and the liquidity of the securities.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 83,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The fixed-income universe includes securities issued by governments, government agencies, and corporations. Each of these entities may issue a variety of fixed-income securities with different characteristics. As a result, the number of fixed-income securities is many times larger than the number of equity securities. To represent a specific fixed-income market or segment, indexes may include thousands of different securities. Over time, these fixed-income securities mature, and issuers offer new securities to meet their financing needs, leading to turnover in fixed-income indexes.",
+    "sectionPath": "Learning Outcomes > 7.1. Construction",
+    "chunkIndex": 84,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ers offer new securities to meet their financing needs, leading to turnover in fixed-income indexes.\n\nAnother challenge in index construction is that fixed-income markets are predominantly dealer markets. This means that firms (dealers) are assigned to specific securities and are responsible for creating liquid markets for those securities by purchasing and selling them from their inventory. In addition, many securities do not trade frequently and, as a result, are relatively illiquid. As a result, index providers must contact dealers to obtain current prices on constituent securities to update the index or they must estimate the prices of constituent securities using the prices of traded fixed-income securities with similar characteristics.",
+    "sectionPath": "Learning Outcomes > 7.1. Construction",
+    "chunkIndex": 85,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "stituent securities using the prices of traded fixed-income securities with similar characteristics.\n\nThese challenges can result in indexes with dissimilar numbers of bonds representing the same markets. The large number of fixed-income securities—combined with the lack of liquidity of some securities—has made it more costly and difficult, compared with equity indexes, for investors to replicate fixed-income indexes and duplicate their performance.",
+    "sectionPath": "Learning Outcomes > 7.1. Construction",
+    "chunkIndex": 86,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The wide variety of fixed-income securities, ranging from zero-coupon bonds to bonds with embedded options (i.e., callable or putable bonds), results in a number of different types of fixed-income indexes. Similar to equities, fixed-income securities can be categorized according to the issuer’s economic sector, the issuer’s geographic region, or the economic development of the issuer’s geographic region. Fixed-income securities can also be classified along the following dimensions:\n\n• type of issuer (government, government agency, corporation);\n\n• type of financing (general obligation, collateralized);\n\n• currency of payments;\n\n• maturity;\n\n• credit quality (investment grade, high yield, credit agency ratings); and\n\n• absence or presence of inflation protection.",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 87,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "tment grade, high yield, credit agency ratings); and\n\n• absence or presence of inflation protection.\n\nFixed-income indexes are based on these various dimensions and can be categorized as follows:\n\n• aggregate or broad market indexes;\n\n• market sector indexes;\n\n• style indexes;\n\n• economic sector indexes; and\n\n• specialized indexes such as high-yield, inflation-linked, and emerging market indexes.",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 88,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "dexes; and\n\n• specialized indexes such as high-yield, inflation-linked, and emerging market indexes.\n\nThe first fixed-income index created, the Bloomberg Barclays US Aggregate Bond Index (formerly the Barclays Capital Aggregate Bond Index), is an example of a single-country aggregate index. Designed to represent the broad market of US fixed-income securities, it comprises approximately 8,000 securities, including US Treasury, government-related, corporate, mortgage-backed, asset-backed, and commercial mortgage-backed securities.",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 89,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "rnment-related, corporate, mortgage-backed, asset-backed, and commercial mortgage-backed securities.\n\nAggregate indexes can be subdivided by market sector (government, government agency, collateralized, corporate); style (maturity, credit quality); economic sector, or some other characteristic to create more narrowly defined indexes. A common distinction reflected in indexes is between investment grade (e.g., those with a Standard & Poor’s credit rating of BBB– or better) and high-yield securities. Investment-grade indexes are typically further subdivided by maturity (i.e., short, intermediate, or long) and by credit rating (e.g., AAA, BBB, etc.).5 The wide variety of fixed-income indexes reflects the partitioning of fixed-income securities on the basis of a variety of dimensions.",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 90,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ndexes reflects the partitioning of fixed-income securities on the basis of a variety of dimensions.\n\nExhibit 8 illustrates how the major types of fixed-income indexes can be organized on the basis of various dimensions.\n\n[Figure: Exhibit 8: Dimensions of Fixed-Income Indexes]",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 91,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ganized on the basis of various dimensions.\n\n[Figure: Exhibit 8: Dimensions of Fixed-Income Indexes]\n\n| Market | Global |\n| --- | --- |\n| Regional |\n| Country or currency zone |\n| Type | Corporate | Collateralized | Government agency | Government |\n| Securitized |\n| Mortgage-backed |\n| Maturity | For example, 1–3, 3–5, 5–7, 7–10, 10+ years; short-term, medium-term, or long-term |\n| Credit quality | For example, AAA, AA, A, BBB, etc.; Aaa, Aa, A, Baa, etc.; investment grade, high yield |\nAll aggregate indexes include a variety of market sectors and credit ratings. The breakdown of the Bloomberg Barclays Global Aggregate Bond Index by market sectors and by credit rating is shown in Exhibit 9 and Exhibit 10, respectively.",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 92,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ond Index by market sectors and by credit rating is shown in Exhibit 9 and Exhibit 10, respectively.\n\n[Figure: Exhibit 9: Market Sector Breakdown of the Bloomberg Barclays\n                  Global Aggregate Bond Index]\n [Figure: The figure is a pie chart of the breakdown of the government and corporate bonds sector.\n\nTreasuries are 55% of the total and government-related securities are 12% of the total. \n\nCorporate and securitized bonds each make up about 15% of the total.]",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 93,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ities are 12% of the total. \n\nCorporate and securitized bonds each make up about 15% of the total.]\n\nExpand / Collapse Extended DescriptionThe figure is a pie chart of the sector breakdown of corporate bonds as of June 30, 2016. The following table shows the breakdown: Sector and Percent of Total; Treasury 55; Government-Related 12; Corporate 18; Securitized 15.Source: Bloomberg Barclays Indices, Global Aggregate Index Factsheet, August 24, 2016. https://data.bloomberglp.com/indices/sites/2/2016/08/Factsheet-Global-Aggregate.pdf.\n\n[Figure: Exhibit 10: Credit Breakdown of the Bloomberg Barclays Global\n                  Aggregate Bond Index]\n [Figure: The figure is a  pie chart of the quality breakdown of corporate bonds.",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 94,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "regate Bond Index]\n [Figure: The figure is a  pie chart of the quality breakdown of corporate bonds.\n\nBonds classified as Aaa make up about 40% of the total,  bonds classified as A, make up about 30%. \n\nBonds classified as Aa and Baa each make up about 15% of the total.] \n\nExpand / Collapse Extended DescriptionThe figure is a pie chart of the quality breakdown of corporate bonds ranked from Triple-A to B-Double-A as of June 30, 2016. The following table shows the breakdown: Quality Percent of Total Aaa 39.1 Aa 16.6 A 28.6 Baa 15.8 Source: Bloomberg Barclays Indices, Global Aggregate Index Factsheet, August 24, 2016. https://data.bloomberglp.com/indices/sites/2/2016/08/Factsheet-Global-Aggregate.pdf.",
+    "sectionPath": "Learning Outcomes > 7.2. Types of Fixed-Income Indexes",
+    "chunkIndex": 95,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe indexes representing alternative investments\n\n• ☐ compare types of security market indexes\nMany investors seek to lower the risk or enhance the performance of their portfolios by investing in assets classes other than equities and fixed income. Interest in alternative assets and investment strategies has led to the creation of indexes designed to represent broad classes of alternative investments. Three of the most widely followed alternative investment classes are commodities, real estate, and hedge funds.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 96,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Commodity indexes consist of futures contracts on one or more commodities, such as agricultural products (rice, wheat, sugar), livestock (cattle, hogs), precious and common metals (gold, silver, copper), and energy commodities (crude oil, natural gas).",
+    "sectionPath": "Learning Outcomes > 8.1. Commodity Indexes",
+    "chunkIndex": 97,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "precious and common metals (gold, silver, copper), and energy commodities (crude oil, natural gas).\n\nAlthough some commodity indexes may include the same commodities, the returns of these indexes may differ because each index may use a different weighting method. Because commodity indexes do not have an obvious weighting mechanism, such as market capitalization, commodity index providers create their own weighting methods. Some indexes, such as the Thomson Reuters/Core Commodity CRB Index (TR/CC CRB Index), formerly known as the Commodity Research Bureau (CRB) Index, contain a fixed number of commodities that are weighted equally. The S&P GSCI uses a combination of liquidity measures and world production values in its weighting scheme and allocates more weight to commodities that have risen in price. Other indexes have fixed weights that are determined by a committee.",
+    "sectionPath": "Learning Outcomes > 8.1. Commodity Indexes",
+    "chunkIndex": 98,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ities that have risen in price. Other indexes have fixed weights that are determined by a committee.\n\nThe different weighting methods can also lead to large differences in exposure to specific commodities. The S&P GSCI in 2018, for example, weights the energy-sector approximately 50% higher and the agriculture sector 40% lower than the CRB Index. These differences result in indexes with very different risk and return profiles. Unlike commodity indexes, broad equity and fixed-income indexes that target the same markets share similar risk and return profiles.",
+    "sectionPath": "Learning Outcomes > 8.1. Commodity Indexes",
+    "chunkIndex": 99,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "equity and fixed-income indexes that target the same markets share similar risk and return profiles.\n\nThe performance of commodity indexes can also be quite different from their underlying commodities because the indexes consist of futures contracts on the commodities rather than the actual commodities. Index returns are affected by factors other than changes in the prices of the underlying commodities because futures contracts must be continually “rolled over” (i.e., replacing a contract nearing expiration with a new contract). Commodity index returns reflect the risk-free interest rate, the changes in future prices, and the roll yield. Therefore, a commodity index return can be quite different from the return based on changes in the prices of the underlying commodities.",
+    "sectionPath": "Learning Outcomes > 8.1. Commodity Indexes",
+    "chunkIndex": 100,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Real estate indexes represent not only the market for real estate securities but also the market for real estate—a highly illiquid market and asset class with infrequent transactions and pricing information. Real estate indexes can be categorized as appraisal indexes, repeat sales indexes, and real estate investment trust (REIT) indexes.",
+    "sectionPath": "Learning Outcomes > 8.2. Real Estate Investment Trust Indexes",
+    "chunkIndex": 101,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "gorized as appraisal indexes, repeat sales indexes, and real estate investment trust (REIT) indexes.\n\nREIT indexes consist of shares of publicly traded REITs. REITS are public or private corporations organized specifically to invest in real estate, either through ownership of properties or investment in mortgages. Shares of public REITs are traded on the world’s various stock exchanges and are a popular choice for investing in commercial real estate properties. Because REIT indexes are based on publicly traded REITs with continuous market pricing, the value of REIT indexes is calculated continuously.",
+    "sectionPath": "Learning Outcomes > 8.2. Real Estate Investment Trust Indexes",
+    "chunkIndex": 102,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "y traded REITs with continuous market pricing, the value of REIT indexes is calculated continuously.\n\nThe FTSE EPRA/NAREIT global family of REIT indexes shown in Exhibit 11 seeks to represent trends in real estate stocks worldwide and includes representation from the European Public Real Estate Association (EPRA) and the National Association of Real Estate Investment Trusts (NAREIT).\n\n[Figure: Exhibit 11: The FTSE EPRA/NAREIT Global REIT Index Family]\n [Figure: The figure is a tree diagram showing the makeup of a Global Real Estate Index Series Family. \n\nThe tree has 3 main branches. \n\nThe branches are global locations, market characteristics and specialty indexes.]",
+    "sectionPath": "Learning Outcomes > 8.2. Real Estate Investment Trust Indexes",
+    "chunkIndex": 103,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "main branches. \n\nThe branches are global locations, market characteristics and specialty indexes.]\n\nExpand / Collapse Extended DescriptionThe figure is a tree diagram showing the makeup of the FTSE EPRA/Nareit Global Real Estate Index Series Family. The tree has 3 branches each with a top level labeled FTSE EPRA/NAREIT Global Series. The first branch are global locations, with three sub branches: Americas; Europe, Middle East and Africa, and finally Asia Pacific. The second branch represents market characteristics with 2 sub branches labeled Developed and Emerging. The third branch consist of only Specialty Indexes.Source: FTSE International, “FTSE EPRA/NAREIT Global & Global Ex US Indices” Factsheet 2009). “FTSE®” is a trade mark of the London Stock Exchange Plc, “NAREIT®” is a trade mark of the National Association of Real Estate Investment Trusts (“NAREIT”) and “EPRA®” is a trade mark of the European Public Real Estate Association (“EPRA”) and all are used by FTSE International Limited (“FTSE”) under license.",
+    "sectionPath": "Learning Outcomes > 8.2. Real Estate Investment Trust Indexes",
+    "chunkIndex": 104,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Hedge fund indexes reflect the returns on hedge funds. Hedge funds are private investment vehicles that typically use leverage and long and short investment strategies.\n\nA number of research organizations maintain databases of hedge fund returns and summarize these returns into indexes. These database indexes are designed to represent the performance of the hedge funds on a very broad global level (hedge funds in general) or the strategy level. Most of these indexes are equal weighted and represent the performance of the hedge funds within a particular database.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 105,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "es are equal weighted and represent the performance of the hedge funds within a particular database.\n\nMost research organizations rely on the voluntary cooperation of hedge funds to compile performance data. As unregulated entities, however, hedge funds are not required to report their performance to any party other than their investors. Therefore, each hedge fund decides to which database(s) it will report its performance. As a result, rather than index providers determining the constituents, the constituents determine the index.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 106,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ult, rather than index providers determining the constituents, the constituents determine the index.\n\nFrequently, a hedge fund reports its performance to only one database. The result is little overlap of funds covered by the different indexes. With little overlap between their constituents, different global hedge fund indexes may reflect very different performance for the hedge fund industry over the same period of time.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 107,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "xes may reflect very different performance for the hedge fund industry over the same period of time.\n\nAnother consequence of the voluntary performance reporting is the potential for survivorship bias and, therefore, inaccurate performance representation. This means that hedge funds with poor performance may be less likely to report their performance to the database or may stop reporting to the database, so their returns may be excluded when measuring the return of the index. As a result, the index may not accurately reflect actual hedge fund performance so much as the performance of hedge funds that are performing well.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 108,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ct actual hedge fund performance so much as the performance of hedge funds that are performing well.\n\n[Figure: Representative Indexes Worldwide]\nAs indicated in this reading, the choice of indexes to meet the needs of investors is extensive. Investors using security market indexes must be careful in their selection of the index or indexes most appropriate for their needs. The following table illustrates the variety of indexes reflecting different asset classes, markets, and weighting methods.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 109,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "| Index | Representing | Number of Securities | Weighting Method | Comments |\n| --- | --- | --- | --- | --- |\n| Dow Jones Industrial Average | US blue chip companies | 30 | Price | The oldest and most widely known US equity index.  Wall Street Journal editors choose 30 stocks from among large, mature blue-chip companies.  |\n| Nikkei Stock Average | Japanese blue chip companies | 225 | Modified price | Known as the Nikkei 225 and originally formulated by Dow Jones & Company.  Because of extreme variation in price levels of component securities, some high-priced shares are weighted as a fraction of share price.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 110,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "e levels of component securities, some high-priced shares are weighted as a fraction of share price. |\n| TOPIX | All companies listed on the Tokyo Stock Exchange First Section | Varies | Float-adjusted market cap | Represents about 93 percent of the market value of all Japanese equities.  Contains a large number of very small, illiquid stocks, making exact replication difficult.  |\n| MSCI All Country World Index | Stocks of 23 developed and 24 emerging markets | Varies | Free-float-adjusted market cap | Composed of companies representative of the market structure of developed and emerging market countries in the Americas, Europe/Middle East, and Asia/Pacific regions.  Price return and total return versions available in both USD and local currencies.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 111,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "Pacific regions.  Price return and total return versions available in both USD and local currencies. |\n| S&P Developed Ex-US BMI Energy Sector Index | Energy sector of developed global markets outside the United States | Varies | Float-adjusted market cap | Serves as a model portfolio for the SPDR® S&P Energy Sector Exchange-Traded Fund (ETF).  |\n| Bloomberg Barclays Global Aggregate Bond Index | Investment-grade bonds in the North American, European, and Asian markets | Varies | Market cap | Formerly known as Lehman Brothers Global Aggregate Bond Index.  |\n| Markit iBoxx Euro High-Yield Bond Indexes | Sub-investment-grade euro-denominated corporate bonds | Varies | Market cap and variations | Rebalanced monthly.  Represents tradable part of market.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 112,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "onds | Varies | Market cap and variations | Rebalanced monthly.  Represents tradable part of market. Price and total return versions available with such analytical values as yield, duration, modified duration, and convexity.  Provides platform for research and structured products.  |\n| FTSEEPRA/NAREIT Global Real Estate Index | Real estate securities in the North American, European, and Asian markets | Varies | Float-adjusted market cap | The stocks of REITs that constitute the index trade on public stock exchanges and may be constituents of equity market indexes.  |\n| HFRX Global Hedge Fund Index | Overall composition of the HFR database | Varies | Asset weighted | Comprises all eligible hedge fund strategies.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 113,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "sition of the HFR database | Varies | Asset weighted | Comprises all eligible hedge fund strategies. Examples include convertible arbitrage, distressed securities, market neutral, event driven, macro, and relative value arbitrage.  Constituent strategies are asset weighted on the basis of asset distribution within the hedge fund industry.  |\n| HFRX Equal Weighted Strategies EUR Index | Overall composition of the HFR database | Varies | Equal weighted | Denominated in euros and is constructed from the same strategies as the HFRX Global Hedge Fund Index.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 114,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "enominated in euros and is constructed from the same strategies as the HFRX Global Hedge Fund Index. |\n| Morningstar Style Indexes | US stocks classified by market cap and value/growth orientation | Varies | Float-adjusted market cap | The nine indexes defined by combinations of market cap (large, mid, and small) and value/growth orientation (value, core, growth) have mutually exclusive constituents and are exhaustive with respect to the Morningstar US Market Index.  Each is a model portfolio for one of the iShares Morningstar ETFs.",
+    "sectionPath": "Learning Outcomes > 8.3. Hedge Fund Indexes",
+    "chunkIndex": 115,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "This reading explains and illustrates the construction, management, and uses of security market indexes. It also discusses various types of indexes. Security market indexes are invaluable tools for investors, who can select from among thousands of indexes representing a variety of security markets, market segments, and asset classes. These indexes range from those representing the global market for major asset classes to those representing alternative investments in specific geographic markets. To benefit from the use of security market indexes, investors must understand their construction and determine whether the selected index is appropriate for their purposes. Frequently, an index that is well suited for one purpose may not be well suited for other purposes. Users of indexes must be familiar with how various indexes are constructed in order to select the index or indexes most appropriate for their needs.",
+    "sectionPath": "Summary",
+    "chunkIndex": 116,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "us indexes are constructed in order to select the index or indexes most appropriate for their needs.\n\nAmong the key points made in this reading are the following:\n\n• Security market indexes are intended to measure the values of different target markets (security markets, market segments, or asset classes).\n\n• The constituent securities selected for inclusion in the security market index are intended to represent the target market.\n\n• A price return index reflects only the prices of the constituent securities.\n\n• A total return index reflects not only the prices of the constituent securities but also the reinvestment of all income received since the inception of the index.",
+    "sectionPath": "Summary",
+    "chunkIndex": 117,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "ituent securities but also the reinvestment of all income received since the inception of the index.\n\n• Methods used to weight the constituents of an index range from the very simple, such as price and equal weightings, to the more complex, such as market-capitalization and fundamental weightings.\n\n• Choices in index construction—in particular, the choice of weighting method—affect index valuation and returns.\n\n• Index management includes 1) periodic rebalancing to ensure that the index maintains appropriate weightings and 2) reconstitution to ensure the index represents the desired target market.\n\n• Rebalancing and reconstitution create turnover in an index. Reconstitution can dramatically affect prices of current and prospective constituents.",
+    "sectionPath": "Summary",
+    "chunkIndex": 118,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "in an index. Reconstitution can dramatically affect prices of current and prospective constituents.\n\n• Indexes serve a variety of purposes. They gauge market sentiment and serve as benchmarks for actively managed portfolios. They act as proxies for measuring systematic risk and risk-adjusted performance. They also serve as proxies for asset classes in asset allocation models and as model portfolios for investment products.\n\n• Investors can choose from security market indexes representing various asset classes, including equity, fixed-income, commodity, real estate, and hedge fund indexes.",
+    "sectionPath": "Summary",
+    "chunkIndex": 119,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  },
+  {
+    "text": "rious asset classes, including equity, fixed-income, commodity, real estate, and hedge fund indexes.\n\n• Within most asset classes, index providers offer a wide variety of indexes, ranging from broad market indexes to highly specialized indexes based on the issuer’s geographic region, economic development group, or economic sector or other factors.\n\n• Proper use of security market indexes depends on understanding their construction and management.",
+    "sectionPath": "Summary",
+    "chunkIndex": 120,
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes"
+  }
+]

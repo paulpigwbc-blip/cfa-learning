@@ -1,0 +1,884 @@
+[
+  {
+    "text": "Previous modules described various types of fixed-income issuers and investors. In this module, we focus on the corporate fixed-income sector, composed of instruments issued by financial institutions and non-financial corporate issuers across the time-to-maturity and credit spectrums. These instruments account for a significant portion of total debt issuance and debt outstanding globally.\n\n[Figure: Learning Module Overview]\n\n• Non-financial corporations frequently use short-term external funding in the form of bank loans and securities, such as commercial paper to meet cash needs.\n\n• Financial institutions rely on deposits, interbank markets, commercial paper, and repurchase agreements (repos) as primary sources of short-term funding.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "rkets, commercial paper, and repurchase agreements (repos) as primary sources of short-term funding.\n\n• Commercial paper is a short-term unsecured promissory note issued by both financial institutions and non-financial corporations.\n\n• A repurchase agreement (repo) is a form of short-term secured lending that involves the sale and simultaneous agreement to buy back a security at a pre-agreed future price.\n\n• An investment-grade bond has a significant proportion of its yield-to-maturity (YTM) attributed to the government benchmark yield due to its strong ability to meet promised interest and principal obligations from operating cash flows.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "to its strong ability to meet promised interest and principal obligations from operating cash flows.\n\n• High-yield issuers are characterized by a higher expected likelihood of financial distress. Relative to investment-grade bonds, a higher proportion of their bonds’ YTM is attributed to an issuer-specific spread over the government benchmark yield.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following financing instruments provides the most reliable source of short-term bank funding for a non-financial corporation?\n\n• Revolving credit agreement\n\n• Committed bank line of credit\n\n• Uncommitted bank line of credit\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ving credit agreement\n\n• Committed bank line of credit\n\n• Uncommitted bank line of credit\n\nSolution:\n\nA is correct. Revolving credit agreements, also referred to as revolvers, are the most reliable source of short-term bank funding.\n\nB is incorrect. While committed lines of credit are a more reliable source of financing than uncommitted lines because they involve a formal written commitment, they are less reliable than revolvers. C is incorrect because uncommitted bank lines of credit are the least reliable form of bank borrowing for a company.\n\n• Identify the following statement as true or false. Justify your answer.\n\nIn an unsecured loan, the lender requires the company to provide collateral in the form of an asset that is pledged against the loan.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "e company to provide collateral in the form of an asset that is pledged against the loan.\n\nSolution:\n\nFalse. Secured loans are loans in which the lender requires the company to provide collateral in the form of an asset, such as a fixed asset that the company owns or high-quality receivables or inventory. These assets are pledged against the loan, and the lender files a security interest against them. This pledge or lien is added to the borrowing company’s financial record and reflected on its credit report. Companies that lack sufficient credit quality to qualify for unsecured loans may attempt to obtain secured loans.\n\n• Relative to long-term debt and equity, repo funding provides which of the following benefits to a financial institution?\n\n• Lower cost\n\n• Longer-term financing",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "s which of the following benefits to a financial institution?\n\n• Lower cost\n\n• Longer-term financing\n\n• Greater financial flexibility\n\nSolution:\n\nA is correct. Financial institutions must balance the low cost of repo funding with the greater financial flexibility of more costly longer-term financing alternatives, such as long-term debt and equity. B and C are incorrect because they are both benefits of long-term debt and equity.\n\n• Venus, Inc., a financial institution, and Bank A, a large regional bank, enter into a repurchase agreement in which Venus is the security seller and Bank A is the security buyer. The repo is subject to a 102% initial margin. Which of the following statements is correct?",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "y buyer. The repo is subject to a 102% initial margin. Which of the following statements is correct?\n\n• Bank A benefits from a long-term cash investment on a collateralized basis with minimal liquidity risk.\n\n• Bank A could generate higher returns for longer repo terms and/or by accepting less liquid or lower-quality collateral.\n\n• The repo transaction reduces Venus’s funding requirement for the security to a fraction of the bond’s purchase price.\n\nSolution:\n\nB is correct. Short-term repos with high-quality collateral (lowest risk) result in the lowest return; however, investors can expect higher returns for longer repo terms and/or by accepting less liquid or lower quality collateral.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ct higher returns for longer repo terms and/or by accepting less liquid or lower quality collateral.\n\nA is incorrect because Bank A benefits from a short-term (not long-term) cash investment on a collateralized basis with minimal liquidity risk.\n\nC is incorrect because the repo transaction reduces Bank A’s (not Venus’s) funding requirement for the security to a fraction of the bond’s purchase price due to the 102% initial margin.\n\n• An investor is analyzing three bonds for a potential investment: a AA rated bond, a B rated bond, and a CCC rated bond. Which of the bonds is most appropriate if the investor is seeking safety with few issuer restrictions?\n\n• AA rated bond\n\n• B rated bond\n\n• CCC rated bond\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "g safety with few issuer restrictions?\n\n• AA rated bond\n\n• B rated bond\n\n• CCC rated bond\n\nSolution:\n\nA is correct. The AA rated bond is investment grade with low likelihood of default and minimal issuer restrictions. B and C are incorrect because the B rated and CCC rated bonds are considered high yield with equity-like risk attributes and often greater issuer restrictions.\n\n• A bond analyst would most likely consider the probability of default and loss given default for:\n\n• an investment-grade bond because of its equity-like cash flow.\n\n• a high-yield bond because of its higher expected likelihood of financial distress.\n\n• an investment-grade bond because of the importance of financial ratios and credit ratings to determine the issuer’s likelihood of default.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "e of financial ratios and credit ratings to determine the issuer’s likelihood of default.\n\nSolution:\n\nB is correct. High-yield issuers are characterized by a higher expected likelihood of financial distress. Given the higher chance of default, these instruments are more equity-like in nature and analysts place a greater emphasis on the likelihood (probability) of default, potential loss given default, and the protections and secondary repayment sources that are available. A is incorrect because investment-grade bonds exhibit bond-like cash flows, for which there is a high probability of receiving the agreed-upon interest and principal payments. C is incorrect because investment-grade bond analysts use financial ratios and credit ratings to determine if and when an investment-grade issuer’s likelihood of default will change and don’t rely on probability of default or loss given default measures.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare short-term funding alternatives available to corporations and financial institutions\nBoth non-financial corporations and financial institutions rely on borrowed capital to support their short-term activities. As discussed in an earlier module in the corporate issuers reading, corporations use external short-term financing to meet cash needs during their cash conversion cycle, preserve liquidity, and take advantage of supplier discounts.\n\nNon-financial corporate sources and uses of short-term funding are summarized in Exhibit 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "counts.\n\nNon-financial corporate sources and uses of short-term funding are summarized in Exhibit 1.\n\n[Figure: Exhibit 1: Sources and Uses of Short-Term Funding for Non-Financial Corporates]\n [Figure: Cash, short-term investments, accounts receivables, and inventory are all examples of short-term assets. Long-term assets refer to assets that are expected to provide value for more than one year.] \n\nExpand / Collapse Extended DescriptionWorking capital is calculated by subtracting current liabilities from current assets. Ownership capital, or equity, represents the residual value of assets after deducting liabilities. Short-term borrowing is a common way for companies to meet their short-term financing needs.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Non-financial corporations often rely on financial intermediaries for short-term financing. Common instruments include\n\n• uncommitted bank lines of credit,\n\n• committed bank lines of credit, and\n\n• revolving credit agreements, or revolvers.\n\nThese can be unsecured or secured, depending on a company’s financial strength, general credit situation, and jurisdiction. Uncommitted lines and revolvers are used more frequently in the United States, whereas regular committed lines are more common elsewhere. Credit lines typically offer the most flexible and immediate access to short-term funding.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Uncommitted lines of credit are the least reliable form of bank borrowing for a company, as the name suggests.  A bank offers uncommitted credit lines up to a certain principal amount (“credit line”) for a pre-determined maximum maturity, charging a base or market reference rate (MRR) plus an issuer-specific spread on only the principal outstanding for the period of use.  Under normal business conditions, companies often find uncommitted bank credit lines to be the most flexible and least costly means of external funding.  Banks usually offer these lines on an unsecured basis to clients who maintain stable cash deposits at the bank, allowing the banks to closely monitor and react to adverse borrower developments, such as declining account balances.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing > 2.1.1. Lines of Credit",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "s to closely monitor and react to adverse borrower developments, such as declining account balances. Uncommitted credit lines require minimal capital reserves until they are drawn down and used, but banks reserve the right to refuse to honor any request for use of the line.  Firms cannot therefore rely on uncommitted lines as a primary source of funding, because banks may choose not to lend if business or economic conditions deteriorate.  Alternative funding sources may be difficult to obtain or are prohibitively expensive at times when uncommitted funding becomes unavailable.  The primary attraction of uncommitted lines is that they do not require the company to pay any compensation other than interest on balances outstanding to the bank.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing > 2.1.1. Lines of Credit",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "require the company to pay any compensation other than interest on balances outstanding to the bank. From a bank perspective, these uncommitted lines of credit serve as valuable tools to maintain a long-term business relationship with the borrower through which the bank can monitor borrower activity.  Funding for these lines often comes from stable deposits that the bank holds, allowing it to finance these lines using funds that depositors do not regularly touch.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing > 2.1.1. Lines of Credit",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "e bank holds, allowing it to finance these lines using funds that depositors do not regularly touch.\n\nCommitted (regular) lines of credit are a more reliable source of financing than uncommitted lines because they involve a formal written commitment. Committed lines require more bank capital than uncommitted lines, although commitments of less than a year (usually 364 days) minimize a bank’s capital requirement. For larger corporate borrowers, banks often further reduce the committed capital needed to support the line by forming a group of banks or a syndicate, which involves a mutual agreement to accept a pre-determined percentage of the total credit commitment and loan drawdown over time. When drawn, regular credit lines are short-term liabilities, usually classified as notes payable or the equivalent. Undrawn committed lines are sometimes used as a source of backup credit for other financing forms, such as short-term securities, as shown later.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing > 2.1.1. Lines of Credit",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "a source of backup credit for other financing forms, such as short-term securities, as shown later.\n\nRegular lines are unsecured and prepayable without penalty. Although they are a more reliable source of short-term funding than uncommitted lines, these commitments face the risk of renewal at maturity, particularly when heavily used and drawn by a borrower with weakening credit conditions. Unlike uncommitted lines, regular lines usually involve upfront costs in the form of a commitment fee (such as 0.50%) on either the full or unused amount of the line for the commitment period.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing > 2.1.1. Lines of Credit",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "tment fee (such as 0.50%) on either the full or unused amount of the line for the commitment period.\n\nRevolving credit agreements, also referred to as “revolvers” (or “operating lines of credit”), are the most reliable source of short-term bank funding. These are multiyear credit commitments and lenders typically seek protections, such as covenants which require or restrict certain borrower actions as in the case of a bond indenture. Otherwise, revolvers have similar features to regular lines with respect to borrowing rates and commitment fees and may also include optional medium-term loan features.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing > 2.1.1. Lines of Credit",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Secured loans, also called asset-based loans, are loans in which the lender requires the company to provide collateral in the form of an asset, such as a fixed asset that the company owns or high-quality receivables, inventory, or marketable securities. These assets are pledged against the loan, and the lender files a security interest (or right to possess the asset until the loan is repaid) against them. This pledge or lien is added to the borrowing company’s financial record and reflected on its credit report. Companies that lack sufficient credit quality to qualify for unsecured loans might arrange for secured loans.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing > 2.1.2. Secured Loans and Factoring",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "that lack sufficient credit quality to qualify for unsecured loans might arrange for secured loans.\n\nA company can use its accounts receivable to generate cash flow through the assignment of accounts receivable, which is the use of receivables as collateral for a loan. Firms can also sell accounts receivable to a lender, called a factor, typically at a substantial discount. Under an assignment, the company remains responsible for the collection of the accounts, whereas in a factoring arrangement, the company shifts the credit-granting and collection process to the lender or factor. The cost of this credit (i.e., the amount of the discount) depends on the credit quality of the accounts and the collection costs. Similarly, inventory can be used in different ways as collateral for a loan.",
+    "sectionPath": "Learning Outcome > 2.1. External Loan Financing > 2.1.2. Secured Loans and Factoring",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "For some firms, loans can be more expensive than debt, secured or unsecured, issued in financial markets. Large, highly rated companies can issue short-term, unsecured notes known as commercial paper (CP) in the public market or via a private placement. Commercial paper issued by corporations typically matures in less than three months and can be used to fund working capital, seasonal demand for cash, or to provide bridge financing (i.e., interim financing that provides funds until permanent financing can be arranged).",
+    "sectionPath": "Learning Outcome > 2.2. External, Security-Based Financing",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "e financing (i.e., interim financing that provides funds until permanent financing can be arranged).\n\nIn most cases, maturing commercial paper is paid with the proceeds of newly issued commercial paper (or “rolled over”). This practice raises the possibility that an issuer is unable to issue new paper at maturity, known as rollover risk. To minimize rollover risk, investors usually require a committed backup line of credit from banks, also referred to as a liquidity enhancement or backup liquidity lines. The purpose of the backup lines of credit is to ensure that the issuer can fully repay maturing commercial paper if a rollover is not possible. Given their short maturity, commercial paper markets adapt quickly to adverse credit events and defaults are relatively rare.",
+    "sectionPath": "Learning Outcome > 2.2. External, Security-Based Financing",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "y, commercial paper markets adapt quickly to adverse credit events and defaults are relatively rare.\n\nApart from non-financial corporations, the largest commercial paper issuers include financial institutions, governments, and supranational agencies. Commercial paper issued in the international market is known as Eurocommercial paper (ECP). Although similar to United States commercial paper (USCP), typical ECP transaction sizes are much smaller and less liquid than the USCP market.",
+    "sectionPath": "Learning Outcome > 2.2. External, Security-Based Financing",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Common bank sources and uses of funding are shown in Exhibit 2. The short-term funding needs of financial institutions, such as banks, arise from their role as intermediaries between borrowers and depositors. In addition to cash and reserves, most bank assets are loans issued or securities purchased. Liabilities include deposits received from households and firms, securities sold, or short-term borrowing.\n\n[Figure: Exhibit 2: Bank Short-Term Funding Sources and Uses]\n [Figure: The dynamic interactions between various financial elements that make up a company's working capital and its financial structure. Proper management of these components is crucial for maintaining healthy financial operations.]",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Household (or retail) and commercial deposits are a primary source of short-term funding for most banks. These are usually in the form of checking accounts, or deposits with no stated maturity available for transactional purposes that pay little or no interest. Although these so-called demand deposit balances may be withdrawn at any time, fee rebates, uncommitted credit lines, and other services extended by banks under normal business conditions to their commercial customers allow them to rely on this stable source to meet both short-term and longer-term funding needs. For larger depositors, these so-called operational deposits generated by clearing, custody, and cash management activities are also a relatively stable source of funding, while rules requiring banks to maintain liquidity reserves against other less stable demand deposits make them a less attractive funding source.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.1. Deposits",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "idity reserves against other less stable demand deposits make them a less attractive funding source.\n\nSaving deposits are usually held for non-transactional purposes and often have a stated term. For example, a bank may accept a specific deposit with a pre-determined maturity and interest rate known as a certificate of deposit (CD). CDs typically have maturities shorter than one year and pay interest at maturity. A non-negotiable CD involves payment of principal and interest at maturity to the initial depositor, with a penalty for early withdrawal. Negotiable CDs allow a depositor to withdraw funds by selling the CD in the open market prior to maturity. A negotiable CD oriented toward the retail market is called a small-denomination CD, while large-denomination CDs are a common source of wholesale funding from institutional investors. As in the case of CP, CDs are traded in the Eurobond market.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.1. Deposits",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "The interbank market involves short-term borrowing and lending among financial institutions on a secured or unsecured basis. Unsecured loans and deposits in the interbank market typically range from overnight to a one-year term at an interest rate closely tied to a market reference rate. Banks typically factor credit risk into the interest rate on these loans and deposits and impose counterparty limits as part of their credit risk management.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.2. Interbank Market",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "on these loans and deposits and impose counterparty limits as part of their credit risk management.\n\nIn most countries, banks and other financial institutions are required to maintain reserves at the central bank. While some banks may have excess funds over the minimum reserve requirement, others may run short of required reserves. This imbalance is solved through the central bank funds market, allowing banks with a surplus of funds to lend to others. The interest rate at which central bank funds are bought (i.e., borrowed) and sold (i.e., lent) is known as the central bank funds rate. Central banks target a specific rate or range of policy rates and use open market operations or interest paid on reserves to achieve it. A bank unable to borrow in the interbank market may do so directly from the central bank as a last resort (discount window lending), but this is typically associated with posting of collateral with the central bank and may lead to greater central bank oversight that can result in restrictions on the bank’s activities to address the bank’s liquidity issues. Such lending is offered at a higher interest rate than the central bank funds rate.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.2. Interbank Market",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "iquidity issues. Such lending is offered at a higher interest rate than the central bank funds rate.\n\nThe most common form of secured interbank borrowing and lending involves repurchase agreements addressed in the next lesson.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.2. Interbank Market",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Commercial paper issuance is dominated by large financial institutions, which use these unsecured notes to meet short-term borrowing needs and in some cases to fund longer-term balance sheet assets, such as loans. Approximately 60% of the annual issuance volume comes from financial institutions, and the remainder comes from non-financial corporate issuers. As in the case of non-financial corporations, banks also face rollover risk to the extent that their funding needs exceed the maturity of commercial paper outstanding.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ver risk to the extent that their funding needs exceed the maturity of commercial paper outstanding.\n\nBanks and other financial institutions also commonly use a secured form of commercial paper issuance known as asset-backed commercial paper (ABCP). Recall from an earlier lesson that in some cases, loans or receivables are sold to a special purpose entity (SPE) that issues debt and makes interest and principal payments from asset cash flows. Exhibit 3 shows an ABCP issuance in two simple steps (asset-backed securities will be covered in detail later). First, a bank agrees to transfer short-term loans to an SPE in exchange for cash. Second, the SPE issues ABCP to investors with a backup credit liquidity line provided by the bank.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": ". Second, the SPE issues ABCP to investors with a backup credit liquidity line provided by the bank.\n\n[Figure: Exhibit 3: Asset-Backed Commercial Paper Issuance]\n [Figure: A simplified version of a financial transaction involving short-term loans, a Special Purpose Entity , and the issuance of Asset-Backed Commercial Paper to investors. ]",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "loans, a Special Purpose Entity , and the issuance of Asset-Backed Commercial Paper to investors. ]\n\nThis financing is not recorded on the balance sheet of the issuer, and such off-balance-sheet financing benefits both the bank (as the SPE sponsor and backup credit provider) and investors. The bank receives cash when the commercial paper is issued and reduces its capital costs by providing undrawn backup liquidity instead of holding the short-term loans to maturity. Investors purchase a liquid, short-term note with interest and principal payments from a loan portfolio to which they would otherwise not have direct access.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "t and principal payments from a loan portfolio to which they would otherwise not have direct access.\n\nThe ABCP market experienced rapid growth prior to the Global Financial Crisis due in part to a significant increase in the funding of long-term assets using short-term notes. However, the inability of many issuers to roll ABCP at the height of the crisis caused numerous SPEs to fail. Following the crisis, the ABCP market reverted to primarily funding short-term, generally high-quality loans and receivables.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "primarily funding short-term, generally high-quality loans and receivables.\n\n[Figure: Question Set]\n\n• Pennington Corporation is a large pharmaceutical company with an investment-grade credit rating and uses Cavalier Bank for some of its financing needs. Pennington maintains stable cash deposits at Cavalier Bank and is seeking a short-term financing option with no upfront commitment fee. Which of the following financing options would be most appropriate for Pennington?\n\n• Secured loan\n\n• Committed bank line of credit\n\n• Uncommitted bank line of credit\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "gton?\n\n• Secured loan\n\n• Committed bank line of credit\n\n• Uncommitted bank line of credit\n\nSolution:\n\nC is correct. Banks offer uncommitted lines of credit on an unsecured basis to clients who maintain stable cash deposits at the bank, allowing the banks to closely monitor and react to adverse borrower developments, such as declining account balances. Uncommitted lines of credit also have no upfront commitment fee and are obtained by stronger companies, such as Pennington. A is incorrect because secured loans are obtained by companies that lack sufficient credit quality to qualify for unsecured loans. B is incorrect because committed lines of credit have upfront commitment fees.\n\n• Which of the following statements about revolvers is correct?",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "redit have upfront commitment fees.\n\n• Which of the following statements about revolvers is correct?\n\n• Revolvers are the least reliable form of bank borrowing for a company.\n\n• Revolvers are multiyear credit commitments where lenders typically seek covenants that require or restrict certain borrower actions.\n\n• Revolvers usually involve upfront costs in the form of a commitment fee on either the full or the unused amount of the line for the commitment period.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "itment fee on either the full or the unused amount of the line for the commitment period.\n\nSolution:\n\nB is correct. Revolvers are multiyear credit commitments in which lenders typically seek protections, such as covenants, which require or restrict certain borrower actions, as in the case of a bond indenture. A is incorrect because uncommitted lines of credit are the least reliable form of bank borrowing for a company. C is incorrect because committed lines of credit, not revolvers, usually involve upfront costs in the form of a commitment fee on either the full or the unused amount of the line for the commitment period.\n\n• Which of the following would a commercial paper issuer most likely obtain to minimize rollover risk?\n\n• Credit rating\n\n• Bridge financing\n\n• Liquidity enhancement",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "kely obtain to minimize rollover risk?\n\n• Credit rating\n\n• Bridge financing\n\n• Liquidity enhancement\n\nSolution:\n\nC is correct. To minimize rollover risk, investors usually require a liquidity enhancement to ensure that the issuer can fully repay maturing commercial paper if a rollover is not possible. B is incorrect because bridge financing, which is interim financing that provides funds until permanent financing can be arranged, would require additional issuance of commercial paper by the issuer, increasing rollover risk. A is incorrect because a credit rating does not affect rollover risk.\n\n• Which of the following statements about asset-backed commercial paper is correct?\n\n• This financing is not recorded on the balance sheet of the issuer.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "d commercial paper is correct?\n\n• This financing is not recorded on the balance sheet of the issuer.\n\n• The bank issues ABCP to investors with a backup credit liquidity line provided by the SPE.\n\n• Investors purchase an illiquid, short-term note with interest and principal payments from the SPE.\n\nSolution:\n\nA is correct. This financing is not recorded on the balance sheet of the issuer. B is incorrect because the SPE (not the bank) issues ABCP to investors with a backup credit liquidity line provided by the bank. C is incorrect because investors purchase a liquid, short-term note from the SPE.",
+    "sectionPath": "Learning Outcome > 2.3. Short-Term Funding Alternatives for Financial Institutions > 2.3.3. Commercial Paper",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe repurchase agreements (repos), their uses, and their benefits and risks\nAn important source of secured short-term lending and borrowing is the repurchase agreement (repo) market. A repurchase agreement, or repo, involves the sale of a security with a simultaneous agreement by the seller to buy the same (or a similar) security back from the purchaser at an agreed-on repurchase price and future date called the repurchase date. Exhibit 4 shows the mechanics of a simple repurchase agreement.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ure date called the repurchase date. Exhibit 4 shows the mechanics of a simple repurchase agreement.\n\n[Figure: Exhibit 4: Repurchase Agreement]\n [Figure: Process of a repurchase agreement. At time t equals 0, the buyer agrees to buy a U S D 100 million U S 5-year Treasury Note from the seller. At time t equals T, the security seller repurchases the security for U S D 100,020,833.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "he seller. At time t equals T, the security seller repurchases the security for U S D 100,020,833.]\n\nAssume that today (t = 0) the current US five-year Treasury note trades at a price equal to the bond’s face value of USD100,000,000. The security buyer takes delivery of the US Treasury note today and pays the security seller USD100,000,000. If we assume a repo term of 30 days (and 360 days in a year) and an annual interest rate (or repo rate) of 0.25%, then the buyer agrees to return the Treasury note 30 days from today (t = T) to the seller at a repurchase price of USD100,020,833, calculated as follows:\n\nUSD100,000,000 × [1 + (0.25% × 30/360)] = USD100,020,833.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "of USD100,020,833, calculated as follows:\n\nUSD100,000,000 × [1 + (0.25% × 30/360)] = USD100,020,833.\n\nIn effect, the security seller borrows USD100,000,000 on a short-term basis at a low cost, with interest (USD20,833) paid at maturity, because the loan is collateralized by the US Treasury note.\n\nThe details of repo and other money market interest calculations are addressed in a later lesson. In a repo transaction, the seller of the security (cash borrower) retains ownership of the security over the repo term, as well as the interest and actual coupon paid by the security, while the security buyer (cash lender) receives the repo rate.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "d actual coupon paid by the security, while the security buyer (cash lender) receives the repo rate.\n\nBecause cash lenders in the repo market are primarily interested in both the liquidity and safety of their investments, most repos are typically very short-term transactions with the highest-quality securities (e.g., sovereign bonds) serving as collateral. Repo periods range from overnight to so-called term repos, those involving any maturity longer than one day. The underlying securities used in repo transactions are usually limited to the most liquid bonds with the lowest credit risk, such as sovereign bonds of various maturities. Rather than involving a specific security as in Exhibit 4, a repo transaction may instead reference a specific group of securities as eligible collateral (such as government bonds of a specific maturity) in what is known as a general collateral repo transaction. These transactions take place at the general collateral repo rate.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "eral collateral repo transaction. These transactions take place at the general collateral repo rate.\n\nIn addition to the high quality of underlying securities, repos include features designed to reduce the risk of a collateral shortfall over the contract life. One such feature is the provision of collateral in excess of the cash exchanged, known as initial margin, defined as the following ratio:\n\nEquation 1 \n\n $Initial Margin = (Security Price_0)/(Purchase Price_0) .$ \n\nA 100% initial margin indicates a fully collateralized loan, while a higher margin indicates even greater initial collateral protection. This is alternatively considered a reduction or haircut of the underlying loan relative to the initial collateral value, which may be shown as follows:\n\nEquation 2",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "nderlying loan relative to the initial collateral value, which may be shown as follows:\n\nEquation 2\n\n $Haircut = (Security Price_0 − Purchase Price_0)/(Security Price_0) .$ \n\nThe use of excess collateral is shown in the following repo example.\n\n[Figure: Knowledge Check]\n\n• Assume the repurchase agreement in Exhibit 4 is subject to a 102% initial margin.\n\nCalculate the revised original purchase price (loan amount).\n\nSolution: Using an initial margin of 102%, we can solve for a revised purchase price using Equation 1:\n\n $Initial Margin = (Security Price_0)/(Purchase Price_0) .$ \n\n $102 % = (USD 100,000,000)/(Purchase Price_0) .$ \n\n $Purchase Price_0 = USD 98,039 , 216.$ \n\nNote that security seller must finance the remaining USD1,960,784 from other sources.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": ",039 , 216.$ \n\nNote that security seller must finance the remaining USD1,960,784 from other sources.\n\n• Calculate the associated repo haircut. \n\nSolution: Using Equation 2, solve for the haircut as follows:\n\n $Haircut= (Security Price_0 − Purchase Price_0)/(Security Price_0) .$ \n\n $Haircut= (USD100,000,000 − USD98,039,216)/(USD100,000,000) .$ \n\n $Haircut = 1.96 % .$ \n\n• Calculate the repurchase price using the same 30-day repo term and 0.25% repo rate. \n\nSolution: The repurchase price may be calculated as follows:\n\nRepurchase price = USD98,039,216× [1 + (0.25% × 30/360)].\n\nRepurchase price = USD98,059,641.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "llows:\n\nRepurchase price = USD98,039,216× [1 + (0.25% × 30/360)].\n\nRepurchase price = USD98,059,641.\n\nRepos address collateral value changes by granting contract participants the right to request additional collateral (or release existing collateral) to maintain a security interest equal to the original initial margin terms. This variable margin payment (referred to as variation margin) is equal to the difference between current margin required and the security’s price at time t, as shown in Equation 3:\n\nEquation 3 \n\n $Variation margin = (Initial margin × Purchase price_t) − Security Price_t .$ \n\nFor example, a security price decline requires a cash borrower (security seller) to provide additional collateral to the seller.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "e decline requires a cash borrower (security seller) to provide additional collateral to the seller.\n\n[Figure: Knowledge Check]\nAssume the same repurchase agreement terms from Exhibit 4 and the previous Knowledge Check. Calculate the variation margin five days after trade inception if the price of the five-year US Treasury note rises to 103% of the security’s USD100 million face value.\n\nSolution:\n\nRecall the original loan amount (or purchase price at t = 0) is equal to USD98,039,216, or USD100,000,000/1.02. We may solve for the purchase price when t = 5 as follows:\n\nPurchase price = USD98,039,216× [1 + (0.25% × 5/360)].\n\nPurchase price = USD98,042,620.\n\nTo calculate the variation margin, we use Equation 3:\n\n $Variation margin = (Initial margin × Purchase price_t) − Security price_t .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "we use Equation 3:\n\n $Variation margin = (Initial margin × Purchase price_t) − Security price_t .$\n\n $Variation margin = (102 % × USD 98,042,620) − USD 103,000 , 000.$ \n\n $Variation margin = − USD 2,996 , 528.$ \n\nThe security price increase to USD103,000,000 resulted in an overcollateralization of the loan by USD2,996,528, allowing the cash borrower (security seller) to request the release of five-year US Treasury notes with a face value of approximately USD2.91 million (= USD2,996,528/1.03).\n\nRepo contract participants typically agree to margining and other terms, such as the substitutability of collateral and events of default, in a master repurchase agreement or similar legal document that governs all trades between parties.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Financial market participants use the repo market for three specific purposes:\n\n• Finance the ownership of a security\n\n• Earn short-term income by lending funds on a secured basis\n\n• Borrow a security in order to sell it short",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "short-term income by lending funds on a secured basis\n\n• Borrow a security in order to sell it short\n\nFinancial institutions that trade securities often or hold securities inventory frequently participate in the repo market as security sellers or cash borrowers. For example, say an investor sells a bond to a bank’s trading desk in exchange for cash. The bank must pay the investor immediately although it may intend to sell the security to another party at a later time. To do so, the bank may borrow the purchase price from another bank or an asset manager in exchange for delivering the bond just purchased. The repo transaction reduces the bank’s funding requirement for the security to a fraction (equal to the initial margin) of the bond’s purchase price.",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "quirement for the security to a fraction (equal to the initial margin) of the bond’s purchase price.\n\nFrom a security buyer’s perspective, a repo offers a short-term cash investment on a collateralized basis with minimal liquidity or default risk. Overnight cash repos with high-quality collateral result in the lowest return; investors can generate higher returns for longer repo terms or by accepting less liquid or lower quality collateral. These investors include banks and other institutions, such as mutual funds or pension funds. As shown in  Exhibit 2, these short-term assets appear on a bank’s balance sheet as “Securities Purchased under Agreements to Resell or Borrowed.”",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "s appear on a bank’s balance sheet as “Securities Purchased under Agreements to Resell or Borrowed.”\n\nCentral banks are also active participants in the repo market to conduct monetary policy. While reserve requirements and the outright purchase and sale of securities are more permanent means of influencing the money supply, repo contracts are frequently used for shorter-term, transitory policy measures. For example, a central bank may temporarily increase cash reserves in the banking system by borrowing securities and lending cash.",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "y temporarily increase cash reserves in the banking system by borrowing securities and lending cash.\n\nSometimes, a security buyer enters a repo not only to lend cash for interest but also to use the security for another use. For instance, a hedge fund may take a short position in a security, with a view that its price will decline. The use of a repo transaction to facilitate this transaction is shown in Exhibit 5.\n\n[Figure: Exhibit 5: Reverse Repos and Short Security Positions]\n [Figure: A simplified cycle of a repurchase agreement (repo) transaction involving a hedge fund. The hedge fund initially borrows a security, sells it in the securities market, then buys it back, and finally returns the security in the repo market.] \n\nExhibit 5 illustrates this transaction in four steps:",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ly returns the security in the repo market.] \n\nExhibit 5 illustrates this transaction in four steps:\n\nAt time t = 0:\n\n• The hedge fund borrows the security in exchange for cash in a repo transaction.\n\n• The hedge fund simultaneously sells the security in the secondary market and receives cash.\n\nAt time t = T:\n\n• The hedge fund purchases the security in the secondary market and pays the current market price.\n\n• The hedge fund simultaneously delivers the security at the pre-agreed repurchase price for cash to settle the repo.\n\nWhen viewed from the perspective of the security buyer (cash lender), a repo transaction is sometimes referred to as a reverse repurchase agreement or reverse repo.",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "der), a repo transaction is sometimes referred to as a reverse repurchase agreement or reverse repo.\n\n[Figure: Knowledge Check]\nAssume that a hedge fund enters the same repurchase agreement from Exhibit 4 as the security buyer (cash lender), sells the security short in the secondary market today, and buys back the security to deliver for repo settlement in 30 days. For purposes of this example, we exclude initial or variation margin.\n\nCalculate the hedge fund’s return on the transaction if it is able to purchase the five-year US Treasury note in 30 days in the secondary market at a price equal to 99% of the face value.\n\nSolution:\n\nFollow the four steps in Exhibit 5:",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ry market at a price equal to 99% of the face value.\n\nSolution:\n\nFollow the four steps in Exhibit 5:\n\n• The hedge fund borrows the five-year US Treasury note priced at USD100,000,000 today and delivers USD100,000,000 in cash to the security seller in a repo transaction.\n\nAs in Exhibit 4, the hedge fund (security buyer) agrees to return the five-year Treasury note 30 days from today to the seller at a repurchase price of USD100,020,833, calculated (using a 0.25% repo rate) as follows:\n\nUSD100,000,000 × [1 + (0.25% × 30)/360] = USD100,020,833.\n\n• The hedge fund simultaneously sells the five-year US Treasury note in the secondary market today and receives USD100,000,000 in cash.",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "s the five-year US Treasury note in the secondary market today and receives USD100,000,000 in cash.\n\n• In 30 days, the hedge fund purchases the five-year US Treasury note in the secondary market at the current market price of USD99,000,000.\n\n• The hedge fund simultaneously delivers the five-year US Treasury note and receives the pre-agreed repurchase price of USD100,020,833 to settle the repo.\n\nThe hedge fund has therefore earned a return of USD1,020,833 (= USD100,020,833 − USD99,000,000), ignoring transaction costs. The hedge fund’s short position yields a profit because the price of the Treasury note fell over the time period.",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "d’s short position yields a profit because the price of the Treasury note fell over the time period.\n\nIgnoring initial margin and other transaction costs, the hedge fund will earn a positive return if the short position gain exceeds the repo rate for the period. Note that such a repo transaction requires delivery of a particular security, known as a special trade, which occurs at a special collateral rate. When a particular security is subject to very high borrowing demand, this special repo rate may fall below the general collateral repo rate or even below zero. Under a negative repo rate, the security buyer pays interest on cash lent to the cash borrower.\n\nRepo rates are influenced by several factors, including the following:",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "h lent to the cash borrower.\n\nRepo rates are influenced by several factors, including the following:\n\n• Money market interest rates: Repo rates are correlated with other short-term interest rates. Central banks use secured repo markets to influence the unsecured central bank funds rate.\n\n• Collateral quality: Higher collateral risk increases repo rates. Repo rates are usually higher for equity securities or emerging market bonds than for developed market government bonds.\n\n• Repo term: Repo rates generally increase with maturity, because long-term rates exceed short-term rates under normal market conditions and a longer term increases credit risk.",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ates exceed short-term rates under normal market conditions and a longer term increases credit risk.\n\n• Collateral uniqueness: The higher the demand for a specific security, the lower the repo rate. The most recently issued or on-the-run developed market sovereign bonds typically have the lowest repo rates in a given market.\n\n• Collateral delivery: Repo rates are usually higher when either the cash lent is undercollateralized or no collateral is provided to the funds lender.",
+    "sectionPath": "Learning Outcome > 3.1. Repurchase Agreement Applications and Benefits",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Repo markets are a widely used source of short-term funding, with relatively low borrowing costs relative to other financing available to banks and other financial institutions. However, repurchase agreements involve a number of structural risks, and excessive reliance on this form of secured financing under adverse market conditions can lead to financial distress or insolvency.\n\nEach repo contract participant is exposed to the risk that the other party is unable to meet its obligations. While the secured nature of repo contracts reduces risk due to the value of the underlying collateral, several risks are important to consider:",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "reduces risk due to the value of the underlying collateral, several risks are important to consider:\n\n• Default risk: Default risk is the primary exposure under a repo transaction, despite the existence of collateral. Collateral received from less creditworthy parties is more likely to be tested under a default scenario and may face illiquidity, adverse price changes, and legal or operational challenges.\n\n• Collateral risk: In addition to minimizing liquidity and credit risks to ensure quick and efficient liquidation under a default, the collateral should have little or no correlation with the credit risk of the repo counterparty in order to diversify credit exposure.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "no correlation with the credit risk of the repo counterparty in order to diversify credit exposure.\n\n• Margining risk: Proper and timely collateral valuation and transfer of variation margin to minimize collateral shortfalls in the event of liquidation following a default are important. Such adverse market conditions may also cause large changes in collateral value, increasing margin calls among market participants and forcing further liquidations.\n\n• Legal risk: Addresses the ability to enforce legal rights under a repurchase agreement.\n\n• Netting and settlement risk: Addresses the ability of repo contract participants to both offset or net the obligations of a non-defaulting party and take possession of collateral or cash in settlement of a trade.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ations of a non-defaulting party and take possession of collateral or cash in settlement of a trade.\n\nIn many cases, repo market participants manage these risks by engaging a third party. Repos executed directly between two parties are called bilateral repos; under a triparty repo, both parties agree to use a third-party agent for the transaction. While triparty agents do not change the credit risk relationship between repo participants in the event of default, they create cost efficiencies by providing access to a larger collateral pool and multiple counterparties, as well as specializing in the valuation and safekeeping of assets. The triparty agent (a custodian or clearinghouse) administers the transaction and is responsible for cash, securities, collateral valuation, and management, as well as collateral custody, as shown in Exhibit 6.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "urities, collateral valuation, and management, as well as collateral custody, as shown in Exhibit 6.\n\n[Figure: Exhibit 6: Bilateral versus Triparty Repo Agreements]\n [Figure: An illustration showing difference between bilateral repo transaction and triparty repo transaction. In former only two parties are involved where as in later the transaction happens between 2 parties and an agent.]",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "two parties are involved where as in later the transaction happens between 2 parties and an agent.]\n\nWhile the repo market represents a more stable funding source than short-term unsecured financing, both the uncommitted nature of repo markets and their very short (mostly overnight) maturity give rise to significant rollover and liquidity risks under adverse market conditions. Financial institutions must balance the low cost of repo funding with the greater financial flexibility of more costly longer-term financing alternatives, such as long-term debt and equity. In theory, the collateralized nature of repo transactions should provide cash lenders comfort to roll existing repo trades. In practice, financial firms that have lost the confidence of market participants have faced substantial losses and even bankruptcy during past financial crises due in part to their heavy reliance on repo financing.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "even bankruptcy during past financial crises due in part to their heavy reliance on repo financing.\n\n[Figure: The Fall of Bear Stearns and the Repo Market]\nBear Stearns was the fifth-largest US investment bank, with USD350 billion in total assets at the end of 2006 and record revenue of over USD9 billion in that year. As a major underwriter of mortgage-backed securities (MBS) and subprime MBS, the firm faced challenges in 2007 as the MBS market deteriorated. The firm’s losses mounted due to the failure of subprime mortgage hedge funds it had sponsored in July 2007 and the write-down of over USD2 billion in MBS it held later in the year, resulting in its first ever quarterly loss and a credit downgrade at the end of 2007.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "r in the year, resulting in its first ever quarterly loss and a credit downgrade at the end of 2007.\n\nAt the same time, Bear Stearns significantly reduced its unsecured short-term funding (from USD25.8 billion at the end of 2006 to USD11.6 billion at the end of 2007) and specifically its commercial paper (USD20.7 billion to USD3.9 billion) in favor of secured funding–specifically, repo borrowing. As of 10 March 2008, Bear Stearns had USD18 billion in cash, but within two days, a loss of confidence due to the credit downgrade of related entities and market rumors caused this to fall to USD2 billion. Specifically, repo counterparties declined to roll over or renew repo trades, prime brokerage clients withdrew cash and securities, and other banks withdrew or refused to extend credit. On Friday, 14 March 2008, Bear Stearns received an emergency Federal Reserve loan against its securities collateral to prevent its failure, and on Monday, 17 March 2008, Bear Stearns agreed to be purchased by JPMorgan, which received a loan from the Federal Reserve.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "08, Bear Stearns agreed to be purchased by JPMorgan, which received a loan from the Federal Reserve.\n\n[Figure: Question Set]\n\n• Assume that today (t = 0) the current US five-year Treasury note trades at a price equal to the bond’s face value of USD100,000,000. The security buyer takes delivery of the US Treasury note today and pays the security seller a purchase price based on an initial margin of 103%. The repo haircut is closest to:\n\n• 0.00%.\n\n• 2.91%.\n\n• 3.00%.\n\nSolution:\n\nB is correct. Using an initial margin of 103%, the purchase price (loan amount) is calculated as USD100,000,000/1.03 = USD97,087,379.\n\nThe repo haircut is then calculated as\n\n(USD100,000,000 − USD97,087,379)/USD100,000,000 = 2.91%.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "9.\n\nThe repo haircut is then calculated as\n\n(USD100,000,000 − USD97,087,379)/USD100,000,000 = 2.91%.\n\n• Assume that today (t = 0) the current US five-year Treasury note trades at a price equal to the bond’s face value of USD200,000,000. The security buyer takes delivery of the US Treasury note today and pays the security seller a purchase price based on an initial margin of 102%. Assume a repo term of 15 days (and 360 days in a year) and an annual interest rate (or repo rate) of 0.50%. If the buyer agrees to return the five-year Treasury note 15 days from today (t = T) to the seller, the repurchase price is closest to:\n\n• USD196,119,281.\n\n• USD196,160,130.\n\n• USD200,041,667.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "repurchase price is closest to:\n\n• USD196,119,281.\n\n• USD196,160,130.\n\n• USD200,041,667.\n\nSolution:\n\nA is correct. Using an initial margin of 102%, the purchase price (loan amount) is calculated as USD200,000,000/1.02 = USD196,078,431.\n\nThe repurchase price is then calculated as follows:\n\nUSD196,119,281 = USD196,078,431 × [1 + (0.50% × 15)/360].\n\nB is incorrect because it incorrectly uses a repo term of 30 days:\n\nUSD196,160,130 = USD196,078,431 × [1 + (0.50% × 30)/360].\n\nC is incorrect because it does not incorporate the initial margin in calculating the purchase price:\n\nUSD200,041,667 = USD200,000,000 × [1 + (0.50% × 15)/360].\n\n• Which of the following statements about repos is correct?",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "SD200,000,000 × [1 + (0.50% × 15)/360].\n\n• Which of the following statements about repos is correct?\n\n• Financial market participants use the repo market to earn short-term income by lending funds on a secured basis.\n\n• Investors can generate higher returns for shorter repo terms.\n\n• From a security buyer’s perspective, a repo offers a short-term cash investment on a collateralized basis with significant liquidity or default risk.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "erm cash investment on a collateralized basis with significant liquidity or default risk.\n\nSolution:\n\nA is correct. Financial market participants use the repo market to earn short-term income by lending funds on a secured basis. B is incorrect because investors can generate higher returns for longer (not shorter) repo terms. C is incorrect because from a security buyer’s perspective, a repo offers a short-term cash investment on a collateralized basis with minimal (not significant) liquidity or default risk.\n\n• Which of the following statements about repos is correct?\n\n• Repo rates are correlated with other short-term interest rates.\n\n• Repo rates are usually lower for equity securities or emerging market bonds than for developed market government bonds.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "lly lower for equity securities or emerging market bonds than for developed market government bonds.\n\n• Most recently issued or on-the-run developed market sovereign bonds typically have the highest repo rates in a given market.\n\nSolution:\n\nA is correct. Repo rates are correlated with other short-term interest rates. Central banks use secured repo markets to influence the unsecured central bank funds rate. B is incorrect because repo rates are usually higher for equity securities or emerging market bonds than for developed market government bonds. C is incorrect because the most recently issued or on-the-run developed market sovereign bonds typically have the lowest repo rates in a given market.",
+    "sectionPath": "Learning Outcome > 3.2. Risks Associated with Repurchase Agreements",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ contrast the long-term funding of investment-grade versus high-yield corporate issuers\nEarlier lessons on corporate issuers addressed the uses of long-term debt, including more stable funding for short-term activities and long-term needs, such as capital investments. While corporate issuers face similar capital allocation and capital structure decisions when issuing long-term debt regardless of their credit quality, differences in credit give rise to different features and availability of long-term corporate funding. Recall that corporate issuers categorized as investment grade (IG) have a stronger capacity to meet future fixed obligations from cash flows, while the ability of high-yield (HY) issuers to meet debt interest and principal payments is considered more vulnerable. The relative credit quality of an issuer grows in importance for longer maturities as the likelihood of financial distress increases over time.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "Both issuers and investors considering (non-callable) long-term debt of different maturities weigh the relative risk associated with a maturity choice against its costs or yield-to-maturity. Under normal market conditions, longer maturities are associated with both higher interest rates (yields-to-maturity on government bonds) and higher credit spreads for a given issuer. This is shown in Exhibit 7 by returning to the example of BRWA Corporation.\n\n[Figure: Exhibit 7: Maturity Choices of Long-Term Issuers and Investors]\n [Figure: Comparison of the yield-to-maturity of B R W A Corporation and Government Issuer at different maturities. B R W A Corporation has a higher and steeper yield curve than Government Issuer, indicating that it is a riskier and more volatile investment.]",
+    "sectionPath": "Learning Outcome > 4.1. Similarities between Long-Term Investment-Grade and High-Yield Issuance",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "yield curve than Government Issuer, indicating that it is a riskier and more volatile investment.]\n\nExhibit 7 shows a partial yield curve for BRWA’s bonds introduced earlier. Say an investor with a five-year investment horizon is instead attracted to the higher YTM of the seven-year BRWA bond. By investing in a bond whose maturity exceeds its planned investment horizon, the investor takes on the price risk of selling what will be a two-year bond in five years’ time. Also note that the investor faces reinvestment risk, or the possibility that prevailing market interest rates at which the investor may invest funds received are lower than the original bond coupon rate. As an issuer, BRWA may, in contrast, be attracted to the lower YTM of a potential three-year issuance to fund a five-year project. However, in doing so, BRWA assumes rollover risk, or the possibility of having to refinance at higher interest rates when these bonds mature in three years. While these trade-offs for both investors and issuers exist for investment-grade and high-yield issuers alike, higher spreads associated with high-yield debt increase the risk-versus-return trade-off for issuers of lower credit quality. The change in a bond’s price for a given change in yield for different maturities and investor returns over a specific horizon will be addressed in detail in later lessons.",
+    "sectionPath": "Learning Outcome > 4.1. Similarities between Long-Term Investment-Grade and High-Yield Issuance",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "The differences between investment-grade and high-yield corporate bonds go well beyond simply a difference in credit spreads to compensate investors for assuming more or less default risk. Exhibit 8 summarizes the differences between IG and HY bonds.\n\n[Figure: Exhibit 8: IG versus HY Bonds]\n [Figure: The bond features and the analytical approach to assessing the likelihood of default for different bond ratings. The higher the bond rating, the lower the yield to maturity spread due to credit conditions, and vice versa.]",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "the bond rating, the lower the yield to maturity spread due to credit conditions, and vice versa.]\n\nGiven their strong ability to meet promised interest and principal obligations from operating cash flows, a significant proportion of the yield-to-maturity on an investment-grade bond is attributed to the government benchmark yield. High investor confidence that an IG issuer will be able to make debt service payments over time from operating cash flows typically allows these borrowers to issue debt with relatively little monitoring from bondholders throughout the debt term. Issuers are able to take advantage of a high degree of flexibility in choosing debt maturities (usually up to 30 years), which are accepted by investors with few or no restrictive covenants, as shown in Exhibit 9.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "years), which are accepted by investors with few or no restrictive covenants, as shown in Exhibit 9.\n\n[Figure: Exhibit 9: BRWA Restrictive Covenants]\n [Figure: An illustration depicts different financial elements in varying size rectangles, visually representing various components of a company's financial structure.] Expand / Collapse Extended DescriptionThe rectangles are categorized into three main sections: variable current assets, permanent current assets, long term assets, short term debt, long term debt, equity. A visual highlight is the representation of \"3.2 percent B R W A Five-Year Notes,\" a distinct rectangle denoting a specific financial instrument. the illustration visually conveys the composition of a company's financial structure, highlighting different asset categories, debt elements.Because BRWA’s senior unsecured notes rely solely on operating cash flows as a source of repayment, the restrictions on these investment-grade bonds are limited to those that broadly protect investor claims to the company’s assets by preventing their sale and leaseback or pledge to a third party.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "or claims to the company’s assets by preventing their sale and leaseback or pledge to a third party.\n\nInvestment-grade bonds are relatively standardized debt instruments, and issuers often have numerous general obligation unsecured bonds outstanding based on similar terms with different maturities at any given time. The most frequent IG debt issuers often minimize refinancing risk by staggering debt maturities over time, reducing rollover risk while preserving the ability to opportunistically raise more debt if market conditions allow.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "r risk while preserving the ability to opportunistically raise more debt if market conditions allow.\n\nHigh-yield issuers are characterized by a higher expected likelihood of financial distress, with a higher proportion of a bond’s YTM attributed to an issuer-specific spread over the benchmark yield than for IG debt. Given the higher chance of default, these instruments are more equity-like in nature (i.e., uncertain cash flows) and analysts place a greater emphasis on the potential loss given default and the protections and secondary repayment sources that are available. As a result, investors generally impose more constraints on high-yield issuers. The debt covenants in a bond’s indenture (or loan covenants in a loan agreement) establish the ability to monitor issuer financial performance based on predetermined criteria, allowing lenders to take actions to restructure debt or preserve creditor claims as needed. Exhibit 10 shows the restrictive covenants for VIVU’s 6.5% seven-year callable bonds.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ims as needed. Exhibit 10 shows the restrictive covenants for VIVU’s 6.5% seven-year callable bonds.\n\n[Figure: Exhibit 10: VIVU Restrictive Covenants]\n [Figure: The financial structure of a company and the restrictions on its debt and equity mention how the company’s financial performance affects its financial position and vice versa.] In contrast to BRWA’s IG debtholders, who hold a general obligation unsecured bond and rely on operating cash flows as the source of repayment, as secured debtholders, VIVU investors hold a claim to specific pledged assets. This secondary repayment source aims to minimize losses in the more likely event of a default. The indenture also establishes limitations on additional debt and restrictions related to the level of debt versus operating cash flows and the distribution of net income to shareholders.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 87,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "to the level of debt versus operating cash flows and the distribution of net income to shareholders.\n\nThese investor restrictions and constraints result in far less HY issuer flexibility and market availability than for IG issuers. For example, VIVU’s indenture introduced earlier prohibited the company from issuing additional debt under certain conditions unless the new debt is either subordinated or consists of short-term working capital up to 20% of the principal amount of notes outstanding. HY issuers also face limitations on debt maturities, which are typically shorter in maturity (10 years or less) and face greater fluctuations in both issuer-specific credit spreads and market availability over the economic cycle. Instead of financing opportunistically as market conditions allow, HY firms often must restructure debt and renegotiate covenants in order to take advantage of lower borrowing costs.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 88,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "must restructure debt and renegotiate covenants in order to take advantage of lower borrowing costs.\n\nIssuers in the high-yield market often seek to retain financial flexibility by borrowing under leveraged loans with prepayment features or issuing bonds with contingency features. Recall that issuers of callable debt establish the right to redeem all or part of a bond prior to maturity at a fixed price. In the earlier VIVU example, the company issued 6.5% debt for seven years but owned the right to redeem bonds starting three years after issuance at an initial fixed price of 103.25% of principal. Borrowers who believe their creditworthiness will improve frequently choose to issue callable debt, because the value of this contingency feature rises as a firm’s borrowing costs fall. Note that high-yield investors also benefit from higher bond prices (lower yields) as issuer-specific credit spreads fall, but in the case of callable debt, these gains are capped at the call price. For example, if VIVU were able to issue new debt in three years’ time with financing cost savings that exceed the 3.25% call premium in present value terms, it would make sense for VIVU to call the bonds and issue new debt at a lower YTM. The relationship between the prices and yields of callable bonds and the different outcomes for high-yield issuers and investors are covered in detail later in the curriculum.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 89,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "fferent outcomes for high-yield issuers and investors are covered in detail later in the curriculum.\n\nAn important exception in the high-yield bond market is formerly investment-grade issuers known as “fallen angels,” introduced earlier. While these borrowers’ likelihood of financial distress is similar to that of other high-yield issuers, their outstanding debt has investment-grade features; that is, it is typically non-callable, with few restrictions and covenants and longer maturities. The reason for this is that the bonds were issued to investment-grade bond investors at a time when the borrower was highly rated. The subsequent deterioration in issuer credit quality results in losses to the original investors, many of whom must divest these bonds because they no longer meet minimum rating requirements for their portfolios. This can result in significant price deterioration because the market for high-yield bonds is a fraction of the size of the market for investment-grade bonds.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 90,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "the market for high-yield bonds is a fraction of the size of the market for investment-grade bonds.\n\n[Figure: Question Set]\n\n• For a given issuer, longer maturities are typically associated with:\n\n• lower interest rates and lower credit spreads.\n\n• lower interest rates and higher credit spreads.\n\n• higher interest rates and higher credit spreads.\n\nSolution:\n\nC is correct. Under normal market conditions, longer maturities are associated with both higher interest rates and higher credit spreads for a given issuer. A and B are incorrect because longer maturities are typically associated with higher interest rates and higher credit spreads.\n\n• Which of the following is a reason why a high-yield issuer may elect to issue equity as opposed to bonds?",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 91,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "of the following is a reason why a high-yield issuer may elect to issue equity as opposed to bonds?\n\n• High-yield bond maturities are limited to 30 years or less.\n\n• High-yield issuers face numerous restrictions when issuing debt.\n\n• High-yield bond analysts use financial ratios and credit ratings to determine when a high-yield issuer’s credit rating is likely to change.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 92,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "credit ratings to determine when a high-yield issuer’s credit rating is likely to change.\n\nSolution:\n\nB is correct. High-yield issuers face numerous restrictions when issuing debt; however, there are limited restrictions when issuing equity. A is incorrect because high-yield bond maturities tend to be limited to 10 years (not 30 years) or less whereas there is no maturity date on equity. C is incorrect because investment-grade bond analysts use financial ratios and credit ratings to determine when an investment-grade issuer’s credit rating is likely to change.\n\n• Relative to investment-grade bonds, high-yield bonds exhibit:\n\n• less market availability.\n\n• more bond-like cash flows.\n\n• fewer constraints by investors.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 93,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "ess market availability.\n\n• more bond-like cash flows.\n\n• fewer constraints by investors.\n\nSolution:\n\nA is correct. Investor restrictions and constraints on HY issuers lead to less market availability than for IG issuers. B is incorrect because high-yield bonds exhibit more equity-like cash flows. C is incorrect because high-yield bonds exhibit more restrictions and constraints by investors.\n\n• Which of the following statements about high-yield bonds relative to investment-grade bonds is correct?\n\n• High-yield bonds have more bond-like cash flows.\n\n• Investment-grade bonds have greater issuer restrictions.\n\n• High-yield bonds have a higher proportion of YTM attributed to a credit spread.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 94,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "tions.\n\n• High-yield bonds have a higher proportion of YTM attributed to a credit spread.\n\nSolution:\n\nC is correct. High-yield bonds have a higher proportion of YTM attributed to a credit spread, while investment-grade bonds have a lower proportion of YTM attributed to a credit spread. A is incorrect because high-yield bonds have more equity-like cash flows while investment-grade bonds have more bond-like cash flows. B is incorrect because investment-grade bonds have fewer issuer restrictions than high-yield bonds.\n\n• Which of the following statements about fallen angels is correct?\n\n• Their outstanding debt has high-yield bond features.\n\n• Their likelihood of financial distress is similar to that of other high-yield issuers.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 95,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": "features.\n\n• Their likelihood of financial distress is similar to that of other high-yield issuers.\n\n• The improvement in issuer credit quality results in gains to the original investors.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 96,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  },
+  {
+    "text": ".\n\n• The improvement in issuer credit quality results in gains to the original investors.\n\nSolution:\n\nB is correct. Fallen angels’ likelihood of financial distress is similar to that of other high-yield issuers. A is incorrect because their outstanding debt has investment-grade (not high-yield) bond features; they are typically non-callable, with few restrictions and covenants and longer maturities. C is incorrect because the deterioration (not improvement) in issuer credit quality results in losses (not gains) to the original investors, many of whom must divest these bonds because they no longer meet minimum rating requirements. This can result in significant price deterioration because the high-yield bond market is a fraction of the size of the investment-grade bond market.",
+    "sectionPath": "Learning Outcome > 4.2. Differences between IG and HY Issuance",
+    "chunkIndex": 97,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers"
+  }
+]

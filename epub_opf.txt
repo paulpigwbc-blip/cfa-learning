@@ -1,0 +1,260 @@
+<package xmlns="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xs="http://www.w3.org/2001/XMLSchema" unique-identifier="bookid" version="3.0" xml:lang="en">
+   <metadata>
+      <dc:title id="t1">2026 CFA Program Level I Volume 1 Quantitative Methods</dc:title>
+      <meta refines="#t1" property="title-type">main</meta>
+      <meta refines="#t1" property="display-seq">1</meta>
+      <dc:creator id="creator01">CFA Institute</dc:creator>
+      <meta refines="#creator01" property="role" scheme="marc:relators">aut</meta>
+      <dc:creator id="ct624">Richard A. DeFusco, PhD, CFA</dc:creator>
+      <meta refines="#ct624" property="role" scheme="marc:relators" id="role624">ct</meta>
+      <meta refines="#ct624" property="file-as">DeFusco, Richard A.</meta>
+      <dc:creator id="ct642">Dennis W. McLeavey, DBA, CFA</dc:creator>
+      <meta refines="#ct642" property="role" scheme="marc:relators" id="role642">ct</meta>
+      <meta refines="#ct642" property="file-as">McLeavey, Dennis W.</meta>
+      <dc:creator id="ct660">Jerald E. Pinto, PhD, CFA</dc:creator>
+      <meta refines="#ct660" property="role" scheme="marc:relators" id="role660">ct</meta>
+      <meta refines="#ct660" property="file-as">Pinto, Jerald E.</meta>
+      <dc:creator id="ct678">David E. Runkle, PhD, CFA</dc:creator>
+      <meta refines="#ct678" property="role" scheme="marc:relators" id="role678">ct</meta>
+      <meta refines="#ct678" property="file-as">Runkle, David E.</meta>
+      <dc:creator id="ct696">Vijay Singal, PhD, CFA</dc:creator>
+      <meta refines="#ct696" property="role" scheme="marc:relators" id="role696">ct</meta>
+      <meta refines="#ct696" property="file-as">Singal, Vijay</meta>
+      <dc:publisher>CFA Institute</dc:publisher>
+      <dc:rights>Copyright 2024 CFA Institute</dc:rights>
+      <dc:language>en-US</dc:language>
+      <dc:identifier id="bookid">bookID</dc:identifier>
+      <meta refines="#bookid" property="identifier-type" scheme=" onix:codelist5">bookID</meta>
+      <meta property="dcterms:modified">2025-02-05T07:21:55Z</meta>
+      <meta name="cover" content="cover.jpg"></meta>
+      <meta property="schema:accessibilitySummary">We strive to ensure that our curriculum materials comply with the Web Content Accessibility
+         Guidelines (WCAG) 2.1 AA published by the W3C. We recognize the importance of accessible
+         digital content, and we are fully committed to adhering to all applicable laws pertaining
+         to accessibility.</meta>
+      <meta property="schema:accessMode">textual</meta>
+      <meta property="schema:accessMode">visual</meta>
+      <meta property="schema:accessModeSufficient">textual</meta>
+      <meta property="schema:accessibilityFeature">structuralNavigation</meta>
+      <meta property="schema:accessibilityFeature">MathML</meta>
+      <meta property="schema:accessibilityFeature">alternativeText</meta>
+      <meta property="schema:accessibilityFeature">longDescription</meta>
+      <meta property="schema:accessibilityHazard">none</meta>
+   </metadata>
+   <manifest>
+      <item properties="nav" id="nav" href="nav.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"></item>
+      <item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="title-page" href="title-page.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="copyright-page" href="copyright-page.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="accessibility-page" href="accessibility-page.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="htu-page" href="htu-page.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="cover-image" properties="cover-image" href="images/cover.jpg" media-type="image/jpeg"></item>
+      <item id="CFA_Program_reg" href="images/CFA_Program_reg.png" media-type="image/png"></item>
+      <item id="stylesheet" href="CFAProgram.css" media-type="text/css"></item>
+      <item id="stylesheet-core" href="core-epub.css" media-type="text/css"></item>
+      <item id="stylesheet-kindle" href="kindle.css" media-type="text/css"></item>
+      <item id="CFA2401-T1" href="CFA2401-T1.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2401-L" href="RatesandReturn-L_CFA2401-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2401-LM" href="RatesandReturn-R_CFA2401.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2401-R-s03-EXH-1-6" href="images/CFA2401-R-s03-EXH-1-6.png" media-type="image/png"></item>
+      <item id="CFA2401-R-s03-EXH-1-8" href="images/CFA2401-R-s03-EXH-1-8.png" media-type="image/png"></item>
+      <item id="CFA2401-P-s01" href="CFA2401-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2401-A-s01" href="CFA2401-eorq-a.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2402-L" href="TimeValueofMoneyinFinance-L_CFA2402-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2402-LM" href="TimeValueofMoneyinFinance-R_CFA2402.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2402-R-s02-EXH-1-1" href="images/CFA2402-R-s02-EXH-1-1.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s02-EXH-1-2" href="images/CFA2402-R-s02-EXH-1-2.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s02-EXH-1-3" href="images/CFA2402-R-s02-EXH-1-3.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s02-EXH-1-4" href="images/CFA2402-R-s02-EXH-1-4.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s02-EXH-1-5" href="images/CFA2402-R-s02-EXH-1-5.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s02-EXH-1-6" href="images/CFA2402-R-s02-EXH-1-6.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s03-EXH-1-7" href="images/CFA2402-R-s03-EXH-1-7.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s03-img01" href="images/CFA2402-R-s03-img01.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s03-EXH-1-8" href="images/CFA2402-R-s03-EXH-1-8.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s03-img02" href="images/CFA2402-R-s03-img02.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-EXH-1-9" href="images/CFA2402-R-s04-EXH-1-9.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-img03" href="images/CFA2402-R-s04-img03.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-EXH-1-10" href="images/CFA2402-R-s04-EXH-1-10.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-img04" href="images/CFA2402-R-s04-img04.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-EXH-1-12" href="images/CFA2402-R-s04-EXH-1-12.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-EXH-1-14" href="images/CFA2402-R-s04-EXH-1-14.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-EXH-1-15" href="images/CFA2402-R-s04-EXH-1-15.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-EXH-1-16" href="images/CFA2402-R-s04-EXH-1-16.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-img05" href="images/CFA2402-R-s04-img05.png" media-type="image/png"></item>
+      <item id="CFA2402-R-s04-img06" href="images/CFA2402-R-s04-img06.png" media-type="image/png"></item>
+      <item id="CFA2402-P-s01" href="CFA2402-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2402-A-s01" href="CFA2402-eorq-a.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2463-L" href="StatisticalMeasuresofAssetReturns-L_CFA2463-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2463-LM" href="StatisticalMeasuresofAssetReturns-R_CFA2463.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2463-R-s02-EXH-1-1" href="images/CFA2463-R-s02-EXH-1-1.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s02-EXH-1-5" href="images/CFA2463-R-s02-EXH-1-5.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s02-EXH-1-6" href="images/CFA2463-R-s02-EXH-1-6.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s02-EXH-1-7" href="images/CFA2463-R-s02-EXH-1-7.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s02-EXH-1-10" href="images/CFA2463-R-s02-EXH-1-10.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s03-EXH-1-15" href="images/CFA2463-R-s03-EXH-1-15.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s04-EXH-1-20" href="images/CFA2463-R-s04-EXH-1-20.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s04-EXH-1-21" href="images/CFA2463-R-s04-EXH-1-21.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s04-EXH-1-22" href="images/CFA2463-R-s04-EXH-1-22.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s04-EXH-1-25" href="images/CFA2463-R-s04-EXH-1-25.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s04-EXH-1-26" href="images/CFA2463-R-s04-EXH-1-26.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s05-EXH-1-28" href="images/CFA2463-R-s05-EXH-1-28.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s05-EXH-1-29" href="images/CFA2463-R-s05-EXH-1-29.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s05-EXH-1-30" href="images/CFA2463-R-s05-EXH-1-30.png" media-type="image/png"></item>
+      <item id="CFA2463-R-s05-EXH-1-32" href="images/CFA2463-R-s05-EXH-1-32.png" media-type="image/png"></item>
+      <item id="CFA2463-P-s01" href="CFA2463-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2463-A-s01" href="CFA2463-eorq-a.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2464-L" href="ProbabilityTreesandConditionalExpectations-L_CFA2464-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2464-LM" href="ProbabilityTreesandConditionalExpectations-R_CFA2464.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2464-R-s03-EXH-1-2" href="images/CFA2464-R-s03-EXH-1-2.png" media-type="image/png"></item>
+      <item id="CFA2464-R-s03-EXH-1-3" href="images/CFA2464-R-s03-EXH-1-3.png" media-type="image/png"></item>
+      <item id="CFA2464-R-s03-img01" href="images/CFA2464-R-s03-img01.png" media-type="image/png"></item>
+      <item id="CFA2464-R-s04-EXH-1-4" href="images/CFA2464-R-s04-EXH-1-4.png" media-type="image/png"></item>
+      <item id="CFA2464-P-s01" href="CFA2464-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2464-A-s01" href="CFA2464-eorq-a.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2403-L" href="PortfolioMathematics-L_CFA2403-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2403-LM" href="PortfolioMathematics-R_CFA2403.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2403-R-s02-F1" href="images/CFA2403-R-s02-F1.png" media-type="image/png"></item>
+      <item id="CFA2403-R-s03-EXH-1-8" href="images/CFA2403-R-s03-EXH-1-8.png" media-type="image/png"></item>
+      <item id="CFA2403-R-s04-img01" href="images/CFA2403-R-s04-img01.png" media-type="image/png"></item>
+      <item id="CFA2403-R-s04-img02" href="images/CFA2403-R-s04-img02.png" media-type="image/png"></item>
+      <item id="CFA2403-R" href="CFA2403-R-Ref.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2403-P-s01" href="CFA2403-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2403-A-s01" href="CFA2403-eorq-a.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2404-L" href="SimulationMethods-L_CFA2404-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2404-LM" href="SimulationMethods-R_CFA2404.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2404-R-s02-EXH-1-1" href="images/CFA2404-R-s02-EXH-1-1.png" media-type="image/png"></item>
+      <item id="CFA2404-R-s02-EXH-1-2" href="images/CFA2404-R-s02-EXH-1-2.png" media-type="image/png"></item>
+      <item id="CFA2404-R-s03-EXH-1-5" href="images/CFA2404-R-s03-EXH-1-5.png" media-type="image/png"></item>
+      <item id="CFA2404-R-s03-EXH-1-6" href="images/CFA2404-R-s03-EXH-1-6.png" media-type="image/png"></item>
+      <item id="CFA2404-R-s04-EXH-1-7" href="images/CFA2404-R-s04-EXH-1-7.png" media-type="image/png"></item>
+      <item id="CFA2404-R-s04-EXH-1-8" href="images/CFA2404-R-s04-EXH-1-8.png" media-type="image/png"></item>
+      <item id="CFA2404-P-s01" href="CFA2404-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2404-A-s01" href="CFA2404-eorq-a.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2405-L" href="EstimationandInference-L_CFA2405-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2405-LM" href="EstimationandInference-R_CFA2405.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2405-R-s02-EXH-1-1" href="images/CFA2405-R-s02-EXH-1-1.png" media-type="image/png"></item>
+      <item id="CFA2405-R-s03-EXH-1-4" href="images/CFA2405-R-s03-EXH-1-4.png" media-type="image/png"></item>
+      <item id="CFA2405-R-s04-EXH-1-5" href="images/CFA2405-R-s04-EXH-1-5.png" media-type="image/png"></item>
+      <item id="CFA2405-P-s01" href="CFA2405-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2405-A-s01" href="CFA2405-eorq-a.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2406-L" href="HypothesisTesting-L_CFA2406-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2406-LM" href="HypothesisTesting-R_CFA2406.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2406-R-s02-EXH-1-1" href="images/CFA2406-R-s02-EXH-1-1.png" media-type="image/png"></item>
+      <item id="CFA2406-P-s01" href="CFA2406-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2406-A-s01" href="CFA2406-eorq-a.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2407-L" href="ParametricandNon-ParametricTestsofIndependence-L_CFA2407-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2407-LM" href="ParametricandNon-ParametricTestsofIndependence-R_CFA2407.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2407-R-s02-EXH-1-1" href="images/CFA2407-R-s02-EXH-1-1.png" media-type="image/png"></item>
+      <item id="CFA2407-R-s02-EXH-1-2" href="images/CFA2407-R-s02-EXH-1-2.png" media-type="image/png"></item>
+      <item id="CFA2407-R-s02-EXH-1-5" href="images/CFA2407-R-s02-EXH-1-5.png" media-type="image/png"></item>
+      <item id="CFA2407-R-s03-EXH-1-10" href="images/CFA2407-R-s03-EXH-1-10.png" media-type="image/png"></item>
+      <item id="CFA2407-P-s01" href="CFA2407-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2407-A-s01" href="CFA2407-eorq-a.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2408-L" href="SimpleLinearRegression-L_CFA2408-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2408-LM" href="SimpleLinearRegression-R_CFA2408.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2408-R-s02-EXH-1-3" href="images/CFA2408-R-s02-EXH-1-3.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s02-EXH-1-4" href="images/CFA2408-R-s02-EXH-1-4.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s02-EXH-1-5" href="images/CFA2408-R-s02-EXH-1-5.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-10" href="images/CFA2408-R-s03-EXH-1-10.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-11" href="images/CFA2408-R-s03-EXH-1-11.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-12" href="images/CFA2408-R-s03-EXH-1-12.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-13" href="images/CFA2408-R-s03-EXH-1-13.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-14" href="images/CFA2408-R-s03-EXH-1-14.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-15" href="images/CFA2408-R-s03-EXH-1-15.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-16" href="images/CFA2408-R-s03-EXH-1-16.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-17" href="images/CFA2408-R-s03-EXH-1-17.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s03-EXH-1-18" href="images/CFA2408-R-s03-EXH-1-18.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s04-EXH-1-19" href="images/CFA2408-R-s04-EXH-1-19.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s04-EXH-1-25" href="images/CFA2408-R-s04-EXH-1-25.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s04-EXH-1-31" href="images/CFA2408-R-s04-EXH-1-31.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s05-EXH-1-40" href="images/CFA2408-R-s05-EXH-1-40.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s05-EXH-1-41" href="images/CFA2408-R-s05-EXH-1-41.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s06-EXH-1-47" href="images/CFA2408-R-s06-EXH-1-47.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s06-EXH-1-48" href="images/CFA2408-R-s06-EXH-1-48.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s06-EXH-1-49" href="images/CFA2408-R-s06-EXH-1-49.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s06-EXH-1-50" href="images/CFA2408-R-s06-EXH-1-50.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s06-EXH-1-51" href="images/CFA2408-R-s06-EXH-1-51.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s06-EXH-1-52" href="images/CFA2408-R-s06-EXH-1-52.png" media-type="image/png"></item>
+      <item id="CFA2408-R-s06-EXH-1-53" href="images/CFA2408-R-s06-EXH-1-53.png" media-type="image/png"></item>
+      <item id="CFA2408-P-s01" href="CFA2408-eorq-q.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2408-A-s01" href="CFA2408-eorq-a.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+      <item id="CFA2409-L" href="IntroductiontoBigDataTechniques-L_CFA2409-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2409-LM" href="IntroductiontoBigDataTechniques-R_CFA2409.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2409-R-s02-EXH-1-1" href="images/CFA2409-R-s02-EXH-1-1.png" media-type="image/png"></item>
+      <item id="CFA2409-R-s04-EXH-1-3" href="images/CFA2409-R-s04-EXH-1-3.png" media-type="image/png"></item>
+      <item id="CFA2409-P-s01" href="CFA2409-eorq-q.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFA2409-A-s01" href="CFA2409-eorq-a.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFAAPPE-L" href="Appendices-L_CFAAPPE-L-s01.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFAAPPE-LM" href="Appendices-R_CFAAPPE.xhtml" media-type="application/xhtml+xml"></item>
+      <item id="CFAAPPE-1-Fa" href="images/CFAAPPE-1-Fa.png" media-type="image/png"></item>
+      <item id="CFAAPPE-1-Fb" href="images/CFAAPPE-1-Fb.png" media-type="image/png"></item>
+      <item id="CFAAPPE-1-Fc" href="images/CFAAPPE-1-Fc.png" media-type="image/png"></item>
+      <item id="CFAAPPE-1-Fd" href="images/CFAAPPE-1-Fd.png" media-type="image/png"></item>
+      <item id="CFAAPPE-1-Fe" href="images/CFAAPPE-1-Fe.png" media-type="image/png"></item>
+      <item id="CFAAPPE-1-Ff" href="images/CFAAPPE-1-Ff.png" media-type="image/png"></item>
+      <item id="CFAAPPE-1-Fg" href="images/CFAAPPE-1-Fg.png" media-type="image/png"></item>
+      <item id="CFAAPPE-1-Fh" href="images/CFAAPPE-1-Fh.png" media-type="image/png"></item>
+      <item id="CFAAPPE-1-Fi" href="images/CFAAPPE-1-Fi.png" media-type="image/png"></item>
+      <item id="glossary" href="glossary.xhtml" media-type="application/xhtml+xml" properties="mathml"></item>
+   </manifest>
+   <spine toc="ncx">
+      <itemref idref="cover"></itemref>
+      <itemref idref="title-page"></itemref>
+      <itemref idref="copyright-page"></itemref>
+      <itemref idref="accessibility-page"></itemref>
+      <itemref idref="nav"></itemref>
+      <itemref idref="htu-page"></itemref>
+      <itemref idref="CFA2401-T1"></itemref>
+      <itemref idref="CFA2401-L"></itemref>
+      <itemref idref="CFA2401-LM"></itemref>
+      <itemref idref="CFA2401-P-s01"></itemref>
+      <itemref idref="CFA2401-A-s01"></itemref>
+      <itemref idref="CFA2402-L"></itemref>
+      <itemref idref="CFA2402-LM"></itemref>
+      <itemref idref="CFA2402-P-s01"></itemref>
+      <itemref idref="CFA2402-A-s01"></itemref>
+      <itemref idref="CFA2463-L"></itemref>
+      <itemref idref="CFA2463-LM"></itemref>
+      <itemref idref="CFA2463-P-s01"></itemref>
+      <itemref idref="CFA2463-A-s01"></itemref>
+      <itemref idref="CFA2464-L"></itemref>
+      <itemref idref="CFA2464-LM"></itemref>
+      <itemref idref="CFA2464-P-s01"></itemref>
+      <itemref idref="CFA2464-A-s01"></itemref>
+      <itemref idref="CFA2403-L"></itemref>
+      <itemref idref="CFA2403-LM"></itemref>
+      <itemref idref="CFA2403-R"></itemref>
+      <itemref idref="CFA2403-P-s01"></itemref>
+      <itemref idref="CFA2403-A-s01"></itemref>
+      <itemref idref="CFA2404-L"></itemref>
+      <itemref idref="CFA2404-LM"></itemref>
+      <itemref idref="CFA2404-P-s01"></itemref>
+      <itemref idref="CFA2404-A-s01"></itemref>
+      <itemref idref="CFA2405-L"></itemref>
+      <itemref idref="CFA2405-LM"></itemref>
+      <itemref idref="CFA2405-P-s01"></itemref>
+      <itemref idref="CFA2405-A-s01"></itemref>
+      <itemref idref="CFA2406-L"></itemref>
+      <itemref idref="CFA2406-LM"></itemref>
+      <itemref idref="CFA2406-P-s01"></itemref>
+      <itemref idref="CFA2406-A-s01"></itemref>
+      <itemref idref="CFA2407-L"></itemref>
+      <itemref idref="CFA2407-LM"></itemref>
+      <itemref idref="CFA2407-P-s01"></itemref>
+      <itemref idref="CFA2407-A-s01"></itemref>
+      <itemref idref="CFA2408-L"></itemref>
+      <itemref idref="CFA2408-LM"></itemref>
+      <itemref idref="CFA2408-P-s01"></itemref>
+      <itemref idref="CFA2408-A-s01"></itemref>
+      <itemref idref="CFA2409-L"></itemref>
+      <itemref idref="CFA2409-LM"></itemref>
+      <itemref idref="CFA2409-P-s01"></itemref>
+      <itemref idref="CFA2409-A-s01"></itemref>
+      <itemref idref="CFAAPPE-L"></itemref>
+      <itemref idref="CFAAPPE-LM"></itemref>
+      <itemref idref="glossary"></itemref>
+   </spine>
+   <guide>
+      <reference type="toc" title="Table of Contents" href="nav.xhtml"></reference>
+   </guide>
+</package>

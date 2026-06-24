@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CFA Quiz Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ====== LOGIN OVERLAY ====== -->
+<div id="login-overlay" class="login-overlay">
+  <div class="login-card">
+    <div class="login-logo">CFA</div>
+    <h1>CFA Quiz Hub</h1>
+    <p class="login-subtitle">Enter your username to continue</p>
+    <input type="text" id="login-username" class="login-input" placeholder="Username" 
+           onkeydown="if(event.key==='Enter') doLogin()" autocomplete="off">
+    <button class="login-btn" onclick="doLogin()">Login →</button>
+    <p class="login-hint">Your progress will be saved automatically</p>
+  </div>
+</div>
+
+<!-- ====== MAIN APP ====== -->
+<div id="app" style="display:none;">
+
+  <!-- Top Navigation -->
+  <nav class="topbar">
+    <div class="nav-brand" onclick="navigate('dashboard')">
+      <span class="logo">CFA</span>
+      <span class="brand-text">Quiz Hub</span>
+    </div>
+    <div class="nav-links">
+      <a onclick="navigate('dashboard')" id="nav-dashboard">Dashboard</a>
+      <a onclick="navigate('modules')" id="nav-modules">Modules</a>
+      <a onclick="navigate('daily')" id="nav-daily">Daily</a>
+      <a onclick="navigate('wrongbook')" id="nav-wrongbook">Wrong Answers</a>
+    </div>
+    <div class="nav-user">
+      <span class="nav-user-name" id="nav-username"></span>
+      <button class="nav-logout-btn" onclick="doLogout()">Logout</button>
+    </div>
+  </nav>
+
+  <!-- Main Layout: Sidebar + Content -->
+  <div class="main-layout">
+
+    <!-- ====== AI SIDEBAR ====== -->
+    <aside class="ai-sidebar" id="ai-sidebar">
+      <div class="ai-sidebar-header">
+        <span class="ai-sidebar-title">AI Tutor</span>
+        <button class="ai-sidebar-toggle" onclick="toggleSidebar()" title="Collapse/Expand">☰</button>
+      </div>
+
+      <div class="ai-messages" id="ai-messages">
+        <div class="ai-welcome-msg">
+          <div class="ai-welcome-icon">🤖</div>
+          <p>Welcome to your AI Tutor!</p>
+          <p class="ai-welcome-hint">When viewing a question, click "Analyze" for a full breakdown with translation, knowledge points, and practice questions.</p>
+        </div>
+      </div>
+
+      <div class="ai-input-area">
+        <div class="ai-action-row">
+          <button class="ai-analyze-btn" id="ai-analyze-btn" onclick="aiAnalyzeCurrent()" disabled>
+            🔍 Analyze Current Question
+          </button>
+        </div>
+        <textarea id="ai-input" class="ai-textarea" placeholder="Ask a follow-up question..." rows="3"></textarea>
+        <button class="ai-send-btn" onclick="aiSend()">
+          Send →
+        </button>
+      </div>
+    </aside>
+    <div class="ai-sidebar-resizer" id="ai-sidebar-resizer"></div>
+
+    <!-- ====== CONTENT AREA ====== -->
+    <main id="content" class="content-area">
+
+      <!-- ====== DASHBOARD VIEW ====== -->
+      <section id="view-dashboard" class="view active">
+        <div class="hero">
+          <h1>CFA Level I Practice Hub</h1>
+          <p class="subtitle" id="hero-subtitle">Loading questions...</p>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-value" id="stat-total">0</div>
+            <div class="stat-label">Total Questions</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-answered">0</div>
+            <div class="stat-label">Questions Done</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-accuracy">0%</div>
+            <div class="stat-label">Accuracy</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-streak">0</div>
+            <div class="stat-label">Day Streak</div>
+          </div>
+        </div>
+
+        <!-- Resume last session -->
+        <div id="resume-card" class="resume-card" style="display:none;" onclick="resumeLastQuiz()">
+          <div class="resume-icon">📖</div>
+          <div class="resume-info">
+            <div class="resume-label">Continue where you left off</div>
+            <div class="resume-detail" id="resume-detail"></div>
+          </div>
+          <button class="resume-btn">Resume →</button>
+        </div>
+
+        <div class="action-grid">
+          <div class="action-card primary" onclick="navigate('modules')">
+            <div class="action-icon">📚</div>
+            <h2>Module practice</h2>
+            <p>Practice by volume and module. Get random questions with instant feedback and explanations.</p>
+            <span class="action-btn">Start Practicing →</span>
+          </div>
+
+          <div class="action-card gold" onclick="navigate('daily')">
+            <div class="action-icon">🎯</div>
+            <h2>Daily Challenge</h2>
+            <p id="daily-desc">10 random questions every day to keep your skills sharp.</p>
+            <span class="action-btn" id="daily-btn">Start Today's Challenge →</span>
+          </div>
+
+          <div class="action-card" onclick="navigate('wrongbook')">
+            <div class="action-icon">📝</div>
+            <h2>Wrong Answer Book</h2>
+            <p>Review and practice questions you've gotten wrong. Learn from your mistakes.</p>
+            <span class="action-btn" id="wrongbook-btn">Review Mistakes →</span>
+          </div>
+        </div>
+
+        <div class="volume-overview">
+          <h3>Question Bank Overview</h3>
+          <div class="volume-bars" id="volume-bars"></div>
+        </div>
+      </section>
+
+      <!-- ====== MODULE BROWSER VIEW ====== -->
+      <section id="view-modules" class="view">
+        <div class="page-header">
+          <button class="back-btn" onclick="goBack()">← Back</button>
+          <h1>Module Practice</h1>
+          <p>Select a volume, then choose a module to start practicing.</p>
+        </div>
+        <div id="volume-list"></div>
+      </section>
+
+      <!-- ====== QUIZ VIEW ====== -->
+      <section id="view-quiz" class="view">
+        <div class="quiz-header">
+          <button class="back-btn" onclick="quitQuiz()">← Quit</button>
+          <div class="quiz-progress-bar">
+            <div class="quiz-progress-fill" id="progress-fill"></div>
+          </div>
+          <span class="quiz-counter" id="quiz-counter">1 / 10</span>
+          <div id="quiz-navigator"></div>
+        </div>
+
+        <div class="quiz-card" id="quiz-card">
+          <!-- Question content injected by JS -->
+        </div>
+      </section>
+
+      <!-- ====== RESULTS VIEW ====== -->
+      <section id="view-results" class="view">
+        <div class="results-card">
+          <div class="score-circle" id="score-circle">
+            <span id="score-percent">0%</span>
+          </div>
+          <h1 id="score-title">Practice Complete!</h1>
+          <p id="score-detail" class="score-detail">You got 0 out of 0 correct.</p>
+
+          <div class="results-stats" id="results-stats"></div>
+
+          <div class="results-actions">
+            <button class="btn-primary" onclick="retryQuiz()">Retry</button>
+            <button class="btn-secondary" onclick="reviewWrong()">Review Wrong Answers</button>
+            <button class="btn-tertiary" onclick="goBack()">Back</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====== DAILY CHALLENGE VIEW ====== -->
+      <section id="view-daily" class="view">
+        <div class="page-header">
+          <button class="back-btn" onclick="goBack()">← Back</button>
+          <h1>Daily Challenge</h1>
+        </div>
+        <div class="daily-info-card" id="daily-info">
+          <!-- Daily challenge info -->
+        </div>
+      </section>
+
+      <!-- ====== WRONG ANSWER BOOK VIEW ====== -->
+      <section id="view-wrongbook" class="view">
+        <div class="page-header">
+          <button class="back-btn" onclick="goBack()">← Back</button>
+          <h1>Wrong Answer Book</h1>
+        </div>
+        <div id="wrongbook-content"></div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- Floating toggle for collapsed sidebar -->
+<button class="sidebar-collapsed-toggle" onclick="toggleSidebar()" title="Open AI Panel">🤖</button>
+
+<!-- KaTeX for LaTeX math rendering -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+
+<!-- Markdown renderer (GFM tables, etc.) -->
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

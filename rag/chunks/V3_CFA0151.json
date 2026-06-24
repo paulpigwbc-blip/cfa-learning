@@ -1,0 +1,1262 @@
+[
+  {
+    "text": "The previous learning module described issuers’ short-term investments and financing activities. In this module and the next, we turn our attention to issuers’ long-term investment and financing activities. First, we explore the various forms of capital investment and their purposes. We then discuss the investment decision-making process and compare analytical approaches employed in that process. In the third lesson, we describe principles of capital allocation and common pitfalls. While the goals of both capital allocation and estimating expected investment returns are to select the best choice among investment alternatives, a firm’s decision today may influence future investment decisions, resulting in so-called real options, which are discussed in the final lesson.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "investment decisions, resulting in so-called real options, which are discussed in the final lesson.\n\n[Figure: Learning Module Overview]\n\n• Companies make capital investments to maintain or expand operations. Capital investments can be grouped into four categories based on their risk and return characteristics: (1) going concern projects, (2) regulatory/compliance projects, (3) expansion projects, and (4) other.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": ") going concern projects, (2) regulatory/compliance projects, (3) expansion projects, and (4) other.\n\n• Capital allocation is a process undertaken by issuers’ management and board for evaluating investment opportunities based on their expected contribution to shareholder value, as well as other considerations, such as environmental, social, and governance (ESG) factors. Although some projects might look profitable on an accounting or standalone basis, they might be uneconomical compared to alternatives or from an overall strategic perspective. Such projects should not be pursued, and capital should instead be returned to shareholders.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ective. Such projects should not be pursued, and capital should instead be returned to shareholders.\n\n• Net present value (NPV) and internal rate of return (IRR) are two tools used to evaluate individual investment projects. NPV estimates the increase in firm value from a project, while IRR is an estimate of the rate of return on a project, subject to certain assumptions, which can be compared to a hurdle rate.\n\n• Unlike NPV and IRR, return on invested capital (ROIC) is a company-wide measure and can be calculated using data available to independent analysts. ROIC is the rate of return an issuer earns over a period across all investments and can be compared to an investor’s required rate of return. Like NPV and IRR, ROIC is subject to limitations and assumptions.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "nvestor’s required rate of return. Like NPV and IRR, ROIC is subject to limitations and assumptions.\n\n• Before investment projects are appraised on a quantitative basis, they should be modeled in accordance with certain principles, including measurement of cash flows on an after-tax basis, avoiding double counting, and including a project’s impact on the rest of the firm. Impacts can be positive, such as cost savings, or negative, such as the loss of sales from existing products.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "an be positive, such as cost savings, or negative, such as the loss of sales from existing products.\n\n• Apart from deviations from these principles, capital allocation is additionally prone to behavioral biases and cognitive errors. These pitfalls can be detected by a thorough analysis of a company’s financials on a historical and comparative basis, as well as an examination of corporate governance and management renumeration policies.\n\n• Real options are like financial options in that they provide a right, not an obligation, for management to alter different aspects of capital projects in the future. Those aspects include timing and size of a project, as well as flexibility with regard to future pricing policies or operating capacity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "e of a project, as well as flexibility with regard to future pricing policies or operating capacity.\n\n• The most common approach to evaluating projects with real options is to compare a project’s NPV before and after inclusion of an option’s value less the option’s cost. More advanced methods include decision trees and option pricing models, which require assumptions about the probability of future events.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• The following list contains either an example or an attribute of a capital investment project. Assign each item to either maintenance or growth.\n\n• Acquisition\n\n• Expand business scope\n\n• Research and development",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "to either maintenance or growth.\n\n• Acquisition\n\n• Expand business scope\n\n• Research and development\n\n• Replace outdated facilities\n\n• High-risk investment and uncertainty\n\n• Limited downside risk and uncertainty\n\n• Needed to meet safety, compliance, regulatory standards\n\n| Maintenance | Growth |\n| --- | --- |\n|  |  |\n|  |  |\n|  |  |\n|  |  |\n\nSolution:\n\n| Maintenance | Growth |\n| --- | --- |\n| Replace outdated facilities | Acquisition |\n| Needed to meet safety, compliance, regulatory standards | Expand business scope |\n| Limited downside risk and uncertainty | Research and development |\n|  | High-risk investment and uncertainty |\n\n• When calculating IRR, the interim cash flows are assumed to be reinvested and earn a rate of return rate that is:\n\n• lower than IRR.\n\n• the same as IRR.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "umed to be reinvested and earn a rate of return rate that is:\n\n• lower than IRR.\n\n• the same as IRR.\n\n• higher than IRR.\n\nSolution:\n\nB is correct. An important assumption of IRR is that it represents only the (geometric) rate of return on the investment if interim cash flows are reinvested at the IRR.\n\nA is incorrect because if reinvestment rates are lower compared to IRR, the rate of return on the investment will be lower than the IRR.\n\nC is incorrect because if reinvestment rates are higher compared to IRR, the rate of return on the investment will be higher than the IRR.\n\n• Complete the following sentences by filling in the blanks using the terms provided.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "han the IRR.\n\n• Complete the following sentences by filling in the blanks using the terms provided.\n\nWhen calculating ROIC, an independent analyst should add _________________ and _________________ to calculating average invested capital. ROIC, _________________ project NPV and IRR, can be calculated using data available to independent investment analysts.\n\n• like\n\n• unlike\n\n• equity\n\n• short-term assets\n\n• long-term assets\n\n• long-term liabilities\n\nSolution:\n\nWhen calculating ROIC, an independent analyst should add equity and long-term liabilities to calculate average invested capital. ROIC, unlike project NPV and IRR, can be calculated using data available to independent investment analysts.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "like project NPV and IRR, can be calculated using data available to independent investment analysts.\n\n• Explain why capital allocation decisions should not be based on accounting measures such as earnings per share (EPS).\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "on decisions should not be based on accounting measures such as earnings per share (EPS).\n\nSolution:\n\nCapital investments with a positive NPV can reduce rather than increase accounting measures in the near term, while cost cutting and share buybacks, in contrast, may have a positive effect on such measures. Basing investment decisions on short-term accounting numbers can lead a company to choose investments that are not in the long-run interests of its shareholders. Additionally, capital allocation should consider opportunity costs, such as by using a required rate of return for calculating NPV and an appropriate hurdle rate for an IRR. Accounting profits do not consider opportunity costs.\n\n• The annual report of company XYZ contains the following disclosures:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "consider opportunity costs.\n\n• The annual report of company XYZ contains the following disclosures:\n\n• Disclosure 1: “XYZ’s management compensation is based on exceeding a target EPS growth rate.”\n\n• Disclosure 2: “XYZ’s management does not change the required rate of return when evaluating capital projects based on whether they are financed by internal or external sources.”\n\n• Disclosure 3: “When evaluating investment projects, XYZ prepares cash-flow projections based on inflation-adjusted cash flows and discounts them using real rates.”\n\nWhich of the disclosed policies does not conform to best practices regarding capital allocation?\n\n• Disclosure 1\n\n• Disclosure 2\n\n• Disclosure 3\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "t practices regarding capital allocation?\n\n• Disclosure 1\n\n• Disclosure 2\n\n• Disclosure 3\n\nSolution:\n\nA is correct. Positive-NPV investment projects can reduce, rather than increase, EPS in the near term, even though they increase shareholder value. Management compensation should incorporate a longer-term perspective and a measure that better considers required rates of return, such as ROIC.\n\nB is incorrect because internally generated capital, such as cash flow from operations, is equity financing and it could be returned to equity investors as a dividend. Regardless of the financing source, management should use appropriate risk-adjusted required rates of return to evaluate capital investments.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 13,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ement should use appropriate risk-adjusted required rates of return to evaluate capital investments.\n\nC is incorrect because companies may perform analysis in either nominal or real terms, but the approach to cash flows and the discount rate should be consistent. That is, nominal cash flows should be discounted at a nominal discount rate, and real (inflation-adjusted) cash flows should be discounted at a real rate.\n\n• Explain what real options are and how they influence company value.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 14,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ed at a real rate.\n\n• Explain what real options are and how they influence company value.\n\nSolution:\n\nReal options are similar to financial options, except that they deal with real, instead of financial, assets. Real options grant companies the right to make a decision (but do not impose an obligation) in the future that alters the value of capital investment decisions made today. Real options, by providing future decision-making flexibility to companies, can be an important piece of the value in many capital investments.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 15,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe types of capital investments\nCapital investments, also referred to as capital projects, are investments with a life of one year or longer, which usually appear on the balance sheet as long-term assets. Like most assets, capital investments are initially recorded at cost. The expenditure is not recorded on the income statement; rather, a portion of the cost is recorded on the income statement periodically as a non-cash depreciation or amortization expense over the asset’s useful life. The result is that capital spending is “smoothed” over time and aligned with the inflow of benefits from the investment. On the statement of cash flows, cash capital spending is simply reported as incurred.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "he investment. On the statement of cash flows, cash capital spending is simply reported as incurred.\n\nIn subsequent periods, capital investment assets are presented on the balance sheet on a net basis: cost less accumulated depreciation or amortization. As depreciation or amortization is recorded over time and accumulates, this net value declines to zero or a salvage value. The process is illustrated in Exhibit 1 and will be covered in greater detail later in the curriculum.\n\n[Figure: Exhibit 1: Depreciation/Amortization of a Long-Term Asset]\n [Figure: 31 December 20X0 balance sheet followed by 20X1 income statement. This is followed by 31 December 20X1 Balance sheet, 20X2 Income statement and 31 December 20X2 Balance sheet.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "lowed by 31 December 20X1 Balance sheet, 20X2 Income statement and 31 December 20X2 Balance sheet.]\n\nExpand / Collapse Extended DescriptionDetails: 31 December 20X0 balance sheet, Assets include equipment, 120,000; less accumulated depreciation, 0. Net equipment, 120,000. 20X1 income statement, depreciation expense, 40,000. 31 December 20X1 Balance sheet, Assets include equipment, 120,000; less accumulated depreciation, 40,000. Net equipment, 80,000. 20X2 Income statement, Depreciation expense, 40,000. 31 December 20X2 Balance sheet, Assets include equipment, 120,000; less accumulated depreciation, 80,000. Net equipment, 40,000.A firm’s capital investment and allocation process are central to its success and therefore important for analysts to understand. Capital investments describe a company’s prospects best, providing insight into both the quality of management decisions and how the company creates value. Note that capital investments are not limited to property, equipment, and other tangible assets; increasingly, capital investments are in the form of digital capabilities and other intangible assets. Regardless of the nature of the asset, the principles in this learning module apply because we are focused on cash flows.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ure of the asset, the principles in this learning module apply because we are focused on cash flows.\n\nFour categories of capital investments and their potential uses are summarized in Exhibit 2. These investments usually link to the business model of the firm and reflect its strategic and competitive environment.\n\n[Figure: Exhibit 2: Types of Capital Projects]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "d reflect its strategic and competitive environment.\n\n[Figure: Exhibit 2: Types of Capital Projects]\n\n| Maintain Business | Grow Business |\n| --- | --- |\n| Going Concern (Maintenance) | Expansion of Existing Business |\n| Continue current operations Improve efficiency Risk management | Expand business size Expand business scope Research and development and acquisitions within core business Low to moderate risk |\n| Regulatory/Compliance | New Lines of Business and Other |\n| Usually imposed by a third party, laws, etc. Needed to meet safety, compliance, regulatory or supervisory standards | Research and development, investments, and acquisitions outside the firm’s current business Often high risk |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Going concern projects, often known as maintenance capital expenditures, are investments to continue the company’s current operations and maintain the existing size of the business. Common going concern projects include replacing assets nearing the end of their useful life, maintaining IT hardware and software, and continuous improvements of existing facilities. For example, a company might replace data center cooling units with newer, more efficient alternatives.",
+    "sectionPath": "Learning Outcome > 2.1. Going Concern Projects",
+    "chunkIndex": 21,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "example, a company might replace data center cooling units with newer, more efficient alternatives.\n\nThese maintenance projects are relatively easy for management to evaluate since they usually involve the replication of existing business operations. Projects aimed at improving efficiencies typically involve comparing the upfront cost to the expected periodic savings over time in the context of current operations. Typically, these projects are lower risk.",
+    "sectionPath": "Learning Outcome > 2.1. Going Concern Projects",
+    "chunkIndex": 22,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ic savings over time in the context of current operations. Typically, these projects are lower risk.\n\nTo fund these projects, managers (and debt investors who provide the financing) usually seek to match the term of incremental financing with the lifespan of new assets. For example, a utility company may issue a 30-year bond to finance replacement power generation equipment with an expected useful life of 30 years. This so-called match funding approach reduces financing risk, because funding long-term assets with shorter debt obligations introduces rollover risk, or uncertain financing cost or availability during the project before the capital investment reaches the end of its useful life. Similarly, a company that borrows for longer than necessary may either pay a higher long-term rate of interest or face the cost of buying back debt in the future that is no longer needed.",
+    "sectionPath": "Learning Outcome > 2.1. Going Concern Projects",
+    "chunkIndex": 23,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "g-term rate of interest or face the cost of buying back debt in the future that is no longer needed.\n\nIssuers are not required to disclose the amount of maintenance capital expenditures or the composition of total capital expenditures generally. Analysts often estimate that annual maintenance capital expenditure is equal to the amount of depreciation and amortization expense reported on the income statement. The accuracy of this estimate depends on how closely the expected useful life of assets approximates actual useful life and whether the historical cost of an asset approximates its replacement cost; both assumptions are likely to be more accurate for shorter-lived assets.",
+    "sectionPath": "Learning Outcome > 2.1. Going Concern Projects",
+    "chunkIndex": 24,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Unlike projects based on management discretion, regulatory compliance projects are required to meet rules and standards. For example, such projects may be driven by a new law to reduce pollution or financial regulations requiring banks to monitor and report transactions and balances to regulators.",
+    "sectionPath": "Learning Outcome > 2.2. Regulatory Compliance Projects",
+    "chunkIndex": 25,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "financial regulations requiring banks to monitor and report transactions and balances to regulators.\n\nRegulatory compliance projects often increase a firm’s expenses with no added revenue but are required to avoid fines and/or to continue operations. However, industry incumbents may find that such rules and standards serve as a barrier to industry entry and therefore increase or protect their profitability. Also, when firms work directly with regulators to develop these new standards, their timing and impact may be tailored to best suit an industry’s ability to adapt while continuing operations. Firms with greater financial flexibility may consider early adoption of new rules to reduce business uncertainty going forward and gain a competitive edge versus their peers. Moreover, such investments can attract new customers and are often considered to create a strategic advantage.",
+    "sectionPath": "Learning Outcome > 2.2. Regulatory Compliance Projects",
+    "chunkIndex": 26,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "such investments can attract new customers and are often considered to create a strategic advantage.\n\nAs standards evolve, firms must decide whether the returns on an underlying business remain attractive once additional regulatory costs are imposed. In some cases, firms may be able to pass some or all of the additional regulatory costs from these projects on to end users in the form of higher prices. In other cases, a firm may decide that a business no longer meets its minimum return requirement (once the costs of such projects are included) and it would be better off winding down or ceasing certain affected operations altogether.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.2. Regulatory Compliance Projects",
+    "chunkIndex": 27,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Danske Bank A/S (“Danske”), the largest financial institution in Denmark, is subject to a large anti-money-laundering investigation after a report from a whistle blower and audit letters from Group Internal Audit. Danske acknowledged in a press release that “major deficiencies in controls and governance made it possible to use Danske Bank’s branch in Estonia for criminal activities, such as money laundering.”",
+    "sectionPath": "Learning Outcome > 2.2. Regulatory Compliance Projects > Complying with Anti-Money-Laundering Regulations",
+    "chunkIndex": 28,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "possible to use Danske Bank’s branch in Estonia for criminal activities, such as money laundering.”\n\nThe examination of Danske’s anti-money-laundering policies resulted in the resignation of its CEO, the closure of the Estonian branch, and the arrests of multiple employees. Danske is also expected to pay fines of up to several billion dollars to financial regulators in the United States, Denmark, and other European countries. The scandal not only had an impact on Danske but also resulted in increasing penalties for money laundering in Denmark.\n\nWhile regulatory compliance projects can be costly, they can prevent scandals and losses from fines and legal proceedings that damage firms’ reputations.",
+    "sectionPath": "Learning Outcome > 2.2. Regulatory Compliance Projects > Complying with Anti-Money-Laundering Regulations",
+    "chunkIndex": 29,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "hey can prevent scandals and losses from fines and legal proceedings that damage firms’ reputations.\n\nBusinesses seeking to grow often engage in capital projects to increase the scale of existing business activities, expand their scope to new areas of operation, or enter new areas. These expansion projects typically involve greater uncertainty, time, and amounts of capital than going concern or regulatory compliance projects.",
+    "sectionPath": "Learning Outcome > 2.2. Regulatory Compliance Projects > Complying with Anti-Money-Laundering Regulations",
+    "chunkIndex": 30,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Capital projects aimed at increasing the size of a firm’s existing operations may introduce execution risks, such as sourcing additional inputs, addressing unforeseen production and distribution bottlenecks, or failing to budget for the cost of acquiring new customers. These risks are highest among firms in an early phase without established operations whose expansion projects are therefore usually largely financed by equity. More established firms also spend heavily on expansion projects. For example, pharmaceutical and energy exploration companies often invest over 10% of annual revenues in pursuit of new medications and energy reserves, respectively. Similarly, technology companies typically invest heavily in expansion projects initially to accelerate product development cycles, maintain competitiveness, acquire customers and clients, and stay ahead of rivals. Established firms with an existing track record of successful expansion are more often able to use debt financing for such capital projects given investor perception of lower associated risk.",
+    "sectionPath": "Learning Outcome > 2.3. Expansion of Existing Business",
+    "chunkIndex": 31,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "to use debt financing for such capital projects given investor perception of lower associated risk.\n\nCapital investments are also usually necessary if an established firm decides to extend its existing operations to adjacent products and services or expand to new regions or markets. The expansion of business scope may take advantage of existing capabilities to meet the needs of a different customer base. Unforeseen risks related to increasing scope include the added complexity of managing multiple business lines and facing new competitors. Investors and analysts often look to a firm’s competitive position and past performance by peers in executing similar strategies when gauging the likelihood of success.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.3. Expansion of Existing Business",
+    "chunkIndex": 32,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Sony Interactive Entertainment (“SIE”) is a global, leading video game and digital entertainment company owned by Japanese multinational conglomerate Sony. SIE conducts the research and development, production, and sales of both hardware and software for the PlayStation console.\n\nIn January 2022, SIE announced it would acquire Bungie Inc. (“Bungie”) for $3.6 billion. Bungie is a US-based independent videogame developer and long-time partner of SIE that has created some of the videogame industry’s most highly acclaimed franchises, including Halo, Myth, and Destiny.",
+    "sectionPath": "Learning Outcome > 2.3. Expansion of Existing Business > Sony Grows Gaming Business",
+    "chunkIndex": 33,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ome of the videogame industry’s most highly acclaimed franchises, including Halo, Myth, and Destiny.\n\nIn the press release, SIE summarized how the acquisition would expand its business: “This acquisition will give SIE access to Bungie’s world-class approach to live game services and technology expertise, furthering SIE’s vision to reach billions of players.”",
+    "sectionPath": "Learning Outcome > 2.3. Expansion of Existing Business > Sony Grows Gaming Business",
+    "chunkIndex": 34,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "A firm’s management may decide to invest in an activity completely outside or only minimally related to its existing business. Usually seen as a special situation offering unusual growth, investment, or innovation opportunities for a company’s business or business model, these projects are likely to be the riskiest capital investments.\n\nEither these projects will have characteristics of a startup, such as investing capital to explore a new technology or a business idea/model for sources of new business growth, or the company will acquire a firm in a new industry or sector. Important risks include the unforeseen challenges of an unfamiliar business and the risk of overpaying.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects",
+    "chunkIndex": 35,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Kirin Holding (“Kirin”) is an integrated beverage producer and the second largest brewer in Japan. Kirin’s top brands include both alcoholic beverages, such as Kirin Ichiban and Honkirin, and soft drinks, such as Kirin Gogo-no-Kocha and Nama-cha.\n\nIn September 2019, Kirin invested ¥129 billion to become a top shareholder of Fancl Corp. (“Fancl”), a Japanese cosmetics and dietary supplement maker. Fancl has more than 25 years of experience as a pioneer in the supplement market and is a market leader in foods with functional claims. Both companies want to combine their research and development capabilities with their strong brands to offer a wide range of products.",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects > Kirin Enters New Market",
+    "chunkIndex": 36,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ir research and development capabilities with their strong brands to offer a wide range of products.\n\nAnalysts should carefully examine issuers’ overall level and trend of expansion capital investment, as well as the segment and market if disclosed, to analyze growth prospects, management priorities, and the rates of return on investment relative to alternatives. The level and trend of expansion capital spending may be estimated by subtracting maintenance (often estimated using depreciation and amortization expense) from total capital expenditures.\n\n[Figure: Question Set]\n\n• Match the following examples of capital projects with type of the project.\n\n• Project 1: An office equipment producer decides to develop a new line of computer peripherals intended for gamers.",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects > Kirin Enters New Market",
+    "chunkIndex": 37,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "office equipment producer decides to develop a new line of computer peripherals intended for gamers.\n\n• Project 2: A tire producer decides to invest in solar panel production to benefit from government subsidies.\n\n• Project 3: A global bank migrates its on-site data storage to cloud computing data storage to improve its cost efficiency.\n\n• Project 4: A property management company undertakes a new capital project intended to install an advanced ventilation system in all its office buildings to meet stricter air pollution regulations.\n\n| Project Type | Capital Project |\n| --- | --- |\n| Expansion of existing business |  |\n| Going concern/maintenance |  |\n| Regulatory or compliance |  |\n| New lines of business and other |  |\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects > Kirin Enters New Market",
+    "chunkIndex": 38,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "n/maintenance |  |\n| Regulatory or compliance |  |\n| New lines of business and other |  |\n\nSolution:\n\n| Project Type | Capital Project |\n| --- | --- |\n| Expansion of existing business | Project 1, because it aims to increase the size of a firm’s existing operations and acquire new customers |\n| Going concern/maintenance | Project 3, which allows the bank to continue its current operations using more efficient technology |\n| Regulatory or compliance | Project 4, because unlike projects based on management discretion, this project is to comply with air pollution regulations. |\n| New lines of business and other | Project 2, which is an investment into a new market not related to the company’s existing business |\n\n• It is true that the capital allocation process:",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects > Kirin Enters New Market",
+    "chunkIndex": 39,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "not related to the company’s existing business |\n\n• It is true that the capital allocation process:\n\n• involves the use of significant proprietary, non-public information about a company.\n\n• aims at identifying projects with the highest absolute non-risk-adjusted rate of returns.\n\n• uses less information compared to the process used to construct investment management portfolios.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects > Kirin Enters New Market",
+    "chunkIndex": 40,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "s information compared to the process used to construct investment management portfolios.\n\nSolution:\n\nA is correct. The capital allocation process is the process used by a firm’s management and board to make capital investment based on both internal, non-public and public information. The process is substantially similar to those used by investors and analysts constructing investment management portfolios but occurs at a more granular level of detail and more in “real time” because insiders do not need to wait for quarterly earnings reports.\n\nB is incorrect because the capital allocation process is used by a firm’s management to deliver superior risk-adjusted returns, when compared to similarly risky investments.",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects > Kirin Enters New Market",
+    "chunkIndex": 41,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "management to deliver superior risk-adjusted returns, when compared to similarly risky investments.\n\nC is incorrect because the capital allocation process is more granular compared to the process used to construct investment management portfolios. The capital allocation process focuses on identifying profitable projects and utilizes proprietary information. The process used to construct investment portfolios involves public information and non-material, non-public information, often at the company and segment level.\n\n• What type of capital allocation project will most likely be implemented even if it has a negative estimated NPV?\n\n• New lines of business and other\n\n• Expansion of existing business\n\n• Regulatory or compliance\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects > Kirin Enters New Market",
+    "chunkIndex": 42,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "lines of business and other\n\n• Expansion of existing business\n\n• Regulatory or compliance\n\nSolution:\n\nC is correct. Regulatory compliance projects are required by third parties, such as government regulatory bodies, to meet rules and standards and to avoid fines or other legal consequences.\n\nA and B are incorrect because new lines of business and other as well as expansion of existing business projects are done at management’s discretion and would generally not be pursued if they were estimated to have a negative NPV.",
+    "sectionPath": "Learning Outcome > 2.4. New Lines of Business and Other Projects > Kirin Enters New Market",
+    "chunkIndex": 43,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the capital allocation process, calculate net present value (NPV), internal rate of return (IRR), and return on invested capital (ROIC), and contrast their use in capital allocation\nCapital allocation is the process used by a firm’s management and board to make capital investment and return decisions. Management seeks to deliver risk-adjusted returns greater than what investors could earn on similarly risky investments elsewhere. The process is substantially similar to those used by investors and analysts constructing investment management portfolios but occurs at a more granular level of detail. Rather than only investing in entire companies, issuers invest in projects and utilize significant proprietary, non-public information.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "e companies, issuers invest in projects and utilize significant proprietary, non-public information.\n\nInvestors and analysts must judge whether an issuer will manage capital wisely over the long term. To make that judgment, analysts should evaluate the issuer’s capital allocation process and its adherence to first principles and, most importantly, assess the issuer’s historical track record of capital allocation. The generic steps in the capital allocation process are shown in Exhibit 3.\n\n[Figure: Exhibit 3: Steps in the Capital Allocation Process]\n [Figure: A process. 1. Idea generation followed by 2. Investment analysis, 3. Planning and prioritization, and 4. Monitoring and post-investment review, which then follows back to 1. Idea generation.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "tion, and 4. Monitoring and post-investment review, which then follows back to 1. Idea generation.]\n\n• Idea generation: While ideas may originate from anywhere, it is important that management has a strong understanding of the competitive environment that the prospective investment is situated in, as well as the firm’s current operations, capabilities, and competitive position. Often, ideas come from managers engaged in the business and involve expanding scale and scope of existing activities or adjacent businesses. Executives may also engage external consultants for advice on idea generation. As will be discussed later, capital spending tends to be highly correlated from year to year, indicating that prior-period ideas and plans weigh heavily.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "be highly correlated from year to year, indicating that prior-period ideas and plans weigh heavily.\n\n• Investment analysis: Following the generation of investment ideas, managers forecast the amount, timing, duration, and volatility of an investment’s expected cash flows to estimate whether the investment is a wise use of capital.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "of an investment’s expected cash flows to estimate whether the investment is a wise use of capital.\n\n• Planning and prioritization: Management selects and prioritizes profitable investment opportunities that, when considered together, are the most value enhancing on a risk-adjusted return basis. Only investment candidates estimated to generate returns greater than investors’ opportunity cost (the returns they could earn elsewhere on similarly risky endeavors) should be pursued. Additionally, some projects that appear attractive in isolation may be less desirable when considered in the context of existing operations, other proposed projects, or constraints on financing.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "sidered in the context of existing operations, other proposed projects, or constraints on financing.\n\nWhen value-creative investment opportunities are exhausted, managers should return any remaining capital to shareholders. In this way, shareholders can redeploy that capital elsewhere to earn their required rate of return.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "In this way, shareholders can redeploy that capital elsewhere to earn their required rate of return.\n\n• Monitoring and post-investment review: This step involves monitoring the performance of the investment and related activities against projections and, often, making adjustments, such as increasing or decreasing investment levels (which will be discussed later as real options). This step is important for several reasons. First, it helps validate assumptions made in the capital allocation process, revealing systematic errors, such as overly optimistic forecasts. Second, it helps enforce discipline in business operations by focusing management attention on bringing performance into alignment with projections. Finally, it may produce ideas for future investments. Managers should seek to invest in profitable areas and scale down or dispose of assets in areas that generate suboptimal returns or may have greater value to other firms.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ispose of assets in areas that generate suboptimal returns or may have greater value to other firms.\n\nTwo of the most widely used analytical tools in the investment analysis step are net present value (NPV) and internal rate of return (IRR). These are applications of time-value-of-money concepts. While an independent investment analyst does not have access to the project-by-project information used by management in these calculations, an analyst should understand the rationale behind them, their strengths, and their limitations in practice (also, these tools are used elsewhere in investment management, which will be covered later in the curriculum). Analysts have access to highly aggregated consolidated financial statements, which they can use to calculate and analyze return on invested capital (ROIC), a useful aggregate, rather than project, return measure.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "The NPV of an investment is the present value (in currency terms) of expected future cash inflows less the investment’s costs (or cash outflows), as shown in Exhibit 4.\n\n[Figure: Exhibit 4: Net Present Value of a Capital Investment]\n [Figure: A timeline from t = 0 to t = T. At t = 0, CF sub 0, Upfront investment, cash outflow. There are cash inflows from CF sub 1 to CF sub 5. CF sub 5 occures at t = T.] \n\nExhibit 4 shows the simple case where a single investment (CF0 < 0) occurs at inception followed by cash inflows. We may solve for the NPV using Equation 1:\n\nEquation 1 \n\n $[(NPV=CF_0+(C F_1)/(( 1 + r )^1)+(C F_2)/(( 1 + r )^2)+...+(C F_T)/(( 1 + r )^T).); (); (NPV=∑_t = 0^T (C F_t)/(( 1 + r )^t),)]$ \n\nwhere\n\nCFt = After-tax cash flow at time t",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV)",
+    "chunkIndex": 52,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "r )^T).); (); (NPV=∑_t = 0^T (C F_t)/(( 1 + r )^t),)]$ \n\nwhere\n\nCFt = After-tax cash flow at time t\n\nr = Required rate of return—the rate of return that a corporate issuer’s investors could earn on a similarly risky investment\n\nThe calculation is illustrated in the following example.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV)",
+    "chunkIndex": 53,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Assume that Gerhardt Corporation is considering a capital investment of €50 million today that is expected to return after-tax cash flows of €16 million per year for the next four years plus another €20 million in Year 5. If the required rate of return is 10%, what is the NPV of this investment?\n\nSolution:\n\nUsing Equation 1, we may solve for the NPV as follows:\n\n $[(NPV=CF_0+(C F_1)/(( 1 + r )^1)+(C F_2)/(( 1 + r )^2)+...+(C F_T)/(( 1 + r )^T).); (); (NPV=−50+(16)/(( 1 + 0.10 )^1)+(16)/(( 1 + 0.10 )^2)+(16)/(( 1 + 0.10 )^3)+(16)/(( 1 + 0.10 )^4)+(20)/(( 1 + 0.10 )^5).); (); (NPV=−50+63.136=13.136.)]$",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV",
+    "chunkIndex": 54,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "(16)/(( 1 + 0.10 )^3)+(16)/(( 1 + 0.10 )^4)+(20)/(( 1 + 0.10 )^5).); (); (NPV=−50+63.136=13.136.)]$\n\nSince this investment may be acquired today at a cost of €50 million, the company exchanges €50 million today for an investment worth €63.136 million. The investment increases the present value of the firm’s wealth by a net amount of €13.136 million.\n\nThis can also be solved in Microsoft Excel or Google Sheets using the NPV function:\n\n=NPV(rate,value1,value2,…)\n\nwhere\n\nrate = Required rate of return\n\nvalue(s) = After-tax cash flows\n\nNote that the NPV function uses t = 1 for the first cash flow, not t = 0, and assumes cash flows are evenly spaced. Therefore, cash flows at t = 0 (in this case, –50) need to be subtracted or added outside the function. The proper argument here is",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV",
+    "chunkIndex": 55,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "(in this case, –50) need to be subtracted or added outside the function. The proper argument here is\n\n= NPV(0.10, 16, 16, 16, 16, 20) – 50\n\n= 13.136.\n\nBecause the NPV is the amount by which investors’ wealth increases from an investment, the NPV decision rule is as follows:",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV",
+    "chunkIndex": 56,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "amount by which investors’ wealth increases from an investment, the NPV decision rule is as follows:\n\n| Invest if | NPV ≥ 0. |\n| --- | --- |\n| Do not invest if | NPV < 0. |\nPositive-NPV investments increase the wealth of the shareholders, while a negative NPV reduces wealth. In the rare event that NPV is zero, a project could be accepted because it meets the required rate of return. However, because NPV analysis relies on estimated future cash flows, a zero-NPV project leaves no room for error. While the decision rule is straightforward, NPV is usually just one factor in capital allocation. There may be competing projects, intangible considerations, and so on, that factor into the decision. Therefore, NPV ≥ 0 can be viewed as a necessary but not sufficient condition for making an investment.",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV",
+    "chunkIndex": 57,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "erefore, NPV ≥ 0 can be viewed as a necessary but not sufficient condition for making an investment.\n\nMany investments have unconventional cash flow patterns in which outflows may occur not only at inception but also on future dates, as in Exhibit 5. An example of this is an investment in additional capacity at a later stage.\n\n[Figure: Exhibit 5: Unconventional Cash Flow Patterns]\n [Figure: A timeline from t = 0 to t = T. At t = 0, CF sub 0, cash outflow. At CF sub 1, cash outflow. At CF sub 2, cash inflow. At CF sub 3, cash outflow. At CF sub 4, cash inflow. At t = T, CF sub 5, cash inflow.]",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV",
+    "chunkIndex": 58,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "cash inflow. At CF sub 3, cash outflow. At CF sub 4, cash inflow. At t = T, CF sub 5, cash inflow.]\n\nAnalysis of these types of investments is best handled using spreadsheet software, such as Microsoft Excel and Google Sheets, manually, or using the XNPV function, which, unlike the NPV function, does not assume evenly spaced periods and allows the user to specify the timing of cash flows. This concept is illustrated in the following example.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV",
+    "chunkIndex": 59,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Assume that Gerhardt Corporation is considering a capital investment of €50 million today with the following estimated cash flow schedule over the next five years (all amounts in millions of euros).\n\n| t | 0 | 1 | 1.5 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Cash flow | –50 | 10 | -5 | 13 | 16 | 19 | 23 |\n\n• If the required rate of return is 10%, what is the NPV of this investment and should Gerhardt make the investment?\n\nSolution:\n\nUsing Equation 1, we may solve for the NPV as follows:\n\n $[(NPV=CF_0+(C F_1)/(( 1 + r )^1)+(C F_2)/(( 1 + r )^2)+...+(C F_T)/(( 1 + r )^T).); (NPV=−50+(10)/(( 1 + 0.10 )^1)+(− 5)/(( 1 + 0.10 )^1.5)+(13)/(( 1 + 0.10 )^2)+(16)/(( 1 + 0.10 )^3)+(19)/(( 1 + 0.10 )^4)); (+(23)/(( 1 + 0.10 )^5).); (NPV=4.78.)]$",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV II",
+    "chunkIndex": 60,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "+ 0.10 )^2)+(16)/(( 1 + 0.10 )^3)+(19)/(( 1 + 0.10 )^4)); (+(23)/(( 1 + 0.10 )^5).); (NPV=4.78.)]$\n\nSince the NPV ≥ 0, Gerhardt should make the investment.\n\nThis problem can also be solved in Microsoft Excel or Google Sheets using the XNPV function. The XNPV function syntax is as follows:\n\n=XNPV(rate,values,dates)\n\nwhere\n\nrate = Required rate of return\n\nvalues = After-tax cash flows at each date\n\ndates = Date of each after-tax cash flow (for a problem like this without exact dates, the dates are arbitrary; what matters is that they are accurately spaced)\n\nThe function is most clearly specified by referencing cash flow and date arrays that are aligned on a spreadsheet, as shown here:",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV II",
+    "chunkIndex": 61,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "pecified by referencing cash flow and date arrays that are aligned on a spreadsheet, as shown here:\n\n [Figure: Cash flow of company between years 2000 to2004  shown in an excel sheet. The required rate of return is 10 percent. The formula for N P V is shown.]",
+    "sectionPath": "Learning Outcome > 3.1. Net Present Value (NPV) > Gerhardt Corporation NPV II",
+    "chunkIndex": 62,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "The internal rate of return (IRR) is the discount rate that makes the net present value of an investment equal to zero, as shown in Equation 2:\n\nEquation 2 \n\n $∑_t = 0^T (C F_t)/((1 + I R R)^t) = 0.$ \n\nNote the similarity of the IRR calculation to Equation 1, which includes r (the required rate of return) in the denominator instead of IRR.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return",
+    "chunkIndex": 63,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Assume that Gerhardt Corporation is considering a capital investment of €50 million today that is expected to return after-tax cash flows of €16 million per year for the next four years plus another €20 million in Year 5. What is the IRR of this investment?\n\nSolution:\n\nRecall from Equation 1 that the NPV is\n\n $NPV = C F_0 + (C F_1)/(( 1 + r )^1) + (C F_2)/(( 1 + r )^2) + (C F_T)/(( 1 + r )^T)$ \n\nThe IRR is the discount rate, r, that makes the NPV equal to zero. In other words,\n\n $NPV= C F_0 + (C F_1)/(( 1 + r )^1) + (C F_2)/(( 1 + r )^2) + (C F_T)/(( 1 + r )^T)$ \n\n $0 = − 50 + (16)/(( 1 + IRR)^1) + (16)/(( 1 + IRR)^2) + (16)/(( 1 + IRR)^3) + (16)/(( 1 + IRR)^4) + (20)/(( 1 + IRR)^5)$",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR",
+    "chunkIndex": 64,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "+ IRR)^1) + (16)/(( 1 + IRR)^2) + (16)/(( 1 + IRR)^3) + (16)/(( 1 + IRR)^4) + (20)/(( 1 + IRR)^5)$\n\nBesides trial and error, the IRR function in Microsoft Excel and Google Sheets is a straightforward approach to solving this problem. The IRR function syntax is\n\n=IRR(values,[guess])\n\nwhere\n\nvalues = After-tax cash flows\n\n[guess] = An optional user-specified guess for the IRR (the default is 10%)\n\nImportantly, like the NPV function, the IRR function assumes that cash flows are received or paid at the end of period and that each period is evenly spaced. Unlike the NPV function, it does not assume that the first cash flow is at t = 1, so the argument here is simply\n\n = IRR (–50, 16, 16, 16, 16, 20)\n\n = 0.1952, or 19.52%.",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR",
+    "chunkIndex": 65,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "is at t = 1, so the argument here is simply\n\n = IRR (–50, 16, 16, 16, 16, 20)\n\n = 0.1952, or 19.52%.\n\nThe IRR decision rule is to invest if the IRR exceeds the required rate of return (r) for a capital investment:\n\n| Invest if | IRR ≥ r. |\n| --- | --- |\n| Do not invest if | IRR < r. |\nFor this reason, the required rate of return is often referred to as the hurdle rate. If the IRR is equal to r, the project is theoretically acceptable because it meets the required return with an NPV of zero. Since the IRR of 19.52% in our example exceeds the hurdle rate of 10%, Gerhardt should invest.",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR",
+    "chunkIndex": 66,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "zero. Since the IRR of 19.52% in our example exceeds the hurdle rate of 10%, Gerhardt should invest.\n\nAn important attribute of IRR is that it will only equal an investor’s (geometric) rate of return on an investment if interim cash flows are reinvested at the IRR; if reinvestment rates are in fact lower, the rate of return on the investment will be lower than the IRR and vice versa. The NPV calculation instead assumes interim cash flows are reinvested at r, the required rate of return, which is often more economically realistic. Reinvestment rates and the implications therein will be explored in depth later in the curriculum in fixed-income lessons.",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR",
+    "chunkIndex": 67,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "the implications therein will be explored in depth later in the curriculum in fixed-income lessons.\n\nFor an investment for which the assumptions of end-of-period, evenly spaced cash flows are inappropriate, the XIRR function in Microsoft Excel and Google Sheets is the proper tool, as in the following example.\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR",
+    "chunkIndex": 68,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Assume that Gerhardt Corporation is considering a capital investment of €50 million today with the following estimated cash flow schedule over the next five years (all amounts in millions of euros).\n\n| t | 0 | 1 | 2 | 2.5 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Cash flow | –50 | 0 | 1 | 3 | 16 | 20 | 25 |\nWhat is the IRR of this investment, and should Gerhardt make the investment if its required rate of return is 10%?\n\nSolution:\n\nThis problem can be solved in Microsoft Excel or Google Sheets using the XIRR function. The XIRR function syntax is as follows:\n\n=XIRR(values,dates,[guess])\n\nwhere\n\nvalues = After-tax cash flows at each date",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR III",
+    "chunkIndex": 69,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "yntax is as follows:\n\n=XIRR(values,dates,[guess])\n\nwhere\n\nvalues = After-tax cash flows at each date\n\ndates = Date of each after-tax cash flow (for a problem like this without exact dates, the dates are arbitrary; what matters is that they are accurately spaced)\n\n[guess] = An optional user-specified guess for the IRR (the default is 10%)\n\nThe function is most clearly specified by referencing cash flow and date arrays that are aligned on a spreadsheet, as shown here:\n\n [Figure: Cash flow of company between years 2000 to 2004  shown in an excel sheet showing an increase from negative 50 to 25. The formula for I R R is also given.] The IRR is 6.76%, which is below Gerhardt’s required rate of return of 10%, so it should not invest in this project.",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR III",
+    "chunkIndex": 70,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": ", which is below Gerhardt’s required rate of return of 10%, so it should not invest in this project.\n\nAn important limitation with IRR is that multiple IRRs exist if cash flow signs (+/–) change more than once. We can illustrate this with the following simple example:\n\n| Time | 0 | 1 | 2 |\n| --- | --- | --- | --- |\n| Cash flow | −1,000 | 5,000 | −6,000 |\nThe IRR for this investment satisfies this equation:\n\n $− 1,000 + (5,000)/((1 + IRR)^1) + (− 6,000)/((1 + IRR)^2) = 0.$ \n\nTwo values of IRR satisfy the equation: 100% and 200%, which are clearly quite different. In such cases, where cash flow signs change more than once, NPV should be used instead of IRR. Financial calculators and spreadsheet software will often misleadingly return a single IRR solution, defaulting to the lowest value.",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR III",
+    "chunkIndex": 71,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "sheet software will often misleadingly return a single IRR solution, defaulting to the lowest value.\n\n[Figure: Which to Use: NPV or IRR?]\nWhile NPV and IRR criteria usually indicate the same investment decision, in the case of mutually exclusive investment projects, a company could face a decision between one project with a larger NPV and another with a higher IRR. If the company can invest in only one project, which should it choose?\n\nThe correct choice is the project with the higher NPV. While NPV shows the firm’s wealth increase in currency terms from a capital investment, the IRR solely indicates a project’s rate of return (subject to the IRR reinvestment assumption) rather than its size or the period over which the IRR is earned.",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR III",
+    "chunkIndex": 72,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "to the IRR reinvestment assumption) rather than its size or the period over which the IRR is earned.\n\nMany practitioners find IRR easier to use than NPV. If the required return is 10%, for example, a project IRR of more than 10% is desirable, while an NPV amount in currency terms may be harder to interpret because the number needs to be in the context of firm size. As a practical matter, once a firm has the data to calculate the NPV, it is simple to also calculate the IRR. However, the most appropriate and theoretically sound criterion is the NPV.",
+    "sectionPath": "Learning Outcome > 3.2. Internal Rate of Return > Gerhardt Corporation IRR III",
+    "chunkIndex": 73,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Independent investment analysts do not have the necessary information to calculate or audit management’s calculations of project NPVs or IRRs. Analysts of listed companies have consolidated financial statements and, sometimes, segment-level information, all of which are highly aggregated and include cash flows associated with many projects. Return on invested capital, also known as return on capital employed (ROCE), is a profitability measure for the total capital that management has invested, shown as Equation 3. Typically, an annual after-tax profit measure is used, so ROIC is measured per year.\n\nEquation 3 \n\n $ROIC = (After ‐ tax operating profit_t)/(Average invested capital) = ((1 − Tax rate) × Operating profit_t)/(Average total LT liabilities and equity_t − 1 , t) .$",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital",
+    "chunkIndex": 74,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "tal) = ((1 − Tax rate) × Operating profit_t)/(Average total LT liabilities and equity_t − 1 , t) .$\n\nThe denominator is a measure of total capital investment, so working capital is not included. From the perspective of the balance sheet, invested capital includes the amounts in the red box:\n\n [Figure: The sources of capital are the short-term liabilities, long-term liabilities, and ownership capital or equity. The long-term liabilities and the equity form the invested capital. The uses of capital could be in the form of cash and short-term assets.] \n[Figure: Example 8]",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital",
+    "chunkIndex": 75,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Assume that a corporate issuer reported 24,395 in Year 2 after-tax operating profits and the following balance sheet information.\n\n| Assets: | End of Year 1 |  | End of Year 2 |\n| --- | --- | --- | --- |\n| Cash | 4,364 |  | 6,802 |\n| Short-term assets | 40,529 |  | 52,352 |\n| Long-term assets | 287,857 |  | 279,769 |\n| Total assets | 332,750 |  | 338,923 |\n\n| Liabilities and Equity: | End of Year 1 |  | End of Year 2 |\n| --- | --- | --- | --- |\n| Accounts payable | 35,221 |  | 50,766 |\n| Short-term debt | 21,142 |  | 5,877 |\n| Long-term debt | 112,257 |  | 106,597 |\n|  |  |  |  |\n| Share capital | 15,688 |  | 15,688 |\n| Retained earnings | 148,442 |  | 159,995 |\n| Total liabilities and equity | 332,750 |  | 338,923 |\n\n• Calculate ROIC for Year 2. \n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 76,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "|\n| Total liabilities and equity | 332,750 |  | 338,923 |\n\n• Calculate ROIC for Year 2. \n\nSolution:\n\n $ROIC = (After ‐ tax operating profit_t)/(Average LT liabilities and equity capital_t − 1 , t)$ \n\n $ROIC = (24,395)/(((112,257 + 15,688 + 148,442) + (106,597 + 15,688 + 159,995))/(2))$ \n\nROIC = 8.73%.\n\n• If an investor has a required rate of return of 10%, is this company a promising investment candidate?\n\nSolution:\n\nNo. Although the company is profitable, the company’s ROIC is below the investors’ required rate of return, so the investor should look to invest elsewhere. However, this is only a single historical year, and myriad other factors will have to be considered by the investor.\n\nROIC has several practical benefits:",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 77,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "riad other factors will have to be considered by the investor.\n\nROIC has several practical benefits:\n\n• Unlike project NPV and IRR, it can be calculated using data available to independent investment analysts.\n\n• Unlike such measures as operating profit or operating profit margin (operating profit as a percentage of sales), ROIC accounts for the capital needed to generate returns. The relationship between operating profit margin and ROIC can be illustrated by decomposing ROIC as follows:\n\n $ROIC = (After ‐ tax operating profit)/(Average invested capital)$ \n\n $ROIC = (After ‐ tax operating profit)/(Sales) × (Sales)/(Average invested capital)$",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 78,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "d capital)$ \n\n $ROIC = (After ‐ tax operating profit)/(Sales) × (Sales)/(Average invested capital)$\n\nThe term on the left is after-tax operating profit margin, and the term on the right is a measure of capital or asset turnover—how much in annual sales the company’s invested capital is generating. Therefore, there are two paths to a high or increasing ROIC: profit margin and turnover. A high-margin company can earn a low ROIC if turnover is low, and a low-margin company can earn an attractive ROIC if turnover is high.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 79,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "w ROIC if turnover is low, and a low-margin company can earn an attractive ROIC if turnover is high.\n\n• While NPV and IRR measures allow the comparison of individual projects within a firm, ROIC is an aggregate measure to gauge a firm’s ability to create value across all its investments. This is important because investors generally cannot invest in individual projects, only the company as a whole (some exceptions exist, such as leases and asset-backed securities, which will be discussed later in fixed-income modules).",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 80,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "such as leases and asset-backed securities, which will be discussed later in fixed-income modules).\n\n• ROIC can be compared to investors’ required rate of return. If an issuer’s ROIC is greater than the investors’ required rate of return over time, the issuer is creating value for investors. Conversely, if the ROIC is below the required rate of return, it is an indicator that investors would have been better off investing elsewhere; the issuer should take actions to improve turnover or profit margins, dispose of investments in underperforming areas, return capital, or seek alternative areas of investment with greater returns.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 81,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "underperforming areas, return capital, or seek alternative areas of investment with greater returns.\n\n• Since ROIC measures the returns that an issuer earns on investing both debt and equity, it should be compared to a required rate of return for both its debt and equity investors. As discussed in prior lessons, equity is riskier than debt and therefore has a higher required return, so using solely a required return for equity investors would be an overestimate. In the next module, we will calculate a blended required rate of return as part of a broader discussion of financing.\n\nROIC does have limitations and shortcomings:",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 82,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "f return as part of a broader discussion of financing.\n\nROIC does have limitations and shortcomings:\n\n• ROIC, unlike NPV and IRR, is an accounting, not cash-based, measure. Operating profit and cash flows can differ materially, owing to the recognition of certain items and the difference between depreciation and capital expenditures.\n\n• ROIC is backward looking and can be volatile from year to year based on investment activity and business conditions, so examining trends and rates of change is essential. Profitable investments can sometimes take years to earn competitive returns.\n\n• As a highly aggregated measure, ROIC may mask profitable or unprofitable areas of the issuer.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 83,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ns.\n\n• As a highly aggregated measure, ROIC may mask profitable or unprofitable areas of the issuer.\n\nAnalysts should also be aware that there is less consensus on the measurement of ROIC than such measures as operating profit margin, particularly the denominator. Many practitioners, for example, subtract some or all intangible assets and “excess” cash from the denominator and may exclude certain long-term liabilities, such as pension and deferred tax liabilities that are not considered “invested capital.” Additional calculation issues, which will be addressed later in the curriculum, include treatments of “non-recurring” expenses, leased assets, and equity from non-controlling interests.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 84,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "curring” expenses, leased assets, and equity from non-controlling interests.\n\n[Figure: Question Set]\n\n• True or false. During the planning and prioritization step in the capital allocation process, a firm’s management should accept any investment project with an estimated positive NPV.\n\nSolution:\n\nFalse. Some projects that appear attractive in isolation may be less desirable when considered in the context of existing operations, other proposed projects, ESG factors, or financing constraints.\n\n• Which step in the capital allocation process most likely involves the calculation of NPV and IRR?\n\n• Idea generation\n\n• Investment analysis\n\n• Planning and prioritization\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 85,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "of NPV and IRR?\n\n• Idea generation\n\n• Investment analysis\n\n• Planning and prioritization\n\nSolution:\n\nB is correct. The investment analysis step involves forecasting the amount, timing, duration, and volatility of an investment’s expected cash flows and subsequently using NPV and IRR to determine whether the investment will be a wise use of capital.\n\nA is incorrect because during the idea generation step, management gathers ideas and chooses the most promising ones for further analysis. However, in this early phase, no forecasts or profitability analysis involving NPV or IRR is conducted.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 86,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ever, in this early phase, no forecasts or profitability analysis involving NPV or IRR is conducted.\n\nC is incorrect because during the planning and prioritization step, management selects and prioritizes profitable investment opportunities that, when considered together, are the most value enhancing on a risk-adjusted return basis. This step occurs after NPV and IRR analysis.\n\n• Which of the following relationships is true?\n\n• If IRR > Required rate of return, then NPV < 0.\n\n• If IRR = Required rate of return, then NPV = 0.\n\n• Required rate of return = Risk-free rate.\n\nSolution:\n\nB is correct. IRR is the required rate of return that makes an investment’s NPV equal to zero.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 87,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ion:\n\nB is correct. IRR is the required rate of return that makes an investment’s NPV equal to zero.\n\nA is incorrect because IRR is the required rate of return for which NPV = 0. If IRR is greater than the required rate of return, then NPV of cash flows discounted at the required rate of return will be greater than zero, not less than zero.\n\nC is incorrect because when calculating NPV, expected cash flows should be discounted at the required rate of return to reflect investors’ opportunity cost for similarly risky projects, not a rate that ignores risk.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 88,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "n to reflect investors’ opportunity cost for similarly risky projects, not a rate that ignores risk.\n\n• A company is considering undertaking a new capital investment project that is expected to cost $33 million. The after-tax cash-flow projection for the next four years is shown below. Calculate NPV and IRR assuming a required rate of return of 7.5%.\n\n| Year | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| Cash flow | 0 | 16 | 24 | 7 |\nSolution:\n\nTo calculate NPV, we use the following equation:\n\n $NPV = C F_0 + (C F_1)/(( 1 + r )^1) + (C F_2)/(( 1 + r )^2) + ... + (C F_T)/(( 1 + r )^T) .$ \n\n $NPV = − 33 + (0)/(( 1 + 0.075 )^1) + (16)/(( 1 + 0.075 )^2) + (24)/(( 1 + 0.075 )^3) + (7)/(( 1 + 0.075 )^4) .$  . \n\nNPV = $5.41 million.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 89,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "(16)/(( 1 + 0.075 )^2) + (24)/(( 1 + 0.075 )^3) + (7)/(( 1 + 0.075 )^4) .$  . \n\nNPV = $5.41 million.\n\nUsing the same equation, we can also solve for IRR by assuming that NPV = 0.\n\n $0 = − 33 + (0)/(( 1 + IRR )^1) + (16)/(( 1 + IRR )^2) + (24)/(( 1 + IRR )^3) + (7)/(( 1 + IRR )^4) .$ \n\nIRR = 13.57%.\n\n• Based on the information below, calculate ROIC for year 20X2. Values in each column are as of the end of the period. Assume operating profit of 3,890 and a tax rate of 17% in Year 20X2.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 90,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "e as of the end of the period. Assume operating profit of 3,890 and a tax rate of 17% in Year 20X2.\n\n| Balance Sheet |\n| --- |\n| Assets: | 20X1 |  | 20X2 |\n| Cash | 490 |  | 700 |\n| Short-term assets | 10,520 |  | 11,790 |\n| Long-term assets | 22,400 |  | 23,740 |\n| Total assets | 33,410 |  | 36,230 |\n| Liabilities and equity: |  |  |  |\n| Accounts payable | 5,970 |  | 6,620 |\n| Short-term debt | 2,470 |  | 2,840 |\n| Long-term debt | 9,880 |  | 10,550 |\n|  |  |  |  |\n| Share capital | 15,090 |  | 16,220 |\n| Total liabilities and equity | 33,410 |  | 36,230 |\nSolution:\n\nROIC can be calculated using the following formula:\n\n $ROIC = ((1 − Tax rate) × Operating profit_t)/(Average LT liabilities and equity_t − 1 , t) .$ \n\n $ROIC = ((1 − 0.17) × 3,890)/((9,880 + 15,090 + 10,550 + 16,220) / 2) .$",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 91,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "nd equity_t − 1 , t) .$ \n\n $ROIC = ((1 − 0.17) × 3,890)/((9,880 + 15,090 + 10,550 + 16,220) / 2) .$\n\nROIC = 12.48%.\n\n• Complete the sentences by filling in the blanks using the following terms. Note that each term can be used more than once.\n\n• equity\n\n• profit margin\n\n• asset turnover\n\n• long-term liabilities\n\n• average invested capital\n\nROIC can be increased by increasing ______ or ______. A high-______company can earn a low ROIC if ______ is low, and a low-______ company can earn a high ROIC if ______ is high.\n\nSolution:\n\nROIC can be increased by increasing profit margin or asset turnover. A high-profit margin company can earn a low ROIC if asset turnover is low, and a low-profit margin company can earn a high ROIC if asset turnover is high.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 92,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "set turnover is low, and a low-profit margin company can earn a high ROIC if asset turnover is high.\n\n• Explain why a government-owned company may have a low required rate of return compared to a small technology company.\n\nSolution:\n\nThe required rate of return is the discount rate that investors require given the riskiness of the project or company and the rate of return available on other similarly risky investments. Considering the business risk of both companies, a government-owned company can be perceived as a lower-risk issuer compared to a small technology company. Consequently, investors would require less compensation for risk.",
+    "sectionPath": "Learning Outcome > 3.3. Return on Invested Capital > Return on Invested Capital",
+    "chunkIndex": 93,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe principles of capital allocation and common capital allocation pitfalls",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 94,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "While the analytical tools and investment decision criteria introduced in the prior lesson are quantitative and straightforward, there is considerable latitude for errors and misjudgment. To improve the decision-making process, key principles should be followed when using these tools.\n\n• After-tax cash flows: Managers should evaluate capital allocation decisions based on after-tax cash flows rather than other profit- or accounting-based measures. Managers must reflect the impact of taxation on a project’s expected cash flows, specifically the tax benefits derived from non-cash deductions, such as depreciation and amortization.",
+    "sectionPath": "Learning Outcome > 4.1. Capital Allocation Principles",
+    "chunkIndex": 95,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ecifically the tax benefits derived from non-cash deductions, such as depreciation and amortization.\n\n• Incremental cash flows only but examine broadly: Capital allocation analysis should ignore sunk costs, or those expenses that have already been incurred (or written off), and include only incremental cash flows associated with a new investment as compared to without it. However, capital investments often have an impact on the rest of the firm, which may be positive or negative. A positive effect might include cost savings with business activities that directly result from making the investment, while a negative effect might be the loss of sales from a similar product. Both are incremental cash flows, so they should be included in the analysis.",
+    "sectionPath": "Learning Outcome > 4.1. Capital Allocation Principles",
+    "chunkIndex": 96,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "from a similar product. Both are incremental cash flows, so they should be included in the analysis.\n\n• Timing of cash flows: The forecasted timing, duration, volatility, and change in the possible direction of the expected cash flows must be considered for a capital investment. Notice how the NPV and IRR can change when cash flows are moved from one period to another.",
+    "sectionPath": "Learning Outcome > 4.1. Capital Allocation Principles",
+    "chunkIndex": 97,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Despite adhering to the principles, capital allocation is challenging for most firms. We divide common capital allocation pitfalls into cognitive errors and behavioral biases. Cognitive errors include calculation and other mistakes, while behavioral biases include errors in judgment and blind spots.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls",
+    "chunkIndex": 98,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "• Internal forecasting errors: Management may make errors in their forecasts, which may be difficult to impossible for external analysts to identify. However, if significant enough, the incorrect or flawed analysis will ultimately manifest itself in failed, or underperforming, investments. Forecasting errors include incorrect cost or required rates of return inputs. For example, overhead costs such as management time, information technology support, financial systems, can be challenging to estimate. Finally, companies often fail to incorporate competitor responses into the analysis of a planned investment.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.1. Cognitive Errors in Capital Allocation",
+    "chunkIndex": 99,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "companies often fail to incorporate competitor responses into the analysis of a planned investment.\n\n• Ignoring costs of internal financing: The primary source of financing for investments by large corporate issuers is cash flows from operations (i.e., not borrowing or issuing shares). Many management teams behave as if these internally generated funds are “free” but scarce and allocate them according to a budget that is closely tied to prior-period amounts. External financing from debt or equity issuance, however, is treated differently: It is used less often, typically only for larger investments, such as acquisitions, and treated as “expensive.” This is flawed logic. Internally generated capital, such as cash flow from operations, is equity financing because it could be returned to equity investors as a dividend. While it is not raised from equity investors by issuing shares, it is withheld from them, incurring their opportunity cost nonetheless. Regardless of financing source, management should use appropriate risk-adjusted required rates of return to evaluate capital investments; those funded by internally generated funds do not automatically get a lower r.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.1. Cognitive Errors in Capital Allocation",
+    "chunkIndex": 100,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "capital investments; those funded by internally generated funds do not automatically get a lower r.\n\nThis error is hard to detect and isolate from other errors and biases, but analysts should inquire about management’s capital allocation process and how the source of financing influences investment decisions. If a company has an aversion to raising external capital and to returning capital, management may potentially be affected by this.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.1. Cognitive Errors in Capital Allocation",
+    "chunkIndex": 101,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "o raising external capital and to returning capital, management may potentially be affected by this.\n\n• Inconsistent treatment of, or ignoring, inflation: Inflation affects capital allocation in several ways. The first is whether the investment analysis is done in nominal or in real terms. Nominal cash flows include inflation effects, whereas real cash flows are adjusted downward to remove the effect of inflation (or adjusted upward to remove the effect of deflation). Companies may perform analysis in either nominal or real terms, but the approach to cash flows and discount rate should be consistent. That is, nominal cash flows should be discounted at a nominal discount rate, and real cash flows should be discounted at a real rate.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.1. Cognitive Errors in Capital Allocation",
+    "chunkIndex": 102,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "d be discounted at a nominal discount rate, and real cash flows should be discounted at a real rate.\n\nInvestment analysis embeds, explicitly or implicitly, expectations for inflation, which probably does not affect all unit prices and unit costs uniformly. For example, rising oil prices are obviously beneficial for oil producers, which sell their product at a higher price. However, rising oil prices over longer time periods can be associated with rising production and capital costs, eroding some of the benefit. Second, many oil companies also own refining and chemical businesses, for which crude oil is the main input. Profitability of those businesses tends to decline as crude prices rise. If actual inflation differs from expected inflation, after-tax cash flows will be better or worse than expected depending on how specific sales outputs or cost inputs are affected.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.1. Cognitive Errors in Capital Allocation",
+    "chunkIndex": 103,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "• Inertia: In a study of more than 1,600 US listed companies, researchers from McKinsey found a 0.92 correlation between levels of capital investment in a business segment or unit from one year to the next.1 This is the result of management anchoring capital investment budgets to prior-year amounts. Analysts identify this bias by examining the level of capital investment in total, by segment, or by business line, if disclosed, and comparing it to the prior year and the return on investment. If capital investment each year is static or rising despite falling returns on investment, analyst should question the issuer’s justification for a capital investment and whether management should consider alternative uses.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 104,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "er’s justification for a capital investment and whether management should consider alternative uses.\n\n• Basing investment decisions on accounting measures, such as EPS: Managers often have an incentive to increase accounting measures, such as earnings per share, net income, or return on equity. Many capital investments, even those with high NPVs, can reduce rather than increase these accounting results in the near term, while cost cutting and share buybacks, in contrast, may have a positive effect on such measures. Paying too much attention to short-run accounting numbers can lead a company to choose investments that are not in the long-run interests of its shareholders. Analysts may observe this behavior first by examining the direct financial incentives of management based on the structure and composition of their compensation. Second, analysts can compare the level of capital spending to historical and peer levels to judge whether management has prioritized shorter-term, accounting-based measures. That said, lower capital investment may be a sign of limited investment opportunities, in which case allocating capital to alternative uses is a wise decision.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 105,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "d investment opportunities, in which case allocating capital to alternative uses is a wise decision.\n\n• Pet project bias: Projects that receive preferential treatment, or so-called pet projects, are sometimes selected without thorough capital allocation analysis. In other cases, such analysis is conducted but overly optimistic projections are used to inflate the pet project’s profitability. Identifying pet projects is difficult, because financial statements are usually aggregated and such projects may not meet the threshold of materiality. Instead, analysts should evaluate the corporate governance structure for warning signs that increase the chances of misallocation of capital: controlled companies or significant ownership concentration by a single individual or group, weak oversight by the board of directors, and executive compensation that is not aligned with stakeholders’ interests.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 106,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "the board of directors, and executive compensation that is not aligned with stakeholders’ interests.\n\n• Failure to consider investment alternatives or alternative scenarios: While investment idea generation is the first step in the capital allocation process, many viable alternatives are never even considered at some companies. Firms also often fail to consider different outcomes, which can and should be incorporated through breakeven, scenario, and simulation analyses. This error may stem from limited capital investment experience, such as not making divestitures or acquisitions, or no experience with a failed investment. While failure is obviously undesirable, the lack of failure over time may reflect a management team that is not taking enough risk.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 107,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "lure over time may reflect a management team that is not taking enough risk.\n\n[Figure: Question Set]\n\n• True or false: Investment projects funded using internally generated funds (e.g., cash flow from operations) should be evaluated using a lower required rate of return as compared to projects funded using debt or share issuance.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 108,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ower required rate of return as compared to projects funded using debt or share issuance.\n\nSolution:\n\nFalse. Ignoring the cost of internal financing is a common cognitive error. Internally generated capital, such as cash flow from operations, is equity financing because it could be returned to equity investors as a dividend or share repurchase. While internally generated capital is not raised from equity investors by issuing shares, it is withheld from them, therefore incurring their opportunity cost. Regardless of financing source, management should use an appropriate risk-adjusted required rate of return to evaluate capital investments.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 109,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ent should use an appropriate risk-adjusted required rate of return to evaluate capital investments.\n\n• Alexandra Tolonen, an investment analyst, prepares forecasts for expansion of a car battery plant and wants to consider the effect of rising lithium carbonate prices. Tolonen adjusts future after-tax cashflows downward to remove the effects of an expected lithium carbonate price increase of 5% and uses real discount rates to calculate the project’s NPV. In the second year of the project, the actual lithium carbonate price increased by 10%.\n\nTrue or false. Given that Tolonen has used inflation-adjusted cash flows and discount rates, the rise in lithium carbonate prices will not impact the project’s profitability.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 110,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "rates, the rise in lithium carbonate prices will not impact the project’s profitability.\n\nSolution:\n\nFalse. Even though Tolonen was consistent in using real cash flows and real rates while preparing the forecast, this fact does not make the project immune to changes in inflation. If actual inflation differs from expected inflation, after-tax cash flows will be better or worse than expected, depending on how specific cost inputs are affected.\n\n• An analyst is analyzing company XYZ and has gathered annual invested capital and ROIC for each of the three XYZ business segments.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 111,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "y XYZ and has gathered annual invested capital and ROIC for each of the three XYZ business segments.\n\n| Segment |  | Capital Expenditures ($ m) |  | ROIC |\n| --- | --- | --- | --- | --- |\n| 20X0 | 20X1 | 20X2 | 20X0 | 20X1 | 20X2 |\n| A |  | 264 | 282 | 303 |  | 7.50% | 7.10% | 6.80% |\n| B |  | 297 | 318 | 340 |  | 10.00% | 8.90% | 7.10% |\n| C |  | 211 | 226 | 242 |  | 6.90% | 7.80% | 9.00% |\nBased on the information provided, XYZ’s management is most likely prone to which of the following biases?\n\n• Inertia\n\n• Sunk cost\n\n• Pet project\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 112,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ost likely prone to which of the following biases?\n\n• Inertia\n\n• Sunk cost\n\n• Pet project\n\nSolution:\n\nA is correct. Inertia can be identified by examining the level of capital investment in total, by segment, or by business line, if disclosed, and comparing it to the prior year and the return on investment. If capital investment each year is static or rising despite falling returns on investment, the analyst should question the issuer’s justification for a capital investment and whether management should consider alternative uses. In the case of XYZ, we can observe that for segments A and B, ROIC is decreasing, but both segments are getting a higher capital allocation each year.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 113,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ts A and B, ROIC is decreasing, but both segments are getting a higher capital allocation each year.\n\nB is incorrect because sunk cost is related to the capital allocation process in determining a potential project’s profitability. Sunk costs, or those expenses that have already been incurred, should be ignored when evaluating potential projects.\n\nC is incorrect because a detailed view of individual investment projects undertaken by XYZ’s management is not provided. Identifying pet projects from outside the firm is difficult, because financial statements are aggregated and such projects may not meet the threshold of materiality.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 114,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "use financial statements are aggregated and such projects may not meet the threshold of materiality.\n\n• Bradshaw, a financial analyst, prepares a forecast of future expected gross (pre-tax) cash flows for an investment project. Bradshaw also forecasts future depreciation related to that project and assumes a required rate of return 6%. Based on the information provided and a tax rate of 18%, calculate the NPV of the project. In this jurisdiction, depreciation is not deductible for taxes.\n\n| Cash Flow and Depreciation Forecast |\n| --- |\n| Time | 0 | 1 | 2 | 3 |\n| Gross cash flow | –7.50 | 4.50 | 4.50 | 6.00 |\n| Depreciation | 0.00 | –1.00 | –1.00 | –1.00 |\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 115,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "s cash flow | –7.50 | 4.50 | 4.50 | 6.00 |\n| Depreciation | 0.00 | –1.00 | –1.00 | –1.00 |\nSolution:\n\nTo calculate NPV for this project, Bradshaw should first calculate after-tax cash flows and consider depreciation only to the extent that it is tax deductible and reduces taxes, because it is non-cash. After-tax cash flows can be calculated by applying the following formula to all cash flows to be received in the future.\n\n $After ‐ tax cash flow_t = Gross cash flow_t × (1 − Tax rate) .$ \n\n| After-Tax Cash Flow Forecast |\n| --- |\n| Time | 0 | 1 | 2 | 3 |\n| After-tax cash flow | –7.50 | 3.69 | 3.69 | 4.92 |\nThe calculation of NPV is follows:\n\n $NPV = − 7.5 + (3.69)/(( 1 + 0.06 )^1) + (3.69)/(( 1 + 0.06 )^2) + (4.92)/(( 1 + 0.06 )^3) .$ \n\n $NPV = 3.396$",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 116,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "5 + (3.69)/(( 1 + 0.06 )^1) + (3.69)/(( 1 + 0.06 )^2) + (4.92)/(( 1 + 0.06 )^3) .$ \n\n $NPV = 3.396$\n\n• Explain why some managers might reject projects that significantly increase shareholder value (i.e., have a high NPV).\n\nSolution:\n\nManagers may have an incentive to increase accounting profitability measures, such as earnings per share, net income, or return on equity. Many capital investments, even those with high NPVs, can reduce rather than increase these measures in the near term, while cost cutting and share buybacks, in contrast, may have a positive effect on such measures. If this incentive is strong enough, management may forgo high-NPV projects in favor of actions that increase near-term earnings per share.",
+    "sectionPath": "Learning Outcome > 4.2. Capital Allocation Pitfalls > 4.2.2. Behavioral Biases in Capital Allocation",
+    "chunkIndex": 117,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 118,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe types of real options relevant to capital investments\nThe capital allocation process described earlier implied that firms make all capital investment decisions for a project at inception, maintaining one course of action throughout the life of a project. In practice, firms often have alternatives, known as real options, that can alter the value of capital investments. That is, some capital investment decisions are in fact a series of decisions; some are taken today, while others can be postponed and will be based on future economic events or information. Similar to financial options, such as derivatives, real options grant a firm the right, but not the obligation, to take an action in the future. A company should only pursue (or exercise) a real option if it is value enhancing.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 119,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "on in the future. A company should only pursue (or exercise) a real option if it is value enhancing.\n\nJust as the value of a financial option depends on the future value of an underlying asset, real options are contingent on future events for a company. Real options offer flexibility to companies that can greatly enhance the NPV of companies’ capital investments in one or more of the following forms:\n\n• Timing option: Instead of investing now, the company can choose to delay its investing decision. In doing so, companies forgo near-term returns and hope to obtain improved information for the NPV of projects selected. Investments may be sequenced over time, so that investing in a project creates the option to make future investments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 120,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "e sequenced over time, so that investing in a project creates the option to make future investments.\n\n• Sizing option: An abandonment option allows a company to abandon the investment after it is undertaken if the financial results are disappointing. At some future date, if the cash flow from abandoning an investment exceeds the present value of the cash flows from continuing the investment, the company should exercise the abandonment option. Conversely, if the company can make additional investments when future financial results are strong, the company has a growth option, or expansion option.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 121,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ents when future financial results are strong, the company has a growth option, or expansion option.\n\n• Flexibility option: Companies may also benefit from operational flexibility other than abandonment or expansion once an investment is complete. For example, suppose a firm finds that demand for a product or service exceeds capacity. Management may be able to exercise a price-setting option. By increasing prices, the company could benefit from the excess demand, which it cannot do by increasing production. Alternatively, a firm may consider production flexibility options to alter production when demand differs from its forecast. For example, a firm may add overtime or extra shifts to increase production for a given capacity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 122,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "t. For example, a firm may add overtime or extra shifts to increase production for a given capacity.\n\n• Fundamental option: The entire value of an investment may depend on factors outside the firm’s control, such as the price of a commodity. For example, the value of an oil well or refinery investment is contingent on the price of oil. The value of a gold mine is contingent on the price of gold. If oil prices were low, a company likely would not choose to drill a well. If oil prices were high, it would go ahead and drill. Many R&D (research and development) projects are also very similar to such options.\n\nFirms use several approaches in evaluating capital investments with these characteristics, such as the following:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 123,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "eral approaches in evaluating capital investments with these characteristics, such as the following:\n\n• Investment analysis without considering options: If the NPV is positive without considering real options and the project involves real options that could increase its net present value, then the NPV represents a minimum return and the firm should make the investment.\n\n• Calculation of NPV with real options: Under this approach, the firm calculates a project’s NPV based on expected cash flows and then subtracts the incremental cost of the real option and adds its associated value, as shown in Equation 4:\n\nEquation 4 \n\nProject NPV = NPV (without options) – Option cost + Option value.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 124,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "shown in Equation 4:\n\nEquation 4 \n\nProject NPV = NPV (without options) – Option cost + Option value.\n\n• Decision trees and option pricing models: Either approach may be used by firms seeking to assess the value of a capital investment that involves future sequential decisions and alternative outcomes for a given investment. These models often assign a probability and expected timing to future outcomes, which are used to calculate the project’s NPV.\n\nTo calculate the return on capital investments with or without real options, firms must often assume an expected probability for future events. The following example provides an illustration using a decision tree for evaluating the return on a capital investment with and without real options.\n\n[Figure: Example 9]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 125,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Assume that Gerhardt Corporation is considering a €500 million outlay for a capital investment in a facility to produce a new product. Gerhardt assigns a 60% probability to a successful product launch, which is expected to return €750 million in one year’s time. Gerhardt’s finance team has also conducted an analysis of alternative facility uses, summarizing the timing and probability of cash flows associated with each real option in the following decision tree.\n\nGerhardt Corporation Decision Tree",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 126,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "associated with each real option in the following decision tree.\n\nGerhardt Corporation Decision Tree\n\n [Figure: A scenario where a company has to make business decisions based upon the outcome of various events. The result of these events decides the further plan of action.] Expand / Collapse Extended DescriptionThe possible outcomes of a product launch by Gerhardt, a firm that builds a new facility at t equals 0. The product launch can be successful or fail at t equals 1. Depending upon which, Gerhardt can either launch an alternative product, sell the facility, or abandon it.\n• Calculate the NPV of Gerhardt’s project without real options using a 10% required rate of return (r).\n\nSolution:",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 127,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "e NPV of Gerhardt’s project without real options using a 10% required rate of return (r).\n\nSolution:\n\nThe NPV without real options uses Equation 1 and a probability-weighted cash flow if the product is successfully launched (60%) and a 40% probability that future cash inflows are zero:\n\n $[(NPV=CF_0+(CF_1)/(( 1 + r )^1)+,or); (NPV=−500+(( 0.6 × 750 ))/(( 1.10 )))]$ \n\nBecause NPV = –€90.91, Gerhardt should not pursue the project, based on the NPV decision rule.\n\n• Calculate the NPV of Gerhardt’s proposed project with real options and a 10% required rate of return.\n\nSolution:\n\nCalculate NPV with real options using Equation 1 and probability-weighted cash flows in future periods:",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 128,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "culate NPV with real options using Equation 1 and probability-weighted cash flows in future periods:\n\n $[(NPV=CF_0+(C F_1)/(( 1 + r )^1)+(C F_2)/(( 1 + r )^2)); (=−500+(( 0.6 × 750 ))/(( 1.10 )^1)+([ ( 0.4 × 0.3 ) × 600 ] + [ ( 0.4 × 0.3 ) × 400 ])/(( 1.10 )^2))]$",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 129,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "00+(( 0.6 × 750 ))/(( 1.10 )^1)+([ ( 0.4 × 0.3 ) × 600 ] + [ ( 0.4 × 0.3 ) × 400 ])/(( 1.10 )^2))]$\n\nThe NPV with real options equals €8.26, which implies based on the NPV decision rule that Gerhardt should invest in the new production facility if alternative uses in the future are considered. Note that the cash flow calculation for the second period is based on the conditional probabilities of specific outcomes. That is, in the case of both the possible alternative product launch and facility sale to another firm, the 30% probability of each of these mutually exclusive outcomes given a product failure in Period 1 (40%) makes the conditional probability of each event equal to 12% (= 0.4 × 0.3).",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 130,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ailure in Period 1 (40%) makes the conditional probability of each event equal to 12% (= 0.4 × 0.3).\n\nAs the previous example shows, the inclusion of real options in the capital allocation process to incorporate different scenarios related to internal and external events and their expected impact on future after-tax cash flows can materially change the evaluation of an investment.\n\n[Figure: Question Set]\n\n• Which of the following statements about real options is true?\n\n• Using option pricing models estimates an option’s value with the highest accuracy.\n\n• Real options allow companies to abandon an investment project if its profitability is poor.\n\n• Real options would allow a refinery to hedge future prices of crude oil needed for production.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 131,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "options would allow a refinery to hedge future prices of crude oil needed for production.\n\nSolution:\n\nB is correct. An abandonment option is a type of real option, which allows a company to abandon the investment after it is undertaken.\n\nA is incorrect because even though real options can be priced using option pricing models, the estimates require multiple unobservable inputs, such as probabilities of events and timing of their occurrence. The complexity does not necessarily improve accuracy.\n\nC is incorrect because real options provide companies with flexibility with regard to future decisions; however, they do not allow the hedging of commodity prices. The risk of crude oil price changes can be hedged using financial options, not real options.",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 132,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "prices. The risk of crude oil price changes can be hedged using financial options, not real options.\n\n• ScolarCorp is planning a market research campaign to gauge interest in a new type of product. If interest in the new product is high, the company will need to upgrade its existing production plant to allow for product manufacturing. Alternatively, if interest is low, ScolarCorp will sell the plant for $90 million. The required rate of return for the project is 7.5%. A ScolarCorp analyst summarized the timing and probability of cash flows associated with each alternative use in the following decision tree.",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 133,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "g and probability of cash flows associated with each alternative use in the following decision tree.\n\n [Figure: A scenario of a business decision making process, where a business can use market research to decide whether to upgrade its plant or not, and how the upgrade can affect the success or failure of its product launch.] Expand / Collapse Extended DescriptionThe diagram spans three time periods: t equals 1, 2, 3, outlining a sequence of decisions. At t equals 0, the initial choice involves market research with a cost of 30 dollars. At t equals 1, based on the market research outcomes, there are options to either upgrade the plant or sell it, each having distinct costs and benefits, influenced by the research results. In case of a plant upgrade, a new product can be launched or the plant can be sold.Based on the decision tree, match the following factors with the impact on the capital project’s value (option value):",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 134,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ion tree, match the following factors with the impact on the capital project’s value (option value):\n\n• Increase in market research cost\n\n• Decrease in market research cost\n\n• Increase in plant sale price\n\n• Decrease in plant sale price\n\n• Increasing required rate of return\n\n• Decreasing required rate of return\n\n| Increases Project Value | Decreases Project Value |\n| --- | --- |\n|  |  |\n|  |  |\n|  |  |\n\nSolution:",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 135,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "Increases Project Value | Decreases Project Value |\n| --- | --- |\n|  |  |\n|  |  |\n|  |  |\n\nSolution:\n\n| Increases Project Value | Decreases Project Value |\n| --- | --- |\n| Decrease in market research cost | Increase in market research cost |\n| Increase in plant sale price | Decrease in plant sale price |\n| Decreasing required rate of return | Increasing required rate of return |\nThe calculation of the NPV of the project, considering all alternatives and their probabilities, can be carried out as follows:\n\n $NPV = CF_0 + (CF_1)/(( 1 + r )^1) + (CF_1)/(( 1 + r )^2) .$ \n\n $[(NPV=−30+((− 55 × 0.7 + 90 × 0.3))/(( 1 + 0.075 )^1)); (+((200 × (0.7 × 0.5) − 80 × (0.7 × 0.4) + 100 × (0.7 × 0.1)))/(( 1 + 0.075 )^2).)]$ \n\nNPV = $6.549.\n\nImpact of increase in market research cost",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 136,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "00 × (0.7 × 0.1)))/(( 1 + 0.075 )^2).)]$ \n\nNPV = $6.549.\n\nImpact of increase in market research cost\n\nIf the market research cost increases, for example, by 10 (to –40), the NPV of the entire project will decrease by the same amount. Given that initial outlay occurs at t = 0, it does not need to be discounted.\n\nImpact of increase in plant sale price\n\nIf the plant sale price increases (either in Year 1 or Year 2), the NPV of the entire project will increase by a smaller amount, given that corresponding cash flow needs to be probability adjusted and discounted to T0.\n\nImpact of increase in required rate of return\n\nAn increase in the required rate of return will decrease the NPV of the entire project, given that it is used to discount future cash flows.",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 137,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "rn will decrease the NPV of the entire project, given that it is used to discount future cash flows.\n\n• Company XYZ is considering expanding its distribution center in a foreign country. The local government is working on a new environmental regulation that introduces subsidies and tax breaks for investments related to renewable energy. Once the new law is approved, XYZ could upgrade the distribution center at lower cost. If the company decides to wait for the new regulation to come into effect, it will have to bear project-related costs of $1.8 million. XYZ’s finance team estimates that if the company waits, the NPV of the project will be $9.7 million, compared to a current value of $8.9 million. Calculate option value.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 138,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  },
+  {
+    "text": "ill be $9.7 million, compared to a current value of $8.9 million. Calculate option value.\n\nSolution:\n\nTo determine option value, we need to compare the project value with and without the option and additionally consider option cost.\n\nProject NPV (with option) = $9.7 million.\n\nProject NPV (without option) = $8.9 million.\n\nOption cost = $1.8 million.\n\nProject NPV (with option) = Project NPV (without option) – Option cost + Option value.\n\n$9.7 million = $8.9 million – $1.8 million + Option value.\n\nOption value = $2.6 million.",
+    "sectionPath": "Learning Outcome > Gerhardt Corporation Capital Allocation Using a Decision Tree",
+    "chunkIndex": 139,
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation"
+  }
+]

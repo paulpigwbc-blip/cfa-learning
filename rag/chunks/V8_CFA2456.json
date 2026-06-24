@@ -1,0 +1,929 @@
+[
+  {
+    "text": "Investment performance measurement on common asset classes, such as public equity and debt, is relatively straightforward. In alternative investments, there are unique features that make this asset class somewhat complicated when it comes to measurement of investment risk and return. In this learning module, we first discuss these unique characteristics and the challenges they pose to performance appraisal. Then we explain the various features in the complex fee arrangement in alternative investments and the nuances when it comes to calculating investor returns.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "s and the nuances when it comes to calculating investor returns.\n\n[Figure: Learning Module Overview]\n\n• Alternative investments differ from traditional asset classes in that they involve longer time horizons, unique patterns of cash flows, the use of leverage, illiquid positions, more complex fee structures, different tax and accounting treatment, and so on. In addition, returns are usually less normally distributed for alternative investments than for traditional investments.\n\n• The investment life cycle is usually longer and involves three phases: capital commitment, capital deployment, and capital distribution.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "longer and involves three phases: capital commitment, capital deployment, and capital distribution.\n\n• Internal rate of return (IRR) is often the preferred measure for alternative investment returns. The multiple of invested capital (MOIC) is often used as a shortcut measure, but it ignores the timing of cash flows.\n\n• Customized and complex compensation arrangements seek to align manager and investor incentives. Special provisions also exist for the lockup and redemption of capital from investors.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "r incentives. Special provisions also exist for the lockup and redemption of capital from investors.\n\n• In addition to a base management fee, alternative investments often charge additional performance fees based on a percentage of periodic fund returns. When calculating fees and investors’ net returns, different features have to be considered, such as founder share class, either/or fee structure, hurdle rate, and high-water mark and clawback clauses.\n\n• It is difficult to generalize performance appraisal for these investments because returns may vary depending on how and when a particular investor invested in a particular vehicle.\n\n[Figure: Learning Module Self-Assessment]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "n a particular investor invested in a particular vehicle.\n\n[Figure: Learning Module Self-Assessment]\n\n• In which part of the investment life cycle of a private equity investment should investors generally expect a positive cash flow?\n\n• Capital commitment\n\n• Capital deployment\n\n• Capital distribution\n\nSolution:\n\nC is correct. In the initial capital commitment phase, fees and expenses are immediately incurred prior to capital deployment, and assets may generate little or no income during this first phase. In the capital deployment phase, cash outflows typically exceed inflows as funds are deployed. Only in the capital distribution phase can excess income be generated from the invested properties and substantial capital gains be realized upon the sale of assets.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ated from the invested properties and substantial capital gains be realized upon the sale of assets.\n\n• Why is IRR preferred for performance measurement for alternative investments?\n\n• IRR is commonly used for other asset classes.\n\n• IRR is easy and intuitive to calculate.\n\n• IRR takes into account the timing of cash flows in long-lived alternative investments.\n\nSolution:\n\nC is correct. IRR is seldom used to measure investment performance of other asset classes with publicly quoted market prices. Although IRR is complicated to calculate and involves assumptions on opportunity costs and reinvestment rates, it is the best metric to evaluate long-lived alternative investments because it takes into account the unique timing of cash flows in the investment life cycle of alternative investments.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "nto account the unique timing of cash flows in the investment life cycle of alternative investments.\n\n• Which of the following statements regarding hedge fund fee structure is correct?\n\n• The periodic returns of all investors in the same fund must be identical.\n\n• Hedge funds usually charge a performance fee based on a percentage of periodic return above a certain threshold.\n\n• The management and performance fee rates are always the same for all investors in the same fund.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "agement and performance fee rates are always the same for all investors in the same fund.\n\nSolution:\n\nB is correct. A hedge fund usually charges both a flat management fee and an additional performance fee based on a percentage of periodic fund returns. Periodic performance results may vary based on which investor has invested and when the investor invested into the fund. Besides, a particular investor may face significantly lower incentive fees if she invests more capital in a fund at an earlier phase or is willing to accept greater restrictions on redemptions.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "e capital in a fund at an earlier phase or is willing to accept greater restrictions on redemptions.\n\n• A $100 million hedge fund charges all its investors a 2% management fee and a 20% performance fee if the periodic return, net of management fee, exceeds a 5% hard hurdle rate. All fees are deducted based on the end-of-year value. If the fund makes a gross return (before fees) of 8% for the year, what is the investor’s return, net of fees, closest to (ignoring any high-water mark provisions)?\n\n• 4.67%\n\n• 5.67%\n\n• 5.84%\n\nSolution:\n\nB is correct. If the hedge fund makes 8% gross return for the year, its net asset value has grown to $108 million before any fees are deducted.\n\nManagement fee = $108 × 2% = $2.16 million.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "has grown to $108 million before any fees are deducted.\n\nManagement fee = $108 × 2% = $2.16 million.\n\nPerformance fee = [($108 – $2.16) – ($100 × $1.05%)] × 20% = $0.168 million.\n\nNet asset value after fee deduction = $108 – $2.16 – $0.168 = $105.672 million.\n\nNet investor return = ($105.672 – $100)/$100  $≈$ 5.67%.\n\n• A €100 million private equity fund has a preferred return of 5% per annum, 20% carried interest with full catch-up, and standard clawback clauses. The fund realizes a gross gain of 50% in two years before it distributes all its capital back to its LPs. Ignoring management fees, the total carried interest to the GP for the two years is closest to:\n\n• €8 million.\n\n• €10 million.\n\n• €16 million.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "to the GP for the two years is closest to:\n\n• €8 million.\n\n• €10 million.\n\n• €16 million.\n\nSolution:\n\nB is correct. After two years, the net asset value of the fund has grown to €100 million × 150% = €150 million shortly before distribution. The preferred return to the LPs for the two years totaled €100 million × 5% × 2 = €10 million. (Note that annual preferred return is typically not compounded.) Next, the GP is allowed full catch-up until the GP’s carried interest has caught up to the 20% of the total profit accounted for so far, or €2.5 million (€10 million/0.8 × 0.2). The remaining profit of 50 – 10 – 2.5 = €37.5 million is then split 80/20 between the LPs and GP; that is, the GP will get another €7.5 million (€37.5 million × 20%). Therefore, the total carried interest to the GP is 2.5 + 7.5 = €10 million, which is exactly 20% of the €50 million gain.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the performance appraisal of alternative investments\nThe unique features, form, and structure of alternative investments must be considered when evaluating the relative performance between alternative investments and when comparing their performance to that of more common asset classes over time. In particular, such features as staggered capital commitments over time, longer required investment horizons, reduced liquidity, and less efficient markets highlighted in prior lessons must be factored into the performance appraisal for alternative investments. Alternative investment returns are usually less normally distributed and therefore require different measures of risk and return than those used for more traditional asset classes.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Appraising the performance of alternative investments requires more scrutiny in certain areas than traditional asset classes do.",
+    "sectionPath": "Learning Outcome > 2.1. Alternative Investment Performance Appraisal",
+    "chunkIndex": 12,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Public equity and debt securities share several characteristics that facilitate the comparison of their performance over a particular period. These standardized claims involve no further required capital commitments and provide identical claims to periodic cash flows, such as dividends in the case of shareholders or contractual bond coupons and principal for debtholders. Prices of publicly traded securities are often continuously quoted, with large peer groups of similar investments available and common indexes used to benchmark returns. Performance appraisal of publicly traded securities is thus straightforward to implement and evaluate.",
+    "sectionPath": "Learning Outcome > 2.2. Comparability with Traditional Asset Classes",
+    "chunkIndex": 13,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "rformance appraisal of publicly traded securities is thus straightforward to implement and evaluate.\n\nIn contrast, alternative investments are customized investments whose distinctive features complicate performance appraisal between investments and across asset classes. These features include\n\n• the timing of cash inflows and outflows for specific investments,\n\n• the use of borrowed funds,\n\n• the valuation of individual portfolio positions over specific phases of the investment life cycle, and\n\n• more complex fee structures and tax and accounting treatment.",
+    "sectionPath": "Learning Outcome > 2.2. Comparability with Traditional Asset Classes",
+    "chunkIndex": 14,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "When appraising alternative investments, four areas to focus on include the life cycle phase of the investment, the amount of borrowed funds used to maintain the market position, the valuation of the assets, and the fee structure of the fund.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features",
+    "chunkIndex": 15,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Unlike public debt or equity securities purchased in the primary or secondary market, alternative investments usually involve a longer investment life cycle with distinct phases characterized by net cash outflows and inflows that complicate periodic return comparisons. Life cycle phases and timing vary across alternative investment types but generally fall into three distinct periods, as shown in Exhibit 1.\n\n[Figure: Exhibit 1: Investment Life Cycle]\n [Figure: The life cycle phases generally fall into 3 periods as Capital commitment, Capital deployment, and Capital distribution. The curve follows a J pattern and therefore depicts the J-curve effect.]",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle",
+    "chunkIndex": 16,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "and Capital distribution. The curve follows a J pattern and therefore depicts the J-curve effect.]\n\n• Capital commitment: Alternative managers identify and select appropriate investments with either an immediate or a delayed commitment of capital (known as a capital call) that may be in an early-stage company in the case of venture capital, a more mature firm for private equity, or one or more properties in the case of real estate. Returns are usually negative over this phase because fees and expenses are immediately incurred prior to capital deployment and assets may generate little or no income during this first phase.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle",
+    "chunkIndex": 17,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "red prior to capital deployment and assets may generate little or no income during this first phase.\n\n• Capital deployment: Over this second phase, alternative managers deploy funds to engage in construction or make property improvements in the case of real estate or infrastructure, incur expenses in the turnaround phase of a mature company in the case of private equity, or initiate operations for a startup using venture capital. Cash outflows typically exceed inflows, with management fees further reducing returns.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle",
+    "chunkIndex": 18,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ture capital. Cash outflows typically exceed inflows, with management fees further reducing returns.\n\n• Capital distribution: When the turnaround strategy, startup phase, or property improvements are completed and if the investment is successful, the underlying assets appreciate in price and/or generate income in excess of costs, causing fund returns to accelerate. The fund may realize substantial capital gains from liquidating or exiting its investments, which may involve an initial public offering (IPO) for venture capital or the sale of properties in the case of real estate.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle",
+    "chunkIndex": 19,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "tial public offering (IPO) for venture capital or the sale of properties in the case of real estate.\n\nThe so-called J-curve effect (because it resembles the letter J) shown in Exhibit 1 represents the initial negative return in the capital commitment phase followed by an acceleration of returns through the capital deployment phase. Returns often level off as capital is distributed to investors, investments are sold, and the fund is closed.\n\nAs a result of the cash inflows and outflows that occur over the investment life cycle, an internal rate of return is often used as an initial approach to calculate investment returns for these investments, which include private equity and real estate investments.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle",
+    "chunkIndex": 20,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "investment returns for these investments, which include private equity and real estate investments.\n\nThe performance assessment in both private equity and real estate investments depends far more on the timing and magnitude of cash flows in and out of the investments, and these are often hard to standardize and anticipate. Given the long time horizon, the application of different tax treatments can have a non-trivial impact on after-tax investment returns.\n\nAs a general rule, the best way to start evaluating such investments is with the IRR, taking into account the respective cash flows into an investment and the timing thereof, versus the magnitude and the timing of the cash flows returned by the investment (inclusive of tax benefits).",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle",
+    "chunkIndex": 21,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "e magnitude and the timing of the cash flows returned by the investment (inclusive of tax benefits).\n\nIn an independent, fixed-life private equity fund, the decisions to raise money, take money in the form of capital calls, and distribute proceeds are all at the discretion of the private equity manager. Timing of cash flows is an important part of the investment decision process. The private equity manager should thus be rewarded or penalized for the results of those timing decisions, and the calculation of an IRR is key for doing so.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle",
+    "chunkIndex": 22,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "alized for the results of those timing decisions, and the calculation of an IRR is key for doing so.\n\nAlthough the determination of an IRR involves certain assumptions about a financing rate to use for outgoing cash flows (typically a weighted average cost of capital) and a reinvestment rate to use for incoming cash flows (which must be assumed and may or may not actually be earned), the IRR is the key metric used to assess longer-term alternative investments in the private equity and real estate worlds. IRR calculations will be covered in more depth in the Corporate Issuers topic area.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle",
+    "chunkIndex": 23,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Peterburgh Capital, LLC, a private equity vehicle, is considering investment in various companies and is expecting the following cash flow pattern from these investments:\n\n| Year | Cash Inflow (USD) | Cash Outflow (USD) |\n| --- | --- | --- |\n| 0 | — | 2,500,000 |\n| 1 | — | 4,000,000 |\n| 2 | — | 1,700,000 |\n| 3 | 500,000 | 1,000,000 |\n| 4 | 1,000,000 | — |\n| 5 | 3,000,000 | — |\n| 6 | 12,500,000 | — |\nIRR can be calculated by the standard formula  $∑_t = 0^n (C F_i)/((1 + r)^i) = 0$ , or using a financial calculator, r ≈ 14.596%.\n\nAs is true for any IRR calculation, assumptions regarding the opportunity cost of outgoing cash flows and the reinvestment rate for incoming cash flows will affect the results.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle > Peterburgh Capital, LLC",
+    "chunkIndex": 24,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "st of outgoing cash flows and the reinvestment rate for incoming cash flows will affect the results.\n\nBecause of this complexity, a shortcut methodology often used by both private equity and real estate managers involves simply citing a multiple of invested capital (MOIC), or money multiple, on total invested capital (which is paid-in capital less management fees and fund expenses). Here, one simply measures the total value of all realized investments and residual asset values (assets that may still be awaiting their ultimate sale) relative to an initial total investment. MOIC is calculated as follows:\n\nEquation 1 \n\nMOIC = (Realized value of investment + Unrealized value of investment)/Total amount of invested capital.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle > Peterburgh Capital, LLC",
+    "chunkIndex": 25,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "= (Realized value of investment + Unrealized value of investment)/Total amount of invested capital.\n\nAlthough the MOIC ignores the timing of cash flows, it is easier to calculate, and it is intuitively easier to understand when someone says he received two or three times his initial investment. But how long it takes to realize this value does matter. A 2× return on one’s initial investment would be great if the return were collected over two years but far less compelling if it took 15 years to realize.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle > Peterburgh Capital, LLC",
+    "chunkIndex": 26,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "if the return were collected over two years but far less compelling if it took 15 years to realize.\n\nIn general, because private equity and real estate investments involve longer holding periods, there is less emphasis on evaluating them in terms of shorter-term portfolio correlation benefits. After a private equity fund has fully drawn in its monetary commitments, interim accounting values for a private equity partnership become less critical for a period of time because no incoming or outgoing cash flows may immediately hinge on such valuations. During this “middle period” in the life of a private equity fund, accounting values may not always be particularly reflective of the future potential realizations (and hence the expected returns) of the fund. It is not that the value of the investments is not actually rising and falling in the face of economic influences; rather, accounting conventions simply leave longer-lived investments marked at their initial cost for some time or make only modest adjustments to carrying value until clearer impairments or realization events take place.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle > Peterburgh Capital, LLC",
+    "chunkIndex": 27,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "nly modest adjustments to carrying value until clearer impairments or realization events take place.\n\n[Figure: Knowledge Check: MOIC Calculation]\nHimitsu, a private equity firm, makes an initial investment of JPY3.8 billion into ZZZ company in Year 0. Eight years later, it sells its stake in ZZZ for JPY8.5 billion. Additional capital investments were made in Year 2 and in Year 3 for JPY1.2 billion and JPY200 million, respectively.\n\n• Calculate the MOIC.\n\nSolution:\n\nMOIC = 8.5/(3.8 + 1.2 + 0.2) = 1.63×.\n\n|  | Amount | Year |\n| --- | --- | --- |\n| Invested Capital | (3,800,000) | 0 |\n|  | — | 1 |\n| Additional Capital | (1,200,000) | 2 |\n| Additional Capital | (200,000) | 3 |\n| Liquidity Event | 8,500,000 | 8 |\n| MOIC | 1.63× |  |\n| IRR | 20% |  |",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.1. Investment Life Cycle > Peterburgh Capital, LLC",
+    "chunkIndex": 28,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Alternative investments may use borrowed funds to increase investment returns. This form of financial leverage has the effect of magnifying both gains and losses by allowing investors to take a market position that is larger than the capital committed. Consider a cash investment Vc with a periodic rate of return r. If we assume an investor is able to borrow at a periodic rate of rb to increase the size of its investment by borrowed funds of Vb, we can calculate a simple leveraged rate of return rL for the period as follows:\n\nEquation 2 \n\nrL = Leveraged portfolio return/Cash position = [r × (Vc+Vb) – (Vb × rb)]/Vc.\n\nWe can rearrange Equation 2 to show the relationship between the cash portfolio return, r, and the leveraged rate of return, rL, as follows:\n\nEquation 3 \n\nrL = r + Vb/Vc(r – rb).",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.2. Use of Borrowed Funds",
+    "chunkIndex": 29,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "o return, r, and the leveraged rate of return, rL, as follows:\n\nEquation 3 \n\nrL = r + Vb/Vc(r – rb).\n\nHedge funds leverage their portfolios by using derivatives or borrowing capital from prime brokers, negotiating with them to establish margin requirements, interest, and fees in advance of trading. In a typical margin financing arrangement, the prime broker essentially lends the hedge fund the shares, bonds, or derivatives, and the hedge fund deposits cash or other collateral into a margin account with the prime broker based on certain fractions of the investment positions. The margin account represents the hedge fund’s net equity in its positions. The minimum margin required depends on the riskiness of the investment portfolio and the creditworthiness of the hedge fund.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.2. Use of Borrowed Funds",
+    "chunkIndex": 30,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "red depends on the riskiness of the investment portfolio and the creditworthiness of the hedge fund.\n\nLeverage is a large part of the reason that some hedge funds either earn larger-than-normal returns or suffer significant losses. If the margin account or the hedge fund’s equity in a position declines below a certain level, the lender initiates a margin call and requests that the hedge fund put up more collateral. An inability to meet margin calls can have the effect of magnifying or locking in losses because the hedge fund may have to liquidate (close out) the losing position. This liquidation can lead to further losses if the order size is sufficiently large to move the security’s market price before the fund can sufficiently eliminate the position. Under normal conditions, the application of leverage may be necessary for yielding meaningful returns from given quantitative, arbitrage, or relative value strategies. But with added leverage comes increased risk.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.2. Use of Borrowed Funds",
+    "chunkIndex": 31,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "quantitative, arbitrage, or relative value strategies. But with added leverage comes increased risk.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.2. Use of Borrowed Funds",
+    "chunkIndex": 32,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Lupulus Opportunity Fund LLC, a hedge fund that has USD100 million of capital, ordinarily uses leverage to invest in a variety of equity-linked notes.\n\nScenario 1: Suppose Lupulus’s underlying positions return 8%. If it could add leverage of USD50 million to the portfolio at a funding cost of 4%, what would have been the leveraged return?\n\nUsing Equation 3, the leveraged return can be calculated as follows:\n\nVc = 100; Vb = 50.\n\nrL = 0.08 + (50/100)(0.08 – 0.04) = 10%.\n\nScenario 2: Suppose Lupulus’s underlying positions incur a loss of 2% instead of earning a gain. What would have been the leveraged return if Lupulus had borrowed USD50 million at 4%?\n\nAgain, using Equation 3, Vc = 100 and Vb = 50\n\nrL = –0.02 + (50/100)(–0.02 – 0.04) = –5%.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.2. Use of Borrowed Funds > Leverage by Lupulus Opportunity Fund LLC",
+    "chunkIndex": 33,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "on at 4%?\n\nAgain, using Equation 3, Vc = 100 and Vb = 50\n\nrL = –0.02 + (50/100)(–0.02 – 0.04) = –5%.\n\nIn other words, Lupulus would have magnified its portfolio loss from –2% to –5% by adding leverage of USD50 million.\n\nScenario 3: If Lupulus’s underlying positions make a gain of 6%, what is the breakeven borrowing rate at which Lupulus is indifferent to adding leverage to the portfolio?\n\nFrom Equation 3, Lupulus would be indifferent about adding leverage when the magnification effect of leverage equals 0; that is,\n\nwhen rL = r, or (Vb/Vc)(r – rb) = 0,\n\nrb = r = 6%.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.2. Use of Borrowed Funds > Leverage by Lupulus Opportunity Fund LLC",
+    "chunkIndex": 34,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "nification effect of leverage equals 0; that is,\n\nwhen rL = r, or (Vb/Vc)(r – rb) = 0,\n\nrb = r = 6%.\n\nAs the previous example shows, the leveraged rate of return will exceed that of an equivalent cash portfolio if the market return on assets exceeds the borrowing rate. This example assumes the investor has unlimited access to borrow freely on an unsecured basis. The access to borrowed funds or lack thereof is an important factor in evaluating the risk of leveraged investments.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.2. Use of Borrowed Funds > Leverage by Lupulus Opportunity Fund LLC",
+    "chunkIndex": 35,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Alternative assets are often characterized by illiquidity, which makes performance appraisal over time challenging and periodic comparison with common asset classes difficult. Accounting rules dictate that investments must be recorded at their fair value for financial reporting purposes. The fair value of an investment is a market-based measure based on observable or derived assumptions to determine a price that market participants would use to exchange an asset or liability (often referred to as the exit price for a seller) in an orderly transaction at a specific time. Assumptions used to measure fair value follow a three-level hierarchy, as shown in Exhibit 2:\n\n[Figure: Exhibit 2: Fair Value Hierarchy]",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.3. Valuation",
+    "chunkIndex": 36,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "| Level | Description | Sample Application and Method |\n| --- | --- | --- |\n| Level 1 | Quoted prices in active markets for identical asset/liability that may be accessed as of measurement date | Exchange-traded public equity securities (observed closing market price) |\n| Level 2 | Inputs other than quoted market prices in Level 1 that are directly or indirectly observable for an asset/liability | Over-the-counter interest rate derivatives (pricing model using quoted market prices) |\n| Level 3 | Unobservable inputs are used to measure fair value for asset/liability in which there is little, if any, market activity as of the measurement date | Private equity or real estate investments (cash flow projection models with reasonably available market participant assumptions) |\nWhile common asset classes often rely on Level 1 inputs, the interim valuation of private equity, real estate, and other less frequently traded assets based on Level 3 inputs is more challenging.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.3. Valuation",
+    "chunkIndex": 37,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "y, real estate, and other less frequently traded assets based on Level 3 inputs is more challenging. Interim accounting values may be less critical for the partnership itself over a period where no incoming or outgoing cash flows are expected.  The lack of new market information over time may thus anchor the value of these long-lived investments at or near initial cost, with adjustments to carrying value when impairments or realization events occur.  The relatively stable accounting valuations of these strategies may give investors a false sense that they are less correlated with and less volatile than other investments, although a more realistic picture may emerge if managers are forced to liquidate a portfolio prematurely.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.3. Valuation",
+    "chunkIndex": 38,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ugh a more realistic picture may emerge if managers are forced to liquidate a portfolio prematurely.\n\nFor Level 3 asset pricing, regardless of the model used by a manager in such circumstances, that model should be independently tested, benchmarked, and calibrated to industry-accepted standards to ensure a consistency of approach. Because of the potential for conflicts of interest when applying estimates of value, hedge funds must develop procedures for in-house valuation, communicate these procedures to clients, and adhere to them consistently.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.3. Valuation",
+    "chunkIndex": 39,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "es for in-house valuation, communicate these procedures to clients, and adhere to them consistently.\n\nNotwithstanding best practice, the very nature of assets that can be valued only on a “mark-to-model” basis can and should be a focus for the alternative asset investor. A model may reflect an imperfect theoretical valuation and not a true liquidation value. The illiquid nature of these assets means that estimates, rather than observable transaction prices, may well have factored into any valuation. As a result, returns may be smoothed or overstated and the volatility of returns, understated. As a generalized statement, any investment vehicle that is heavily involved with Level 3 priced assets deserves increased scrutiny and due diligence.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.3. Valuation",
+    "chunkIndex": 40,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Alternative investment fees also vary from those for common asset classes, which typically involve a flat management fee. Alternative investments often levy additional performance fees based on a percentage of periodic fund returns. Performance appraisal for these investments can be difficult to generalize, because results may vary significantly based on which investor has invested when in a particular vehicle.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.4. Fees",
+    "chunkIndex": 41,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "se results may vary significantly based on which investor has invested when in a particular vehicle.\n\nFor example, an investor may face significantly lower incentive fees if she invests more capital in a fund at an earlier phase or is willing to accept greater restrictions on redemptions. Also, an investor entering an alternative fund following a sharp drop in value may incur performance fees if the fund rises, while an earlier investor who experienced the sharp decline in value from its peak may be exempt from such fees for the same period. These and other details of these complex alternative investment fee arrangements and their effect on investment return are the subject of the following lesson.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.4. Fees",
+    "chunkIndex": 42,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "d their effect on investment return are the subject of the following lesson.\n\n[Figure: Question Set]\n\n• Which of the following is not a factor that makes comparison of performance between alternative investments and public securities difficult?\n\n• Alternative investments charge higher fees.\n\n• The use of leverage in alternative investments magnifies their risk and return measures.\n\n• The fair value of portfolio positions in alternative investments may not be readily available.\n\nSolution:\n\nA is correct. Although an alternative investment may charge a higher fee, it is not the absolute fee level but the complexity of the fee arrangement that makes alternative investment appraisal unique compared to other common asset classes.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.4. Fees",
+    "chunkIndex": 43,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "rangement that makes alternative investment appraisal unique compared to other common asset classes.\n\nAlternative investments often involve the use the of explicit leverage, which has the effect of magnified gains and losses. Alternative assets are often characterized by illiquidity with unobservable market prices, making performance appraisal over time and periodic comparison with common asset classes challenging.\n\n• Describe the J-curve effect in alternative investments.\n\nSolution:\n\nThe J-curve effect in alternative investments describes the initial negative return in the capital commitment phase followed by an acceleration of returns through the capital deployment phase. Returns often level off as capital is distributed to investors, investments are sold, and the fund is closed.",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.4. Fees",
+    "chunkIndex": 44,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ften level off as capital is distributed to investors, investments are sold, and the fund is closed.\n\n• A private equity closes a fund with a capital commitment of €750 million. It has a capital call of €500 million initially and another €250 million at the end of Year 1. The management fee is 2% per annum. At the end of Year 5, a total of €1.0 billion is distributed to its investors, and the fund is left with €500 million in asset value. The multiple of invested capital (MOIC) after five years is closest to:\n\n• 1.3×.\n\n• 2.0×.\n\n• 2.2×.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.4. Fees",
+    "chunkIndex": 45,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ple of invested capital (MOIC) after five years is closest to:\n\n• 1.3×.\n\n• 2.0×.\n\n• 2.2×.\n\nSolution:\n\nC is correct. Using Equation 1, MOIC = (Realized value of investment + Unrealized value of investment)/Total amount of invested capital, where invested capital equals total paid-in capital less management fees and fund expenses. MOIC is different from the IRR measure because it ignores the timing of cash flows.\n\nTotal paid-in capital = 500 + 250 = 750.\n\nTotal management fee for 5 years = 750 × 0.02 × 5 = 75.\n\nTotal invested capital = 750 – 75 = 675.\n\nMOIC = (1,000 + 500)/675 ≈ 2.2×.\n\n• If the market return of underlying portfolio positions is expected to be 10% and the fund manager adds 100% explicit leverage to its capital at a borrowing rate of 3%, what is the expected leveraged return?",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.4. Fees",
+    "chunkIndex": 46,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "% explicit leverage to its capital at a borrowing rate of 3%, what is the expected leveraged return?\n\nSolution:\n\nUsing Equation 3,\n\nrL = r + (Vb/Vc)(r – rb) = 0.10 + (100/100)(0.10 – 0.03) = 17%.\n\n• Match the fair value classification of assets to their description for financial reporting purpose:\n\nFair Value Classification Description\n\n| 1. Level 1 assets | (a) Inputs other than quoted market prices are directly or indirectly observable for valuation on measurement date |\n| --- | --- |\n| 2. Level 2 assets | (b) Unobservable inputs are used to evaluate fair value for the assets |\n| 3. Level 3 assets | (c) Quoted prices in active markets for identical asset available on measurement date |\nSolution:",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.4. Fees",
+    "chunkIndex": 47,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "| (c) Quoted prices in active markets for identical asset available on measurement date |\nSolution:\n\n1. Level 1 assets: (c) Quoted prices in active markets for identical asset available on measurement date\n\n2. Level 2 assets: (a) Inputs other than quoted market prices are directly or indirectly observable for valuation on measurement date\n\n3. Level 3 assets: (b) Unobservable inputs are used to evaluate fair value for the assets",
+    "sectionPath": "Learning Outcome > 2.3. Performance Appraisal and Alternative Investment Features > 2.3.4. Fees",
+    "chunkIndex": 48,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret alternative investment returns both before and after fees\nHedge funds often use complex strategies to achieve outsized returns with low correlation with the broader market. These more complex strategies require more sophisticated portfolio management tools and a larger range of skills, making them more expensive to run. Rather than paying a very high flat management fee, investors demand that some of the compensation is aligned to the performance delivered by the strategy in the form of a performance fee.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "mpensation is aligned to the performance delivered by the strategy in the form of a performance fee.\n\nApart from the performance fee, there are also other customized, complex compensation arrangements that seek to align manager and investor incentives. These structures are designed to reward investors for early involvement, larger investments, and/or longer lockup periods. Managers benefit from applying specialized knowledge and skills to achieve steadily rising returns in excess of a designated hurdle rate. These complex fee structures impact returns for different investors in the same fund, as well as returns before and after fees across various alternative investments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "s in the same fund, as well as returns before and after fees across various alternative investments.\n\nAnother factor that can lock in or magnify losses for hedge funds is investor redemptions. Redemptions frequently occur when a hedge fund is performing poorly. Redemptions may require the hedge fund manager to liquidate some positions and potentially receive particularly disadvantageous prices when forced to do so by redemption pressures, while also incurring transaction costs.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "tageous prices when forced to do so by redemption pressures, while also incurring transaction costs.\n\nFunds sometimes charge a redemption fee to discourage redemption and to offset the transaction costs for remaining investors in the fund. A notice period is a period (typically 30–90 days) in advance that investors may be required to notify a fund of their intent to redeem some or all their investment. This notice period allows the fund manager an opportunity to liquidate a position in an orderly fashion without magnifying the losses. A lockup period is the minimum holding period before investors are allowed to make withdrawals or redeem shares from a fund. This provision is intended to allow the hedge fund manager the required time to implement and potentially realize a strategy’s expected results. If the fund receives a drawdown request shortly after a new investment, the lockup period forces the investors who made the request to stay in the fund for a period of time rather than be allowed to immediately withdraw. In addition, funds sometimes impose a gate, a provision that when implemented limits or restricts redemptions for a period of time, usually at the discretion of the fund manager. Investors should be aware of their liquidity needs before investing in a fund with restrictive provisions.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ors should be aware of their liquidity needs before investing in a fund with restrictive provisions.\n\nA hedge fund’s ability to demand a long lockup period while raising a significant amount of investment capital depends a great deal on the reputation of either the firm or the hedge fund manager. Funds of hedge funds may offer more redemption flexibility than is afforded to direct investors in hedge funds because of special redemption arrangements with the underlying hedge fund managers, the maintenance of added cash reserves, access to temporary bridge-loan financing, or the simple avoidance of less liquid hedge fund strategies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ss to temporary bridge-loan financing, or the simple avoidance of less liquid hedge fund strategies.\n\nIdeally, redemption terms should be designed to match the expected liquidity of the assets being invested in, but even with careful planning, an initial drawdown can turn into something far more serious when it involves illiquid and obscure assets. These left-tailed loss events are not easily modeled for hedge funds.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Alternative investments often involve customized fee arrangements combining management and performance-based fees that vary based on the size, timing, and/or terms of investor participation in the investment over time. Examples include the following:",
+    "sectionPath": "Learning Outcome > 3.1. Alternative Investment Returns > 3.1.1. Custom Fee Arrangements",
+    "chunkIndex": 55,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "and/or terms of investor participation in the investment over time. Examples include the following:\n\n• Fees based on liquidity terms and asset size: Limited partnerships may charge different rates depending on the liquidity terms that an investor is willing to accept (longer lockups resulting in lower fees), and managers may discount their fees for larger investors or for placement agents who introduced these investors. Different investors in the same fund may face different fee structures. For example, management fees for large LPs might range from 0.5% to 1.5%, with incentive fees reduced to 10%–15%, depending on the mandate. Such reductions can be meaningful in terms of net realized returns. However, smaller funds with strong performance (and capacity constraints) are able to maintain higher fees and may even decline business from larger investors rather than agree to a lower fee.",
+    "sectionPath": "Learning Outcome > 3.1. Alternative Investment Returns > 3.1.1. Custom Fee Arrangements",
+    "chunkIndex": 56,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "in higher fees and may even decline business from larger investors rather than agree to a lower fee.\n\n• Founders shares: As a way to entice early participation in startup funds, managers sometimes offer incentives known as founders class shares. Founders shares entitle investors to a lower fee structure, such as a 1.5% management fee and a 10% performance fee rather than a more standard 2% management fee and a 20% performance fee, and may apply only to the first $100 million in assets invested, although cutoff thresholds vary. Another alternative is to reduce the fees for early founders share investors once the fund achieves a critical mass or performance targets.",
+    "sectionPath": "Learning Outcome > 3.1. Alternative Investment Returns > 3.1.1. Custom Fee Arrangements",
+    "chunkIndex": 57,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "es for early founders share investors once the fund achieves a critical mass or performance targets.\n\n• “Either/or” fees: Major institutional investors, such as the Teacher Retirement System of Texas, have demanded that alternative investment funds accept an either/or fee agreement by choosing between fixed management and variable performance fees. Managers agree either to charge a lower, 1% management fee (to cover expenses during down years) or to accept a higher, 30% incentive fee above a mutually agreed-upon annual hurdle (to incentivize and reward managers during up years), whichever is greater. Major investors offering larger commitments may negotiate such novel fee structures designed to reward returns in excess of a benchmark, while smaller investors, such as high-net-worth individuals with smaller commitments, usually face more traditional fees.",
+    "sectionPath": "Learning Outcome > 3.1. Alternative Investment Returns > 3.1.1. Custom Fee Arrangements",
+    "chunkIndex": 58,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Return calculations vary among alternative investments based on the form of the investments, as described in an earlier lesson. While more liquid alternative investments, such as REITs, commodity index exchange-traded funds, or other frequently traded investments, have a simple management fee structure similar to common assets, those with longer life cycles, illiquidity, and less transparency, such as private equity, hedge funds, and real estate, often use performance fees with modifications to create incentives for managers to act in the best interest of investors.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations",
+    "chunkIndex": 59,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "fees with modifications to create incentives for managers to act in the best interest of investors.\n\nThe impact of different fee arrangements and their effect on the resulting returns to investors is best illustrated using a series of examples. If we assume fixed GP management fees as a percentage of assets under management (AUM) of rm, beginning-of-period assets of P0, end-of-period assets of P1, and a GP performance fee (p) that is a percentage of total return, the GP’s return in currency terms (RGP) is as follows:\n\nEquation 4 \n\nRGP = (P1 × rm) + max[0, (P1 – P0) × p].\n\nAnd we may solve for an investor’s periodic rate of return, ri, as follows:\n\nEquation 5 \n\nri = (P1 – P0 – RGP)/P0.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations",
+    "chunkIndex": 60,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Kettleside is a timberland investment management organization with $100 million of initial investment capital. It charges a 1% management fee based on year-end AUM (rm) and a 20% performance fee (p). In its first year, Kettleside generates a 30% return. Assume management fees are calculated using an end-of-period valuation.\n\n• What are Kettleside’s fees if the performance and management fees are calculated independently? What is an investor’s effective return given this fee structure?\n\nSolution:\n\nUsing Equation 4 with P0 equal to $100 million, P1 of $130 million, rm = 1%, and p = 20%,\n\nRGP = $130 million × 1% + max[0, ($130 million – $100 million) × 20%]\n\n= $7.3 million.\n\nri = ($130 million – $100 million – $7.3 million)/$100 million\n\n= 22.7%.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP",
+    "chunkIndex": 61,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "n) × 20%]\n\n= $7.3 million.\n\nri = ($130 million – $100 million – $7.3 million)/$100 million\n\n= 22.7%.\n\n• What are Kettleside’s fees if the performance fee is calculated from the return net of the management fee? What is an investor’s net return given this fee structure?\n\nSolution:\n\nIn order to solve for GP return where performance fee is calculated net of management fees, we must modify Equation 4 as follows:\n\nEquation 6 \n\nRGP(Net) = (P1 × rm) + max{0, [P1(1 – rm) – P0] × p}.\n\nUsing Equation 6 with P0 of $100 million, P1 of $130 million, rm = 1%, and p = 20%,\n\nRGP(Net) = $130 million × 1% + max{0, [$130 million(0.99) – $100 million] × 20%}\n\n= $7.04 million.\n\nri = ($130 million – $100 million – $7.04 million)/$100 million\n\n= 22.96%.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP",
+    "chunkIndex": 62,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "× 20%}\n\n= $7.04 million.\n\nri = ($130 million – $100 million – $7.04 million)/$100 million\n\n= 22.96%.\n\nThe previous example demonstrates how fee calculations affect investor returns, with a higher return when fees are calculated on a net basis. Alternative investment databases and indexes usually report fund performance net of aggregated fees. If fee structures vary, the actual net-of-fee returns earned by various investors may vary from the quoted return.\n\nOne fee structure variation involves the modification of performance fees using hurdle rates and high-water marks. In the next example, we consider the effect of both on investor returns using the same details from the prior example.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP",
+    "chunkIndex": 63,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "As in the prior case, Kettleside Timberland LP has initial capital of $100 million, charging a 1% management fee based on year-end AUM (rm) and a 20% performance fee (p).\n\n• If Kettleside’s fee agreement specifies a 6% hurdle rate with performance fees based on returns in excess of the hurdle rate, what are Kettleside’s fees assuming the performance fee is calculated net of the management fee? What is an investor’s net return given this fee structure?\n\nSolution:\n\nTo solve for Kettleside’s fees with a hard hurdle rate calculated net of management fees, we make a further adjustment to Equation 4 by incorporating the hurdle rate, rh, as follows:\n\nEquation 7 \n\nRGP(Net with Hurdle) = (P1 × rm) + max{0, [P1(1 – rm) – P0 × (1 + rh)] × p}",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP Performance Fee Modifications",
+    "chunkIndex": 64,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "s follows:\n\nEquation 7 \n\nRGP(Net with Hurdle) = (P1 × rm) + max{0, [P1(1 – rm) – P0 × (1 + rh)] × p}\n\nRGP(Net with Hurdle) = $130 million × 1% + max{0, [$130 million(0.99) – $100 million(1.06)] × 20%}\n\n= $5.84 million.\n\nri = ($130 million – $100 million – $5.84 million)/$100 million\n\n= 24.16%.\n\n• In the second year, Kettleside fund value declines to $110 million. The fee structure is as specified in Question 1 of Example 3 but also includes the use of a high-water mark (PHWM) computed net of fees. What are Kettleside’s fees in the second year? What is an investor’s net return for the second year given this fee structure?\n\nSolution:\n\nWe must again alter Equation 4 to include the high-water mark (PHWM) provision, as follows:\n\nEquation 8",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP Performance Fee Modifications",
+    "chunkIndex": 65,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ust again alter Equation 4 to include the high-water mark (PHWM) provision, as follows:\n\nEquation 8\n\nRGP(High-Water Mark) = (P2 × rm) + max[0,P2((1−rm) − PHWM) × p]\n\nwhere PHWM is defined as the maximum fund value at the end of any previous period net of fees. We may solve for investor return ri in Period 2 as follows:\n\nEquation 9 \n\nri = (P2 − P1 − RGP)/P1.\n\nRGP(High-Water Mark) = $110 million × 1% + max[0, ($110 × 0.99 − $124.16) × 20%]\n\n= $1.1 million.\n\nri = ($110 million − $124.16 million − $1.1 million)/$124.16 million\n\n= −12.291%.\n\nThe beginning capital position in the second year for the investors is $130 million − $5.84 million = $124.16 million. The ending capital position at the end of the second year is $110 million − $1.1 million = $108.9 million.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP Performance Fee Modifications",
+    "chunkIndex": 66,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ding capital position at the end of the second year is $110 million − $1.1 million = $108.9 million.\n\n• In the third year, Kettleside’s fund value increases to $128 million. The fee structure is as specified in Questions 1 and 2 of Example 4. What are Kettleside’s fees in the third year? What is an investor’s net return for the third year given this fee structure?\n\nSolution:\n\nWe amend Equation 8 and Equation 9 to reflect returns for the third period and calculate as follows:\n\nRGP(High-Water Mark) = (P2 × rm) + max[0,P3((1−rm) − PHWM) × p]\n\nri = (P3 – P2 – RGP)/P2.\n\nNote that the high-water mark, PHWM, is the highest value of the fund after fees in all previous years. In Kettleside’s case, it was $122.7 million, the ending value in the first year, P1.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP Performance Fee Modifications",
+    "chunkIndex": 67,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "previous years. In Kettleside’s case, it was $122.7 million, the ending value in the first year, P1.\n\n[Figure: Kettleside Timberland LP Performance Fee Modifications]\n [Figure: Performance of the fund for years zero, one and two with fund values 100, 122.70 and 108.90 million U S D after deducting the fees. It shows the highest fund value of 122.70 million U S D in the year one.] \n\nRGP(High-Water Mark) = $128 million × 1% + max[0, ($128 × 0.99 − $124.16) × 20%]\n\n= $1.792 million.\n\nri = ($128 million − $108.9 million − $1.792 million)/$108.9 million\n\n= 15.89%.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP Performance Fee Modifications",
+    "chunkIndex": 68,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "= $1.792 million.\n\nri = ($128 million − $108.9 million − $1.792 million)/$108.9 million\n\n= 15.89%.\n\nThe beginning capital position in the third year for the investors is $110 million − $1.1 million = $108.9 million. The ending capital position for the third year is $128 million − $1.792 million = $126.208 million, which represents a new high-water mark to be applied the following year for this investor.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP Performance Fee Modifications",
+    "chunkIndex": 69,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "million, which represents a new high-water mark to be applied the following year for this investor.\n\nPerformance fee modifications may have similar or different effects on the periodic investor returns depending on the timing of an investment. For example, if two Kettleside investors were to purchase the fund at different times and had otherwise similar fee structures, they would both realize a fee reduction in the case of a hard hurdle equal to Pt × rh × p, or the product of the end-of-period fund value for year t, the hurdle rate, and the performance fee. However, in the case of a high-water mark, the time-dependent nature of this fee modification gives different results for an investor who enters the fund at a later date, as in the following example.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP Performance Fee Modifications",
+    "chunkIndex": 70,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "At the end of Year 2, Kettleside Timberland LP has capital of $108.9 million. Consider the Year 3 returns of a new investor assuming the same fund performance and fee structure—namely, a 1% management fee based on year-end AUM (rm), a 20% performance fee (p), and a high-water mark provision.\n\nRGP(High-Water Mark) = (P3 × rm) + max[0, (P3 – PHWM) × p].\n\nri = (P3 – P2 – RGP)/P2.\n\nRGP(High-Water Mark) = $128 million × 1% + max[0, ($128 million – $108.9 million) × 20%]\n\n= $5.1 million.\n\nri = ($128 million – $108.9 million – $5.1 million)/$108.9 million\n\n= 12.856%.\n\nNote that the new investor in Example 5 realizes no high-water mark reduction in fees as in the prior case and therefore faces a lower periodic return than the investor participating since the fund’s inception.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP High-Water Mark for New Investor",
+    "chunkIndex": 71,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "therefore faces a lower periodic return than the investor participating since the fund’s inception.\n\nIn other instances, the timing of returns can have a meaningful impact on manager fees and investor returns, as shown in the following example of a clawback provision.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Kettleside Timberland LP High-Water Mark for New Investor",
+    "chunkIndex": 72,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Tenderledge Opportunity Fund makes $20 million in new investments, evenly divided with $10 million into Arguston Inc. (a leveraged buyout) and $10 million to Heartfield Digital (an early-stage venture) One year later, Arguston is sold to a strategic buyer for $22 million after costs. Two years later, Heartfield Digital fails and Tenderledge is unable to recoup any of its original investment.\n\n• If Tenderledge’s fee agreement as general partner (GP) specifies a 20% performance fee of aggregate profits (p) with a clawback provision, which performance fees will Tenderledge accrue and what will it ultimately receive?\n\nSolution:\n\nGain in the Arguston investment: $22 million – $10 million = $12 million.\n\nLoss in the Heartfield Digital investment: $0 – $10 million = –$10 million.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 73,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "million = $12 million.\n\nLoss in the Heartfield Digital investment: $0 – $10 million = –$10 million.\n\nAggregate gain of Tenderledge after two years = $12 million – $10 million = $2 million.\n\nTenderledge would initially accrue 20% of the $12 million aggregate profit from the sale of Arguston at the end of the first year, or $12 million × 20% = $2.4 million. This amount is typically held in escrow for the benefit of the GP but not paid.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 74,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "20% = $2.4 million. This amount is typically held in escrow for the benefit of the GP but not paid.\n\nThe failure of Heartfield Digital in Year 2 reduces the original $12 million gain by $10 million, so the aggregate fund gain at the end of Year 2 is only $2 million. This net profit results in a performance fee of $400,000 (= $2 million × 20%). Tenderledge would then have to return $2 million of the previously accrued performance fees to LP investor capital accounts due to the clawback provision.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 75,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "e previously accrued performance fees to LP investor capital accounts due to the clawback provision.\n\n[Figure: Knowledge Check Fee and Return Calculations]\nAWJ Capital is a hedge fund with $100 million of initial investment capital. It charges a 2% management fee based on year-end AUM and a 20% incentive fee. In its first year, AWJ Capital has a 30% return. Assume management fees are calculated using end-of-period valuation.\n\n• What are the fees earned by AWJ if the incentive and management fees are calculated independently? What is an investor’s effective return given this fee structure?\n\nSolution:\n\nAWJ fees:\n\n$130 million × 2% = $2.6 million management fee.\n\n($130 million − $100 million) × 20% = $6 million incentive fee.\n\nTotal fees to AWJ Capital = $8.6 million.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 76,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "million − $100 million) × 20% = $6 million incentive fee.\n\nTotal fees to AWJ Capital = $8.6 million.\n\n• What are the fees earned by AWJ assuming that the incentive fee is calculated from the return net of the management fee? What is an investor’s net return given this fee structure?\n\nSolution:\n\n$130 million × 2% = $2.6 million management fee.\n\n($130 million − $100 million − $2.6 million) × 20% = $5.48 million incentive fee.\n\nTotal fees to AWJ Capital = $8.08 million.\n\nInvestor return = ($130 million − $100 million − $8.08 million)/$100 million = 21.92%.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 77,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": ".08 million.\n\nInvestor return = ($130 million − $100 million − $8.08 million)/$100 million = 21.92%.\n\n• If the fee structure specifies a hurdle rate of 5% and the incentive fee is based on returns in excess of the hurdle rate, what are the fees earned by AWJ assuming the performance fee is calculated net of the management fee? What is an investor’s net return given this fee structure?\n\nSolution:\n\n$130 million × 2% = $2.6 million management fee.\n\n($130 million − $100 million − $5 million − $2.6 million) × 20% = $4.48 million incentive fee.\n\nTotal fees to AWJ Capital = $7.08 million.\n\nInvestor return = ($130 million − $100 million − $7.08 million)/$100 million = 22.92%.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 78,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": ".08 million.\n\nInvestor return = ($130 million − $100 million − $7.08 million)/$100 million = 22.92%.\n\n• In the second year, the fund value declines to $110 million. The fee structure is as specified for Question 1 but also includes the use of a high-water mark (computed net of fees). What are the fees earned by AWJ in the second year? What is an investor’s net return for the second year given this fee structure?\n\nSolution:\n\n$110 million × 2% = $2.2 million management fee.\n\nNo incentive fee because the fund has declined in value.\n\nTotal fees to AWJ Capital = $2.2 million.\n\nInvestor return = ($110 million − $2.2 million − $121.4 million)/$121.4 million = –11.20%.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 79,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "million.\n\nInvestor return = ($110 million − $2.2 million − $121.4 million)/$121.4 million = –11.20%.\n\nThe beginning capital position in the second year for the investors is $130 million − $8.6 million = $121.4 million. The ending capital position at the end of the second year is $110 million − $2.2 million = $107.8 million.\n\n• In the third year, the fund value increases to $128 million. The fee structure is as specified in Questions 1 and 4. What are the fees earned by AWJ in the third year? What is an investor’s net return for the third year given this fee structure?\n\nSolution:\n\n$128 million × 2% = $2.56 million management fee.\n\n($128 million − $121.4 million) × 20% = $1.32 million incentive fee.\n\nThe $121.4 million represents the high-water mark established at the end of Year 1.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 80,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "incentive fee.\n\nThe $121.4 million represents the high-water mark established at the end of Year 1.\n\nTotal fees to AWJ Capital = $3.88 million.\n\nInvestor return = ($128 million − $3.88 million − $107.8 million)/$107.8 million = 15.14%. The ending capital position at the end of Year 3 is $124.12 million. This amount is the new high-water mark.",
+    "sectionPath": "Learning Outcome > 3.2. Alternative Investment Return Calculations > Tenderledge Opportunity Fund LP—Clawback Provision",
+    "chunkIndex": 81,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Investors seeking higher risk-adjusted returns with low correlation with common asset classes in alternative investments often track their performance based on relative returns. As is the case for more common asset classes, returns on individual alternative investments are usually compared to a benchmark of investments with similar features. These benchmarks may be interpreted differently or take on different characteristics in the case of alternative investments. For example, the use of a composite benchmark for private equity or real estate investments may be misleading if a specific investment is in a different life cycle phase than most of its peers. However, return comparisons between such investments of the same vintage year on an annual or “since inception” basis lead to more accurate results. That said, lockups and illiquidity may prevent an investor from reacting to underperformance by selling an investment.",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias",
+    "chunkIndex": 82,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "and illiquidity may prevent an investor from reacting to underperformance by selling an investment.\n\nHedge fund indexes deserve greater scrutiny given changes to the universe of funds included in a benchmark over time. For example, studies suggest that over a quarter of all hedge funds fail within the first three years due to performance problems that lead to investor defections and fund closure. The exclusion of failed funds from a given benchmark is a form of selection bias that can lead investors to overly optimistic return expectations known as survivorship bias. Survivorship bias is a major problem among hedge fund indexes that include only current investment funds and exclude those funds that are no longer available. A second form of bias relates to how and when hedge fund returns are initially included in a benchmark index. For example, a fund manager may launch several hedge fund investments at once and include only the most successful funds in an index a couple of years after inception. The subsequent inclusion or “backfilling” of prior performance data on a selective basis serves to increase average reported returns in what is known as backfill bias. Because of survivorship and backfill biases, hedge fund indexes may not reflect actual average hedge fund performance but, rather, only the returns of those hedge funds that initially performed best and/or have not failed.",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias",
+    "chunkIndex": 83,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "rather, only the returns of those hedge funds that initially performed best and/or have not failed.\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias",
+    "chunkIndex": 84,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "An investor is contemplating investing €100 million in either the ABC Hedge Fund (ABC HF) or the XYZ Fund of Funds (XYZ FOF). XYZ FOF has a “1 and 10” fee structure and invests 10% of its AUM in ABC HF. ABC HF has a standard “2 and 20” fee structure with no hurdle rate. Management fees are calculated on an annual basis on AUM at the beginning of the year. For simplicity, assume that management fees and incentive fees are calculated independently. ABC HF has a 20% return for the year before management and incentive fees.\n\n• Calculate the return to the investor from investing directly in ABC HF.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 85,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ncentive fees.\n\n• Calculate the return to the investor from investing directly in ABC HF.\n\nSolution:\n\nABC HF has a profit before fees on a €100 million investment of €20 million (= €100 million × 20%). The management fee is €2 million (= €100 million × 2%), and the incentive fee is €4 million (= €20 million × 20%). The return to the investor is 14% [= (20 − 2 − 4)/100].\n\n• Calculate the return to the investor from investing in XYZ FOF. Assume that the other investments in the XYZ FOF portfolio generate the same return before management fees as those of ABC HF and that XYZ FOF has the same fee structure as ABC HF.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 86,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "management fees as those of ABC HF and that XYZ FOF has the same fee structure as ABC HF.\n\nSolution:\n\nXYZ FOF earns a 14% return, or €14 million profit after fees on €100 million invested with hedge funds. XYZ FOF charges the investor a management fee of €1 million (= €100 million × 1%) and an incentive fee of €1.4 million (= €14 million × 10%). The return to the investor is 11.6% [= (14 − 1 − 1.4)/100].\n\n• Why would the investor choose to invest in a fund of funds instead of a hedge fund given the effect of the “double fee” demonstrated in the answers to Questions 1 and 2?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 87,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "nd given the effect of the “double fee” demonstrated in the answers to Questions 1 and 2?\n\nSolution:\n\nThis scenario assumes that returns are the same for all underlying hedge funds. In practice, this result will not likely be the case, and XYZ FOF may provide due diligence expertise and potentially valuable diversification. In addition, the underlying hedge fund might be closed to new investors and investing in the FOF may be the only way to access the hedge fund.\n\n[Figure: Question Set]\n\n• Soft Hurdle",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 88,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ting in the FOF may be the only way to access the hedge fund.\n\n[Figure: Question Set]\n\n• Soft Hurdle\n\nA real estate investment fund has deployed $100 million initial capital to purchase a property. The fund has a soft hurdle preferred return to investors of 8% per annum and an 80%/20% carried interest incentive split thereafter (with a standard catch-up clause). At the end of Year 2, the property is sold for a total of $160 million.\n\nIgnoring management fees, what are the correct distributions to the LPs and the GP?\n\nSolution:\n\nWith a soft hurdle arrangement, the carried interest is calculated on the entire annual gross return as long as the set hurdle is exceeded. To calculate the distributions of gain, one needs to construct a waterfall of cash flows.",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 89,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "exceeded. To calculate the distributions of gain, one needs to construct a waterfall of cash flows.\n\nFirst, the LPs would be due their $100 million initial investment.\n\nThen, they would be due $16 million (8% preferred return on initial capital for two years).\n\nThe soft hurdle has been met, and the GP is due the carried interest until 20% of the profits generated is received, or $4 million (2% for two years), which would be paid to the GP next as a catch-up to the achieved hurdle return.\n\nThe residual amount would be $160 million − $100 million − $16 million − $4 million = $40 million. This amount would then be split 80% to the LPs and 20% to the GP, or $32 million and $8 million, respectively.",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 90,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "t would then be split 80% to the LPs and 20% to the GP, or $32 million and $8 million, respectively.\n\nSo, the total payout with a soft annual hurdle of 8% of the $160 million would end up with the following waterfall:\n\n|  | LP | GP |\n| --- | --- | --- |\n| Return of Capital | $100 m |  |\n| 8% Preferred per Annum | $16 m |  |\n| GP Catch-Up 20% |  | $4 m |\n| 80%/20% Split | $32 m | $8 m |\n| Total Payout | $148 m | $12 m |\n\n• Hard Hurdle\n\nFollowing Question 1, how would the distributions to the LPs and GP have been different if the real estate investment fund had a hard hurdle of 8% per annum and no catch-up clause?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 91,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "the real estate investment fund had a hard hurdle of 8% per annum and no catch-up clause?\n\nSolution:\n\nIf the fund had a hard hurdle rate instead (i.e., no catch-up clause), only the amount above the $100 return of capital and $16 million preferred return would be subject to the 20% carried interest incentive to the GP: 20% × $44 million = $8.8 million—quite a bit less than the carried interest payment with the soft hurdle. The LPs would be due the balance of $35.2 million (= $44 million − $8.8 million incentive). This would result in the following total payout:\n\n|  | LP | GP |\n| --- | --- | --- |\n| Return of Capital | $100 m |  |\n| 8% Preferred per Annum | $16 m |  |\n| 80%/20% Split above Hurdle | $35.2 m | $8.8 m |\n| Total Payout | $151.2 m | 8.8 m |\n\n• Calculating Net Return",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 92,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "plit above Hurdle | $35.2 m | $8.8 m |\n| Total Payout | $151.2 m | 8.8 m |\n\n• Calculating Net Return\n\nCapricorn Fund of Funds invests GBP100 million in each of Alpha Hedge Fund and ABC Hedge Fund. Capricorn Fund of Funds has a “1 and 10” fee structure. Management fees and incentive fees are calculated independently at the end of each year. After one year, net of their respective management and incentive fees, Capricorn’s investment in Alpha is valued at GBP80 million and Capricorn’s investment in ABC is valued at GBP140 million. The annual return to an investor in Capricorn Fund of Funds, net of fees assessed at the fund-of-funds level, is closest to:\n\n• 7.9%.\n\n• 8.0%.\n\n• 8.1%.\n\nSolution:\n\nA is correct, because the net investor return is 7.9%, calculated as follows:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 93,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": ".\n\n• 8.1%.\n\nSolution:\n\nA is correct, because the net investor return is 7.9%, calculated as follows:\n\nFirst, note that “1 and 10” refers to a 1% management fee and a 10% incentive fee.\n\nEnd-of-year capital = GBP140 million + GBP80 million = GBP220 million.\n\nManagement fee = GBP220 million × 1% = GBP2.2 million.\n\nIncentive fee = (GBP220 million − GBP200 million) × 10% = GBP2 million.\n\nTotal fees to Capricorn = GBP2.2 million + GBP2 million = GBP4.2 million.\n\nInvestor net return = (GBP220 − GBP200 − GBP4.2)/GBP200 = 7.9%.\n\nIf, however, the incentive fee is calculated after deduction of management fees (instead of being calculated independently), then the incentive fee would become (GBP220 million – GBP200 million – GBP2.2 million) × 10% = GBP1.78 million",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 94,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ncentive fee would become (GBP220 million – GBP200 million – GBP2.2 million) × 10% = GBP1.78 million\n\nInvestor net return would have become (GBP220 – GBP200 – GBP2.2 – GBP1.78)/GBP200 ≈ 8.0%.\n\n• IRR vs. MOIC\n\nMatch the advantages and disadvantages of IRR and MOIC as performance measures for long-lived alternative investments:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 95,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "s and disadvantages of IRR and MOIC as performance measures for long-lived alternative investments:\n\n| Return Metrics | Advantages/Disadvantages |\n| --- | --- |\n| 1. IRR | A. ignores timing of cash flows. |\n|  | B. considers timing of cash flows. |\n|  | C. is more complicated to calculate. |\n| 2. MOIC | D. is easy to calculate and understand. |\n|  | E. requires assumptions on opportunity costs and reinvestment rates. |\n|  | F. is the preferred measure for long-lived alternative investments. |\n|  | G. is commonly used by private equity and real estate investors as a shortcut. |\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 96,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "s. |\n|  | G. is commonly used by private equity and real estate investors as a shortcut. |\nSolution:\n\n• IRR (F) is the preferred measure for long-lived alternative investments, because it (B) considers timing of cash flows, but it (C) is more complicated to calculate and (E) requires assumptions on opportunity costs and reinvestment rates.\n\n• MOIC (G) is commonly used by private equity and real estate investors as a shortcut, because it (D) is easy to calculate and understand, but it (A) ignores timing of cash flows.\n\n• Either/or Fee Structure",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 97,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "asy to calculate and understand, but it (A) ignores timing of cash flows.\n\n• Either/or Fee Structure\n\nA closed-end infrastructure fund with initial capital of €100 million has an either/or fee structure under which the GP can either charge a 1% management fee or accept a higher 25% incentive fee, whichever is higher. All fees are calculated based on end-of-period net asset value. Standard high-water mark provisions apply.\n\nThe fund returns for the first five years are as follows:\n\n| Year | NAV (€ millions) | Gross Return |\n| --- | --- | --- |\n| 1 | 98.00 | -2% |\n| 2 | 93.10 | -5% |\n| 3 | 108.00 | 16% |\n| 4 | 129.60 | 20% |\n| 5 | 176.26 | 36% |\nPlease calculate the fees received by the GP for each of the five years.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 98,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "| 176.26 | 36% |\nPlease calculate the fees received by the GP for each of the five years.\n\nSolution:\n\nThe management and incentive fees that can be received by the GP in each year are tabulated as follows:",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 99,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "management and incentive fees that can be received by the GP in each year are tabulated as follows:\n\n| Year | NAV (€ millions) | Gross Return | Management Fee (%) | Incentive Fee (%) | Total Fee (€ millions) |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 98.00 | –2% | 1% | — | 0.98 |\n| 2 | 93.10 | –5% | 1% | — | 0.93 |\n| 3 | 108.00 | 16% | — | 25%(108 – 100) × 25% | 2.00 |\n| 4 | 129.60 | 20% | — | 25%(129.6 – 108.0) × 25% | 5.40 |\n| 5 | 176.26 | 36% | — | 25%(176.26 – 129.60) × 25% | 11.67 |\n|  |  |  |  | Cumulative fees | 20.98 |\nNote that because the fund made a loss in Year 1 and in Year 2, there is no incentive fee and the GP can receive only the 1% management fee. In Year 3, when the fund made a profit, the incentive fee can be charged on the gain above the last high-water mark, which was the initial €100 million in Year 0. Since the management fee for Year 3 would have been just €1.08 million (= €108 million × 1%), the GP will be better off receiving the incentive fee of €2 million. Likewise, for Years 4 and 5, the GP can choose to receive the incentive fee at 25% of the profits in those two years without earning any management fee.",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 100,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "ceive the incentive fee at 25% of the profits in those two years without earning any management fee.\n\n• Hedge Fund Indexes\n\nA common problem with hedge fund indexes is the upward bias due to:\n\n• backfill bias only.\n\n• survivorship bias only.\n\n• both backfill and survivorship bias.\n\nSolution:\n\nC is correct. Both backfill bias and survivorship bias are common in hedge fund indexes.",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 101,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  },
+  {
+    "text": "Solution:\n\nC is correct. Both backfill bias and survivorship bias are common in hedge fund indexes.\n\nSurvivorship bias refers to the selection bias in the index due to the exclusion of failed funds from a given benchmark. It leads to overly optimistic return expectations. Backfill bias refers to hedge funds including only the most successful funds in an index a few years after inception. The subsequent inclusion or “backfilling” of prior performance data on a selective basis serves to increase average reported returns. Both of these biases result in an upward bias in hedge fund indexes because they may reflect not actual average hedge fund performance but, rather, only the returns of those funds that initially performed best and/or have not failed.",
+    "sectionPath": "Learning Outcome > 3.3. Relative Alternative Investment Returns and Survivorship Bias > Comparison of Returns: Investment Directly into a Hedge Fund or through a Fund of Hedge Funds",
+    "chunkIndex": 102,
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns"
+  }
+]

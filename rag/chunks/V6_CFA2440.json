@@ -1,0 +1,668 @@
+[
+  {
+    "text": "Prior lessons on yield measures established that a fixed-income investor’s rate of return will equal a bond’s yield-to-maturity (YTM) under certain assumptions. In these lessons, we explore the sources of return for fixed-income investments and demonstrate investment returns in different scenarios, including the one embedded in the YTM calculations. Prior lessons also established interest rate risk. We show how investment horizon, in relation to a bond’s features, is a key determinant of interest rate risk for investors and how different investors in the same fixed-income investment can have different returns and views on risk. Finally, we introduce Macaulay duration, a weighted-average measure of the time to receipt for a bond’s cash flows, and demonstrate how holding a bond for its Macaulay duration balances reinvestment and price risks.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "and demonstrate how holding a bond for its Macaulay duration balances reinvestment and price risks.\n\n[Figure: Learning Module Overview]\n\n• There are three sources of return for fixed-rate bond investors: (1) coupon and principal payments, (2) reinvestment of coupons, and (3) gain or loss on the sale of the bond if the bond is sold prior to maturity.\n\n• The rate of return on a fixed-rate bond investment is found by using the holding period, the future value of coupons received, the sale price, and the purchase price to calculate a compounded, annualized rate of return.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ceived, the sale price, and the purchase price to calculate a compounded, annualized rate of return.\n\n• If all cash flows are received at scheduled dates, coupons are reinvested at the same rate as a bond’s YTM, and the bond is held to maturity, an investor’s annualized compounded rate of return will equal the bond’s YTM. If any of those assumptions do not hold, the investor’s rate of return will vary.\n\n• Reinvestment risk and price risk are types of interest rate risk and have an inverse relationship. Reinvestment risk is the risk of decreasing reinvestment returns on cash flows, which occurs when interest rates fall. Price risk refers to declining prices and occurs when interest rates rise.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "when interest rates fall. Price risk refers to declining prices and occurs when interest rates rise.\n\n• The longer the investment horizon, the more important reinvestment risk is relative to price risk. If an investor’s investment horizon equals the Macaulay duration of a bond, the risks equally offset each other.\n\n• Macaulay duration is the weighted-average time to receipt of a bond’s cash flows, where the weights of each cash flow in the calculation are each cash flow’s share of the bond’s full price (i.e., present value).\n\n• When the investment horizon is greater than (less than, equal to) a bond’s Macaulay duration, coupon reinvestment risk is higher than (lower than, equal to) the bond’s price risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ulay duration, coupon reinvestment risk is higher than (lower than, equal to) the bond’s price risk.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of the learning module.\n\n• A source of risk for a buy-and-hold fixed-income investor, ignoring credit risk, is from:\n\n• capital gain/loss on sale only.\n\n• coupon reinvestment only.\n\n• neither capital gain/loss on sale nor coupon reinvestment.\n\nSolution:\n\nB is correct. Changes in interest rates during the holding period of the bond will impact returns from reinvestment of coupons.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "terest rates during the holding period of the bond will impact returns from reinvestment of coupons.\n\nA is incorrect because for a buy-and-hold investor, there is no risk of capital gain or loss since the investor is not selling the bond prior to maturity and will get the par value of the bond at the maturity date.\n\nC is incorrect because a buy-and-hold investor’s returns are impacted by the rate earned on the reinvestment of coupons, or reinvestment risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "stor’s returns are impacted by the rate earned on the reinvestment of coupons, or reinvestment risk.\n\n• A family office purchases a six-year, 5.8% annual coupon eurobond priced at par for settlement on 15 December 2031. The bond matures on 15 December 2037. Immediately after the purchase of the bond, interest rates rise to 6.5%. The family office sells the bond after three years. The family office’s total annualized return on the investment was closest to:\n\n• 5.28%.\n\n• 5.80%.\n\n• 6.50%.\n\nSolution:\n\nA is correct. The total annualized return is composed of the (1) coupon payments, (2) reinvestment of coupons, and (3) gain/loss on the sale. This is equal to 5.28%, as shown below.\n\nThe future value of the coupons including reinvestment is\n\n= –FV(0.065, 3, 5.8, 0, 0) = 18.556.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ow.\n\nThe future value of the coupons including reinvestment is\n\n= –FV(0.065, 3, 5.8, 0, 0) = 18.556.\n\nThe sale price of the bond after three years is\n\n= –PV(0.065, 3, 5.8, 100, 0) = 98.146.\n\nThe realized return, r, is\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((18.556 + 98.146)/(100))^(1)/(3) − 1.$ \n\nr = 0.0528 = 5.28%\n\nB is incorrect because it would be the return if interest rates remained at 5.8%.\n\nC is incorrect because 6.5% is the interest rate at which the coupons will be reinvested, not the rate of return for the family office on the investment.\n\n• The risk to an investor who buys a bond at par value and intends to sell it before the receipt of the first coupon payment, ignoring credit risk, is most likely from:\n\n• price risk.\n\n• reinvestment risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "irst coupon payment, ignoring credit risk, is most likely from:\n\n• price risk.\n\n• reinvestment risk.\n\n• neither price risk nor reinvestment risk.\n\nSolution:\n\nA is correct. Changes in interest rates can affect the price of the bond and, therefore, the returns for the investor.\n\nB is incorrect because if the investor intends to sell the bond before the receipt of the first coupon, then reinvestment risk is irrelevant because no coupons will be reinvested.\n\nC is incorrect because the investor faces price risk.\n\n• Reinvestment risk and price risk of a bond offset one another if an investor’s investment horizon is:\n\n• equal to the bond’s time-to-maturity.\n\n• equal to the bond’s Macaulay duration.\n\n• less than the bond’s Macaulay duration.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ity.\n\n• equal to the bond’s Macaulay duration.\n\n• less than the bond’s Macaulay duration.\n\nSolution:\n\nB is correct. When the investment horizon is equal to the Macaulay duration, the gain (loss) from coupon reinvestment is offset by the loss (gain) in the price of the bond from changes in interest rates.\n\nA is incorrect because if an investor holds a bond to maturity (ignoring credit risk), the investor faces no price risk but does face reinvestment risk. Therefore, reinvestment risk will dominate price risk.\n\nC is incorrect because if the investment horizon is less than the Macaulay duration, price risk dominates reinvestment risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "f the investment horizon is less than the Macaulay duration, price risk dominates reinvestment risk.\n\n• Hightest Capital purchases a 15-year, 6.8% annual coupon bond and has an investment horizon of 7.0 years. The Macaulay duration of the bond is 9.85 years. The duration gap at the time of purchase is closest to:\n\n• 2.85.\n\n• 5.15.\n\n• 8.00.\n\nSolution:\n\nA is correct. The duration gap for a bond is the difference between its Macaulay duration and the investor’s investment horizon: 9.85 – 7.0 = 2.85.\n\nB is incorrect because it is the difference between the bond’s maturity and its Macaulay duration (15 – 9.85 = 5.15).\n\nC is incorrect because it is the difference between the bond’s maturity and the investor’s investment horizon (15 – 7 = 8.00).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "is the difference between the bond’s maturity and the investor’s investment horizon (15 – 7 = 8.00).\n\n• Consider a bond that has two years remaining to maturity, a coupon of 4% paid semiannually, and a yield-to-maturity of 4.60%. Assuming it is 63 days into the first coupon period and a 30/360 basis, the bond’s annualized Macaulay duration is closest to:\n\n• 0.9419 years.\n\n• 1.7666 years.\n\n• 1.9416 years.\n\nSolution:\n\nB is correct.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "duration is closest to:\n\n• 0.9419 years.\n\n• 1.7666 years.\n\n• 1.9416 years.\n\nSolution:\n\nB is correct.\n\n| Period | Time to Receipt | Cash Flow | PV | Weight | Time to Receipt × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1.0000 | 0.6500 | 2.0000 | 1.9707 | 0.0198 | 0.0129 |\n| 2.0000 | 1.6500 | 2.0000 | 1.9264 | 0.0193 | 0.0319 |\n| 3.0000 | 2.6500 | 2.0000 | 1.8830 | 0.0189 | 0.0501 |\n| 4.0000 | 3.6500 | 102.0000 | 93.8759 | 0.9420 | 3.4383 |\n|  |  |  | 99.6559 | 1.0000 | 3.5331 |\n|  |  |  |  | Annualized MacDur | 1.7666 |\nThe first cash flow’s time-to-receipt is (180-63)/180 = 0.65 periods from now as it is 63 days into the period. Each subsequent cash flow is received one period later after the first, so time-to-receipt = 0.65 + 1, 0.65 + 2, and so on.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ow is received one period later after the first, so time-to-receipt = 0.65 + 1, 0.65 + 2, and so on.\n\n• Consider a bond that has five years remaining to maturity, a coupon of 0% paid annually, and a yield-to-maturity of –0.38%. Assuming it is the issuance date and a 30/360 basis, the bond’s annualized Macaulay duration is closest to:\n\n• 3.5361 years.\n\n• 5.0000 years.\n\n• 6.3412 years.\n\nSolution:\n\nB is correct. No calculation is required, because the Macaulay duration of a zero-coupon bond is its time-to-maturity unless it is between coupon dates. To demonstrate, however, see the following table:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ime-to-maturity unless it is between coupon dates. To demonstrate, however, see the following table:\n\n| Period | Time to Receipt | Cash Flow | PV | Weight | Time to Receipt × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1.0000 | 1.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |\n| 2.0000 | 2.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |\n| 3.0000 | 3.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |\n| 4.0000 | 4.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |\n| 5.0000 | 5.0000 | 100.0000 | 100.9554 | 1.0000 | 5.0000 |\n|  |  |  | 100.9554 | 1.0000 | 5.0000 |",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the sources of return from investing in a fixed-rate bond;\nFixed-rate bond investors have three sources of return: (1) receipt of promised coupon and principal payments on the scheduled dates, (2) reinvestment of coupon payments, and (3) potential capital gains or losses on the sale of the bond prior to maturity. We now focus on how interest rate changes affect the reinvestment of coupon payments and a bond’s market price if sold prior to maturity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "nges affect the reinvestment of coupon payments and a bond’s market price if sold prior to maturity.\n\nWe start with two investors buying BRWA’s new 10-year, 6.2% (annual) coupon eurobond, but each investor has a different time horizon for holding it. Initially, interest rates are unchanged. Then, we demonstrate the impact of higher interest rates on investors’ total return. Finally, we show the effect of lower interest rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "gher interest rates on investors’ total return. Finally, we show the effect of lower interest rates.\n\n[Figure: Example 1]\nThe first investor, Viswan Family Office (VFO), is a “buy-and-hold” investor, purchasing BRWA’s new 10-year, 6.2% (annual) coupon eurobond priced at par (settlement: 15 October 2025; maturity: 15 October 2035) and holds it to maturity. If the coupon payments are reinvested at 6.2%, the yield-to-maturity, the future value of the coupons on the bond’s maturity date, is found using Microsoft Excel’s FV function:\n\n= -FV(Rate, Nper, Pmt, Pv, Type),\n\nwhere Type indicates payment at the end (0) or beginning (1) of the period. For this bond,\n\n= -FV(0.062, 10, 6.2, 0, 0) = 82.493 per 100 of par value.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "inning (1) of the period. For this bond,\n\n= -FV(0.062, 10, 6.2, 0, 0) = 82.493 per 100 of par value.\n\nWhile 62 (= 6.2 × 10) in total coupons is received, the excess amount, 20.493 (= 82.493 – 62), is the “interest-on-interest” gain from reinvesting and compounding. The investor’s rate of return, expressed as a compound annual growth rate, is 6.20%.\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((82.493 + 100)/(100))^(1)/(10) − 1.$ \n\nr = 0.0620 = 6.20%.\n\nExample 1 demonstrates that yield-to-maturity at the time of purchase equals the investor’s rate of return under three assumptions: (1) the investor holds the bond to maturity, (2) there is no default by the issuer, and (3) the coupon interest payments are reinvested at that same rate of interest.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "lt by the issuer, and (3) the coupon interest payments are reinvested at that same rate of interest.\n\nExample 2 considers the second investor, Baywhite Financial (Baywhite), which also buys the 10-year, 6.2% annual coupon payment bond and pays the same price. However, Baywhite has a four-year investment horizon, so coupon interest is reinvested for four years, and the bond is sold immediately after receiving the fourth coupon payment.\n\n[Figure: Example 2]\nBaywhite buys BRWA’s 10-year, 6.2% eurobond but sells after four years. If the coupon payments are reinvested at 6.2% for four years, the future value of the reinvested coupons is 27.20321 per 100 of par value.\n\n= −FV(0.062, 4, 6.2, 0, 0) = 27.203.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ue of the reinvested coupons is 27.20321 per 100 of par value.\n\n= −FV(0.062, 4, 6.2, 0, 0) = 27.203.\n\nInterest-on-interest gain from reinvesting and compounding is 2.403 (= 27.203 – 24.800). When the bond is sold, it has six years remaining to maturity. Assuming yield-to-maturity remains 6.2%, the sale price is still 100% of par.\n\nBaywhite’s annualized rate of return is 6.20%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((27.203 + 100)/(100))^(1)/(4) − 1.$ \n\nr = 0.0620 = 6.20%.\n\nHorizon yield is an investor’s IRR based on the total return (reinvested coupon payments plus sale price or redemption amount) and the purchase price of the bond. The horizon yield on a bond investment is the annualized holding-period rate of return.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "of the bond. The horizon yield on a bond investment is the annualized holding-period rate of return.\n\nIn Example 2, Baywhite’s horizon yield is 6.2%, which matches the original yield-to-maturity even though Baywhite did not hold the bond until maturity. This example shows that the realized horizon yield matches the original yield-to-maturity if (1) coupon payments are reinvested at the same interest rate as the original yield-to-maturity and (2) the bond is sold at a price on the constant-yield price trajectory, implying there is no capital gain or loss when the bond is sold. Importantly, capital gains (losses) arise if a bond is sold at a price above (below) its constant-yield price trajectory, as shown in a prior lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "nd is sold at a price above (below) its constant-yield price trajectory, as shown in a prior lesson.\n\nA point on the trajectory represents the carrying value of the bond at that time. The carrying value is the purchase price plus (minus) the amortized amount of the discount (premium) if the bond is purchased at a price below (above) par value. The constant-yield price trajectory for the investors in Example 1 and Example 2 is a flat curve at a price of 100 as the bonds were purchased and sold at par.\n\nWe now demonstrate the impact of higher interest rates on VFO and Baywhite by increasing interest rates by 100 basis points (bps) immediately after investment. The yield on the bond increases from 6.20% to 7.20%, and coupon reinvestment rates go up by 100 bps as well.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "d on the bond increases from 6.20% to 7.20%, and coupon reinvestment rates go up by 100 bps as well.\n\n[Figure: Example 3]\nVFO, the buy-and-hold investor, purchases BRWA’s new 10-year, 6.2% (annual) coupon eurobond at par, and then interest rates immediately increase to 7.20%. The future value of the reinvested coupons at 7.20% for 10 years is\n\n= −FV(0.072, 10, 6.2, 0, 0) = 86.475.\n\nAnd VFO’s realized rate of return (horizon yield) is 6.43%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((86.475 + 100)/(100))^(1)/(10) − 1.$ \n\nr = 0.0643 = 6.43%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "$r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((86.475 + 100)/(100))^(1)/(10) − 1.$ \n\nr = 0.0643 = 6.43%.\n\nVFO benefits from the higher coupon reinvestment rate. The realized horizon yield is 6.43%, 23 bps higher than the outcome in Example 1, when interest rates were constant. Importantly, VFO does not incur a capital gain or loss because it holds the bond until maturity.\n\n[Figure: Example 4]\nBaywhite buys the same BRWA eurobond at par, interest rates immediately rise to 7.2%, and it sells the bonds four years later. The future value of the reinvested coupons at 7.2% is\n\n= -FV(0.072, 4, 6.2, 0, 0) = 27.609.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "s later. The future value of the reinvested coupons at 7.2% is\n\n= -FV(0.072, 4, 6.2, 0, 0) = 27.609.\n\nWe must also calculate the sale price of the bond because the change in interest rates affects the bond’s price and, unlike VFO, Baywhite is selling it before maturity. We calculate the sale price after four years as\n\n= –PV(0.072, 6, 6.2, 100, 0) = 95.263,\n\nresulting in a realized four-year horizon yield of 5.28%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((27.609 + 95.263)/(100))^(1)/(4) − 1.$ \n\nr = 0.0528 = 5.28%.\n\nWhile Baywhite also benefits from the higher coupon reinvestment rate, it is more than offset by the capital loss from the sale of the bonds at the higher yield (lower price). Thus, Baywhite’s rate of return is lower than in Example 2, where the interest rate remained at 6.2%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "hus, Baywhite’s rate of return is lower than in Example 2, where the interest rate remained at 6.2%.\n\nWe now examine the rates of return for these two investors if interest rates decline by 100 bps; the yield on the BRWA bonds fall from 6.20% to 5.20% immediately after they are purchased.\n\n[Figure: Knowledge Check]\nImmediately after VFO, the buy-and-hold investor, purchases BRWA’s 10-year eurobonds at par, interest rates fall to 5.20%.\n\n• Calculate the future value of reinvested coupons.\n\nSolution:\n\nThe future value of reinvesting the coupon payments at 5.20% for 10 years is\n\n= −FV(0.052, 10, 6.2, 0, 0) = 78.715.\n\n• Calculate VFO’s horizon yield (realized rate of return).\n\nSolution:\n\nVFO’s horizon yield is 5.98%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "lized rate of return).\n\nSolution:\n\nVFO’s horizon yield is 5.98%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$\n\n $r = ((78.715 + 100)/(100))^(1)/(10) − 1.$ \n\nr = 0.0598 = 5.98%.\n\n• Contrast VFO’s investment outcome in this scenario to Example 1 and Example 3.\n\nSolution:\n\nVFO suffers from the lower coupon reinvestment rate. The realized horizon yield of 5.98% is 22 bps lower than the result in Example 1, when interest rates were unchanged, and 45 bps lower than the result in Example 3. There is no capital gain or loss, because the bonds are held until maturity. VFO’s experience indicates that interest rate risk for a buy-and-hold investor arises entirely from reinvestment risk.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ndicates that interest rate risk for a buy-and-hold investor arises entirely from reinvestment risk.\n\nBaywhite buys BRWA’s 10-year Eurobonds at par, and interest rates fall immediately to 5.20%. Baywhite sells the bonds after four years.\n\n• Calculate the future value of the reinvested coupons.\n\nSolution:\n\nThe future of the reinvested coupons is\n\n= –FV(0.052, 4, 6.2, 0, 0) = 26.802.\n\n• Calculate Baywhite’s horizon yield (realized rate of return).\n\nSolution:\n\nThe sale price of the bond after four years is\n\n= –PV(0.052, 6, 6.2, 100, 0) = 105.043,\n\nresulting in a realized four-year horizon yield of 7.16%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((26.802 + 105.043)/(100))^(1)/(4) − 1.$ \n\nr = 0.0716 = 7.16%\n\n• Contrast Baywhite’s investment outcome in this scenario to Example 2 and Example 4.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": ".0716 = 7.16%\n\n• Contrast Baywhite’s investment outcome in this scenario to Example 2 and Example 4.\n\nSolution:\n\nThe reduction in the future value of the coupons is more than offset by Baywhite’s capital gain from the sale. Consequently, Baywhite’s horizon yield is higher than in both Example 2 and Example 4.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "rom the sale. Consequently, Baywhite’s horizon yield is higher than in both Example 2 and Example 4.\n\nAs just demonstrated, interest income is the return associated with the passage of time, so it includes the receipt of coupon interest, the reinvestment of those coupons, and the amortization of the discount (or premium) from purchase at a price below (or above) par value to realign the return with the market discount rate. A capital gain or loss is the investor’s return associated with the change in the value of the security, which for a fixed-rate bond arises from a change in the yield-to-maturity (i.e., the implied market discount rate).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ed-rate bond arises from a change in the yield-to-maturity (i.e., the implied market discount rate).\n\nThis series of examples illustrates an important point about fixed-rate bonds: an investor’s investment horizon is at the heart of understanding interest rate risk and return. There are two offsetting types of interest rate risk that affect the bond investor: reinvestment risk and price risk. The future value of reinvested coupon payments increases when interest rates rise and decreases when rates fall. The sale price on a bond that matures after the horizon date decreases when interest rates rise and increases when rates fall.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "hat matures after the horizon date decreases when interest rates rise and increases when rates fall.\n\nReinvestment risk matters more when the investor has a long-term investment horizon. A buy-and-hold investor only has reinvestment risk. Price risk matters more when the investor has a short-term investment horizon. An investor who sells before the first coupon is received has only price risk. Thus, two investors holding the same bond can have different exposures to interest rate risk if they have different investment horizons.\n\n[Figure: Question Set]\n\n• Fill in the blanks using the two words below:\n\nReinvestment risk\n\nPrice risk",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "igure: Question Set]\n\n• Fill in the blanks using the two words below:\n\nReinvestment risk\n\nPrice risk\n\nAn investor who has a long-term investment horizon is more concerned about _____________, while the investor with a short-term investment horizon is more concerned about ____________.\n\nSolution:\n\nAn investor who has a long-term investment horizon is more concerned about reinvestment risk, while the investor with a short-term investment horizon is more concerned about price risk.\n\n• What is the carrying value of a bond?\n\nSolution:\n\nThe carrying value of a bond is the total value of the price at which the bond was purchased plus (minus) the adjustment for amortization of the discount (premium) if the bond is purchased at a price below (above) par value.\n\n• Match the following",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "scount (premium) if the bond is purchased at a price below (above) par value.\n\n• Match the following\n\n| Future value of coupons | Interest rates |\n| --- | --- |\n| A. Increase | Decrease |\n| B. Decrease | Increase |\nSolution:\n\nThe answer to A is increase. The future value of coupons has a direct relationship with interest rates. Rising interest rates mean coupons are reinvested at a higher rate, increasing their future value.\n\nThe answer to B is decrease. The future value of coupons has a direct relationship with interest rates. Falling interest rates mean coupons are reinvested at a lower rate, decreasing their future value.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": ". Falling interest rates mean coupons are reinvested at a lower rate, decreasing their future value.\n\n• An investor purchases a five-year, 5.6% (annual) coupon priced at par (settlement: 15 December 2031; maturity: 15 December 2036) and sells it after two years. Immediately after the purchase of the bond, interest rates rise to 5.9%. The investor’s total return at the end of two years is closest to:\n\n• 5.23%.\n\n• 5.60%.\n\n• 5.75%.\n\nSolution:\n\nA is correct. The investor’s total return is composed of the (1) coupons, (2) reinvestment of coupons, and (3) gain/loss on sale prior to maturity.\n\nThe future value of the coupons assuming reinvestment at 5.90% is\n\n= –FV(0.059, 2, 5.6, 0, 0) = 11.5304.\n\nThe sale price of the bond after two years, when three years remain to maturity, is",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": ", 0) = 11.5304.\n\nThe sale price of the bond after two years, when three years remain to maturity, is\n\n= –PV(0.059, 3, 5.6, 100, 0) = 99.1966.\n\nThe realized rate of return is 5.23%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((11.530 + 99.197)/(100))^(1)/(2) − 1.$ \n\nr = 0.0523 = 5.23%.\n\nB is incorrect because it is the rate of return if interest rates remain at 5.60%.\n\nC is incorrect because it is the average of the two rates (i.e., the coupon rate, 5.6%, and the new, higher interest rate, 5.9%).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "the average of the two rates (i.e., the coupon rate, 5.6%, and the new, higher interest rate, 5.9%).\n\n• An investor purchases a seven-year, 6.7% (annual) coupon eurobond priced at par (settlement: 15 December 2031; maturity: 15 December 2038) and sells it after four years. Immediately after the purchase of the bond, interest rates fall to 6.3%. The investor’s annualized rate of return at the end of four years is closest to:\n\n• 6.50%.\n\n• 6.66%.\n\n• 6.89%.\n\nSolution:\n\nC is correct. The future value of the coupon and its reinvestment at 6.30% is\n\n= –FV(0.063, 4, 6.7, 0, 0) = 29.441.\n\nThe sale price of the bond after four years is\n\n= –PV(0.063, 3, 6.7, 100, 0) = 101.063.\n\nThe investor’s rate of return is 6.89%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((29.441 + 101.063)/(100))^(1)/(4) − 1.$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "eturn is 6.89%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((29.441 + 101.063)/(100))^(1)/(4) − 1.$\n\nr= 0.0689 = 6.89%.\n\nA is incorrect because this is the average of the annual coupon rate and the prevailing interest rate.\n\nB is incorrect because this calculation does not account for the appreciation in the bond price after interest rates fall.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the relationships among a bond’s holding period return, its Macaulay duration, and the investment horizon;\n\n• ☐ define, calculate, and interpret Macaulay duration.\nWe now extend the prior discussion by introducing a third investor in BRWA’s 10-year, 6.2% annual eurobonds: Hightest Capital, which has an 8-year time horizon. If interest rates remain at 6.20%, the future value of reinvested coupon interest is\n\n= –FV(0.062, 8, 6.2, 0, 0) = 61.807.\n\nWhen the bond is sold, it has two years remaining to maturity. Assuming yield-to-maturity remains at 6.2% and the sale price is 100, Hightest’s horizon yield (realized rate of return) is 6.20%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((61.807 + 100)/(100))^(1)/(8) − 1.$ \n\nr = 0.0620 = 6.20%.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "$r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((61.807 + 100)/(100))^(1)/(8) − 1.$ \n\nr = 0.0620 = 6.20%.\n\nIf interest rates immediately rose to 7.20% after the purchase, the future value of coupons would increase:\n\n= –FV(0.072, 8, 6.2, 0, 0) = 64.071.\n\nAnd the price of the bond at the time of sale would fall:\n\n= –PV(0.072, 2, 6.2, 100, 0) = 98.197.\n\nHightest’s realized eight-year horizon yield is now 6.24%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((64.071 + 98.197)/(100))^(1)/(8) − 1.$ \n\nr = 0.0624 = 6.24%.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "= ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((64.071 + 98.197)/(100))^(1)/(8) − 1.$ \n\nr = 0.0624 = 6.24%.\n\nNotice that the capital loss from the bond sale of 1.803 (= 98.197 – 100.00) is roughly matched by the additional coupon reinvestment income of 2.265 from the increase in interest rates. Therefore, Hightest’s total return is nearly the same as in the stable rate scenario (6.24%, compared with 6.20%).\n\nNow assume instead that market interest rates fall by 100 bps, to 5.20%. The future value of coupons decreases while the price of the bond at the time of sale increases:\n\n= –FV(0.052, 8, 6.2, 0, 0) = 59.630.\n\n= –PV(0.052, 2, 6.2, 100, 0) = 101.854.\n\nHightest’s realized eight-year horizon yield is now 6.17%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((59.630 + 101.854)/(100))^(1)/(8) − 1.$",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "d is now 6.17%:\n\n $r = ((F V)/(P V))^(1)/(T) − 1.$ \n\n $r = ((59.630 + 101.854)/(100))^(1)/(8) − 1.$\n\nr = 0.0617 = 6.17%.\n\nNotice that the capital gain from the bond sale of 1.854 is roughly matched by the decrease in coupon reinvestment income. Again, Hightest’s total return is nearly the same as in the stable rate scenario (6.17%, compared to 6.20%).\n\nHightest’s investment results, along with those of VFO and Baywhite, are summarized in Exhibit 1. They reveal an important outcome for Hightest with the eight-year horizon: Total returns and horizon yields are nearly the same regardless of interest rates.\n\n[Figure: Exhibit 1]\n [Figure: images/CFA2440-R-s03-EXH1.png]",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "he same regardless of interest rates.\n\n[Figure: Exhibit 1]\n [Figure: images/CFA2440-R-s03-EXH1.png]\n\nHightest’s investment horizon of eight years was chosen to illustrate an important quantity for the BRWA bond and fixed-income instruments generally: Macaulay duration, a holding period for a bond that balances coupon reinvestment gain (loss) and price loss (gain) for a one-time instantaneous “parallel” shift in the yield curve once the bond purchase is settled. It is named after Frederick Macaulay, the Canadian economist who introduced the concept in 1938. Given the result for Hightest, we know that the Macaulay duration of this BRWA bond is close to eight years.\n\nExhibit 2 illustrates Macaulay duration for a bond initially priced at par value.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "e to eight years.\n\nExhibit 2 illustrates Macaulay duration for a bond initially priced at par value.\n\n[Figure: Exhibit 2: Interest Rate Risk, Macaulay Duration, and Investment Horizon]\n [Figure: images/CFA2440-R-s03-EXH2.png] \n\nAs shown in Panel A, when interest rates rise, there is an immediate drop in price. Then, as time passes, the bond price is “pulled to par.” The increase in the future value of reinvested coupons starts small but builds over time, and the curve indicates the added future value of reinvested coupons due to the higher interest rate. At the Macaulay duration, the two effects offset each other: the gain on reinvested coupons is equal to the loss from the increase in interest rates.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "each other: the gain on reinvested coupons is equal to the loss from the increase in interest rates.\n\nThe same pattern is shown in Panel B, when interest rates fall. There is an immediate increase in price, but then the “pull-to-par” effect brings the price down as time passes. The impact from reinvesting at a lower rate starts small but becomes significant over time. Again, the Macaulay duration indicates the point when the two effects offset each other, so the gain from the decrease in interest rates equally offsets the loss from coupon reinvestment at lower rates.\n\nThe foregoing discussion allows for statements about the general relationships among interest rate risk, the Macaulay duration, and the investment horizon shown in Exhibit 3:",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "hips among interest rate risk, the Macaulay duration, and the investment horizon shown in Exhibit 3:\n\n[Figure: Exhibit 3: Macaulay Duration, Investment Horizon, and Interest Rate Risk]",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "wn in Exhibit 3:\n\n[Figure: Exhibit 3: Macaulay Duration, Investment Horizon, and Interest Rate Risk]\n\n|  | Dominant Risk | Source of Interest Rate Risk |\n| --- | --- | --- |\n| Investment Horizon > Macaulay Duration | Reinvestment Risk | Falling Interest Rates |\n| Investment Horizon = Macaulay Duration | Price Risk = Reinvestment Risk | — |\n| Investment Horizon < Macaulay Duration | Price Risk | Rising Interest Rates |\nThe Macaulay duration of the BRWA bond is 7.7429 years (the calculation will be demonstrated in the next lesson). So, Statement 1 reflects VFO’s situation with its 10-year horizon; Statement 2, Hightest, the investor with the 8-year horizon; and Statement 3, Baywhite, the investor with the 4-year horizon.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "e investor with the 8-year horizon; and Statement 3, Baywhite, the investor with the 4-year horizon.\n\nAs shown in Equation 1, the duration gap for a bond is the difference between its Macaulay duration and the investor’s investment horizon.\n\nEquation 1 \n\nDuration gap = Macaulay duration – Investment horizon.\n\nVFO, with a 10-year horizon, has a negative duration gap. Therefore, the primary risk it faces is lower interest rates. Hightest, with the eight-year horizon, has a duration gap of approximately zero, so it is nearly hedged against interest rate risk. Baywhite, with the four-year horizon, has a positive duration gap and is at risk of higher rates. Importantly, as time passes, the investment horizon is reduced and the Macaulay duration of the bond also falls.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "as time passes, the investment horizon is reduced and the Macaulay duration of the bond also falls.\n\n[Figure: Knowledge Check]\nThree investors, Rook Point Investors, Fyleton Investments, and Amy Investments, purchase a 5.61%, 30-year Romanian eurobond at par value. The bond’s Macaulay duration is 15.16 years. Rook Point’s investment horizon is five years, while Fyleton and Amy have investment horizons of 15 and 30 years, respectively.\n\n• Calculate the returns for the three investors for three scenarios:\n\nScenario 1: Interest rates fall by 50 bps immediately after the purchase.\n\nScenario 2: Interest rates stay stable at 5.61%.\n\nScenario 3: Interest rates rise by 50 bps immediately after the purchase.\n\nSolution:",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "able at 5.61%.\n\nScenario 3: Interest rates rise by 50 bps immediately after the purchase.\n\nSolution:\n\nThe total returns under the various scenarios for each investor are shown in the table below.\n\nThe key point to note is that when an investor’s investment horizon is almost equal to the bond’s Macaulay duration, the returns under various interest rate scenarios remain the same. The gain (loss) from coupon reinvestment risk is offset by the loss (gain) from the price risk.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ame. The gain (loss) from coupon reinvestment risk is offset by the loss (gain) from the price risk.\n\n| Rates Stable at 5.61% | Rates Rise to 6.11% | Rates Fall to 5.11% |\n| --- | --- | --- |\n| Rook Point | Fyleton | Amy | Rook Point | Fyleton | Amy | Rook Point | Fyleton | Amy |\n| Investment Horizon | Investment Horizon | Investment Horizon |\n| 5 | 15 | 30 | 5 | 15 | 30 | 5 | 15 | 30 |\n| MacDur > Horizon | MacDur ≅ Horizon | MacDur < Horizon | MacDur > Horizon | MacDur ≅ Horizon | MacDur < Horizon | MacDur > Horizon | MacDur ≅ Horizon | MacDur < Horizon |\n| Future Value of Coupons | Future Value of Coupons | Future Value of Coupons |\n| 31.379 | 126.765 | 414.223 | 31.694 | 131.678 | 452.199 | 31.067 | 122.063 | 379.840 |\n| Redemption Value or Sale Price | Redemption Value or Sale Price | Redemption Value or Sale Price |\n| 100.000 | 100.000 | 100.000 | 93.675 | 95.179 | 100.000 | 106.970 | 105.152 | 100.000 |\n| Horizon Yield | Horizon Yield | Horizon Yield |\n| 5.610% | 5.610% | 5.610% | 4.626% | 5.613% | 5.861% | 6.659% | 5.624% | 5.367% |",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "| Horizon Yield |\n| 5.610% | 5.610% | 5.610% | 4.626% | 5.613% | 5.861% | 6.659% | 5.624% | 5.367% |\n\n[Figure: Question Set]\n\n• Match the following:\n\n| Duration Gap | Risk Source |\n| --- | --- |\n| A. Negative | Rising interest rates |\n| B. Positive | Falling interest rates |\nSolution:\n\nThe answer to A is falling interest rates. A negative duration gap means that the bond’s Macaulay duration is lower than the investor’s investment horizon, which means that reinvestment risk is the dominant source of interest rate risk, from falling interest rates.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ns that reinvestment risk is the dominant source of interest rate risk, from falling interest rates.\n\nThe answer to B is rising interest rates. A positive duration gap means that the bond’s Macaulay duration is higher than the investor’s investment horizon, which means that price risk is the dominant source of interest rate risk, from rising interest rates.\n\n• Complete the equation below with the following terms:\n\nMacaulay duration\n\nInvestment horizon\n\nTime-to-maturity\n\nDuration gap = __________ – __________.\n\nSolution:\n\nDuration gap = Macaulay duration – Investment horizon.\n\n• An investor intends to hold a bond with eight years remaining to maturity for eight years. The bond’s Macaulay duration is 6.841. The investor is primarily exposed to which of the following interest rate risks:",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "duration is 6.841. The investor is primarily exposed to which of the following interest rate risks:\n\n• Price risk\n\n• Reinvestment risk\n\n• Neither price nor reinvestment risk\n\nSolution:\n\nB is correct. A buy-and-hold investor is not exposed to price risk, because she does not intend to sell the bond prior to maturity. However, her rate of return is impacted by the rate at which she can reinvest coupons.\n\nAlternatively, the investor’s investment horizon is eight years, whereas the bond’s Macaulay duration is 6.841. When the investment horizon exceeds the Macaulay duration, reinvestment risk dominates.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define, calculate, and interpret Macaulay duration.\nThe prior lesson established Macaulay duration as a holding period for a bond that balances reinvestment and price risk. We now turn to its calculation.\n\nThe most straightforward way to understand the Macaulay duration of a traditional fixed-rate bond is that it is the weighted average of the time to receipt of the bond’s cash flows, where the weights of each cash flow in the calculation are each cash flow’s share of the bond’s full price (i.e., present value). Before we introduce the general equation, let’s take a specific example to demonstrate the calculation of Macaulay duration: BRWA’s 10-year, 6.2% (annual) coupon eurobond used in the previous lessons.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "on of Macaulay duration: BRWA’s 10-year, 6.2% (annual) coupon eurobond used in the previous lessons.\n\nExhibit 4 illustrates the calculation of Macaulay duration at issuance, assuming the bond was issued at par, settled on 15 October 2025, and matures on 15 October 2035. Because this is a corporate bond, we assume a 30/360 day-count basis.\n\n[Figure: Exhibit 4: Macaulay Duration of BRWA Corp. 10-Year, 6.2% Annual Eurobond at Issuance]\n\n| Coupon | 6.20% |\n| --- | --- |\n| Coupon frequency per year | 1 |\n| Price per 100 par value | 100 |\n| Yield-to-maturity | 6.20% |\n| Settlement date | 15 October 2025 |\n| Maturity | 15 October 2035 |\n| Years to maturity | 10 |\n\n| (1) | (2) | (3) | (4) | (5) | (6) |\n| --- | --- | --- | --- | --- | --- |\n|  |  |  |  | (4) ÷ Sum of present values | (1) × (5) |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "(6) |\n| --- | --- | --- | --- | --- | --- |\n|  |  |  |  | (4) ÷ Sum of present values | (1) × (5) |\n\n| Period | Time to receipt | Cash flow | Present value | Weight | Time to receipt × weight |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 1 | 6.2 | 5.8380 | 0.0584 | 0.0584 |\n| 2 | 2 | 6.2 | 5.4972 | 0.0550 | 0.1099 |\n| 3 | 3 | 6.2 | 5.1763 | 0.0518 | 0.1553 |\n| 4 | 4 | 6.2 | 4.8741 | 0.0487 | 0.1950 |\n| 5 | 5 | 6.2 | 4.5895 | 0.0459 | 0.2295 |\n| 6 | 6 | 6.2 | 4.3216 | 0.0432 | 0.2593 |\n| 7 | 7 | 6.2 | 4.0693 | 0.0407 | 0.2849 |\n| 8 | 8 | 6.2 | 3.8317 | 0.0383 | 0.3065 |\n| 9 | 9 | 6.2 | 3.6080 | 0.0361 | 0.3247 |\n| 10 | 10 | 106.2 | 58.1942 | 0.5819 | 5.8194 |\n|  |  |  | 100.0000 | 1.0000 | 7.7429 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "1 | 0.3247 |\n| 10 | 10 | 106.2 | 58.1942 | 0.5819 | 5.8194 |\n|  |  |  | 100.0000 | 1.0000 | 7.7429 |\n\n• Columns 1 and 2 show the number of periods and the time to receipt of the cash flow, respectively. If the calculation is done at issuance or on a coupon date, they are equal.\n\n• Column 3 is the cash flow per 100 of par value, and column 4 is the present value of that cash flow.\n\n• The fifth column is the weight, or each cash flow’s share of total PV. Notice that the final payment, PMTN + FVN, of 106.2 accounts for 58% of the bond’s PV.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "of total PV. Notice that the final payment, PMTN + FVN, of 106.2 accounts for 58% of the bond’s PV.\n\n• The sixth column is the time to receipt of the cash flow (Column 2) multiplied by the weight (Column 5). The sum of this column is the Macaulay duration, 7.7429. This is close to Hightest Capital’s investment horizon of eight years from the prior lesson, which means that Hightest has balanced its reinvestment and price risk.\n\nMacaulay duration is often quoted as an annualized statistic. Since this bond pays coupons annually, no adjustment is needed. If the bond were a semiannual coupon bond, we would divide the Macaulay duration by 2 (two semiannual periods per year) to obtain an annualized Macaulay duration. When quoted as an annualized statistic, the units for Macaulay duration is years.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "Macaulay duration. When quoted as an annualized statistic, the units for Macaulay duration is years.\n\nNotice how 7.7429 years is less than 10, the time-to-maturity of the bond. This is because Macaulay duration is a present value–weighted average of the time to receipt of the cash flows, while time-to-maturity is the time to receipt of the final cash flow.\n\nThe general calculation of Macaulay duration, MacDur, that also accounts for partial coupon periods if the calculation is done between coupon dates is shown in Equation 2.\n\nEquation 2 \n\n $MacDur = {[((1 − t / T)[((P M T)/((1 + r)^1 − t / T))/(P V^F u l l)]+(2 − t / T)[((P M T)/((1 + r)^2 − t / T))/(P V^F u l l)]+⋯+); ((N − t / T)[((P M T + F V)/((1 + r)^N − t / T))/(P V^F u l l)])]} ,$ \n\nwhere",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "))/(P V^F u l l)]+⋯+); ((N − t / T)[((P M T + F V)/((1 + r)^N − t / T))/(P V^F u l l)])]} ,$ \n\nwhere\n\nt is the number of days from the last coupon payment to the settlement date;\n\nT is the number of days in the coupon period;\n\nt/T is the fraction of the coupon period that has passed since the last payment;\n\nPMT is the coupon payment per period;\n\nFV is the future value paid at maturity, or the par value of the bond;\n\nr is the yield-to-maturity per period; and\n\nN is the number of evenly spaced periods to maturity as of the beginning of the current period.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "and\n\nN is the number of evenly spaced periods to maturity as of the beginning of the current period.\n\n[Figure: Example 5]\nMacaulay Duration between Coupon DatesNow let’s compute the Macaulay duration for the BRWA bond between coupon dates—specifically, on 11 December 2025, 57 days after issuance. The only difference from the prior example is that we are 57 days in the future, so rather than t/T = 0 like at issuance, t/T = 57/360, and each cash flow’s time to receipt is 57 days earlier.\n\n[Figure: Macaulay Duration of BRWA Corp. 10-Year, 6.2% Annual Eurobond Settling 57 Days after\n                     Issuance]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "on of BRWA Corp. 10-Year, 6.2% Annual Eurobond Settling 57 Days after\n                     Issuance]\n\n| Coupon | 6.20% |\n| --- | --- |\n| Coupon frequency per year | 1 |\n| Price per 100 par value | 100 |\n| Yield-to-maturity | 6.20% |\n| Settlement date | 11 December 2025 |\n| Maturity | 15 October 2035 |\n| Years to maturity | 10 |\n\n| (1) | (2) | (3) | (4) | (5) | (6) |\n| --- | --- | --- | --- | --- | --- |\n|  |  |  |  | (4) ÷ Sum of present values | (1) × (5) |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "(6) |\n| --- | --- | --- | --- | --- | --- |\n|  |  |  |  | (4) ÷ Sum of present values | (1) × (5) |\n\n| Period | Time to receipt | Cash flow | Present value | Weight | Time to receipt × weight |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 0.8417 | 6.2 | 5.8939 | 0.0584 | 0.0491 |\n| 2 | 1.8417 | 6.2 | 5.5498 | 0.0550 | 0.1012 |\n| 3 | 2.8417 | 6.2 | 5.2258 | 0.0518 | 0.1471 |\n| 4 | 3.8417 | 6.2 | 4.9207 | 0.0487 | 0.1872 |\n| 5 | 4.8417 | 6.2 | 4.6335 | 0.0459 | 0.2222 |\n| 6 | 5.8417 | 6.2 | 4.3630 | 0.0432 | 0.2525 |\n| 7 | 6.8417 | 6.2 | 4.1082 | 0.0407 | 0.2784 |\n| 8 | 7.8417 | 6.2 | 3.8684 | 0.0383 | 0.3005 |\n| 9 | 8.8417 | 6.2 | 3.6426 | 0.0361 | 0.3190 |\n| 10 | 9.8417 | 106.2 | 58.7511 | 0.5819 | 5.7273 |\n|  |  |  | 100.9570 | 1.0000 | 7.5845 |\nComparing this example to the prior example, we see that the time to receipt of each flow is lower, reflecting the fact that we are 57 days later, which increases the present value of each cash flow. However, the present value weight of each cash flow remains the same. The Macaulay duration (7.5845) is lower than in the prior example (7.7429), reflecting the lower times to receipt.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "uration (7.5845) is lower than in the prior example (7.7429), reflecting the lower times to receipt.\n\nThis example demonstrates an important property of Macaulay duration: it is not static; it falls as time elapses and the time to receipt of each cash flow falls.\n\nBesides a spreadsheet, Macaulay duration also can be calculated using the DURATION function in Microsoft Excel or Google Sheets:\n\n=DURATION(Settlement, Maturity, Coupon, Yld, Frequency, [Basis])\n\nwhere\n\nSettlement is the date of settlement, in DATE form\n\nMaturity is the maturity date, in DATE form\n\nCoupon is the annual coupon rate\n\nYld is the annualized yield-to-maturity\n\nFrequency is the periodicity, typically the number of coupon payments per year; it is 1 for annual, 2 for semiannual, 4 for quarterly",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ically the number of coupon payments per year; it is 1 for annual, 2 for semiannual, 4 for quarterly\n\n[Basis] is the day-count convention; 0 or omitted is 30/360, 1 is act/act, 2 is act/360, 3 is act/365\n\nFinally, another approach to calculating Macaulay duration is to use a closed-form equation derived using calculus and algebra, shown as Equation 3:\n\nEquation 3 \n\n $M a c D u r = {(1 + r)/(r) − (1 + r + [N × ( c − r )])/(c × [( 1 + r )^N − 1] + r)} − (t)/(T)$ \n\nwhere\n\nr is the yield-to-maturity per period;\n\nN is the number of evenly spaced periods to maturity as of the beginning of the current period;\n\nc is the coupon rate per period;\n\nt is the number of days from the last coupon payment to the settlement date; and\n\nT is the number of days in the coupon period.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "t to the settlement date; and\n\nT is the number of days in the coupon period.\n\n[Figure: Question Set]\n\n• Consider a bond that has three years remaining to maturity and a coupon of 4% paid semiannually and is priced at 100. The bond’s annualized Macaulay duration is closest to:\n\n• 2.801 years.\n\n• 2.857 years.\n\n• 3.000 years.\n\nSolution:\n\nB is correct.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "ay duration is closest to:\n\n• 2.801 years.\n\n• 2.857 years.\n\n• 3.000 years.\n\nSolution:\n\nB is correct.\n\n| Period | Time to receipt | Cash flow | Present value | Weight | Time to receipt × weight |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 1 | 2 | 1.961 | 0.0196 | 0.01961 |\n| 2 | 2 | 2 | 1.922 | 0.0192 | 0.03845 |\n| 3 | 3 | 2 | 1.885 | 0.0189 | 0.05654 |\n| 4 | 4 | 2 | 1.848 | 0.0185 | 0.07391 |\n| 5 | 5 | 2 | 1.811 | 0.0181 | 0.09057 |\n| 6 | 6 | 102 | 90.573 | 0.9057 | 5.43438 |\n|  |  |  | 100.00000 | 1.00000 | 5.71346 |\n| Annualized Macaulay duration (years) | 2.857 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": ".43438 |\n|  |  |  | 100.00000 | 1.00000 | 5.71346 |\n| Annualized Macaulay duration (years) | 2.857 |\n\n• An investor with a three-year investment horizon purchases a bond with four years remaining to maturity, a coupon of 1% paid semiannually, and a yield-to-maturity of 0.90%. With respect to interest rate risk, the investor is primarily concerned about:\n\n• rising interest rates.\n\n• falling interest rates.\n\n• neither rising nor falling interest rates.\n\nSolution:\n\nA is correct. The Macaulay duration of the bond is 3.9312 years.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "falling interest rates.\n\nSolution:\n\nA is correct. The Macaulay duration of the bond is 3.9312 years.\n\n| Period | Time to Receipt | Cash Flow | PV | Weight | Time to Receipt × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1.0000 | 1.0000 | 0.5000 | 0.4978 | 0.0050 | 0.0050 |\n| 2.0000 | 2.0000 | 0.5000 | 0.4955 | 0.0049 | 0.0099 |\n| 3.0000 | 3.0000 | 0.5000 | 0.4933 | 0.0049 | 0.0147 |\n| 4.0000 | 4.0000 | 0.5000 | 0.4911 | 0.0049 | 0.0196 |\n| 5.0000 | 5.0000 | 0.5000 | 0.4889 | 0.0049 | 0.0243 |\n| 6.0000 | 6.0000 | 0.5000 | 0.4867 | 0.0048 | 0.0291 |\n| 7.0000 | 7.0000 | 0.5000 | 0.4845 | 0.0048 | 0.0338 |\n| 8.0000 | 8.0000 | 100.5000 | 96.9542 | 0.9658 | 7.7260 |\n|  |  |  | 100.3920 | 1.0000 | 7.8624 |\n|  |  |  | Annualized MacDur (years) | 3.9312 |\nWhen the Macaulay duration of a bond is longer than the investor’s investment horizon (three years), price risk dominates and the investor’s primary downside concern is rising interest rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "e years), price risk dominates and the investor’s primary downside concern is rising interest rates.\n\n• Consider a bond that has five years remaining to maturity, a coupon of 0.5% paid annually, and a yield-to-maturity of –0.20%. The bond’s annualized Macaulay duration is closest to:\n\n• 2.4758.\n\n• 4.9515.\n\n• 5.3130.\n\nSolution:\n\nB is correct.\n\n| Period | Time to Receipt | CF | PV | Weight | Time to Receipt × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1.0000 | 1.0000 | 0.5000 | 0.5010 | 0.0048 | 0.0048 |\n| 2.0000 | 2.0000 | 0.5000 | 0.5020 | 0.0048 | 0.0097 |\n| 3.0000 | 3.0000 | 0.5000 | 0.5030 | 0.0049 | 0.0146 |\n| 4.0000 | 4.0000 | 0.5000 | 0.5040 | 0.0049 | 0.0195 |\n| 5.0000 | 5.0000 | 100.5000 | 101.5111 | 0.9806 | 4.9029 |\n|  |  |  | 103.5211 | 1.0000 | 4.9515 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "| 5.0000 | 5.0000 | 100.5000 | 101.5111 | 0.9806 | 4.9029 |\n|  |  |  | 103.5211 | 1.0000 | 4.9515 |\n\n• Consider a bond that has five years remaining to maturity, a coupon of 0.5% paid annually, and a yield-to-maturity of –0.20%. Assume it is 91 days into the first coupon period and a 30/360 basis. The bond’s annualized Macaulay duration is closest to:\n\n• 4.2371.\n\n• 4.5054.\n\n• 4.6987.\n\nSolution:\n\nC is correct.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  },
+  {
+    "text": "nualized Macaulay duration is closest to:\n\n• 4.2371.\n\n• 4.5054.\n\n• 4.6987.\n\nSolution:\n\nC is correct.\n\n| Period | Time to Receipt | Cash Flow | PV | Weight | Time to Receipt × Weight |\n| --- | --- | --- | --- | --- | --- |\n| 1.0000 | 0.7472 | 0.5000 | 0.5007 | 0.0048 | 0.0036 |\n| 2.0000 | 1.7472 | 0.5000 | 0.5018 | 0.0048 | 0.0085 |\n| 3.0000 | 2.7472 | 0.5000 | 0.5028 | 0.0049 | 0.0133 |\n| 4.0000 | 3.7472 | 0.5000 | 0.5038 | 0.0049 | 0.0182 |\n| 5.0000 | 4.7472 | 100.5000 | 101.4597 | 0.9806 | 4.6550 |\n|  |  |  | 103.4687 | 1.0000 | 4.6987 |\nNote that a straightforward way to calculate Macaulay duration using a spreadsheet between coupon periods is to set the first cash flow’s time to receipt as 1 – t/T (here = 1 – 91/360) and subsequent times to receipt as the prior plus 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return"
+  }
+]

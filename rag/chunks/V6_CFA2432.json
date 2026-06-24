@@ -1,0 +1,974 @@
+[
+  {
+    "text": "A fixed-income instrument’s cash flows are determined by its features. In this module, we discuss common fixed-income instrument cash flow structures and their implications for issuers and investors. The module’s final lesson discusses the legal, regulatory, and tax considerations across jurisdictions faced by fixed-income issuers and investors.\n\n[Figure: Learning Module Overview]\n\n• In contrast to standard bullet bonds with full principal repayment at maturity, amortizing bonds have a payment schedule that involves early repayment of principal. Sinking funds and waterfall structures represent special cases of amortizing bonds.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "nt of principal. Sinking funds and waterfall structures represent special cases of amortizing bonds.\n\n• Other coupon payment structures include index-linked bonds that offer payments adjusted for changes in price indices and bonds with step-up coupons, with coupons that increase by specific amounts in the future based on a schedule or subject to specific provisions.\n\n• Fixed-income contingency provisions include call, put, and conversion features. A call feature grants an issuer the right to buy bonds back early at a fixed price, while a put feature grants an investor the right to sell bonds to the issuer at a fixed price prior to maturity. Convertible bonds grant investors the right to convert the bond into shares of the issuer’s stock at a pre-determined price.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "investors the right to convert the bond into shares of the issuer’s stock at a pre-determined price.\n\n• Bonds can be classified as domestic, foreign, or Eurobonds. Domestic bonds are those issued in a country by an issuer incorporated in that same country, while foreign bonds are issued by entities incorporated elsewhere.\n\n• Eurobonds are issued internationally in a currency different from that country’s domestic currency (e.g. US dollar bonds issued in London) and are subject to fewer listing, disclosure, and regulatory requirements than domestic or foreign bonds.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "re subject to fewer listing, disclosure, and regulatory requirements than domestic or foreign bonds.\n\n• Bond interest earned by an investor is usually taxed as ordinary income, although some bonds offer tax advantages. Some countries also apply a capital gains tax. Specific tax provisions often apply for bonds issued at a discount or purchased at a premium.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• An investor that is more sensitive to an issuer’s credit risk than to reinvesting risk would most likely invest in a:\n\n• bullet bond.\n\n• partially amortizing bond.\n\n• fully amortizing bond.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "kely invest in a:\n\n• bullet bond.\n\n• partially amortizing bond.\n\n• fully amortizing bond.\n\nSolution:\n\nC is correct. Investors receive higher near-term cash flows on amortizing debt versus bullet bonds and face lower credit risk because the borrower’s liability is reduced over time. However, investors also face the risk of reinvesting the higher near-term cash flows at prevailing market interest rates, which can fluctuate. This effect is larger for fully amortizing bonds versus partially amortizing bonds.\n\n• Match the term in the left column with its description in the right column.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "lly amortizing bonds.\n\n• Match the term in the left column with its description in the right column.\n\n| A. Bullet bond | I. A bond with a fixed periodic payment schedule that reduces the bond’s outstanding principal to a portion of the principal to be repaid on the maturity date |\n| --- | --- |\n| B. Partially amortizing bond | II. A bond with a coupon rate that increases by specified margins at one or more specified dates |\n| C. Step-up coupon bond | III. A bond that pays its face value and final interest payment at maturity |\nSolution:\n\n• III is correct. A bullet bond pays 100% of its face value plus a final interest payment at the bond’s maturity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ect. A bullet bond pays 100% of its face value plus a final interest payment at the bond’s maturity.\n\n• I is correct. A bond characterized by a fixed periodic payment schedule that reduces the bond’s outstanding principal to a portion of the principal to be repaid on the maturity date is known as a partially amortizing bond.\n\n• II is correct. A bond with a coupon rate that increases by specified margins at one or more specified dates is known as a step-up coupon bond.\n\n• A call provision embedded in a fixed-income security:\n\n• is a benefit to the issuer.\n\n• gives the bondholder the right but not an obligation to sell the bond.\n\n• grants the bondholder some degree of inflation protection.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "bligation to sell the bond.\n\n• grants the bondholder some degree of inflation protection.\n\nSolution:\n\nA is correct. A call provision gives the issuer the right to redeem all or part of the bond at a pre-determined price on specified dates. It is a benefit to the issuer because if market interest rates fall, the issuer can replace the callable bond with one with a lower interest rate. It also gives the issuer added flexibility if it has excess cash or wishes to change its capital structure in the future.\n\nB is incorrect. This describes a putable bond, not a callable bond. If a callable bond is called, the bondholder is obliged to sell it to the issuer according to the specified terms.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "bond is called, the bondholder is obliged to sell it to the issuer according to the specified terms.\n\nC is incorrect. A call provision does not grant the bondholder inflation protection. A call would be exercised by the issuer if interest rates fall.\n\n• A put provision embedded in a fixed-income security:\n\n• is a benefit to the bondholders.\n\n• leads to a lower value compared to a bullet bond.\n\n• increases the likelihood that its issuer will be acquired.\n\nSolution:\n\nA is correct. A put provision gives bondholders the right to sell the bonds back to the issuer at a pre-determined price on specified dates. The put provision is a benefit to bondholders because it can protect them from the risk of the price of the bond falling from, for example, rising interest rates.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "rotect them from the risk of the price of the bond falling from, for example, rising interest rates.\n\nB is incorrect. As put provisions are beneficial to investors, putable bonds are priced at a premium, not a discount, relative to option-free counterparts.\n\nC is incorrect. Put provisions can deter acquirers because the exercise of putable bonds results in an immediate claim on cash, making the acquisition more expensive. Issuing bonds with put provisions is a strategy employed by some firms to deter unfriendly takeovers known as a “poison puts.”\n\n• Match the term in the left column with its description in the right column.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "n as a “poison puts.”\n\n• Match the term in the left column with its description in the right column.\n\n| A. Eurobond | I. A bond issued outside the jurisdiction of any single country |\n| --- | --- |\n| B. Global bond | II. A bond issued simultaneously in the Eurobond market and in at least one domestic bond market |\nSolution:\n\n• I is correct. Eurobonds are issued outside the jurisdiction of any single country, are usually unsecured, and may be denominated in any currency, including the issuer’s domestic currency.\n\n• II is correct. A global bond is a bond issued simultaneously in the Eurobond market and in at least one domestic bond market, ensuring sufficient demand for large bond issues and access to all fixed-income investors regardless of location.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "icient demand for large bond issues and access to all fixed-income investors regardless of location.\n\n• Compared to a bond with an original issue discount (OID) tax provision, an otherwise identical bond without this provision would most likely have:\n\n• lower taxes due at maturity.\n\n• the same taxes due at maturity.\n\n• higher taxes due at maturity.\n\nSolution:\n\nC is correct. Under the OID tax provision, the investor will recognize a prorated portion of the OID as taxable income each year and pay no capital gains tax upon maturity. Investors without an OID tax provision will recognize no taxable income until maturity, upon which they will face capital gains tax on the OID (provided there is capital gains tax in their jurisdiction).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors\nThe most common bond cash flow structure is that of a standard fixed-coupon bond, often referred to as a bullet bond. The bond issuer receives the principal at settlement, makes periodic, fixed coupon payments, and repays the principal at maturity. Most government and corporate issuers use bullet bonds as their primary means of debt financing, and investors often prefer the associated fixed income stream and set maturity to fund known cash flows. Exhibit 1 shows the bullet bond structure of the five-year, USD300 million, 3.2% semiannual coupon BRWA bond introduced in the prior module.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "e of the five-year, USD300 million, 3.2% semiannual coupon BRWA bond introduced in the prior module.\n\n[Figure: Exhibit 1: BRWA Corporation Bullet Bond Cash Flows]\n [Figure: Values on x-axis and coupon payments on y-axis. Bars divided into principal and interest. Principal is 300 and semi-annual interest is 4.8.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "-axis. Bars divided into principal and interest. Principal is 300 and semi-annual interest is 4.8.]\n\nExpand / Collapse Extended DescriptionLowest bar, principal, negative 300 at Year 0, BRWA receives par value of bond upon issuance. Coupon is 4.8 every six months throughout all five years. Highest bar, principal 300 and interest 4.8 equals 304.8 at Year 5, investors receive final coupon and principal payment at maturity.Some instruments, including most loans, have cash flow structures that differ from that of the bullet bond. For example, some instruments have principal repayments distributed over the life of the instrument. In the case of interest payments, most loans pay periodic interest at a rate that changes as short-term market rates change, while others change based on credit or other provisions. Finally, zero-coupon bonds are sold at a discount with no cash flow during their life until repayment of par at maturity. These bonds pay no periodic interest, but the difference between the discount price and par at maturity represents a cumulative interest payment at maturity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Fixed-income instruments that periodically retire a portion of principal outstanding prior to maturity offer a borrower the ability to spread payments more evenly over the life of the instrument. Examples include commercial or residential real estate mortgage loans. Investors receive higher near-term cash flows on this amortizing debt relative to bullet bonds and face lower credit risk because the borrower’s liability is reduced over time. However, investors also face the risk of reinvesting the higher cash flows at prevailing market interest rates over the life of the instrument, which could decline.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "cash flows at prevailing market interest rates over the life of the instrument, which could decline.\n\nLet us consider the opposite of the BRWA five-year bullet bond, a fully amortizing loan for the same term and at the same interest rate. As shown in Exhibit 2, principal amortization begins on the first interest payment date and continues through maturity.\n\n[Figure: Exhibit 2: BRWA Corporation Fully Amortizing Loan Cash Flows]\n [Figure: Values on x-axis and coupon payments on y-axis. Principal is 300 and Interest varies throughout the years. Lowest bar, principal, negative 300 at Year 0, issuer receives par value of bond upon issuance.]",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "s. Lowest bar, principal, negative 300 at Year 0, issuer receives par value of bond upon issuance.]\n\nExpand / Collapse Extended DescriptionAt year 0.5, Interest, 4.8, value = 27.9. At year 1, Interest, 4.4, value = 28.4. At year 1.5, Interest, 3.9, value = 28.8. At year 2, Interest, 3.4, value = 29.3. At year 2.5, Interest, 3, value = 29.7. At year 3, Interest, 2.5, value = 30.2. At year 3.5, Interest, 2, value = 30.7. At year 4, Interest, 1.5, value = 31.2. At year 4.5, Interest, 1, value = 31.7. At year 5, Interest, 0.5, value = 32.2. Investors receive a USD 32.7 payment equal to the sum of interest and principal payments.Note that while the first interest payment, USD4.8, is identical to that of the bullet bond, instead of interest-only coupons each period followed by the final coupon and principal at maturity, investors receive a uniform USD32.7 periodic cash flow until maturity, which in the first period includes USD27.9 of principal amortization. Over time, the interest portion of the payment declines while the principal repayment portion increases.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "time, the interest portion of the payment declines while the principal repayment portion increases.\n\nLet us assume instead that BRWA issues a bond with the same maturity and at the same rate but repays a portion of the principal each period, with a final lump sum payment (or balloon payment) at maturity equal to half of the principal amount. The interest and principal payments for this partially amortizing bond are shown in Exhibit 3.\n\n[Figure: Exhibit 3: BRWA Corporation Partially Amortizing Bond Cash Flows]\n [Figure: Values on x-axis and coupon payments on y-axis. Principal is 300 and Interest varies throughout the years. Lowest bar, principal, negative 300 at Year 0, issuer receives par value of bond upon issuance.]",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "s. Lowest bar, principal, negative 300 at Year 0, issuer receives par value of bond upon issuance.]\n\nExpand / Collapse Extended DescriptionAt 0.5, Interest, 4.8, value = 14. At 1, Interest, 4.6, value = 14.2. At 1.5, Interest, 4.4, value = 14.4. At 2, Interest, 4.1, value = 14.6. At 2.5, Interest, 3.9, value = 14.9. At 3, Interest, 3.6, value = 15.1. At 3.5, Interest, 3.4, value = 15.3. At 4, Interest, 3.2, value = 15.6. At 4.5, Interest, 2.9, value = 15.8. Investors receive USD 18.75 payment for interest and principal. At 5, Interest, 16.1, value = 168.75. Investors receive final USD 18.75 payment and a balloon principal payment.The cash flows for the partially amortizing bond combine elements of the bullet and fully amortizing examples. Cash flow schedules from the perspective of the investor for the bullet bond, partially amortizing bond, and fully amortizing loan with the same principal, maturity, and fixed coupon rate are shown in Exhibit 4.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "lly amortizing loan with the same principal, maturity, and fixed coupon rate are shown in Exhibit 4.\n\n[Figure: Exhibit 4: Investor Perspective: BRWA Bond/Loan Cash Flow Summary (USD millions)]\n\n| Year | Bullet Bond | Partially Amortizing Bond | Fully Amortizing Loan |\n| --- | --- | --- | --- |\n| 0 | –300 | –300 | –300 |\n| 0.5 | 4.8 | 18.75 | 32.7 |\n| 1 | 4.8 | 18.75 | 32.7 |\n| 1.5 | 4.8 | 18.75 | 32.7 |\n| 2 | 4.8 | 18.75 | 32.7 |\n| 2.5 | 4.8 | 18.75 | 32.7 |\n| 3 | 4.8 | 18.75 | 32.7 |\n| 3.5 | 4.8 | 18.75 | 32.7 |\n| 4 | 4.8 | 18.75 | 32.7 |\n| 4.5 | 4.8 | 18.75 | 32.7 |\n| 5 | 304.8 | 168.75 | 32.7 |\nThe fully amortizing loan has a level semiannual payment equal to the sum of interest and principal repayment. We may calculate the periodic payment (A) as follows:\n\nEquation 1",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "interest and principal repayment. We may calculate the periodic payment (A) as follows:\n\nEquation 1\n\n $A = (r × Principal)/(1 − (1 + r)^− N) ,$ \n\nwhere\n\nA = Periodic payment amount\n\nr = Market interest rate per period\n\nPrincipal = Principal amount of loan or bond\n\nN = Number of payment periods\n\nThe fully amortized BRWA bond is a five-year, 3.2% semiannual coupon bond with a par value of USD300 million. The periodic payment is calculated as follows, in millions:\n\n $A = (r × Principal)/(1 − (1 + r)^− N) .$ \n\nr = 3.2%/2 = 1.6% on a semiannual basis.\n\nPrincipal = USD300 million.\n\nN = 5 × 2 = 10 semiannual periods.\n\n $A = (0.016 × USD 300)/(1 − (1.016)^− 10) .$ \n\nA = USD32.70.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": ".\n\nN = 5 × 2 = 10 semiannual periods.\n\n $A = (0.016 × USD 300)/(1 − (1.016)^− 10) .$ \n\nA = USD32.70.\n\nTherefore, the semiannual payment is a constant USD32.70, as shown in Exhibit 2, but the principal and interest amounts vary each period as follows:\n\n• First semiannual interest payment: USD300 × 3.2%/2 = USD4.80.\n\n• Initial principal repayment: USD32.7 − USD4.8 = USD27.90.\n\n• Outstanding principal after first period: USD300 − USD27.90 = USD272.10.\n\nThe USD272.10 outstanding principal becomes the basis for the calculation of the interest and principal payment in the second period:\n\n• Second semiannual interest payment: USD272.10 × 3.2%/2 = USD4.35.\n\n• Second principal repayment: USD32.70 − USD4.35 = 28.35.\n\n• Outstanding principal after second period: USD272.10 − USD28.35 = USD243.75.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "0 − USD4.35 = 28.35.\n\n• Outstanding principal after second period: USD272.10 − USD28.35 = USD243.75.\n\nNote that the periodic payment is constant, but over time, the interest payment decreases while the principal repayment increases.\n\nThe partially amortized bond in Exhibit 3 with the USD150 balloon principal payment paid at maturity combines two elements:\n\n• a five-year fully amortizing loan with USD150 notional and\n\n• a USD150 balloon payment at maturity.\n\nThe sum of the present values of these two elements is equal to the bond price of USD300. The present value (PV) of the USD150 balloon payment is calculated as\n\nPV of balloon payment  $= (USD 150)/((1.016)^10) = USD 127.98.$",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "0 balloon payment is calculated as\n\nPV of balloon payment  $= (USD 150)/((1.016)^10) = USD 127.98.$\n\nSubtracting the present value of the balloon payment from the USD300 price of the bond gives us USD172 in principal repayment to amortize over 10 semiannual periods to leave a remaining principal of USD150 at maturity. Using this USD172 principal amount, we can compute the periodic payment amount as\n\n $A = (0.016 (USD 172))/(1 − (1.016)^− 10) = USD 18.75.$",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "an compute the periodic payment amount as\n\n $A = (0.016 (USD 172))/(1 − (1.016)^− 10) = USD 18.75.$\n\nThe periodic payment is USD18.75, as shown in Exhibit 3. The final semiannual payment of USD168.75 is the sum of the final constant USD18.75 payment and the outstanding principal amount of USD150. Since the principal amount is not fully amortized, interest payments are higher for the partially amortized bond in each period than for the fully amortized bond, except the first period when they are equal.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "bond in each period than for the fully amortized bond, except the first period when they are equal.\n\nCommercial and residential mortgages are common examples of fully amortizing loans. Mortgage borrowers usually prefer the constant cash flows of fully amortizing loans, because they are better able to match rental or lease income in the case of commercial borrowers or personal income for households. In the United States, these mortgage loans often back bonds known as mortgage-backed securities with cash flows similar to those of the loan shown in Example 1.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "A borrower agrees to purchase a home and enters into a mortgage loan with a financial intermediary based on the following terms:\n\n• Home price: USD500,000\n\n• Loan amount: USD400,000\n\n• Annual interest rate: 3.50%\n\n• Loan term: 360 months\n\nNoting that the borrower’s monthly interest rate is 0.29167% (= 3.50%/12), we can use Equation 1 to calculate the homeowner’s monthly mortgage payment on the USD400,000 loan as follows:\n\n $A = (0.0029167 (USD 400,000))/(1 − (1.0029167)^− 360) = USD 1 , 796.18.$ \n\nAs in the case of BRWA, we can calculate the interest and principal components of each periodic payment, with the first five and final five monthly payments of the 30-year mortgage shown below.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt > 30-Year Fixed-Rate Residential Mortgage Loan",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ic payment, with the first five and final five monthly payments of the 30-year mortgage shown below.\n\n| Month | Total Monthly Payment | Monthly Interest Payment | Monthly Principal Payment | Remaining Principal |\n| --- | --- | --- | --- | --- |\n| 1 | USD1,796.18 | USD1,166.67 | USD629.51 | USD399,370.49 |\n| 2 | USD1,796.18 | USD1,164.83 | USD631.35 | USD398,739.14 |\n| 3 | USD1,796.18 | USD1,162.99 | USD633.19 | USD398,105.95 |\n| 4 | USD1,796.18 | USD1,161.14 | USD635.04 | USD397,470.91 |\n| 5 | USD1,796.18 | USD1,159.29 | USD636.89 | USD396,834.03 |\n| 356 | USD1,796.18 | USD25.97 | USD1,770.21 | USD7,132.63 |\n| 357 | USD1,796.18 | USD20.80 | USD1,775.38 | USD5,357.26 |\n| 358 | USD1,796.18 | USD15.63 | USD1,780.55 | USD3,576.70 |\n| 359 | USD1,796.18 | USD10.43 | USD1,785.75 | USD1,790.96 |\n| 360 | USD1,796.18 | USD5.22 | USD1,790.96 | USD0.00 |\nTwo additional bond amortization arrangements commonly encountered are sinking funds, used primarily by government and some corporate issuers, and waterfall structures, which are commonly used in asset-backed securities (ABS) and mortgage-backed securities (MBS).",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt > 30-Year Fixed-Rate Residential Mortgage Loan",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ures, which are commonly used in asset-backed securities (ABS) and mortgage-backed securities (MBS).\n\nA sinking fund arrangement is used by issuers to periodically retire a bond’s principal outstanding. The term sinking fund refers to an issuer’s plans to set aside funds over time in an escrow account to retire the bond early based on terms agreed upon issuance. For example, an issuer may direct the bond trustee to redeem a predetermined principal amount selected from among investors at random. Alternatively, the issuer may have the right to repurchase bonds prior to maturity at a predetermined fixed price under a contingency feature addressed later in this lesson. Like amortization, sinking funds reduce credit risk while increasing reinvestment risk due to a reduction of principal outstanding prior to maturity.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt > 30-Year Fixed-Rate Residential Mortgage Loan",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "sk while increasing reinvestment risk due to a reduction of principal outstanding prior to maturity.\n\nAnother structure for principal repayment is a waterfall. This approach is used to determine the timing of cash flows to investor classes with different priority claims to the same cash flows. In the most common form, interest or coupon payments are paid to all classes with no preference, but the repayment of principal occurs sequentially so that the most senior investor class with the highest ranking in the capital structure receives principal payments first, followed by the second-highest ranked investors once the most senior class has been fully repaid. Exhibit 5 shows a typical waterfall structure based on the three-tranche example from the prior module.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt > 30-Year Fixed-Rate Residential Mortgage Loan",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ibit 5 shows a typical waterfall structure based on the three-tranche example from the prior module.\n\n[Figure: Exhibit 5: Typical ABS Waterfall Structure]\n [Figure: Asset-Backed Security followed by three bond investors. Tranche A, first to receive principal. Tranche B, Principal received only when Tranche A is fully repaid. Tranche C, Principal received only when Tranches A and B are fully repaid.] \n\nPayment shortfalls are borne by the more junior tranches since the senior tranches are paid first, so Tranche A faces the lowest credit risk, followed by Tranches B and C.",
+    "sectionPath": "Learning Outcome > 2.1. Amortizing Debt > 30-Year Fixed-Rate Residential Mortgage Loan",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Some bonds and most loans have variable interest payments, calculated using a market reference rate (MRR) and a credit spread. Financial intermediaries, such as banks, prefer floating-rate loan assets since they match their variable-rate liabilities, such as deposits. Loans or floating-rate notes (FRN) are also attractive to investors seeking to benefit from rising interest rates.\n\nRecall that a variable-rate loan or FRN coupon consists of a periodically resetting MRR plus an issuer-specific credit spread.\n\nFRN coupon = MRR + Credit spread.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "periodically resetting MRR plus an issuer-specific credit spread.\n\nFRN coupon = MRR + Credit spread.\n\nFor example, practice problems in the prior module highlighted the four-year, EUR250 million Antelas AG FRN issued at an interest rate of MRR + 250 bps p.a. paid quarterly. Exhibit 6 shows the final four Antelas AG FRN cash flows, including principal repayment at maturity similar to a fixed-rate bullet bond.\n\n[Figure: Exhibit 6: Antelas AG FRN Cash Flows]\n\n| Note Principal Amount (EUR) | 250,000,000 |  |\n| --- | --- | --- |\n| Credit Spread over MRR | 2.50% |  |",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Principal Amount (EUR) | 250,000,000 |  |\n| --- | --- | --- |\n| Credit Spread over MRR | 2.50% |  |\n\n| Quarter | MRR | Coupon Rate | Quarterly Interest Payment | Principal Payment |\n| --- | --- | --- | --- | --- |\n| 13 | –0.50% | 2.00% | 1,250,000 |  |\n| 14 | 0.15% | 2.65% | 1,656,250 |  |\n| 15 | 0.25% | 2.75% | 1,718,750 |  |\n| 16 | 0.50% | 3.00% | 1,875,000 | 250,000,000 |\nFor example, in Quarter 15, the coupon rate is 2.75% (= 0.25% + 2.50%) and the quarterly interest payment is calculated as follows:\n\n(2.75% × EUR250,000,000)/4 = EUR1,718,750.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "the quarterly interest payment is calculated as follows:\n\n(2.75% × EUR250,000,000)/4 = EUR1,718,750.\n\nInvestors face less interest rate risk with variable-rate instruments because coupon payments adjust with interest rates, unlike fixed-coupon bonds. However, like fixed-coupon bonds, variable-rate instruments still have credit risk: If an issuer’s likelihood of missing payments increases, investors will seek a higher yield as compensation for lower credit quality, causing their price to fall, irrespective of any changes in the MRR.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ation for lower credit quality, causing their price to fall, irrespective of any changes in the MRR.\n\nIn addition to changing cash flows based on variations in MRR, other adjustment mechanisms exist, which can be either predetermined or tied to an event. In the case of predetermined adjustments, a bond coupon increases by specified margins at specified dates. These bonds are referred to as step-up bonds and are used to protect investors against rising rates and, in some cases, to provide an incentive for issuers to take advantage of a contingency provision, as addressed later. An example of cash flow changes based on an event are higher coupons in the event of a deterioration in an issuer’s credit quality. This provides investors with greater comfort that they will be compensated for adverse credit changes and allows less creditworthy issuers to obtain debt financing for longer and/or at lower spreads than may be possible at a fixed coupon. This is most common with leveraged loans, or loans to issuers of lower credit quality. Coupon changes may also be linked to financial covenants or credit ratings, which are sometimes used in what are referred to as credit-linked notes.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ovenants or credit ratings, which are sometimes used in what are referred to as credit-linked notes.\n\nFor example, say that Antelas AG experiences a decline in its credit quality as the FRN matures. It must therefore adequately address investor credit concerns by revising the terms of its debt. Exhibit 7 shows how Antelas might achieve this by entering a loan agreement arranged by a bank with a credit spread that adjusts based on leverage and interest coverage ratios.\n\n[Figure: Exhibit 7: Antelas AG Leveraged Loan Term Sheet]",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "on leverage and interest coverage ratios.\n\n[Figure: Exhibit 7: Antelas AG Leveraged Loan Term Sheet]\n\n| Antelas AG Five-Year Leveraged Loan Term Sheet |\n| --- |\n| Issuer: | Antelas AG |\n| Settlement Date: | [T + 3 Business Days] |\n| Maturity Date: | [Five Years from Settlement Date] |\n| Principal Amount: | EUR250 million |\n| Interest: | MRR Plus Credit Spread |\n| Interest Payment: | Commencing three months from [Settlement Date] to be paid quarterly with final payment on [Maturity Date] |\n| Credit Spread: | Based on Issuer’s Total Leverage Ratio (TLR) at the end of each quarter as follows:325 bps p.a. if TLR ≥ 3.5×300 bps p.a. if 3.5× > TLR ≥ 3.0×275 bps p.a. if 3.0× > TLR ≥ 2.5×250 bps p.a. if TLR ≤ 2.5× |\n| Seniority: | The Loan is a secured, unsubordinated obligation of Antelas AG. |\n| Debt Restriction Test: | Issuer must maintain (a) Total Leverage Ratio (Net Interest Bearing Debt to EBITDA) not greater than 5.00× and (b) Interest Coverage Ratio greater than 2.50× for each financial reporting period. |\nAntelas maintains its current credit spread only if its total leverage ratio remains below 2.5×, with a higher spread if leverage increases. An issuer concerned about potential cash flow problems in the future might seek to add a payment-in-kind (PIK) feature to a loan or bond. PIK features allow an issuer to pay periodic interest in the form of an increase in the bond or loan principal outstanding rather than as a cash payment. This feature is most frequently used by firms with relatively high reliance on debt financing and are usually associated with a higher interest rate to compensate investors assuming greater principal risk.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ally associated with a higher interest rate to compensate investors assuming greater principal risk.\n\nAs the following box example shows, the use of variable bond coupon provisions is not limited to issuers with credit quality or cash flow issues.\n\n[Figure: Public Power Corporation (PPC) Sustainability-Linked Bond]\nFixed-income markets have rapidly adapted to the growing importance of environmental, social, and governance (ESG) factors among issuers and investors. For example, green bonds are fixed-income instruments usually issued by governments or private companies that are created to fund projects with a positive environmental impact.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "rnments or private companies that are created to fund projects with a positive environmental impact.\n\nPublic Power Corporation (PPC) is a publicly traded company that is 51% owned by the Greek government and is Greece’s largest electricity utility. PPC announced plans to close most of its coal power capacity to sharply reduce carbon emissions, increase renewable energy production, and modernize and partially privatize its power grid. In order to attract a broader investor base to provide debt financing for its ambitious plans, PPC issued sustainability-linked bonds in early 2021 based on the following terms:",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ambitious plans, PPC issued sustainability-linked bonds in early 2021 based on the following terms:\n\n| Public Power Corporation Five-Year Sustainability-Linked Bonds Key Terms |\n| --- |\n| Issuer: | Public Power Corporation S.A. |\n| Settlement Date: | March 18, 2021 |\n| Maturity Date: | March 30, 2026 |\n| Principal Amount: | EUR775 million |\n| Interest: | 3.875% p.a. |\n| Step-Up Margin: | 50 bps p.a. if a Step-Up Event occurs |\n| Step-Up Event: | Issuer fails to reduce CO2 emissions by 40% by December 2022 versus 2019 base year |\n| Interest Payment: | Commencing 9/30/21 to be paid semiannually with final payment on the Maturity Date |\n| Seniority: | The Notes are senior unsecured obligations of the Issuer |\nPPC’s sustainability-linked bonds were the first of its kind for a European high-yield issuer. The CO2-related step-up margin feature in PPC’s bonds was a significant factor in attracting widespread investor demand in a transaction that exceeded the original EUR500 million planned size.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "widespread investor demand in a transaction that exceeded the original EUR500 million planned size.\n\nIndex-linked bonds have interest and/or principal payments linked to a specified index. Although a bond may be linked to any variable, in practice, inflation-linked bonds (sometimes referred to as linkers) tied to a broad consumer price index are by far the most common type of index-linked bonds. The fixed interest and principal payments of a standard bond are nominal cash flows whose purchasing power declines with inflation. The interest rate a bondholder receives net of inflation is the real interest rate, which is approximately equal to the nominal interest rate minus the rate of inflation. Investors often use inflation-linked bonds to protect against rising prices by receiving inflation-adjusted cash flows. Most inflation-linked bonds are issued by sovereign governments. Examples include Treasury Inflation-Protected Securities (TIPS) in the United States, which address investor demand for inflation-indexed cash flows. There is also growing demand for inflation-linked emerging market bonds due to investor concerns over high inflation. The following example demonstrates how TIPS cash flows are adjusted for inflation.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "r high inflation. The following example demonstrates how TIPS cash flows are adjusted for inflation.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "An investor purchases TIPS with the following terms:\n\n| Principal amount: | USD115,000,000 |\n| --- | --- |\n| Semiannual coupon: | 1.00% p.a. |\n| Time to maturity: | 9.5 years |\n| Inflation protection: | Based on the change in the Consumer Price Index for All Urban Consumers: All Items in U.S. City Average, Not Seasonally Adjusted (CPI) |\nIf the CPI rises from 265.00 to 267.25 over the next semiannual interest period, the next coupon payment is calculated as follows:\n\n• Inflation adjustment: (267.25 − 265) / 265 = 0.849%.\n\n• Inflation-adjusted principal = Principal amount × (1 + Inflation adjustment)\n\n= USD115,976,350 = USD115,000,000 × 1.00849.\n\n• Annual interest expense = Coupon rate × Inflation-adjusted principal, or\n\n= 1.00% × USD115,976,350 = USD1,159,764.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt > TIPS Cash Flow",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "t expense = Coupon rate × Inflation-adjusted principal, or\n\n= 1.00% × USD115,976,350 = USD1,159,764.\n\n• Semiannual interest paid = USD1,159,764/2 = USD579,882.\n\nTIPS, which have a periodic principal adjustment based on a price index, are an example of a capital-indexed bond. This approach protects the real value of debt principal. Capital-indexed bonds are also issued by other sovereign governments, including those of Australia, Canada, and the United Kingdom. Note that while deflation causes the principal to decline over time, investors usually receive the greater of the inflation-adjusted principal or par at maturity.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt > TIPS Cash Flow",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "time, investors usually receive the greater of the inflation-adjusted principal or par at maturity.\n\nUnlike capital-indexed bonds, interest-indexed bonds pay a fixed nominal principal amount at maturity. Only the coupon is index linked and pays an inflation adjustment. These bonds are essentially an FRN in which the MRR is the rate of inflation. Interest-indexed bonds are more commonly issued by private financial intermediaries than by governments.",
+    "sectionPath": "Learning Outcome > 2.2. Variable Interest Debt > TIPS Cash Flow",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Zero-coupon bonds repay principal at maturity but have no coupon payments. Zero-coupon bonds are often referred to as discount bonds, since they are priced below par if interest rates are positive. An investor’s sole source of return is the difference between the price paid and the principal, which represents a cumulative interest payment at maturity. Zero-coupon bonds are commonly issued by governments with tenors less than 12 months. As sovereign interest rates fell to (or below) zero in the wake of global financial crisis in 2008, zero-coupon bonds also became more common at longer maturities. Zero-coupon bonds are also created by financial intermediaries that sell individual interest or principal payments separated (or stripped) from sovereign bullet bonds.",
+    "sectionPath": "Learning Outcome > 2.3. Zero-Coupon Structures",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "sell individual interest or principal payments separated (or stripped) from sovereign bullet bonds.\n\nZero-coupon bonds are useful for funding fixed future obligations. If interest rates fall, a standard fixed-rate bond may fall short of meeting the obligation because falling interest rates reduce reinvestment income (in other words, the investor’s rate of return will fall below the original YTM because the reinvestment assumption at the YTM does not hold). Since zero-coupon bonds require no coupon reinvestment, investors in these bonds do not face this risk.",
+    "sectionPath": "Learning Outcome > 2.3. Zero-Coupon Structures",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Deferred coupon bonds pay no interest for the first few years and have a higher coupon paid later through maturity. Issuers of deferred coupon bonds usually seek to conserve cash immediately following the bond issue, which may indicate lower credit quality or that the issuer is financing a construction project that does not generate income until completion. Similar to zero-coupon bonds, which may be considered an extreme form of deferred coupon bond, deferred coupon bonds are typically priced at a discount to par since the higher coupon is not usually sufficient to offset the forgone interest in earlier periods.\n\nExhibit 8 summarizes the common types of cash flow structures for fixed-income instruments.",
+    "sectionPath": "Learning Outcome > 2.4. Deferred Coupon Structures",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "eriods.\n\nExhibit 8 summarizes the common types of cash flow structures for fixed-income instruments.\n\n[Figure: Exhibit 8: Fixed-Income Instrument Cash Flow Structures]\n [Figure: A list with details. Examples. Standard, fixed-rate bond, most long-term corporate and government bonds. Amortizing principal, mortgage loans. Variable interest, floating rate notes, most bank loans. Zero coupon, short-term government bonds.]",
+    "sectionPath": "Learning Outcome > 2.4. Deferred Coupon Structures",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Variable interest, floating rate notes, most bank loans. Zero coupon, short-term government bonds.]\n\nExpand / Collapse Extended DescriptionStandard, fixed-rate bond, fixed coupon rate, coupons are interest only. Amortizing principal, often uniform periodic payments, composed of both interest and principal, principal paid over life of the instrument. Variable interest, cash flows change based on specified market interest rate, index, inflation rate. Zero coupon, fixed 0% coupon rate, par value or principal paid at maturity, typically sold at a discount.\n[Figure: Question Set]\n\n• Compared to a bullet bond, an otherwise identical amortizing bond would most likely have:\n\n• lower credit risk.\n\n• lower reinvestment risk.\n\n• lower near-term cash flows.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.4. Deferred Coupon Structures",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ly have:\n\n• lower credit risk.\n\n• lower reinvestment risk.\n\n• lower near-term cash flows.\n\nSolution:\n\nA is correct. Compared to a bullet bond, an otherwise identical amortizing bond would have early principal repayments each period instead of all principal paid at maturity, lowering exposure to the issuers credit risk. However, larger periodic payments increase reinvestment risk.\n\n• Calculate the periodic payment and the interest and principal components of the first payment for a fully amortizing bond based on the following:\n\n• Loan amount: USD10,000,000\n\n• Annual interest rate: 2.75%\n\n• Loan term: 10 semiannual periods (5 years)\n\nSolution:\n\nUsing Equation 1:\n\n $A = (r × Principal)/(1 − (1 + r)^− N) ,$ \n\nwhere\n\nr = 1.375% (= 2.75%/2)\n\nPrincipal = USD10,000,000\n\nN = 10",
+    "sectionPath": "Learning Outcome > 2.4. Deferred Coupon Structures",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "× Principal)/(1 − (1 + r)^− N) ,$ \n\nwhere\n\nr = 1.375% (= 2.75%/2)\n\nPrincipal = USD10,000,000\n\nN = 10\n\nSolve for the periodic payment (A) as follows:\n\n $USD 1,077,174 = ((0.01375) × (10,000,000))/(1 − (1.01375)^− 10) .$ \n\nThe initial USD1,077,174 periodic payment comprises the following:\n\n• Initial interest payment: USD10,000,000 × 1.375% = USD137,500.\n\n• Initial principal repayment: USD1,077,174 − USD137,500 = USD939,674.\n\n• Describe how a decrease in the consumer price index would affect the next coupon payment of a capital-indexed inflation-linked bond.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.4. Deferred Coupon Structures",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ce index would affect the next coupon payment of a capital-indexed inflation-linked bond.\n\nSolution:\n\nThe principal of capital-indexed inflation-linked bonds is adjusted using a price index, with coupon payments calculated using a fixed coupon rate and the adjusted principal. A decrease in the consumer price index (or deflation) will cause the principal of a capital-indexed inflation-linked bond to be adjusted downward in the next period and result in a lower coupon payment.\n\n• Match the term in the left column with its description in the right column.",
+    "sectionPath": "Learning Outcome > 2.4. Deferred Coupon Structures",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "lower coupon payment.\n\n• Match the term in the left column with its description in the right column.\n\n| A. Payment-in-kind | I. Coupon is based on a market reference rate plus a spread. |\n| --- | --- |\n| B. Floating-rate note | II. Interest coupon may be paid by increasing the principal. |\n| C. Step-up coupon | III. Coupon increases by specified margins at specified dates. |\nSolution:\n\n• II is correct. A payment-in-kind feature allows an issuer to pay a bond or loan interest coupon by increasing principal.\n\n• I is correct. A floating-rate note coupon is based on a market reference rate plus a spread.\n\n• III is correct. A step-up coupon feature involves a coupon that increases by specified margins at specified dates.",
+    "sectionPath": "Learning Outcome > 2.4. Deferred Coupon Structures",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors\nA contingency provision is a clause in a legal agreement that allows for an action if an event or circumstance occurs. The most common contingency provisions for bonds involve the right—but not the obligation—for an issuer or the bondholders to take an action specified in an indenture. These bond contingency provisions are often referred to as embedded options because they resemble option contracts but cannot be traded separately from the bond itself. The value of these embedded options may be established by comparing the value of a bond with a contingency provision with that of a bond from the same issuer without the provision. The most common bonds with contingency provisions include callable bonds, putable bonds, and convertible bonds.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "An issuer of a callable bond has the right to redeem (or “call”) all or part of the bond prior to the specified maturity date. An issuer considering callable versus non-callable bonds usually seeks the flexibility to refinance debt if market interest rates were to fall. Fixed-price calls grant an issuer the right to buy back the bond at a predetermined price in the future, as shown in Exhibit 9 for the Vivivyu Inc. bonds that were introduced in the prior module.\n\n[Figure: Exhibit 9: Vivivyu (VIVU) Callable Bond Terms]",
+    "sectionPath": "Learning Outcome > 3.1. Callable Bonds",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "s that were introduced in the prior module.\n\n[Figure: Exhibit 9: Vivivyu (VIVU) Callable Bond Terms]\n\n| 6.5% Vivivyu Inc. (VIVU) Seven-Year Callable Notes (the “Notes”) Prospectus Summary |\n| --- |\n| Issuer: | Vivivyu Incorporated |\n| Settlement Date: | [T + 3 Business Days] |\n| Maturity Date: | [Seven Years from Settlement Date] |\n| Principal Amount: | USD400 million |\n| Interest: | 6.5% fixed coupon |\n| Interest Payment: | Starting six months from [Settlement Date] to be paid semiannually with final payment on [Maturity Date] |\n| Seniority: | The Notes are secured and unsubordinated obligations of VIVU and rank pari passu with all other secured and unsubordinated debt. |\n| Call Provision: | The Issuer may redeem some or all of the Notes on any Business Day before [Maturity] starting three years after [Settlement] based on the Call Price Schedule as a percentage of the Principal Amount plus accrued interest. |\n| Call Price Schedule: | 103.25% [Three to Four Years after Settlement]102.50% [Four to Five Years after Settlement]101.75% [Five to Six Years after Settlement]101.00% [Six to Seven Years after Settlement] |\nCallable bonds typically specify a period over which the call feature cannot be used, known as a call protection period. During the call period, the period in which the call feature may be used, a schedule specifies the call price, or fixed price payable to bondholders if the issuer calls the bond.",
+    "sectionPath": "Learning Outcome > 3.1. Callable Bonds",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "hedule specifies the call price, or fixed price payable to bondholders if the issuer calls the bond.\n\nFor example, the VIVU bond may not be called for the first three years but during the following year may be called at a price of USD103.25 per USD100 in par value. VIVU has the right to call the bond during the final four years at a fixed price that declines over time. Investors face reinvestment risk starting in year three when the bond can be called, as well as limited bond price appreciation beyond the fixed call price.",
+    "sectionPath": "Learning Outcome > 3.1. Callable Bonds",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "when the bond can be called, as well as limited bond price appreciation beyond the fixed call price.\n\nThe value of the call feature depends on the relationship between the YTM and the coupon of the bond. If the YTM rises above the coupon rate, there is little incentive for the issuer to use the call feature. The YTM provides an estimate of refinancing costs, which in this case exceeds the existing coupon. Therefore, the callable bond behaves much like a non-callable equivalent bond with respect to price movements due to interest rate changes. However, as a callable bond’s YTM falls below its coupon rate, its price is effectively capped at the fixed call price, while the price of a non-callable bond will continue to rise. Investors expect to be compensated on callable bonds with a higher yield versus a similar non-callable bond given the uncertain maturity and limited price appreciation, known as call risk.",
+    "sectionPath": "Learning Outcome > 3.1. Callable Bonds",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "r non-callable bond given the uncertain maturity and limited price appreciation, known as call risk.\n\nSome bonds have a call feature, different from the fixed-price call, under which the issuer compensates investors to buy bonds back known as a make-whole call. Make-whole calls are most common among highly rated bond issues and offer issuers greater flexibility to repurchase debt than purchases in the market. However, this provision usually requires an issuer to pay bondholders a high price based on the YTM of a sovereign bond of similar maturity. Because this is usually well above the bond’s current market price, make-whole calls are rarely executed and have little economic impact on issuers or investors.",
+    "sectionPath": "Learning Outcome > 3.1. Callable Bonds",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "A put provision gives bondholders the right to sell the bond back to the issuer at a pre-determined price on specified dates. The put price is usually the par value of the bond. Putable bonds benefit bondholders by guaranteeing a pre-specified selling price at the redemption dates. If interest rates rise after issuance and bond prices fall, bondholders can sell or “put” the bond back to the issuer and reinvest the proceeds at higher market interest rates. The issuer will then be forced to refinance its debt earlier than planned at higher yields.",
+    "sectionPath": "Learning Outcome > 3.2. Putable Bonds",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "t rates. The issuer will then be forced to refinance its debt earlier than planned at higher yields.\n\nSince a put provision has value to bondholders, the price of a putable bond will be above the price of an otherwise similar non-putable bond. The yield on a bond with a put provision must therefore be lower than the yield on an otherwise similar non-putable bond. The lower yield compensates the issuer for the value of the put option to the investor.",
+    "sectionPath": "Learning Outcome > 3.2. Putable Bonds",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "utable bond. The lower yield compensates the issuer for the value of the put option to the investor.\n\nIf a putable bond’s YTM is less than its coupon rate (so the price is higher than the put price), the put feature is less valuable, and the putable bond behaves like an option-free equivalent bond with respect to interest rate changes. However, if the putable bond’s YTM increases above its coupon rate, the put price serves as a price floor for the bond.",
+    "sectionPath": "Learning Outcome > 3.2. Putable Bonds",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "A convertible bond is a debt instrument with a contingency provision related to the issuer’s outstanding common equity. It grants bondholders the right to exchange the issuer’s bond for a number of its common shares in the future at an effective price per share known as the conversion price. The conversion feature rises in value to investors as the share price appreciates. Rather than a right to retire debt early in the case of callable and putable bonds, if exercised, the convertible feature replaces debt with equity.\n\nExhibit 10 shows a convertible bond for ZTG BioTech S.p.a., a publicly traded Italian company.\n\n[Figure: Exhibit 10: ZTG BioTech S.p.a. Convertible Bond Terms]",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "| 1. 25% ZTG Biotech (ZTGB) Five-Year Convertible Notes (the “Notes”) Term Sheet |\n| --- |\n| Issuer: | ZTG Biotech S. p. a.  |\n| Settlement Date: | [T + 3 Business Days] |\n| Maturity Date: | Five Years from Settlement Date unless the Notes are redeemed earlier in a Conversion |\n| Principal Amount: | EUR300 million |\n| Interest: | 1.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Notes are redeemed earlier in a Conversion |\n| Principal Amount: | EUR300 million |\n| Interest: | 1.25% fixed coupon to be paid annually starting One Year from the Settlement Date with the final coupon paid at Maturity |\n| Seniority: | The Notes are an unsecured obligation of ZTGB and rank pari passu with other unsecured debt |\n| Conversion Provision: | An Investor has, at its sole option, the right to convert a portion or the full sum of the Principal Amount, or any part outstanding at any time at the Conversion Price during the Conversion Period |\n| Current Share Price: | EUR28. 00 per ZTGB common equity share |\n| Conversion Price: | EUR42.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "iod |\n| Current Share Price: | EUR28. 00 per ZTGB common equity share |\n| Conversion Price: | EUR42.00 per ZTGB common equity share |\n| Conversion Period: | Any Business Day starting One Year from the Settlement Date through the Maturity Date |\nThe 1. 25% annual coupon on the ZTGB convertible bond is well below the YTM investors would expect for a standard ZTGB bond of the same maturity.  Bondholders are often willing to accept a yield-to-maturity that is very low (or even zero) in exchange for conversion rights.  ZTGB bond investors have the right to exchange debt for ZTGB common stock at a price of EUR42. 00 per share, which represents a 50% premium over the current ZTGB price of EUR28. 00 per share [= (42. 00 − 28. 00)/28. 00].\n\nEquation 2",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "remium over the current ZTGB price of EUR28. 00 per share [= (42. 00 − 28. 00)/28. 00].\n\nEquation 2\n\nConversion ratio = Convertible bond par value/Conversion price.\n\nFor example, if the ZTGB bond is traded in EUR1,000 face value units,\n\n• the conversion ratio is equal to EUR1,000/EUR42, or 23.81, and\n\n• an owner of one EUR1,000 unit of the ZTGB bond has the right to redeem the bond for 23.81 shares of ZTGB stock during the conversion period.\n\nOne way to estimate the value of the conversion feature at any time is to compare the convertible bond’s price with its value if the bondholder were to convert the bonds today. This conversion value is calculated as follows:\n\nEquation 3 \n\nConversion value = Conversion ratio × Current share price.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "e is calculated as follows:\n\nEquation 3 \n\nConversion value = Conversion ratio × Current share price.\n\nFor example, assume that one year from ZTGB’s issuance date, the issuer’s shares are trading at EUR35.00. A ZTGB bondholder could therefore convert one EUR1,000 unit to a conversion value of EUR833.35 (= 23.81 × EUR35.00). If the convertible bond is trading at par (or a market price of EUR1,000 per unit), the investor will prefer to hold the bond and receive interest and principal rather than convert the bond to shares. In general, a convertible bond’s price will vary with that of the issuer’s shares. If the share price is well below the conversion price, the convertible bond’s price will approach that of a standard non-convertible bond. If the issuer’s share price far exceeds the conversion price, the bond’s price will more closely track its conversion value.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ice far exceeds the conversion price, the bond’s price will more closely track its conversion value.\n\nThe use of convertible debt is common among growth companies, which may have limited cash flow to pay interest and repay principal but are willing to raise equity at a higher conversion price in the future. Convertible bonds also often include additional features, such as a call provision, allowing issuers to limit bond investor gains from share price appreciation by redeeming bonds early.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "llowing issuers to limit bond investor gains from share price appreciation by redeeming bonds early.\n\nSome issuers may issue warrants with bonds. A warrant is an “attached,” rather than embedded, option entitling the bondholder to buy the issuer’s stock at a fixed exercise price until the expiration date. Warrants are used as a yield enhancement to bond investors and are traded separately in financial markets, such as the Deutsche Börse and the Hong Kong Stock Exchange.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "traded separately in financial markets, such as the Deutsche Börse and the Hong Kong Stock Exchange.\n\nSeveral European banks have issued a type of convertible bond called contingent convertible bonds (CoCos), with contingent write-down provisions. While standard convertibles will be converted when the share price increases, CoCos are converted on the downside. This conversion is also not at the discretion of the investor but happens automatically if a specified event occurs—for example, if the bank’s core Tier 1 capital ratio (a measure of the bank’s proportion of core equity capital available to absorb losses) falls below a minimum regulatory requirement. If the bank experiences losses that reduce its equity capital below the minimum regulatory capital requirement, CoCos convert debt into equity to increase its capital and reduce the bank’s likelihood of default. CoCos were introduced in order to limit systemic risk, or the risk of financial system failure. For this reason, CoCos offer investors a higher yield than otherwise similar bonds. Note that the conversion is triggered by a specific event, the breach of certain minimum regulatory capital requirements, and not by certain equity or debt price levels.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "of certain minimum regulatory capital requirements, and not by certain equity or debt price levels.\n\n[Figure: Question Set]\n\n• All else equal, the bond with the greatest benefit to the issuer is a bond with:\n\n• no contingency provisions.\n\n• a fixed-price call provision.\n\n• a make-whole call provision.\n\nSolution:\n\nB is correct. Fixed-price calls grant the issuer the right to buy back the bond at a predetermined price in the future, which is a benefit to the issuer if interest rates fall.\n\nA is incorrect. A bond with no contingency provisions is an option-free bond and is not as beneficial to the issuer as a bond with a fixed-price call provision.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "option-free bond and is not as beneficial to the issuer as a bond with a fixed-price call provision.\n\nC is incorrect. A make-whole call is a contingency feature under which issuers can buy bonds back at a price usually based on the yield-to-maturity of a sovereign bond of similar maturity plus a predetermined spread. Make-whole calls are rarely executed and have little economic impact on issuers or investors.\n\n• Callable and putable bond prices with the same coupon rate will behave most like an option-free equivalent bond when their YTMs are, respectively:\n\n• above the coupon rate and below the coupon rate.\n\n• below the coupon rate and above the coupon rate.\n\n• both near the coupon rate.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "n rate.\n\n• below the coupon rate and above the coupon rate.\n\n• both near the coupon rate.\n\nSolution:\n\nA is correct. If a callable bond’s YTM rises above its coupon rate, the call feature is less valuable and a callable bond behaves much like a non-callable bond with respect to price movements due to interest rate changes. If a putable bond’s YTM is less than its coupon rate, the put feature is less valuable and the putable bond’s price behaves like an option-free equivalent bond with respect to interest rate changes.\n\nB is incorrect. This is the reverse of the correct relationship.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "respect to interest rate changes.\n\nB is incorrect. This is the reverse of the correct relationship.\n\nC is incorrect. If their YTMs are both near the coupon rate, both bonds will be near their price limits where the call and put features would be exercised. Their price changes would be lower in magnitude relative to a non-callable bond.\n\n• A convertible bond will closely track its conversion value if the issuer’s share price is:\n\n• below the conversion price.\n\n• equal to the conversion price.\n\n• above the conversion price.\n\nSolution:\n\nC is correct. In general, a convertible bond’s price will vary with that of the issuer’s shares. If the issuer’s share price far exceeds the conversion price, the bond’s price will more closely track its conversion value.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ice far exceeds the conversion price, the bond’s price will more closely track its conversion value.\n\nA is incorrect. If the share price is well below the conversion price, the convertible bond’s price will approach that of a non-convertible bond.\n\nB is incorrect. In this case, the convertible bond would have a mix of price properties between that of a non-convertible bond and a convertible bond.\n\n• Match each description in the right column with the correct bond in the left column.\n\n| A. Convertible bond | I. Conversion occurs automatically |\n| --- | --- |\n| B. Contingent convertible (CoCo) bond | II. Conversion occurs at the discretion of the investor |\n|  | III. More likely to convert if share price increases |\n|  | IV. More likely to convert if share price decreases |\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "vert if share price increases |\n|  | IV. More likely to convert if share price decreases |\nSolution:\n\n• II and III are correct. A standard convertible bond grants the right to redeem a bond for an issuer’s equity, occurs at the discretion of the investor, and is more likely if the issuer’s share price increases.\n\n• I and IV are correct. Contingent convertible (CoCo) bonds are convertible on the downside and occur automatically if a specified event occurs, such as a decline in bank capital below a regulatory minimum level.\n\n• An issuer that would like to conserve near-term cash outflows would most likely issue a:\n\n• putable bond.\n\n• callable bond.\n\n• convertible bond.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "tflows would most likely issue a:\n\n• putable bond.\n\n• callable bond.\n\n• convertible bond.\n\nSolution:\n\nC is correct. All else equal, an issuer would have the lowest interest payments on a convertible bond. Bondholders are often willing to accept a yield-to-maturity that is very low (or even zero) in exchange for conversion rights. Putable bonds offer lower yields than callable bonds because the put option is a benefit to the bondholder while the call option is a benefit to the issuer. However, the yields on callable and putable bonds are high compared to yields on convertibles.",
+    "sectionPath": "Learning Outcome > 3.3. Convertible Bonds",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities\nFixed-income securities are subject to different legal and regulatory requirements depending on where they are issued and traded, as well as who holds them. Based on the jurisdictions of the issuer and the issuance, a bond can be classified as a domestic, foreign, or Eurobond. This classification has legal, tax, and regulatory implications for issuers and investors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Bonds issued by entities incorporated in the same country are called domestic bonds, whereas bonds issued by entities incorporated in another country are called foreign bonds. Domestic bond markets vary widely across emerging and developed markets, and private and public issuers borrow outside the domestic market for various reasons. Corporate issuers often match the currency of their bond financing cash flows with that of their foreign operations using foreign bonds. Emerging market sovereign governments typically issue bonds in major foreign currencies to attract a broader set of investors and to diversify their investor base beyond the domestic bond market. In order to establish itself as a center for Islamic finance and attract shari’a-compliant investors, the UK government issued a sukuk, as described below.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "nance and attract shari’a-compliant investors, the UK government issued a sukuk, as described below.\n\n[Figure: UK Sovereign Sukuk Issuance]\nSukuk are fixed-income instruments developed in accordance with Islamic law or shari’a, which prohibits the payment of interest and financing of non-shari’a-compliant sectors, such as alcohol or gambling. Instead of periodic interest, sukuk pay investors a periodic rental cash flow (or profit rate) from underlying assets, against which the investment company issuing the securities has an ownership claim for the life of the security.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "h the investment company issuing the securities has an ownership claim for the life of the security.\n\nSukuk issuers were historically concentrated in predominately Muslim countries, including supranational entities, such as the Islamic Development Bank; sovereign issuers, including the Republic of Turkey; and corporate issuers, such as Saudi Aramco. In 2014, the United Kingdom became the first sovereign sukuk issuer outside the Muslim world with a GBP200 million, five-year sukuk issuance listed on the London Stock Exchange. These British pound–denominated sukuk were issued at a profit rate equivalent to the yield-to-maturity on a UK government benchmark security with a similar maturity, and the sukuk were backed by assets directly owned by the UK central government.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "In smaller emerging markets with less financial intermediation (frontier markets), domestic bond issuance in frontier markets usually comprises domestic sovereign bonds and bonds of local financial intermediaries, such as banks.  Corporate debt financing usually takes the form of a bank loan in these markets, and investors are limited to indirect fixed-income exposure to corporate issuers via bank bond purchases.  Frontier market sovereign governments access local bond markets and use international bond markets to fund external debt in foreign currencies.  For example, Romania’s domestic bond market, denominated in the Romanian leu (RON), is limited in scope, while the Romanian government often issues debt in international bond markets.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "is limited in scope, while the Romanian government often issues debt in international bond markets. More established domestic bond markets in emerging markets may include state-owned or state-controlled enterprises and producers operating in a dominant domestic industry, such as basic commodities.  Since many emerging market bonds are denominated in a restricted domestic currency with varying degrees of liquidity, the sovereign government and a select few domestic issuers may issue bonds in a major foreign currency, such as US dollars or euros.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 87,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "elect few domestic issuers may issue bonds in a major foreign currency, such as US dollars or euros. Developed market bond markets in major currencies, in contrast, reflect a high degree of both financial intermediation and specialization, attracting issuers from other jurisdictions and investors seeking returns in liquid markets denominated in freely floating currencies.  Multinational corporate issuers may access several domestic bond markets to meet their funding needs.  Recall the earlier example of BRWA Corporation’s five-year US dollar fixed-rate bonds.  Since BRWA is a US-based corporation issuing bonds denominated in US dollars in the United States, these bonds are considered domestic.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 88,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "n issuing bonds denominated in US dollars in the United States, these bonds are considered domestic. If BRWA or a foreign subsidiary were to issue euro-denominated bonds in Germany or yuan-denominated bonds in China, these bonds would be considered foreign.\n\nThe Eurobond market was created in the 1960s primarily to bypass the legal, regulatory, and tax constraints imposed on bond issuers and investors, particularly in the United States. Bonds issued and traded in this cross-border market are called Eurobonds, and they are usually named for the currency in which they are denominated, such as Eurodollar and Euroyen bonds, or euro-denominated Eurobonds for the euro.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 89,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "y are denominated, such as Eurodollar and Euroyen bonds, or euro-denominated Eurobonds for the euro.\n\nEurobonds are issued outside the jurisdiction of any single country, are usually unsecured, and may be denominated in any currency, including the issuer’s domestic currency. They are usually underwritten by a group of financial intermediaries from different jurisdictions and mostly sold to investors in Europe, the Middle East, and Asia. Eurobonds denominated in US dollars cannot be sold to US investors at the time of issue because they are not registered with the US Securities and Exchange Commission (SEC), with an exception for large qualified institutional investors. In the past, Eurobonds typically were bearer bonds, meaning that the trustee did not keep records of who owned the bonds; only the clearing system knew who the bond owners were. Eurobonds, domestic bonds, and foreign bonds are now registered bonds for which ownership is recorded by either name or serial number.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 90,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "eign bonds are now registered bonds for which ownership is recorded by either name or serial number.\n\nA global bond is a bond issued simultaneously in the Eurobond market and in at least one domestic bond market, ensuring sufficient demand and access to all fixed-income investors regardless of location. For example, the World Bank is a regular issuer of global bonds. Many market participants refer to foreign bonds, Eurobonds, and global bonds as international bonds, as opposed to domestic bonds.\n\nFor example, Exhibit 11 shows the terms of Romania’s first ever 30-year euro-denominated bond issued in 2019.\n\n[Figure: Exhibit 11: 2019 Romanian EUR1.95 Billion, 30-Year Issuance]",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 91,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ominated bond issued in 2019.\n\n[Figure: Exhibit 11: 2019 Romanian EUR1.95 Billion, 30-Year Issuance]\n\n| 4.625% Romania Ministry of Finance Bonds Brief Summary of Terms |\n| --- |\n| Issuer: | Romania (Ministry of Finance) |\n| Settlement Date: | April 3, 2019 |\n| Maturity Date: | April 3, 2049 |\n| Principal Amount: | EUR1.95 billion |\n| Interest: | 4.625% fixed annual coupon |\n| Issuance Price: | 99.488 |\n| Issuance Spread: | 411.4 bps versus 1.25% Federal Republic of Germany bond maturing 8/15/48 |\n| Issuance and Trading: | EurobondUS Private Placement under Rule 144ADTC/Euroclear/Clearstream |\n| Seniority: | Senior Unsecured |\n| Exchanges: | Luxembourg |\nNote that the Romanian sovereign bonds were available to both Eurobond investors and investors in the United States under a private placement provision (Rule 144A) that limits bond sales to certain qualified investors. The bond was priced at a 4.11% spread over a German sovereign benchmark.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 92,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ertain qualified investors. The bond was priced at a 4.11% spread over a German sovereign benchmark.\n\nCross-border issuance of public debt is not limited to sovereign governments. Many federal agencies, as well as state and local governments, seek fixed-income investors in foreign currencies and/or jurisdictions. For example, PT Indonesia Infrastructure Finance (IIF) is a quasi-government entity established by the Republic of Indonesia along with the World Bank and other multilateral institutions to provide infrastructure financing and advisory in Indonesia. IIF issued US dollar–denominated Eurobonds as outlined in Exhibit 12.\n\n[Figure: Exhibit 12: IIF US Dollar–Denominated Bonds]",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 93,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ominated Eurobonds as outlined in Exhibit 12.\n\n[Figure: Exhibit 12: IIF US Dollar–Denominated Bonds]\n\n| 1.50% PT Indonesia Infrastructure Finance (IIF) Brief Summary of Terms |\n| --- |\n| Issuer: | PT Indonesia Infrastructure Finance |\n| Settlement Date: | [T + Five Business Days] |\n| Maturity Date: | Five Years from Settlement Date |\n| Principal Amount: | USD150 million |\n| Interest: | 1.50% fixed semiannual |\n| Issuance Price: | 98.808 |\n| Issuance Spread: | +129 bps versus current 5-year US Treasury Note |\n| Issuance and Trading: | Eurobond (Medium Term Note) |\n| Use of Proceeds: | Notes are sustainable in accordance with IIF’s sustainable finance framework (ICMA compliant) |\n| Seniority: | Senior Unsecured |\n| Exchanges: | Singapore |\nDomestic bonds, foreign bonds, Eurobonds, and global bonds are subject to different legal, regulatory, and tax requirements in different jurisdictions. They also have different interest payment frequencies and calculation methods affecting bond cash flows and prices. Note, however, that the currency in which a bond is denominated has a stronger effect on its price than where the bond is issued or traded. This is because market interest rates have a strong influence on a bond’s price, and the market interest rates that affect a bond are those associated with the currency in which the bond is denominated. For example, while IIF was able to issue five-year US dollar debt with a 1.50% coupon, its domestic Indonesian rupiah–denominated bonds of a similar tenor had a 6.97% yield-to-maturity.",
+    "sectionPath": "Learning Outcome > 4.1. Legal and Regulatory Considerations",
+    "chunkIndex": 94,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "The tax treatment of fixed-income securities is an important consideration for both issuers and investors. For corporate issuers weighing the relative cost of debt and equity capital, the tax deductibility of interest expense is an important factor in financing decisions, as discussed in an earlier module on corporate issuers. For investors, bond interest income is usually taxed at the ordinary income tax rate, which is typically the same tax rate that an individual would pay on wage or salary income.",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations",
+    "chunkIndex": 95,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "ax rate, which is typically the same tax rate that an individual would pay on wage or salary income.\n\nTax treatment for investors who purchase specific types of government bonds may also vary by jurisdiction. For example, UK citizens pay income tax on accrued and paid interest income but are exempt from capital gains tax arising when a bond is sold above its original purchase price. In the United States, investors in US Treasuries pay federal income tax on interest income but are exempt from state and local tax, while investors in US state and local government bonds (known as municipal bonds) are often exempt from federal income tax and from the income tax of the state in which the bonds are issued, thereby encouraging investors to purchase state and local bonds where they reside. The tax status of bond income may also depend on where the bond is issued and traded. For example, some domestic bonds pay their interest net of income tax. Other bonds, including some Eurobonds, make gross interest payments (i.e., no withholding), which may give some investors greater flexibility as to how and where they pay taxes on this interest income.",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations",
+    "chunkIndex": 96,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "give some investors greater flexibility as to how and where they pay taxes on this interest income.\n\nIn addition to earnings from interest, a bond investment will generate a capital gain or loss if sold prior to maturity at a price different from the purchase price. Capital gains or losses usually face different tax treatment from taxable income, which often varies for long-term and short-term capital gains. For example, capital gains recognized over a year after the original bond purchase may be taxed at a lower long-term capital gains tax rate, whereas capital gains recognized within a year of bond purchase may be taxed as a short-term capital gain that equals the ordinary income tax rate. Exceptions exist, and not all countries have a separate capital gains tax or a distinction by holding period.",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations",
+    "chunkIndex": 97,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "s exist, and not all countries have a separate capital gains tax or a distinction by holding period.\n\nFor bonds such as zero-coupon bonds issued at a discount, the tax status of the original issue discount (OID) is an additional tax consideration that varies by country. The OID is the difference between the par value and the original issue price. For example, the United States includes a prorated portion of the discount in interest income every tax year, while Japan does not. The following example illustrates the difference in tax treatment using a zero-coupon bond.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations",
+    "chunkIndex": 98,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Assume both a US-based investor and an investor based in a tax jurisdiction without an original discount tax provision purchase an identical zero-coupon US Treasury security based on the following terms:\n\n• Principal amount: USD25,000,000\n\n• Time to maturity: 5 years\n\n• Issuance price: USD92.83 (per USD100 par value)\n\nThe original issue discount may be calculated as follows:\n\n• Original issue discount = Bond par value − Issuance price.\n\n• USD1,792,500 = USD25,000,000 − (0.9283 × USD25,000,000).",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 99,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "count = Bond par value − Issuance price.\n\n• USD1,792,500 = USD25,000,000 − (0.9283 × USD25,000,000).\n\nThe USD1,792,500 original issue discount represents the interest that will accrue to both investors over five years. Under the original issue discount tax provision in the United States, the US-based investor will recognize a prorated portion of the USD1,792,500 OID as taxable income each year and pay no capital gains tax upon maturity. The non-US investor without an OID tax provision will recognize no taxable income until maturity, upon which it will face capital gains tax on the OID (provided there is capital gains tax in their jurisdiction).",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 100,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "will face capital gains tax on the OID (provided there is capital gains tax in their jurisdiction).\n\nSimilarly, some jurisdictions also have tax provisions for bonds purchased at a premium. They may allow investors to deduct a prorated portion of the amount paid in excess of the bond’s par value from their taxable income every tax year until maturity. This deduction may be a choice rather than a requirement, with an investor able to decide whether to deduct a prorated portion of the premium each year or to deduct nothing and declare a capital loss when the bond is redeemed at maturity.\n\n[Figure: Question Set]\n\n• Identify the following statement as true or false: A bond’s coupon payment is most likely to be taxed as ordinary income.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 101,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "as true or false: A bond’s coupon payment is most likely to be taxed as ordinary income.\n\nSolution:\n\nTrue. Bond interest is usually taxed at the ordinary income tax rate, which is typically the same tax rate that an individual would pay on wage or salary income.\n\n• Match the bond type in the left column to its correct description in the right column.\n\n| A. Foreign bond | I. Bonds issued outside the jurisdiction of any single country |\n| --- | --- |\n| B. Eurobond | II. Bonds issued by entities that are incorporated in that country |\n| C. Domestic bond | III. Bonds sold in a country and denominated in that country’s currency by an entity from another country |\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 102,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "n a country and denominated in that country’s currency by an entity from another country |\nSolution:\n\n• III is correct. Bonds sold in a country and denominated in that country’s currency by an entity from another country are known as foreign bonds.\n\n• I is correct. Bonds issued outside the jurisdiction of any single country are known as Eurobonds.\n\n• II is correct. Bonds issued by entities that are incorporated in that country are known as domestic bonds.\n\n• Fill in the blanks. An unregulated bond issued in domestic currency outside the issuer’s national borders is known as a _______________. A bond issued simultaneously in the Eurobond market and in at least one domestic bond market is known as a ____________ bond.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 103,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "Eurobond market and in at least one domestic bond market is known as a ____________ bond.\n\nSolution:\n\nAn unregulated bond issued in domestic currency outside the issuer’s national borders is known as a Eurobond. A bond issued simultaneously in the Eurobond market and in at least one domestic bond market is known as a global bond.\n\n• Match the tax provision in the left column with the correct tax treatment in the right column.\n\n| A. Original issue discount (OID) tax provision | I. Pay tax on interest income each year |\n| --- | --- |\n| B. No original issue discount tax provision | II. Do not pay tax on interest income each year |\n|  | III. Pay capital gains tax at maturity |\n|  | IV. Do not pay capital gains tax at maturity |\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 104,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "I. Pay capital gains tax at maturity |\n|  | IV. Do not pay capital gains tax at maturity |\nSolution:\n\n• I and IV are correct. Investors who face an original issue discount tax provision and purchase bonds issued at a discount must recognize a prorated portion of the OID in taxable income each year and pay no capital gains tax upon maturity.\n\n• II and III are correct. Investors in bonds issued at a discount who do not face an OID tax provision will recognize no interest income until maturity, when they face capital gains tax on the OID.\n\n• A bond issued by a South African company denominated in British pounds sold exclusively to investors who are legally domiciled in the United Kingdom would most likely be classified as:\n\n• foreign.\n\n• domestic.\n\n• a Eurobond.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 105,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "nited Kingdom would most likely be classified as:\n\n• foreign.\n\n• domestic.\n\n• a Eurobond.\n\nSolution:\n\nA is correct. Bonds sold in a country (United Kingdom) and denominated in that country’s currency (British pounds) by an entity from another country (South Africa) are referred to as foreign bonds.\n\n• A domestic corporate issuer seeking to finance operations in a foreign market would most likely issue:\n\n• foreign bonds.\n\n• domestic bonds.\n\n• Treasury bonds.\n\nSolution:\n\nA is correct. Corporate issuers often match the currency of their bond financing cash flows with that of their foreign operations using foreign bonds.",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 106,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  },
+  {
+    "text": "rrency of their bond financing cash flows with that of their foreign operations using foreign bonds.\n\nB is incorrect. The use of domestic bonds would not match the currency of the issuer’s foreign operations. A second possibility would be to issue a domestic bond and then use a swap to obtain the desired foreign currency exposure. However, this method is beyond the scope of this lesson and will be introduced later.\n\nC is incorrect. Treasury bonds are issued by sovereign issuers.",
+    "sectionPath": "Learning Outcome > 4.2. Tax Considerations > Zero-Coupon Bond Tax Treatment",
+    "chunkIndex": 107,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types"
+  }
+]

@@ -1,0 +1,765 @@
+[
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 1,
+    "question": "The nominal risk-free rate is best described as the sum of the real risk-free rate\nand a premium for:\nA.\nmaturity.\nB.\nliquidity.\nC.\nexpected inflation.",
+    "solution": "C is correct. The nominal risk-free rate is approximated as the sum of the real\nrisk-free interest rate and an inflation premium."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 2,
+    "question": "Which of the following risk premiums is most relevant in explaining the differ-\nence in yields between 30-year bonds issued by the US Treasury and 30-year\nbonds issued by a small, private US corporate issuer?\nA.\nInflation\nB.\nMaturity\nC.\nLiquidity",
+    "solution": "C is correct. US Treasury bonds are highly liquid, whereas the bonds of small\nissuers trade infrequently and the interest rate includes a liquidity premium.\nThis liquidity premium reflects the relatively high costs (including the impact on\nprice) of selling a position. As the two bond issues have the same 30-year matu-\nrity, the observed difference in yields would not be solely explained by maturity.\nFurther, the inflation premium embedded in the yield of both bonds is likely to be\nsimilar given they are both US-based bonds with the same maturity."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 3,
+    "question": "Consider the following annual return for Fund Y over the past five years:\nExhibit 1: Five-Year Annual Returns\nYear\nReturn (%)\n19.5\nYear 1\n−1.\nYear 2\n919.\nYear 3\n735.\nYear 4\nYear 5\n5.7\nThe geometric mean return for Fund Y is closest to:\nA.\n14.9 percent.\nB.\n15.6 percent.\nC.\n19.5 percent.",
+    "solution": "A is correct. The geometric mean return for Fund Y is calculated as follows:\n_\n​\nR ​ G​ = [(1 + 0.195) × (1 − 0.019) × (1 + 0.197) × (1 + 0.350) × (1 + 0.057)](1/5) − 1\n= 14.9%."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 4,
+    "question": "A portfolio manager invests EUR5,000 annually in a security for four years at the\nfollowing prices:\nExhibit 1: Five-Year Purchase Prices\nYear\nPurchase Price (euros per unit)\nYear 1\n62.00\nYear 2\n76.00\nYear\nPurchase Price (euros per unit)\nYear 3\n84.00\nYear 4\n90.00\nThe average price is best represented as the:\nA.\t harmonic mean of EUR76.48.\nB.\t geometric mean of EUR77.26.\nC.\t arithmetic average of EUR78.00.",
+    "solution": "A is correct. The harmonic mean is appropriate for determining the average price\nper unit as it gives equal weight to each data point and reduces the potential\ninfluence of outliers. It is calculated as follows:\n_\n​\nX ​ H​ = ​4/[(1/62.00) + (1/76.00) + (1/84.00) + (1/90.00)] = EUR76.48."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 5,
+    "question": "Which of the following statements regarding arithmetic and geometric means is\ncorrect?\nA.\t The geometric mean will exceed the arithmetic mean for a series with\nnon-zero variance.\nB.\t The geometric mean measures an investment’s compound rate of growth\nover multiple periods.\nC.\t The arithmetic mean measures an investment’s terminal value over multiple\nperiods.",
+    "solution": "B is correct. The geometric mean compounds the periodic returns of every\nperiod, giving the investor a more accurate measure of the terminal value of an\ninvestment."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 6,
+    "question": "A fund receives investments at the beginning of each year and generates returns\nfor three years as follows:\nExhibit 1: Investments and Returns for Three Years\nAssets under Management at\nReturn during Year of\nYear of Investment\nthe Beginning of each year\nInvestment\nUSD1,000\n15%\nUSD4,000\n14%\nUSD45,000\n−4%\nWhich return measure over the three-year period is negative?\nA.\t Geometric mean return\nB.\t Time-weighted rate of return\nC.\t Money-weighted rate of return",
+    "solution": "C is correct. The money-weighted rate of return considers both the timing and\namounts of investments into the fund. To calculate the money-weighted rate of\nreturn, tabulate the annual returns and investment amounts to determine the\ncash flows.\nYear\nBalance from previous year\nUSD1,150\nUSD4,560\nNew investment\nUSD1,000\nUSD2,850\nUSD40,440\nNet balance at the beginning of year\nUSD1,000\nUSD4,000\nUSD45,000\nInvestment return for the year\n15%\n14%\n−4%\nInvestment gain (loss)\nUSD150\nUSD560\n−USD1,800\nBalance at the end of year\nUSD1,150\nUSD4,560\nUSD43,200\nCF0 = –USD1,000, CF1 = –USD2,850, CF2 = –USD40,440, CF3 = +USD43,200.\n​CF​ 0​  =  − 1, 000\n​CF​ 1​  =  − 2, 850\n​CF​ 2​  =  − 40, 440\n​CF​ 3​  =  + 43, 200​\n​\n​\n​\n​\n​\n​.\n​CF​ 0​\n​CF​ 3​\n​CF​ 1​\n​CF​ 2​\n_\n_\n_\n_\n​\n​(1 + IRR)​ 0​ ​ + ​\n​(1 + IRR)​ 1​ ​ + ​\n​(1 + IRR)​ 2​ ​ + ​\n​(1 + IRR)​ 3​ ​\n_\n_\n_\n_\n​ + ​  − 2, 850\n= ​ − 1, 000\n​(1 + IRR)​ 2​ ​ + ​  43, 200\n​(1 + IRR)​ 1​ ​ + ​  − 40, 440\n​(1 + IRR)​ 3​ ​  =  0\nSolving for IRR results in a value of IRR = −2.22 percent.\nNote that A and B are incorrect because the time-weighted rate of return (TWR)\nof the fund is the same as the geometric mean return of the fund and is positive:\n_______________\n3√\n​(1.15)​(1.14)​(0.96)​ ​ − 1  =  7.97%​.\n​RTW​  ​  =  ​"
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 7,
+    "question": "At the beginning of Year 1, a fund has USD10 million under management; it\nearns a return of 14 percent for the year. The fund attracts another net USD100\nmillion at the start of Year 2 and earns a return of 8 percent for that year. The\nmoney-weighted rate of return of the fund is most likely to be:\nA.\t less than the time-weighted rate of return.\nB.\t the same as the time-weighted rate of return.\nC.\t greater than the time-weighted rate of return.",
+    "solution": "A is correct. Computation of the money-weighted return, r, requires finding the\ndiscount rate that sums the present value of cash flows to zero. Because most of\nthe investment came during Year 2, the money-weighted return will be biased\ntoward the performance of Year 2 when the return was lower. The cash flows are\nas follows:\nCF0 = −10\nCF1 = −100\nCF2 = +120.31\nThe terminal value is determined by summing the investment returns for each\nperiod [(10 × 1.14 × 1.08) + (100 × 1.08)].\n​CF​ 0​\n​CF​ 1​\n​CF​ 2​\n_\n_\n_\n​\n​(1 + IRR)​ 0​ ​ + ​\n​(1 + IRR)​ 1​ ​ + ​\n​(1 + IRR)​ 2​ ​\n​\n​\n​.\n− 100\n_\n_\n_\n​ − 10\n1  ​ + ​\n​(1 + IRR)​ 1​ ​ + ​  120.31\n​(1 + IRR)​ 2​ ​  =  0\nThis results in a value of IRR = 8.53 percent.\nThe time-weighted return of the fund is calculated as follows:\n2√  _\n​(1.14)​(1.08)​ ​ − 1​ = 10.96%.\n​RTW​  ​ ​= ​"
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 8,
+    "question": "An investor is evaluating the returns of three recently formed ETFs. Selected\nRates and Returns\nreturn information on the ETFs is presented in Exhibit 20:\nExhibit 1: Returns on ETFs\nETF\nTime Since Inception\nReturn Since Inception (%)\n125 days\n4.25\n8 weeks\n1.95\n16 months\n17.18\nWhich ETF has the highest annualized rate of return?\nA.\t ETF 1\nB.\t ETF 2\nC.\t ETF 3",
+    "solution": "B is correct. The annualized rate of return for\nETF 1 annualized return = (1.0425365/125) – 1 = 12.92%\nETF 2 annualized return = (1.019552/8) − 1 = 13.37%\nETF 3 annualized return = (1.171812/16) – 1 = 12.63%\nDespite having the lowest value for the periodic rate, ETF 2 has the highest\nannualized rate of return because of the reinvestment rate assumption and the\ncompounding of the periodic rate."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 9,
+    "question": "The price of a stock at t = 0 is USD208.25 and at t = 1 is USD186.75. The continu-\nously compounded rate of return, r1,T for the stock from t = 0 to t = 1 is closest to:\nA.\t –10.90 percent.\nB.\t –10.32 percent.\nC.\t 11.51 percent.",
+    "solution": "A is correct. The continuously compounded return from t = 0 to t = 1 is r0,1 =\nln(S1/S0) = ln(186.75/208.25) = –0.10897 = –10.90%."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 10,
+    "question": "A USD25 million equity portfolio is financed 20 percent with debt at a cost of 6\npercent annual cost. If that equity portfolio generates a 10 percent annual total\ninvestment return, then the leveraged return is:\nA.\t 11.0 percent.\nB.\t 11.2 percent.\nC.\t 13.2 percent",
+    "solution": "A is correct.\n​VB​  ​\n_\n​RL​  ​  =  ​Rp​  ​ + ​\n​VE​  ​ ​(​Rp​  ​ − ​r​ D​)​\n​=  10%  +  ​ USD5 million\n___________\nUSD20 million  ​(10% −  6%)​ ​\n​=  10%  +  0.25 × 4%   =   11.0%​."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 11,
+    "question": "An investment manager’s gross return is:\nA.\t an after-tax nominal, risk-adjusted return.\nB.\t the return earned by the manager prior to deduction of trading expenses.\nC.\t an often used measure of an investment manager’s skill because it does not\ninclude expenses related to management or administration.",
+    "solution": "C is correct. Gross returns are calculated on a pre-tax basis; trading expenses are\naccounted for in the computation of gross returns as they contribute directly to\nthe returns earned by the manager. A is incorrect because investment managers’\ngross returns are pre-tax and not adjusted for risk. B is incorrect because manag-\ners’ gross returns do reflect the deduction of trading expenses since they contrib-\nute directly to the return earned by the manager.\nRates and Returns"
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 12,
+    "question": "The strategy of using leverage to enhance investment returns:\nA.\t amplifies gains but not losses.\nB.\t doubles the net return if half of the invested capital is borrowed.\nC.\t increases total investment return only if the return earned exceeds the bor-\nrowing cost.",
+    "solution": "C is correct. The use of leverage can increase an investor’s return if the total\ninvestment return earned on the leveraged investment exceeds the borrowing\ncost on debt. A is incorrect because leverage amplifies both gains and losses. B is\nincorrect because, if half of the invested capital is borrowed, then the investor’s\ngross (not net) return would double."
+  },
+  {
+    "module_id": 1,
+    "module_name": "Rates and Returns",
+    "question_number": 13,
+    "question": "At the beginning of the year, an investor holds EUR10,000 in a hedge fund. The\ninvestor borrowed 25 percent of the purchase price, EUR2,500, at an annual\ninterest rate of 6 percent and expects to pay a 30 percent tax on the return she\nearns from his investment. At the end of the year, the hedge fund reported the\ninformation in Exhibit 22:\nExhibit 1: Hedge Fund Investment\nGross return\n8.46%\nTrading expenses\n1.10%\nManagerial and administrative expenses\n1.60%\nThe investor’s after-tax return on the hedge fund investment is closest to:\nA.\t 3.60 percent.\nB.\t 3.98 percent.\nC.\t 5.00 percent.\nRates and Returns",
+    "solution": "C is correct. The first step is to compute the investor’s net return from the hedge\nfund investment. The net return is the fund’s gross return less managerial and ad-\nministrative expenses of 1.60 percent, or 8.46% – 1.60% = 6.86%. Note that trad-\ning expenses are already reflected in the gross return, so they are not subtracted.\nThe second step is to compute the investor’s leveraged return (the investor bor-\nrowed EUR2,500 (25 percent) of the purchase), calculated as: follows\n​VB​  ​\n_\n​RL​  ​  =  ​Rp​  ​ + ​\n​VE​  ​ ​(​Rp​  ​ − ​r​ D​)​ ​\n_\n​RL​  ​  =  6.86% + ​ EUR2, 500\nEUR7, 500 ​(6.86 % − 6%)\n​RL​  ​ = 6.86% + 0.33 × 0.86% = 7.15%​.\nThe final step is to compute the after-tax return:\nAfter-tax return = 7.15% (1 – 0.30) = 5.00%."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 1,
+    "question": "Grupo Ignacia issued 10-year corporate bonds two years ago. The bonds pay\nan annualized coupon of 10.7 percent on a semiannual basis, and the current\nannualized YTM is 11.6 percent. The current price of Grupo Ignacia’s bonds (per\nMXN100 of par value) is closest to:\nA.\nMXN95.47.\nB.\nMXN97.18.\nC.\nMXN95.39.",
+    "solution": "C is correct. The coupon payments are 5.35 (=10.7/2), the discount rate is 5.8\npercent (=11.6%/2) per period, and the number of periods is 16 (=8×2). Using\nEquation 6, the calculation is as follows:\n_\n_\n_\n_\n_\n_\n_\n​95.39  =  ​ 5.35\n1.058 ​ + ​  5.35\n​1.058​ 4​ ​ + … + ​  5.35\n​1.058​ 14​ ​ + ​  5.35\n​1.058​ 15​ ​ + ​ 105.35\n​1.058​ 2​ ​ + ​  5.35\n​1.058​ 3​ ​ + ​  5.35\n​1.058​ 16​ ​.​\nAlternatively, using the Microsoft Excel or Google Sheets PV function (PV\n(0.058,16,5.35,100,0)) also yields a result of MXN95.39.\nA is incorrect. MXN95.47 is the result when incorrectly using coupon payments\nof 10.7, a discount rate of 11.6 percent, and 8 as the number of periods.\nB is incorrect. MXN97.18 is the result when using the correct semiannual cou-\npons and discount rate, but incorrectly using 8 as the number of periods."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 2,
+    "question": "Grey Pebble Real Estate seeks a fully amortizing fixed-rate five-year mortgage\nloan to finance 75 percent of the purchase price of a residential building that\ncosts NZD5 million. The annual mortgage rate is 4.8 percent. The monthly pay-\nment for this mortgage would be closest to:\nA.\nNZD70,424.\nB.\nNZD93,899.\nC.\nNZD71,781.",
+    "solution": "A is correct. The present value of the mortgage is NZD3.75 million\n(=0.75×5,000,000), the periodic discount rate is 0.004 (=0.048/12), and the num-\nber of periods is 60 (=5×12). Using Equation 8,\n0.4% ​(NZD3, 750, 000)​\n_________________\n​A = $70, 424  =   ​\n1 − ​(1 + 0.4%)​ −60​  ​.\nAlternatively, the spreadsheet PMT function may be used with the inputs stated\nearlier.\nB is incorrect. NZD93,899 is the result if NZD5 million is incorrectly used as the\npresent value term.\nC is incorrect. NZD71,781 is the result if the calculation is made using 4.8 per-\ncent as the rate and 5 as the number of periods, then the answer is divided by 12."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 3,
+    "question": "Mylandia Corporation pays an annual dividend to its shareholders, and its most\nrecent payment was CAD2.40. Analysts following Mylandia expect the company’s\ndividend to grow at a constant rate of 3 percent per year in perpetuity. Mylandia\nshareholders require a return of 8 percent per year. The expected share price of\nMylandia is closest to:\nA.\nCAD48.00.\nB.\nCAD49.44.\nC.\nCAD51.84.",
+    "solution": "B is correct. Mylandia’s next expected dividend is CAD2.472 (=2.40×1.03), and\nusing Equation 14,\n_\n_\n​P ​Vt​ ​ = ​ 2.40​(1 + 0.03)​\n0.08 − 0.03  ​ = ​ 2.472\n0.05 ​  =  49.44​."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 4,
+    "question": "Suppose Mylandia announces that it expects significant cash flow growth over\nthe next three years, and now plans to increase its recent CAD2.40 dividend\nby 10 percent in each of the next three years. Following the 10 percent growth\nperiod, Mylandia is expected to grow its annual dividend by a constant 3 percent\nindefinitely. Mylandia’s required return is 8 percent. Based upon these revised\nexpectations, The expected share price of Mylandia stock is:\nA.\nCAD49.98.\nB.\nCAD55.84.\nC.\nCAD59.71.",
+    "solution": "C is correct. Following the first step, we observe the following expected dividends\nfor Mylandia for the next three years:\nIn 1 year: D1 = CAD2.64 (=2.40×1.10)\nIn 2 years: D2 = CAD2.90 (=2.40×1.102)\nIn 3 years: D3 = CAD3.19 (=2.40×1.103)\nThe second step involves a lower 3 percent growth rate. At the end of year four,\nMylandia’s dividend (D4) is expected to be CAD3.29 (=2.40×1.103×1.03). At this\ntime, Mylandia’s expected terminal value at the end of three years is CAD65.80\nusing Equation 17, as follows:\n3.29\n_\n​E(​St​ +n​ ) = ​\n0.08− 0.03 ​  =  65.80​.\nThird, we calculate the sum of the present values of these expected dividends\nusing Equation 16:\n_\n_\n_\n_\n​P ​Vt​ ​ = ​ 2.64\n1.08 ​+ ​ 2.90\n​1.08​ 2​ ​+ ​ 3.19\n​1.08​ 3​ ​ + ​ 65.80\n​1.08​ 3​ ​  =  59.71​."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 5,
+    "question": "Consider a Swiss Confederation zero-coupon bond with a par value of CHF100, a\nremaining time to maturity of 12 years and a price of CHF89. In three years’ time,\nthe bond is expected to have a price of CHF95.25. If purchased today, the bond’s\nexpected annualized return is closest to:\nA.\n0.58 percent.\nB.\n1.64 percent.\nTime Value of Money in Finance\nC.\n2.29 percent.",
+    "solution": "C is correct. The FV of the bond is CHF95.25, the PV is CHF89, and the number\nof annual periods (t) is 3. Using Equation 18,\n2.29 percent = (92.25/89)(1/3) − 1.\nA is incorrect as the result is derived using t of 12. B is incorrect as this result is\nderived using a PV of CHF95.25 and an FV of 100."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 6,
+    "question": "Grupo Ignacia issued 10-year corporate bonds four years ago. The bonds pay an\nannualized coupon of 10.7 percent on a semiannual basis, and the current price\nof the bonds is MXN97.50 per MXN100 of par value. The YTM of the bonds is\nclosest to:\nA.\n11.28 percent.\nB.\n11.50 percent.\nC.\n11.71 percent.",
+    "solution": "A is correct. The YTM is calculated by solving for the RATE spreadsheet function\nwith the following inputs: number of periods of 12 (=6 × 2), coupon payments\nof 5.35 (=10.7/2), PV of −97.50, and FV of 100. The resulting solution for RATE\nof 5.64 percent is in semiannual terms, so multiply by 2 to calculate annualized\nYTM of 11.28 percent.\nB is incorrect, as 11.50 percent is the result if number of periods used is eight, in-\nstead of 12. C is incorrect, as 11.71 percent is the result if the number of periods\nused is 6, instead of 12."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 7,
+    "question": "Mylandia Corporation stock trades at CAD60.00. The company pays an annual\ndividend to its shareholders, and its most recent payment of CAD2.40 occurred\nyesterday. Analysts following Mylandia expect the company’s dividend to grow at\na constant rate of 3 percent per year. Mylandia’s required return is:\nA.\n8.00 percent.\nB.\n7.00 percent.\nC.\n7.12 percent.",
+    "solution": "C is correct. We may solve for required return based upon the assumption of\nconstant dividend growth using Equation 21:\n​r  =  ​ 2.40​(1.03)​\n_\n​ + 0.03  =  0.0712​.\nB is incorrect as 7.00 percent is the result if we use the previous dividend of\nCAD2.40 instead of the next expected dividend. A is incorrect as 8.00 percent is\nsimply the required return assumed from one of the Mylandia examples in Ques-\ntion Set 1 in which the price is solved to be a lower value."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 8,
+    "question": "An analyst observes the benchmark Indian NIFTY 50 stock index trading at a\nforward price-to-earnings ratio of 15. The index’s expected dividend payout ratio\nin the next year is 50 percent, and the index’s required return is 7.50 percent. If\nthe analyst believes that the NIFTY 50 index dividends will grow at a constant\nrate of 4.50 percent in the future, which of the following statements is correct?\nA.\nThe analyst should view the NIFTY 50 as overpriced.\nB.\nThe analyst should view the NIFTY 50 as underpriced.\nC.\nThe analyst should view the NIFTY 50 as fairly priced.",
+    "solution": "B is correct. Using Equation 24, the previous input results in the following\ninequality:\n0.50\n_\n​15 < ​\n0.075− 0.045 ​  =  16.67​.\nThe above inequality implies that the analyst should view the NIFTY 50 as priced\ntoo low. The fundamental inputs into the equation imply a forward price to\nearnings ratio of 16.67 rather than 15. An alternative approach to answering the\nquestion would be to solve for implied growth using the observed forward price\nto earnings ratio of 15 and compare this to the analyst’s growth expectations:\n_\n​15 = ​  0.50\n0.075− g ​.\nSolving for g yields a result of 4.1667 percent. Since the analyst expects higher\nNIFTY 50 dividend growth of 4.50 percent, the index is viewed as underpriced."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 9,
+    "question": "If you require an 8 percent return and must invest USD500,000, which of the\ninvestment opportunities in Exhibit 1 should you prefer?\nExhibit 1: Investment Opportunities\nCash flows (in thousands)\nt = 0\nt = 1\nt = 2\nt = 3\nOpportunity 1\n−500\nOpportunity 2\n−500\n160.008\nA.\nOpportunity 1\nB.\nOpportunity 2\nC.\nIndifferent between the two opportunities.",
+    "solution": "Using cash flow additivity, compare the two opportunities by subtracting Oppor-\ntunity 2 from Opportunity 1 yielding the following cash flows:\nOpportunity 1 – Opportunity 2\n−30\n34.992\nFinding the present value of the above cash flows at 8 percent discount rate\nshows that both investment opportunities have the same present value. Thus, the\ntwo opportunities are economically identical, and there is no clear preference for\none over the other."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 10,
+    "question": "Italian one-year government debt has an interest rate of 0.73 percent; Italian\ntwo-year government debt has an interest rate of 1.29 percent. The breakeven\none-year reinvestment rate, one year from now is closest to:\nA.\n1.01 percent.\nB.\t 1.11 percent.\nC.\t 1.85 percent.",
+    "solution": "C is correct. The one-year forward rate reflects the breakeven one-year reinvest-\nment rate in one year, computed as follows:\nF1,1 = (1+r2)2/(1+r1) – 1,\nF1,1 = (1.0129)2/(1.0073) – 1 = 0.0185."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 11,
+    "question": "The current exchange rate between the euro and US dollar is USD/EUR1.025.\nRisk-free interest rates for one year are 0.75 percent for the euro and 3.25 percent\nfor the US dollar. The one-year USD/EUR forward rate that best prevents arbi-\ntrage opportunities is:\nA.\t USD/EUR1.051.\nB.\t USD/EUR1.025.\nC.\t USD/EUR0.975.",
+    "solution": "A is correct. To avoid arbitrage opportunities in exchanging euros and US dollars,\ninvestors must be able to lock in a one-year forward exchange rate of USD/\nTime Value of Money in Finance\nEUR1.051 today. The solution methodology is shown below.\nIn one year, a single unit of euro invested risk-free is worth EUR1.0075 (=e0.0075).\nIn one year, a single unit of euro converted to US dollars and then invested\nrisk-free is worth USD1.0589 (=1.025*e0.0325).\nTo convert USD1.0589 into EUR1.0075 requires a forward exchange rate of USD/\nEUR1.051 (=1.0589/1.0075)."
+  },
+  {
+    "module_id": 2,
+    "module_name": "Time Value of Money in Finance",
+    "question_number": 12,
+    "question": "A stock currently trades at USD25. In one year, it will either increase in value\nto USD35 or decrease to USD15. An investor sells a call option on the stock,\ngranting the buyer the right, but not the obligation, to buy the stock at USD25 in\none year. At the same time, the investor buys 0.5 units of the stock. Which of the\nfollowing statements about the value of the investor’s portfolio at the end of one\nyear is correct?\nA.\t The portfolio has a value of USD7.50 in both scenarios.\nB.\t The portfolio has a value of USD25 in both scenarios.\nC.\t The portfolio has a value of USD17.50 if the stock goes up and USD7.50 if\nthe stock goes down.\nTime Value of Money in Finance",
+    "solution": "A is correct. Regardless of whether the stock increases or decreases in price, the\ninvestor’s portfolio has a value of USD7.50 as follows:\nIf stock price goes to USD35, value = 0.5×35 – 10 = 7.50.\nIf stock price goes to USD15, value = 0.5×15 – 0 = 7.50.\nIf the stock price rises to USD35, the sold call option at USD25 has a value to the\nbuyer of USD10, offsetting the rise in the stock price."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 1,
+    "question": "The tenth percentile corresponds to observations in bin(s):\nA.",
+    "solution": "B is correct. The tenth percentile corresponds to the lowest 10 percent of the\nobservations in the sample, which are in bins 1 and 2."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 2,
+    "question": "B.\n1 and 2.\nC.\n19 and 20.",
+    "solution": "B is correct. The second quintile corresponds to the second 20 percent of obser-\nvations. The first 20 percent consists of bins 1 through 4. The second 20 percent\nof observations consists of bins 5 through 8."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 3,
+    "question": "The fourth quartile corresponds to observations in bin(s):\nA.\t 17.\nB.\t 17, 18, 19, and 20.\nC.\t 16, 17, 18, 19, and 20.",
+    "solution": "C is correct. A quartile consists of 25 percent of the data, and the last 25 percent\nof the 20 bins are 16 through 20."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 4,
+    "question": "The median is closest to:\nA.\t 44.86.\nB.\t 46.88.\nC.\t 49.40.",
+    "solution": "B is correct. The center of the 20 bins is represented by the market capitalization\nof the highest value of the 10th bin and the lowest value of the 11th bin, which is\n46.88."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 5,
+    "question": "The interquartile range is closest to:\nA.\t 20.76.\nB.\t 23.62.\nC.\t 25.52.",
+    "solution": "B is correct. The interquartile range is the difference between the lowest value in\nthe second quartile and the highest value in the third quartile. The lowest value\nof the second quartile is 34.72, and the highest value of the third quartile is 58.34.\nTherefore, the interquartile range is 58.34 − 34.72 = 23.62."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 6,
+    "question": "Exhibit 12 shows the annual MSCI World Index total returns for a 10-year\nperiod.\nExhibit 1: MSCI World Index Returns\nYear 1\n15.25%\nYear 6\n30.79%\nYear 2\n10.02%\nYear 7\n12.34%\nYear 3\n20.65%\nYear 8\n−5.02%\nYear 4\n9.57%\nYear 9\n16.54%\nYear 5\n−40.33%\nYear 10\n27.37%\nThe fourth quintile return for the MSCI World Index is closest to:\nA.\t 20.65 percent.\nB.\t 26.03 percent.\nC.\t 27.37 percent.\nThe following information relates to questions\n7-9\nA fund had the following experience over the past 10 years:\nExhibit 1: Performance over 10 Years\nYear\nReturn\n4.5%\n6.0%\n1.5%\n−2.0%\n0.0%\n4.5%\n3.5%\n2.5%\n5.5%\n4.0%",
+    "solution": "B is correct. Quintiles divide a distribution into fifths, with the fourth quintile\noccurring at the point at which 80 percent of the observations lie below it. The\nfourth quintile is equivalent to the 80th percentile. To find the yth percentile (Py),\nwe first must determine its location. The formula for the location (Ly) of a yth\npercentile in an array with n entries sorted in ascending order is Ly = (n + 1) ×\n(y/100). In this case, n = 10 and y = 80%, so\nL80 = (10 + 1) × (80/100) = 11 × 0.8 = 8.8.\nWith the data arranged in ascending order (−40.33 percent, −5.02 percent,\n9.57 percent, 10.02 percent, 12.34 percent, 15.25 percent, 16.54 percent, 20.65\npercent, 27.37 percent, and 30.79 percent), the 8.8th position would be between\nthe eighth and ninth entries, 20.65 percent and 27.37 percent, respectively. Using\nlinear interpolation, P80 = X8 + (Ly − 8) × (X9 − X8),\nP80 = 20.65 + (8.8 − 8) × (27.37 − 20.65)\n= 20.65 + (0.8 × 6.72) = 20.65 + 5.38\n= 26.03 percent."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 7,
+    "question": "The fund’s standard deviation of returns over the 10 years is closest to:\nA.\t 2.40 percent.\nB.\t 2.53 percent.\nC.\t 7.58 percent.",
+    "solution": "B is correct. The fund’s standard deviation of returns is calculated as follows:\nYear\nReturn\nDeviation from Mean\nDeviation Squared\n4.5%\n0.0150\n0.000225\n6.0%\n0.0300\n0.000900\n1.5%\n−0.0150\n0.000225\n−2.0%\n−0.0500\n0.002500\n0.0%\n−0.0300\n0.000900\n4.5%\n0.0150\n0.000225\n3.5%\n0.0050\n0.000025\n2.5%\n−0.0050\n0.000025\n5.5%\n0.0250\n0.000625\nYear\nReturn\nDeviation from Mean\nDeviation Squared\n4.0%\n0.0100\n0.000100\nMean\n3.0%\n0.005750\nSum\nThe standard deviation is the square root of the sum of the squared deviations,\ndivided by n − 1:\n_\n​s  =  ​√ _\n​ 0.005750\n​(10 − 1)​ ​ ​ = 2.5276%."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 8,
+    "question": "Statistical Measures of Asset Returns\nB.\t 5, 6, 7, and 8.\nC.\t 6, 7, 8, 9, and 10.",
+    "solution": "B is correct. The target semideviation of the returns over the 10 years with a tar-\nget of 2 percent is calculated as follows:\nYear\nReturn\nDeviation Squared below Target of 2%\n4.5%\n6.0%\n1.5%\n0.000025\n−2.0%\n0.001600\n0.0%\n0.000400\n4.5%\n3.5%\n2.5%\n5.5%\n4.0%\nSum\n0.002025\nThe target semideviation is the square root of the sum of the squared deviations\nfrom the target, divided by n − 1:\n_\n​ 0.002025\nsTarget = ​√ _\n​(10 − 1)​ ​ ​ = 1.5%."
+  },
+  {
+    "module_id": 3,
+    "module_name": "Statistical Measures of Asset Returns",
+    "question_number": 9,
+    "question": "Consider the mean monthly return and the standard deviation for three industry\nsectors, as shown in Exhibit 2:\nExhibit 2: Mean Monthly Return and Standard Deviations\nMean Monthly Return\nStandard Deviation of Return\nSector\n(%)\n(%)\nUtilities (UTIL)\n2.10\n1.23\nMaterials (MATR)\n1.25\n1.35\nIndustrials (INDU)\n3.01\n1.52\nBased on the coefficient of variation (CV), the riskiest sector is:\nA.\t utilities.\nB.\t materials.\nC.\t industrials.\nStatistical Measures of Asset Returns",
+    "solution": "B is correct. The CV is the ratio of the standard deviation to the mean, where a\nhigher CV implies greater risk per unit of return.\n_\n_\n​CV​ UTIL​  =  ​ _s\nX ​ ​  =  ​ 1.23%\n2.10% ​  =  0.59​,\n​\n_\n_\n​CV​ MATR​  =  ​ _s\nX ​ ​  =  ​ 1.35%\n1.25% ​  =  1.08​,\n​\n_\n_\n​CV​ INDU​  =  ​ _s\nX ​ ​  =  ​ 1.52%\n3.01% ​  =  0.51​.\n​"
+  },
+  {
+    "module_id": 4,
+    "module_name": "Probability Trees and Conditional Expectations",
+    "question_number": 1,
+    "question": "An analyst developed two scenarios with respect to the recovery of USD100,000\nprincipal from defaulted loans:\nProbability of\nAmount Recovered\nProbability of Amount\nScenario\nScenario (%)\n(USD)\n(%)\n50,000\n30,000\n80,000\n60,000\nThe amount of the expected recovery is closest to which of the following?\nA.\t USD36,400.\nB.\t USD55,000.\nC.\t USD63,600.",
+    "solution": "C is correct. If Scenario 1 occurs, the expected recovery is 60% (USD50,000)\n+ 40% (USD30,000) = USD42,000, and if Scenario 2 occurs, the expected re-\ncovery is 90% (USD80,000) + 10% (USD60,000) = USD78,000. Weighting by\nthe probability of each scenario, the expected recovery is 40% (USD42,000) +\n60% (USD78,000) = USD63,600. Alternatively, first calculating the probability\nof each amount occurring, the expected recovery is (40%)(60%)(USD50,000) +\n(40%)(40%)(USD30,000) + (60%)(90%)(USD80,000) + (60%)(10%)(USD60,000) =\nUSD63,600."
+  },
+  {
+    "module_id": 4,
+    "module_name": "Probability Trees and Conditional Expectations",
+    "question_number": 2,
+    "question": "The probability distribution for a company’s sales is:\nProbability\nSales (USD, millions)\n0.05\n0.70\n0.25\nThe standard deviation of sales is closest to which of the following?\nA.\t USD9.81 million.\nB.\t USD12.20 million.\nC.\t USD32.40 million.\nProbability Trees and Conditional Expectations",
+    "solution": "A is correct. The analyst must first calculate expected sales as 0.05 × USD70 +\n0.70 × USD40 + 0.25 × USD25 = USD3.50 million + USD28.00 million + USD6.25\nmillion = USD37.75 million.\nAfter calculating expected sales, we can calculate the variance of sales:\nσ2 (Sales)\n= P(USD70)[USD70 – E(Sales)]2 + P(USD40)[USD40 – E(Sales)]2 + P(USD25)\n[USD25 – E(Sales)]2\n= 0.05(USD70 – 37.75)2 + 0.70(USD40 – 37.75)2 + 0.25(USD25 – 37.75)2\n= USD52.00 million + USD3.54 million + USD40.64 million\n= USD96.18 million.\nThe standard deviation of sales is thus σ = (USD96.18)1/2 = USD9.81 million.\nPortfolio Mathematics"
+  },
+  {
+    "module_id": 5,
+    "module_name": "Portfolio Mathematics",
+    "question_number": 1,
+    "question": "An analyst produces the following joint probability function for a foreign index\n(FI) and a domestic index (DI).\nRDI = 30%\nRDI = 25%\nRDI = 15%\n0.25\nRFI = 25%\n0.50\nRFI = 15%\n0.25\nRFI = 10%\nThe covariance of returns on the foreign index and the returns on the domestic\nindex is closest to:\nA.\t 26.39.\nB.\t 26.56.\nC.\t 28.12.",
+    "solution": "B is correct. The covariance is 26.56, calculated as follows. First, expected returns\nare\nE(RFI) = (0.25 × 25) + (0.50 × 15) + (0.25 × 10)\n= 6.25 + 7.50 + 2.50 = 16.25 and\nE(RDI) = (0.25 × 30) + (0.50 × 25) + (0.25 × 15)\n= 7.50 + 12.50 + 3.75 = 23.75.\nCovariance is\nCov(RFI,RDI) = ​∑ i​ ​ ​∑ j​ ​ P​(​RFI​  ,i​, ​RDI​  ,j​)​(​RFI​  ,i​ − E ​RFI​  ​)​(​RDI​  ,j​ − E ​RDI​  ​)​\n= 0.25[(25 – 16.25)(30 – 23.75)] + 0.50[(15 – 16.25)(25 – 23.75)] +\n0.25[(10 – 16.25)(15 – 23.75)]\n= 13.67 + (–0.78) + 13.67 = 26.56."
+  },
+  {
+    "module_id": 6,
+    "module_name": "Simulation Methods",
+    "question_number": 1,
+    "question": "The weekly closing prices of Mordice Corporation shares are as follows:\nExhibit 1: Mordice Corporation Shares\nDate\nClosing Price (euros)\n1 August\n8 August\n15 August\nThe continuously compounded return of Mordice Corporation shares for the\nperiod August 1 to August 15 is closest to:\nA.\t 6.90 percent.\nB.\t 7.14 percent.\nC.\t 8.95 percent.",
+    "solution": "A is correct. The continuously compounded return of an asset over a period is\nequal to the natural log of the asset’s price change during the period. In this case,\nln(120/112) = 6.90%.\nNote that the continuously compounded return from period 0 to period T is the\nsum of the incremental one-period continuously compounded returns, which in\nthis case are weekly returns. Specifically:\nWeek 1 return: ln(160/112) = 35.67%.\nWeek 2 return: ln(120/160) = –28.77%.\nContinuously compounded return = 35.67% + –28.77% = 6.90%."
+  },
+  {
+    "module_id": 6,
+    "module_name": "Simulation Methods",
+    "question_number": 2,
+    "question": "In contrast to normal distributions, lognormal distributions:\nA.\t are skewed to the left.\nB.\t have outcomes that cannot be negative.\nC.\t are more suitable for describing asset returns than asset prices.",
+    "solution": "B is correct. By definition, lognormal random variables cannot have negative\nvalues (bounded below by 0) and have distributions that are skewed to the right."
+  },
+  {
+    "module_id": 6,
+    "module_name": "Simulation Methods",
+    "question_number": 3,
+    "question": "The lognormal distribution is a more accurate model for the distribution of stock\nprices than the normal distribution because stock prices are:\nA.\t symmetrical.\nB.\t unbounded.\nC.\t non-negative.",
+    "solution": "C is correct. A lognormal distributed variable has a lower bound of zero. The log-\nnormal distribution is also right skewed, which is a useful property in describing\nasset prices."
+  },
+  {
+    "module_id": 6,
+    "module_name": "Simulation Methods",
+    "question_number": 4,
+    "question": "Analysts performing bootstrap:\nA.\t seek to create statistical inferences of population parameters from a single\nsample.\nB.\t repeatedly draw samples of the same size, with replacement, from the origi-\nnal population.\nC.\t must specify probability distributions for key risk factors that drive the\nunderlying random variables.\nSimulation Methods",
+    "solution": "A is correct. Bootstrapping through random sampling generates the observed\nvariable from a random sampling with unknown population parameters. The an-\nalyst does not know the true population distribution, but through sampling can\ninfer the population parameters from the randomly generated sample. B is incor-\nrect because, when performing bootstrap, the analyst repeatedly draws samples\nfrom the original sample and not population, where each individual resample has\nthe same size as the original sample and each item drawn is replaced for the next\ndraw. C is incorrect because, when performing bootstrap, analysts simply use the\nobserved empirical distribution of the underlying variables. In a Monte Carlo\nsimulation, in contrast, the analyst would specify probability distributions for key\nrisk factors that drive the underlying variables.\nEstimation and Inference"
+  },
+  {
+    "module_id": 7,
+    "module_name": "Estimation and Inference",
+    "question_number": 1,
+    "question": "Which one of the following statements is true about non-probability sampling?\nA.\t There is significant risk that the sample is not representative of the\npopulation.\nB.\t Every member of the population has an equal chance of being selected for\nthe sample.\nC.\t Using judgment guarantees that population subdivisions of interest are rep-\nresented in the sample.",
+    "solution": "A is correct. Because non-probability sampling is dependent on factors other\nthan probability considerations, such as a sampler’s judgment or the convenience\nto access data, there is a significant risk that non-probability sampling might\ngenerate a non-representative sample."
+  },
+  {
+    "module_id": 7,
+    "module_name": "Estimation and Inference",
+    "question_number": 2,
+    "question": "The best approach for creating a stratified random sample of a population\ninvolves:\nA.\t drawing an equal number of simple random samples from each\nsubpopulation.\nB.\t selecting every kth member of the population until the desired sample size\nis reached.\nC.\t drawing simple random samples from each subpopulation in sizes propor-\ntional to the relative size of each subpopulation.",
+    "solution": "C is correct. Stratified random sampling involves dividing a population into\nsubpopulations based on one or more classification criteria. Then, simple random\nsamples are drawn from each subpopulation in sizes proportional to the relative\nsize of each subpopulation. These samples are then pooled to form a stratified\nrandom sample."
+  },
+  {
+    "module_id": 7,
+    "module_name": "Estimation and Inference",
+    "question_number": 3,
+    "question": "A population has a non-normal distribution with mean µ and variance σ2. The\nsampling distribution of the sample mean computed from samples of large size\nfrom that population will have:\nA.\t the same distribution as the population distribution.\nB.\t its mean approximately equal to the population mean.\nC.\t its variance approximately equal to the population variance.",
+    "solution": "B is correct. Given a population described by any probability distribution (nor-\nmal or non-normal) with finite variance, the central limit theorem states that the\nsampling distribution of the sample mean will be approximately normal, with the\nmean approximately equal to the population mean, when the sample size is large."
+  },
+  {
+    "module_id": 7,
+    "module_name": "Estimation and Inference",
+    "question_number": 4,
+    "question": "A sample mean is computed from a population with a variance of 2.45. The sam-\nple size is 40. The standard error of the sample mean is closest to:\nA.\t 0.039.\nB.\t 0.247.\nC.\t 0.387.",
+    "solution": "B is correct. Taking the square root of the known population variance to deter-\nmine the population standard deviation (σ) results in\n​σ  =  ​√ _\n2.45 ​  =  1.565​.\nThe formula for the standard error of the sample mean (σX), based on a known\nsample size (n), is\n​σ​ X​  =  ​ _σ\nn ​ ​.\n​√ _\nTherefore,\n_\n​σ​ X​  =  ​ 1.565\n40 ​ ​  =  0.247​.\n​√ _"
+  },
+  {
+    "module_id": 7,
+    "module_name": "Estimation and Inference",
+    "question_number": 5,
+    "question": "Compared with bootstrap resampling, jackknife resampling:\nA.\t is done with replacement.\nB.\t usually requires that the number of repetitions is equal to the sample size.\nC.\t produces dissimilar results for every run because resamples are randomly\ndrawn.",
+    "solution": "B is correct. For a sample of size n, jackknife resampling usually requires n repeti-\ntions. In contrast, with bootstrap resampling, we are left to determine how many\nrepetitions are appropriate.\nHypothesis Testing"
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 1,
+    "question": "An analyst suspects that, in the most recent year, excess returns on stocks have\nfallen below 5%. She wants to study whether the excess returns are less than 5%.\nDesignating the population mean as μ, which hypotheses are most appropriate\nfor her analysis?\nA.\t H0: µ = 5% versus Ha: µ ≠ 5%\nB.\t H0: µ> 5% versus Ha: µ < 5%\nC.\t H0: µ< 5% versus Ha: µ > 5%",
+    "solution": "B is correct. The null hypothesis is what she wants to reject in favor of the al-\nternative, which is that population mean excess return is less than 5%. This is a\none-sided (left-side) alternative hypothesis."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 2,
+    "question": "Which of the following statements about hypothesis testing is correct?\nA.\t The null hypothesis is the condition a researcher hopes to support.\nB.\t The alternative hypothesis is the proposition considered true without con-\nclusive evidence to the contrary.\nC.\t The alternative hypothesis exhausts all potential parameter values not\naccounted for by the null hypothesis.",
+    "solution": "C is correct. Together, the null and alternative hypotheses account for all possible\nvalues of the parameter. Any possible values of the parameter not covered by the\nnull must be covered by the alternative hypothesis (e.g., H0: μ ≤ 5 versus Ha: μ\n> 5). A is incorrect because the null hypothesis is what the researcher wants to\nreject; the “hoped for” or “suspected” condition is often set up as the alternative\nhypothesis. B is incorrect because the null (not the alternative) hypothesis is\nconsidered to be true unless the sample used to conduct the hypothesis test gives\nconvincing evidence that the null hypothesis is false."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 3,
+    "question": "Which of the following statements regarding the null hypothesis is correct?\nA.\t It can be stated as “not equal to” provided the alternative hypothesis is\nstated as “equal to.”\nB.\t Along with the alternative hypothesis, it considers all possible values of the\npopulation parameter.\nC.\t In a two-tailed test, it is rejected when evidence supports equality between\nthe hypothesized value and the population parameter.",
+    "solution": "B is correct. The null and alternative hypotheses are complements of one another\nand must be both mutually and collectively exhaustive. Differently put: all possi-\nble values or outcomes need to be contained in either the null or the alternative\nhypothesis.\nA is incorrect because the null hypothesis must always include the equality\nsign (less than or equal to, equal to, or greater than or equal to). C is incorrect\nbecause, in a two-tailed test, the null hypothesis is generally set up as equality be-\ntween the hypothesized value and the population parameter. If evidence supports\nequality, then the null hypothesis would not be rejected."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 4,
+    "question": "Which of the following statements regarding a one-tailed hypothesis test is\ncorrect?\nA.\t The rejection region increases in size as the level of significance becomes\nsmaller.\nB.\t A one-tailed test more strongly reflects the beliefs of the researcher than a\ntwo-tailed test.\nC.\t The absolute value of the critical value is larger than that for a two-tailed\ntest at the same level of significance.",
+    "solution": "B is correct. One-tailed tests in which the alternative is “greater than” or “less\nthan” represent the beliefs of the researcher more firmly than a “not equal to”\nalternative hypothesis.\nA is incorrect because a smaller significance level implies a smaller rejection\nregion. C is incorrect because the absolute value of the critical value for a\none-tailed hypothesis test is smaller than that of a two-tailed test.\nFor example, for a two-tailed t-test with 30 degrees of freedom at the 5% signifi-\ncance level, the corresponding critical value is ±2.042 (2.5% in each tail) whereas\nthe corresponding critical value for a one-tailed t-test is +1.697 or –1.697 (5%\nin the left or right tail). Thus, the absolute value of the critical value is small-\ner for the one-tailed test than it is for the two-tailed test for the same level of\nsignificance."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 5,
+    "question": "If a researcher selects a 5 percent level of significance for a hypothesis test, the\nconfidence level is:\nA.\t 2.5 percent.\nB.\t 5 percent.\nC.\t 95 percent.",
+    "solution": "C is correct. The 5 percent level of significance (i.e., probability of a Type I error)\ncorresponds to 1 − 0.05 = 0.95, or a 95 percent confidence level (i.e., probability\nof not rejecting a true null hypothesis). The level of significance is the comple-\nment to the confidence level; in other words, they sum to 1.00, or 100 percent."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 6,
+    "question": "A hypothesis test for a normally distributed population, at a 0.05 significance\nlevel, implies a:\nA.\t 95 percent probability of rejecting a true null hypothesis.\nB.\t 95 percent probability of a Type I error for a two-tailed test.\nC.\t 5 percent critical value rejection region for a one-tailed test.",
+    "solution": "C is correct. For a one-tailed hypothesis test, there is a 5 percent rejection region\nin one tail of the distribution. A is incorrect because a 5 percent significance level\nimplies a 5 percent probability of rejecting the null hypothesis and a 95 percent\nconfidence interval. B is incorrect because the probability of a Type I error (mis-\ntakenly rejecting a true null) is the stated 5 percent significance level."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 7,
+    "question": "The value of a test statistic is best described as the basis for deciding whether to:\nA.\t reject the null hypothesis.\nB.\t accept the null hypothesis.\nC.\t reject the alternative hypothesis.",
+    "solution": "A is correct. In hypothesis testing, a test statistic is a quantity whose value is the\nbasis for deciding whether to reject the null hypothesis."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 8,
+    "question": "Which of the following best describes a Type I error?\nA.\t Rejecting a true null hypothesis\nB.\t Rejecting a false null hypothesis\nC.\t Failing to reject a false null hypothesis",
+    "solution": "A is correct. The definition of a Type I error is when a true null hypothesis is\nrejected."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 9,
+    "question": "A Type II error is best described as:\nA.\t rejecting a true null hypothesis.\nB.\t failing to reject a false null hypothesis.\nC.\t failing to reject a false alternative hypothesis.",
+    "solution": "B is correct. A Type II error occurs when a false null hypothesis is not rejected."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 10,
+    "question": "The level of significance of a hypothesis test is best used to:\nA.\t calculate the test statistic.\nB.\t define the test’s rejection points.\nC.\t specify the probability of a Type II error.",
+    "solution": "B is correct. The level of significance is used to establish the rejection points\nof the hypothesis test. A is correct because the significance level is not used to\ncalculate the test statistic; rather, it is used to determine the critical value. C is\nincorrect because the significance level specifies the probability of making a Type\nI error."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 11,
+    "question": "The probability of correctly rejecting the null hypothesis is the:\nA.\t p-value.\nB.\t power of a test.\nC.\t level of significance.",
+    "solution": "B is correct. The power of a test is the probability of rejecting the null hypothesis\nwhen it is false. A is incorrect because the p-value is the smallest level of signif-\nicance at which the null hypothesis can be rejected. C is incorrect because the\nlevel of significance is the probability of mistakenly rejecting the null hypothesis\n(Type I error)."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 12,
+    "question": "The power of a hypothesis test is:\nA.\t equivalent to the level of significance.\nB.\t the probability of not making a Type II error.\nC.\t unchanged by increasing a small sample size.",
+    "solution": "B is correct. The power of a hypothesis test is the probability of correctly reject-\ning the null when it is false. Failing to reject the null when it is false is a Type II\nerror. Thus, the power of a hypothesis test is the probability of not committing a\nType II error."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 13,
+    "question": "In the step “stating a decision rule” in testing a hypothesis, which of the following\nelements must be specified?\nA.\t Critical value\nB.\t Power of a test\nHypothesis Testing\nC.\t Value of a test statistic",
+    "solution": "A is correct. The critical value in a decision rule is the rejection point for the test.\nIt is the point with which the test statistic is compared to determine whether to\nreject the null hypothesis, which is part of the fourth step in hypothesis testing.\nB is incorrect because the power of a test refers to the probability of rejecting the\nnull hypothesis when it is false. C is incorrect because the value of the test sta-\ntistic is specified in the ‘Identify the appropriate test statistic and its probability\ndistribution” step."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 14,
+    "question": "A pooled estimator is used when testing a hypothesis concerning the:\nA.\t equality of the variances of two normally distributed populations.\nB.\t difference between the means of two approximately normally distributed\npopulations with unknown but assumed equal variances.\nC.\t difference between the means of two at least approximately normally dis-\ntributed populations with unknown and assumed unequal variances.",
+    "solution": "B is correct. The assumption that the variances are equal allows for the combin-\ning of both samples to obtain a pooled estimate of the common variance."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 15,
+    "question": "When evaluating mean differences between two dependent samples, the most\nappropriate test is a:\nA.\t z-test.\nB.\t chi-square test.\nC.\t paired comparisons test.",
+    "solution": "C is correct. A paired comparisons test is appropriate to test the mean differ-\nences of two samples believed to be dependent. A is incorrect because a z-test is\nused to determine whether two population means are different when the vari-\nances are known and the sample size is large. B is incorrect because a chi-square\ntest is used for tests concerning the variance of a single normally distributed\npopulation."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 16,
+    "question": "A chi-square test is most appropriate for tests concerning:\nA.\t a single variance.\nB.\t differences between two population means with variances assumed to be\nequal.\nC.\t differences between two population means with variances not assumed to\nbe equal.",
+    "solution": "A is correct. A chi-square test is used for tests concerning the variance of a single\nnormally distributed population."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 17,
+    "question": "Which of the following tests should be used to test the difference between the\nvariances of two normally distributed populations with random independent\nsamples?\nA.\t t-test\nB.\t F-test\nC.\t Paired comparisons test",
+    "solution": "B is correct. An F-test is used to conduct tests concerning the difference between\nthe variances of two normally distributed populations with random independent\nsamples."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 18,
+    "question": "A nonparametric test is most appropriate when the:\nA.\t data consist of ranked values.\nB.\t validity of the test depends on many assumptions.\nC.\t sample sizes are large but are drawn from a population that may be\nnon-normal.",
+    "solution": "A is correct. When the samples consist of ranked values, parametric tests are not\nappropriate. In such cases, nonparametric tests are most appropriate."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 19,
+    "question": "In which of the following situations would a nonparametric test of a hypothesis\nmost likely be used?\nA.\t The sample data are ranked according to magnitude.\nB.\t The sample data come from a normally distributed population.\nC.\t The test validity depends on many assumptions about the nature of the\npopulation.",
+    "solution": "A is correct. A nonparametric test is used when the data are given in ranks."
+  },
+  {
+    "module_id": 8,
+    "module_name": "Hypothesis Testing",
+    "question_number": 20,
+    "question": "An analyst is examining the monthly returns for two funds over one year. Both\nfunds’ returns are non-normally distributed. To test whether the mean return of\none fund is greater than the mean return of the other fund, the analyst can use:\nA.\t a parametric test only.\nB.\t a nonparametric test only.\nC.\t both parametric and nonparametric tests.\nHypothesis Testing",
+    "solution": "B is correct. There are only 12 (monthly) observations over the one year of\nthe sample and thus the samples are small. Additionally, the funds’ returns are\nnon-normally distributed. Therefore, the samples do not meet the distributional\nassumptions for a parametric test. The Mann–Whitney U test (a nonparametric\ntest) could be used to test the differences between population means."
+  },
+  {
+    "module_id": 9,
+    "module_name": "Parametric and Non-Parametric Tests of Independence",
+    "question_number": 1,
+    "question": "Jill Batten is analyzing how the returns on the stock of Stellar Energy Corp. are\nrelated with the previous month’s percentage change in the US Consumer Price\nIndex for Energy (CPIENG). Based on 248 observations, she has computed the\nsample correlation between the Stellar and CPIENG variables to be −0.1452. She\nalso wants to determine whether the sample correlation is significantly different\nfrom zero. The critical value for the test statistic at the 0.05 level of significance\nis approximately 1.96. Batten should conclude that the statistical relationship\nbetween Stellar and CPIENG is:\nA.\t significant, because the calculated test statistic is outside the bounds of the\ncritical values for the test statistic.\nB.\t significant, because the calculated test statistic has a lower absolute value\nthan the critical value for the test statistic.\nC.\t insignificant, because the calculated test statistic is outside the bounds of\nthe critical values for the test statistic.",
+    "solution": "A is correct. The calculated test statistic is\nt  =  ​ r ​√ _\nn − 2 ​\n_\n​√ _\n1 − ​r​ 2​ ​ ​\n​\n​\n​\n= ​ − 0.1452 ​√ _\n248 − 2 ​\n_____________\n_____________\n1 − ​(− 0.1452)​ 2​ ​ ​  =  − 2.30177.\n​√\nBecause the value of t = −2.30177 is outside the bounds of ±1.96, we reject the\nnull hypothesis of no correlation and conclude that evidence is sufficient to indi-\ncate that the correlation is different from zero."
+  },
+  {
+    "module_id": 9,
+    "module_name": "Parametric and Non-Parametric Tests of Independence",
+    "question_number": 2,
+    "question": "Which of the following statements is correct regarding the chi-square test of\nindependence?\nA.\t The test has a one-sided rejection region.\nB.\t The null hypothesis is that the two groups are dependent.\nC.\t If there are two categories, each with three levels or groups, there are six\ndegrees of freedom.\nParametric and Non-Parametric Tests of Independence",
+    "solution": "A is correct. The test statistic includes squared differences between the observed\nand expected values, so the test involves only one side, the right side. B is in-\ncorrect because the null hypothesis is that the groups are independent, and C is\nincorrect because with three levels of groups for the two categorical variables,\nthere are four degrees of freedom.\nSimple Linear Regression"
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 1,
+    "question": "The predicted value of the company’s ROE if its GO is 10 percent is closest to:\nA.\t 1.8 percent.\nB.\t 15.8 percent.\nC.\t 22.0 percent.",
+    "solution": "C is correct. The predicted value of ROE = 4 + (1.8 × 10) = 22."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 2,
+    "question": "The change in ROE for a change in GO from 5 percent to 6 percent is closest to:\nA.\t 1.8 percent.\nB.\t 4.0 percent.\nC.\t 5.8 percent.",
+    "solution": "A is correct. The slope coefficient of 1.8 is the expected change in the dependent\nvariable (ROE) for a one-unit change in the independent variable (GO)."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 3,
+    "question": "The residual in the case of a GO of 8 percent and an observed ROE of 21 percent\nis closest to:\nA.\t −1.8 percent.\nB.\t 2.6 percent.\nC.\t 12.0 percent.",
+    "solution": "B is correct. The predicted value is ROE = 4 + (1.8 × 8) = 18.4. The observed value\nof ROE is 21, so the residual is 2.6 = 21.0 − 18.4."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 4,
+    "question": "Homoskedasticity is best described as the situation in which the variance of the\nresiduals of a regression is:\nA.\t zero.\nB.\t normally distributed.\nC.\t constant across observations.\nThe following information relates to questions\n5-8\nAn analyst is examining the annual growth of the money supply for a country\nover the past 30 years. This country experienced a central bank policy shift 15\nyears ago, which altered the approach to the management of the money supply.\nThe analyst estimated a model using the annual growth rate in the money supply\nregressed on the variable (SHIFT) that takes on a value of 0 before the policy shift\nand 1 after. She estimated the values in Exhibit 1:\nExhibit 1: SHIFT Estimates\nCoefficients\nStandard Error\nt-Stat.\nIntercept\n5.767264\n0.445229\n12.95348\nSHIFT\n−5.13912\n0.629649\n−8.16188\nCritical t-values, level of significance of 0.05:\neOne-sided, left side: −1.701\nfOne-sided, right side: +1.701\ngTwo-sided: ±2.048",
+    "solution": "C is correct. Homoskedasticity is the situation in which the variance of the resid-\nuals is constant across the observations."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 5,
+    "question": "The variable SHIFT is best described as:\nA.\nan indicator variable.\nB.\na dependent variable.\nC.\na continuous variable.",
+    "solution": "A is correct. SHIFT is an indicator or dummy variable because it takes on only\nthe values 0 and 1."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 6,
+    "question": "The interpretation of the intercept is the mean of the annual growth rate of the\nmoney supply:\nA.\nbefore the shift in policy.\nB.\nover the entire period.\nC.\nafter the shift in policy.",
+    "solution": "A is correct. In a simple regression with a single indicator variable, the intercept\nis the mean of the dependent variable when the indicator variable takes on a\nvalue of zero, which is before the shift in policy in this case."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 7,
+    "question": "The interpretation of the slope is the:\nA.\nchange in the annual growth rate of the money supply per year.\nB.\naverage annual growth rate of the money supply after the shift in policy.\nC.\ndifference in the average annual growth rate of the money supply from\nbefore to after the shift in policy.",
+    "solution": "C is correct. Whereas the intercept is the average of the dependent variable\nwhen the indicator variable is zero (i.e., before the shift in policy), the slope is the\ndifference in the mean of the dependent variable from before to after the change\nin policy."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 8,
+    "question": "Testing whether there is a change in the money supply growth after the shift in\npolicy, using a 0.05 level of significance, we conclude that there is:\nA.\nsufficient evidence that the money supply growth changed.\nB.\nnot enough evidence that the money supply growth is different from zero.\nC.\nnot enough evidence to indicate that the money supply growth changed.\nSimple Linear Regression\nThe following information relates to questions\n9-12\nKenneth McCoin, CFA, is a challenging interviewer. Last year, he handed each\njob applicant a sheet of paper with the information in Exhibit 1, and he then\nasked several questions about regression analysis. Some of McCoin’s questions,\nalong with a sample of the answers he received to each, are given below. McCoin\ntold the applicants that the independent variable is the ratio of net income to\nsales for restaurants with a market cap of more than $100 million and the depen-\ndent variable is the ratio of cash flow from operations to sales for those restau-\nrants. Which of the choices provided is the best answer to each of McCoin’s\nquestions?\nExhibit 1: Regression Analysis\nRegression Statistics\nR2\n0.7436\nStandard error\n0.0213\nObservations\nSum of\nMean\nSource\ndf\nSquares\nSquare\np-Value\nF\nRegression\n0.029\n0.029000\n63.81\nResidual\n0.010\n0.000455\nTotal\n0.040\nStandard\nCoefficients\nError\nt-Statistic\np-Value\nIntercept\n0.077\n0.007\n11.328\nNet income to\n0.826\n0.103\n7.988\nsales (%)",
+    "solution": "A is correct. The null hypothesis of no difference in the annual growth rate is\nrejected at the 0.05 level: The calculated test statistic of −8.16188 is outside the\nbounds of ±2.048."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 9,
+    "question": "The coefficient of determination is closest to:\nA.\t 0.7436.\nB.\t 0.8261.\nC.\t 0.8623.",
+    "solution": "A is correct. The coefficient of determination is the same as R2, which is 0.7436 in\nthe table."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 10,
+    "question": "The correlation between X and Y is closest to:\nA.\t −0.7436.\nB.\t 0.7436.\nC.\t 0.8623.",
+    "solution": "C is correct. Because the slope is positive, the correlation between X and Y is sim-\nply the square root of the coefficient of determination: ​√_\n0.7436 ​ = 0.8623.​"
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 11,
+    "question": "If the ratio of net income to sales for a restaurant is 5 percent, the predicted ratio\nof cash flow from operations (CFO) to sales is closest to:\nA.\n−4.054.\nB.\n0.524.\nC.\n4.207.",
+    "solution": "C is correct. To make a prediction using the regression model, multiply the slope\ncoefficient by the forecast of the independent variable and add the result to the\nintercept. Expected value of CFO to sales = 0.077 + (0.826 × 5) = 4.207."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 12,
+    "question": "Is the relationship between the ratio of cash flow to operations and the ratio of\nnet income to sales significant at the 0.05 level?\nA.\nNo, because the R2 is greater than 0.05\nB.\nNo, because the p-values of the intercept and slope are less than 0.05\nC.\nYes, because the p-values for F and t for the slope coefficient are less than\n0.05\nThe following information relates to questions\n13-17\nHoward Golub, CFA, is preparing to write a research report on Stellar Energy\nCorp. common stock. One of the world’s largest companies, Stellar is in the\nbusiness of refining and marketing oil. As part of his analysis, Golub wants to\nevaluate the sensitivity of the stock’s returns to various economic factors. For\nexample, a client recently asked Golub whether the price of Stellar Energy Corp.\nstock has tended to rise following increases in retail energy prices. Golub believes\nthe association between the two variables is negative, but he does not know the\nstrength of the association.\nGolub directs his assistant, Jill Batten, to study the relationships between (1) Stel-\nlar monthly common stock returns and the previous month’s percentage change\nin the US Consumer Price Index for Energy (CPIENG) and (2) Stellar monthly\ncommon stock returns and the previous month’s percentage change in the US\nProducer Price Index for Crude Energy Materials (PPICEM). Golub wants Batten\nto run both a correlation and a linear regression analysis. In response, Batten\ncompiles the summary statistics shown in Exhibit 1 for 248 months. All the data\nare in decimal form, where 0.01 indicates a 1 percent return. Batten also runs a\nregression analysis using Stellar monthly returns as the dependent variable and\nthe monthly change in CPIENG as the independent variable. Exhibit 2 displays\nthe results of this regression model.\nExhibit 1: Descriptive Statistics\nStellar Common\nLagged Monthly Change\nStock Monthly\nReturn\nCPIENG\nPPICEM\nMean\n0.0123\n0.0023\n0.0042\nStandard deviation\n0.0717\n0.0160\n0.0534\nCovariance, Stellar vs. CPIENG\n−0.00017\nSimple Linear Regression\nStellar Common\nLagged Monthly Change\nStock Monthly\nReturn\nCPIENG\nPPICEM\nCovariance, Stellar vs. PPICEM\n−0.00048\nCovariance, CPIENG vs. PPICEM\n0.00044\nCorrelation, Stellar vs. CPIENG\n−0.1452\nExhibit 2: Regression Analysis with CPIENG\nRegression Statistics\nR2\n0.0211\nStandard error of the estimate\n0.0710\nObservations\nStandard\nCoefficients\nError\nt-Statistic\nIntercept\n0.0138\n0.0046\n3.0275\nCPIENG (%)\n−0.6486\n0.2818\n−2.3014\nCritical t-values\nOne-sided, left side: −1.651\nOne-sided, right side: +1.651\nTwo-sided: ±1.967",
+    "solution": "C is correct. The p-value is the smallest level of significance at which the null hy-\npotheses concerning the slope coefficient can be rejected. In this case, the p-value\nis less than 0.05, and thus the regression of the ratio of cash flow from operations\nto sales on the ratio of net income to sales is significant at the 5 percent level."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 13,
+    "question": "Which of the following best describes Batten’s regression?\nA.\nTime-series regression\nB.\nCross-sectional regression\nC.\nTime-series and cross-sectional regression",
+    "solution": "A is correct. The data are observations over time."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 14,
+    "question": "Based on the regression, if the CPIENG decreases by 1.0 percent, the expected\nreturn on Stellar common stock during the next period is closest to:\nA.\n0.0073 (0.73 percent).\nB.\n0.0138 (1.38 percent).\nC.\n0.0203 (2.03 percent).",
+    "solution": "C is correct. From the regression equation, Expected return = 0.0138 + (−0.6486\n× −0.01) = 0.0138 + 0.006486 = 0.0203, or 2.03 percent."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 15,
+    "question": "Based on Batten’s regression model, the coefficient of determination indicates\nthat:\nA.\nStellar’s returns explain 2.11 percent of the variability in CPIENG.\nB.\nStellar’s returns explain 14.52 percent of the variability in CPIENG.\nC.\nchanges in CPIENG explain 2.11 percent of the variability in Stellar’s\nreturns.",
+    "solution": "C is correct. R2 is the coefficient of determination. In this case, it shows that\n2.11% of the variability in Stellar’s returns is explained by changes in CPIENG."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 16,
+    "question": "For Batten’s regression model, 0.0710 is the standard deviation of:\nA.\nthe dependent variable.\nB.\t the residuals from the regression.\nC.\t the predicted dependent variable from the regression.",
+    "solution": "B is correct. The standard error of the estimate is the standard deviation of the\nregression residuals."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 17,
+    "question": "For the analysis run by Batten, which of the following is an incorrect conclusion\nfrom the regression output?\nA.\t The estimated intercept from Batten’s regression is statistically different\nfrom zero at the 0.05 level of significance.\nB.\t In the month after the CPIENG declines, Stellar’s common stock is expected\nto exhibit a positive return.\nC.\t Viewed in combination, the slope and intercept coefficients from Batten’s\nregression are not statistically different from zero at the 0.05 level of\nsignificance.\nThe following information relates to questions\n18-26\nAnh Liu is an analyst researching whether a company’s debt burden affects inves-\ntors’ decision to short the company’s stock. She calculates the short interest ratio\n(the ratio of short interest to average daily share volume, expressed in days) for 50\ncompanies as of the end of the year and compares this ratio with the companies’\ndebt ratio (the ratio of total liabilities to total assets, expressed in decimal form).\nLiu provides a number of statistics in Exhibit 1. She also estimates a simple\nregression to investigate the effect of the debt ratio on a company’s short inter-\nest ratio. The results of this simple regression, including the analysis of variance\n(ANOVA), are shown in Exhibit 2.\nIn addition to estimating a regression equation, Liu graphs the 50 observations\nusing a scatter plot, with the short interest ratio on the vertical axis and the debt\nratio on the horizontal axis.\nExhibit 1: Summary Statistics\nStatistic\nDebt Ratio (Xi)\nShort Interest Ratio (Yi)\nSum\n19.8550\n192.3000\nSum of squared deviations from\nn ​ ​(​Xi​ ​ − ​ _\nn ​ ​(​Yi​ ​ − ​ _\nX ​)​ 2​  =  2.2225\nY ​)​ 2​  =  412.2042.\n​ ∑​\n​ ∑​\ni=1​\ni=1​\nthe mean\nn\nSum of cross-products of devia-\n​(​Xi​ ​ − ​ _\nX ​)​(​Yi​ ​ − ​ _\nY ​)​  =  − 9.2430.​\n​∑ i=1​\ntions from the mean\nSimple Linear Regression\nExhibit 2: Regression of the Short Interest Ratio on the Debt Ratio\nDegrees of\nANOVA\nFreedom (df)\nSum of Squares\nMean Square\nRegression\n38.4404\n38.4404\nResidual\n373.7638\n7.7867\nTotal\n412.2042\nRegression Statistics\nR2\n0.0933\nStandard error of estimate\n2.7905\nObservations\nCoefficients\nStandard Error\nt-Statistic\nIntercept\n5.4975\n0.8416\n6.5322\nDebt ratio (%)\n−4.1589\n1.8718\n−2.2219\nCritical t-values for a 0.05 level of significance:\nOne-sided, left side: −1.677\nOne-sided, right side: +1.677\nTwo-sided: ±2.011\nLiu is considering three interpretations of these results for her report on the rela-\ntionship between debt ratios and short interest ratios:\nInterpretation 1\t Companies’ higher debt ratios cause lower short interest\nratios.\nInterpretation 2\t Companies’ higher short interest ratios cause higher debt\nratios.\nInterpretation 3\t Companies with higher debt ratios tend to have lower short\ninterest ratios.\nShe is especially interested in using her estimation results to predict the short\ninterest ratio for MQD Corporation, which has a debt ratio of 0.40.",
+    "solution": "C is the correct response because it is a false statement. The slope and intercept\nare both statistically different from zero at the 0.05 level of significance.\nSimple Linear Regression"
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 18,
+    "question": "Based on Exhibit 1 and Exhibit 2, if Liu were to graph the 50 observations, the\nscatter plot summarizing this relation would be best described as:\nA.\t horizontal.\nB.\t upward sloping.\nC.\t downward sloping.",
+    "solution": "C is correct. The slope coefficient (shown in Exhibit 2) is negative."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 19,
+    "question": "Based on Exhibit 1, the sample covariance is closest to:\nA.\t −9.2430.\nB.\t −0.1886.\nC.\t 8.4123.",
+    "solution": "B is correct. The sample covariance is calculated as follows:\nn\n​(​Xi​ ​ − ​ _\nX ​)​(​Yi​ ​ − ​ _\n​∑ i=1​\nY ​)​\n_________________\n​\n​  =  − 9.2430 ÷ 49  =  − 0.1886.\nn − 1"
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 20,
+    "question": "Based on Exhibit 1 and Exhibit 2, the correlation between the debt ratio and the\nshort interest ratio is closest to:\nA.\t −0.3054.\nB.\t 0.0933.\nC.\t 0.3054.",
+    "solution": "A is correct. In simple regression, the R2 is the square of the pairwise correlation.\nBecause the slope coefficient is negative, the correlation is the negative of the\nsquare root of 0.0933, or −0.3055."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 21,
+    "question": "Which of the interpretations best describes Liu’s findings?\nA.\t Interpretation 1\nB.\t Interpretation 2\nC.\t Interpretation 3",
+    "solution": "C is correct. Conclusions cannot be drawn regarding causation; they can be\ndrawn only about association; therefore, Interpretations 1 and 2 are incorrect."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 22,
+    "question": "The dependent variable in Liu’s regression analysis is the:\nA.\t intercept.\nB.\t debt ratio.\nC.\t short interest ratio.",
+    "solution": "C is correct. Liu explains the variation of the short interest ratio using the varia-\ntion of the debt ratio."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 23,
+    "question": "Based on Exhibit 2, the number of degrees of freedom for the t-test of the slope\ncoefficient in this regression is:\nA.\t 48.\nB.\t 49.\nC.\t 50.",
+    "solution": "A is correct. The degrees of freedom are the number of observations minus the\nnumber of parameters estimated, which equals 2 in this case (the intercept and\nthe slope coefficient). The number of degrees of freedom is 50 − 2 = 48."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 24,
+    "question": "Which of the following should Liu conclude from the results shown in Exhibit 2?\nA.\t The average short interest ratio is 5.4975.\nB.\t The estimated slope coefficient is different from zero at the 0.05 level of\nsignificance.\nC.\t The debt ratio explains 30.54 percent of the variation in the short interest\nratio.",
+    "solution": "B is correct. The t-statistic is −2.2219, which is outside the bounds created by the\ncritical t-values of ±2.011 for a two-tailed test with a 5 percent significance level.\nThe value of 2.011 is the critical t-value for the 5 percent level of significance (2.5\npercent in one tail) for 48 degrees of freedom. A is incorrect because the mean of\nthe short interest ratio is 192.3 ÷ 50 = 3.846. C is incorrect because the debt ratio\nexplains 9.33 percent of the variation of the short interest ratio."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 25,
+    "question": "Based on Exhibit 2, the short interest ratio expected for MQD Corporation is\nclosest to:\nA.\t 3.8339.\nB.\t 5.4975.\nC.\t 6.2462.",
+    "solution": "A is correct. The predicted value of the short interest ratio = 5.4975 + (−4.1589 ×\n0.40) = 5.4975 − 1.6636 = 3.8339.\n__________________\n_"
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 26,
+    "question": "Based on Liu’s regression results in Exhibit 2, the F-statistic for testing whether\nthe slope coefficient is equal to zero is closest to:\nA.\t −2.2219.\nB.\t 3.5036.\nC.\t 4.9367.\nSimple Linear Regression\nThe following information relates to questions\n27-29\nDoug Abitbol is a portfolio manager for Polyi Investments, a hedge fund that\ntrades in the United States. Abitbol manages the hedge fund with the help of\nRobert Olabudo, a junior portfolio manager.\nAbitbol looks at economists’ inflation forecasts and would like to examine the\nrelationship between the US Consumer Price Index (US CPI) consensus forecast\nand the actual US CPI using regression analysis. Olabudo estimates regression\ncoefficients to test whether the consensus forecast is unbiased. If the consensus\nforecasts are unbiased, the intercept should be 0.0 and the slope will be equal to\n1.0. Regression results are presented in Exhibit 1. Additionally, Olabudo calcu-\nlates the 95 percent prediction interval of the actual CPI using a US CPI consen-\nsus forecast of 2.8.\nExhibit 1: Regression Output: Estimating US CPI\nRegression Statistics\nR2\n0.9859\nStandard error of estimate\n0.0009\nObservations\nCoefficients\nStandard Error\nt-Statistic\nIntercept\n0.0001\n0.0002\n0.5000\nUS CPI consensus forecast\n0.9830\n0.0155\n63.4194\nNotes:",
+    "solution": "C is correct. The calculation is ​F  =  ​ Mean square regression\nMean square error  ​  =  ​ 38.4404\n7.7867 ​  =  4.9367."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 27,
+    "question": "Based on Exhibit 1, Olabudo should:\nA.\nconclude that the inflation predictions are unbiased.\nB.\nreject the null hypothesis that the slope coefficient equals one.\nC.\nreject the null hypothesis that the intercept coefficient equals zero.",
+    "solution": "A is correct. We fail to reject the null hypothesis of a slope equal to one, and we\nfail to reject the null hypothesis of an intercept equal to zero. The test of the slope\nequal to 1.0 is\n___________\n​t  =  ​ 0.9830 − 1.000\n​  =  − 1.09677​.\n0.0155\nThe test of the intercept equal to 0.0 is\n____________\n​t  =  ​ 0.0001 − 0.0000\n​  =  0.5000​.\n.00002\nTherefore, we conclude that the forecasts are unbiased."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 28,
+    "question": "Based on Exhibit 1, Olabudo should calculate a prediction interval for the actual\nUS CPI closest to:\nA.\n2.7506 to 2.7544.\nB.\n2.7521 to 2.7529.\nC.\n2.7981 to 2.8019.",
+    "solution": "A is correct. The forecast interval for inflation is calculated in three steps:\nStep 1. Make the prediction given the US CPI forecast of 2.8:\n⌢​  =  ​ˆ\n​b0​  ​ + ​ˆ\n​ Y​\n​b1​  ​X\n​\n​\n​.\n= 0.0001 + ​(0.9830 × 2.8)​​\n= 2.7525.\nStep 2. Compute the variance of the prediction error:\n_\nX ​)​ 2​]​ / ​[​(n − 1)​ × ​sx​ 2​ ​]​}​.\n​s​ f2​ ​  =  ​se​ 2​ ​{1 + ​(1 / n)​ + ​[​(​Xf​ ​ − ​\n​s​ f2​ ​  =  ​0.0009​ 2​{1 + ​(1 / 60)​ + ​[​(2.8 − 1.3350)​ 2​]​ / ​[​(60 − 1)​ × ​0.7539​ 2​]​}​.​\n​\n​\n​\n​\n​s​ f2​ ​  =  0.00000088.\n​s​ f​  =  0.0009.\nStep 3. Compute the prediction interval:\n​ ˆ\nY ​ ± ​tc​ ​ × ​s​ f​.\n2.7525 ± (2.0 × 0.0009)\nLower bound: 2.7525 − (2.0 × 0.0009) = 2.7506.\nUpper bound: 2.7525 + (2.0 × 0.0009) = 2.7544.\nGiven the US CPI forecast of 2.8, the 95 percent prediction interval is 2.7506 to\n2.7544."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 29,
+    "question": "Which of Olabudo’s observations of forecasting is correct?\nA.\nOnly Observation 1\nB.\nOnly Observation 2\nC.\nBoth Observation 1 and Observations 2\nThe following information relates to questions\n30-34\nElena Vasileva recently joined EnergyInvest as a junior portfolio analyst. Vasile-\nva’s supervisor asks her to evaluate a potential investment opportunity in Amtex,\na multinational oil and gas corporation based in the United States. Vasileva’s\nsupervisor suggests using regression analysis to examine the relation between\nAmtex shares and returns on crude oil.\nVasileva notes the following assumptions of regression analysis:\n■\nAssumption 1. The error term is uncorrelated across observations.\n■\nAssumption 2. The variance of the error term is the same for all\nobservations.\n■\nAssumption 3. The dependent variable is normally distributed.\nVasileva runs a regression of Amtex share returns on crude oil returns using the\nmonthly data she collected. Selected data used in the regression are presented in\nExhibit 1, and selected regression output is presented in Exhibit 2. She uses a 1\npercent level of significance in all her tests.\nExhibit 1: Selected Data for Crude Oil Returns and Amtex Share Returns\nRegression\nSquared\nPredicted\nAmtex Return\nCross-Product\nResidual\nResidual\nOil Return\nAmtex Return\n_\n_\n2​\n​(​Yi​ ​ − ​ ˆ\nY ​)​\n(​ ˆ\nX ​)​(​Yi​ ​ − ​\nY ​ i​)​\n​(​Xi​ ​ − ​\n(​Yi​ ​ − ​ ˆ\nY ​ i​)\nY ​ i​)\n(Yi)\n(Xi)\nMonth 1\n−0.032000\n0.033145\n−0.000388\n0.002011\n−0.031134\n0.000969\n⁝\n⁝\n⁝\n⁝\n⁝\n⁝\n⁝\nMonth 36\n0.028636\n0.062334\n0.002663\n0.016282\n−0.046053\n0.002121\nSum\n0.085598\n0.071475\nAverage\n−0.018056\n0.005293\nSimple Linear Regression\nExhibit 2: Selected Regression Output, Dependent Variable: Amtex Share\nReturn\nCoefficient\nStandard Error\nIntercept\n0.0095\n0.0078\nOil return\n0.2354\n0.0760\nCritical t-values for a 1 percent level of significance:\nOne-sided, left side: −2.441\nOne-sided, right side: +2.441\nTwo-sided: ±2.728\nVasileva expects the crude oil return next month, Month 37, to be −0.01. She\ncomputes the standard error of the forecast to be 0.0469.",
+    "solution": "B is correct. The confidence level influences the width of the forecast interval\nthrough the critical t-value that is used to calculate the distance from the fore-\ncasted value: The larger the confidence level, the wider the interval. Therefore,\nObservation 1 is not correct.\nObservation 2 is correct. The greater the standard error of the estimate, the\ngreater the standard error of the forecast."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 30,
+    "question": "Which of Vasileva’s assumptions regarding regression analysis is incorrect?\nA.\t Assumption 1\nB.\t Assumption 2\nC.\t Assumption 3",
+    "solution": "C is correct. The assumptions of the linear regression model are that (1) the rela-\ntionship between the dependent variable and the independent variable is linear\nin the parameters b0 and b1, (2) the residuals are independent of one another, (3)\nthe variance of the error term is the same for all observations, and (4) the error\nterm is normally distributed. Assumption 3 is incorrect because the dependent\nvariable need not be normally distributed."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 31,
+    "question": "Based on Exhibit 1, the standard error of the estimate is closest to:\nA.\t 0.04456.\nB.\t 0.04585.\nC.\t 0.05018.",
+    "solution": "B is correct. The standard error of the estimate for a linear regression model with\none independent variable is calculated as the square root of the mean square\nerror:\n_\n​ 0.071475\n​se​  ​  =  ​√ _\n​ ​  =  0.04585.​"
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 32,
+    "question": "Based on Exhibit 2, Vasileva should reject the null hypothesis that:\nA.\t the slope is less than or equal to 0.15.\nB.\t the intercept is less than or equal to zero.\nC.\t crude oil returns do not explain Amtex share returns.",
+    "solution": "C is correct. Crude oil returns explain the Amtex share returns if the slope coef-\nficient is statistically different from zero. The slope coefficient is 0.2354, and the\ncalculated t-statistic is\n____________\n​t  =  ​ 0.2354 − 0.0000\n​  =  3.0974,​\n0.0760\nwhich is outside the bounds of the critical values of ±2.728.\nTherefore, Vasileva should reject the null hypothesis that crude oil returns do not\nexplain Amtex share returns, because the slope coefficient is statistically different\nfrom zero.\nA is incorrect because the calculated t-statistic for testing the slope against 0.15 is\n____________\n​t  =  ​ 0.2354 − 0.1500\n​  =  1.1237​, which is less than the critical value of +2.441.\n0.0760\n____________\nB is incorrect because the calculated t-statistic is ​t  =  ​ 0.0095 − 0.0000\n​  =  1.2179​,\n0.0078\nwhich is less than the critical value of +2.441."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 33,
+    "question": "Based on Exhibit 2 and Vasileva’s prediction of the crude oil return for Month 37,\nthe estimate of Amtex share return for Month 37 is closest to:\nA.\t −0.0024.\nB.\t 0.0071.\nC.\t 0.0119.",
+    "solution": "B is correct. The predicted value of the dependent variable, Amtex share return,\ngiven the value of the independent variable, crude oil return, −0.01, is calculated\nSimple Linear Regression\nas ​ ˆ\nY ​  =  ​ ˆ\nb ​ 0​ + ​ ˆ\nb ​ 1​ ​Xi​ ​  =  0.0095 + ​[0.2354 × ​(− 0.01)​]​  =  0.0071."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 34,
+    "question": "Using information from Exhibit 2, the 99 percent prediction interval for Amtex\nshare return for Month 37 is best described as:\nA.\t ​ ˆ\nY ​ f​ ± 0.0053​.\nB.\t ​ ˆ\nY ​ f​ ± 0.0469​.\nC.\t ​ ˆ\nY ​ f​ ± 0.1279​.\nThe following information relates to questions\n35-38\nEspey Jones is examining the relation between the net profit margin (NPM) of\ncompanies, in percent, and their fixed asset turnover (FATO). He collected a\nsample of 35 companies for the most recent fiscal year and fit several different\nfunctional forms, settling on the following model:\n​ln(NPM​ i​ ) = ​b0​  ​ + ​b1​  ​ ​FATO​ i​.​\nThe results of this estimation are provided in Exhibit 1.\nExhibit 1: Results of Regressing NPM on FATO\nSum of\nMean\nSource\ndf\nSquares\nSquare\np-Value\nF\nRegression\n102.9152\n102.9152\n1,486.7079\n0.0000\nResidual\n2.2152\n0.0692\nTotal\n105.1303\nStandard\nCoefficients\nError\nt- Statistic\np-Value\nIntercept\n0.5987\n0.0561\n10.6749\n0.0000\nFATO\n0.2951\n0.0077\n38.5579\n0.0000",
+    "solution": "C is correct. The predicted share return is 0.0095 + [0.2354 × (−0.01)] = 0.0071.\nThe lower limit for the prediction interval is 0.0071 − (2.728 × 0.0469) = −0.1208,\nand the upper limit for the prediction interval is 0.0071 + (2.728 × 0.0469) =\n0.1350.\nA is incorrect because the bounds of the interval should be based on the standard\nerror of the forecast and the critical t-value, not on the mean of the dependent\nvariable.\nB is incorrect because bounds of the interval are based on the product of the\nstandard error of the forecast and the critical t-value, not simply the standard\nerror of the forecast."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 35,
+    "question": "The coefficient of determination is closest to:\nA.\t 0.0211.\nB.\t 0.9789.\nC.\t 0.9894.",
+    "solution": "B is correct. The coefficient of determination is 102.9152 ÷ 105.1303 = 0.9789."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 36,
+    "question": "The standard error of the estimate is closest to:\nA.\t 0.2631.\nB.\t 1.7849.\nC.\t 38.5579.",
+    "solution": "A is correct. The standard error is the square root of the mean square error, or\n√_\n0.0692 ​  =  0.2631​."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 37,
+    "question": "At a 0.01 level of significance, Jones should conclude that:\nA.\t the mean net profit margin is 0.5987 percent.\nB.\t the variation of the fixed asset turnover explains the variation of the natural\nlog of the net profit margin.\nC.\t a change in the fixed asset turnover from three to four times is likely to\nresult in a change in the net profit margin of 0.5987 percent.",
+    "solution": "B is correct. The p-value corresponding to the slope is less than 0.01, so we reject\nthe null hypothesis of a zero slope, concluding that the fixed asset turnover ex-\nplains the natural log of the net profit margin."
+  },
+  {
+    "module_id": 10,
+    "module_name": "Simple Linear Regression",
+    "question_number": 38,
+    "question": "The predicted net profit margin for a company with a fixed asset turnover of 2\nSimple Linear Regression\ntimes is closest to:\nA.\t 1.1889 percent.\nB.\t 1.8043 percent.\nC.\t 3.2835 percent",
+    "solution": "C is correct. The predicted natural log of the net profit margin is 0.5987 + (2 ×\n0.2951) = 1.1889. The predicted net profit margin is ​e​ 1.1889​  =  3.2835​%."
+  },
+  {
+    "module_id": 11,
+    "module_name": "Introduction to Big Data Techniques",
+    "question_number": 1,
+    "question": "A characteristic of Big Data is that:\nA.\nit involves formats with diverse structures.\nB.\none of its traditional sources is business processes.\nC.\nreal-time communication of it is uncommon due to vast content.",
+    "solution": "A is correct. Big Data is collected from many different sources and is in a variety\nof formats, including structured data (e.g., SQL tables), semistructured data (e.g.,\nHTML code), and unstructured data (e.g., video messages)."
+  },
+  {
+    "module_id": 11,
+    "module_name": "Introduction to Big Data Techniques",
+    "question_number": 2,
+    "question": "Which of the following statements is true in the use of ML:\nA.\nsome techniques are termed “black box” due to data biases.\nB.\nhuman judgment is not needed because algorithms continuously learn from\ndata.\nC.\ntraining data can be learned too precisely, resulting in inaccurate predictions\nwhen used with different datasets.",
+    "solution": "C is correct. Overfitting occurs when the ML model learns the input and target\ndataset too precisely. In this case, the model has been “overtrained” on the data\nand is treating noise in the data as true parameters. An ML model that has been\noverfitted is not able to accurately predict outcomes using a different dataset and\nmight be too complex."
+  },
+  {
+    "module_id": 11,
+    "module_name": "Introduction to Big Data Techniques",
+    "question_number": 3,
+    "question": "Text analytics is appropriate for application to:\nA.\nlarge, structured datasets.\nB.\npublic but not private information.\nC.\nidentifying possible short-term indicators of coming trends.\nIntroduction to Big Data Techniques",
+    "solution": "C is correct. Through the text analytics application of NLP, models using NLP\nanalysis might incorporate non-traditional information to evaluate what people\nare saying—through their preferences, opinions, likes, or dislikes— in an attempt\nto identify trends and short-term indicators—for example, about a company, a\nstock, or an economic event—to forecast coming trends that may affect invest-\nment performance in the future."
+  }
+]

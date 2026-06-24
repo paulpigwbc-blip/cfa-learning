@@ -1,0 +1,677 @@
+[
+  {
+    "text": "Having covered yield-based duration and convexity measures, we now introduce curve-based measures of a bond’s price sensitivity to changes in a benchmark yield curve and when cash flows are uncertain. We show how the change in a bond’s full price is estimated by combining curve-based duration and convexity sensitivity measures, discuss uses of these approximate measures by issuers and investors, and explain their benefits and limitations. We also introduce key rate duration as a measure of interest rate risk across the term structure. Finally, we show that benchmark yield changes and credit spreads for issuers of lower credit quality are negatively correlated, especially during periods of market distress, establishing the benefit of an empirical versus analytical approach.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "ing periods of market distress, establishing the benefit of an empirical versus analytical approach.\n\n[Figure: Learning Module Overview]\n\n• Yield duration and convexity estimates of interest rate risk are useful only for small changes in yields. Effective duration and effective convexity are valid for both small and large changes in yields.\n\n• Effective duration and effective convexity are useful for gauging the interest rate risk of bonds whose future cash flows are uncertain.\n\n• Effective duration and effective convexity can be used to estimate the percentage change in a bond’s full price for a given shift in the benchmark yield curve.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "stimate the percentage change in a bond’s full price for a given shift in the benchmark yield curve.\n\n• A key rate (or partial) duration is a measure of a bond’s sensitivity to a change in the benchmark yield at a specific maturity. Key rate duration data, along with forecasted shifts in the benchmark curve, allow a portfolio to be rebalanced to improve its return.\n\n• The sum of weighted key rate durations of the bonds in a portfolio are equal to the effective duration of the entire portfolio.\n\n• Analytical duration and convexity are estimated duration and convexity statistics using mathematical formulas. Empirical duration and convexity are estimated using historical data that incorporate various factors affecting bond prices.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "onvexity are estimated using historical data that incorporate various factors affecting bond prices.\n\n• When deciding whether to use an empirical or analytical measure, the correlation between benchmark yields and credit spreads must be considered.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of the learning module.\n\n• For which of the following-fixed income instruments would an investor most likely use yield duration and convexity to measure interest rate risk rather than effective duration and effective convexity?\n\n• 30-year fixed-rate bond\n\n• Callable bond\n\n• Mortgage-backed security\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "ective convexity?\n\n• 30-year fixed-rate bond\n\n• Callable bond\n\n• Mortgage-backed security\n\nSolution:\n\nA is correct. The callable bond and mortgage-backed security have embedded options, which yield duration and convexity cannot account for. The 30-year fixed-rate bond does not, so either method could be applied.\n\n• Calculate the effective duration of a bond given the following:\n\n• PV0 = 102.208.\n\n• Price with the benchmark yield curve shifted up 25 bps: PV+ = 100.004.\n\n• Price with the benchmark yield curve shifted down by 25 bps: PV– = 103.891.\n\nSolution:\n\n $E f f D u r = ((P V_−) − (P V_+))/(2 × (Δ C u r v e) × (P V_0))$ \n\n $E f f D u r = ((103.891) − (100.004))/(2 × (0.0025) × (102.208))$ \n\nEffDur = 7.606\n\n• Calculate the effective convexity of a bond given the following:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": ") × (102.208))$ \n\nEffDur = 7.606\n\n• Calculate the effective convexity of a bond given the following:\n\n• PV0 = 102.208.\n\n• Price with the benchmark yield curve shifted up 25 bps: PV+ = 100.004.\n\n• Price with the benchmark yield curve shifted down by 25 bps: PV– = 103.891.\n\nSolution:\n\n $E f f C o n = ([(P V_−) + (P V_+)] − [2 × (P V_0)])/((Δ C u r v e)^2 × (P V_0))$ \n\n $E f f C o n = ([(103.891) + (100.004)] − [2 × (102.208)])/((0.0025)^2 × (102.208))$ \n\nEffCon = −815.592\n\n• If the benchmark yield curve shifted by 50 bps, what would be the percentage change in the full price of a bond if its effective duration is 6.094 and its effective convexity is –230.097?\n\nSolution:\n\n $% Δ P V^F u l l ≈ (− E f f D u r × Δ C u r v e) + [(1)/(2) × E f f C o n × (Δ C u r v e)^2]$",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "on:\n\n $% Δ P V^F u l l ≈ (− E f f D u r × Δ C u r v e) + [(1)/(2) × E f f C o n × (Δ C u r v e)^2]$\n\n $% Δ P V^F u l l ≈ (− 6.094 × 0.005) + [(1)/(2) × − 230.097 × (0.005)^2]$ \n\n%ΔPVFull ≈ 3.33%\n\n• The table below contains forecasts of expected changes in the benchmark yield curve by tenor.\n\n| Maturity | 1 year | 5 years | 10 years | 20 years | 30 years |\n| --- | --- | --- | --- | --- | --- |\n| Curve shift at maturity | +100 bps | +150 bps | +200 bps | +250 bps | +300 bps |\nYour portfolio contains equally sized positions in Bond A and Bond B, which have the following key rate durations.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "contains equally sized positions in Bond A and Bond B, which have the following key rate durations.\n\n|  | Tenor | Key Rate Duration |\n| --- | --- | --- |\n| Bond A | 5 years | 1.706 |\n| Bond B | 10 years | 3.195 |\nGiven the information and expected changes in yields, identify the bond that could be sold to improve returns.\n\nSolution:\n\nBond B, because its expected price decline from the expected change in benchmark yields is more than twice that of Bond A.\n\nFor Bond A, ∆PV/PV = –1.706 × 0.015 = –2.56%.\n\nFor Bond B, ∆PV/PV = –3.195 × 0.020 = –6.39%.\n\n• Explain why yield duration and convexity are less useful for bonds with contingency features, such as callable bonds.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "nd convexity are less useful for bonds with contingency features, such as callable bonds.\n\nSolution:\n\nYield duration and convexity assume cash flows are received on scheduled dates. Cash flows from bonds with contingency features may not be received on scheduled dates—if, for example, a callable bond is called by the issuer following a decrease in interest rates. Therefore, yield duration and convexity would not correctly measure the price sensitivity to interest rates.\n\n• When comparing analytical duration versus empirical duration, which of the following statements is correct?\n\n• Analytical duration and convexity are estimated duration and convexity statistics using mathematical formulas.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "duration and convexity are estimated duration and convexity statistics using mathematical formulas.\n\n• Empirical duration and convexity are estimated using historical data in non-statistical models that incorporate various factors affecting bond prices.\n\n• Both A and B\n\nSolution:\n\nA is correct. Analytical duration and convexity are estimated duration and convexity statistics using mathematical formulas.\n\nB is incorrect because statistical models are primarily used to determine empirical duration and convexity.\n\nC is incorrect because B is incorrect.\n\n• True or false: Analytical duration is superior to empirical duration for bonds with credit risk.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "false: Analytical duration is superior to empirical duration for bonds with credit risk.\n\nSolution:\n\nFalse. If government bond yields are driven lower in a market stress scenario, the “flight to safety” will also cause credit spreads to widen because of an increase in expected default risk. Since credit spreads and benchmark yields are negatively correlated under this scenario, wider credit spreads will partially or fully offset the decline in government benchmark yields, resulting in lower empirical duration estimates than analytical duration estimates. Therefore, empirical duration estimates are a more accurate method of forecasting bond price changes for bonds with credit risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain why effective duration and effective convexity are the most appropriate measures of interest rate risk for bonds with embedded options\nYield duration and convexity assume a bond’s cash flows are certain. However, if a bond has contingency features, such as embedded options, as with a callable (or puttable) bond, then future cash flows are uncertain since option exercise depends on the level of market interest rates relative to coupon interest being paid (or received). For example, the duration of a callable bond does not reflect the sensitivity of the bond price to a change in the yield-to-worst, since this represents only one of several possible outcomes based on future interest rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "o-worst, since this represents only one of several possible outcomes based on future interest rates.\n\nConsequently, bonds with embedded options do not have well-defined yields-to-maturity, so Macaulay and modified durations are not appropriate interest rate risk measures for such bonds. Rather, the appropriate measure of interest rate risk is the sensitivity of the bond’s price to a change in a benchmark yield curve—for example, the government par curve—known as effective duration, a curve duration rather than a yield duration statistic.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "ment par curve—known as effective duration, a curve duration rather than a yield duration statistic.\n\nExhibit 1 shows the impact of an instantaneous change in the benchmark yield curve (ΔCurve) on the price of a callable bond compared with that on a comparable non-callable bond. The two bonds have the same features (i.e., coupon rate, payment frequency, time-to-maturity, and credit risk). Note that the horizontal axis is a benchmark yield—a point on the par curve for government bonds.\n\n[Figure: Exhibit 1: Interest Rate Risk Characteristics of a Callable Bond]\n [Figure: Two benchmark yield curves, one for non-callable and another for callable bonds. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "Bond]\n [Figure: Two benchmark yield curves, one for non-callable and another for callable bonds. ]\n\nExpand / Collapse Extended DescriptionNon-callable bond is at a higher price value than callable bond, with the difference being the value of embedded call option. The slope of tangent to the curve for non hyphen callable bond steepens with decline in benchmark yield, thus indicating positive convexity while that for callable bond flattens till inflection point, beyond which convexity becomes negative.The price of the non-callable bond is always greater than that of the comparable callable bond. The difference is the value of the embedded call option, which is held by the bond issuer (not the investor). When interest rates are high relative to the coupon rate, the value of the call option is low. When rates are low, the value of the call option is high since the issuer is more likely to exercise the option to refinance the debt at the lower prevailing rates. The investor bears the “call risk” since if the bond is called, the investor must reinvest the proceeds at a lower interest rate.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "risk” since if the bond is called, the investor must reinvest the proceeds at a lower interest rate.\n\nExhibit 1 shows that, given parallel shifts in the benchmark yield curve, when benchmark yields are high (ΔCurve is positive), the effective durations of the callable and non-callable bonds are very similar. But when interest rates are low (ΔCurve is negative), the effective duration of the callable bond is lower than that of the otherwise comparable non-callable bond, since the callable bond price does not increase as much when benchmark yields fall; the presence of the call option limits price appreciation. Thus, an embedded call option reduces the effective duration of the bond, especially when interest rates are falling and the bond is more likely to be called. The lower effective duration can be interpreted as a shorter expected life—a reduced weighted average of time to receipt of cash flow.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "e interpreted as a shorter expected life—a reduced weighted average of time to receipt of cash flow.\n\nAnalogous to effective duration, the second-order effect of a parallel shift in the benchmark yield curve is measured by effective convexity, a curve convexity statistic. In Exhibit 1, as the benchmark yield declines, the slope of the line tangent to the curve for the non-callable bond steepens, indicating positive convexity. But the slope of the line tangent to the callable bond flattens as the benchmark yield declines and reaches an inflection point, after which the effective convexity becomes negative.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "ield declines and reaches an inflection point, after which the effective convexity becomes negative.\n\nWhen the benchmark yield is high and the value of the embedded call option is low, the callable and the non-callable bonds experience very similar effects from interest rate changes and both have positive convexity. But as the benchmark yield declines, the curves diverge, and at some point, the callable bond moves into the range of negative convexity, since the embedded call option has more value to the issuer and is more likely to be exercised. This situation further limits the potential price appreciation of the bond arising from lower benchmark yields.\n\nExhibit 2 shows characteristics of a bond with an embedded put option.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "from lower benchmark yields.\n\nExhibit 2 shows characteristics of a bond with an embedded put option.\n\n[Figure: Exhibit 2: Interest Rate Risk Characteristics of a Putable Bond]\n [Figure: The price-yield relationship of two bonds, one with a put option and one without a put option. The price of the putable bond is higher than the non-puttable bond for lower yields, and lower for higher yields.] \n\nA putable bond allows the investor to sell the bond back to the issuer before maturity, usually at par value, protecting the investor from higher benchmark yields that would otherwise drive the bond’s price below par. So, the price of a putable bond is always higher than that of an otherwise comparable non-putable bond, the price difference being the value of the embedded put option.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "erwise comparable non-putable bond, the price difference being the value of the embedded put option.\n\nAn embedded put option reduces the effective duration of the bond, especially when rates are rising. Given a parallel shift in the benchmark yield curve, if interest rates are low compared to the coupon rate, the value of the put option is low and the impact of a change in the benchmark yield on the bond’s price is very similar to that for a non-putable bond. But when benchmark interest rates rise, the put option becomes more valuable to the investor, since the ability to sell the bond back to the issuer at par limits the price depreciation as rates rise. Importantly, putable bonds always have positive effective convexity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "ice depreciation as rates rise. Importantly, putable bonds always have positive effective convexity.\n\nEffective duration and effective convexity are also relevant for mortgage-backed securities (MBSs), which arise from a residential (or commercial) loan portfolio securitization and are covered in later lessons. MBS cash flows are contingent on homeowners’ ability to refinance or pay off an existing mortgage with the proceeds from a new mortgage. Refinancing is a common feature of mortgages in the United States and some other jurisdictions that borrowers tend to exercise if interest rates fall.\n\nCalculating effective duration (EffDur) is very similar to calculating approximate modified duration, as shown in Equation 1.\n\nEquation 1",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": ") is very similar to calculating approximate modified duration, as shown in Equation 1.\n\nEquation 1\n\n $E f f D u r = (( P V_− ) − ( P V_+ ))/(2 × ( Δ C u r v e ) × ( P V_0 ))$ \n\nThe formula for calculating effective convexity (EffCon) is also very similar to the formula for approximate convexity, as shown in Equation 2.\n\nEquation 2 \n\n $E f f C o n = ([ ( P V_− ) + ( P V_+ ) ] − [ 2 × ( P V_0 ) ])/(( Δ C u r v e )^2 × ( P V_0 ))$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "$E f f C o n = ([ ( P V_− ) + ( P V_+ ) ] − [ 2 × ( P V_0 ) ])/(( Δ C u r v e )^2 × ( P V_0 ))$\n\nThe differences are that ΔCurve is in the denominator—since effective duration is a curve duration statistic, it measures interest rate risk in terms of a parallel shift in the benchmark yield curve—and that PV– and PV+ are calculated using option pricing models. These models are covered in more detail in later modules but include such inputs as (1) the length of the call protection period, (2) the schedule of call prices and call dates, (3) an assumption about credit spreads over benchmark yields (which also includes any liquidity spread), (4) an assumption about future interest rate volatility, and (5) the level of market interest rates (e.g., the government par curve). The analyst holds the first four inputs constant and then raises and lowers the fifth input (i.e., parallel shifts) to derive PV+ and PV–, respectively.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "then raises and lowers the fifth input (i.e., parallel shifts) to derive PV+ and PV–, respectively.\n\nAlthough effective duration and effective convexity are the appropriate interest rate risk measure for bonds with embedded options, they may also be useful with option-free bonds to supplement yield duration. Importantly, small differences may arise between a bond’s effective duration and its modified duration because when the government par curve is shifted in the model, the government spot (i.e., zero) curve is also shifted, but not in the same parallel manner. Thus, the change in the bond price is not the same as it would be if its yield-to-maturity changed by the same amount as the change in the par curve.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "e as it would be if its yield-to-maturity changed by the same amount as the change in the par curve.\n\nIn general, modified duration and effective duration on an option-free bond are not identical. However, the difference narrows when the yield curve is flatter, the time-to-maturity is shorter, and the bond is priced closer to par value; the difference disappears only in the rare circumstance of a flat yield curve.\n\nFor example, consider BRWA’s five-year, 3.2% (semiannual) coupon bond priced at par for settlement on 15 October 2025 and maturity on 15 October 2030. Using PV0 = 100.00 and ∆Yield = 0.0005, in an earlier lesson, we found\n\nPV+ = 99.771 and PV– = 100.230,\n\nresulting in yield duration and convexity statistics as follows:\n\nApproxModDur = 4.587 and ApproxCon = 24.239.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "in yield duration and convexity statistics as follows:\n\nApproxModDur = 4.587 and ApproxCon = 24.239.\n\nInstead of a change in the bond’s yield-to-maturity, assume there is an upward and downward shift of the benchmark government par curve (∆Curve) by 5 bps, which causes spot rates to move in a slightly non-parallel manner. Using PV0 = 100.00 and ∆Curve = 0.0005 and assuming the following new prices,\n\nPV+ = 99.760 and PV– = 100.241,\n\nthen using Equation 1, effective duration is 4.816:\n\n $E f f D u r = ((P V_−) − (P V_+))/(2 × (Δ C u r v e) × (P V_0))$ \n\n $E f f D u r = ((100.241) − (99.760))/(2 × (0.0005) × (100))$ \n\nEffDur = 4.816\n\nUsing the same inputs in Equation 2, effective convexity is 40.000:\n\n $E f f C o n = ([(P V_−) + (P V_+)] − [2 × (P V_0)])/((Δ C u r v e)^2 × (P V_0))$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "xity is 40.000:\n\n $E f f C o n = ([(P V_−) + (P V_+)] − [2 × (P V_0)])/((Δ C u r v e)^2 × (P V_0))$\n\n $E f f C o n = ([(100.241) + (99.760)] − [2 × (100)])/((0.0005)^2 × (100))$ \n\nEffCon = 40.000\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "The portfolio manager asks you, the analyst on a fixed-income team, to determine the interest rate sensitivity of a callable bond she is considering. The portfolio manager is seeking to invest in a bond with a duration between 7.0 and 8.0 and positive convexity.\n\nSuppose the full price of the callable bond is 101.060 per 100 of par value. When the government par curve is raised and lowered by 25 bps, the new full prices for this callable bond from your option valuation model are 99.050 and 102.891, respectively. Therefore,\n\n• PV0 = 101.060,\n\n• PV+ = 99.050,\n\n• PV– = 102.891, and\n\n• ΔCurve = 0.0025.\n\nYou determine effective duration and effective convexity for this callable bond as follows:\n\n $EffDur = ((P V_−) − (P V_+))/(2 × (ΔCurve) × (P V_0)) .$",
+    "sectionPath": "Learning Outcome > Effective Duration and Convexity",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "xity for this callable bond as follows:\n\n $EffDur = ((P V_−) − (P V_+))/(2 × (ΔCurve) × (P V_0)) .$\n\n $EffDur = ((102.891) − (99.050))/(2 × (0.0025) × (101.060)) .$ \n\nEffDur = 7.601.\n\n $EffCon = ([(P V_−) + (P V_+) − 2 × (P V_0)])/((ΔCurve)^2 × (P V_0)) .$ \n\n $EffCon = ([(102.891) + (99.050)] − [2 × (101.060)])/((0.0025)^2 × (101.060)) .$ \n\nEffCon = −283.\n\nYou recommend that the portfolio manager not buy this callable bond. While its effective duration meets her criteria, the bond has negative effective convexity.\n\n[Figure: Question Set]\n\n• Match each scenario to the interest rate risk measures below.",
+    "sectionPath": "Learning Outcome > Effective Duration and Convexity",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "convexity.\n\n[Figure: Question Set]\n\n• Match each scenario to the interest rate risk measures below.\n\n| Scenario | Interest rate risk measure |\n| --- | --- |\n| A. Bond’s percentage price change given a change in its yield-to-maturity | Money duration |\n| B. Linear approximation of the bond’s price change in currency, given a 1% change in yield | Modified duration |\n| C. Callable bond | Effective duration |\nSolution:\n\nThe match for A is modified duration. Modified duration is used to estimate the percentage price change given a change in yield-to-maturity.\n\nThe match for B is money duration. Money duration expresses modified duration in currency units, which can be used to estimate the currency unit change in the position of a bond.",
+    "sectionPath": "Learning Outcome > Effective Duration and Convexity",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "in currency units, which can be used to estimate the currency unit change in the position of a bond.\n\nThe match for C is effective duration. Callable bonds have uncertain future cash flows with respect to future interest rates. Therefore, a curve duration statistic, such as effective duration, would be best to measure interest rate risk.\n\nQuestions 2–5 relate to the following information:\n\nAs a member of a fixed-income team, you are asked to examine pricing data for a Viviyu Inc. callable bond. The current full price, the price assuming the benchmark yield curve shifts up 25 bps, and the price assuming the benchmark yield curve shifts down by 25 bps, are as follows:\n\n• PV0 = 102.208,\n\n• PV+ = 100.004, and\n\n• PV– = 103.891.\n\n• Calculate the effective duration of the Viviyu Inc. callable bond.",
+    "sectionPath": "Learning Outcome > Effective Duration and Convexity",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "100.004, and\n\n• PV– = 103.891.\n\n• Calculate the effective duration of the Viviyu Inc. callable bond.\n\nSolution:\n\n $EffDur = ((P V_−) − (P V_+))/(2 × (ΔCurve) × (P V_0)) .$ \n\n $EffDur = ((103.891) − (100.004))/(2 × (0.0025) × (102.208)) .$ \n\nEffDur = 7.6061.\n\n• In an audit of the data, it was determined that PV+ was incorrect and that the correct value of PV+ is 100.50426. All other data values were correct. Explain whether the updated data would increase or decrease the value of effective duration.\n\nSolution:\n\nThere is no need to recalculate the effective duration. Since the updated PV+ value is larger than the prior one, with all else constant, the numerator would be lower; thus, effective duration would decrease.",
+    "sectionPath": "Learning Outcome > Effective Duration and Convexity",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "one, with all else constant, the numerator would be lower; thus, effective duration would decrease.\n\n• Calculate the effective convexity of the Viviyu Inc. callable bond using the following:\n\n• PV0 = 102.208,\n\n• PV+ = 98.504,\n\n• PV– = 103.891, and\n\n• ΔCurve = 0.0025.\n\nSolution:\n\n $EffCon = ([(P V_−) + (P V_+)] − [2 × (P V_0)])/((ΔCurve)^2 × (P V_0)) .$ \n\n $EffCon = ([(103.891) + (98.504)] − [2 × (102.208)])/((0.0025)^2 × (102.208)) .$ \n\nEffCon = −3,164.\n\n• In Question 4, the effective convexity was negative, not positive as it was for the effective duration. Explain what negative effective convexity implies.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Effective Duration and Convexity",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "as it was for the effective duration. Explain what negative effective convexity implies.\n\nSolution:\n\nNegative effective convexity implies that the bond price will decline by a greater amount with an upward shift in benchmark yield than it will increase with a decline in the benchmark yield.",
+    "sectionPath": "Learning Outcome > Effective Duration and Convexity",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate the percentage price change of a bond for a specified change in benchmark yield, given the bond’s effective duration and convexity\nAs we have seen, effective duration and effective convexity are curve-based metrics that are useful for gauging the interest rate risk of complex instruments—such as those with embedded contingency provisions—whose future cash flows are uncertain. These metrics are typically determined from bond prices derived using an option valuation model, given specific (parallel) changes in the underlying benchmark government yield curve.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "luation model, given specific (parallel) changes in the underlying benchmark government yield curve.\n\nJust as with yield-based interest rate risk measures, effective duration and effective convexity can be used to estimate the percentage change in a bond’s full price for a given shift in the benchmark yield curve (∆Curve), as shown in Equation 3.\n\nEquation 3 \n\n $% Δ P V^F u l l ≈ ( − E f f D u r × Δ C u r v e ) + [(1)/(2) × E f f C o n × ( Δ C u r v e )^2] .$ \n\nLet’s return to BRWA’s five-year, 3.2% (semiannual) coupon bond priced at par for settlement on 15 October 2025 and maturity on 15 October 2030. Using Equation 3 and previously derived effective duration and effective convexity,\n\nEffDur = 4.816 and EffCon = 26.723,",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "previously derived effective duration and effective convexity,\n\nEffDur = 4.816 and EffCon = 26.723,\n\nthe percentage changes in the bond’s full price for ±100 bp shifts in the benchmark government par curve are estimated as follows:\n\n%∆PVFull ≈ (–4.816 × 0.01) + [½ × 26.723 × (0.01)2] = –4.68%.\n\n%∆PVFull ≈ (–4.816 × –0.01) + [½ × 26.723 × (–0.01)2] = 4.95%.\n\nThese bond price changes compare with the previously derived estimates of –4.47% and 4.71% for this BRWA bond when using ApproxModDur alone and ApproxModDur and ApproxCon, respectively, with yield-to-maturity changes of ±100 bps.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "dDur alone and ApproxModDur and ApproxCon, respectively, with yield-to-maturity changes of ±100 bps.\n\nAs noted earlier, the differences in results using the curve-based measures versus the yield-based interest rate risk measures are due to slightly different bond prices (PV+ and PV–) and, therefore, EffDur and EffCon metrics (versus ApproxModDur and ApproxCon metrics) since a parallel shift in the government par curve produces a non-parallel shift in spot (zero) rates and one-year forward rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "government par curve produces a non-parallel shift in spot (zero) rates and one-year forward rates.\n\nCurve-based interest rate risk measures are important for both issuers and investors. For example, as noted previously, for a callable bond, when the benchmark curve shifts downward and interest rates are low relative to the bond’s coupon rate, effective duration declines and effective convexity may even turn from positive to negative. From an investor’s perspective, these results severely limit the bond’s price appreciation in a declining interest rate environment. From the issuer’s perspective, the bonds can be bought back at the call price and refinanced at lower market rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "’s perspective, the bonds can be bought back at the call price and refinanced at lower market rates.\n\nAs for a putable bond, when the benchmark curve shifts upward and interest rates are high relative to the bond’s coupon rate, both effective duration and effective convexity decline (but effective convexity always remains positive), which, from an investor’s perspective, limits the bond’s price depreciation in a rising interest rate environment. This is because the investor can sell the bonds back to issuer at the put price (typically par), rather than at a discounted price, and reinvest the proceeds at the higher prevailing market rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "rather than at a discounted price, and reinvest the proceeds at the higher prevailing market rates.\n\nA practical consideration in using effective duration and effective convexity is setting the change in the benchmark yield curve. With approximate modified duration, accuracy is improved by choosing a smaller yield-to-maturity change. The pricing models used for more complex securities, such as callable bonds issued by corporations and asset-backed securities (ABSs), include assumptions about the behavior of corporate issuers or the borrowers whose loans make up the underlying ABS assets under different interest rate scenarios. For example, a corporate issuer’s decision to call a bond and refinance depends in part on issuer-specific credit spreads. For mortgage borrowers, changes in the value of the underlying asset financed will affect the decision to refinance a mortgage and therefore call an MBS bond. Therefore, estimates of interest rate risk using effective duration and effective convexity are not necessarily improved by choosing a smaller change in benchmark rates. Curve-based interest rate risk measures have become an important tool in the financial analysis of not only traditional bonds but also financial liabilities.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "portant tool in the financial analysis of not only traditional bonds but also financial liabilities.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "Continuing from Example 1, to bolster your recommendation that the portfolio manager (PM) not buy the callable bond trading at 101.060, you want to demonstrate the price impact of the bond’s negative effective convexity. You assume the benchmark government par curve increases and decreases by 100 bps and use Equation 3, with EffDur and EffCon estimates based on bond prices from your option valuation model, to derive the following results:\n\n• %∆PVFull ≈ (–7.601 × 0.01) + [½ × –285.168 × (0.0100)2] = –9.03%.\n\n• %∆PVFull ≈ (–7.601 × –0.01) + [½ × –285.168 × (–0.0100)2] = 6.17%.",
+    "sectionPath": "Learning Outcome > Using Effective Duration and Convexity to Estimate Bonds’ Price Changes Given Benchmark Rate Changes",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "285.168 × (0.0100)2] = –9.03%.\n\n• %∆PVFull ≈ (–7.601 × –0.01) + [½ × –285.168 × (–0.0100)2] = 6.17%.\n\nIn discussing these results with the PM, you conclude that the negative effective convexity adds to the bond’s price decline when benchmark rates increase and subtracts from the bond’s price rise when benchmark rates decrease. If the PM’s forecast is an equal probability that the benchmark par curve will increase or decrease, the PM would not invest. However, if the PM’s forecast is that the probability for the benchmark decreasing is greater, such that expected gain is greater than zero, she may decide to invest in the bond.\n\n[Figure: Question Set]\nQuestions 1–5 relate to the following information:",
+    "sectionPath": "Learning Outcome > Using Effective Duration and Convexity to Estimate Bonds’ Price Changes Given Benchmark Rate Changes",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "de to invest in the bond.\n\n[Figure: Question Set]\nQuestions 1–5 relate to the following information:\n\nAs a fixed-income analyst, you are asked to consider the impact of the benchmark government par curve shifting upward by 200 bps on two bonds, as part of an internal stress scenario. From a bond pricing model, the following information on effective duration and effective convexity were obtained.\n\nBond A: Effective duration = 9.369; Effective convexity = –353.752.\n\nBond B: Effective duration = 8.517; Effective convexity = –321.756.\n\n• Calculate the estimated percentage change in the full price of bond A for the 200 bps curve shift.\n\nSolution:\n\n $% Δ P V^F u l l ≈ (− E f f D u r × Δ C u r v e) + [(1)/(2) × E f f C o n × (Δ C u r v e)^2] .$",
+    "sectionPath": "Learning Outcome > Using Effective Duration and Convexity to Estimate Bonds’ Price Changes Given Benchmark Rate Changes",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": ":\n\n $% Δ P V^F u l l ≈ (− E f f D u r × Δ C u r v e) + [(1)/(2) × E f f C o n × (Δ C u r v e)^2] .$\n\n $% Δ P V^F u l l ≈ (− 9.369 × 0.02) + [(1)/(2) × − 353.752 × (0.02)^2] .$ \n\n%ΔPVFull ≈ −25.81%.\n\n• Calculate the estimated percentage change in the full price of Bond B for the 200 bps curve shift.\n\nSolution:\n\n $% Δ P V^F u l l ≈ (− E f f D u r × Δ C u r v e) + [(1)/(2) × E f f C o n × (Δ C u r v e)^2] .$ \n\n $% Δ P V^F u l l ≈ (− 8.517 × 0.02) + [(1)/(2) × − 321.756 × (0.02)^2] .$ \n\n%ΔPVFull ≈ −23.47%.\n\n• Based on Questions 1 and 2, if both bonds were in a portfolio and a decision to sell one of them had to be made in light of a forecast of sharply rising interest rates, recommend Bond A or Bond B to sell. Justify your answer.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Using Effective Duration and Convexity to Estimate Bonds’ Price Changes Given Benchmark Rate Changes",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "f sharply rising interest rates, recommend Bond A or Bond B to sell. Justify your answer.\n\nSolution:\n\nSell Bond A since it has the more negative percentage change in the full price of the bond. For every 200 bps increase in the benchmark curve, the full price of the bond drops 25.81%.\n\n• If you were forecasting the benchmark yield curve to shift downward by 200 basis points, recommend Bond A or Bond B to add to the portfolio in anticipation of the curve shift. Justify your answer.\n\nSolution:\n\nAdd Bond A, since when you calculate the percentage change in the full price for Bonds A and B, Bond A has the higher positive percentage change.\n\n%∆PVFull Bond A ≈ (–9.369 × –0.02) + [½ × –353.752 × (–0.0200)2] = 11.66%.\n\n%∆PVFull Bond B ≈ (–8.517 × –0.02) + [½ × –321.756 × (–0.0200)2] = 10.60%.",
+    "sectionPath": "Learning Outcome > Using Effective Duration and Convexity to Estimate Bonds’ Price Changes Given Benchmark Rate Changes",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "× (–0.0200)2] = 11.66%.\n\n%∆PVFull Bond B ≈ (–8.517 × –0.02) + [½ × –321.756 × (–0.0200)2] = 10.60%.\n\n• Explain why the estimated percentage change in the price of the bond from a 200 bps upward shift in the benchmark yield curve is more than twice the estimated percentage change in the price of the bond from a 200 bps downward yield curve shift.\n\nSolution:\n\nBecause effective convexity is negative, an upward shift in the yield curve results in a higher absolute price change than a downward shift in the yield curve. For the upward shift, the duration contribution is positive and convexity contribution is negative, offsetting each other.",
+    "sectionPath": "Learning Outcome > Using Effective Duration and Convexity to Estimate Bonds’ Price Changes Given Benchmark Rate Changes",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define key rate duration and describe its use to measure price sensitivity of fixed-income instruments to benchmark yield curve changes\nAs we have seen, effective duration measures a bond’s sensitivity to changes in the benchmark yield curve if all yields change by the same amount. Key rate duration provides further insight into a bond’s sensitivity to non-parallel benchmark yield curve changes. Key rate duration (or partial duration) is a measure of a bond’s sensitivity to a change in the benchmark yield at a specific maturity. Such a measure is important to isolate the price responses of bonds to changes in the rates of key maturities on the benchmark yield curve.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "the price responses of bonds to changes in the rates of key maturities on the benchmark yield curve.\n\nKey rate durations define a security’s price sensitivity over a set of maturities along the yield curve, with the sum of key rate durations being equal to the effective duration, as shown in Equation 4 and Equation 5:\n\nEquation 4 \n\n $K e y R a t e D u r_k = − (1)/(P V) × (Δ P V)/(Δ r_k) ;$ \n\nEquation 5 \n\n $∑_k = 1^n K e y R a t e D u r_k = E f f D u r ,$ \n\nwhere rk represents the kth key rate. In contrast to effective duration, key rate durations help identify “shaping risk” for a bond—that is, a bond’s sensitivity to changes in the shape of the benchmark yield curve (e.g., the yield curve becoming steeper or flatter or twisting).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "shape of the benchmark yield curve (e.g., the yield curve becoming steeper or flatter or twisting).\n\nThe procedure for the calculation of key rate durations is similar to that used in the calculation of effective duration, but instead of shifting the entire benchmark yield curve, only key points on the curve are shifted, one at a time, as shown in Exhibit 3. The kth key rate, which could be a 0.5-, 2-, 5-, 10-, 20-, or 30-year rate, is shifted up (as shown in Exhibit 3) and down by 1 bp, and then new bond prices are generated (PV+ and PV–) and the key rate duration at that specific maturity is calculated using Equation 4. Thus, the effective duration for each maturity point shift is calculated in isolation.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "g Equation 4. Thus, the effective duration for each maturity point shift is calculated in isolation.\n\n[Figure: Exhibit 3: Key Rate Shift]\n [Figure: A benchmark yield curve representing a positive initial slope, then a shift in the slope at k, therefore depicting a shift in k superscript t h key rate.  ] \n\nExhibit 4 depicts the process of successively shifting the benchmark rate up and down at each of the key maturities along the benchmark yield to generate the key rate duration at maturity.\n\n[Figure: Exhibit 4: Key Rate Shifts across the Benchmark Yield Curve]\n [Figure: A benchmark yield curve depicting successive up and down key rate shifts after 0.5, two, five, 10, 20 and 30 years maturity periods.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "successive up and down key rate shifts after 0.5, two, five, 10, 20 and 30 years maturity periods.]\n\nAs for practical uses of key rate duration, the analyst may want to know how the price of a callable bond is expected to change if short-term benchmark rates—for example, the rate on the two-year Treasury note, with modified duration of 1.99—rise by 25 bps but longer-maturity benchmark rates remain unchanged. Given that the yield curve is upward sloping, this scenario represents a flattening of the curve.\n\nEquation 6 rearranges terms from Equation 4 to solve for ∆PV/PV (or %∆PVFull):\n\nEquation 6 \n\n $(Δ P V)/(P V) = − K e y R a t e D u r_k × Δ r_k .$ \n\nUsing Equation 6, the expected estimated price change would be -0.4975%:\n\n∆PV/PV = –1.99 × 0.0025.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "Using Equation 6, the expected estimated price change would be -0.4975%:\n\n∆PV/PV = –1.99 × 0.0025.\n\nNow, consider the simple portfolio of government bonds shown in Exhibit 5.\n\n[Figure: Exhibit 5: Simple Government Bond Portfolio]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "folio of government bonds shown in Exhibit 5.\n\n[Figure: Exhibit 5: Simple Government Bond Portfolio]\n\n| Tenor (Years) | Coupon | Annualized Yield (%) | Price | Position Size | Modified Duration | Key Rate Duration |\n| --- | --- | --- | --- | --- | --- | --- |\n| 2 | 0.00 | 0.50 | 99.006 | $99,006,219 | 1.990 | 0.711 |\n| 5 | 0.00 | 1.25 | 93.960 | $93,959,580 | 4.938 | 1.675 |\n| 10 | 0.00 | 1.75 | 84.010 | $84,009,625 | 9.828 | 2.981 |\n|  |  |  |  | $276,975,424 | 5.368 | 5.368 |\nAssume the portfolio is weighted by the prices of the respective 2-, 5-, and 10-year bonds for a total portfolio value of $277 million, or $1 million × (99.006 + 93.96 + 81.01). The portfolio’s modified duration is calculated as\n\n5.368 = [1.990 × (99.006/277)] + [4.938 × (93.96/277)] + [9.828 × (84.01/277)].",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "on is calculated as\n\n5.368 = [1.990 × (99.006/277)] + [4.938 × (93.96/277)] + [9.828 × (84.01/277)].\n\nAlternatively, we could calculate each key rate duration by maturity. For example, the two-year key rate duration (KeyRateDur2) is\n\n0.711 = 1.990 × (99.006/277).\n\nNote that the three key rate duration values sum to the portfolio duration value of 5.368.\n\nIf we assume this portfolio represents an “index,” then a manager attempting to outperform the index could vary (or tilt) the key rate durations to capitalize on her view of expected changes in the shape of the benchmark yield curve, as demonstrated in the following example.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "xpected changes in the shape of the benchmark yield curve, as demonstrated in the following example.\n\n[Figure: Example 3]\nUsing Key Rate Duration Estimate Interest Rate Risk for Bonds in a PortfolioContinuing from Example 2, the portfolio manager asks you to determine if the bond portfolio may need rebalancing to improve overall return, given the tenor of the portfolio’s bonds, key rate duration information, and forecasted benchmark government par curve shifts at the various maturities. All four bonds have the same benchmark government par curve. Current information for the bonds are as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "onds have the same benchmark government par curve. Current information for the bonds are as follows:\n\n| Bond | Tenor | Position Size | Key Rate Duration |\n| --- | --- | --- | --- |\n| A | 1 year | $200,565,245 | 0.645 |\n| B | 5 years | $201,042,132 | 1.483 |\n| C | 10 years | $202,673,298 | 2.158 |\n| D | 20 years | $202,588,801 | 2.982 |\nInformation on the forecasted benchmark government par curve changes at the various maturities are as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "n on the forecasted benchmark government par curve changes at the various maturities are as follows:\n\n| Maturity | 1 year | 5 years | 10 years | 20 years |\n| --- | --- | --- | --- | --- |\n| Expected change | –23 bps | –25 bps | –18 bps | –10 bps |\nIf we take the product of the key rate duration and curve shift at a certain maturity, we can forecast the change in the price of the bond. For example, for the one-year maturity, this would be –0.645 × –0.0023 = 0.148%. The calculation for all the bonds is shown below:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "maturity, this would be –0.645 × –0.0023 = 0.148%. The calculation for all the bonds is shown below:\n\n| Maturities | 1 year (Bond A) | 5 years (Bond B) | 10 years (Bond C) | 20 years (Bond D) |\n| --- | --- | --- | --- | --- |\n| % change in bond price | 0.148% | 0.371% | 0.388% | 0.298% |\nTherefore, since the forecasted price change in the bonds favor Bonds B and C, it would be advisable to increase the weightings for these bonds, taking more from the Bond A position than the Bond D position, since Bond A is forecasted to give the least gain of all the bonds.\n\n[Figure: Question Set]\nQuestions 1–3 relate to the following information.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "st gain of all the bonds.\n\n[Figure: Question Set]\nQuestions 1–3 relate to the following information.\n\nThe analysis you performed previously on the consideration of the impact of the benchmark government par curve increasing by 200 bps on two bonds has now been expanded for a more complicated scenario. You are asked to consider the scenario of a non-parallel shift in the benchmark government par curve, where a steepening of the curve is occurring at longer maturities. Below are the details on non-parallel shifts to the benchmark government par curve:\n\n| Maturity | 1 year | 5 years | 10 years | 20 years | 30 years |\n| --- | --- | --- | --- | --- | --- |\n| Expected change | +100 bps | +150 bps | +200 bps | +250 bps | +300 bps |\nRelevant details on the two bonds are as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "bps | +150 bps | +200 bps | +250 bps | +300 bps |\nRelevant details on the two bonds are as follows:\n\n|  | Tenor | Key Rate Duration |\n| --- | --- | --- |\n| Bond A | 5 years | 2.702 |\n| Bond B | 10 years | 3.953 |\n\n• Based on the information above, identify which bond will have a greater percentage change in its price due to the benchmark par curve shift.\n\nSolution\n\nBond B.\n\nFor Bond A, ∆PV/PV = –2.702 × 0.015 = –4.05%.\n\nFor Bond B, ∆PV/PV = –3.953 × 0.020 = –7.91%.\n\n• If the values in the table above on the non-parallel yield curve shifts were forecasts and your portfolio contains equal positions in the two bonds, which of the following would be the best course of action?\n\n• Sell Bond A.\n\n• Sell Bond B.\n\n• Sell both Bond A and Bond B.\n\nSolution",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "the best course of action?\n\n• Sell Bond A.\n\n• Sell Bond B.\n\n• Sell both Bond A and Bond B.\n\nSolution\n\nC is correct. Sell both Bonds A and B, since both are expected to see price declines.\n\n• Explain why key rate durations might be useful for a portfolio manager even though key rate duration values of the bonds in a portfolio sum to the portfolio duration.\n\nSolution\n\nKnowing the portfolio duration and overall movement of the benchmark yield curve can provide a quick estimate of gains or losses; however, by using key rate durations, a portfolio manager can over- or underweight specific tenors to maximize risk-adjusted return.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the difference between empirical duration and analytical duration\nThe approaches taken so far to estimate duration and convexity statistics using mathematical formulas is often referred to as analytical duration; the measures we have covered are summarized in Exhibit 6. Importantly, estimates of the impact of benchmark yield changes on bond prices using analytical duration implicitly assume that government bond yields and spreads are independent variables and are uncorrelated. Analytical duration offers a reasonable approximation of the price–yield relationship in many situations.\n\n[Figure: Exhibit 6: Curve-Based and Empirical Duration Measures]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "d relationship in many situations.\n\n[Figure: Exhibit 6: Curve-Based and Empirical Duration Measures]\n\n| Measure | Definition | Interpretation |\n| --- | --- | --- |\n| Approximate Modified Duration | Estimates the slope of the line tangent to a bond’s price–yield curve | Yield-based method to estimate modified duration |\n| Effective Duration | Sensitivity of a bond’s price to a change in a benchmark yield curve | Curve-based method to estimate modified duration for complex bonds with uncertain cash flows |\n| Key Rate | Measures bond sensitivity to a benchmark yield change for a specific maturity | Partial duration statistic that gauges a bond’s sensitivity to non-parallel benchmark yield curve changes |\n| Empirical | Measure using historical data in statistical models and incorporating factors affecting bond prices to determine the price–yield relationship | Statistical estimate that accounts for correlation between yield spreads and benchmark yield-to-maturity changes under different economic scenarios |\nHowever, in practice, there is another important type of duration: Fixed-income professionals often use historical data in statistical models that incorporate various factors affecting bond prices to calculate empirical duration estimates (see Exhibit 6). These estimates are calculated over time and in different interest rate environments to inform the fixed-income portfolio decision-making process.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "n different interest rate environments to inform the fixed-income portfolio decision-making process.\n\nFor instance, during crises, investors typically sell risky assets and purchase government bonds. Such a “flight to quality” can cause government benchmark yields to fall while credit spreads widen. Exhibit 7 depicts the flight to quality during the onset of the COVID-19 pandemic at the end of February 2020.\n\n[Figure: Exhibit 7: 10-Year US Treasury Yield vs. US Corporate BB Credit Spread, Q1 2020]\n [Figure: The movement of the 10 year Treasury yield and the B B yield spread from December 2019 to March 2020. The 10-year Treasury yield increased from two percent to eight percent, while the B B yield spread increased from one percent to four percent.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "o percent to eight percent, while the B B yield spread increased from one percent to four percent.]\n\nDuring such periods, we might expect analytical and empirical duration estimates to differ. For a government bond with little or no credit risk, we would expect analytical and empirical duration to be similar because benchmark yield changes largely drive bond prices. Conversely, credit spreads (and liquidity spreads) would widen because of an increase in expected default risk. Since credit spreads and benchmark yields are negatively correlated under this scenario, wider credit spreads will partially or fully offset the decline in government benchmark yields, resulting in lower empirical duration estimates than analytical duration estimates (in other words, the expected increase in a bond’s price from declining government benchmark yields is offset by a decrease in price from widening credit spreads). Analysts must consider the correlation between benchmark yields and credit spreads when deciding whether to use empirical or analytical duration estimates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "k yields and credit spreads when deciding whether to use empirical or analytical duration estimates.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "In addition to equity holdings, the Viswan Family Office (VFO) manages a government bond portfolio and a corporate bond portfolio. Positions in the government bond portfolio are mainly medium-term US Treasury securities but also include debt of other highly rated developed-market sovereign issuers. About half of the corporate bond portfolio is invested in investment-grade issues, and the other half consists of high-yield issues, with a mix of maturities and a mix of North American, European, and Asian companies.\n\nExplain why empirical duration is likely to be a more relevant interest rate risk measure for VFO’s corporate bond portfolio than for its government bond portfolio.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Viswan Family Office’s Corporate Bond Portfolio—Empirical vs. Analytical Duration",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "e risk measure for VFO’s corporate bond portfolio than for its government bond portfolio.\n\nSolution:\n\nThe government bond portfolio includes debt securities of the US government and other highly rated developed-market sovereign issuers. Since benchmark yields are the primary driver of changes in overall bond yields in this portfolio, the results of analytical duration and empirical duration should be broadly similar.\n\nThe corporate bond portfolio includes a wide variety of debt securities with varying levels of credit quality and liquidity risk and, therefore, different credit and liquidity spreads.",
+    "sectionPath": "Learning Outcome > Viswan Family Office’s Corporate Bond Portfolio—Empirical vs. Analytical Duration",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "levels of credit quality and liquidity risk and, therefore, different credit and liquidity spreads.\n\nCorrelations between benchmark yield changes and the sizes of the credit and liquidity spreads are negative, particularly during stressed market conditions, such that during such times, lower benchmark yields are more than offset by higher credit and liquidity spreads. So, for the lower-quality corporate bonds, yields increase, which makes their empirical duration significantly lower than their analytical duration.\n\nConsequently, empirical duration, not analytical duration, is the more accurate interest rate risk measure for the corporate bond portfolio.\n\n[Figure: Question Set]\n\n• When comparing analytical duration and empirical duration, which of the following statements is correct?",
+    "sectionPath": "Learning Outcome > Viswan Family Office’s Corporate Bond Portfolio—Empirical vs. Analytical Duration",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "comparing analytical duration and empirical duration, which of the following statements is correct?\n\n• Empirical duration and convexity are estimated duration and convexity statistics using mathematical formulas.\n\n• Analytical duration and convexity are estimated using historical data in non-statistical models that incorporate various factors affecting bond prices.\n\n• Neither A nor B\n\nSolution:\n\nC is correct.\n\nA is incorrect because it is analytical, not empirical, duration and convexity that are measured using mathematical formulas.\n\nB is incorrect because it is empirical, not analytical, duration and convexity that are estimated using historical data in non-statistical models that incorporate various factors affecting bond prices.",
+    "sectionPath": "Learning Outcome > Viswan Family Office’s Corporate Bond Portfolio—Empirical vs. Analytical Duration",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "ng historical data in non-statistical models that incorporate various factors affecting bond prices.\n\n• True or false: Empirical duration estimates provide better estimates than the analytical duration estimates for bonds that have credit risk.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Viswan Family Office’s Corporate Bond Portfolio—Empirical vs. Analytical Duration",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "better estimates than the analytical duration estimates for bonds that have credit risk.\n\nSolution:\n\nTrue. Macroeconomic factors drive government bond yields lower in a market stress scenario, and the flight to safety will cause high-yield bond credit spreads to widen because of an increase in expected default risk. Since credit spreads and benchmark yields are negatively correlated under this scenario, wider credit spreads will partially or fully offset the decline in government benchmark yields. Analytical duration, however, assumes that benchmark yields and spreads are uncorrelated. Empirical duration estimates are a more accurate method of forecasting for bonds with credit risk.\n\n• Identify some of the challenges that may be encountered in estimating empirical duration.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Viswan Family Office’s Corporate Bond Portfolio—Empirical vs. Analytical Duration",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  },
+  {
+    "text": "Identify some of the challenges that may be encountered in estimating empirical duration.\n\nSolution:\n\nEmpirical duration estimation utilizes historical data based on multiple factors. What factors to use and not use, what weight to give the factors, and how to weight current data versus older data (e.g., the time period to measure duration) are some challenges.",
+    "sectionPath": "Learning Outcome > Viswan Family Office’s Corporate Bond Portfolio—Empirical vs. Analytical Duration",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures"
+  }
+]

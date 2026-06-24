@@ -1,0 +1,623 @@
+[
+  {
+    "text": "Many of the pricing and valuation principles associated with forward commitments are common to both forward and futures contracts. For example, previous lessons demonstrated that forward commitments have a price that prevents market participants from earning riskless profit through arbitrage. It was also shown that long and short forward commitments may be replicated using a combination of long or short cash positions and borrowing or lending at the risk-free rate. Finally, both forward and futures pricing and valuation incorporate the cost of carry, or the benefits and costs of owning an underlying asset over the life of a derivative contract.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "rry, or the benefits and costs of owning an underlying asset over the life of a derivative contract.\n\nWe now turn our attention to futures contracts. We discuss what distinguishes them from other forward commitments and how they are used by issuers and investors. We expand upon the daily settlement of futures contract gains and losses introduced earlier and explain the differences between forwards and futures. We also address and distinguish the interest rate futures market and its role in interest rate derivative contracts.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "tures market and its role in interest rate derivative contracts.\n\n[Figure: Learning Module Overview]\n\n• Futures are standardized, exchange-traded derivatives (ETDs) with zero initial value and a futures price f0(T) established at inception. The futures price, f0(T), equals the spot price compounded at the risk-free rate as in the case of a forward contract.\n\n• The primary difference between forward and futures valuation is the daily settlement of futures gains and losses via a margin account. Daily settlement resets the futures contract value to zero at the current futures price ft(T). This process continues until contract maturity and the futures price converge to the spot price, ST.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "This process continues until contract maturity and the futures price converge to the spot price, ST.\n\n• The cumulative realized mark-to-market (MTM) gain or loss on a futures contract is approximately the same as for a comparable forward contract.\n\n• Daily settlement and margin requirements give rise to different cash flow patterns between futures and forwards, resulting in a pricing difference between the two contract types. The difference depends on both interest rate volatility and the correlation between interest rates and futures prices.\n\n• The futures price for short-term interest rate futures is given by (100 – yield), where yield is expressed in percentage terms. There is a price difference between interest rate futures and forward rate agreements (FRAs) due to convexity bias.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "e difference between interest rate futures and forward rate agreements (FRAs) due to convexity bias.\n\n• The emergence of derivatives central clearing has introduced futures-like margining requirements for over-the-counter (OTC) derivatives, such as forwards. This arrangement has reduced the difference in the cash flow impact of ETDs and OTC derivatives and the price difference in futures versus forwards.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following responses is closest to the one-year futures price of a stock with a spot price (S0) of €125 and an annual dividend of €2.50 paid at maturity if the risk-free rate is 1%?\n\n• €123.75\n\n• €122.50\n\n• €126.25",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ual dividend of €2.50 paid at maturity if the risk-free rate is 1%?\n\n• €123.75\n\n• €122.50\n\n• €126.25\n\nSolution:\n\nA is correct. The no arbitrage futures price for an underlying asset with known benefits, such as a dividend, may be determined using the following equation:\n\nf0(T) = [S0 − PV0(I)] (1 + r)T.\n\nFirst, solve for the present value of the dividend PV0(I) as follows:\n\n€2.48 = (€2.50 / 1.01).\n\nSubstitute PV0(I) into the original equation to solve for f0(T):\n\nf0(T) = €123.75 = (€125 − €2.48)(1.01).\n\n• Which of the following statements regarding the gains or losses of a long forward contract position compared to a long futures contract position is most correct? Assume that the underlying is identical on both contracts and that both contracts have the same time until maturity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "underlying is identical on both contracts and that both contracts have the same time until maturity.\n\n• The daily realized gain or loss of the forward contract position and the futures contract position are equivalent.\n\n• Before the contracts mature, the cumulative realized gains or losses of the forward contract position and the futures contract position are equivalent.\n\n• At contract maturity, the cumulative realized gains or losses of the forward contract position and the futures contract position are approximately equivalent.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "forward contract position and the futures contract position are approximately equivalent.\n\nSolution:\n\nC is correct. The two contracts are similar in all respects except for the frequency with which contracts are marked to market. As a result, the cumulative gain or loss is approximately the same when the contracts mature. A is incorrect because the futures contract’s daily mark-to-market (MTM) feature creates daily realized gains or losses while the forward contract’s gains or losses are realized only at contract maturity. B is incorrect because the response refers to realized gains or losses, and the contracts have not yet matured. Thus, the forward contract has generated no realized gains or losses yet.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "acts have not yet matured. Thus, the forward contract has generated no realized gains or losses yet.\n\n• Identify which of the following situations leads to which relationship between forward and futures prices for forward commitment contracts with otherwise identical terms.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "between forward and futures prices for forward commitment contracts with otherwise identical terms.\n\n| 1. Futures prices are positively correlated with interest rates, and interest rates change over the contract period. | A. Forward prices are above futures prices: F 0(T) > f 0(T). |\n| --- | --- |\n| 2. Futures prices are negatively correlated with interest rates, and interest rates change over the contract period. | B. Forward and futures prices are the same: F 0(T) = f 0(T). |\n| 3. Interest rates are constant over the forward commitment contract period. | C. Futures prices are above forward prices: f 0(T) > F 0(T). |\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "mmitment contract period. | C. Futures prices are above forward prices: f 0(T) > F 0(T). |\nSolution:\n\n1. C is correct. If futures prices are positively correlated with interest rates, then higher prices lead to futures profits reinvested at rising rates, and lower prices lead to losses that may be financed at lower rates.\n\n2. A is correct. If futures prices are negatively correlated with interest rates, then higher prices lead to futures profits reinvested at lower rates, and lower prices lead to losses that must be financed at higher rates.\n\n3. B is correct. If interest rates are constant over the forward commitment contract period, then forward and futures prices are the same.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "constant over the forward commitment contract period, then forward and futures prices are the same.\n\n• Which of the following statements most correctly describes a development that has helped reduce the difference in the cash flow impact between forward and futures contracts? \n\n• Futures exchanges have moved away from daily mark-to-market recognition of gains and losses on futures contracts.\n\n• OTC derivatives have become increasingly subject to central clearing requirements.\n\n• Lower volatility in markets has reduced the magnitude of gains and losses in both types of contracts.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "lity in markets has reduced the magnitude of gains and losses in both types of contracts.\n\nSolution:\n\nB is correct. Under a central clearing framework for OTC derivatives, financial intermediaries that serve as counterparties are required to post daily margin or eligible collateral to the central counterparty (CCP) in a process very similar to futures margining. Dealers, therefore, often impose similar requirements on derivatives end users. A is incorrect because no such change has occurred in exchange-traded futures markets. C is incorrect because volatility changes over time are hard to categorize as higher or lower.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare the value and price of forward and futures contracts\nWhen a forward commitment is initiated, no cash is exchanged and the contract is neither an asset nor a liability to the buyer or seller. The value of both a forward contract and a futures contract at initiation is zero:\n\nEquation 1 \n\nV0(T) = 0. \n\nAn underlying asset with no cost or benefit has a futures price f0(T) at t = 0 of:\n\nEquation 2 \n\nf0(T) = S0(1 + r)T, \n\nwhere r is the risk-free rate and T is the time to maturity. As in the case of a forward contract, the futures price is the spot price compounded at the risk-free rate over the life of the contract. This is shown in Exhibit 1, where the slope of the line is equal to the risk-free rate, r.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "contract. This is shown in Exhibit 1, where the slope of the line is equal to the risk-free rate, r.\n\n[Figure: Exhibit 1: Futures Price at Initiation]\n [Figure: Graph of futures price with r respect to time. A line from origin rises toward a vertical line T at the point, futures price, f sub 0 of T = S sub 0 (1 + r) to the power t. ] \n\nAs for forwards, we use discrete compounding as in Equation 2 for futures on individual underlying assets. However, for underlying assets that are comprised of a portfolio—such as an equity, fixed-income, commodity, or credit index—or where the underlying involves foreign exchange with interest rates denominated in two currencies, continuous compounding is the preferred method, as shown in Equation 3:\n\nEquation 3 \n\nf0(T) = S0erT.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ontinuous compounding is the preferred method, as shown in Equation 3:\n\nEquation 3 \n\nf0(T) = S0erT.\n\n[Figure: Example 1]\nProcam Investments - Gold Futures ContractAs shown in a previous lesson, Procam Investments purchases a 100-ounce gold futures contract. The current spot price is $1,770.00 per ounce, the risk-free rate is 2.0%, and we assume gold may be stored at no cost. Calculate the no arbitrage futures price, f0(T), for settlement in 91 days (T = 91/365 or 0.24932).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "Using Equation 2: f0(T) = S0(1 + r)T\n\n$1,778.76 per ounce = $1,770.00 × (1.02)0.24932\n\nContract price = $177,876.04 (= 100 × $1,778.76)\n\nThe futures price, f0(T), is identical to the forward price from a previous lesson.\n\nAs in the case of a forward, for underlying assets with ownership benefits or income (I) or costs (C) expressed as a known amount in present value terms at time t = 0, the spot versus futures price relationship using discrete compounding is shown in Equation 4 and Exhibit 2:\n\nEquation 4 \n\nf0(T) = [S0 – PV0(I) + PV0(C)] (1 + r)T. \n\n[Figure: Exhibit 2: Futures Prices with Underlying Asset Costs and Benefits]\n [Figure: Graph of futures price with r respect to time. A line from origin rises toward a vertical line T at the point, futures price, f sub 0 of T.]",
+    "sectionPath": "Learning Outcome > Solution",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "time. A line from origin rises toward a vertical line T at the point, futures price, f sub 0 of T.]\n\nExpand / Collapse Extended DescriptionGraph of futures price with r respect to time. A line from origin rises toward a vertical line T at the point, future prices, f sub 0 of T. The area above the point f sub 0 of T is labeled, f sub 0 positive T and cost is greater than benefit. The area below the point f sub 0 of T is labeled, f sub 0 negative T and benefit is greater than cost. The area under the rising line is labeled r. \n[Figure: Example 2]\nProcam’s Gold Futures Contract with Storage CostsProcam purchased a gold futures contract in Example 1 at f0(T) of $177,876.04 (or $1,778.76 per ounce) with S0 equal to $1,770 per ounce. How would f0(T) change to satisfy the no arbitrage condition if a $2 per ounce cost of gold storage and insurance were payable at the end of the contract?",
+    "sectionPath": "Learning Outcome > Solution",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "dition if a $2 per ounce cost of gold storage and insurance were payable at the end of the contract?\n\nThe futures price for a commodity with known storage cost amounts may be determined using Equation 4, where PV0(I) = 0:\n\nf0(T) = [S0 + PV0(C)] (1 + r)T.\n\nFirst, solve for the present value of the storage cost per ounce, PV0(C), as follows:\n\nPV0(C) = $1.99 = [$2(1.02)-0.24982].\n\nSubstitute PV0(C) = $1.99 into Equation 4 to solve for f0(T):\n\nf0(T) = ($1,770.00 + $1.99)(1.02)0.24982\n\n= $1,780.78 per ounce",
+    "sectionPath": "Learning Outcome > Solution",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "into Equation 4 to solve for f0(T):\n\nf0(T) = ($1,770.00 + $1.99)(1.02)0.24982\n\n= $1,780.78 per ounce\n\nThe addition of storage and insurance costs increases the difference between the spot price and futures price. Finally, as in the case of forwards, a futures price, f0(T), significantly below the no arbitrage price including cash costs and benefits may indicate the presence of a convenience yield.",
+    "sectionPath": "Learning Outcome > Solution",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare the value and price of forward and futures contracts\n Example 1 and  Example 2 show the similarities between forward and futures prices at contract inception. Over time, different forward and futures contract features lead to different MTM values for contracts with the same underlying assets and otherwise identical details. Example 3 shows how the daily settlement of gains and losses causes this difference to arise.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "tails. Example 3 shows how the daily settlement of gains and losses causes this difference to arise.\n\n[Figure: Example 3]\nProcam Forward versus Futures Pricing and ValuationWe extend the earlier example to compare forward and futures pricing and valuation. In both cases, Procam Investments enters a cash-settled forward commitment to buy 100 ounces of gold at a price (f0[T] = F0[T]) of $1,778.76 per ounce in 91 days, with a risk-free rate of 2% and no gold storage cost.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "The forward price is F0(T) = $1,778.76 per ounce. No cash is exchanged or deposited at inception, and the contract value at inception, V0(T), is zero.",
+    "sectionPath": "Learning Outcome > Forward Contract",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "No cash is exchanged or deposited at inception, and the contract value at inception, V0(T), is zero.\n\n [Figure: A forward contract between Procam Investments and financial intermediary for 100 ounces of gold at t = 0 and t = T. ] Expand / Collapse Extended DescriptionA forward contract between Procam Investments and financial intermediary for 100 ounces of gold at t = 0 and t = T. t = 0, at forward price, F sub 0 of T, 100 ounces of gold is purchased. t = T, financial intermediary offers 100 ounces at spot price S sub T to Procam Investments. In turn, Procam Investments offer 100 ounces at forward price F sub 0 of T to financial intermediary. Over time, the forward price, F0(T), does not change, and the MTM at any time, [Vt(T)], equals the difference between the current spot price, St, and the present value of the forward price, PVt of F0(T), shown from Procam’s (the forward buyer’s) perspective:",
+    "sectionPath": "Learning Outcome > Forward Contract",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ent value of the forward price, PVt of F0(T), shown from Procam’s (the forward buyer’s) perspective:\n\nVt(T) = St − F0(T)(1 + r)–(T–t).\n\nFor example, say 71 days have elapsed and 20 days remain to maturity, T − t = 20/365 or 0.0548. If the gold spot price, (St), has fallen by $50 since inception to $1,720 per ounce, solve for Vt(T) as follows:\n\nVt(T) = $1,720 − $1,778.76(1.02)–0.0548\n\n= –$56.83 per ounce, or a $5,683 MTM loss (= –$56.83 × 100 ounces).\n\nUnder terms of the forward contract, no settlement of the MTM amount occurs until maturity. This process of resetting the contract value to zero each day makes it very unlikely that the futures contract would reach a similar MTM value.",
+    "sectionPath": "Learning Outcome > Forward Contract",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "The futures price, f0(T), is $1,778.76 per ounce. As per futures exchange daily settlement rules, the contract buyer and seller must post an initial cash margin of $4,950 per gold contract (100 ounces) and maintain a maintenance margin of $4,500 per contract. If a margin balance falls below $4,500, a counterparty receives a margin call and must immediately replenish its account to the initial $4,950.",
+    "sectionPath": "Learning Outcome > Futures Contract",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ounterparty receives a margin call and must immediately replenish its account to the initial $4,950.\n\n [Figure: A futures contract between Procam Investments and financial intermediary for 100 ounces of gold at futures price f sub 0 of T. ] Expand / Collapse Extended DescriptionA futures contract between Procam Investments and financial intermediary for 100 ounces of gold at futures price f sub 0 of T. Trade initiation at t = 0, Procam Investments offers USD 4,950 as initial margin to financial intermediary which in turn offers same amount to London Metal Exchange for purchase of gold. Consider the first day of trading, where the spot gold price, (S0), is $1,770 per ounce and the opening gold futures price, f0(T), is $1,778.76 per ounce.",
+    "sectionPath": "Learning Outcome > Futures Contract",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "price, (S0), is $1,770 per ounce and the opening gold futures price, f0(T), is $1,778.76 per ounce.\n\n• Assume that the gold futures price, f1(T), falls by $5 on the first trading day to $1,773.76 and the spot price, S1, ends the day at a no arbitrage equivalent of $1,765.12 (= $1,773.76(1.02)–90/365).\n\n• Procam realizes a $500 MTM loss (= $5 per ounce × 100 ounces) deducted from its margin account, leaving Procam with $4,450.\n\n• The MTM value of Procam’s futures contract resets to zero at the futures closing price of $1,773.76 per ounce.\n\n• Since Procam’s margin account balance has fallen below the $4,500 maintenance level, it must deposit $500 to return the balance to the $4,950 initial margin.",
+    "sectionPath": "Learning Outcome > Futures Contract",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "Using the same details, we compare the futures and forward price and value over two trading days. Assume that day two trading opens at day one’s closing spot and futures prices. The following table shows the comparison:\n\n[Figure: Beginning of Day 2 Trading]\n\n| Contract Type | Contract Price | Contract MTM | Realized MTM | Margin Deposit |\n| --- | --- | --- | --- | --- |\n| Forward | F 0(T) = $177,876 | –$498 | $0 | $0 |\n| Futures | f 1(T) = $177,376 | $0 | –$500 | $4,950 |\nThe forward MTM contract value, Vt(T), equals the difference between the current spot price, S1 = $1,765.12, and the present value of the original forward price, PVt[F0(T)], here with 90 days remaining to maturity, T − t = 90/365 or 0.24657:\n\nVt(T) = $1,765.12 − $1,778.76(1.02)–0.24657\n\n= $4.98 per ounce.",
+    "sectionPath": "Learning Outcome > Futures versus Forward Price and Value over Time",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "aturity, T − t = 90/365 or 0.24657:\n\nVt(T) = $1,765.12 − $1,778.76(1.02)–0.24657\n\n= $4.98 per ounce.\n\nExtending our example to the beginning of day three at the prior day’s close, assume a $4 per ounce fall in the gold futures price on day two, f2(T), to $1,769.76 and a no arbitrage equivalent spot price decline, S2, to $1,761.24 (= $1,769.76[1.02]–89/365). The following table shows the summary on day three:\n\n[Figure: Beginning of Day 3 Trading]",
+    "sectionPath": "Learning Outcome > Futures versus Forward Price and Value over Time",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "]–89/365). The following table shows the summary on day three:\n\n[Figure: Beginning of Day 3 Trading]\n\n| Contract Type | Contract Price | Contract MTM | Realized MTM | Margin Deposit |\n| --- | --- | --- | --- | --- |\n| Forward | F 0(T) = $177,876 | –$895 | $0 | $0 |\n| Futures | f 2(T) = $176,976 | $0 | –$400 | $4,550 |\nThe forward MTM contract value, Vt(T), equals the difference between the current spot price, S2 = $1,761.24, and the present value of the original forward price, PVt[F0(T)], here with 89 days remaining to maturity, T − t = 89/365 or 0.24384:\n\nVt(T) = $1,761.24 − $1,778.76(1.02)–0.24384\n\n= $8.95 per ounce.",
+    "sectionPath": "Learning Outcome > Futures versus Forward Price and Value over Time",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "aturity, T − t = 89/365 or 0.24384:\n\nVt(T) = $1,761.24 − $1,778.76(1.02)–0.24384\n\n= $8.95 per ounce.\n\nExample 3 demonstrates the key differences in the price and value of forward and futures contracts over time. The forward contract price, F0(T), remains fixed until the contract matures. Forward contract MTM value changes are captured by the difference between the current spot price, St, and the present value of the forward price, PVt[F0(T)]. This forward contract MTM is not settled until maturity, giving rise to counterparty credit risk over time since no cash is exchanged from inception of the contract to its maturity or expiration. Futures contract prices fluctuate daily based upon market changes. The daily settlement mechanism resets the futures MTM to zero, and variation margin is exchanged to settle the difference, reducing counterparty credit risk. The cumulative realized MTM gain or loss on a futures contract is approximately the same as for a comparable forward contract. We will explore these differences in the next lesson after first turning our attention to forward and futures contracts on market reference rates.",
+    "sectionPath": "Learning Outcome > Futures versus Forward Price and Value over Time",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare the value and price of forward and futures contracts\nIn an earlier lesson on interest rate forward contracts, zero rates derived from coupon bonds were used to derive a future investment breakeven rate (or implied forward rate). The implied forward rate was shown to equal the no arbitrage fixed rate on a forward rate agreement (FRA) under which counterparties exchange a fixed-for-floating cash flow at a time in the future.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "nt (FRA) under which counterparties exchange a fixed-for-floating cash flow at a time in the future.\n\nFutures markets on short-term interest rates offer market participants a highly liquid, standardized alternative to FRAs. Interest rate futures contracts are available for monthly or quarterly market reference rates for successive periods out to final contract maturities of up to ten years in the future. Although the underlying variable is the market reference rate (MRR) on a hypothetical deposit on a future date as for forward rate agreements, interest rate futures trade on a price basis as per the following general formula:\n\nEquation 5 \n\nfA,B−A = 100 − (100 × MRRA,B−A),",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "a price basis as per the following general formula:\n\nEquation 5 \n\nfA,B−A = 100 − (100 × MRRA,B−A),\n\nwhere fA,B−A represents the futures price for a market reference rate for B−A periods that begins in A periods (MRRA,B−A), as shown in Exhibit 3.\n\n[Figure: Exhibit 3: Interest Rate Futures Contract Mechanics]\n [Figure: Futures contract initiated at t = 0 and settled at t = T. At t= 0, f sub A, B minus A. at T = A, MRR starts at A. At T = B, MRR ends at B. Difference between T = A and B = Underlying MRR Tenor of B minus A. ] \n\nFor example, we may solve for the implied three-month MRR rate in three months’ time (where A = 3m, B = 6m, B − A = 3m) if an interest rate futures contract is trading at a price of 98.25 using Equation 5:\n\nf3m,3m: 98.25 = 100 − (100 × MRRA,B−A)\n\nMRR3m,3m = 1.75%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ing at a price of 98.25 using Equation 5:\n\nf3m,3m: 98.25 = 100 − (100 × MRRA,B−A)\n\nMRR3m,3m = 1.75%.\n\nThis (100 − yield) price convention results in an inverse price/yield relationship but is not the same as the price of a zero-coupon bond at the contract rate. A long futures position involves earning or receiving MRR in A periods, whereas a short position involves paying MRR in A periods. The interest rate exposure profile for long and short futures contracts are as follows:\n\n• Long futures contract (lender): Gains as prices rise, future MRR falls\n\n• Short futures contract (borrower): Gains as prices fall, future MRR rises",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "rise, future MRR falls\n\n• Short futures contract (borrower): Gains as prices fall, future MRR rises\n\nIn an earlier lesson, Yangzi Bank enters into an FRA as a fixed-rate payer to hedge a liability on which it owes MRR in the future, realizing a gain on the FRA contract as rates rise. Note that this would be equivalent to taking a short position on a CNY MRR futures contract if one were available. Exhibit 4 summarizes the relationship between futures and FRAs.\n\n[Figure: Exhibit 4: Interest Rate Futures versus FRAs]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "s the relationship between futures and FRAs.\n\n[Figure: Exhibit 4: Interest Rate Futures versus FRAs]\n\n| Contract Type | Gains from Rising MRR | Gains from Falling MRR |\n| --- | --- | --- |\n| Interest rate futures | Short futures contract | Long futures contract |\n| Forward rate agreement | Long FRA: FRA fixed-rate payer (FRA floating-rate receiver) | Short FRA: FRA floating-rate payer (FRA fixed-rate receiver) |\nInterest rate futures daily settlement occurs based on price changes, which translate into futures contract basis point value (BPV) as follows:\n\nEquation 6 \n\nFutures Contract BPV = Notional Principal × 0.01% × Period. \n\nFor example, assuming a $1,000,000 notional for three-month MRR of 2.21% for one quarter (or 90/360 days), the underlying deposit contract value would be:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "month MRR of 2.21% for one quarter (or 90/360 days), the underlying deposit contract value would be:\n\n$1,005,525 = $1,000,000 × [1 + (2.21% / 4)].\n\nConsider how a one basis point (0.01%) change in MRR affects contract value:\n\n1 bp increase (2.22%): $1,005,550 = $1,000,000 × [1 + (2.22% / 4)].\n\n1 bp decrease (2.20%): $1,005,500 = $1,000,000 × [1 + (2.20% / 4)].\n\nBoth the increase and decrease in MRR by one basis point change the contract BPV by $25. Short-term interest rate futures are characterized by a fixed linear relationship between price and yield changes. The following example illustrates their use in practice.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "lationship between price and yield changes. The following example illustrates their use in practice.\n\n[Figure: Example 4]\nInterest Rate Futures - Baywhite Margin Loan BookIn an earlier example, Baywhite Financial offered 60-day margin loans at fixed rates to its clients and borrowed at a variable one-month MRR to finance the loans. Describe Baywhite’s residual interest rate exposure and how it may use interest rate futures as a hedge.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ribe Baywhite’s residual interest rate exposure and how it may use interest rate futures as a hedge.\n\n [Figure: t = 0, 1-month MRR set at t = 0. Baywhite Financial receives fixed on 60-day margin loans for 2 months. In 1 month, Baywhite pays fixed (MRR), for 1 month and exposed to paying a higher 1-month MRR in 1 month.  ] The diagram shows that Baywhite faces the risk of higher MRR in one month’s time (MRR1,1), which would reduce the return on its fixed margin loans. In the prior example, Baywhite entered an FRA where it agreed to pay fixed one-month MRR and receive floating. If Baywhite were to use an interest rate futures contract instead, it would sell a futures contract on one-month MRR. The futures contract BPV for a $50,000,000 notional amount is:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "a futures contract on one-month MRR. The futures contract BPV for a $50,000,000 notional amount is:\n\nContract BPV = $416.67 (= $50,000,000 × 0.01% × [1/12]).\n\nIf Baywhite sells f1,1 for $98.75 (or MRR1,1 = 1.25%) and settles at maturity at a price of $97.75 (MRR1,1 = 2.25%), it would expect to have a cumulative gain on the contract through maturity equal to $41,667 (= Contract BPV × 100 bps).\n\n[Figure: Question Set]\nValuation and Pricing of Futures Contracts\n• Identify which of the following features corresponds to which type of forward commitment contract.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "• Identify which of the following features corresponds to which type of forward commitment contract.\n\n| 1. The daily change in contract price is used to determine and settle the MTM. | A. Forward contract |\n| --- | --- |\n| 2. Inclusion of storage and insurance costs increases the difference between the spot and forward commitment contract price. | B. Futures contract |\n| 3. The contract price established at inception remains unchanged over time. | C. Both a forward and a futures contract |\nSolution:\n\n1. B is correct. The futures contract price change at the close of each trading day is used to determine the daily MTM settlement via the margin account.\n\n2. C is correct. Storage and insurance costs increase the forward commitment price for both forward and futures contracts.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ge and insurance costs increase the forward commitment price for both forward and futures contracts.\n\n3. A is correct. The forward contract price, F0(T), established at t = 0 remains unchanged and is used to calculate the MTM settlement at maturity.\n\n• Calculate the correct answer to fill in the blank and justify your response: An investor entered a short oil futures contract position three months ago on 1,000 barrels at an initial price of $69.00 per barrel. The constant risk-free rate is 0.50%. Daily oil spot and futures prices for the final 10 days of trading are shown in the following table. The change in the investor’s futures contract value on day T – 5 is closest to _______________.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ble. The change in the investor’s futures contract value on day T – 5 is closest to _______________.\n\n| Day | Crude Oil Spot Price ($) | Crude Oil Futures Price ($) |\n| --- | --- | --- |\n| T-10 | 69.62 | 68.69 |\n| T-9 | 69.01 | 68.11 |\n| T-8 | 66.88 | 66.15 |\n| T-7 | 65.18 | 64.77 |\n| T-6 | 66.72 | 66.02 |\n| T-5 | 68.59 | 68.01 |\n| T-4 | 68.80 | 68.08 |\n| T-3 | 68.93 | 68.32 |\n| T-2 | 69.43 | 69.15 |\n| T-1 | 69.36 | 69.18 |\n| T | 70.03 | 70.03 |\nSolution:\n\nThe answer is $(1,990). The MTM of the investor’s futures position is the daily futures price change on Day T – 5 per barrel multiplied by 1,000 barrels:\n\nVT−5(T) = – [ –fT−5(T) – fT−6(T)– ] × 1,000 = – (68.01 – 66.02) × 1,000 = – $1,990.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "1,000 barrels:\n\nVT−5(T) = – [ –fT−5(T) – fT−6(T)– ] × 1,000 = – (68.01 – 66.02) × 1,000 = – $1,990.\n\nNote the negative sign refers to the investor’s short futures position. The investor realizes a loss as the futures price rises due to the short position.\n\n• Determine the correct answers to complete the following sentences: The daily settlement mechanism resets the futures MTM to __________, and margin is exchanged to settle the difference. The ___________ realized MTM gain or loss on a futures contract is approximately the same as for a comparable forward contract.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "oss on a futures contract is approximately the same as for a comparable forward contract.\n\nSolution:\n\nThe daily settlement mechanism resets the futures MTM to zero, and margin is exchanged to settle the difference. The cumulative realized MTM gain or loss on a futures contract is approximately the same as for a comparable forward contract.\n\n• Identify the following statement as true or false and justify your answer: An FRA fixed-rate receiver (floating-rate payer) position is equivalent to a long interest rate futures contract on MRR, as both positions realize a gain as MRR falls below the initial fixed rate.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "tract on MRR, as both positions realize a gain as MRR falls below the initial fixed rate.\n\nSolution:\n\nThe statement is true. An FRA fixed-rate receiver (floating-rate payer) position realizes a gain as MRR falls as the counterparty receives the fixed MRR and owes the floating MRR in the future. A long futures contract price is based on (100 − yield), which rises as yield-to-maturity (MRR) falls.\n\n• From May 2020 to January 2021, the three-month SONIA (Sterling Overnight Index Average) futures contract expiring in June 2021 traded at a price above 100. Describe the interest rate scenario implied by this futures price and justify your response.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "cribe the interest rate scenario implied by this futures price and justify your response.\n\nSolution:\n\nThe future interest rate scenario implied by the futures price above 100 is a negative SONIA interest rate in June 2021. For example, if we consider the futures price for three-month SONIA one year forward as of June 2020 from Equation 5:\n\nf1y,3m = 100 − (100 × MRR1y,3m) .\n\nIf f1y,3m > 100, this implies that MRR1y,3m < 0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain why forward and futures prices differ\nDespite their similar symmetric payoff profile at maturity, differences exist between forward and futures valuation and pricing because of different cash flow profiles over the life of a futures versus a forward contract with otherwise similar characteristics. The distinguishing features of a futures contract are the posting of initial margin, daily mark-to-market, and settlement of gains and losses.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ontract are the posting of initial margin, daily mark-to-market, and settlement of gains and losses.\n\nThese features limit the MTM value of a futures contract to the daily gain or loss since the previous day’s settlement. When that value is paid out in the daily settlement via the margin account, the futures price resets to the current settlement price and the MTM value goes to zero. Forward contracts, on the other hand, involve privately negotiated credit terms (which sometimes involve cash or securities collateral) and do not require daily MTM cash settlement. Forward contract settlement occurs at maturity in a one-time cash settlement of the cumulative change in contract value.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "tlement occurs at maturity in a one-time cash settlement of the cumulative change in contract value.\n\nThe different patterns of cash flows for forwards and futures can lead to a difference in the pricing of forwards versus futures. Forward and futures prices are identical under certain conditions, namely:\n\n• if interest rates are constant, or\n\n• if futures prices and interest rates are uncorrelated.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ely:\n\n• if interest rates are constant, or\n\n• if futures prices and interest rates are uncorrelated.\n\nOn the other hand, violations of these assumptions can give rise to differences in pricing between these two contracts. For example, if futures prices are positively correlated with interest rates, long futures contracts are more attractive than long forward positions for the same underlying and maturity. The reason is because rising prices lead to futures profits that are reinvested in periods of rising interest rates, and falling prices lead to losses that occur in periods of falling interest rates. The price differential will also vary with the volatility of interest rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "falling interest rates. The price differential will also vary with the volatility of interest rates.\n\nA negative correlation between futures prices and interest rates leads to the opposite interpretation, with long forward positions being more desirable than long futures positions. In general, the more desirable contract will tend to have the higher price.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain why forward and futures prices differ\nThe short maturity of most futures contracts and the ability of most market participants to borrow near risk-free rates for these maturities typically results in little to no distinction between futures and forward prices. An exception to this is the so-called convexity bias, which arises given the difference in price changes for interest rate futures versus forward contracts, as illustrated in the following example.\n\n[Figure: Example 5]\nInterest Rate Forwards versus FuturesLet us return to an example from the prior lesson with an interest rate futures contract of $1,000,000 notional for three-month MRR of 2.21% for one quarter (or 90/360 days). Recall that the underlying deposit contract value was:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "RR of 2.21% for one quarter (or 90/360 days). Recall that the underlying deposit contract value was:\n\n$1,005,525 = $1,000,000 × [1 + (2.21% / 4)].\n\nThe contract BPV was shown to be $25 (= $1,000,000 × 0.01% × [1/4]).\n\nConsider in contrast a $1,000,000 notional FRA on three-month MRR in three months’ time with an identical 2.21% rate. The net payment on the FRA is based upon the difference between MRR and the implied forward rate (IFR):\n\nNet Payment = (MRRB−A − IFRA,B−A) × Notional Principal × Period.\n\nFor example, if the observed MRR in three months is 2.22% (+0.01%), the net payment at maturity would be $25 (= $1,000,000 × 0.01% × [1/4]). However, the settlement of an FRA is based upon the present value of the final cash flow discounted at MRR, so:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "e settlement of an FRA is based upon the present value of the final cash flow discounted at MRR, so:\n\nCash Settlement (PV): $24.86 = $25 /(1 + 0.0222 / 4).\n\nIf we increase the magnitude of the MRR change at settlement and compare these changes between a long interest rate futures position and a short receive-fixed (pay floating) FRA contract, we arrive at the following result:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "s position and a short receive-fixed (pay floating) FRA contract, we arrive at the following result:\n\n| MRR3 m ,3 m | Short FRA Cash Settlement (PV) | Long Futures Settlement |\n| --- | --- | --- |\n| 2.01% | $497.50 | $500 |\n| 2.11% | $248.69 | $250 |\n| 2.21% | $0 | $0 |\n| 2.31% | ($248.56) | ($250) |\n| 2.41% | ($497.01) | ($500) |\nAlthough the settlement values differ due to different conventions across these instruments, note that while the futures contract has a fixed linear payoff profile for a given basis point change, the FRA settlement does not.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "tract has a fixed linear payoff profile for a given basis point change, the FRA settlement does not.\n\nIn the FRA contract in Example 5, we see that the percentage price change is greater (in absolute value) when MRR falls than when it rises. Although the difference here is very small due to the short forward period, note that this non-linear relationship is the convexity property, which characterizes fixed-income instruments from earlier lessons, as shown in Exhibit 5.\n\n[Figure: Exhibit 5: Convexity Bias]\n [Figure: 2 graphs. yield in % on x-axis, price on y-axis. Left, convex curve, interest rate forward price, non-linear price/yield changes. Right,  linear decreasing line from y-axis to x-axis, interest rate futures price, linear price/yield changes. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "r decreasing line from y-axis to x-axis, interest rate futures price, linear price/yield changes. ]\n\nThe discounting feature of the FRA, which is not present in the futures contract, leads to a convexity bias that is greater for longer discounting periods. You will recall from an earlier lesson that a discount factor is the price equivalent of a zero rate and is the present value of a currency unit on a future date, which may also be interpreted as the price of a zero-coupon cash flow or bond. We will show later how this discount factor is used to price interest rate swaps and other derivatives.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain why forward and futures prices differ\nIn periods of market and/or counterparty financial stress, large price movements combined with a derivative counterparty’s inability to meet a margin call may force the closeout of a futures transaction prior to maturity. An OTC forward contract with more flexible credit terms, however, may remain outstanding.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "maturity. An OTC forward contract with more flexible credit terms, however, may remain outstanding.\n\nThe advent of derivatives central clearing, introduced in an earlier lesson, has created futures-like margining requirements for OTC derivative dealers who buy and sell forwards to derivatives end users. Dealers who are required to post cash or highly liquid securities to a central counterparty often impose similar requirements on derivatives end users. These dealer margin requirements reduce the difference in the cash flow impact of exchange-traded and OTC derivatives. This arrangement between dealers and their counterparties, shown in Exhibit 6, has been added to the original central clearing diagram from an earlier lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "shown in Exhibit 6, has been added to the original central clearing diagram from an earlier lesson.\n\n[Figure: Exhibit 6: Margin Requirements for Centrally Cleared OTC Derivatives]\n [Figure: An interconnected arrangement between the central counterparty (CCP), financial intermediary and derivatives end users. All these together derive margin from each other. ] \n\nInvestors who actively use both exchange-traded futures or OTC forwards must therefore maintain sufficient cash or eligible collateral to fulfill margin or collateral requirements. Market participants must also consider the financing, transaction, and administrative costs of maintaining these positions when using derivatives in a portfolio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "tion, and administrative costs of maintaining these positions when using derivatives in a portfolio.\n\n[Figure: Question Set]\nForward and Futures Prices\n• Identify the following statement as true or false and justify your answer: If futures prices are positively correlated with interest rates, long futures contracts are more attractive than long forward positions for the same underlying and maturity.\n\nSolution:\n\nThe statement is true. If futures contract prices rise as interest rates rise, a long futures contract holder can reinvest futures contract profits at higher interest rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 63,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "rise, a long futures contract holder can reinvest futures contract profits at higher interest rates.\n\n• An investor seeks to hedge its three-month MRR exposure on a ₤25,000,000 liability in two months and observes an implied forward rate today (IFR2m,3m) of 2.95%. Calculate the settlement amounts if the investor enters a long pay-fixed (receive floating) FRA and a short futures contract, and compare and interpret the results if MRR2m,3m settles at 3.25%.\n\nSolution:\n\nSolve for the pay-fixed FRA Cash Settlement (PV) value as follows:\n\nNet Payment = (MRRB−A – IFRA,B−A) × Notional Principal × Period\n\n= ₤18,750 (= [3.25% − 2.95%] × ₤25,000,000 × [1/4]).\n\nThe present value based upon MRR2m,5m of 3.25% is:\n\n= ₤18,598.88 (= ₤18,750 / [1 + 0.0325/4]).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 64,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "4]).\n\nThe present value based upon MRR2m,5m of 3.25% is:\n\n= ₤18,598.88 (= ₤18,750 / [1 + 0.0325/4]).\n\nFor the futures contract, contract BPV is equal to:\n\nContract BPV = ₤625 (= ₤25,000,000 × 0.01% × [1/4]).\n\nFor a 30-basis point increase in MRR (= 3.25% − 2.95%), the short futures contract will realize a price appreciation of ₤18,750 (= ₤625 × 30). Both contracts result in a gain from the investor’s perspective as MRR rises. However, the futures settlement is larger due to the discounting of the FRA final payment to the settlement date.\n\n• Explain why short futures contracts are more attractive than short forward positions if futures prices are negatively correlated with interest rates for positions with the same underlying and maturity.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 65,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "ively correlated with interest rates for positions with the same underlying and maturity.\n\nSolution:\n\nThe reason that short futures contracts are more attractive than short forward positions if futures prices are negatively correlated with interest rates is because falling prices lead to futures profits that are reinvested in periods of rising interest rates, and rising prices lead to losses that occur in periods of falling interest rates.\n\n• Identify the following statement as true or false and justify your answer: \n\nThe convexity bias between interest rate futures and interest rate forwards causes the percentage price change to be greater (in absolute value) when MRR rises than when it falls for a forward than for a futures contract.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 66,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "olute value) when MRR rises than when it falls for a forward than for a futures contract.\n\nSolution:\n\nThe statement is false. The convexity bias between interest rate futures and interest rate forwards causes the percentage price change to be greater (in absolute value) when MRR falls than when it rises for a forward contract, as opposed to a futures contract.\n\n• Explain how central clearing of derivatives reduces the difference in futures and forward prices for the same underlying and maturity periods.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 67,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  },
+  {
+    "text": "he difference in futures and forward prices for the same underlying and maturity periods.\n\nSolution:\n\nThe central clearing of derivatives has created futures-like margining requirements for OTC derivative dealers who buy and sell forwards to derivatives end users. Dealers who are required to post cash or highly liquid securities to a central counterparty often impose similar requirements on derivatives end users. This arrangement between derivative dealers and their counterparties will reduce the difference in the cash flow impact of ETD and OTC derivatives. Hence, any price difference between ETD futures and OTC forwards will be reduced.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 68,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts"
+  }
+]

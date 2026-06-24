@@ -1,0 +1,632 @@
+[
+  {
+    "text": "Asset-backed securities (ABS) are securities backed by and repaid from a pooled group of loans or receivables. Creating securities that are repaid from particular types of loans or receivables transfers risk, provides flexibility to issuers and investors, and efficiently allocates capital. In a securitization, cash flows from a designated pool of assets are redistributed by a special purpose issuer to pay interest and principal to investors in a predetermined manner. Thus, ABS transactions create an entire new subordination structure on the designated pool of assets. Securitization takes place around the world — in the Americas, Asia, and Europe. This first of three Fixed-Income Learning Modules describes the benefits of securitization, the securitization process, and typical securitization structures.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "s the benefits of securitization, the securitization process, and typical securitization structures.\n\n[Figure: Learning Module Overview]\n\n• Securitization benefits investors by redistributing payment risks, enhancing the predictability of payments, diminishing the impact of unexpected changes in payment patterns (such as defaults, prepayments, or payment extensions), helping investors match risk, return and maturity needs, and reducing risk through various credit enhancements.\n\n• Securitization enables issuers to operate more efficiently on a risk-adjusted basis by removing assets and lending risks from their balance sheets (thereby reducing their leverage), expanding their capacity to originate loans and to secure lower funding costs.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "cing their leverage), expanding their capacity to originate loans and to secure lower funding costs.\n\n• Securitization enhances financial market efficiency, improving overall liquidity in the financial system and reducing liquidity risk.\n\n• Several parties participate in a securitization, including the original corporate issuers of the assets (for example, loans, receivables, leases, or debt) to be securitized; a special purpose entity (SPE) created to buy/own these corporate assets, create new assets from them, and sell the new assets to investors; the servicer of the underlying loans or debt; and other (third-party) entities (for example, accountants, attorneys, and underwriters).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "s or debt; and other (third-party) entities (for example, accountants, attorneys, and underwriters).\n\n• When an original issuer elects to securitize assets, it first establishes an SPE to which it sells the assets. The SPE then issues and sells to investors securities backed by these assets. Interest and principal payments on the assets are used to pay the investors in the new securities.\n\n• The separate legal entity structure of the SPE is designed to protect the underlying assets from any claims by creditors of the issuer should the issuer go into financial distress. However, ABS investors should evaluate the legal considerations of the actual jurisdiction where they purchase an ABS, since legal frameworks vary by country.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "tions of the actual jurisdiction where they purchase an ABS, since legal frameworks vary by country.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following asset-backed securities (ABS) is most complex?\n\n• Covered bonds\n\n• Pass-through securities\n\n• Collateralized mortgage obligations\n\nSolution",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "omplex?\n\n• Covered bonds\n\n• Pass-through securities\n\n• Collateralized mortgage obligations\n\nSolution\n\nC is correct. Collateralized mortgage obligations enhance the predictability of payment patterns of pass-through securities by redistributing the cash flows in the pool across the different tranches according to a preset schedule. A is incorrect because covered bonds are the simplest securitization structure. The issuer segregates (but retains) the underlying loans/assets and then uses the segregated loans/assets as collateral for the covered bonds it issues. B is incorrect because pass-through securities, while true securitizations (meaning that the pool of assets is removed from the balance sheet and transferred into a separate and independent legal entity), are not as complex as collateralized mortgage obligations.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "a separate and independent legal entity), are not as complex as collateralized mortgage obligations.\n\n• Which of the following legal documents in the securitization process describes the structure of the securitization, including the priority of payments and the credit enhancements to be used?\n\n• Prospectus\n\n• Notes issued by the SPE\n\n• Purchase agreement between the seller of the collateral and the SPE\n\nSolution",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "s issued by the SPE\n\n• Purchase agreement between the seller of the collateral and the SPE\n\nSolution\n\nThe correct answer is A. The prospectus describes the structure of the securitization, including the priority and amount of payments to be made to the servicer, administrators, and the ABS holders, as well as the credit enhancements used in the securitization. B is incorrect because the notes issued by the SPE are the actual asset-backed-securities (ABS), not legal documents supporting the securitization process. C is incorrect because the purchase agreement between the seller of the collateral and the SPE outlines the representations and warranties that the seller makes about the assets sold.\n\n• Identify the role that corresponds to each of the following participants in a securitization:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "ld.\n\n• Identify the role that corresponds to each of the following participants in a securitization:\n\n| 1. Seller | A. The entity that issues the ABS |\n| --- | --- |\n| 2. Servicer | B. The entity that wishes to increase liquidity, lower funding costs, and operate more efficiently on a risk-adjusted basis |\n| 3. SPE | C. The entity that collects payments from borrowers |\nSolution",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "on a risk-adjusted basis |\n| 3. SPE | C. The entity that collects payments from borrowers |\nSolution\n\n• B is correct. By removing assets and lending risks from their balance sheet, the seller can operate more efficiently on a risk-adjusted basis. And, by selling the assets to an SPE, investors can rely on the default risk associated with collecting payments from customers, rather than the seller’s credit quality and default risk. As a result, in aggregate, the funding cost of a securitization may be lower than that of a corporate bond issue.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "in aggregate, the funding cost of a securitization may be lower than that of a corporate bond issue.\n\n• C is correct. Loan servicing refers to administering any aspect of a loan, including collecting payments from borrowers, notifying borrowers who may be delinquent, and recovering and disposing of the underlying asset if the borrower does not make the payments as scheduled.\n\n• A is correct. The SPE purchases the assets from the seller and then issues and sells ABS backed by the pool of securitized assets.\n\n• Identify the benefit of securitization that corresponds most closely to each of the following parties: (A. Economies and Financial Markets, B. Issuers, C. Investors):",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "ly to each of the following parties: (A. Economies and Financial Markets, B. Issuers, C. Investors):\n\n| 1. By removing assets and lending risks from their balance sheet, _________ can operate more efficiently on a risk adjusted basis. Ultimately, securitization enables ___________ to expand lending origination beyond their balance sheets. |  |\n| --- | --- |\n| 2. Securitization allows __________ to tailor interest rate and credit risk exposures to suit their specific risk, return, and maturity needs. |  |\n| 3. Securitization creates tradable securities with higher liquidity than that of the original, thereby making ___________ more efficient, improving overall liquidity and reducing liquidity risk |  |\nSolution",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "ng ___________ more efficient, improving overall liquidity and reducing liquidity risk |  |\nSolution\n\n| 1. By removing assets and lending risks from their balance sheet, _________ can operate more efficiently on a risk adjusted basis. Ultimately, securitization enables ___________ to expand lending origination beyond their balance sheets. | B. Issuers |\n| --- | --- |\n| 2. Securitization allows __________ to tailor interest rate and credit risk exposures to suit their specific risk, return, and maturity needs. | C. Investors |\n| 3. Securitization creates tradable securities with higher liquidity than that of the original, thereby making ___________ more efficient, improving overall liquidity and reducing liquidity risk | A. Economies and Financial Markets |",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "ient, improving overall liquidity and reducing liquidity risk | A. Economies and Financial Markets |\n\n• B is correct. By removing assets and lending risks from their balance sheet, issuers can operate more efficiently on a risk adjusted basis. Ultimately, securitization enables issuers to expand lending origination beyond their balance sheets.\n\n• C is correct. Securitization allows investors to tailor interest rate and credit risk exposures to suit their specific risk, return, and maturity needs.\n\n• A is correct. Securitization creates tradable securities with higher liquidity than that of the original, thereby making economies and financial markets more efficient, improving overall liquidity and reducing liquidity risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain benefits of securitization for issuers, investors, economies, and financial markets\nThe securitization process pools and transfers the ownership of cash flow generating assets, such as loans or receivables, from the original lender into a specially created legal entity. The pool of assets are the securitized assets, also called the reference portfolio or collateral. In turn, that legal entity issues securities backed by these pooled assets to investors and uses the cash flows to pay interest and repay the principal to investors. Securitization creates a direct link between investors and borrowers for many types of loans and receivables, and it provides benefits for issuers and investors as well as economies and financial markets. The steps of the securitization process are outlined in Exhibit 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "economies and financial markets. The steps of the securitization process are outlined in Exhibit 1.\n\n[Figure: Exhibit 1: The Securitization Process]\n [Figure: When an originator transfers assets to a Special Purpose Entity, the S P E issues Asset-Backed Securities to investors. This allows investors to participate in the cash flows generated by the transferred assets.] \n\nThere are several different types of securitized products. In order of increasing complexity, the following products are examples of ABS.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "securitized products. In order of increasing complexity, the following products are examples of ABS.\n\n• Covered bonds are the simplest securitization structure. The issuers, mainly European banks, create a specific pool of mortgage loans on the balance sheet of the bank and segregate it from other bank assets. This pool then serves as collateral (“cover”) for bonds issued by the bank. Should the issuing bank default on a covered bond issue, investors can use the collateral underlying the pool to receive payment. Covered bonds are not considered full securitizations because the underlying assets are not transferred to a separate independent SPE but rather remain on the issuing bank’s balance sheet. Moreover, covered bond investors receive payment directly from the bank and not from the cash flow generated by the specific pool of mortgage loans.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "directly from the bank and not from the cash flow generated by the specific pool of mortgage loans.\n\n• Pass-through securities are true securitizations: The specific pool of assets is removed from the balance sheet and transferred into a separate and independent legal entity. That legal entity then issues securities backed by these pooled assets. The investors in these securities receive the principal and interest payments from the assets (often loans) in the pool as they are “passed through” the legal entity. Pass-through securities pass through the payments proportionally across the different tranches and redistribute the payment risks to investors seeking differing levels of risk exposures. The payments investors receive vary and depend directly on the overall credit risk of the pool and payment patterns.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "estors receive vary and depend directly on the overall credit risk of the pool and payment patterns.\n\n• Bonds with structural enhancements enhance the predictability of payment patterns of pass-through securities by redistributing the cash flows in the pool across specified tranches according to a preset schedule. The set payment schedule mitigates the impact of unexpected changes in payment patterns, such as defaults, prepayments, or extended repayment periods. Additionally, tranches are subordinated with lower tranches assuming greater risks of defaults and changes in repayment patterns than higher tranches. They may further mitigate and redistribute the potential credit risk of a risky pool of securitized loans by adding various types of credit enhancements to further reduce the risk investors are exposed to.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "by adding various types of credit enhancements to further reduce the risk investors are exposed to.\n\n• Mortgage-backed securities (MBS) are ABS backed by a pool of mortgages. A distinction is sometimes made between MBS and ABS backed by non-mortgage assets. This distinction is common in the United States and is shown in Exhibit 2.\n\n[Figure: Exhibit 2: Pass-Through Securities]\n\n| Pass-Through Securities | Subgroup |\n| --- | --- |\n| Mortgage-backed securities | Residential Mortgage-Backed Securities (RMBS) Commercial Mortgage-Backed Securities (CMBS) Collateralized Mortgage Obligation (CMO) |\n| Non-Mortgage-backed securities | Collateralized Debt Obligation (CDO) Collateralized Loan Obligation (CLO) Collateralized Bond Obligation (CBO) Collateralized Debt Obligation Squared (CDO Squared) |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "on (CLO) Collateralized Bond Obligation (CBO) Collateralized Debt Obligation Squared (CDO Squared) |\n\n[Figure: Exhibit 3: Securitization Structure and Tranche Cash Flows]\n [Figure: A financial structure commonly seen in the world of securitization and structured finance, often used in the issuance of bonds.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "y seen in the world of securitization and structured finance, often used in the issuance of bonds.]\n\nExpand / Collapse Extended DescriptionOverall, this financial structure allows for the creation of bonds with varying levels of risk and return, making them attractive to a wide range of investors. It is a common technique used in securitization to sell assets in a way which meets the needs of different investors.Subordination, or tranching, in the securitization transaction involves creating more than one bond class or tranche, and the bond classes differ in how they receive cash flows from the underlying pool of assets. The bond classes are classified as senior bond classes or subordinated bond classes, and this structure is also referred to as a senior/subordinated structure as seen in Exhibit 3. The subordinated bond classes are sometimes called “non-senior bond classes” or “junior bond classes.” Since all investors in a securitization are paid from the same underlying cash flow pool, the tranching dictates the order of payments made to investors and the order in which losses are absorbed by the investors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "Traditionally, banks underwrite loans to allow borrowers to finance various purchases and direct investments. These bank loans, which typically remain on the balance sheet of the bank until the loans are fully repaid, are relatively illiquid.",
+    "sectionPath": "Learning Outcome > 2.1. Benefits to Issuers",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "y remain on the balance sheet of the bank until the loans are fully repaid, are relatively illiquid.\n\nBanks act as the intermediary between borrowers and investors. If they can separate loan origination from loan financing, they can improve their profitability, earning origination fees and reducing capital requirements for loans that are sold to investors, as shown in Exhibit 4. As we learned in the example on asset-backed commercial paper (ABCP) in an earlier learning module, by removing assets and lending risks from their balance sheet, banks sell illiquid assets and operate more efficiently on a risk-adjusted basis. Selling assets also generates fee income. Ultimately, securitization enables banks to expand lending origination beyond their balance sheets.",
+    "sectionPath": "Learning Outcome > 2.1. Benefits to Issuers",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "Ultimately, securitization enables banks to expand lending origination beyond their balance sheets.\n\n[Figure: Exhibit 4: Banks and Securitization]\n [Figure: An illustration of how a bank can transfer its credit risk and liquidity risk to an S P E, which then issues Asset-Backed Securities to investors. The bank can use the cash received from the S P E to make new loans or reduce its funding costs.]",
+    "sectionPath": "Learning Outcome > 2.1. Benefits to Issuers",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": ". The bank can use the cash received from the S P E to make new loans or reduce its funding costs.]\n\nExpand / Collapse Extended DescriptionA common financial arrangement known as a securitization process is a way for banks to convert their illiquid loans into tradable securities that can be sold to investors. Therefore they free up capital for further lending. It is a financial technique used to manage risk and liquidity and is common in various lending sectors.Without ABS as an investment instrument, investors wanting to gain exposure to private debts would have to directly underwrite loans, hold some combination of bank debt and common equity, or purchase loans from bank outright. Direct debt underwriting requires specialized skills in credit evaluation, origination, underwriting, and servicing, and one has to assume the operational costs and business risks of banking. ABS investment breaks down the wide range of skills and risks and redistributes them to appropriate parties.",
+    "sectionPath": "Learning Outcome > 2.1. Benefits to Issuers",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "Securitization provides a direct conduit between borrowers and investors, allowing investors to tailor interest rate and credit risk exposures to suit their specific risk, return, and maturity needs. Securitization transactions allow issuers to design risk–return characteristics to satisfy the risk tolerance of investors.\n\nAlthough few institutional or individual investors have the specialized resources and expertise needed to originate, monitor, and collect the payments from the underlying loans and receivables, many can invest in securities backed by such loans or receivables. The ABS that are created by pooling these loans and receivables have characteristics similar to those of a standard bond.",
+    "sectionPath": "Learning Outcome > 2.2. Benefits to Investors",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "ted by pooling these loans and receivables have characteristics similar to those of a standard bond.\n\nFor example, a pension fund with a long-term horizon can use securitized debt to achieve higher returns, match asset maturities to anticipated liability payout dates, and increase diversity in its asset pool while maintaining the option to adjust holdings quickly and cost-effectively. Thus, holding securitized debt helps pension fund investors increase exposure to the risk–return characteristics of a wider range of underlying assets.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.2. Benefits to Investors",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "Pawas Singhvi, an investment manager for a defined benefit pension fund at a large manufacturer, is discussing investment options and expectations with a new associate, Kevin Epstein. Epstein asks why Singhvi holds a significant portion of fund assets in securitized debt. Singhvi explains that a number of parameters and expectations influence the investments selected for the pension fund, starting with asset and income diversification. The fund seeks safe, diversified assets and income streams, which offer low risk. Anticipated pension payments or outflows from the fund drive the need for liquid and stable investments, which mature or can be sold easily to match the timing of required cash outflows. Any fund investments must be highly rated.",
+    "sectionPath": "Learning Outcome > 2.2. Benefits to Investors > Benefits of Securitized Debt for Long-term Investors",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "old easily to match the timing of required cash outflows. Any fund investments must be highly rated.\n\nBecause pension payouts take place over many years into the future, pension assets must be invested long-term, too. And the fund’s assets must grow over time in order to produce promised pension payments at the levels required in the future. While public, government-issued debt is highly rated and typically safe, it alone may not produce sufficient returns to meet future obligations. By contrast, holding investment-grade, publicly traded, securitized debt, which can be traded, allows us to garner higher returns and to respond quickly to changes in market sentiment, risk sensitivity, or funding needs at low transaction costs.",
+    "sectionPath": "Learning Outcome > 2.2. Benefits to Investors > Benefits of Securitized Debt for Long-term Investors",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "Securitization creates tradable securities with higher liquidity than that of the original loans on the bank’s balance sheet, and trading securities in the secondary market allows investors to determine equilibrium prices—thereby making financial markets more efficient. Securitization also improves overall liquidity in the financial system and reduces liquidity risk.\n\nAn important benefit of securitization is that it provides an alternative means of funding business operations beyond traditional financing tools, such as bonds, preferred equity, and common equity. Companies can use securitization to reduce their funding costs by pooling securitizable assets (often receivables and loans), which increases their return on capital versus borrowing though traditional financing methods.",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "ans), which increases their return on capital versus borrowing though traditional financing methods.\n\nSecuritization is beneficial to financial markets. Corporate issuers can facilitate the process of selling their products by extending credit to their customers, usually through their financing subsidiary. These subsidiaries specialize in financing and leasing and often issue much of the corporation's consolidated debt, selling receivables either to a bank or directly to an SPE. The company can then securitize these loans, receiving cash from the SPE that then sells them to investors. A company can use these proceeds to fund financing for new customers and sell even more of their product. If the company instead kept these loans to customers on their own balance sheet, they would have to issue additional debt. That would increase their leverage, increase their overall financing and funding costs, and reduce their credit quality. Securitizing loans for their products allows companies to directly tap the financial markets and move loans off their balance sheet. They can thus capture the benefits of a cheaper source of funding without reducing the company’s overall credit quality.",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "e the benefits of a cheaper source of funding without reducing the company’s overall credit quality.\n\nSecuritizations may involve any number of revenue-generating assets owned by companies from a variety of industries. Securitization provides efficiencies to the entire system, benefiting many parties. Manufacturers are able to outsource debt servicing, consumers benefit from reduced costs, and investors benefit from diversified investment opportunities. The following are some interesting examples of securitizations.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "Notes securitized by music royalties and licensing agreements (which allow places such as restaurants or retail stores to play popular music) have been issued. In 2019, the performing-rights company, SESAC, issued securitized bonds backed by its music royalties and licensing agreements with more than 30,000 artists, including Adele, Bob Dylan, Kesha, Gabriel Mann, and R.E.M. The largest piece of the securitization was a fixed-rate note, worth $530 million with a weighted average life of 6.7 years. The note offered a yield of 5.25%. The smaller portion of the deal was a floating-rate note, worth $30 million with a weighted average life of 4.9 years, which was not publicly offered. This type of offering is known as a “whole-business securitization.” This type of bond usually is backed by such assets as restaurant franchise agreements or other unusual assets and typically pays higher rates than more traditional ABS tied to consumer debt.",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets > Examples of Securitizations",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "ther unusual assets and typically pays higher rates than more traditional ABS tied to consumer debt.\n\nIn 2021, Yum! Brands, the parent company of such fast-food chains as KFC, Pizza Hut, and Taco Bell, issued USD2.3 billion in notes securitized by cash flows from franchised Taco Bell locations through a special purpose subsidiary, Taco Bell Funding.",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets > Examples of Securitizations",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "h flows from franchised Taco Bell locations through a special purpose subsidiary, Taco Bell Funding.\n\nAlthough securitization brings many benefits to economies, it is not without risks. Broadly, these risks fall into two categories: risks that relate primarily to the timing of the ABS’s cash flows, such as contraction risk and extension risk, and risks related to the inherent credit risk of the loans and receivables backing the ABS. Later modules will address how securitization structures reduce these risks. Some of these risks are widely attributed to have precipitated the turmoil in financial markets during 2007–2009.\n\n[Figure: Question Set]\n\n• Identify three benefits of securitization to issuers of ABS.\n\nSolution",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets > Examples of Securitizations",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "9.\n\n[Figure: Question Set]\n\n• Identify three benefits of securitization to issuers of ABS.\n\nSolution\n\n• By removing assets and lending risks from their balance sheet, banks can sell illiquid assets and operate more efficiently on a risk-adjusted basis.\n\n• Selling assets also generates fee income.\n\n• Ultimately, securitization enables banks to expand lending origination beyond their balance sheets.\n\n• Identify two benefits of securitization to investors.\n\nSolution\n\n• Securitization allows investors to tailor interest rate and credit risk exposures to suit their specific risk, return, and maturity needs.\n\n• Securitization allows investors to gain exposure to a wider range of imperfectly correlated assets to build more efficient and diversified portfolios.",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets > Examples of Securitizations",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "o a wider range of imperfectly correlated assets to build more efficient and diversified portfolios.\n\n• Matching asset maturities to anticipated liability payout dates and increasing diversity in an asset pool while maintaining the option to adjust holdings quickly and cost-effectively is most likely a benefit to:\n\n• issuers.\n\n• investors.\n\n• economies and financial markets.\n\nSolution",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets > Examples of Securitizations",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "is most likely a benefit to:\n\n• issuers.\n\n• investors.\n\n• economies and financial markets.\n\nSolution\n\nThe correct answer is B. Matching asset maturities to anticipated liability payout dates and increasing diversity in an asset pool while maintaining the option to adjust holdings quickly and cost-effectively is most likely a benefit to investors. For example, a pension fund with a long-term horizon can use securitized debt gains to achieve higher returns, match asset maturities to anticipated liability payout dates, and increase diversity in its asset pool while maintaining the option to adjust holdings quickly and cost-effectively.",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets > Examples of Securitizations",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "sity in its asset pool while maintaining the option to adjust holdings quickly and cost-effectively.\n\n• Determine if the following events associated with an ABS are more likely to result in a benefit or a risk and identify for whom (issuers, investors, financial markets):\n\n| Event | Benefit or Risk | For Whom |\n| --- | --- | --- |\n| A. Change in the timing of the cash flows |  |  |\n| B. Change in the credit worthiness of the associated ABS loans |  |  |\n| C. Selling illiquid assets |  |  |\n| D. Securitizing assets |  |  |\nSolution",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets > Examples of Securitizations",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "ted ABS loans |  |  |\n| C. Selling illiquid assets |  |  |\n| D. Securitizing assets |  |  |\nSolution\n\n| Event | Benefit or Risk | For Whom |\n| --- | --- | --- |\n| A. Change in the timing of the cash flows | Risk | Investors – Prepayment risk, the uncertainty that cash flows will differ from the schedule set forth in the initial loan agreement, can result either when interest rates decline and borrowers pay off part or all of their loans early or when borrowers experience financial duress and slow down their loan payments. |\n| B. Change in the credit worthiness of the associated ABS loans | Risk | Investors – If the borrowers default on their loans, then the SPE may not be able to make cash payments to the security holders. On the other hand, if the borrowers’ credit worthiness improves, there is no direct benefit to the investors. |\n| C. Selling illiquid assets | Benefit | Issuer |\n| D. Securitizing assets | Benefit | Issuer, Investors Financial Markets |",
+    "sectionPath": "Learning Outcome > 2.3. Benefits to Economies and Financial Markets > Examples of Securitizations",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe securitization, including the parties and the roles they play\nSecuritization requires that several legal and regulatory conditions are satisfied and involves multiple parties to facilitate the transaction and ensure that these conditions are met. This section describes a typical securitization process, the parties, and their roles.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "Let’s revisit Bright Wheel Automotive (BRWA), the hypothetical car manufacturer introduced earlier. BRWA’s financing company subsidiary provides loans to BRWA customers with the vehicles serving as collateral. These fixed-rate loans represent an asset to the company with maturities averaging four years. They are fully amortizing with the principal repaid in 48 monthly payments (12 months × 4 years). The borrowers make equal payments each month consisting of interest payment and principal repayment, as shown in Exhibit 5.\n\n[Figure: Exhibit 5: Bright Wheel Automotive Securitization]\n [Figure: The relationship between the initial amount borrowed or invested (principal) and the additional amount paid or earned over time (interest).]",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "nt borrowed or invested (principal) and the additional amount paid or earned over time (interest).]\n\nExpand / Collapse Extended DescriptionAn investor lends money (the principal) to a borrower, typically a corporation or government, in exchange for periodic interest payments and the return of the principal at the bond's maturity.. Investors receive a combination of interest and principal payments over time until the bond matures, at which point they receive the full face value of the bond.BRWA’s financing subsidiary decides whether to extend credit to customers, and it also services the loans. Loan servicing refers to administering any aspect of a loan, including collecting payments from borrowers, notifying borrowers who may be delinquent, and recovering and disposing of a vehicle if the borrower does not make the payments as scheduled. If a customer defaults, BRWA can seize the car and sell it to recoup the remaining principal on the loan. The role of the servicer can vary: In this example, the issuer continues to service the loan, but at other times, the servicing may be provided by another entity.",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "continues to service the loan, but at other times, the servicing may be provided by another entity.\n\nThe following is an illustration of how these loans can be securitized. In this simplified example, the costs and fees associated with the securitization are ignored. Exhibit 6 shows a summary of the terms for a securitization transaction where BRWA sold car loans to a hypothetical SPE named Car Loan Trust (CLT), which then uses the loans as collateral for ABS it issues.\n\n[Figure: Exhibit 6: Notes Issued by Car Loan Trust Collateralized by Car Loans – Brief Summary\n                  of Terms]",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "tes Issued by Car Loan Trust Collateralized by Car Loans – Brief Summary\n                  of Terms]\n\n| Four-Year Asset-Backed Notes — Car Loan Trust |\n| --- |\n| Issuer: | Car Loan Trust (CLT), a special purpose entity. |\n| Underlying Assets/Collateral: | Portfolio of loans by which new cars and vehicles are financed. |\n| Description: | Car finance receivables originated by Bright Wheel Automotive (BRWA), sold by BRWA to CLT, purchased by CLT, and fully transferred from BRWA to CLT.There are 45,000 loans in the outstanding pool, with an average balance of EUR22,222. |\n| Outstanding Principal Balance of the Pool: | EUR1,000 million |\n| Settlement Date: | [T + 3 Business Days] |\n| Maturity Date: | [Four Years from Settlement Date] |\n| Security: | The Notes are secured obligations of CLT. |\n| Business Days: | Frankfurt. |\nAssume that BRWA wants to raise EUR1,000 million and faces two choices. One is to issue a four-year corporate bond; the other is to issue an ABS backed by the car loans. BRWA seeks to achieve the lowest possible interest rate relative to its benchmark interest rate, where the difference is the credit spread.",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "le interest rate relative to its benchmark interest rate, where the difference is the credit spread.\n\nUnlike banks and finance companies, car manufacturers are more capital-intensive. Tying up capital on their balance sheet to finance car purchases may be a suboptimal use of their capital. Selling off loans frees up capital and recognizes profits that can finance the core business.",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "pital. Selling off loans frees up capital and recognizes profits that can finance the core business.\n\nFirst, BRWA sets up a separate legal entity called Car Loan Trust (CLT), a special purpose entity (SPE), sometimes also called a special purpose vehicle (SPV) or a special purpose company, to which it sells the EUR1,000 million worth of car loans. CLT, a legally independent and bankruptcy-remote entity from BRWA, acquires these loans from BRWA and becomes the ultimate owner of the loans. The separate legal entity structure ensures that if BRWA, the originator of the loans, files for bankruptcy, the loans backing the ABS that are issued by BRWA are secure within CLT, the SPE, and BRWA’s creditors cannot have any claim on them. Creating the required separate and bankruptcy-remote legal structures for the SPE and fully transferring the loans from the issuer to the SPE can be a complicated process that varies across jurisdictions.",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "the loans from the issuer to the SPE can be a complicated process that varies across jurisdictions.\n\nExhibit 7 reflects BRWA’s business: (1) selling cars financed by loans, (2) BRWA sells to CLT EUR1,000 million worth of car loans, and (3) BRWA receives from CLT EUR1,000 million in cash.\n\n[Figure: Exhibit 7: Setting up the Securitized Pool]\n [Figure: Initial stages of a financial process that is often used in securitization, where loans are bundled together and transformed into tradable securities, allowing for the efficient allocation of capital and risk in the financial markets.]",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "le securities, allowing for the efficient allocation of capital and risk in the financial markets.]\n\nExpand / Collapse Extended DescriptionInitially, the originating firm sells vehicles and associated loans to customers. Then, the originating firm sells these loans to the Car Loan Trust, which subsequently makes cash payments to the originating firm. The Car Loan Trust, as the owner of these loans, will further leverage them to issue securities.Exhibit 8 shows how CLT then (4) issues and sells securities that are backed by the pool of securitized loans and (5) receives cash from investors. These securities are the ABS mentioned earlier with the EUR1,000 million in car loans representing the collateral.",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "es are the ABS mentioned earlier with the EUR1,000 million in car loans representing the collateral.\n\n[Figure: Exhibit 8: Issuing the ABS]\n [Figure: The Vehicles financed by loans are sold. Loans are issued and sold to a car loan trust. Investors buy loan-backed securities. Borrowers make cash payments. B R W A may be involved.]",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "rust. Investors buy loan-backed securities. Borrowers make cash payments. B R W A may be involved.]\n\nExhibit 9 shows (6) how the monthly payments made by BRWA’s customers, which include both interest payment and principal repayment, go to the special purpose entity CLT, which then (7) directs the agreed periodic cash payments to the investors in the ABS. Exhibit 9 also summarizes the full set of steps in a typical securitization. It shows the parts played by all parties, including the company wanting to securitize its assets, the issuer (SPE), as well as customers and investors.",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "the company wanting to securitize its assets, the issuer (SPE), as well as customers and investors.\n\n[Figure: Exhibit 9: Periodic Payments on the ABS]\n [Figure: In a process of car financing, customers who take out loans make periodic cash payments. These loans are then sold to a car loan trust, and investors can buy loan-backed securities. B R W A Corporation may be involved in this process.]",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "and investors can buy loan-backed securities. B R W A Corporation may be involved in this process.]\n\nExpand / Collapse Extended DescriptionA structured financial process in which car loans are bundled together to create A B S. These A B S represent a financial instrument that is sold to investors in exchange for cash. The cash flows from the car loans are used to make payments to both the originating firm (B R W A) and the investors, with the Car Loan Trust serving as the intermediary in this process.",
+    "sectionPath": "Learning Outcome > 3.1. An Example of a Securitization",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "The three main parties to a securitization are:\n\n• the seller of the collateral, sometimes called the depositor (BRWA in our example);\n\n• the SPE that purchases the loans or receivables and uses them as collateral to issue the ABS, CLT in our example (the SPE is often referred to as the issuer in the prospectus because it is the entity that issues the securities); and\n\n• the servicer of the loans (BRWA’s financing subsidiary in our example).\n\nOther parties, such as independent accountants, lawyers/attorneys, trustees, underwriters, rating agencies, and sometimes financial guarantors, are also involved in these transactions. Since these parties are different from the seller of the collateral, they are referred to as third parties to the securitization.",
+    "sectionPath": "Learning Outcome > 3.2. Parties to a Securitization",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "rent from the seller of the collateral, they are referred to as third parties to the securitization.\n\nBesides the standard bond indenture and its covenants, two additional legal documents play an important role in the securitization process. One is the purchase agreement between the seller of the collateral (the original lender) and the SPE, which outlines the representations and warranties that the seller makes about the assets sold. These representations and warranties assure investors about the quality of the assets, an important consideration when assessing the risks associated with the ABS. The other is the prospectus, which describes the structure of the securitization, including the priority and amount of payments to be made to the servicer, administrators, and the ABS holders, as well as the credit enhancements used in the securitization.",
+    "sectionPath": "Learning Outcome > 3.2. Parties to a Securitization",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "administrators, and the ABS holders, as well as the credit enhancements used in the securitization.\n\nA trustee or trustee agent is known as a “disinterested trustee” and is typically a financial institution that safeguards the assets after they have been sold to the SPE, holds the funds due to the ABS holders until they are paid, and provides periodic cash flow reports to ABS holders as agreed to in the terms of the prospectus. These reports are the only source of information for investors to update the credit standing of the ABS.",
+    "sectionPath": "Learning Outcome > 3.2. Parties to a Securitization",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "The legal protection the SPE creates for the originator or issuer and the investors in an ABS transaction plays a pivotal role in securitization. Without an SPE, securitizations would not be possible. Securitization can be a cheaper way to raise funds than a corporate bond issue secured by the same collateral because the SPE is not affected by the bankruptcy of the seller of the collateral.",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "e same collateral because the SPE is not affected by the bankruptcy of the seller of the collateral.\n\nIn a securitization, the courts in most jurisdictions have no discretion to change seniority because the bankruptcy of the originating company does not affect the SPE. Hence removing assets from the balance sheet into an SPE is an important decoupling of the credit risk of the entity needing funds from the SPE and the bond classes issued by it. This explains why the SPE is structured as a bankruptcy-remote entity and why the legal separation from the issuer and the SPE is critical.",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "as a bankruptcy-remote entity and why the legal separation from the issuer and the SPE is critical.\n\nThe only credit risk that the investors face is the risk that the borrowers whose loans are included in the SPE default on their loans. The SPE’s ability to make cash payments to the security holders remains intact if the borrowers make the interest payments and/or the principal repayments on their loans.",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "s intact if the borrowers make the interest payments and/or the principal repayments on their loans.\n\nIn many countries, the creditors are protected in the recognition of the securitization as a true sale, where all rights of the lender are irrevocably, unqualifiedly, and fully transferred to the SPE according to the laws of the jurisdiction. The SPE has full legal ownership of the securitized assets, which are de-recognized from the seller’s balance sheet. Note that it is possible that transfers made to bankruptcy-remote vehicles, such as an SPE, can be challenged as fraudulent transactions or conveyances in court and if so determined, potentially unwound.",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "lenged as fraudulent transactions or conveyances in court and if so determined, potentially unwound.\n\nIt is also important to note that not all countries have the same legal framework. Impediments with respect to ABS issuance have arisen in some countries where the concept of trust law is less well developed. Thus, investors should evaluate the legal considerations that apply in the jurisdictions where they purchase ABS.\n\n[Figure: Question Set]\nQuestions 1 to 4 are based on the following example:",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "here they purchase ABS.\n\n[Figure: Question Set]\nQuestions 1 to 4 are based on the following example:\n\nAhbaling Industries (Ahbaling), a manufacturer of industrial machine tools based in Johor, Malaysia, has SGD500 million of corporate bonds outstanding. These bonds have a credit rating below investment grade. Ahbaling has SGD400 million of receivables on its balance sheet that it would like to securitize. The receivables represent payments Ahbaling expects to receive for machine tools it has sold to various customers in Europe. Ahbaling’s finance subsidiary sells the receivables to Ahbaling Trust, an SPE. Ahbaling Trust then issues ABS, backed by the pool of receivables, with the following structure:",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "PE. Ahbaling Trust then issues ABS, backed by the pool of receivables, with the following structure:\n\n| Bond Class | Par Value (SGD millions) |\n| --- | --- |\n| A (senior) | 280 |\n| B (subordinated) | 60 |\n| C (subordinated) | 60 |\n| Total | 400 |\n\n• Identify the correct order for the following steps related to securitizing receivables of Ahbaling Industries:\n\n|  | A. Investors buy securities based on their preferred level of risk and return. |\n| --- | --- |\n|  | B. Ahbaling pools SGD400 million in receivables. |\n|  | C. Ahbaling sells machine tools on credit. |\n|  | D. ABS are issued. |\n|  | E. Segregated receivables are sold to Ahbaling Trust. |\nSolution",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "t. |\n|  | D. ABS are issued. |\n|  | E. Segregated receivables are sold to Ahbaling Trust. |\nSolution\n\n| Step 1 | C. Ahbaling sells machine tools on credit. |\n| --- | --- |\n| Step 2 | B. Ahbaling pools SGD400 million in receivables. |\n| Step 3 | E. Segregated receivables are sold to Ahbaling Trust. |\n| Step 4 | D. ABS are issued. |\n| Step 5 | A. Investors buy securities with their preferred level of risk and return. |\n\n• If Ahbaling Industries issues SGD400 million in corporate bonds one year from now:\n\n• the new bonds will be senior to the ABS.\n\n• the ABS will be senior to the new bonds.\n\n• seniority will not apply between the new bonds and the ABS.\n\nSolution",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "be senior to the new bonds.\n\n• seniority will not apply between the new bonds and the ABS.\n\nSolution\n\nThe correct answer is C. Since the new bonds are issued by Ahbaling Industries and the ABS are issued by Ahbaling Trust, two distinct entities, seniority will not apply.\n\n• Investors considering the purchase of the ABS bonds will rely most on:\n\n• the financial health of Ahbaling Trust.\n\n• the financial health of Ahbaling Industries.\n\n• the default risk associated with collecting payments from Ahbaling customers.\n\nSolution",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "dustries.\n\n• the default risk associated with collecting payments from Ahbaling customers.\n\nSolution\n\nThe correct answer is C. As long as Ahbaling’s customers make the interest payments and/or principal repayments on their loans, Ahbaling Trust will be able to make cash payments to the ABS investors. The legal implication of setting up Ahbaling Trust is that investors contemplating the purchase of any ABS backed by the cash flows from the pool of Ahbaling receivables will evaluate the default risk associated with collecting the payments from the machine tool customers. The credit quality and default risk of Ahbaling Industries are no longer directly relevant.",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "stomers. The credit quality and default risk of Ahbaling Industries are no longer directly relevant.\n\n• Identify the most important reason why the ABS issued by Ahbaling Trust offers a lower interest rate than the existing Ahbaling Industries corporate bonds outstanding.\n\n• Ahbaling Industries’ existing bonds are rated below investment grade.\n\n• Ahbaling Trust would not be affected if Ahbaling Industries files for bankruptcy.\n\n• The ABS issued by Ahbaling Trust are secured by collateral, the receivables purchased from Ahbaling Industries.\n\nSolution",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  },
+  {
+    "text": "aling Trust are secured by collateral, the receivables purchased from Ahbaling Industries.\n\nSolution\n\nThe correct answer is C. A secured bond is secured by collateral and is considered less risky than an unsecured bond without collateral backing, and accordingly, has a lower credit spread than an unsecured bond. A is incorrect because the credit rating on Ahbaling Industries’ existing bonds does not dictate the interest rate on the ABS issued by Ahbaling Trust. B is incorrect because even though Ahbaling Trust, as a separate legal entity, would not be affected if Ahbaling Industries files for bankruptcy, this is not the most important reason that the ABS require a lower interest rate.",
+    "sectionPath": "Learning Outcome > 3.3. The Role of the SPE",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization"
+  }
+]

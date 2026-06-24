@@ -1,0 +1,677 @@
+[
+  {
+    "text": "Investment decisions are made under uncertainty about the future direction of the economy, issuers, companies, and prices. This learning module presents probability tools that address many real-world problems involving uncertainty and applies to a variety of investment management applications.\n\nLesson 1 introduces the calculation of the expected value, variance, and standard deviation for a random variable. These are essential quantitative concepts in investment management. Lesson 2 introduces probability trees that help in visualizing the conditional expectations and the total probabilities for expected value.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "hat help in visualizing the conditional expectations and the total probabilities for expected value.\n\nWhen making investment decisions, analysts often rely on perspectives, which may be influenced by subsequent observations. Lesson 3 introduces Bayes’ formula, a rational method to adjust probabilities with the arrival of new information. This method has wide business and investment applications.\n\n[Figure: Learning Module Overview]\n\n• The expected value of a random variable is a probability-weighted average of the possible outcomes of the random variable. For a random variable X, the expected value of X is denoted E(X).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "e outcomes of the random variable. For a random variable X, the expected value of X is denoted E(X).\n\n• The variance of a random variable is the expected value (the probability-weighted average) of squared deviations from the random variable’s expected value E(X): σ2(X) = E{[X − E(X)]2}, where σ2(X) stands for the variance of X.\n\n• Standard deviation is the positive square root of variance. Standard deviation measures dispersion (as does variance), but it is measured in the same units as the variable.\n\n• A probability tree is a means of illustrating the results of two or more independent events.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "ble.\n\n• A probability tree is a means of illustrating the results of two or more independent events.\n\n• A probability of an event given (conditioned on) another event is a conditional probability. The probability of an event A given an event B is denoted P(A | B), and P(A | B) = P(AB)/P(B), P(B) ≠ 0.\n\n• According to the total probability rule, if S1, S2, …, Sn are mutually exclusive and exhaustive scenarios or events, then P(A) = P(A | S1)P(S1) + P(A | S2)P(S2) + … + P(A | Sn)P(Sn).\n\n• Conditional expected value is E(X | S) = P(X1 | S)X1 + P(X2 | S)X2 + … + P(Xn | S)Xn and has an associated conditional variance and conditional standard deviation.\n\n• Bayes’ formula is a method used to update probabilities based on new information.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "dard deviation.\n\n• Bayes’ formula is a method used to update probabilities based on new information.\n\n• Bayes’ formula is expressed as follows: Updated probability of event given the new information = [(Probability of the new information given event)/(Unconditional probability of the new information)] × Prior probability of event.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate expected values, variances, and standard deviations and demonstrate their application to investment problems\nThe expected value of a random variable is an essential quantitative concept in investments. Investors continually make use of expected values—in estimating the rewards of alternative investments, in forecasting earnings per share (EPS) and other corporate financial variables and ratios, and in assessing any other factor that may affect their financial position. The expected value of a random variable is the probability-weighted average of the possible outcomes of the random variable. For a random variable X, the expected value of X is denoted E(X).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 5,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "e outcomes of the random variable. For a random variable X, the expected value of X is denoted E(X).\n\nExpected value (e.g., expected stock return) looks either to the future, as a forecast, or to the “true” value of the mean (the population mean). We should distinguish expected value from the concepts of historical or sample mean. The sample mean also summarizes in a single number a central value. However, the sample mean presents a central value for a particular set of observations as an equally weighted average of those observations. In sum, the contrast is forecast versus historical, or population versus sample.\n\nAn equation that summarizes the calculation of the expected value for a discrete random variable X is as follows:\n\nEquation 1",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "s the calculation of the expected value for a discrete random variable X is as follows:\n\nEquation 1\n\n $E (X) = P (X_1) X_1 + P (X_2) X_2 + … + P (X_n) X_n = ∑_i = 1^n P (X_i) X_i$  ,\n\nwhere Xi is one of n possible outcomes of the discrete random variable X.\n\nThe expected value is our forecast. Because we are discussing random quantities, we cannot count on an individual forecast being realized (although we hope that, on average, forecasts will be accurate). It is important, as a result, to measure the risk we face. Variance and standard deviation measure the dispersion of outcomes around the expected value or forecast.\n\nThe variance of a random variable is the expected value (the probability-weighted average) of squared deviations from the random variable’s expected value:\n\nEquation 2",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "lity-weighted average) of squared deviations from the random variable’s expected value:\n\nEquation 2\n\n $σ^2 (X) = E [X - E (X)]^2$  .\n\nThe two notations for variance are σ2(X) and Var(X).\n\nVariance is a number greater than or equal to 0 because it is the sum of squared terms. If variance is 0, there is no dispersion or risk. The outcome is certain, and the quantity X is not random at all. Variance greater than 0 indicates dispersion of outcomes. Increasing variance indicates increasing dispersion, all else being equal.\n\nThe following equation summarizes the calculation of variance:\n\nEquation 3 \n\n $[(σ^2 (X) = P (X_1) [X_1 − E (X)]^2 + P (X_2) [X_2 − E (X)]^2); (+ … + P (X_n) [X_n − E (X)]^2 = ∑_i = 1^n P (X_i) [X_i − E (X)]^2)]$  ,",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "+ P (X_2) [X_2 − E (X)]^2); (+ … + P (X_n) [X_n − E (X)]^2 = ∑_i = 1^n P (X_i) [X_i − E (X)]^2)]$  ,\n\nwhere Xi is one of n possible outcomes of the discrete random variable X.\n\nVariance of X is a quantity in the squared units of X. For example, if the random variable is return in percent, variance of return is in units of percent squared. Standard deviation is easier to interpret than variance because it is in the same units as the random variable.Standard deviation is the square root of variance. If the random variable is return in percent, standard deviation of return is also in units of percent. In the following examples, when the variance of returns is stated as a percent or amount of money, to conserve space, we may suppress showing the unit squared.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "stated as a percent or amount of money, to conserve space, we may suppress showing the unit squared.\n\nThe best way to become familiar with these concepts is to work examples.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "As part of your work as a banking industry analyst, you build models for forecasting earnings per share of the banks you cover. Today you are studying BankCorp. In Exhibit 1, you have recorded a probability distribution for BankCorp’s EPS for the current fiscal year.\n\n[Figure: Exhibit 1: Probability Distribution for BankCorp’s EPS]\n\n| Probability | EPS (USD) |\n| --- | --- |\n| 0.15 | 2.60 |\n| 0.45 | 2.45 |\n| 0.24 | 2.20 |\n| 0.16 | 2.00 |\n| 1.00 |  |\n\n• What is the expected value of BankCorp’s EPS for the current fiscal year?\n\nSolution:\n\nFollowing the definition of expected value, list each outcome, weight it by its probability, and sum the terms.\n\nE(EPS) = 0.15(USD2.60) + 0.45(USD 2.45) + 0.24(USD 2.20) + 0.16(USD 2.00) = USD2.3405\n\nThe expected value of EPS is USD2.34.",
+    "sectionPath": "Learning Outcome > BankCorp’s Earnings per Share, Part 1",
+    "chunkIndex": 11,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "0.45(USD 2.45) + 0.24(USD 2.20) + 0.16(USD 2.00) = USD2.3405\n\nThe expected value of EPS is USD2.34.\n\n• Using the probability distribution of EPS from Exhibit 1, you want to measure the dispersion around your forecast. What are the variance and standard deviation of BankCorp’s EPS for the current fiscal year? \n\nSolution:\n\nThe order of calculation is always expected value, then variance, and then standard deviation. Expected value has already been calculated. Following the previous definition of variance, calculate the deviation of each outcome from the mean or expected value, square each deviation, weight (multiply) each squared deviation by its probability of occurrence, and then sum these terms.",
+    "sectionPath": "Learning Outcome > BankCorp’s Earnings per Share, Part 1",
+    "chunkIndex": 12,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "weight (multiply) each squared deviation by its probability of occurrence, and then sum these terms.\n\n $[(σ^2 (EPS) = P (2.60) [2.60 − E (EPS)]^2 + P (2.45) [2.45 − E (EPS)]^2); (+ P (2.20) [2.20 − E (EPS)]^2 + P (2.00) [2.00 − E (EPS)]^2); (= 0.15 (2.60 − 2.34)^2 + 0.45 (2.45 − 2.34)^2); (+ 0.24 (2.20 − 2.34)^2 + 0.16 (2.00 − 2.34)^2); (= 0.01014 + 0.005445 + 0.004704 + 0.018496 = 0.038785)]$ \n\nStandard deviation is the positive square root of 0.038785:\n\nσ(EPS) = 0.0387851/2 = 0.196939, or approximately 0.20.",
+    "sectionPath": "Learning Outcome > BankCorp’s Earnings per Share, Part 1",
+    "chunkIndex": 13,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ formulate an investment problem as a probability tree and explain the use of conditional expectations in investment application\nIn investments, we make use of any relevant information available in making our forecasts. When we refine our expectations or forecasts, we are typically updating them based on new information or events; in these cases, we are using conditional expected values. The expected value of a random variable X given an event or scenario S is denoted E(X | S). Suppose the random variable X can take on any one of n distinct outcomes X1, X2, …, Xn (these outcomes form a set of mutually exclusive and exhaustive events). The expected value of X conditional on S is the first outcome, X1, times the probability of the first outcome given S, P(X1 | S), plus the second outcome, X2, times the probability of the second outcome given S, P(X2 | S), and so forth, as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "tcome, X2, times the probability of the second outcome given S, P(X2 | S), and so forth, as follows:\n\nEquation 4 \n\nE(X | S) = P(X1 | S)X1 + P(X2 | S)X2 + … + P(Xn | S)Xn.\n\nWe will illustrate this equation shortly.\n\nParallel to the total probability rule for stating unconditional probabilities in terms of conditional probabilities, there is a principle for stating (unconditional) expected values in terms of conditional expected values. This principle is the total probability rule for expected value.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "The formula follows:\n\nEquation 5 \n\nE(X) = E(X | S)P(S) + E(X | SC)P(SC),\n\nwhere SC is the “complement of S,” which means event or scenario “S” does not occur.\n\nEquation 6 \n\nE(X) = E(X | S1)P(S1) + E(X | S2)P(S2) + … + E(X | Sn)P(Sn),\n\nwhere S1, S2, …, Sn are mutually exclusive and exhaustive scenarios or events.\n\nThe general case, Equation 6, states that the expected value of X equals the expected value of X given Scenario 1, E(X | S1), times the probability of Scenario 1, P(S1), plus the expected value of X given Scenario 2, E(X | S2), times the probability of Scenario 2, P(S2), and so forth.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value",
+    "chunkIndex": 17,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "ed value of X given Scenario 2, E(X | S2), times the probability of Scenario 2, P(S2), and so forth.\n\nTo use this principle, we formulate mutually exclusive and exhaustive scenarios that are useful for understanding the outcomes of the random variable. This approach was employed in developing the probability distribution of BankCorp’s EPS in Example 1, as we now discuss.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value",
+    "chunkIndex": 18,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "The earnings of BankCorp are interest rate sensitive, benefiting from a declining interest rate environment. Suppose there is a 0.60 probability that BankCorp will operate in a declining interest rate environment in the current fiscal year and a 0.40 probability that it will operate in a stable interest rate environment (assessing the chance of an increasing interest rate environment as negligible). If a declining interest rate environment occurs, the probability that EPS will be USD2.60 is estimated at 0.25, and the probability that EPS will be USD2.45 is estimated at 0.75. Note that 0.60, the probability of declining interest rate environment, times 0.25, the probability of USD2.60 EPS given a declining interest rate environment, equals 0.15, the (unconditional) probability of USD2.60 given in the table in Exhibit 1. The probabilities are consistent. Also, 0.60(0.75) = 0.45, the probability of USD2.45 EPS given in Exhibit 1. The probability tree diagram in Exhibit 2 shows the rest of the analysis.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 2",
+    "chunkIndex": 19,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "45 EPS given in Exhibit 1. The probability tree diagram in Exhibit 2 shows the rest of the analysis.\n\n[Figure: Exhibit 2: BankCorp’s Forecasted EPS]\n [Figure: A scenario involving a company's earnings per share (E P S) and the probability of different outcomes based on changing interest rates.] \n\nA declining interest rate environment points us to the node of the tree that branches off into outcomes of USD2.60 and USD2.45. We can find expected EPS given a declining interest rate environment as follows, using Equation 6:\n\nE(EPS | declining interest rate environment) = 0.25(USD2.60) + 0.75(USD2.45)\n\n= USD2.4875\n\nIf interest rates are stable,\n\nE(EPS | stable interest rate environment) = 0.60(USD2.20) + 0.40(USD2.00)\n\n= USD2.12",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 2",
+    "chunkIndex": 20,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "es are stable,\n\nE(EPS | stable interest rate environment) = 0.60(USD2.20) + 0.40(USD2.00)\n\n= USD2.12\n\nOnce we have the new piece of information that interest rates are stable, for example, we revise our original expectation of EPS from USD2.34 downward to USD2.12. Now using the total probability rule for expected value,\n\n $[(E (EPS)); (= E (EPS | declining interest rate environment) P(declining interest rate environment)); (+ E (EPS | stable interest rate environment) P(stable interest rate environment))]$ \n\nSo, E(EPS) = USD2.4875(0.60) + USD2.12(0.40) = USD2.3405 or about USD2.34.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 2",
+    "chunkIndex": 21,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "st rate environment))]$ \n\nSo, E(EPS) = USD2.4875(0.60) + USD2.12(0.40) = USD2.3405 or about USD2.34.\n\nThis amount is identical to the estimate of the expected value of EPS calculated directly from the probability distribution in Example 1. Just as our probabilities must be consistent, so too must our expected values, unconditional and conditional, be consistent; otherwise, our investment actions may create profit opportunities for other investors at our expense.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 2",
+    "chunkIndex": 22,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "therwise, our investment actions may create profit opportunities for other investors at our expense.\n\nTo review, we first developed the factors or scenarios that influence the outcome of the event of interest. After assigning probabilities to these scenarios, we formed expectations conditioned on the different scenarios. Then we worked backward to formulate an expected value as of today. In the problem just worked, EPS was the event of interest, and the interest rate environment was the factor influencing EPS.\n\nWe can also calculate the variance of EPS given each scenario:\n\nσ2(EPS|declining interest rate environment)\n\n= P(USD2.60|declining interest rate environment)\n\n× [USD2.60 − E(EPS|declining interest rate environment)]2\n\n+ P(USD2.45|declining interest rate environment)",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 2",
+    "chunkIndex": 23,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": ".60 − E(EPS|declining interest rate environment)]2\n\n+ P(USD2.45|declining interest rate environment)\n\n× [USD2.45 − E(EPS|declining interest rate environment)]2\n\n= 0.25(USD2.60 − USD2.4875)2 + 0.75(USD2.45 − USD2.4875)2 = 0.004219\n\nSimilarly, σ2(EPS | stable interest rate environment) is found to be equal to\n\n= 0.60(USD2.20 − USD2.12)2 + 0.40(USD2.00 − USD2.12)2 = 0.0096",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 2",
+    "chunkIndex": 24,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "environment) is found to be equal to\n\n= 0.60(USD2.20 − USD2.12)2 + 0.40(USD2.00 − USD2.12)2 = 0.0096\n\nThese are conditional variances, the variance of EPS given a declining interest rate environment and the variance of EPS given a stable interest rate environment. The relationship between unconditional variance and conditional variance is a relatively advanced topic. The main points are that (1) variance, like expected value, has a conditional counterpart to the unconditional concept; and (2) we can use conditional variance to assess risk given a particular scenario.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 2",
+    "chunkIndex": 25,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "Continuing with the BankCorp example, you focus now on BankCorp’s cost structure. One model, a simple linear regression model, you are researching for BankCorp’s operating costs is\n\n $Y^^ = a + b X$  ,\n\nwhere  $Y^^$  is a forecast of operating costs in millions of US dollars and X is the number of branch offices; and  $Y^^$  represents the expected value of Y given X, or E(Y | X). You interpret the intercept a as fixed costs and b as variable costs. You estimate the equation as follows:\n\n $Y^^ = 12.5 + 0.65 X$  .\n\nBankCorp currently has 66 branch offices, and the equation estimates operating costs as 12.5 + 0.65(66) = USD55.4 million. You have two scenarios for growth, pictured in the tree diagram in Exhibit 3.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 26,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "66) = USD55.4 million. You have two scenarios for growth, pictured in the tree diagram in Exhibit 3.\n\n[Figure: Exhibit 3: BankCorp’s Forecasted Operating Costs]\n [Figure: A company with 125 branches. There is an 80 percent probability of experiencing high growth and a 20 percent probability of experiencing low growth. ] \n\n• Compute the forecasted operating costs given the different levels of operating costs, using  $Y^^ = 12.5 + 0.65 X$ . State the probability of each level of the number of branch offices. These are the answers to the questions in the terminal boxes of the tree diagram.\n\nSolution:\n\nUsing  $Y^^$  = 12.5 + 0.65X, from top to bottom, we have",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 27,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "nal boxes of the tree diagram.\n\nSolution:\n\nUsing  $Y^^$  = 12.5 + 0.65X, from top to bottom, we have\n\n| Operating Costs | Probability |\n| --- | --- |\n| $Y^^$ = 12.5 + 0.65(125) = USD93.75 million | 0.80(0.50) = 0.40 |\n| $Y^^$ = 12.5 + 0.65(100) = USD77.50 million | 0.80(0.50) = 0.40 |\n| $Y^^$ = 12.5 + 0.65(80) = USD64.50 million | 0.20(0.85) = 0.17 |\n| $Y^^$ = 12.5 + 0.65(70) = USD58.00 million | 0.20(0.15) = 0.03 |\n|  | Sum = 1.00 |\n\n• Compute the expected value of operating costs under the high growth scenario. Also calculate the expected value of operating costs under the low growth scenario.\n\nSolution:\n\nUS dollar amounts are in millions.\n\nE(operating costs|high growth) = 0.50(USD93.75) + 0.50(USD77.50)\n\n= USD85.625\n\nE(operating costs|low growth) = 0.85(USD64.50) + 0.15(USD58.00)",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 28,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "3.75) + 0.50(USD77.50)\n\n= USD85.625\n\nE(operating costs|low growth) = 0.85(USD64.50) + 0.15(USD58.00)\n\n= USD63.525\n\n• Refer to the question in the initial box of the tree: What are BankCorp’s expected operating costs?\n\nSolution:\n\nUS dollar amounts are in millions.\n\nE(operating costs) = E(operating costs|high growth)P(high growth)\n\n+ E(operatingcosts|low growth)P(low growth)\n\n= 85.625(0.80) + 63.525(0.20) = 81.205\n\nBankCorp’s expected operating costs are USD81.205 million.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 29,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "= 85.625(0.80) + 63.525(0.20) = 81.205\n\nBankCorp’s expected operating costs are USD81.205 million.\n\nIn this section, we have treated random variables, such as EPS, as standalone quantities. We have not explored how descriptors, such as expected value and variance of EPS, may be functions of other random variables. Portfolio return is one random variable that is clearly a function of other random variables, the random returns on the individual securities in the portfolio. To analyze a portfolio’s expected return and variance of return, we must understand that these quantities are a function of characteristics of the individual securities’ returns. Looking at the variance of portfolio return, we see that the way individual security returns move together or covary is key. We cover portfolio expected return, variance of return, and importantly, covariance and correlation in a separate learning module.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 30,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "turn, variance of return, and importantly, covariance and correlation in a separate learning module.\n\n[Figure: Question Set]\nSuppose the prospects for recovering principal for a defaulted bond issue depend on which of two economic scenarios prevails. Scenario 1 has probability 0.75 and will result in recovery of USD0.90 per USD1 principal value with probability 0.45, or in recovery of USD0.80 per USD1 principal value with probability 0.55. Scenario 2 has probability 0.25 and will result in recovery of USD0.50 per USD1 principal value with probability 0.85, or in recovery of USD0.40 per USD1 principal value with probability 0.15.\n\nUsing the data for Scenario 1 and Scenario 2, calculate the following:\n\n• Compute the expected recovery, given the first scenario.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 31,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "and Scenario 2, calculate the following:\n\n• Compute the expected recovery, given the first scenario.\n\n• Compute the expected recovery, given the second scenario.\n\n• Compute the expected recovery.\n\n• Graph the information in a probability tree diagram.\n\n• Compute the probability of each of the four possible recovery amounts: USD0.90, USD0.80, USD0.50, and USD0.40.\n\nSolution:\n\n• Outcomes associated with Scenario 1: With a 0.45 probability of a USD0.90 recovery per USD1 principal value, given Scenario 1, and with the probability of Scenario 1 equal to 0.75, the probability of recovering USD0.90 is 0.45 (0.75) = 0.3375. By a similar calculation, the probability of recovering USD0.80 is 0.55(0.75) = 0.4125.",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 32,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "5) = 0.3375. By a similar calculation, the probability of recovering USD0.80 is 0.55(0.75) = 0.4125.\n\nOutcomes associated with Scenario 2: With a 0.85 probability of a USD0.50 recovery per USD1 principal value, given Scenario 2, and with the probability of Scenario 2 equal to 0.25, the probability of recovering USD0.50 is 0.85(0.25) = 0.2125. By a similar calculation, the probability of recovering USD0.40 is 0.15(0.25) = 0.0375.\n\n• E(recovery | Scenario 1) = 0.45(USD0.90) + 0.55(USD0.80) = USD0.845\n\n• E(recovery | Scenario 2) = 0.85(USD0.50) + 0.15(USD0.40) = USD0.485\n\n• E(recovery) = 0.75(USD0.845) + 0.25(USD0.485) = USD0.755",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 33,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "0.85(USD0.50) + 0.15(USD0.40) = USD0.485\n\n• E(recovery) = 0.75(USD0.845) + 0.25(USD0.485) = USD0.755\n\n•  [Figure: A decision tree visualization depicting an expected recovery of U S D 0.755 as the root node. This branches into two scenarios with different recovery and probability.] Expand / Collapse Extended DescriptionWith a probability of 0.75, the first branch leads to two nodes. Node 1 has a 0.45 probability and indicates a recovery of U S D 0.90 with a probability of 0.3375. Node 2, with a probability of 0.55, shows a recovery of U S D 0.80 and a probability of 0.4125. The second branch leads to two nodes. Node 1 has a probability of 0.85, presenting a recovery of U S D 0.50 with a probability of 0.2125. Node 2 has a probability of 0.15, suggesting a recovery of U S D 0.40 and a probability of 0.0375.\"",
+    "sectionPath": "Learning Outcome > 3.1. Total Probability Rule for Expected Value > BankCorp’s Earnings per Share, Part 3",
+    "chunkIndex": 34,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret an updated probability in an investment setting using Bayes’ formula\nA topic that is often useful in solving investment problems is Bayes’ formula: what probability theory has to say about learning from experience.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "When we make decisions involving investments, we often start with viewpoints based on our experience and knowledge. These viewpoints may be changed or confirmed by new knowledge and observations. Bayes’ formula is a rational method for adjusting our viewpoints as we confront new information. Bayes’ formula and related concepts are used in many business and investment decision-making contexts.\n\nBayes’ formula makes use of the total probability rule:\n\nEquation 7 \n\n $P (A) = ∑_n P (A ∩ B_n)$  .",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 36,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "Bayes’ formula makes use of the total probability rule:\n\nEquation 7 \n\n $P (A) = ∑_n P (A ∩ B_n)$  .\n\nTo review, that rule expresses the probability of an event as a weighted average of the probabilities of the event, given a set of scenarios. Bayes’ formula works in reverse; more precisely, it reverses the “given that” information. Bayes’ formula uses the occurrence of the event to infer the probability of the scenario generating it. For that reason, Bayes’ formula is sometimes called an inverse probability. In many applications, including those illustrating its use in this section, an individual is updating his/her beliefs concerning the causes that may have produced a new observation.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 37,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "dividual is updating his/her beliefs concerning the causes that may have produced a new observation.\n\nBayes’ Formula. Given a set of prior probabilities for an event of interest, if you receive new information, the rule for updating your probability of the event is as follows:\n\nUpdated probability of event given the new information\n\n $[(=, (Probability of the new information given event)/(Unconditional probability of the new information) ×, Prior probability of event)] .$ \n\nIn probability notation, this formula can be written concisely as follows:\n\nEquation 8 \n\n $P (Event | Information) = (P (Information | Event))/(P (Information)) P (Event)$  .",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 38,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "Equation 8 \n\n $P (Event | Information) = (P (Information | Event))/(P (Information)) P (Event)$  .\n\nConsider the following example using frequencies—which may be more straightforward initially than probabilities—for illustrating and understanding Bayes’ formula. Assume a hypothetical large-cap stock index has 500 member firms, of which 100 are technology firms, and 60 of these had returns of >10 percent, and 40 had returns of ≤10 percent. Of the 400 non-technology firms in the index, 100 had returns of >10 percent, and 300 had returns of ≤10 percent. The tree map in Exhibit 4 is useful for visualizing this example, which is summarized in the table in Exhibit 5.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 39,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "in Exhibit 4 is useful for visualizing this example, which is summarized in the table in Exhibit 5.\n\n[Figure: Exhibit 4: Tree Map for Visualizing Bayes’ Formula Using Frequencies]\n [Figure: The illustration calculates the conditional probability of tech firms having returns greater than 10 percent given the provided data. It showcases probability and firm categorization based on return levels.]",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 40,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "given the provided data. It showcases probability and firm categorization based on return levels.]\n\nExpand / Collapse Extended DescriptionA tree diagram depicting different firms and their returns. The root node represents All Firms with 500 firms. The tree branches to 100 Tech Firms on the left and 400 Non-Tech Firms on the right. Within Tech Firms, there are 60 firms with returns greater than 10 percent to the left, and 40 firms with returns equal to 10 percent to the right. Within Non-Tech Firms, there are 100 firms with returns greater than 10 percent to the left and 300 firms with returns equal to 10 percent to the right.\n[Figure: Exhibit 5: Summary of Returns for Tech and Non-Tech Firms in Hypothetical Large-Cap\n                  Equity Index]",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 41,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "ary of Returns for Tech and Non-Tech Firms in Hypothetical Large-Cap\n                  Equity Index]\n\n| Rate of Return (R) | Type of Firm in Stock Index | Total |\n| --- | --- | --- |\n| Non-Tech | Tech |\n| R >10% | 100 | 60 | 160 |\n| R ≤10% | 300 | 40 | 340 |\n| Total | 400 | 100 | 500 |\nWhat is the probability a firm is a tech firm given that it has a return of >10 percent or P(tech | R > 10%)? Looking at the frequencies in the tree map and in the table, we can see many empirical probabilities, such as the following:\n\n• P(tech) = 100 / 500 = 0.20,\n\n• P(non-tech) = 400 / 500 = 0.80,\n\n• P(R > 10% | tech) = 60 / 100 = 0.60,\n\n• P(R > 10% | non-tech) = 100 / 400 = 0.25,\n\n• P(R > 10%) = 160 / 500 = 0.32, and, finally,\n\n• P(tech | R > 10%) = 60/ 160 = 0.375.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 42,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "400 = 0.25,\n\n• P(R > 10%) = 160 / 500 = 0.32, and, finally,\n\n• P(tech | R > 10%) = 60/ 160 = 0.375.\n\nThis probability is the answer to our initial question.\n\nWithout looking at frequencies, let us use Bayes’ formula to find the probability that a firm has a return of >10 percent and then the probability that a firm with a return of >10 percent is a tech firm, P(tech | R > 10%). First,\n\nP(R > 10%) = P(R > 10% | tech) × P(tech) + P(R > 10% | non-tech) × P(non-tech)\n\n= 0.60 × 0.20 + 0.25 × 0.80 = 0.32.\n\nNow we can implement the Bayes’ formula answer to our question:\n\n $P (t e c h | R > 10 %) = (P (R > 10 % | t e c h) × P (t e c h))/(P (R > 10 %)) = (0.60 × 0.20)/(0.32) = 0.375$  .",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 43,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "R > 10 %) = (P (R > 10 % | t e c h) × P (t e c h))/(P (R > 10 %)) = (0.60 × 0.20)/(0.32) = 0.375$  .\n\nThe probability that a firm with a return of >10 percent is a tech firm is 0.375, which is impressive because the probability that a firm is a tech firm (from the whole sample) is only 0.20. In sum, it can be readily seen from the tree map and the underlying frequency data (Exhibit 4 and 5, respectively) or from the probabilities in Bayes’ formula that 160 firms have R >10 percent, and 60 of them are tech firms, so\n\nP(tech | R > 10%) = 60/160 = 0.375.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 44,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "160 firms have R >10 percent, and 60 of them are tech firms, so\n\nP(tech | R > 10%) = 60/160 = 0.375.\n\nUsers of Bayesian statistics do not consider probabilities (or likelihoods) to be known with certainty but believe that these should be subject to modification whenever new information becomes available. Our beliefs or probabilities are continually updated as new information arrives over time.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 45,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "vailable. Our beliefs or probabilities are continually updated as new information arrives over time.\n\nTo further illustrate Bayes’ formula, we work through an investment example that can be adapted to any actual problem. Suppose you are an investor in the stock of DriveMed, Inc. Positive earnings surprises relative to consensus EPS estimates often result in positive stock returns, and negative surprises often have the opposite effect. DriveMed is preparing to release last quarter’s EPS result, and you are interested in which of these three events happened: last quarter’s EPS exceeded the consensus EPS estimate, last quarter’s EPS exactly met the consensus EPS estimate, or last quarter’s EPS fell short of the consensus EPS estimate. This list of the alternatives is mutually exclusive and exhaustive.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 46,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "t of the consensus EPS estimate. This list of the alternatives is mutually exclusive and exhaustive.\n\nOn the basis of your own research, you write down the following prior probabilities (or priors, for short) concerning these three events:\n\n• P(EPS exceeded consensus) = 0.45\n\n• P(EPS met consensus) = 0.30\n\n• P(EPS fell short of consensus) = 0.25\n\nThese probabilities are “prior” in the sense that they reflect only what you know now, before the arrival of any new information.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 47,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "r” in the sense that they reflect only what you know now, before the arrival of any new information.\n\nThe next day, DriveMed announces that it is expanding factory capacity in Singapore and Ireland to meet increased sales demand. You assess this new information. The decision to expand capacity relates not only to current demand but probably also to the prior quarter’s sales demand. You know that sales demand is positively related to EPS. So now it appears more likely that last quarter’s EPS will exceed the consensus.\n\nThe question you have is, “In light of the new information, what is the updated probability that the prior quarter’s EPS exceeded the consensus estimate?”",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 48,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "tion, what is the updated probability that the prior quarter’s EPS exceeded the consensus estimate?”\n\nBayes’ formula provides a rational method for accomplishing this updating. We can abbreviate the new information as DriveMed expands. The first step in applying Bayes’ formula is to calculate the probability of the new information (here: DriveMed expands), given a list of events or scenarios that may have generated it. The list of events should cover all possibilities, as it does here. Formulating these conditional probabilities is the key step in the updating process. Suppose your view, based on research of DriveMed and its industry, is\n\nP(DriveMed expands | EPS exceeded consensus) = 0.75\n\nP(DriveMed expands | EPS met consensus) = 0.20",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 49,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "P(DriveMed expands | EPS exceeded consensus) = 0.75\n\nP(DriveMed expands | EPS met consensus) = 0.20\n\nP(DriveMed expands | EPS fell short of consensus) = 0.05\n\nConditional probabilities of an observation (here: DriveMed expands) are sometimes referred to as likelihoods. Again, likelihoods are required for updating the probability.\n\nNext, you combine these conditional probabilities or likelihoods with your prior probabilities to get the unconditional probability for DriveMed expanding, P(DriveMed expands), as follows:\n\nP(DriveMed expands)\n\n= P(DriveMed expands|EPS exceeded consensus) × P(EPS exceeded consensus)\n\n+ P(DriveMed expands|EPS met consensus) × P(EPS met consensus)\n\n+P(DriveMed expands|EPS fell short of consensus) × P(EPS fell short of consensus)",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 50,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "PS met consensus)\n\n+P(DriveMed expands|EPS fell short of consensus) × P(EPS fell short of consensus)\n\n= 0.75(0.45) + 0.20(0.30) + 0.05(0.25) = 0.41, or 41%.\n\nThis is the total probability rule in action. Now you can answer your question by applying Bayes’ formula, Equation 8:\n\nP(EPS\" \" exceeded\" \" consensus│DriveMed\" \" expands)\n\n $= (P (D r i v e M e d e x p a n d s | E P S e x c e e d e d c o n s e n s u s))/(P (D r i v e M e d e x p a n d s)) P (E P S e x c e e d e d c o n s e n s u s)$ \n\n=(0.75/0.41)(0.45)=1.829268(0.45) \n\n=0.823171",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 51,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "n d s)) P (E P S e x c e e d e d c o n s e n s u s)$ \n\n=(0.75/0.41)(0.45)=1.829268(0.45) \n\n=0.823171\n\nBefore DriveMed’s announcement, you thought the probability that DriveMed would beat consensus expectations was 45 percent. On the basis of your interpretation of the announcement, you update that probability to 82.3 percent. This updated probability is called your posterior probability because it reflects or comes after the new information.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 52,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "ability is called your posterior probability because it reflects or comes after the new information.\n\nThe Bayes’ calculation takes the prior probability, which was 45 percent, and multiplies it by a ratio—the first term on the right-hand side of the equal sign. The denominator of the ratio is the probability that DriveMed expands, as you view it without considering (conditioning on) anything else. Therefore, this probability is unconditional. The numerator is the probability that DriveMed expands, if last quarter’s EPS actually exceeded the consensus estimate. This last probability is larger than unconditional probability in the denominator, so the ratio (1.83 roughly) is greater than 1. As a result, your updated or posterior probability is larger than your prior probability. Thus, the ratio reflects the impact of the new information on your prior beliefs.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 53,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "prior probability. Thus, the ratio reflects the impact of the new information on your prior beliefs.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula",
+    "chunkIndex": 54,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "You are still an investor in DriveMed stock. To review the givens, your prior probabilities are P(EPS exceeded consensus) = 0.45, P(EPS met consensus) = 0.30, and P(EPS fell short of consensus) = 0.25. You also have the following conditional probabilities:\n\nP(DriveMed expands | EPS exceeded consensus) = 0.75\n\nP(DriveMed expands | EPS met consensus) = 0.20\n\nP(DriveMed expands | EPS fell short of consensus) = 0.05\n\n• What is your estimate of the probability P(EPS exceeded consensus | DriveMed expands)?\n\nRecall that you updated your probability that last quarter’s EPS exceeded the consensus estimate from 45 percent to 82.3 percent after DriveMed announced it would expand. Now you want to update your other priors.\n\nUpdate your prior probability that DriveMed’s EPS met consensus.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 55,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "date your other priors.\n\nUpdate your prior probability that DriveMed’s EPS met consensus.\n\nSolution:\n\nThe probability is P(EPS met consensus | DriveMed expands) =\n\n $(P (D r i v e M e d e x p a n d s | E P S m e t c o n s e n s u s))/(P (D r i v e M e d e x p a n d s)) P (E P S m e t c o n s e n s u s)$",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 56,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "S m e t c o n s e n s u s))/(P (D r i v e M e d e x p a n d s)) P (E P S m e t c o n s e n s u s)$\n\nThe probability P(DriveMed expands) is found by taking each of the three conditional probabilities in the statement of the problem, such as P(DriveMed expands | EPS exceeded consensus); multiplying each one by the prior probability of the conditioning event, such as P(EPS exceeded consensus); and then adding the three products. The calculation is unchanged from the problem in the text above: P(DriveMed expands) = 0.75(0.45) + 0.20(0.30) + 0.05(0.25) = 0.41, or 41 percent. The other probabilities needed, P(DriveMed expands | EPS met consensus) = 0.20 and P(EPS met consensus) = 0.30, are givens. So\n\nP(EPS met consensus | DriveMed expands)",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 57,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "sus) = 0.20 and P(EPS met consensus) = 0.30, are givens. So\n\nP(EPS met consensus | DriveMed expands)\n\n= [P(DriveMed expands | EPS met consensus)/P(DriveMed expands)]P(EPS met consensus)\n\n= (0.20/0.41)(0.30) = 0.487805(0.30) = 0.146341\n\nAfter taking account of the announcement on expansion, your updated probability that last quarter’s EPS for DriveMed just met consensus is 14.6 percent compared with your prior probability of 30 percent.\n\n• Update your prior probability that DriveMed’s EPS fell short of consensus.\n\nSolution:\n\nP(DriveMed expands) was already calculated as 41 percent. Recall that P(DriveMed expands | EPS fell short of consensus) = 0.05 and P(EPS fell short of consensus) = 0.25 are givens.\n\nP(EPS fell short of consensus|DriveMed expands)",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 58,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "d P(EPS fell short of consensus) = 0.25 are givens.\n\nP(EPS fell short of consensus|DriveMed expands)\n\n= [P(DriveMed expands|EPS fell short of consensus)/\n\nP(DriveMed expands)]P(EPS fell short of consensus)\n\n= (0.05/0.41)(0.25) = 0.121951(0.25) = 0.030488\n\nAs a result of the announcement, you have revised your probability that DriveMed’s EPS fell short of consensus from 25 percent (your prior probability) to 3 percent.\n\n• Show that the three updated probabilities sum to 1. (Carry each probability to four decimal places.)\n\nSolution:\n\nThe sum of the three updated probabilities is\n\nP(EPS exceeded consensus|DriveMed expands) + P(EPS met consensus|DriveMed expands) + P(EPS fell short of consensus|DriveMed expands)\n\n= 0.8232 + 0.1463 + 0.0305 = 1.000",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 59,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "veMed expands) + P(EPS fell short of consensus|DriveMed expands)\n\n= 0.8232 + 0.1463 + 0.0305 = 1.000\n\nThe three events (EPS exceeded consensus, EPS met consensus, and EPS fell short of consensus) are mutually exclusive and exhaustive: One of these events or statements must be true, so the conditional probabilities must sum to 1. Whether we are talking about conditional or unconditional probabilities, whenever we have a complete set of distinct possible events or outcomes, the probabilities must sum to 1. This calculation serves to check your work.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 60,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "ble events or outcomes, the probabilities must sum to 1. This calculation serves to check your work.\n\n• Suppose, because of lack of prior beliefs about whether DriveMed would meet consensus, you updated on the basis of prior probabilities that all three possibilities were equally likely: P(EPS exceeded consensus) = P(EPS met consensus) = P(EPS fell short of consensus) = 1/3.\n\nSolution:\n\nUsing the probabilities given in the question,\n\nP(DriveMed expands)\n\n= P(DriveMed expands|EPS exceeded consensus)P(EPS exceeded consensus) + P(DriveMed expands|EPS met consensus)P(EPS met consensus) + P(DriveMed expands|EPS fell short of consensus)P(EPS fell short of consensus)\n\n= 0.75(1/3) + 0.20(1/3) + 0.05(1/3) = 1/3",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 61,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "PS fell short of consensus)P(EPS fell short of consensus)\n\n= 0.75(1/3) + 0.20(1/3) + 0.05(1/3) = 1/3\n\nNot surprisingly, the probability of DriveMed expanding is one-third (1/3) because the decision maker has no prior beliefs or views regarding how well EPS performed relative to the consensus estimate.\n\nNow we can use Bayes’ formula to find P(EPS exceeded consensus | DriveMed expands) = [P(DriveMed expands | EPS exceeded consensus)/P(DriveMed expands)] P(EPS exceeded consensus) = [(0.75/(1/3)](1/3) = 0.75, or 75 percent. This probability is identical to your estimate of P(DriveMed expands | EPS exceeded consensus).",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 62,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "ent. This probability is identical to your estimate of P(DriveMed expands | EPS exceeded consensus).\n\nWhen the prior probabilities are equal, the probability of information given an event equals the probability of the event given the information. When a decision maker has equal prior probabilities (called diffuse priors), the probability of an event is determined by the information.\n\n[Figure: Question Set]\nThe following example shows how Bayes’ formula is used in credit granting in cases in which the probability of payment given credit information is higher than the probability of payment without the information.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 63,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "payment given credit information is higher than the probability of payment without the information.\n\n• Jake Bronson is predicting the probability that consumer finance applicants granted credit will repay in a timely manner (i.e., their accounts will not become “past due”). Using Bayes’ formula, he has structured the problem as follows:\n\n $P (Event | Information) = (P (Information | Event))/(P (Information)) P (Event)$  ,\n\nwhere the event (A) is “timely repayment” and the information (B) is having a “good credit report.”",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 64,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "where the event (A) is “timely repayment” and the information (B) is having a “good credit report.”\n\nBronson estimates that the unconditional probability of receiving timely payment, P(A), is 0.90 and that the unconditional probability of having a good credit report, P(B), is 0.80. The probability of having a good credit report given that borrowers paid on time, P(B | A), is 0.85.\n\nWhat is the probability that applicants with good credit reports will repay in a timely manner?\n\n• 0.720\n\n• 0.944\n\n• 0.956\n\nSolution:\n\nThe correct answer is C. The probability of timely repayment given a good credit report, P(A | B), is\n\n $P (A | B) = (P (B | A))/(P (B)) P (A) = (0.85)/(0.80) × 0.90 = 0.956$",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 65,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "redit report, P(A | B), is\n\n $P (A | B) = (P (B | A))/(P (B)) P (A) = (0.85)/(0.80) × 0.90 = 0.956$\n\n• You have developed a set of criteria for evaluating distressed credits. Companies that do not receive a passing score are classed as likely to go bankrupt within 12 months. You gathered the following information when validating the criteria:\n\n• Forty percent of the companies to which the test is administered will go bankrupt within 12 months: P(non-survivor) = 0.40.\n\n• Fifty-five percent of the companies to which the test is administered pass it: P(pass test) = 0.55.\n\n• The probability that a company will pass the test given that it will subsequently survive 12 months, is 0.85: P(pass test | survivor) = 0.85.\n\nUsing the information validating your criteria, calculate the following:",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 66,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "s test | survivor) = 0.85.\n\nUsing the information validating your criteria, calculate the following:\n\n• What is P(pass test | non-survivor)?\n\n• Using Bayes’ formula, calculate the probability that a company is a survivor, given that it passes the test; that is, calculate P(survivor | pass test).\n\n• What is the probability that a company is a non-survivor, given that it fails the test?\n\n• Is the test effective?\n\nSolution:\n\nA. We can set up the equation using the total probability rule:\n\nP(pass test) = P(pass test|survivor)P(survivor)\n\n+ P (pass test|non-survivor)P(non-survivor)\n\nWe know that P(survivor) = 1 – P(non-survivor) = 1 – 0.40 = 0.60. Therefore, P(pass test) = 0.55 = 0.85(0.60) + P(pass test | non-survivor)(0.40).\n\nThus, P(pass test | non-survivor) = [0.55 – 0.85(0.60)]/0.40 = 0.10.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 67,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "ss test | non-survivor)(0.40).\n\nThus, P(pass test | non-survivor) = [0.55 – 0.85(0.60)]/0.40 = 0.10.\n\nB. We can calculate the probability that a company is a survivor as follows:\n\n $[(P (s u r v i v o r | p a s s t e s t) = [P (p a s s t e s t | s u r v i v o r) / P (p a s s t e s t)] P (s u r v i v o r)); (= (0.85 / 0.55) 0.60 = 0.927273)]$ \n\nThe information that a company passes the test causes you to update your probability that it is a survivor from 0.60 to approximately 0.927.\n\nC. According to Bayes’ formula, P(non-survivor | fail test) = [P(fail test | non-survivor)/ P(fail test)]P(non-survivor) = [P(fail test | non-survivor)/0.45]0.40.\n\nWe can set up the following equation to obtain P(fail test | non-survivor):",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 68,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "on-survivor)/0.45]0.40.\n\nWe can set up the following equation to obtain P(fail test | non-survivor):\n\n $[(P (f a i l t e s t) = P (f a i l t e s t | n o n − s u r v i v o r) P (n o n − s u r v i v o r)); (+ P (f a i l t e s t | s u r v i v o r) P (s u r v i v o r)); (0 .45 = P (f a i l t e s t | n o n − s u r v i v o r) 0 .40 + 0 .15 (0 .60))]$ \n\nwhere P(fail test | survivor) = 1 − P(pass test | survivor) = 1 − 0.85 = 0.15. So, P(fail test | non-survivor) = [0.45 − 0.15(0.60)]/0.40 = 0.90.\n\nUsing this result with the previous formula, we find P(non-survivor | fail test) = [0.90/0.45]0.40 = 0.80. Seeing that a company fails the test causes us to update the probability that it is a non-survivor from 0.40 to 0.80.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 69,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "pany fails the test causes us to update the probability that it is a non-survivor from 0.40 to 0.80.\n\nD. A company passing the test greatly increases our confidence that it is a survivor. A company failing the test doubles the probability that it is a non-survivor. Therefore, the test appears to be useful.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 70,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "he test doubles the probability that it is a non-survivor. Therefore, the test appears to be useful.\n\n• An analyst estimates that 20 percent of high-risk bonds will fail (go bankrupt). If she applies a bankruptcy prediction model, she finds that 70 percent of the bonds will receive a “good” rating, implying that they are less likely to fail. Of the bonds that failed, only 50 percent had a “good” rating. Using Bayes’ formula, what is the predicted probability of failure given a “good” rating? (Hint, let P(A) be the probability of failure, P(B) be the probability of a “good” rating, P(B | A) be the likelihood of a “good” rating given failure, and P(A | B) be the likelihood of failure given a “good” rating.)\n\n• 5.7 percent\n\n• 14.3 percent\n\n• 28.6 percent\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 71,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "elihood of failure given a “good” rating.)\n\n• 5.7 percent\n\n• 14.3 percent\n\n• 28.6 percent\n\nSolution:\n\nB is correct. With Bayes’ formula, the probability of failure given a “good” rating is\n\n $P (A | B) = (P (B | A))/(P (B)) P (A)$ \n\nwhere\n\nP(A) = 0.20 = probability of failure\n\nP(B) = 0.70 = probability of a “good” rating\n\nP(B | A) = 0.50 = probability of a “good” rating given failure\n\nWith these estimates, the probability of failure given a “good” rating is\n\n $P (A | B) = (P (B | A))/(P (B)) P (A) = (0.50)/(0.70) × 0.20 = 0.143$ \n\nIf the analyst uses the bankruptcy prediction model as a guide, the probability of failure declines from 20 percent to 14.3 percent.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 72,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "cy prediction model as a guide, the probability of failure declines from 20 percent to 14.3 percent.\n\n• In a typical year, 5 percent of all CEOs are fired for “performance” reasons. Assume that CEO performance is judged according to stock performance and that 50 percent of stocks have above-average returns or “good” performance. Empirically, 30 percent of all CEOs who were fired had “good” performance. Using Bayes’ formula, what is the probability that a CEO will be fired given “good” performance? (Hint, let P(A) be the probability of a CEO being fired, P(B) be the probability of a “good” performance rating, P(B | A) be the likelihood of a “good” performance rating given that the CEO was fired, and P(A | B) be the likelihood of the CEO being fired given a “good” performance rating.)",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 73,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  },
+  {
+    "text": "was fired, and P(A | B) be the likelihood of the CEO being fired given a “good” performance rating.)\n\n• 1.5 percent\n\n• 2.5 percent\n\n• 3.0 percent\n\nSolution:\n\nC is correct. With Bayes’ formula, the probability of the CEO being fired given a “good” rating is\n\n $P (A | B) = (P (B | A))/(P (B)) P (A)$ \n\nwhere\n\nP(A) = 0.05 = probability of the CEO being fired\n\nP(B) = 0.50 = probability of a “good” rating\n\nP(B | A) = 0.30 = probability of a “good” rating given that the CEO is fired\n\nWith these estimates, the probability of the CEO being fired given a “good” rating is\n\n $P (A | B) = (P (B | A))/(P (B)) P (A) = (0.30)/(0.50) × 0.05 = 0.03$ \n\nAlthough 5 percent of all CEOs are fired, the probability of being fired given a “good” performance rating is 3 percent.",
+    "sectionPath": "Learning Outcome > 4.1. Bayes’ Formula > Inferring Whether DriveMed’s EPS Met Consensus EPS",
+    "chunkIndex": 74,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations"
+  }
+]

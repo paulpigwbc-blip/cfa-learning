@@ -1,0 +1,932 @@
+[
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2405",
+    "module_name": "Estimation and Inference",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/EstimationandInference-R_CFA2405.xhtml",
+    "chunk_count": 83,
+    "chunk_file": "V1_CFA2405.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/HypothesisTesting-R_CFA2406.xhtml",
+    "chunk_count": 78,
+    "chunk_file": "V1_CFA2406.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2409",
+    "module_name": "Introduction to Big Data Techniques",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/IntroductiontoBigDataTechniques-R_CFA2409.xhtml",
+    "chunk_count": 59,
+    "chunk_file": "V1_CFA2409.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2407",
+    "module_name": "Parametric and Non-Parametric Tests of Independence",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/ParametricandNon-ParametricTestsofIndependence-R_CFA2407.xhtml",
+    "chunk_count": 58,
+    "chunk_file": "V1_CFA2407.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2403",
+    "module_name": "Portfolio Mathematics",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/PortfolioMathematics-R_CFA2403.xhtml",
+    "chunk_count": 68,
+    "chunk_file": "V1_CFA2403.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2464",
+    "module_name": "Probability Trees and Conditional Expectations",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/ProbabilityTreesandConditionalExpectations-R_CFA2464.xhtml",
+    "chunk_count": 75,
+    "chunk_file": "V1_CFA2464.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2401",
+    "module_name": "Rates and Returns",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/RatesandReturn-R_CFA2401.xhtml",
+    "chunk_count": 149,
+    "chunk_file": "V1_CFA2401.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2408",
+    "module_name": "Simple Linear Regression",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/SimpleLinearRegression-R_CFA2408.xhtml",
+    "chunk_count": 170,
+    "chunk_file": "V1_CFA2408.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2404",
+    "module_name": "Simulation Methods",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/SimulationMethods-R_CFA2404.xhtml",
+    "chunk_count": 64,
+    "chunk_file": "V1_CFA2404.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2463",
+    "module_name": "Statistical Measures of Asset Returns",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/StatisticalMeasuresofAssetReturns-R_CFA2463.xhtml",
+    "chunk_count": 137,
+    "chunk_file": "V1_CFA2463.json"
+  },
+  {
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance",
+    "epub_file": "cfa-program2026L1V1.ePub",
+    "reading_xhtml_path": "OEBPS/TimeValueofMoneyinFinance-R_CFA2402.xhtml",
+    "chunk_count": 122,
+    "chunk_file": "V1_CFA2402.json"
+  },
+  {
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2415",
+    "module_name": "Capital Flows and the FX Market",
+    "epub_file": "cfa-program2026L1V2.ePub",
+    "reading_xhtml_path": "OEBPS/CapitalFlowstheFXMarket-R_CFA2415.xhtml",
+    "chunk_count": 175,
+    "chunk_file": "V2_CFA2415.json"
+  },
+  {
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2416",
+    "module_name": "Exchange Rate Calculations",
+    "epub_file": "cfa-program2026L1V2.ePub",
+    "reading_xhtml_path": "OEBPS/ExchangeRateCalculations-R_CFA2416.xhtml",
+    "chunk_count": 60,
+    "chunk_file": "V2_CFA2416.json"
+  },
+  {
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2412",
+    "module_name": "Fiscal Policy",
+    "epub_file": "cfa-program2026L1V2.ePub",
+    "reading_xhtml_path": "OEBPS/FiscalPolicy-R_CFA2412.xhtml",
+    "chunk_count": 106,
+    "chunk_file": "V2_CFA2412.json"
+  },
+  {
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2414",
+    "module_name": "International Trade",
+    "epub_file": "cfa-program2026L1V2.ePub",
+    "reading_xhtml_path": "OEBPS/InternationalTrade-R_CFA2414.xhtml",
+    "chunk_count": 65,
+    "chunk_file": "V2_CFA2414.json"
+  },
+  {
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2313",
+    "module_name": "Introduction to Geopolitics",
+    "epub_file": "cfa-program2026L1V2.ePub",
+    "reading_xhtml_path": "OEBPS/IntroductiontoGeopolitics-R_CFA2313.xhtml",
+    "chunk_count": 237,
+    "chunk_file": "V2_CFA2313.json"
+  },
+  {
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2413",
+    "module_name": "Monetary Policy",
+    "epub_file": "cfa-program2026L1V2.ePub",
+    "reading_xhtml_path": "OEBPS/MonetaryPolicy-R_CFA2413.xhtml",
+    "chunk_count": 157,
+    "chunk_file": "V2_CFA2413.json"
+  },
+  {
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2410",
+    "module_name": "The Firm and Market Structures",
+    "epub_file": "cfa-program2026L1V2.ePub",
+    "reading_xhtml_path": "OEBPS/TheFirmandMarketStructures-R_CFA2410.xhtml",
+    "chunk_count": 184,
+    "chunk_file": "V2_CFA2410.json"
+  },
+  {
+    "volume": 2,
+    "volume_name": "Economics",
+    "module_code": "CFA2411",
+    "module_name": "Understanding Business Cycles",
+    "epub_file": "cfa-program2026L1V2.ePub",
+    "reading_xhtml_path": "OEBPS/UnderstandingBusinessCycles-R_CFA2411.xhtml",
+    "chunk_count": 99,
+    "chunk_file": "V2_CFA2411.json"
+  },
+  {
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2133",
+    "module_name": "Business Models",
+    "epub_file": "cfa-program2026L1V3.ePub",
+    "reading_xhtml_path": "OEBPS/BusinessModels-R_CFA2133.xhtml",
+    "chunk_count": 120,
+    "chunk_file": "V3_CFA2133.json"
+  },
+  {
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0151",
+    "module_name": "Capital Investments and Capital Allocation",
+    "epub_file": "cfa-program2026L1V3.ePub",
+    "reading_xhtml_path": "OEBPS/CapitalInvestmentsandCapitalAllocation-R_CFA0151.xhtml",
+    "chunk_count": 140,
+    "chunk_file": "V3_CFA0151.json"
+  },
+  {
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2132",
+    "module_name": "Capital Structure",
+    "epub_file": "cfa-program2026L1V3.ePub",
+    "reading_xhtml_path": "OEBPS/CapitalStructure-R_CFA2132.xhtml",
+    "chunk_count": 138,
+    "chunk_file": "V3_CFA2132.json"
+  },
+  {
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2427",
+    "module_name": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+    "epub_file": "cfa-program2026L1V3.ePub",
+    "reading_xhtml_path": "OEBPS/CorporateGovernanceConflictsMechanismsRisksandBenefits-R_CFA2427.xhtml",
+    "chunk_count": 111,
+    "chunk_file": "V3_CFA2427.json"
+  },
+  {
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA1734",
+    "module_name": "Investors and Other Stakeholders",
+    "epub_file": "cfa-program2026L1V3.ePub",
+    "reading_xhtml_path": "OEBPS/InvestorsandOtherStakeholders-R_CFA1734.xhtml",
+    "chunk_count": 104,
+    "chunk_file": "V3_CFA1734.json"
+  },
+  {
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA2328",
+    "module_name": "Organizational Forms, Corporate Issuer Features, and Ownership",
+    "epub_file": "cfa-program2026L1V3.ePub",
+    "reading_xhtml_path": "OEBPS/OrganizationalFormsCorporateIssuerFeaturesandOwnership-R_CFA2328.xhtml",
+    "chunk_count": 122,
+    "chunk_file": "V3_CFA2328.json"
+  },
+  {
+    "volume": 3,
+    "volume_name": "Corporate Issuers",
+    "module_code": "CFA0155",
+    "module_name": "Working Capital and Liquidity",
+    "epub_file": "cfa-program2026L1V3.ePub",
+    "reading_xhtml_path": "OEBPS/WorkingCapitalandLiquidity-R_CFA0155.xhtml",
+    "chunk_count": 132,
+    "chunk_file": "V3_CFA0155.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2419",
+    "module_name": "Analyzing Balance Sheets",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/AnalyzingBalanceSheets-R_CFA2419.xhtml",
+    "chunk_count": 107,
+    "chunk_file": "V4_CFA2419.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2422",
+    "module_name": "Financial Analysis Techniques",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/FinancialAnalysisTechniques-R_CFA2422.xhtml",
+    "chunk_count": 249,
+    "chunk_file": "V4_CFA2422.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2418",
+    "module_name": "Analyzing Income Statements",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/AnalyzingIncomeStatements-R_CFA2418.xhtml",
+    "chunk_count": 213,
+    "chunk_file": "V4_CFA2418.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/AnalysisofIncomeTaxes-R_CFA2426.xhtml",
+    "chunk_count": 112,
+    "chunk_file": "V4_CFA2426.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2423",
+    "module_name": "Analysis of Inventories",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/AnalysisofInventories-R_CFA2423.xhtml",
+    "chunk_count": 81,
+    "chunk_file": "V4_CFA2423.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2424",
+    "module_name": "Analysis of Long-Term Assets",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/AnalysisofLong-TermAssets-R_CFA2424.xhtml",
+    "chunk_count": 100,
+    "chunk_file": "V4_CFA2424.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/AnalyzingStatementsofCashFlowsI-R_CFA2420.xhtml",
+    "chunk_count": 92,
+    "chunk_file": "V4_CFA2420.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2421",
+    "module_name": "Analyzing Statements of Cash Flows II",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/AnalyzingStatementsofCashFlowsII-R_CFA2421.xhtml",
+    "chunk_count": 53,
+    "chunk_file": "V4_CFA2421.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1533",
+    "module_name": "Financial Reporting Quality",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/FinancialReportingQuality-R_CFA1533.xhtml",
+    "chunk_count": 287,
+    "chunk_file": "V4_CFA1533.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2417",
+    "module_name": "Introduction to Financial Statement Analysis",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/IntroductiontoFinancialStatementAnalysis-R_CFA2417.xhtml",
+    "chunk_count": 143,
+    "chunk_file": "V4_CFA2417.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA1434",
+    "module_name": "Introduction to Financial Statement Modeling",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/IntroductiontoFinancialStatementModeling-R_CFA1434.xhtml",
+    "chunk_count": 188,
+    "chunk_file": "V4_CFA1434.json"
+  },
+  {
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2425",
+    "module_name": "Topics in Long-Term Liabilities and Equity",
+    "epub_file": "cfa-program2026L1V4.ePub",
+    "reading_xhtml_path": "OEBPS/TopicsinLongTermLiabilitiesandEquity-R_CFA2425.xhtml",
+    "chunk_count": 146,
+    "chunk_file": "V4_CFA2425.json"
+  },
+  {
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA2429",
+    "module_name": "Company Analysis: Forecasting",
+    "epub_file": "cfa-program2026L1V5.ePub",
+    "reading_xhtml_path": "OEBPS/CompanyAnalysisForecasting-R_CFA2429.xhtml",
+    "chunk_count": 180,
+    "chunk_file": "V5_CFA2429.json"
+  },
+  {
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0165",
+    "module_name": "Company Analysis: Past and Present",
+    "epub_file": "cfa-program2026L1V5.ePub",
+    "reading_xhtml_path": "OEBPS/CompanyAnalysisPastPresent-R_CFA0165.xhtml",
+    "chunk_count": 167,
+    "chunk_file": "V5_CFA0165.json"
+  },
+  {
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0166",
+    "module_name": "Equity Valuation: Concepts and Basic Tools",
+    "epub_file": "cfa-program2026L1V5.ePub",
+    "reading_xhtml_path": "OEBPS/EquityValuationConceptsandBasicTools-R_CFA0166.xhtml",
+    "chunk_count": 191,
+    "chunk_file": "V5_CFA0166.json"
+  },
+  {
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA2428",
+    "module_name": "Industry and Competitive Analysis",
+    "epub_file": "cfa-program2026L1V5.ePub",
+    "reading_xhtml_path": "OEBPS/IndustryandCompetitiveAnalysis-R_CFA2428.xhtml",
+    "chunk_count": 146,
+    "chunk_file": "V5_CFA2428.json"
+  },
+  {
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0163",
+    "module_name": "Market Efficiency",
+    "epub_file": "cfa-program2026L1V5.ePub",
+    "reading_xhtml_path": "OEBPS/MarketEfficiency-R_CFA0163.xhtml",
+    "chunk_count": 123,
+    "chunk_file": "V5_CFA0163.json"
+  },
+  {
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0161",
+    "module_name": "Market Organization and Structure",
+    "epub_file": "cfa-program2026L1V5.ePub",
+    "reading_xhtml_path": "OEBPS/MarketOrganizationandStructure-R_CFA0161.xhtml",
+    "chunk_count": 388,
+    "chunk_file": "V5_CFA0161.json"
+  },
+  {
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0164",
+    "module_name": "Overview of Equity Securities",
+    "epub_file": "cfa-program2026L1V5.ePub",
+    "reading_xhtml_path": "OEBPS/OverviewofEquitySecurities-R_CFA0164.xhtml",
+    "chunk_count": 144,
+    "chunk_file": "V5_CFA0164.json"
+  },
+  {
+    "volume": 5,
+    "volume_name": "Equity Investments",
+    "module_code": "CFA0162",
+    "module_name": "Security Market Indexes",
+    "epub_file": "cfa-program2026L1V5.ePub",
+    "reading_xhtml_path": "OEBPS/SecurityMarketIndexes-R_CFA0162.xhtml",
+    "chunk_count": 121,
+    "chunk_file": "V5_CFA0162.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2449",
+    "module_name": "Asset-Backed Security (ABS) Instrument and Market Features",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/AssetBackedSecurity(ABS)InstrumentandMarketFeatures-R_CFA2449.xhtml",
+    "chunk_count": 126,
+    "chunk_file": "V6_CFA2449.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2446",
+    "module_name": "Credit Analysis for Corporate Issuers",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/CreditAnalysisforCorporateIssuers-R_CFA2446.xhtml",
+    "chunk_count": 102,
+    "chunk_file": "V6_CFA2446.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2445",
+    "module_name": "Credit Analysis for Government Issuers",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/CreditAnalysisforGovernmentIssuers-R_CFA2445.xhtml",
+    "chunk_count": 97,
+    "chunk_file": "V6_CFA2445.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2444",
+    "module_name": "Credit Risk",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/CreditRisk-R_CFA2444.xhtml",
+    "chunk_count": 131,
+    "chunk_file": "V6_CFA2444.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2443",
+    "module_name": "Curve-Based and Empirical Fixed-Income Risk Measures",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/CurveBasedandEmpiricalFixedIncomeRiskMeasures-R_CFA2443.xhtml",
+    "chunk_count": 75,
+    "chunk_file": "V6_CFA2443.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2436",
+    "module_name": "Fixed-Income Bond Valuation: Prices and Yields",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/FixedIncomeBondValuationPricesandYields-R_CFA2436.xhtml",
+    "chunk_count": 87,
+    "chunk_file": "V6_CFA2436.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2432",
+    "module_name": "Fixed-Income Cash Flows and Types",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/FixedIncomeCashFlowsandTypes-R_CFA2432.xhtml",
+    "chunk_count": 108,
+    "chunk_file": "V6_CFA2432.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2431",
+    "module_name": "Fixed-Income Instrument Features",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/FixedIncomeInstrumentFeatures-R_CFA2431.xhtml",
+    "chunk_count": 62,
+    "chunk_file": "V6_CFA2431.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2433",
+    "module_name": "Fixed-Income Issuance and Trading",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/FixedIncomeIssuanceandTrading-R_CFA2433.xhtml",
+    "chunk_count": 75,
+    "chunk_file": "V6_CFA2433.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2434",
+    "module_name": "Fixed-Income Markets for Corporate Issuers",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/FixedIncomeMarketsforCorporateIssuers-R_CFA2434.xhtml",
+    "chunk_count": 98,
+    "chunk_file": "V6_CFA2434.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2435",
+    "module_name": "Fixed-Income Markets for Government Issuers",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/FixedIncomeMarketsforGovernmentIssuers-R_CFA2435.xhtml",
+    "chunk_count": 76,
+    "chunk_file": "V6_CFA2435.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2447",
+    "module_name": "Fixed-Income Securitization",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/FixedIncomeSecuritization-R_CFA2447.xhtml",
+    "chunk_count": 70,
+    "chunk_file": "V6_CFA2447.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2440",
+    "module_name": "Interest Rate Risk and Return",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/InterestRateRiskandReturns-R_CFA2440.xhtml",
+    "chunk_count": 74,
+    "chunk_file": "V6_CFA2440.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/MortgageBackedSecurity(MBS)InstrumentandMarketFeatures-R_CFA2448.xhtml",
+    "chunk_count": 125,
+    "chunk_file": "V6_CFA2448.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/TheTermStructureofInterestRatesSpotParandForwardCurves-R_CFA2439.xhtml",
+    "chunk_count": 71,
+    "chunk_file": "V6_CFA2439.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2437",
+    "module_name": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/YieldandYieldSpreadMeasuresforFixedRateBonds-R_CFA2437.xhtml",
+    "chunk_count": 91,
+    "chunk_file": "V6_CFA2437.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2438",
+    "module_name": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/YieldandYieldSpreadMeasuresforFloatingRateInstruments-R_CFA2438.xhtml",
+    "chunk_count": 65,
+    "chunk_file": "V6_CFA2438.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/YieldBasedBondConvexityandPortfolioProperties-R_CFA2442.xhtml",
+    "chunk_count": 65,
+    "chunk_file": "V6_CFA2442.json"
+  },
+  {
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2441",
+    "module_name": "Yield-Based Bond Duration Measures and Properties",
+    "epub_file": "cfa-program2026L1V6.ePub",
+    "reading_xhtml_path": "OEBPS/YieldBasedBondDurationMeasuresandProperties-R_CFA2441.xhtml",
+    "chunk_count": 90,
+    "chunk_file": "V6_CFA2441.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/PricingAndValuationOfInterestRateAndOtherSwaps-R_CFA1001.xhtml",
+    "chunk_count": 66,
+    "chunk_file": "V7_CFA1001.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0929",
+    "module_name": "Pricing and Valuation of Futures Contracts",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/PricingAndValuationOfFuturesContracts-R_CFA0929.xhtml",
+    "chunk_count": 69,
+    "chunk_file": "V7_CFA0929.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA0921",
+    "module_name": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/ArbitrageReplicationAndTheCostOfCarryInPricingDerivatives-R_CFA0921.xhtml",
+    "chunk_count": 83,
+    "chunk_file": "V7_CFA0921.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2459",
+    "module_name": "Derivative Benefits, Risks, and Issuer and Investor Uses",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/DerivativeBenefitsRisksAndIssuerAndInvestorUses-R_CFA2459.xhtml",
+    "chunk_count": 86,
+    "chunk_file": "V7_CFA2459.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/DerivativeInstrumentAndDerivativeMarketFeatures-R_CFA2374.xhtml",
+    "chunk_count": 61,
+    "chunk_file": "V7_CFA2374.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2349",
+    "module_name": "Forward Commitment and Contingent Claim Features and Instruments",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/ForwardCommitmentAndContingentClaimFeaturesAndInstruments-R_CFA2349.xhtml",
+    "chunk_count": 112,
+    "chunk_file": "V7_CFA2349.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/OptionReplicationUsingPutCallParity-R_CFA1008.xhtml",
+    "chunk_count": 62,
+    "chunk_file": "V7_CFA1008.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/PricingAndValuationOfForwardContractsUnderlyingVaryingMaturities-R_CFA2458.xhtml",
+    "chunk_count": 99,
+    "chunk_file": "V7_CFA2458.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1006",
+    "module_name": "Pricing and Valuation of Options",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/PricingAndValuationOfOptions-R_CFA1006.xhtml",
+    "chunk_count": 77,
+    "chunk_file": "V7_CFA1006.json"
+  },
+  {
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1012",
+    "module_name": "Valuing a Derivative Using a One-Period Binomial Model",
+    "epub_file": "cfa-program2026L1V7.ePub",
+    "reading_xhtml_path": "OEBPS/ValuingADerivativeUsingAOnePeriodBinomialModel-R_CFA1012.xhtml",
+    "chunk_count": 62,
+    "chunk_file": "V7_CFA1012.json"
+  },
+  {
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2455",
+    "module_name": "Alternative Investment Features, Methods, and Structures",
+    "epub_file": "cfa-program2026L1V8.ePub",
+    "reading_xhtml_path": "OEBPS/AlternativeInvestmentFeaturesMethodsandStructures-R_CFA2455.xhtml",
+    "chunk_count": 105,
+    "chunk_file": "V8_CFA2455.json"
+  },
+  {
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2456",
+    "module_name": "Alternative Investment Performance and Returns",
+    "epub_file": "cfa-program2026L1V8.ePub",
+    "reading_xhtml_path": "OEBPS/AlternativeInvestmentPerformanceandReturns-R_CFA2456.xhtml",
+    "chunk_count": 103,
+    "chunk_file": "V8_CFA2456.json"
+  },
+  {
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2457",
+    "module_name": "Hedge Funds",
+    "epub_file": "cfa-program2026L1V8.ePub",
+    "reading_xhtml_path": "OEBPS/HedgeFunds-R_CFA2457.xhtml",
+    "chunk_count": 126,
+    "chunk_file": "V8_CFA2457.json"
+  },
+  {
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA1943",
+    "module_name": "Introduction to Digital Assets",
+    "epub_file": "cfa-program2026L1V8.ePub",
+    "reading_xhtml_path": "OEBPS/IntroductiontoDigitalAssets-R_CFA1943.xhtml",
+    "chunk_count": 142,
+    "chunk_file": "V8_CFA1943.json"
+  },
+  {
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2465",
+    "module_name": "Investments in Private Capital: Equity and Debt",
+    "epub_file": "cfa-program2026L1V8.ePub",
+    "reading_xhtml_path": "OEBPS/InvestmentsinPrivateCapitalEquityDebt-R_CFA2465.xhtml",
+    "chunk_count": 109,
+    "chunk_file": "V8_CFA2465.json"
+  },
+  {
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2467",
+    "module_name": "Natural Resources",
+    "epub_file": "cfa-program2026L1V8.ePub",
+    "reading_xhtml_path": "OEBPS/NaturalResources-R_CFA2467.xhtml",
+    "chunk_count": 94,
+    "chunk_file": "V8_CFA2467.json"
+  },
+  {
+    "volume": 8,
+    "volume_name": "Alternative Investments",
+    "module_code": "CFA2466",
+    "module_name": "Real Estate and Infrastructure",
+    "epub_file": "cfa-program2026L1V8.ePub",
+    "reading_xhtml_path": "OEBPS/RealEstateInfrastructure-R_CFA2466.xhtml",
+    "chunk_count": 111,
+    "chunk_file": "V8_CFA2466.json"
+  },
+  {
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction",
+    "epub_file": "cfa-program2026L1V9.ePub",
+    "reading_xhtml_path": "OEBPS/BasicsofPortfolioPlanningandConstruction-R_CFA0184.xhtml",
+    "chunk_count": 173,
+    "chunk_file": "V9_CFA0184.json"
+  },
+  {
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA1642",
+    "module_name": "Introduction to Risk Management",
+    "epub_file": "cfa-program2026L1V9.ePub",
+    "reading_xhtml_path": "OEBPS/IntroductiontoRiskManagement-R_CFA1642.xhtml",
+    "chunk_count": 222,
+    "chunk_file": "V9_CFA1642.json"
+  },
+  {
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0158",
+    "module_name": "Portfolio Management: An Overview",
+    "epub_file": "cfa-program2026L1V9.ePub",
+    "reading_xhtml_path": "OEBPS/PortfolioManagementAnOverview-R_CFA0158.xhtml",
+    "chunk_count": 136,
+    "chunk_file": "V9_CFA0158.json"
+  },
+  {
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I",
+    "epub_file": "cfa-program2026L1V9.ePub",
+    "reading_xhtml_path": "OEBPS/PortfolioRiskandReturnPartI-R_CFA0159.xhtml",
+    "chunk_count": 206,
+    "chunk_file": "V9_CFA0159.json"
+  },
+  {
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II",
+    "epub_file": "cfa-program2026L1V9.ePub",
+    "reading_xhtml_path": "OEBPS/PortfolioRiskandReturnPartII-R_CFA0160.xhtml",
+    "chunk_count": 215,
+    "chunk_file": "V9_CFA0160.json"
+  },
+  {
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA2252",
+    "module_name": "The Behavioral Biases of Individuals",
+    "epub_file": "cfa-program2026L1V9.ePub",
+    "reading_xhtml_path": "OEBPS/TheBehavioralBiasesofIndividuals-R_CFA2252.xhtml",
+    "chunk_count": 159,
+    "chunk_file": "V9_CFA2252.json"
+  },
+  {
+    "volume": 10,
+    "volume_name": "Ethics",
+    "module_code": "CFA0006",
+    "module_name": "Code of Ethics and Standards of Professional Conduct",
+    "epub_file": "cfa-program2026L1V10.ePub",
+    "reading_xhtml_path": "OEBPS/CodeOfEthics-R_CFA0006.xhtml",
+    "chunk_count": 75,
+    "chunk_file": "V10_CFA0006.json"
+  },
+  {
+    "volume": 10,
+    "volume_name": "Ethics",
+    "module_code": "CFA1701",
+    "module_name": "Ethics and Trust in the Investment Profession",
+    "epub_file": "cfa-program2026L1V10.ePub",
+    "reading_xhtml_path": "OEBPS/EthicsAndTrust-R_CFA1701.xhtml",
+    "chunk_count": 121,
+    "chunk_file": "V10_CFA1701.json"
+  },
+  {
+    "volume": 10,
+    "volume_name": "Ethics",
+    "module_code": "CFA2160",
+    "module_name": "Ethics Application",
+    "epub_file": "cfa-program2026L1V10.ePub",
+    "reading_xhtml_path": "OEBPS/EthicsApplication-R_CFA2160.xhtml",
+    "chunk_count": 205,
+    "chunk_file": "V10_CFA2160.json"
+  },
+  {
+    "volume": 10,
+    "volume_name": "Ethics",
+    "module_code": "CFA0121",
+    "module_name": "Introduction to the Global Investment Performance Standards (GIPS)",
+    "epub_file": "cfa-program2026L1V10.ePub",
+    "reading_xhtml_path": "OEBPS/Ethics_IntroToGIPS-R_CFA0121.xhtml",
+    "chunk_count": 27,
+    "chunk_file": "V10_CFA0121.json"
+  },
+  {
+    "volume": 10,
+    "volume_name": "Ethics",
+    "module_code": "CFA0008",
+    "module_name": "Guidance for Standards I–VII",
+    "epub_file": "cfa-program2026L1V10.ePub",
+    "reading_xhtml_path": "OEBPS/GuidanceForStandards-R_CFA0008.xhtml",
+    "chunk_count": 874,
+    "chunk_file": "V10_CFA0008.json"
+  }
+]

@@ -1,0 +1,1100 @@
+[
+  {
+    "text": "This learning module applies time value of money principles in valuing financial assets. The first lesson focuses on solving for the present value of expected future cash flows associated with bonds and stocks. In the second lesson, the focus shifts to solving for implied bond and stock returns given current prices. This includes solving for and interpreting implied growth rates associated with given stock prices. The final lesson introduces cash flow additivity, an important principle which ensures that financial asset prices do not allow investors to earn risk-free profits, illustrated with several examples. The material covered in this learning module provides an important foundation for candidates in understanding how financial assets are priced in markets.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "an important foundation for candidates in understanding how financial assets are priced in markets.\n\n[Figure: Learning Module Overview]\n\n• The price of a bond is the sum of the present values of the bond’s promised coupon payments and its par value. For discount bonds, the price reflects only the present value of the bond’s par value.\n\n• The value of a stock should reflect the sum of the present values of the stock’s expected future dividends in perpetuity.\n\n• Stock valuation models are classified by the expected growth pattern assumed for future dividends: (1) no growth, (2) constant growth, or (3) changing dividend growth.\n\n• If a bond’s price is known, the bond’s implied return can be computed using the bond’s price and its promised future cash flows.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "the bond’s implied return can be computed using the bond’s price and its promised future cash flows.\n\n• A stock’s required return can be estimated given the stock’s current price and assumptions about its expected future dividends and growth rates.\n\n• A stock’s implied dividend growth rate can be estimated given the stock’s current price and assumptions about its expected future dividends and required return.\n\n• If valuing two (or more) cash flow streams, the cash flow additivity principle allows for the cash flow streams to be compared (as long as the cash flows occur at the same point in time).\n\n• Application of cash flow additivity allows for confirmation that asset prices are the same for economically equivalent assets (even if the assets have differing cash flow streams).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "e the same for economically equivalent assets (even if the assets have differing cash flow streams).\n\n• Several real-world applications of cash flow additivity are used to illustrate no-arbitrage pricing.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the present value (PV) of fixed-income and equity instruments based on expected future cash flows \nThe timing of cash flows associated with financial instruments affects their value, with cash inflows valued more highly the sooner they are received. The time value of money represents the trade-off between cash flows received today versus those received on a future date, allowing the comparison of the current or present value of one or more cash flows to those received at different times in the future. This difference is based upon an appropriate discount rate r as shown in the prior learning module, which varies based upon the type of instrument and the timing and riskiness of expected cash flows.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 4,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "which varies based upon the type of instrument and the timing and riskiness of expected cash flows.\n\nIn general, the relationship between a current or present value (PV) and future value (FV) of a cash flow, where r is the stated discount rate per period and t is the number of compounding periods, is as follows:\n\nEquation 1 \n\nFVt = PV(1 + r)t.\n\nIf the number of compounding periods t is very large, that is, t→∞, we compound the initial cash flow on a continuous basis as follows:\n\nEquation 2 \n\nFVt = PVer t.\n\nConversely, present values can be expressed in future value terms, which requires recasting Equation 1 as follows:\n\nEquation 3 \n\n $[(FV_t = PV (1 + r)^t); (PV = FV_t [(1)/((1 + r)^t)]); (PV = FV_t (1 + r)^− t)]$  .\n\nThe continuous time equivalent expression of Equation 3 is as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 5,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "(PV = FV_t (1 + r)^− t)]$  .\n\nThe continuous time equivalent expression of Equation 3 is as follows:\n\nEquation 4 \n\nPVt = FVe−r t.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Fixed-income instruments are debt instruments, such as a bond or a loan, that represent contracts under which an issuer borrows money from an investor in exchange for a promise of future repayment. The discount rate for fixed-income instruments is an interest rate, and the rate of return on a bond or loan is often referred to as its yield-to-maturity (YTM).\n\nCash flows associated with fixed-income instruments usually follow one of three general patterns:\n\n• Discount: An investor pays an initial price (PV) for a bond or loan and receives a single principal cash flow (FV) at maturity. The difference (FV − PV) represents the interest earned over the life of the instrument.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money",
+    "chunkIndex": 7,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "t maturity. The difference (FV − PV) represents the interest earned over the life of the instrument.\n\n• Periodic Interest: An investor pays an initial price (PV) for a bond or loan and receives interest cash flows (PMT) at pre-determined intervals over the life of the instrument, with the final interest payment and the principal (FV) paid at maturity.\n\n• Level Payments: An investor pays an initial price (PV) and receives uniform cash flows at pre-determined intervals (A) through maturity which represent both interest and principal repayment.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money",
+    "chunkIndex": 8,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "The discount cash flow pattern is shown in Exhibit 1:\n\n[Figure: Exhibit 1: Discount Bond Cash Flows]\n [Figure: A visual representation of the financial aspects of a bond investment, highlighting the concept of present and future values, as well as the interest component gained over a specific time period.]",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments",
+    "chunkIndex": 9,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "f present and future values, as well as the interest component gained over a specific time period.]\n\nExpand / Collapse Extended DescriptionAn illustration featuring three bars. The first bar is labeled 'P V' and represents the investor's payment of the discounted value of a bond at inception. The second bar indicates 'F V after 5 years' and represents the investor receiving the final bond principal payment at maturity. The third bar is divided into two colors: red for 'F V' and yellow for 'P V.' A label states that 'F V minus P V represents interest over the increment period.'\"The present value (PV) calculation for a discount bond with principal (FV) paid at time t with a market discount rate of r per period is:\n\nEquation 5 \n\nPV(Discount Bond) = FVt / (1 + r)t.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments",
+    "chunkIndex": 10,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "t with a market discount rate of r per period is:\n\nEquation 5 \n\nPV(Discount Bond) = FVt / (1 + r)t.\n\nThe investor’s sole source of return is the difference between the price paid (PV) and full principal (FV) received at maturity. This type of bond is often referred to as a zero-coupon bond given the lack of intermediate interest cash flows, which for bonds are generally referred to as coupons.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments",
+    "chunkIndex": 11,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "While most governments issue fixed coupon bonds with principal paid at maturity, for many government issuers such as the United States, United Kingdom, or India, investors buy and sell individual interest or principal cash flows separated (or stripped) from these instruments as discount bonds. Consider a single principal cash flow payable in 20 years on a Republic of India government bond issued when the YTM is 6.70 percent. For purposes of this simplified example, we use annual compounding, that is, t in Equation 5 is equal to the number of years until the cash flow occurs.\n\n• What should an investor expect to pay for this discount bond per INR100 of principal?\n\nSolution:\n\nINR27.33\n\nWe solve for PV given r of 6.70 percent, t = 20, and FV20 of INR100 using Equation 5:",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments > Discount Bonds under Positive and Negative Interest Rates",
+    "chunkIndex": 12,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "on:\n\nINR27.33\n\nWe solve for PV given r of 6.70 percent, t = 20, and FV20 of INR100 using Equation 5:\n\nPV = INR100 / (1 + 0.067)20 = INR27.33.\n\nWe may also use the Microsoft Excel or Google Sheets PV function:\n\n= PV (rate, nper, pmt, FV, type), \n\nwhere:\n\nrate = the market discount rate per period,\n\nnper = the number of periods,\n\npmt = the periodic coupon payment (zero for a discount bond),\n\nFV = future or face value, and\n\ntype = payments made at the end (0 as in this case) or beginning (1) of each period.\n\nAs a cash outflow (or price paid), the Excel PV solution has a negative sign, so:\n\nPV = (27.33) = PV (0.067,20,0,100,0).\n\nWhile the principal (FV) is a constant INR100, the price (PV) changes as both time passes, and interest rates change.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments > Discount Bonds under Positive and Negative Interest Rates",
+    "chunkIndex": 13,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "al (FV) is a constant INR100, the price (PV) changes as both time passes, and interest rates change.\n\n• If we assume that interest rates remain unchanged, what is the price (PV) of the bond in three years’ time? \n\nSolution:\n\nINR33.21\n\nSolve for PV by substituting t = 17 into the prior calculation using Equation 5:\n\nPV = INR100 / (1 + 0.067)17 = INR33.21.\n\nThe INR5.88 price increase with a constant r represents implied interest earned over the three years. If the interest rate is positive, the PV generally rises (or accretes) over time to reach FV as time passes and t approaches zero.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments > Discount Bonds under Positive and Negative Interest Rates",
+    "chunkIndex": 14,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ve, the PV generally rises (or accretes) over time to reach FV as time passes and t approaches zero.\n\n• Prices also change as interest rates change. Suppose after purchase at t = 0 we observe an immediate drop in the bond price to INR22.68224 per INR100 of principal. What is the implied interest rate on the discount bond? \n\nSolution:\n\n7.70 percent\n\nHere we may solve for r in Equation 5 as follows:\n\nINR22.68224 = INR100 / (1 + r)20.\n\nRearranging Equation 5, we get:\n\nr = 7.70 percent = (100/22.68224)1/20 − 1.\n\nAlternatively, we may use the Microsoft Excel or Google Sheets RATE function:\n\n= RATE (nper, pmt, PV, FV, type, guess) using the same arguments as above, with guess as an optional estimate argument, which must be between 0 and 1 and defaults to 0.1, as follows:",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments > Discount Bonds under Positive and Negative Interest Rates",
+    "chunkIndex": 15,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ess as an optional estimate argument, which must be between 0 and 1 and defaults to 0.1, as follows:\n\n7.70 percent = RATE (20,0,-22.68224,100,0,0.1).\n\nThis shows that a 100 basis point (1.00 percent) increase in r results in an INR4.65 price decrease, underscoring the inverse relationship between price and YTM.\n\n• Now consider a bond issued at negative interest rates. In July 2016, Germany became the first eurozone country to issue 10-year sovereign bonds at a negative yield. If the German government bond annual YTM was −0.05 percent when issued, calculate the present value (PV) of the bond per EUR100 of principal (FV) at the time of issuance. \n\nSolution:\n\nEUR100.50\n\nSolve for PV given r of −0.05 percent, t =10, and FV10 of EUR100 using Equation 1:\n\nPV = EUR100.50 = EUR100 / (1 − 0.0005)10,",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments > Discount Bonds under Positive and Negative Interest Rates",
+    "chunkIndex": 16,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": ".05 percent, t =10, and FV10 of EUR100 using Equation 1:\n\nPV = EUR100.50 = EUR100 / (1 − 0.0005)10,\n\nor\n\nPV = (100.50) = PV (−0.0005,10,0,100,0).\n\nAt issuance, this bond is priced at a premium, meaning that an investor purchasing the bond at issuance paid EUR0.50 above the future value expected at maturity, which is the principal.\n\n• Six years later, when German inflation reached highs not seen in decades and investors increased their required nominal rate of return, say we observed that the German government bond in question 4 is now trading at a price (PV) of EUR95.72 per EUR100 principal. What is the YTM on this bond? \n\nSolution:\n\n1.10 percent\n\nUse Equation 5 to solve for r given a PV of 95.72, FV of 100, and t = 4, we get:\n\nEUR95.72 = EUR100 / (1 + r)4; r = 1.10%, \n\nor",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments > Discount Bonds under Positive and Negative Interest Rates",
+    "chunkIndex": 17,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "r given a PV of 95.72, FV of 100, and t = 4, we get:\n\nEUR95.72 = EUR100 / (1 + r)4; r = 1.10%, \n\nor\n\n1.10% = RATE (4,0,-95.72,100,0,0.1).\n\nIn the case of the Republic of India discount bond, a higher interest rate will reduce the bond’s price. However, in contrast to the accreting price of a discount bond, the premium bond’s price will decline (or amortize) over time to reach the EUR100 future value at maturity.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.1. Discount Instruments > Discount Bonds under Positive and Negative Interest Rates",
+    "chunkIndex": 18,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "A periodic cash flow pattern for fixed-income interest payments with principal repaid at maturity is shown in Exhibit 2. In this case, all the periodic cash flow payments are identical and occur on a semiannual basis.\n\n[Figure: Exhibit 2: Coupon Bond Cash Flows]\n [Figure: An illustration of timeline of bond investment featuring initial payment, periodic coupon payments, and final payment at maturity.]",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument",
+    "chunkIndex": 19,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ond investment featuring initial payment, periodic coupon payments, and final payment at maturity.]\n\nExpand / Collapse Extended DescriptionAn illustration showing the timeline of a bond investment. The first bar labelled F V, represents the investor paying the present value of the bond at inception. Subsequent small bars labeled 'P M T' depict periodic coupon payments with values ranging from 0.5 to 6.0. The final bar indicates the investor receiving the final coupon and principal payment at the bond's maturity, represented as 'P M T+F V'.Pricing a coupon bond extends the single cash flow calculation for a discount bond to a general formula for calculating a bond’s price (PV) given the market discount rate on a coupon date, as follows:\n\nEquation 6",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument",
+    "chunkIndex": 20,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "lating a bond’s price (PV) given the market discount rate on a coupon date, as follows:\n\nEquation 6\n\nPV(Coupon Bond) = PMT1 / (1 + r)1 + PMT2 / (1 + r)2 + … + (PMTN + FVN) / (1 + r)N.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument",
+    "chunkIndex": 21,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "At the height of the COVID pandemic, the government of Greece issued a 2 percent annual coupon bond maturing in seven years.\n\n• If the observed YTM at issuance was 2.00 percent, what was the issuance price (PV) per EUR100 of principal? \n\nSolution:\n\nEUR100\n\nSolve for PV using Equation 6 with PMTi = EUR2, r = 2.00%, and FV = EUR100:\n\nPV = EUR100\n\n=  $(2)/(1.02) + (2)/(1.02^2) + (2)/(1.02^3) + (2)/(1.02^4) + (2)/(1.02^5) + (2)/(1.02^6) + (102)/(1.02^7)$  .\n\nWe may solve this using the Microsoft Excel or Google Sheets PV function introduced earlier (PV (0.02,7,2,100,0)). The issuance price equals the principal (PV = FV). This relationship holds on a coupon date for any bond where the fixed periodic coupon is equal to the discount rate.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > Hellenic Republic of Greece Annual Coupon Bond",
+    "chunkIndex": 22,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "p holds on a coupon date for any bond where the fixed periodic coupon is equal to the discount rate.\n\nThe present value of each cash flow may be solved using Equation 5. For example, the final EUR102 interest and principal cash flow in seven years is:\n\nPV = EUR88.80 = EUR102/(1.02)7.\n\nThe following table shows the present value of all bond cash flows:\n\n| Years/Periods | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| FV |  | 2 | 2 | 2 | 2 | 2 | 2 | 102 |\n| PV | 100.00 | 1.96 | 1.92 | 1.88 | 1.85 | 1.81 | 1.78 | 88.80 |",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > Hellenic Republic of Greece Annual Coupon Bond",
+    "chunkIndex": 23,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "|  | 2 | 2 | 2 | 2 | 2 | 2 | 102 |\n| PV | 100.00 | 1.96 | 1.92 | 1.88 | 1.85 | 1.81 | 1.78 | 88.80 |\n\n• Next, let’s assume that, exactly two years later, a sharp rise in Eurozone inflation drove the Greek bond’s price lower to EUR93.091 (per EUR100 of principal). What would be the implied YTM expected by investors under these new market conditions? \n\nSolution:\n\n3.532 percent\n\nIn this case, we must solve for r using Equation 6, with PV equal to 93.091, as follows:\n\nPV = 93.091 = 2/(1+r) + 2/(1+r)2 + 2/(1+r)3 + 2/(1+r)4 + 102/(1+r)5.\n\nHere we may use the Microsoft Excel or Google Sheets RATE function (RATE (5,2,93.091,100,0,0.1)) to solve for r of 3.532 percent. Investors in fixed coupon bonds face a capital loss when investors expect a higher YTM.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > Hellenic Republic of Greece Annual Coupon Bond",
+    "chunkIndex": 24,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "532 percent. Investors in fixed coupon bonds face a capital loss when investors expect a higher YTM.\n\nThe interest rate r used to discount all cash flows in Equation 6 is the bond’s YTM, which is typically quoted on an annual basis. However, many bonds issued by public or private borrowers pay interest on a semiannual basis. In Example 3, we revisit the Republic of India bond from which a single cash flow was stripped in an earlier simplified example.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > Hellenic Republic of Greece Annual Coupon Bond",
+    "chunkIndex": 25,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Consider the 20-year Republic of India government bond from which the discount bond in Example 1 was separated (or stripped). The bond was issued at an annualized coupon rate of 6.70 percent and a YTM of 6.70 percent, and the coupon payments are semiannual.\n\n• Solve for the price of the bond at issuance. \n\nSolution:\n\nINR100\n\nAs coupon periods are semiannual, for a principal of INR100, PMT = INR3.35 (=6.70/2) and the periodic discount rate is 3.35 percent (=6.70 percent/2), as follows:\n\nPV = 3.35/(1.0335) + 3.35/(1.0335)2 + … + 3.35/(1.0335)39 + 103.35/(1.0335)40.\n\nAs shown in Example 2, because the coupon rate is equal to the YTM, we expect this bond to have a PV of INR100 at issuance.\n\n• What is the bond’s price if the YTM immediately rises to 7.70 percent? \n\nSolution:\n\nINR89.88",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > Republic of India Semiannual Coupon Bond",
+    "chunkIndex": 26,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "nce.\n\n• What is the bond’s price if the YTM immediately rises to 7.70 percent? \n\nSolution:\n\nINR89.88\n\nWe can solve for the PV as INR89.88 using Equation 6 with r = 3.85% (=7.70/2) or using the Microsoft Excel or Google Sheets PV function (PV (0.0385,40,3.35,100,0)). The first and final three cash flows are shown below:\n\n| r | Years | 0 | 0.5 | 1 | 1.5 | 19 | 19.5 | 20 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Periods | 0 | 1 | 2 | 3 | 38 | 39 | 40 |\n|  | FV |  | 3.35 | 3.35 | 3.35 | 3.35 | 3.35 | 103.35 |\n| 6.70% | PV | 100.00 | 3.24 | 3.14 | 3.03 | 0.96 | 0.93 | 27.66 |\n| 7.70% | PV | 89.88 | 3.23 | 3.11 | 2.99 | 0.80 | 0.77 | 22.81 |",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > Republic of India Semiannual Coupon Bond",
+    "chunkIndex": 27,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": ".14 | 3.03 | 0.96 | 0.93 | 27.66 |\n| 7.70% | PV | 89.88 | 3.23 | 3.11 | 2.99 | 0.80 | 0.77 | 22.81 |\n\n• Recalculate the discount bond price for the single principal payment in 20 years from Example 1 , where YTM = 6.70, and discounting is done semiannually. \n\nSolution:\n\nINR26.77\n\nUsing Equation 5:\n\nPV(FV40) = INR26.77 = 100 / (1.0335)40.\n\nDiscounting on a semiannual basis for 40 periods, PV(FV40) of 26.77 is less than the original PV of 27.33 using 20 annual periods from Example 1 (since 1/(1+r)t > 1/(1+r/2)2t when r ≥ 0).",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > Republic of India Semiannual Coupon Bond",
+    "chunkIndex": 28,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "iginal PV of 27.33 using 20 annual periods from Example 1 (since 1/(1+r)t > 1/(1+r/2)2t when r ≥ 0).\n\nA perpetual bond is a less common type of coupon bond with no stated maturity date. Most perpetual bonds are issued by companies to obtain equity-like financing and often include redemption features. As N→∞ in Equation 6, we can simplify this to solve for the present value of a perpetuity (or perpetual fixed periodic cash flow without early redemption), where r > 0, as follows:\n\nEquation 7 \n\nPV(Perpetual Bond) = PMT / r.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > Republic of India Semiannual Coupon Bond",
+    "chunkIndex": 29,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "In 2020, KB Financial (the holding company for Kookmin Bank) issued KRW325 billion in perpetual bonds with a 3.30 percent quarterly coupon.\n\n• Calculate the bond’s YTM if the market price was KRW97.03 (per KRW100). \n\nSolution:\n\n3.40 percent\n\nSolve for r in Equation 7 given a PV of KRW97.03 and a periodic quarterly coupon (PMT) of KRW0.825 (= (3.30% × KRW100)/4):\n\nKRW97.03 = KRW0.825 / r ;\n\nr = 0.85% per period, or 3.40% (=0.85% × 4) on an annualized basis.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.2. Coupon Instrument > KB Financial Perpetual Bond",
+    "chunkIndex": 30,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Examples of fixed-income instruments with level payments, which combine interest and principal cash flows through maturity, include fully amortizing loans such as mortgages and a fixed-income stream of periodic cash inflows over a finite period known as an annuity. Exhibit 3 illustrates an example of level monthly cash flows based upon a mortgage.\n\n[Figure: Exhibit 3: Mortgage Cash Flows]\n [Figure: Monthly cash flows based upon mortgage are shown for 360 months. P V represents the principal amount of loan at inception. Investor receives a fixed periodic payment over 360 months which is equal to sum of the interest and the principal payments.] \n\nWe may calculate the periodic annuity cash flow (A), which occurs at the end of each respective period, as follows:\n\nEquation 8",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.3. Annuity Instruments",
+    "chunkIndex": 31,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "c annuity cash flow (A), which occurs at the end of each respective period, as follows:\n\nEquation 8\n\n $A = (r (P V))/(1 − (1 + r)^− t)$  ,\n\nwhere:\n\nA = periodic cash flow,\n\nr = market interest rate per period,\n\nPV = present value or principal amount of loan or bond, and\n\nt = number of payment periods.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.3. Annuity Instruments",
+    "chunkIndex": 32,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "An investor seeks a fixed-rate 30-year mortgage loan to finance 80 percent of the purchase price of USD1,000,000 for a residential building.\n\n• Calculate the investor’s monthly payment if the annual mortgage rate is 5.25 percent. \n\nSolution:\n\nSolve for A using Equation 8 with r = 0.4375% (= 5.25%/12), t of 360, and PV of USD800,000 (=80% × USD1,000,000):\n\n $A = U S D 4 , 417.63 = (0.4375 % (USD 800,000))/(1 − (1 + 0.4375 %)^− 360)$  .\n\nThe 360 level monthly payments consist of both principal and interest.\n\n• What is the principal amortization and interest breakdown of the first two monthly cash flows? \n\nSolution:\n\nMonth 1 interest is USD3,500 and principal is USD917.63\n\nMonth 2 interest is USD3,495.99 and principal is USD921.64\n\n• Month 1:",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.3. Annuity Instruments > Mortgage Cash Flows",
+    "chunkIndex": 33,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "0 and principal is USD917.63\n\nMonth 2 interest is USD3,495.99 and principal is USD921.64\n\n• Month 1:\n\n• Interest: USD3,500 = USD800,000 × 0.4375% (=PV0 × r)\n\n• Principal Amortization: USD4,417.63 − USD3,500 = USD917.63\n\n• Remaining Principal (PV1): USD799,082.37 = USD800,000 − USD917.63\n\n• Month 2:\n\n• Interest: USD3,495.99 = USD799,082.37 × 0.4375% (=PV1 × r)\n\n• Principal Amortization: USD4,417.63 − USD3,495.99 = USD921.64\n\n• Remaining Principal (PV2): USD798,160.73 = USD799,082.37 − USD921.64\n\nAlthough the periodic mortgage payment is constant, the proportion of interest per payment declines while the principal amortization rises over time. The following spreadsheet shows the first and final three monthly cash flows.",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.3. Annuity Instruments > Mortgage Cash Flows",
+    "chunkIndex": 34,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ation rises over time. The following spreadsheet shows the first and final three monthly cash flows.\n\n| Month | Total Monthly Payment | Monthly Interest Payment | Monthly Principal Repayment | Remaining Principal |\n| --- | --- | --- | --- | --- |\n| 1 | $ 4,417.63 | $ 3,500.00 | $ 917.63 | $ 799,082.37 |\n| 2 | $ 4,417.63 | $ 3,495.99 | $ 921.64 | $ 798,160.73 |\n| 3 | $ 4,417.63 | $ 3,491.95 | $ 925.68 | $ 797,235.05 |\n| … |  |  |  |  |\n| 358 | $ 4,417.63 | $ 57.48 | $ 4,360.15 | $ 8,777.61 |\n| 359 | $ 4,417.63 | $ 38.40 | $ 4,379.23 | $ 4,398.39 |\n| 360 | $ 4,417.63 | $ 19.24 | $ 4,398.39 | $ 0.00 |",
+    "sectionPath": "Learning Outcome > 2.1. Fixed-Income Instruments and the Time Value of Money > 2.1.3. Annuity Instruments > Mortgage Cash Flows",
+    "chunkIndex": 35,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Equity investments, such as preferred or common stock, represent ownership shares in a company which entitle investors to receive any discretionary cash flows in the form of dividends. Unlike fixed-income instruments, equity investments have no maturity date and are assumed to remain outstanding indefinitely, or until a company is sold, restructured, or liquidated. One way to value a company’s shares is by discounting expected future cash flows using an expected rate of return (r). These cash flows include any periodic dividends received plus the expected price received at the end of an investment horizon.\n\nCommon assumptions associated with valuing equity instruments based upon dividend cash flows often follow one of three general approaches:",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money",
+    "chunkIndex": 36,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "uing equity instruments based upon dividend cash flows often follow one of three general approaches:\n\n• Constant Dividends: An investor pays an initial price (PV) for a preferred or common share of stock and receives a fixed periodic dividend (D).\n\n• Constant Dividend Growth Rate: An investor pays an initial price (PV) for a share of stock and receives an initial dividend in one period (Dt+1), which is expected to grow over time at a constant rate of g.\n\n• Changing Dividend Growth Rate: An investor pays an initial price (PV) for a share of stock and receives an initial dividend in one period (Dt+1). The dividend is expected to grow at a rate that changes over time as a company moves from an initial period of high growth to slower growth as it reaches maturity.",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money",
+    "chunkIndex": 37,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "me as a company moves from an initial period of high growth to slower growth as it reaches maturity.\n\nThe simplest case of a stock that is assumed to pay constant dividends in perpetuity is shown in Exhibit 4.\n\n[Figure: Exhibit 4: Equity Cash Flows with Constant Dividends]\n [Figure: A stock that pays constant dividends in perpetuity is shown. The amount of dividends paid each year is D.  P V represents the current share price. ] \n\nThe price of a preferred or common share expected to pay a constant periodic dividend is an infinite series that simplifies to the formula for the present value of a perpetuity shown and is similar to the valuation of a perpetual bond that we encountered earlier. Specifically, the valuation in Equation 7:\n\nEquation 9 \n\n $P V_t = ∑_i = 1^∞ (D_t)/((1 + r)^i)$  , and",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money",
+    "chunkIndex": 38,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ecifically, the valuation in Equation 7:\n\nEquation 9 \n\n $P V_t = ∑_i = 1^∞ (D_t)/((1 + r)^i)$  , and\n\nEquation 10 \n\n $P V_t = (D_t)/(r)$  .\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money",
+    "chunkIndex": 39,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Shipline PLC is a company that pays regular dividends of GBP1.50 per year, which are expected to continue indefinitely.\n\n• What is Shipline’s expected stock price if shareholders’ required rate of return is 15 percent?\n\nSolution:\n\nGBP10\n\nSolve for PV using Equation 10, where D is GBP1.50 and the rate of return per period r is 15 percent:\n\nPV = GBP10.00 = GBP1.50/0.15.\n\nAlternatively, a common equity forecasting approach is to assume a constant dividend growth rate (g) into perpetuity, as illustrated in Exhibit 5.",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant Dividend Cash Flows",
+    "chunkIndex": 40,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "roach is to assume a constant dividend growth rate (g) into perpetuity, as illustrated in Exhibit 5.\n\n[Figure: Exhibit 5: Equity Cash Flows with Constant Dividend Growth]\n [Figure: A constant dividend growth rate equal to g into perpetuity is shown for share price with present value as P V. The dividend paid out at time t plus i is calculated as D multiplied by (1 plus g) raised to the power of i, where i represents the year.] \n\nIf dividends grow at a rate of g per period and are paid at the end of each period, the next dividend (at time t + 1) may be shown as follows:\n\nEquation 11 \n\nDt +1 = Dt (1 + g),\n\nor generally in i periods as:\n\nEquation 12 \n\nDt +i= Dt (1 + g)i.\n\nIf dividend cash flows continue to grow at g indefinitely, then we may rewrite Equation 10 as follows:\n\nEquation 13",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant Dividend Cash Flows",
+    "chunkIndex": 41,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "flows continue to grow at g indefinitely, then we may rewrite Equation 10 as follows:\n\nEquation 13\n\n $P V_t = ∑_i = 1^∞ (D_t (1 + g)^i)/((1 + r)^i)$  ,\n\nwhich simplifies to:\n\nEquation 14 \n\n $P V_t = (D_t (1 + g))/(r − g) = (D_t + 1)/(r − g)$  ,\n\nwhere r – g > 0.\n\nAn alternative to constant dividend growth is an assumption of changing growth. This is common for evaluating the share price of firms expected to experience an initial rapid rise in cash flow, followed by slower growth as a company matures. The simplest form of changing dividend growth is the two-stage model shown in Exhibit 6.",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant Dividend Cash Flows",
+    "chunkIndex": 42,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ny matures. The simplest form of changing dividend growth is the two-stage model shown in Exhibit 6.\n\n[Figure: Exhibit 6: Equity Cash Flows with Two-Stage Dividend Growth]\n [Figure: Two-stage model for changing dividend growth for share with current price P V is shown. The higher short-term dividend growth rate for the first three years is g s, followed by lower long-term growth rate g l.] \n\nThe example in Exhibit 6 shows a company with an initial higher short-term dividend growth of gs for the first three years, followed by lower long-term growth (gl, where gs > gl) indefinitely thereafter. If we generalize the initial growth phase to n periods followed by indefinite slower growth at gl, we obtain a modified version of Equation 14 as follows:\n\nEquation 15",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant Dividend Cash Flows",
+    "chunkIndex": 43,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ndefinite slower growth at gl, we obtain a modified version of Equation 14 as follows:\n\nEquation 15\n\n $P V_t = ∑_i = 1^n (D_t (1 + g_s)^i)/((1 + r)^i) + ∑_j = n + 1^∞ (D_t + n (1 + g_l)^j)/((1 + r)^j)$  .\n\nNote that the second expression in Equation 15 involves constant growth starting in n periods, for which we can substitute the geometric series simplification:\n\nEquation 16 \n\n $P V_t = ∑_i = 1^n (D_t (1 + g_s)^i)/((1 + r)^i) + (E ( S_t + n ))/((1 + r)^n)$  ,\n\nwhere the stock value of the stock in n periods ( $E ( S_t + n$ ) is referred to as the terminal value) and is equal to the following:\n\nEquation 17 \n\n $E ( S_t + n ) = (D_t + n + 1)/(r − g_l)$  .",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant Dividend Cash Flows",
+    "chunkIndex": 44,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "l value) and is equal to the following:\n\nEquation 17 \n\n $E ( S_t + n ) = (D_t + n + 1)/(r − g_l)$  .\n\nWe revisit the Shipline PLC stock price example to evaluate the effects of constant dividend, constant dividend growth and changing dividend growth assumptions on a company’s expected share price.\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant Dividend Cash Flows",
+    "chunkIndex": 45,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Recall that based on a constant GBP1.50 annual dividend and required return of 15 percent, we showed Shipline PLC’s expected stock price to be GBP10.00. Suppose instead that an investment analyst assumes that Shipline will grow its annual dividend by 6 percent per year indefinitely.\n\n• How does Shipline’s expected share price change under the analyst’s constant growth assumption? \n\nSolution:\n\nGBP17.67\n\nUsing Equation 14, solve for PV using Dt+1 of GBP1.59 (=GBP1.50 × (1 + 0.06)), r of 15%, and g of 6%:\n\nPV = GBP1.59 / (15% − 6%) = GBP17.67.\n\nNote that a higher growth rate g increases the PV by reducing the denominator (r − g).",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant and Changing Dividend Growth",
+    "chunkIndex": 46,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "= GBP17.67.\n\nNote that a higher growth rate g increases the PV by reducing the denominator (r − g).\n\n• How does Shipline’s expected share price change if we assume instead an initial dividend growth of 6 percent over a three-year period followed by constant 2 percent dividend growth thereafter? \n\nSolution:\n\nGBP13.05\n\nWe may solve for Shipline’s expected share price (PV) using Equation 15–Equation 17 and Dt = 1.5, gs = 6%, n = 3, r = 15%, and gl = 2%, as follows:\n\n $P V_t = ∑_i = 1^3 (1.50 (1 + 0.06)^i)/((1 + 0.15)^i) + ∑_j = 4^∞ (D_t + 3 (1 + 0.02)^j)/((1 + 0.15)^j)$  .",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant and Changing Dividend Growth",
+    "chunkIndex": 47,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "= ∑_i = 1^3 (1.50 (1 + 0.06)^i)/((1 + 0.15)^i) + ∑_j = 4^∞ (D_t + 3 (1 + 0.02)^j)/((1 + 0.15)^j)$  .\n\nAs a first step, we calculate the present value of dividends associated with the higher 6 percent growth rate over the first three years as shown in the first expression. As a second step, we calculate the present value of future dividends at a lower 2 percent growth rate for an indefinite period. The sum of these two steps is the expected share price.\n\n• Step 1\n\nSolve for the first step as GBP3.832 with dividend cash flows for the initial growth period as shown in the following spreadsheet:\n\n| t | D | PV(D) at r% |\n| --- | --- | --- |\n| 0 | 1.500 |  |\n| 1 | 1.590 | 1.383 |\n| 2 | 1.685 | 1.274 |\n| 3 | 1.787 | 1.175 |\n| PV(ST growth) | 3.832 |\n\n• Step 2",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant and Changing Dividend Growth",
+    "chunkIndex": 48,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "1 | 1.590 | 1.383 |\n| 2 | 1.685 | 1.274 |\n| 3 | 1.787 | 1.175 |\n| PV(ST growth) | 3.832 |\n\n• Step 2\n\nAs shown in Equation 17, the second expression simplifies as follows:\n\n $(E ( S_4 ))/((1 + r)^3) ; with E ( S_4 ) = (D_4)/(r − g_l)$  .\n\nWe may solve for D4 as GBP1.823 (=1.787 × 1.02 = D3(1 + gl)) and the second expression to be GBP9.22 as follows:\n\nGBP9.22 =  $((1.823)/((0.15 − 0.02)))/((1.15)^3)$  .\n\n• Step 3\n\nThe sum of these two steps gives us an expected Shipline share price of GBP13.05 (=3.83 + 9.22).\n\nIn the following table, we show the sensitivity of Shipline’s expected share price (PV) to changes in the long-term growth rate (gl) after three years of 6 percent dividend growth:\n\n| Share Price | LT Growth Rate |\n| --- | --- |\n| 11.66 | 0% |\n| 13.05 | 2% |\n| 14.94 | 4% |\n| 17.67 | 6% |",
+    "sectionPath": "Learning Outcome > 2.2. Equity Instruments and the Time Value of Money > Constant and Changing Dividend Growth",
+    "chunkIndex": 49,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the implied return of fixed-income instruments and required return and implied growth of equity instruments given the present value (PV) and cash flows\nLesson 1 addressed the time value of money trade-off between cash flows occurring today versus those in the future for certain fixed income and equity instruments. Market participants often face a situation in which both the present and future values of instruments or cash flows may be known. In this case it becomes possible to solve for the implied return or growth rate implied by the current price and features of the future cash flows. In this sense, solving for the implied growth or return provides a view of the market expectations that are incorporated into the market price of the asset.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Fixed-income instruments are characterized by contractual interest and principal cash flows. If we observe the present value (or price) and assume that all future cash flows occur as promised, then the discount rate (r) or yield-to-maturity (YTM) is a measure of implied return under these assumptions for the cash flow pattern.\n\nIn the case of a discount bond or instrument, recall that an investor receives a single principal cash flow (FV) at maturity, with (FV − PV) representing the implied return, as shown in Exhibit 7.\n\n[Figure: Exhibit 7: Discount Bond Implied Return]\n [Figure: Graph depicts bond value at start versus principal payment at five-year maturity. Shows compounding effect on bond growth over time.]",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments",
+    "chunkIndex": 52,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "versus principal payment at five-year maturity. Shows compounding effect on bond growth over time.]\n\nWe may rearrange Equation 5 from earlier to solve for the implied periodic return earned over the life of the instrument (t periods):\n\nEquation 18 \n\n $r = tth-root((F V_t)/(P V)) − 1 = ((F V_t)/(P V))^(1)/(t) − 1$  .\n\n[Figure: Example 8]",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments",
+    "chunkIndex": 53,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Recall from Example 1 that in 2016, German 10-year government bond investors faced a price of EUR100.50 per EUR100 principal and an annual YTM of −0.05 percent at issuance. That is, the German 10-year government bond was initially priced by the market to provide a negative return to the investor. Six years later, these bonds traded at a price (PV) of EUR95.72 per EUR100 principal.\n\n• What was the initial investor’s implied return on this bond over the six-year holding period?\n\nSolution:\n\n−0.81 percent\n\nWe can solve for an investor’s annualized return (r) using Equation 18 and a PV of 100.5, FV of 95.72, and t of 6 as follows:\n\n $r = − 0.81 % = ((95.72)/(100.5))^(1)/(6) − 1$  .",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Discount Bond Implied Return",
+    "chunkIndex": 54,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "PV of 100.5, FV of 95.72, and t of 6 as follows:\n\n $r = − 0.81 % = ((95.72)/(100.5))^(1)/(6) − 1$  .\n\nNote that an investor who purchases the discount bond at issuance and receives EUR100 in 10 years expects an implied return equal to the issuance YTM of −0.05 percent. However, the EUR4.78 price decline for the first six years translates into an annualized return of −0.81 percent, which is below the initial YTM of −0.05 percent. This negative return is consistent with an expected decline in the price (PV) of a discount bond amid higher inflation.\n\n• What is the expected return of an investor who purchases the discount bond at EUR95.72 and holds it for the remaining four years? \n\nSolution:\n\n1.10 percent",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Discount Bond Implied Return",
+    "chunkIndex": 55,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "s the discount bond at EUR95.72 and holds it for the remaining four years? \n\nSolution:\n\n1.10 percent\n\nHere the current price of 95.72 in Equation 18 is now the PV, and the principal of 100 is FV, with t = 4:\n\n $r = 1.10 % = ((100)/(95.72))^(1)/(4) − 1$  .\n\nNote that r of 1.10 percent is equal to the YTM for the remaining four years we derived in Example 1. The cumulative returns across the two investors is equal to the initial −0.05 percent YTM, assuming no transaction costs as follows:\n\n $− 0.05 % = [ (1 − 0.0081)^6 × (1 + 0.011)^4 ]^(1)/(10) − 1$  .\n\nThese relationships are summarized in the following diagram:",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Discount Bond Implied Return",
+    "chunkIndex": 56,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": ")^6 × (1 + 0.011)^4 ]^(1)/(10) − 1$  .\n\nThese relationships are summarized in the following diagram:\n\n [Figure: A graph depicting investment performance: negative 0.8 percent annualized return for initial 6 years, positive 1.10 percent for last four years, and negative 0.05 percent for full 10-year (Y T M). Highlights changing returns over time.] \nUnlike discount bonds, fixed-income instruments that pay periodic interest have cash flows throughout their life until maturity. The uniform discount rate (or internal rate of return) for all promised cash flows is the YTM, a single implied market discount rate for all cash flows regardless of timing as shown for a coupon bond in Exhibit 8.",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Discount Bond Implied Return",
+    "chunkIndex": 57,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "arket discount rate for all cash flows regardless of timing as shown for a coupon bond in Exhibit 8.\n\n[Figure: Exhibit 8: Coupon Bond Implied Return]\n [Figure: The uniform discount rate for promised cash flows Y T M is shown for a coupon bond. The present value of bond at inception is represented by P V. The final coupon value at maturity is given as the sum of P M T and F V.]",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Discount Bond Implied Return",
+    "chunkIndex": 58,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "on is represented by P V. The final coupon value at maturity is given as the sum of P M T and F V.]\n\nThe YTM assumes an investor expects to receive all promised cash flows through maturity and reinvest any cash received at the same YTM. For coupon bonds, this involves periodic interest payments only, while for level payment instruments such as mortgages, the calculation assumes both interest and amortized principal may be invested at the same rate. Like other internal rates of return, the YTM cannot be solved using an equation, but it may be calculated using iteration with a spreadsheet or calculator, a process that solves for r in Equation 19, as follows:\n\nEquation 19 \n\nPV(Coupon Bond) = PMT1 / (1 + r)1 + PMT2 / (1 + r)2 + … + (PMTN + FVN) / (1 + r)N,",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Discount Bond Implied Return",
+    "chunkIndex": 59,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "s:\n\nEquation 19 \n\nPV(Coupon Bond) = PMT1 / (1 + r)1 + PMT2 / (1 + r)2 + … + (PMTN + FVN) / (1 + r)N,\n\nwhere FV equals a bond’s principal and N is the number of periods to maturity.\n\nThe Microsoft Excel or Google Sheets YIELD function can be used to calculate YTM for fixed-income instruments with periodic interest and full principal payment at maturity: = YIELD (settlement, maturity, rate, pr, redemption, frequency, [basis])where: \n\nsettlement = settlement date entered using the DATE function;\n\nmaturity = maturity date entered using the DATE function;\n\nrate = semi-annual (or periodic) coupon;\n\npr = price per 100 face value;\n\nredemption = future value at maturity;\n\nfrequency = number of coupons per year; and\n\n[basis] = day count convention, typically 0 for US bonds (30/360 day count).",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Discount Bond Implied Return",
+    "chunkIndex": 60,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "coupons per year; and\n\n[basis] = day count convention, typically 0 for US bonds (30/360 day count).\n\nExample 9 illustrates the implied return on fixed income instruments with periodic interest.\n\n[Figure: Example 9]",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Discount Bond Implied Return",
+    "chunkIndex": 61,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Recall from Example 2 that seven-year Greek government bonds issued in 2020 with a 2.00 percent annual coupon had a price of EUR93.091 per EUR100 principal two years later.\n\n• What is the implied two-year return for an investor able to reinvest periodic interest at the original YTM of 2.00 percent? \n\nSolution:\n\n−1.445 percent\n\nUsing Equation 18 as for the discount bond, we must first calculate the future value (FV) after two years including the future price of 93.091 and all cash flows reinvested to that date:\n\nFV2 = PMT1(1 + r) + PMT2 + PV2\n\nFV2 = 97.13 = 2 × (1.02) + 2 + 93.091\n\n $r = − 1.445 % = ((97.13)/(100))^(1)/(2) − 1$  .",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Greek Coupon Bond Implied Return",
+    "chunkIndex": 62,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "PMT2 + PV2\n\nFV2 = 97.13 = 2 × (1.02) + 2 + 93.091\n\n $r = − 1.445 % = ((97.13)/(100))^(1)/(2) − 1$  .\n\nThis negative annualized return was due to a EUR6.91 (=100 − 93.091) capital loss which exceeded the periodic interest plus reinvestment proceeds of EUR4.04 (=2 × (1.02) + 2). The fall in the price of the bond to EUR93.091 in 2022 was a result of a rise in Eurozone inflation over the period.",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Greek Coupon Bond Implied Return",
+    "chunkIndex": 63,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "price of the bond to EUR93.091 in 2022 was a result of a rise in Eurozone inflation over the period.\n\nFor an investor purchasing the 2 percent coupon bond in 2022 at a price of EUR93.091, recall that we solved for an r (or YTM) of 3.532 percent. Note that this YTM calculation for the remaining five years assumes all cash flows can be reinvested at 3.532 percent through maturity. The rate(s) at which periodic interest can be reinvested is critical for the implied return calculation for coupon bonds as shown below. YTM is computed assuming that the bond is held to maturity.\n\n [Figure: A bond with initial value of E U R 100 with a 2 percent annual coupon and price of E U R 93.091 two principal years later owing to negative annualized return of 1.445 percent. The Y T M is 3.532 percent.]",
+    "sectionPath": "Learning Outcome > 3.1. Implied Return for Fixed-Income Instruments > Greek Coupon Bond Implied Return",
+    "chunkIndex": 64,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "As noted in the discussion of calculating the present value of an equity investment, the price of a share of stock reflects not only the required return but also the growth of cash flows. If we begin with an assumption of constant growth of dividends from Equation 14, we can rearrange the formula as follows:\n\nEquation 20 \n\n $r − g = (D_t (1 + g))/(P V_t) = (D_t + 1)/(P V_t)$  .\n\nThe left-hand side of Equation 20 simply reflects the difference between the required return and the constant growth rate, and the right-hand side is the dividend yield of the stock based on expected dividends over the next period. Thus, the implied return on a stock given its expected dividend yield and growth is given by Equation 21, as follows:\n\nEquation 21",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth",
+    "chunkIndex": 65,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "tock given its expected dividend yield and growth is given by Equation 21, as follows:\n\nEquation 21\n\n $r = (D_t (1 + g))/(P V_t) + g = (D_t + 1)/(P V_t) + g$  .\n\nSimply put, if we assume that a stock’s dividend grows at a constant rate in perpetuity, the stock’s implied return is equal to its expected dividend yield plus the constant growth rate.\n\nAlternatively, we may be interested in solving for a stock’s implied growth rate, and this relation is given by Equation 22:\n\nEquation 22 \n\n $g = (r * P V_t − D_t)/(P V_t + D_t) = r − (D_t + 1)/(P V_t)$  .\n\nIf a stock’s next expected dividend is known, then we can calculate the implied growth by deducting its expected dividend yield from its required return.\n\n[Figure: Example 10]",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth",
+    "chunkIndex": 66,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Coca-Cola Company stock trades at a share price of USD63.00 and its annualized expected dividend per share during the next year is USD1.76.\n\n• If an analyst expects Coca-Cola’s dividend per share to increase at a constant 4 percent per year indefinitely, calculate the required return expected by investors. \n\nSolution:\n\n6.79 percent\n\nUsing Equation 21,\n\n $r = (1.76)/(63) + 0.04 = 0.0679$  .\n\nThe required return expected for Coca-Cola stock is 6.79 percent given its current price, expected dividend, and expected dividend growth rate. Investor expectations of future stock returns are inferred by the combination of the current price, expected future cash flows and the cash flow growth rate.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth for a Stock",
+    "chunkIndex": 67,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "d by the combination of the current price, expected future cash flows and the cash flow growth rate.\n\nSuppose that, instead of attempting to estimate the required return, an investor wishes to determine an implied dividend growth rate. In this case, the investor must assume a future stock return, as in question 2.\n\n• If the analyst believes that Coca-Cola stock investors should expect a return of 7 percent, calculate the implied dividend growth rate for Coca-Cola. \n\nSolution:\n\n4.21 percent\n\nUsing Equation 22,\n\n $g = 0.07 − (1.76)/(63)$  = 0.0421.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth for a Stock",
+    "chunkIndex": 68,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "e for Coca-Cola. \n\nSolution:\n\n4.21 percent\n\nUsing Equation 22,\n\n $g = 0.07 − (1.76)/(63)$  = 0.0421.\n\nThe implied dividend growth rate for Coca-Cola stock is 4.21 percent given its expected return, price, and expected dividend. Given that a higher expected return is assumed in this question compared to the case in question 1, the result is a higher implied dividend growth rate to justify Coca-Cola’s stock price of USD63.00.\n\nRather than comparing equity share prices directly in currency terms, a common practice is to compare ratios of share price to earnings per share, or the price-to-earnings ratio.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth for a Stock",
+    "chunkIndex": 69,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "practice is to compare ratios of share price to earnings per share, or the price-to-earnings ratio.\n\n[Figure: Price-to-Earnings Ratio]\nPrice-to-earnings ratio is a relative valuation metric that improves comparability by controlling for a known driver of value (earnings per share) as well as currency. It is analogous to expressing the price of real estate using a price per square meter.\n\nA stock trading at a price-to-earnings ratio of 20 implies that its share price is 20 times its earnings per share and investors are willing to pay 20 times earnings per share for each share traded, which is more expensive than a stock trading at a price to earnings ratio of 10.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth for a Stock",
+    "chunkIndex": 70,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "each share traded, which is more expensive than a stock trading at a price to earnings ratio of 10.\n\nPrice-to-earnings ratios not only are used for individual stocks but also are a valuation metric for stock indexes, such S&P 500, FTSE 100, or Nikkei 225. Here, the stock index value is divided by a weighted sum of the index constituents’ earnings per share. This will be explored in depth later in the curriculum, but we can relate the price-to-earnings ratio to our earlier discussion of relating a stock’s price (PV) to expected future cash flows to make some useful observations. First, recall Exhibit 14:\n\n $P V_t = (D_t (1 + g))/(r − g)$  .\n\nWe can divide both sides by Et, earnings per share for period t, to obtain:\n\nEquation 23 \n\n $(P V_t)/(E_t) = ((Dt)/(E_t) × (1 + g))/(r − g)$  .",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth for a Stock",
+    "chunkIndex": 71,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "r share for period t, to obtain:\n\nEquation 23 \n\n $(P V_t)/(E_t) = ((Dt)/(E_t) × (1 + g))/(r − g)$  .\n\nThe left-hand side of Equation 23 is the price-to-earnings ratio, whereas the first term in the numerator on the right is the proportion of earnings distributed to shareholders as dividends known as the dividend payout ratio.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth for a Stock",
+    "chunkIndex": 72,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "proportion of earnings distributed to shareholders as dividends known as the dividend payout ratio.\n\nGiven a price-to-earnings ratio and dividend payout ratio, we can solve for either required return or implied dividend growth rate (given an assumption about the other). The required return is useful in understanding investor return expectations on a forward-looking basis. The implied constant growth rate is useful to compare with the company’s expected growth rate and historical growth rate. For example, if the implied constant growth rate is 10 percent yet the analyst estimates that the company can only grow by 5 percent, the analyst may judge the shares to be overvalued.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth for a Stock",
+    "chunkIndex": 73,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ates that the company can only grow by 5 percent, the analyst may judge the shares to be overvalued.\n\nIn practice, the forward price-to-earnings ratio or ratio of its share price to an estimate of its next period (t + 1) earnings per share is commonly used. With it, we can simplify the previous equation as follows:\n\nEquation 24 \n\n $(P V_t)/(E_t + 1) = ((Dt + 1)/(E_t + 1))/(r − g)$  .\n\nFrom Equation 24, we can see that forward price-to-earnings ratio is positively related to higher expected dividend payout ratio and higher expected growth but is negatively related to the required return.\n\n[Figure: Example 11]",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth for a Stock",
+    "chunkIndex": 74,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "• Suppose Coca-Cola stock trades at a forward price to earnings ratio of 28, its expected dividend payout ratio is 70 percent, and analysts believe that its dividend will grow at a constant rate of 4 percent per year. Calculate Coca-Cola’s required return. \n\nSolution: \n\n6.50 percent\n\nUsing Equation 24,\n\n $28 = (0.7)/(r − 0.04)$  .\n\nSolving this equation for r, Coca-Cola’s required return is 6.50 percent.\n\nGiven the above result for Coca-Cola’s required return, it should come as no surprise that if we instead assume that the required return on Coca-Cola stock is 6.50 percent, then we would find that Coca-Cola’s implied growth rate is 4 percent, and this result is confirmed in question 2.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth from Price to Earnings Ratio",
+    "chunkIndex": 75,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "find that Coca-Cola’s implied growth rate is 4 percent, and this result is confirmed in question 2.\n\n• Suppose Coca-Cola stock trades at a forward price to earnings ratio of 28, its expected dividend payout ratio is 70 percent, and analysts believe that its required return is 6.50 percent. Calculate Coca-Cola’s implied growth rate.\n\nSolution:\n\n4.00 percent\n\nUsing Equation 24,\n\n $28 = (0.70)/(0.065 − g)$  .\n\nSolving this equation for g, Coca-Cola’s implied growth rate is 4.00 percent. In particular, Coca-Cola’s return is expected to be 2.5 percent greater than its dividend growth rate (i.e., 6.50% − 4.00%).\n\nAs discussed earlier, the same principles apply to understanding required returns and growth rates on stock indexes.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth from Price to Earnings Ratio",
+    "chunkIndex": 76,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "lier, the same principles apply to understanding required returns and growth rates on stock indexes.\n\n• A stock index is trading at a forward price to earnings ratio of 19. If the expected dividend payout ratio on the index is 60 percent, and equity investors expect an index rate of return of 8 percent, calculate the implied constant growth rate for the index. \n\nSolution:\n\n4.84 percent\n\nUsing Equation 24:\n\n $19 = (0.60)/(0.08 − g)$  .",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth from Price to Earnings Ratio",
+    "chunkIndex": 77,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "owth rate for the index. \n\nSolution:\n\n4.84 percent\n\nUsing Equation 24:\n\n $19 = (0.60)/(0.08 − g)$  .\n\nSolving for g, we find that investors expect the index’s dividend growth rate to be 4.84 percent in the future. Alternatively, we could assume that investors expect a 4.84 percent growth rate and solve for r to calculate 8 percent as the required return. Thus, the index forward price-to-earnings ratio of 19 and an expected dividend payout ratio of 60 percent combine to reflect expectations of 8 percent return and 4.84 percent growth. Specifically, the required return exceeds the implied dividend growth rate by 3.16 percent (i.e., 8% − 4.84%).",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth from Price to Earnings Ratio",
+    "chunkIndex": 78,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ly, the required return exceeds the implied dividend growth rate by 3.16 percent (i.e., 8% − 4.84%).\n\nAn important point from the prior results is that equity prices, whether expressed simply as price or as a price-to-earnings ratio, reflect combined expectations about future returns and growth. Expectations of returns and growth are linked together by the difference between r and g. For example, the Coca-Cola example using a price-to-earnings ratio of 28 describes a situation in which investors must believe that the required return on Coca-Cola stock is 2.5 percent above its growth rate.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth from Price to Earnings Ratio",
+    "chunkIndex": 79,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "stors must believe that the required return on Coca-Cola stock is 2.5 percent above its growth rate.\n\n• Suppose Coca-Cola stock trades at a forward price to earnings ratio of 28 and its expected dividend payout ratio is 70 percent. Analysts believe that Coca-Cola stock should earn a 9 percent return and that its dividends will grow by 4.50 percent per year indefinitely. Recommend a course of action for an investor interested in taking a position in Coca-Cola stock. \n\nSolution:\n\nTake a short position in Coca-Cola stock.\n\nIf we evaluate the above parameters using Equation 24, we can see that this results in an inequality.\n\n $28 > (0.70)/(0.09 − 0.045)$  = 15.56.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth from Price to Earnings Ratio",
+    "chunkIndex": 80,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Equation 24, we can see that this results in an inequality.\n\n $28 > (0.70)/(0.09 − 0.045)$  = 15.56.\n\nCoca-Cola’s forward price-to-earnings ratio of 28 is much greater than 15.56, which is computed from the equation. Investor expectations of cash flow growth and return are inconsistent with Coca-Cola’s forward price to earnings ratio. Specifically, an investor should consider a short position in Coca-Cola stock in the belief that its price should decline because its current price to earnings ratio is well above what its fundamentals imply. As shown in results for questions 1 and 2 in this example, expectations for the required return and growth rate must be such that r – g = 2.50% to justify a forward price-to-earnings ratio of 28 given the expected dividend payout ratio of 70 percent.",
+    "sectionPath": "Learning Outcome > 3.2. Equity Instruments, Implied Return, and Implied Growth > Implied Return and Growth from Price to Earnings Ratio",
+    "chunkIndex": 81,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 82,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the cash flow additivity principle, its importance for the no-arbitrage condition, and its use in calculating implied forward interest rates, forward exchange rates, and option values\nThe time value of money trade-off between cash flows occurring today versus those in the future may be extended beyond pricing future cash flows today or calculating the implied return on a single instrument using the cash flow additivity principle. Under cash flow additivity, the present value of any future cash flow stream indexed at the same point equals the sum of the present values of the cash flows. This principle is important in ensuring that market prices reflect the condition of no arbitrage, or that no possibility exists to earn a riskless profit in the absence of transaction costs.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 83,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "itrage, or that no possibility exists to earn a riskless profit in the absence of transaction costs.\n\nLet’s begin with a basic example to demonstrate the cash flow additivity principle.\n\n[Figure: Example 12]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 84,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Let’s assume that you have GBP100 to invest, and have two strategies from which to choose with the following cash flow streams as shown in Exhibit 9.\n\n[Figure: Exhibit 9: Two Investment Strategies]\n [Figure: The comparison of two cash flow streams for an initial investment of G B P 100 are shown for times t equal to 0 to t equal to 3.]",
+    "sectionPath": "Learning Outcome > Basic Cash Flow Additivity",
+    "chunkIndex": 85,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "w streams for an initial investment of G B P 100 are shown for times t equal to 0 to t equal to 3.]\n\nExpand / Collapse Extended DescriptionThe illustration likely represents a decision scenario involving two different investment strategies and their associated cash flows at different time intervals. Strategy 1 yields a constant cash flow of G B P 45 at each of the three time points. Strategy 2 has varying cash flows: G B P 60 at t equals 1, G B P 60 at t equals 2, and G B P 32.35 at t equals 3.Your required return for both investment strategies is 10 percent per time period.\n\n• Recommend which investment strategy to choose.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Basic Cash Flow Additivity",
+    "chunkIndex": 86,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "rategies is 10 percent per time period.\n\n• Recommend which investment strategy to choose.\n\nSolution:\n\nTo make a recommendation between these two strategies, we need to establish which one has the higher present value as well as whether either has a positive present value. To accomplish these objectives, we can first compute the present values of both strategies and ensure that at least one has a positive present value in addition to comparing the present values of the two strategies. Alternatively, we can calculate the difference between the cash flows at each time period to effectively create a new set of cash flows. Both solution processes should yield an equivalent numeric result when comparing the two strategies, and this numeric equivalence represents the cash flow additivity principle. Let’s first create the set of cash flows from the difference of the two strategies as shown in the diagram:",
+    "sectionPath": "Learning Outcome > Basic Cash Flow Additivity",
+    "chunkIndex": 87,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "irst create the set of cash flows from the difference of the two strategies as shown in the diagram:\n\n [Figure: Difference in cash flows at times t equal to 1, 2 and 3 between 2 strategies: strategy 2 and strategy 1. The present value is G B P 100. The difference in cash flows at t equal to 1, 2 and 3 is G B P 15, G B P 5 and G B P 12.65, respectively.] The present value of these net cash flows is zero, indicating equivalence, as follows:\n\n $P V = 0 + (15)/(1.10) + (− 5)/((1.10)^2) + (− 12 , 65)/((1.10)^3) = 0$  .",
+    "sectionPath": "Learning Outcome > Basic Cash Flow Additivity",
+    "chunkIndex": 88,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "quivalence, as follows:\n\n $P V = 0 + (15)/(1.10) + (− 5)/((1.10)^2) + (− 12 , 65)/((1.10)^3) = 0$  .\n\nThe conclusion from this analysis is that the two strategies are economically equivalent; therefore you should have no preference for one over the other. We must also determine whether these strategies are economically valuable. To do so, let’s calculate the present value of each strategy individually.\n\nFor investment strategy 1, the present value is GBP11.91, as follows:\n\n $P V = − 100 + (45)/(1.10) + (45)/((1.10)^2) + (45)/((1.10)^3) = 11.91$  .\n\nFor investment strategy 2, the present value is also GBP11.91, as follows:\n\n $P V = − 100 + (60)/(1.10) + (40)/((1.10)^2) + (32.35)/((1.10)^3) = 11.91$  .",
+    "sectionPath": "Learning Outcome > Basic Cash Flow Additivity",
+    "chunkIndex": 89,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "BP11.91, as follows:\n\n $P V = − 100 + (60)/(1.10) + (40)/((1.10)^2) + (32.35)/((1.10)^3) = 11.91$  .\n\nBoth investment strategies are valuable in that the present value of the sums of their cash flows are positive. Since the present values are identical, subtracting the present value of strategy 1 from the present value of strategy 2 is zero (i.e., 11.91 – 11.91).\n\nEither strategy is recommended as both are valuable and have equal present values.\n\nIn the following sections, we apply the cash flow additivity principle to three different economic situations and further illustrate the principle of no arbitrage by comparing two economically equivalent strategies in each situation.",
+    "sectionPath": "Learning Outcome > Basic Cash Flow Additivity",
+    "chunkIndex": 90,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Consider two risk-free discount bonds with different maturities as follows:\n\n• One-year bond: r1 = 2.50%\n\n• Two-year bond: r2 = 3.50%\n\nA risk neutral investor seeking to earn a return on GBP100 over a two-year investment horizon has two possible strategies:\n\n• Investment strategy 1: Invest today for two years at a known annualized yield of 3.50 percent. Using Equation 5, we may solve for the future value in two years (FV2) as follows:\n\n• GBP100 = FV2 / (1+r2)2;\n\n• FV2 = GBP107.12.\n\n• Investment strategy 2: Invest today for one year at a known yield of 2.50 percent and reinvest in one year’s time for one year at a rate of F1,1 (the one-year forward rate starting in one year).\n\nThese two strategies are summarized in Exhibit 10:",
+    "sectionPath": "Learning Outcome > 4.1. Implied Forward Rates Using Cash Flow Additivity",
+    "chunkIndex": 91,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "the one-year forward rate starting in one year).\n\nThese two strategies are summarized in Exhibit 10:\n\n[Figure: Exhibit 10: Implied Forward Rate Example]\n [Figure: An illustration showing two investment strategies over time showcasing different approaches to investment growth over a two-year period.]",
+    "sectionPath": "Learning Outcome > 4.1. Implied Forward Rates Using Cash Flow Additivity",
+    "chunkIndex": 92,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "strategies over time showcasing different approaches to investment growth over a two-year period.]\n\nExpand / Collapse Extended DescriptionStrategy 1: Starting with G B P 100 at t equals 0, the value grows to G B P 102.5 at t equals 1, labeled as '1 year rate,' and then at t equals 2, the value is given as 'G B P 102.5 multiplied by 1 plus forward rate' . Strategy 2: Beginning with G B P 100 at t equals 0, the value compounds to G B P 100 multiplied by (1 plus rate of return) raised to power 2 at t=2.Under the cash flow additivity principle, a risk-neutral investor would be indifferent between strategies 1 and 2 under the following condition:\n\nEquation 25 \n\nFV2 = PV0×(1+r2)2= PV0×(1 + r1)(1+F1,1),\n\nGBP107.12 = GBP100 (1.025)(1+F1,1), and\n\nF1,1 = 4.51%.",
+    "sectionPath": "Learning Outcome > 4.1. Implied Forward Rates Using Cash Flow Additivity",
+    "chunkIndex": 93,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "5 \n\nFV2 = PV0×(1+r2)2= PV0×(1 + r1)(1+F1,1),\n\nGBP107.12 = GBP100 (1.025)(1+F1,1), and\n\nF1,1 = 4.51%.\n\nWe can rearrange Equation 25 to solve for F1,1 in general as follows:\n\nF1,1 = (1 + r2)2/(1 + r1) – 1.\n\nTo illustrate why the one-year forward interest rate must be 4.51 percent, let’s assume an investor could lock in a one-year rate of 5 percent starting in one year. The following arbitrage strategy generates a riskless profit:\n\n• Borrow GBP100 for two years at 3.50 percent and agree to pay GBP107.12 in two years.\n\n• Invest GBP100 for the first year at 2.50 percent and in year two at 5 percent, so receive GBP107.63 in two years.\n\n• The combination of these two strategies above yields a riskless profit of GBP0.51 in two years with zero initial investment.",
+    "sectionPath": "Learning Outcome > 4.1. Implied Forward Rates Using Cash Flow Additivity",
+    "chunkIndex": 94,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "two strategies above yields a riskless profit of GBP0.51 in two years with zero initial investment.\n\nThis set of strategies illustrates that forward rates should be set such that investors cannot earn riskless arbitrage profits in financial markets. This is demonstrated by comparing two economically equivalent strategies (i.e., borrowing for two years at a two-year rate versus borrowing for two one-year horizons at two different rates) The forward interest rate F1,1 may be interpreted as the breakeven one-year reinvestment rate in one year’s time.\n\n[Figure: Example 13]",
+    "sectionPath": "Learning Outcome > 4.1. Implied Forward Rates Using Cash Flow Additivity",
+    "chunkIndex": 95,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "At its June 2022 meeting, the US Federal Reserve surprised markets by raising its target interest rate by a greater-than-expected 75 bps and suggested further increases in the future in response to sharply higher inflation. Exhibit 11 shows one-year and two-year US Treasury strip prices per USD100 at the end of May 2022 and after the Fed’s decision in June:\n\n[Figure: Exhibit 11: One- and Two-Year US Treasury Strip Prices]\n\n| Date | PV(1y) | PV(2y) |\n| --- | --- | --- |\n| 31 May 2022 | 98.028 | 95.109 |\n| 15 June 2022 | 97.402 | 93.937 |\n\n• Using the information in Exhibit 11, show the change in the breakeven one-year reinvestment in one year’s time (F1,1).\n\nSolution:\n\n62 bps or 0.62 percent",
+    "sectionPath": "Learning Outcome > 4.1. Implied Forward Rates Using Cash Flow Additivity > Forward Interest Rate Changes",
+    "chunkIndex": 96,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "in the breakeven one-year reinvestment in one year’s time (F1,1).\n\nSolution:\n\n62 bps or 0.62 percent\n\nFirst, we use Equation 18 to solve for each market discount rate r. For example, in the case of the two-year discount bond on 15 June:\n\n $r = 3.177 p e r c e n t = ((100)/(93.937))^(1)/(2) − 1$  .\n\nThe following table summarizes the respective discount bond rates:\n\n| Date | r1 | r2 |\n| --- | --- | --- |\n| 31 May 2022 | 2.012% | 2.539% |\n| 15 June 2022 | 2.667% | 3.177% |\nSolve for the respective forward rates (F1,1) by rearranging Equation 25:\n\nF1,1 = (1+r2)2/(1+r1) – 1.\n\nF1,1 (31 May):F1,1 = 3.069% = (1 + 2.539%)2/(1 + 2.012%) – 1.\n\nF1,1(15 June): F1,1 = 3.689% = (1 + 3.177%)2/(1 + 2.667%) – 1.",
+    "sectionPath": "Learning Outcome > 4.1. Implied Forward Rates Using Cash Flow Additivity > Forward Interest Rate Changes",
+    "chunkIndex": 97,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "9% = (1 + 2.539%)2/(1 + 2.012%) – 1.\n\nF1,1(15 June): F1,1 = 3.689% = (1 + 3.177%)2/(1 + 2.667%) – 1.\n\nWhile the higher r1 and r2 in mid-June shows that investors have factored the immediate 75 bp increase into their nominal discount rate, the 62 bp (0.62 percent) increase in F1,1 is a measure of expected future rate increases given that the one-year nominal rate of return starts in one year’s time. Note also that in a rising rate environment, F1,1 > r2, as shown in the following diagram comparing r1, r2 and F1,1 on 31 May (lower rates) to 15 June (higher rates).\n\n [Figure: Yield in percent versus term graph for terms 1, 2 and 3. Higher r 1 and r 2 in terms 1 and 2 show factoring of increase into nominal discount rate. F subscript mew gives us a measure of expected future rate increases.]",
+    "sectionPath": "Learning Outcome > 4.1. Implied Forward Rates Using Cash Flow Additivity > Forward Interest Rate Changes",
+    "chunkIndex": 98,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "We now extend the principle of cash flow additivity to an economic scenario involving different currencies.\n\nAssume that you have USD1,000 to invest for six months. You are considering a riskless investment in either US or Japanese six-month government debt. Let’s assume that the current exchange rate between Japanese yen (JPY) and US dollars (USD) is 134.40 (i.e., JPY134.40 = USD1). The six-month Japanese yen risk-free rate is assumed to be 0.05 percent, and the six-month US dollar risk-free rate is 2.00 percent. This example assumes continuous compounding.\n\n• Investment strategy 1: Invest USD1,000 in a six-month US Treasury bill\n\n• At time t = 0: Invest USD1,000 at the 2.00 percent US-dollar risk-free rate for six months.",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage",
+    "chunkIndex": 99,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "bill\n\n• At time t = 0: Invest USD1,000 at the 2.00 percent US-dollar risk-free rate for six months.\n\n• At time t = T in six months: Receive USD1,010.05 (= 1,000e(0.02 × 0.5)).\n\n• Investment strategy 2: Convert the USD1,000 into Japanese yen at the current exchange rate of 134.40, invest in a six-month Japanese Treasury, and convert this known amount back into US dollars in six months at a six-month forward exchange rate set today of 133.096.\n\n• At time t = 0: Convert USD1,000 into JPY134,400. Lend the JPY134,400 at the 0.05 percent JPY risk-free rate for six months.\n\n• At time t = T in six months: Receive JPY loan proceeds of 134,433.60 (= 134,400e(0.0005 × 0.5)). Exchange JPY loan proceeds for US dollars at the forward rate of 133.096 to receive USD1010.05 (=134,433.60/133.096).",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage",
+    "chunkIndex": 100,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "proceeds for US dollars at the forward rate of 133.096 to receive USD1010.05 (=134,433.60/133.096).\n\nThese two strategies are economically equivalent in that both involve investing USD1000 at t = 0 and receiving USD1010.05 in six months. The element that links these two strategies is the six-month forward exchange rate of 133.096 JPY/USD. If this forward rate is set above or below 133.096, an arbitrage opportunity would exist for investors converting between Japanese yen and US dollars. Exhibit 12 provides a visual layout of the two strategies.\n\n[Figure: Exhibit 12: No-Arbitrage Condition in the Foreign Exchange Market]\n [Figure: Two investment strategies are depicted to demonstrate cash flow additivity to an economic scenario involving different currencies.]",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage",
+    "chunkIndex": 101,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "picted to demonstrate cash flow additivity to an economic scenario involving different currencies.]\n\nExpand / Collapse Extended DescriptionAt time t equal to 0, U S D 1000 is invested at 2 percent U S D risk-free rate. At 6 months, U S D 1010.05 is received. For investment strategy 2, U S D 1000 is converted into Japanese Yuan at exchange rate of 134.40 and invested for 6 months at 0.05 percent J P Y risk-free rate. At 6 months, J P Y 134433.60 is obtained which are exchanged for U S D 1010.05 at forward rate of 133.096. The 2 strategies are economically equivalent.\n[Figure: Example 14]",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage",
+    "chunkIndex": 102,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Central banks responded differently to the sharp rise in inflation during 2022. For example, while the Fed raised rates by 75 bps to 1.75 percent in mid-June, the Bank of England opted for a more gradual approach, raising its benchmark rate by just 25 bps to 1.25 percent. Exhibit 13 compares one-year US Treasury strip rates (rUSD) from the prior example to UK gilt strip rates (rGBP) over the same time frame:\n\n[Figure: Exhibit 13: Comparison of US Treasury Strip Rates]\n\n| Date | rUSD | rGBP |\n| --- | --- | --- |\n| 31 May 2022 | 2.012% | 1.291% |\n| 15 June 2022 | 2.667% | 1.562% |",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage > Foreign Exchange Forward Rates in a Changing Interest Rate Environment",
+    "chunkIndex": 103,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "SD | rGBP |\n| --- | --- | --- |\n| 31 May 2022 | 2.012% | 1.291% |\n| 15 June 2022 | 2.667% | 1.562% |\n\n• If we assume the USD/GBP spot price of 1.2602 (or USD1.2602 per GBP1.00) from 31 May remains constant, how does the change in risk-free US dollars versus British pounds rates affect the one-year USD/GBP forward rate?\n\nSolution:\n\nThe no-arbitrage USD/GBP forward rate increases from 1.2693 to 1.2742.\n\nAssume an investor has GBP1,000 to invest for one year in a British-pound or US-dollar risk-free discount bond. The US dollars needed to purchase GBP1 in one year must have a spot price equal to the discounted future price.\n\n• As of 31 May:\n\n• Domestic Strategy: Invest GBP1,000 at the 1.291 percent one-year British-pound risk-free rate to receive GBP1,012.99 (= 1,000e(0.01291)) in one year.",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage > Foreign Exchange Forward Rates in a Changing Interest Rate Environment",
+    "chunkIndex": 104,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ercent one-year British-pound risk-free rate to receive GBP1,012.99 (= 1,000e(0.01291)) in one year.\n\n• Foreign Strategy: Convert GBP1,000 at USD/GBP1.2602 to receive USD1,260.20, which invested at the one-year US-dollar risk-free rate of 2.012 percent generates a return of USD1,285.81 (=1,260.20 e(0.02012)) in one year.\n\nThe no-arbitrage USD/GBP forward rate as of 31 May is therefore equal to 1.2693 (= USD1,285.81/GBP1,012.99).\n\n• As of 15 June:\n\n• Domestic Strategy: Invest GBP1,000 at the 1.562 percent one-year British-pound risk-free rate to receive GBP1,015.74 (= 1,000e(0.01562)) in one year.",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage > Foreign Exchange Forward Rates in a Changing Interest Rate Environment",
+    "chunkIndex": 105,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ercent one-year British-pound risk-free rate to receive GBP1,015.74 (= 1,000e(0.01562)) in one year.\n\n• Foreign Strategy: Convert GBP1,000 at 1.2602 to receive USD1,260.20, which invested at the one-year US-dollar risk-free rate of 2.667 percent returns USD1,294.26 (=1,260.20 e(0.02667)) in one year.\n\nThe no-arbitrage USD/GBP forward rate as of 15 June is equal to 1.2742 (= USD1,294.26/GBP1,015.74).",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage > Foreign Exchange Forward Rates in a Changing Interest Rate Environment",
+    "chunkIndex": 106,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "The no-arbitrage USD/GBP forward rate as of 15 June is equal to 1.2742 (= USD1,294.26/GBP1,015.74).\n\nAs of mid-June, an investor agreeing to exchange US dollars for British pounds in one year must deliver more US dollars (1.2742 versus 1.2693) in exchange for GBP1 than if the same contract had been entered at the end of May. The greater increase in rUSD widens the interest rate differential (rUSD – rGBP), causing US dollars to depreciate on a forward basis versus British pounds over the period. Differently put, the expectation for US-dollar depreciation on a forward basis versus British pounds would require a higher US-dollar interest rate to attract investors to US dollars versus British pounds.",
+    "sectionPath": "Learning Outcome > 4.2. Forward Exchange Rates Using No Arbitrage > Foreign Exchange Forward Rates in a Changing Interest Rate Environment",
+    "chunkIndex": 107,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "Let’s assume an asset has a current price of 40 Chinese yuan (i.e., CNY40). The asset is risky in that its price may rise 40 percent to CNY56 during the next time period or its price may fall 20 percent to CNY32 during the next time period.\n\nAn investor wishes to sell a contract on the asset in which the buyer of the contract has the right, but not obligation, to buy the noted asset for CNY50 at the end of the next time period. We can apply the principle of cash flow additivity to establish no-arbitrage pricing for this contract.\n\nThe binomial tree in Exhibit 14 summarizes the two possible future outcomes of the asset:",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 108,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "contract.\n\nThe binomial tree in Exhibit 14 summarizes the two possible future outcomes of the asset:\n\n[Figure: Exhibit 14: One-Period Binomial Tree for the Asset’s Price]\n [Figure: One-period binomial tree for the asset S 0 with current price of 40 Chinese Yuan at T equal to 0. The asset price may rise 40 percent to 56 Chinese Yuan or fall 20 percent to 32 Chinese Yuan during the next time period at T equal to 1.] \n\nThe contract value under the two scenarios is as follows (shown visually in Exhibit 15):\n\n• Price Increase: The 40 percent increase results in a contract value of CNY 6 (=CNY56 − CNY50), as the contract owner will choose to buy the asset at CNY50 and is able to sell it at a market price of CNY56.",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 109,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "tract owner will choose to buy the asset at CNY50 and is able to sell it at a market price of CNY56.\n\n• Price Decrease: The 20 percent decrease results in a contract value of zero (CNY0), as the contract owner will choose not to buy the asset at CNY50 when the market price is only CNY32.\n\n[Figure: Exhibit 15: One-Period Binomial Tree for the Contract’s Price]\n [Figure: One-period binomial tree for the asset with current price c 0 which is to be determined is shown. The asset price may rise to 6 Chinese Yuan or fall to 0 Chinese Yuan during the next time period at T equal to 1.] \n\nConsider the position of the contract seller as follows:\n\n• At t = 0, the contract value is c0.",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 110,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": ".] \n\nConsider the position of the contract seller as follows:\n\n• At t = 0, the contract value is c0.\n\n• At t = 1, the contract value is either CNY6 (if the underlying asset rises to CNY56) or CNY0 (if the underlying stock falls to CNY32).",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 111,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ther CNY6 (if the underlying asset rises to CNY56) or CNY0 (if the underlying stock falls to CNY32).\n\nThe initial contract value c0 is unknown and may be determined using cash flow additivity and no-arbitrage pricing. That is, the value of the contract and the underlying asset in each future scenario may be used to construct a risk-free portfolio, or a portfolio where the value is the same in both scenarios. For example, assume at t = 0 an investor creates a portfolio in which the contract is sold at a price of c0 and 0.25 units of the underlying asset are purchased. This portfolio is called a replicating portfolio in that it is designed specifically to create a matching future cash flow stream to that of a risk-free asset. Denoting the value of the portfolio as V at t = 0 and at t = 1 under both the price increase and price decrease scenarios, we have the following:",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 112,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "= 0 and at t = 1 under both the price increase and price decrease scenarios, we have the following:\n\n• V0= 0.25 × 40 – c0,\n\n• V1u = 0.25 ×56 – 6 = 8, and\n\n• V1d = 0.25 × 32 – 0 = 8.\n\nAs can be seen, the value of the replicating portfolio is equal to CNY8 regardless of whether the price of the asset increases or decreases. Because of this, the portfolio is risk-free and can be discounted as a risk-free asset. The payoffs for these two scenarios are shown in Exhibit 16.\n\n[Figure: Exhibit 16: Call Option Replication]\n [Figure: The illustration outlines the concept of replicating a call option's value using a portfolio. It describes the values at different time periods:]",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 113,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "cating a call option's value using a portfolio. It describes the values at different time periods:]\n\nExpand / Collapse Extended DescriptionCall option replication for contract price. The present value of replicating portfolio at t equal to 0 is 0.25 multiplied by S o minus C o. The value at t equal to 1 in case of price increase can be 0.25 multiplied by S 1 raised to the power of u minus C 1 raised to the power of u, and the value in case of price decrease will be 0.25 multiplied by S 1 raised to the power of d minus c 1 raised to the power of d.To solve for c0, we set the present value of the replicating portfolio (0.25 × 40 − c0) equal to the discounted future value of the risk-free payoff of CNY8 under each outcome as in Equation 5. Assume r of 5 percent:\n\nV0 = 0.25S0 − c0,",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 114,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "k-free payoff of CNY8 under each outcome as in Equation 5. Assume r of 5 percent:\n\nV0 = 0.25S0 − c0,\n\n $V_0 = (V_1^u)/(1 + r) = (V_1^d)/(1 + r)$  , and\n\n $0.25 × 40 − c_0 = (CNY 8)/(1.05)$  .\n\nWe solve for c0 as CNY2.38. Thus, CNY2.38 is a fair price for the seller of the contract to receive from the buyer of the contract.",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 115,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "s, CNY2.38 is a fair price for the seller of the contract to receive from the buyer of the contract.\n\nAs part of the example above, we assumed that the investor buys 0.25 units of the asset as part of the portfolio. This proportion of the underlying asset is known as the hedge ratio in option pricing. In fact, the example just completed is a simplified process for solving for the value of a call option (this material will be covered in more detail later in the curriculum). As in our prior examples, we compare different strategies using cash flow additivity to help solve for a no-arbitrage price for a financial instrument.\n\n[Figure: Example 15]",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity",
+    "chunkIndex": 116,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "A put option grants the owner the right, but not the obligation to sell a stock at a predetermined exercise price X. If we assume X = CNY50, then the put option value in one period (p1) is equal to Max(0, CNY50 − S1).\n\n• Using a one-period binomial tree model with the same prices in one year, initial stock price (S0) of CNY40, and 5 percent discount rate, create a risk-free portfolio replicating the put option with 0.75 units of the underlying asset and solve for the put option price (p0).\n\nSolution:\n\nThe one-period binomial model is as follows:",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity > Put Option",
+    "chunkIndex": 117,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "et and solve for the put option price (p0).\n\nSolution:\n\nThe one-period binomial model is as follows:\n\n [Figure: One-period binomial tree for the asset S 0 with current price of 40 Chinese Yuan at T equal to 0. The asset price may rise 40 percent to 56 Chinese Yuan or fall 20 percent to 32 Chinese Yuan during the next time period at T equal to 1.] The put option value under the two scenarios is as follows:\n\n• Price Increase (p1u): The 40 percent increase results in a put option value of CNY0, as the option owner will choose not to sell the stock at the exercise price.\n\n• Price Decrease (p1d): The 20 percent decrease results in a put option value of CNY18 (CNY50 – CNY32), as the put option owner will choose to sell the stock with a market price of CNY32 at the exercise price of CNY50.",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity > Put Option",
+    "chunkIndex": 118,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "ion owner will choose to sell the stock with a market price of CNY32 at the exercise price of CNY50.\n\n [Figure: At T equal to 0, put option is sold at a price of P 0 the value of which is unknown. The put values at T equal to 1 are given as 0 Chinese Yuan in case of price increase and 18 Chinese Yuan in case of price decrease. ] Unlike the call option, the put option increases in value as the stock price falls, so a risk-free portfolio combines a stock purchase with a purchased put option. Specifically, assume at t = 0, we sell a put option at a price of p0 and purchase 0.75 units of the underlying stock. Portfolio values at t = 0 and t = 1 are as follows:\n\n• V0= 0.75S0+p0,\n\n• V1u = 0.75S1u + p1u, and\n\n• V1d = 0.75S1d + p1d,\n\nwhere V1u = V1d.",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity > Put Option",
+    "chunkIndex": 119,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "as follows:\n\n• V0= 0.75S0+p0,\n\n• V1u = 0.75S1u + p1u, and\n\n• V1d = 0.75S1d + p1d,\n\nwhere V1u = V1d.\n\nThe value of the risk-free portfolio in one period (V1 = 0.75S1 + p1) under the two scenarios is:\n\n• Price Increase (V1u ): The portfolio value is CNY42 (=(0.75 × CNY56) + CNY 0)).\n\n• Price Decrease (V1d): The portfolio value is CNY42 (=(0.75 × CNY32) + CNY18)).\n\nSolve for p0, by setting the present value of the replicating portfolio (0.75S0 + p0) equal to the discounted future value of the payoff, S0 is CNY40 and r is 5 percent:\n\nV0 = 0.75S0 +p0,\n\n $V_0 = (V_1^u)/(1 + r) = (V_1^d)/(1 + r)$  , and\n\n $p_0 = (C N Y 42)/(1.05) − 0.75 (C N Y 40)$  .",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity > Put Option",
+    "chunkIndex": 120,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  },
+  {
+    "text": "$V_0 = (V_1^u)/(1 + r) = (V_1^d)/(1 + r)$  , and\n\n $p_0 = (C N Y 42)/(1.05) − 0.75 (C N Y 40)$  .\n\nSolve for p0 to be equal to CNY10. The higher put price is a result of the greater payoff of the put option versus the call option under the given parameters of the binomial model. The factors affecting option prices will be addressed in detail later in the curriculum.",
+    "sectionPath": "Learning Outcome > 4.3. Option Pricing Using Cash Flow Additivity > Put Option",
+    "chunkIndex": 121,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2402",
+    "module_name": "Time Value of Money in Finance"
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "text": "Swap contracts were introduced earlier as a firm commitment to exchange a series of cash flows in the future, with interest rate swaps where fixed cash flows are exchanged for floating payments being the most common type. Subsequent lessons addressed the pricing and valuation of forward and futures contracts across the term structure, which form the building blocks for swap contracts.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "and futures contracts across the term structure, which form the building blocks for swap contracts.\n\nIn this lesson, we will explore how swap contracts are related to these other forward commitment types. While financial intermediaries often use forward rate agreements or short-term interest rate futures contracts to manage interest rate exposure, issuers and investors usually prefer swap contracts, since they better match rate-sensitive assets and liabilities with periodic cash flows, such as fixed-coupon bonds, variable-rate loans, or known future commitments. It is important for these market participants not only to be able to match expected future cash flows using swaps but also to ensure that their change in value is consistent with existing or desired underlying exposures. The following lessons compare swap contracts with forward contracts and contrast the value and price of swaps.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ing lessons compare swap contracts with forward contracts and contrast the value and price of swaps.\n\n[Figure: Learning Module Overview]\n\n• A swap contract is an agreement between two counterparties to exchange a series of future cash flows, whereas a forward contract is a single exchange of value at a later date.\n\n• Interest rate swaps are similar to forwards in that both contracts are firm commitments with symmetric payoff profiles and no cash is exchanged at inception, but they differ in that the fixed swap rate is constant, whereas a series of forward contracts has different forward rates at each maturity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ate is constant, whereas a series of forward contracts has different forward rates at each maturity.\n\n• A swap is priced by solving for the par swap rate, a fixed rate that sets the present value of all future expected floating cash flows equal to the present value of all future fixed cash flows.\n\n• The value of a swap at inception is zero (ignoring transaction and counterparty credit costs). On any settlement date, the value of a swap equals the current settlement value plus the present value of all remaining future swap settlements.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "equals the current settlement value plus the present value of all remaining future swap settlements.\n\n• A swap contract’s value changes as time passes and interest rates change. For example, a rise in expected forward rates increases the present value of floating payments, causing a mark-to-market (MTM) gain for the fixed-rate payer (floating-rate receiver) and an MTM loss for the fixed-rate receiver (floating-rate payer).\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Identify which of the following characteristics matches which forward commitment contract.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "odule.\n\n• Identify which of the following characteristics matches which forward commitment contract.\n\n| 1. Involves periodic settlements based on the difference between a fixed rate established for each period and market reference rate (MRR) | A. Both an interest rate swap and a series of forward rate agreements |\n| --- | --- |\n| 2. Has a symmetric payoff profile and a value of zero to both counterparties at inception | B. A series of forward rate agreements (FRAs) |\n| 3. Involves periodic settlements based on the difference between a constant fixed rate and the MRR | C. Interest rate swap |\nSolution:\n\n• B is correct. A series of FRAs involves periodic settlements based on the difference between a fixed rate established for each period and the MRR.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ic settlements based on the difference between a fixed rate established for each period and the MRR.\n\n• A is correct. Both an interest rate swap and a series of forward rate agreements have a symmetric payoff profile and a value of zero to both counterparties at inception.\n\n• C is correct. An interest rate swap involves periodic settlements based on the difference between a constant fixed rate and the MRR.\n\n• Which of the following transactions would allow a fixed-income portfolio manager to gain from falling interest rates?\n\n• Buy a floating-rate bond\n\n• Enter into a receive-fixed, pay-floating interest rate swap\n\n• Enter into a pay-fixed, receive-floating interest rate swap\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "loating interest rate swap\n\n• Enter into a pay-fixed, receive-floating interest rate swap\n\nSolution:\n\nB is correct. A fixed-income portfolio manager seeking to gain from falling interest rates may consider entering a receive-fixed, pay-floating interest rate swap rather than purchasing bonds. The fixed-rate payments become more valuable as interest rates decline A is incorrect as the floating-rate bond interest rate payments decline as interest rates decline, thus the bond does not increase in value. C is incorrect as the fixed interest rate payments become more costly as interest rates decline.\n\n• Which of the following statements provides a correct description of a pay-fixed, receive-floating interest rate swap position?",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "tements provides a correct description of a pay-fixed, receive-floating interest rate swap position?\n\n• Long a floating-rate note priced at the MRR and short a fixed-rate bond with a coupon equal to the fixed swap rate\n\n• Long a fixed-rate bond with a coupon equal to the fixed swap rate and short a floating-rate note priced at the MRR\n\n• Long a floating-rate note priced at the MRR\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ort a floating-rate note priced at the MRR\n\n• Long a floating-rate note priced at the MRR\n\nSolution:\n\nA is correct. An interest rate swap is economically equivalent to a long and short position in underlying debt securities. In the case of a pay-fixed, receive-floating swap, the cash flow received reflects the long position. In this case, the party receives floating payments, so this is like buying a floating-rate note. The pay-fixed portion of the swap is like selling a fixed-rate bond and paying fixed coupons to the bond buyer. B is incorrect as this response is economically equivalent to entering into a receive-fixed, pay-floating swap. C is incorrect because the response does not reflect the short position.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "e-fixed, pay-floating swap. C is incorrect because the response does not reflect the short position.\n\n• An investor enters into a 10-year, pay-fixed EUR100 million swap at a rate of 1.12% versus six-month EUR MRR. Assume six-month EUR MRR sets today at 0.25%. Which of the following is closest to the correct calculation of the periodic settlement value of the swap from the investor’s perspective in six months’ time?\n\n• EUR870,000\n\n• –EUR870,000\n\n• –EUR435,000\n\nSolution:\n\nC is correct. From the investor’s (fixed-rate payer’s) perspective, the periodic settlement value of the swap is equal to\n\nPeriodic settlement value = (MRR – sN) × Notional amount × Period\n\n= –EUR435,000 = (0.25% – 1.12%) × EUR100 million × 0.5 years.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "(MRR – sN) × Notional amount × Period\n\n= –EUR435,000 = (0.25% – 1.12%) × EUR100 million × 0.5 years.\n\nSince EUR MRR has set below the fixed swap rate, the fixed-rate payer must make a net payment to the fixed-rate receiver at the end of the interest period. Both A and B responses omit the period of the swap (0.5 years) so are incorrect. A is also incorrect because the reversed sign on the answer would properly reflect the counterparty’s periodic settlement value, not the investor’s.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe how swap contracts are similar to but different from a series of forward contracts\nA swap contract is an agreement between two parties to exchange a series of future cash flows, while a forward contract is an agreement for a single exchange of value at a later date. Although this lesson focuses on interest rate swaps, similar principles apply to other underlying variables where a series of cash flows are exchanged on a future date.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "les apply to other underlying variables where a series of cash flows are exchanged on a future date.\n\nAn earlier lesson showed how implied forward rates may be derived from spot rates. An implied forward rate for a given period in the future is equivalent to the forward rate agreement (FRA) fixed rate for that same period for which no riskless profit opportunities exist. The single cash flow of an FRA is similar to a single-period swap, as shown in Exhibit 1.\n\n[Figure: Exhibit 1: Swap and FRA Payoff Profile]\n [Figure: A cash flow transaction of forward rate agreement between fixed-rate payer and floating-rate payer. Fixed-rate payer is on top followed by floating-rate payer on bottom. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "er and floating-rate payer. Fixed-rate payer is on top followed by floating-rate payer on bottom. ]\n\nExpand / Collapse Extended DescriptionA cash flow transaction of forward rate agreement between fixed-rate payer and floating-rate payer. Fixed-rate payer on top followed by floating-rate payer on bottom, under the fixed-rate payment calculation, fixed-rate times notional times period. Floating-rate payer followed by fixed-rate payer, under the floating-rate payment calculation, MRR times notional times period.In each case, the net difference between a fixed rate agreed on at inception and an MRR set in the future is used as the basis for determining cash settlement on a given notional principal over a specific time period. For example, a fixed-rate payer on a swap or FRA will realize a gain if the MRR sets at a rate higher than the agreed-on fixed rate and will receive a net payment from the floating-rate payer. However, as we saw in an earlier lesson, the FRA has a single settlement, which occurs at the beginning of an interest period, while a standard swap has periodic settlements, which occur at the end of each respective period.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "d, while a standard swap has periodic settlements, which occur at the end of each respective period.\n\nOther similarities between interest rate forwards and swaps include the symmetric payoff profile and the fact that no cash flow is exchanged upfront. Both interest rate forward and swap contracts involve counterparty credit exposure.\n\nSince interest rates are characterized by a term structure, different FRA fixed rates usually exist for different times to maturity. In contrast, a standard interest rate swap has a constant fixed rate over its life, which includes multiple periods. This relationship is shown visually in Exhibit 2 and numerically in Example 1, which extends an earlier spot and forward rate example.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "y in Exhibit 2 and numerically in Example 1, which extends an earlier spot and forward rate example.\n\n[Figure: Exhibit 2: Series of FRAs vs. Standard Interest Rate Swap]\nSeries of Forward Rate Agreements (at Different Fixed Rates) [Figure: Forward rate agreements at time t = 0, 1, 2 and 3 between FRA fixed-rate payer and FRA floating-rate payer. Contracts are formed during time, t = 1, 2 and 3 between the payers. ] Standard Interest Rate Swap (At A Constant Fixed Rate) [Figure: Standard interest rate swap at constant fixed-rate at time t = 0, 1, 2, 3 between the swap fixed-rate payer and swap floating-rate payer. A contract is formed between the payers. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "the swap fixed-rate payer and swap floating-rate payer. A contract is formed between the payers. ]\n\n[Figure: Example 1]\nSwaps as a Combination of ForwardsRecall from an earlier lesson that three recently issued annual fixed-coupon government bonds had the following coupons, prices, yields-to-maturity, and zero (or spot) rates:\n\n| Years to Maturity | Annual Coupon | PV (per 100 FV) | YTM | Zero Rates |\n| --- | --- | --- | --- | --- |\n| 1 | 1.50% | 99.125 | 2.3960% | 2.3960% |\n| 2 | 2.50% | 98.275 | 3.4068% | 3.4197% |\n| 3 | 3.25% | 98.000 | 3.9703% | 4.0005% |\nWe solve for the implied forward rate (IFRA,B–A), the break-even reinvestment rate for a period starting in the future (at t = A) between short-dated (zA) and longer-dated (zB) zero rate using the following formula:\n\nEquation 1",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": ") between short-dated (zA) and longer-dated (zB) zero rate using the following formula:\n\nEquation 1\n\n(1 + zA)A × (1 + IFRA,B–A)B–A = (1 + zB)B. \n\nThe respective spot rate at time t = 0 (IFR0,1) and the implied forward rates in one year (IFR1,1) and in two years (IFR2,1) are as follows:\n\nIFR0,1 = 2.3960% = (1.023960) – 1.\n\nIFR1,1 = 4.4536% = (1.034197)2/(1.02396) – 1.\n\nIFR2,1 = 5.1719% = (1.040005)3/(1.034197)2 – 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "– 1.\n\nIFR1,1 = 4.4536% = (1.034197)2/(1.02396) – 1.\n\nIFR2,1 = 5.1719% = (1.040005)3/(1.034197)2 – 1.\n\nOne way to create a forward commitment for multiple periods with an initial value of zero would be to use a series of forward rate agreements, exchanging cash flows based on the respective implied forward rate (i.e., the FRA fixed rate) for each period. However, the fixed rate would vary for each period based on the term structure of interest rates. Instead, a standard interest rate swap is characterized by a constant fixed rate over multiple periods. These rates are shown for both alternatives below.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "d by a constant fixed rate over multiple periods. These rates are shown for both alternatives below.\n\n [Figure: A contract between FRA fixed-rate payer and FRA floating-rate payer shown at time t = 0, 1, 2, 3. FRA fixed-rate at t = 1, 2.396%. t = 2, 4.4536%. t = 3, 5.1719%.  ]  [Figure: A contract between Swap fixed-rate payer and swap floating-rate payer shown at time t = 0, 1, 2, 3. Fixed swap rate at t = 1, t = 2 and t =3 is 3.9641%.   ] The method used to solve for a swap rate was introduced in an earlier fixed-income lesson. The par rate (PMT) was shown to be the fixed rate at which a fixed-coupon bond has a price equal to par (or 100) using a sequence of zero rates (zi for period i) as market discount factors, as follows:\n\nEquation 2",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "sing a sequence of zero rates (zi for period i) as market discount factors, as follows:\n\nEquation 2\n\n $100 = (P M T)/((1 + z_1)^1) + (P M T)/((1 + z_2)^2) + ⋯ + (P M T + 100)/((1 + z_N)^N) .$ \n\nA standard interest rate swap represents an exchange of fixed payments (with no final principal payment) at a constant rate for a series of floating-rate cash flows expected to equal the respective implied forward rates at time t = 0. We must therefore modify the par bond rate calculation in Equation 2 to solve for PMT as a par swap rate.\n\n[Figure: Exhibit 3: Par Swap Rate, Spot, and Forward Curve]\n [Figure: Term vs yield. Term on x-axis ranging from 0 to 3 and yield in percent from 1.00% to 7.00%. Three curves: spot or zero curve, par swap rate curve and forward curve. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ent from 1.00% to 7.00%. Three curves: spot or zero curve, par swap rate curve and forward curve. ]\n\nExpand / Collapse Extended DescriptionTerm vs yield. Term on x-axis ranging from 0 to 3 and yield in percent from 1.00% to 7.00%. Three curves: spot or zero curve, par swap rate curve, and forward curve. Spot or zero curve starts from (0, 1), reaches z sub 1 (1, 2.5), z sub 2 (2, 3.5) and z sub 3 (3, 4). Par Swap rate starts at (0, 3.9) and ends at (3, 3.9). Forward curve starts at point z sub 1, reaches IFR sub 1,1 (2, 4.5) and ends at IFR sub 2, 1(3, 5.4). The par swap rate is the fixed rate that equates the present value of all future expected floating cash flows to the present value of fixed cash flows.\n\nΣ PV(Floating payments) = Σ PV(Fixed payments), or\n\nEquation 3",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "present value of fixed cash flows.\n\nΣ PV(Floating payments) = Σ PV(Fixed payments), or\n\nEquation 3\n\n $∑_i = 1^N (IFR)/((1 + z_i)^i) = ∑_i = 1^N (s_i)/((1 + z_i)^i)$  . \n\nIn our three-period example, we use the implied forward rates, IFR, to solve for s3, or the three-year swap rate:\n\n $(IFR_0 , 1)/((1 + z_1)) + (IFR_1 , 1)/((1 + z_2)^2) + (IFR_2 , 1)/((1 + z_3)^3) = (s_3)/((1 + z_1)) + (s_3)/((1 + z_2)^2) + (s_3)/((1 + z_3)^3)$  .\n\nSubstitute each of these building blocks into Equation 3 to solve for s3:\n\n $0.111017 = (2.396 %)/(1.02396) + (4.4537 %)/((1.034197)^2) + (5.1719 %)/((1.040005)^3) = (s_3)/(1.02396) + (s_3)/((1.034197)^2) + (s_3)/((1.040005)^3)$ \n\n0.111017 = 2.800545 × s3.\n\ns3 = 3.9641%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "/(1.02396) + (s_3)/((1.034197)^2) + (s_3)/((1.040005)^3)$ \n\n0.111017 = 2.800545 × s3.\n\ns3 = 3.9641%.\n\nThe three-year swap rate of 3.9641% may be interpreted as a multiperiod breakeven rate at which an investor would be indifferent to\n\n• paying the fixed swap rate and receiving the respective forward rates or\n\n• receiving the fixed swap rate and paying the respective forward rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "espective forward rates or\n\n• receiving the fixed swap rate and paying the respective forward rates.\n\nFor this reason, we may think of the fixed swap rate as an internal rate of return on the implied forward rates through the maturity of the swap as of t = 0. Exhibit 3 also demonstrates that while the combined value of the equivalent forward contracts is zero at time t = 0, some individual forward exchanges may have a positive present value and some will have a negative present value. For example, a fixed-rate receiver (floating-rate payer) on the swap in Example 1 would expect the following cash flow in one year’s time:\n\n• Receive the fixed swap rate (s3) of 3.9641%.\n\n• Pay the initial floating rate (IFR0,1) of 2.396%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "• Receive the fixed swap rate (s3) of 3.9641%.\n\n• Pay the initial floating rate (IFR0,1) of 2.396%.\n\n• Receive a net payment of 1.5681% (= 3.9641% – 2.396%) on the notional for the period.\n\nDerivative end users, such as issuers and investors, tend to use swaps more often than individual interest rate forward contracts for a number of reasons. For example, the ability to match cash flows of underlying assets or liabilities allows issuers to transform their exposure profile as in Example 2.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "underlying assets or liabilities allows issuers to transform their exposure profile as in Example 2.\n\n[Figure: Example 2]\nEsterr Inc. Swap to FixedRecall from an earlier lesson that Esterr Inc. has a CAD250 million floating-rate term loan at three-month Canadian MRR plus 150 basis points with three and a half years to maturity paid quarterly. Esterr enters into a CAD250 million interest rate swap contract to pay a fixed quarterly swap rate of 2.05% and receive a three-month floating MRR on a notional principal of CAD250 million based on payment dates that match the term loan. The combined loan and swap exposure may be shown as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "payment dates that match the term loan. The combined loan and swap exposure may be shown as follows:\n\n [Figure: Swap transaction. Esterr Inc. pays fixed swap rate of 2.05% to financial intermediary and receives 3-month MRR from financial intermediary, and then makes payment in loan market at 3-month MRR + 150 bps per annum. ] Under the swap arrangement, Esterr can fix its interest expense for the term loan and avoids the administrative burden of multiple forward contracts at different forward rates. Consider the following cash flow scenarios on the interest rate swap and term loan (assuming each interest period is 0.25 year):",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "CAD MRR sets at 3.75%. As the fixed-rate payer, Esterr\n\n• pays the fixed swap rate of 2.05% and receives CAD MRR of 3.75%,\n\n• receives a net swap payment of 1.70% for the quarter, and\n\n• makes a term loan payment of 5.25% (= 3.75% + 1.50%).\n\nEsterr’s interest expense is 3.55% (= 5.25% paid – 1.70% received).",
+    "sectionPath": "Learning Outcome > Scenario 1:",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "CAD MRR sets at 1.25%. As the fixed-rate payer, Esterr\n\n• pays the fixed swap rate of 2.05% and receives CAD MRR of 1.25%,\n\n• pays a net swap payment of 0.80% for the quarter, and\n\n• makes a term loan payment of 2.75% (= 1.25% + 1.50%).\n\nEsterr’s interest expense is 3.55% (= 2.75% paid + 0.80% paid).\n\nRegardless of where CAD MRR sets each period, Esterr’s interest expense for each quarterly interest period is approximately CAD2,218,750 (= 3.55%, [equal to the 2.05% swap rate + 1.50% loan spread] × CAD250 million × 0.25 year).",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": ",218,750 (= 3.55%, [equal to the 2.05% swap rate + 1.50% loan spread] × CAD250 million × 0.25 year).\n\nAs a fixed-income instrument with periodic fixed cash flows through maturity, an interest rate swap should be expected to have risk and return features similar to those of a fixed-coupon bond of a similar maturity. This feature makes interest rate swaps a more attractive alternative to forward rate agreements for investors in managing fixed-income exposures as well. Consider the following comparison of a cash bond position to paying or receiving a fixed swap rate:",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "Consider the following comparison of a cash bond position to paying or receiving a fixed swap rate:\n\n[Figure: Exhibit 4: Using Swaps to Manage Fixed-Income Exposure]\n [Figure: Fixed-rate payer in short bond position at top followed by floating-rate payer in long bond position at bottom under fixed swap rate. Floating-rate payer at bottom followed by fixed rate payer at top under MRR. ] \n| Instrument | Position | Higher interest rates | Lower interest rates |\n| --- | --- | --- | --- |\n| Cash bond | Long fixed bond | Loss | Gain |\n|  | Short floating-rate note |  |  |\n| Interest rate swap | Receive fixed | Loss | Gain |\n|  | Pay floating |  |  |\n| Cash bond | Short fixed bond | Gain | Loss |\n|  | Long floating-rate note |  |  |\n| Interest rate swap | Pay fixed | Gain | Loss |\n|  | Receive floating |  |  |",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ing-rate note |  |  |\n| Interest rate swap | Pay fixed | Gain | Loss |\n|  | Receive floating |  |  |\n\nWhile the next lesson will explore the value and price of interest rate swaps in greater detail, Exhibit 4 demonstrates the similarity between a long (short) bond position and a receive (pay) fixed interest rate swap. Given their greater liquidity than and similar benchmark exposure profile to individual bond positions, active fixed-income portfolio managers often use swaps rather than underlying securities to adjust their interest rate exposure. For example, if interest rates are expected to fall, a portfolio manager may choose to receive fixed on a swap rather than purchase underlying bonds to realize a gain in a lower rate environment.",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "fixed on a swap rather than purchase underlying bonds to realize a gain in a lower rate environment.\n\nAs mentioned earlier, FRAs are primarily used by financial intermediaries to manage their rate-sensitive positions on a period-by-period basis. Issuers and investors typically opt for the greater efficiency of interest rate swaps to manage their interest rate exposures. As we will see in later lessons, the greater liquidity of interest rate swaps has also led to their use both as a bond pricing benchmark and an underlying variable for other derivative instruments.",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ir use both as a bond pricing benchmark and an underlying variable for other derivative instruments.\n\n[Figure: Question Set]\nInterest Rate Swaps vs. Forward Contracts\n• Determine the correct answers to fill in the blanks: A fixed-rate payer on a swap or FRA will realize a(n) ______ if the MRR sets at a rate higher than the agreed-on fixed rate and will ______ a net payment ______ the floating-rate payer.\n\nSolution:\n\nA fixed-rate payer on a swap or FRA will realize a gain if the MRR sets at a rate higher than the agreed-on fixed rate and will receive a net payment from the floating-rate payer.\n\n• Identify which of the following characteristics matches which forward commitment contract.",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "payer.\n\n• Identify which of the following characteristics matches which forward commitment contract.\n\n| 1. The price of this contract is the implied forward rate, or the breakeven reinvestment rate, for a period starting in the future. | A. Interest rate swap |\n| --- | --- |\n| 2. Involves counterparty credit risk | B. Forward rate agreement |\n| 3. Has a constant fixed rate for which the present value of future fixed versus floating cash flow exchanges is equal to zero | C. Both an interest rate swap and an interest rate forward contract |\nSolution:\n\n• B is correct. The breakeven reinvestment rate, or implied forward rate, is the no-arbitrage FRA fixed rate.\n\n• C is correct. Both an interest rate swap and a forward rate agreement involve counterparty credit risk.",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "s correct. Both an interest rate swap and a forward rate agreement involve counterparty credit risk.\n\n• A is correct. An interest rate swap has a constant fixed rate for which the present value of fixed versus floating cash flow exchanges equals zero.\n\n• Identify which of the following benefits of using swaps over forwards are most applicable to which derivative end users.",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "e following benefits of using swaps over forwards are most applicable to which derivative end users.\n\n| 1. Swaps allow these end users to match the periodic cash flows of a specific balance sheet liability to transform their interest rate exposure profile. | A. Both issuers and investors |\n| --- | --- |\n| 2. Swaps enable these end users to actively adjust their interest rate exposure profile without buying or selling underlying securities | B. Issuers |\n| 3. Swaps involving a series of cash flows enable these end users to avoid the administrative burden of entering into and managing multiple forward contracts. | C. Investors |\nSolution:",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "strative burden of entering into and managing multiple forward contracts. | C. Investors |\nSolution:\n\n• B is correct. Swaps allow issuers to match the periodic cash flows of a specific balance sheet liability to transform their interest rate exposure profile, as shown in Example 2.\n\n• C is correct. Swaps enable investors to actively adjust their interest rate exposure profile without buying or selling underlying securities.\n\n• A is correct. Both issuers and investors benefit from a reduced administrative burden of entering one interest rate swap for a series of cash flows rather than multiple individual forward contracts.",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "one interest rate swap for a series of cash flows rather than multiple individual forward contracts.\n\n• Identify the following statement as true or false, and justify your response: The market reference rate (MRR) is the internal rate of return on the implied forward rates over the life of an interest rate swap.\n\nSolution:\n\nFalse. The fixed swap rate is the internal rate of return on the implied forward rates over the life of an interest rate swap.\n\n• Explain how an active fixed-income portfolio manager might use an interest rate swap rather than underlying bonds to realize a gain in a lower–interest rate environment, and justify your response.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "bonds to realize a gain in a lower–interest rate environment, and justify your response.\n\nSolution:\n\nA manager may choose to receive fixed, pay floating on an interest rate swap, with the fixed cash flow stream being similar to owning a fixed-coupon bond. If interest rates are expected to fall, the manager will realize an MTM gain in a lower-rate environment.",
+    "sectionPath": "Learning Outcome > Scenario 2:",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ contrast the value and price of swaps\nIn the prior lesson, we showed a swap price (or par swap rate) to be a periodic fixed rate that equates the present value of all future expected floating cash flows to the present value of fixed cash flows. The swap rate (sN for N periods) is equivalent to a forward rate, F0(T), that satisfies the no-arbitrage condition. Similar to other forwards, the initial contract value (ignoring transaction and counterparty credit costs) is zero (V0(T) = 0).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "the initial contract value (ignoring transaction and counterparty credit costs) is zero (V0(T) = 0).\n\nIn contrast to other forward commitments, which involve a single settlement at maturity, a swap contract involves a series of periodic settlements with a final settlement at contract maturity. Recall from an earlier lesson that the value of a forward contract at maturity from the long forward (or forward buyer’s) perspective is VT(T) = ST – F0(T), where ST is the spot price at maturity and F0(T) is the forward price. For a swap with periodic exchanges, the current MRR is the “spot” price and the fixed swap rate, sN, is the forward price. Restating this result for the fixed-rate payer on a swap, the periodic settlement value is\n\nEquation 4",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "tating this result for the fixed-rate payer on a swap, the periodic settlement value is\n\nEquation 4\n\nPeriodic settlement value = (MRR – sN) × Notional amount × Period. \n\nThe value of a swap on any settlement date equals the current settlement value in Equation 4 plus the present value of all remaining future swap settlements. Although swap market conventions vary, for purposes of this lesson we will assume the MRR sets at the beginning of each interest period, with the same periodicity and day count convention as the swap rate. The fixed versus floating difference is exchanged at the end of each period.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ntion as the swap rate. The fixed versus floating difference is exchanged at the end of each period.\n\n[Figure: Example 3]\nEsterr Inc. Swap Value and PriceEsterr entered a 3.5-year CAD250 million interest rate swap contract under which it pays a fixed quarterly swap rate of 2.05% and receives three-month CAD MRR. The fixed swap price of 2.05% paid by Esterr remains constant over the life of the contract. While the first three-month CAD MRR is known at t = 0, the remaining 13 MRR settings are unknown but are expected to equal the respective implied forward rates (IFRs) for each period through maturity. A prior lesson showed how IFRs are derived from zero rates, which were then used to solve for the fixed swap rate by setting the present value of fixed payments equal to the present value of floating payments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "rate by setting the present value of fixed payments equal to the present value of floating payments.\n\nThe value of Esterr’s swap contract will change as time passes and interest rates change. We first consider the passage of time with no change to expected interest rates. That is, the MRR sets each period based on the implied forward rates at trade inception. Assume the following implied forward rates apply to Esterr’s swap at t = 0:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ates at trade inception. Assume the following implied forward rates apply to Esterr’s swap at t = 0:\n\n| Period | IFR | Rate |\n| --- | --- | --- |\n| 1 | IFR0,3 m | 0.50% |\n| 2 | IFR3 m ,3 m | 0.74% |\n| 3 | IFR6 m ,3 m | 0.98% |\n| 4 | IFR9 m ,3 m | 1.22% |\n| 5 | IFR12 m ,3 m | 1.46% |\n| 6 | IFR15 m ,3 m | 1.70% |\n| 7 | IFR18 m ,3 m | 1.94% |\n| 8 | IFR21 m ,3 m | 2.18% |\n| 9 | IFR24 m ,3 m | 2.43% |\n| 10 | IFR27 m ,3 m | 2.67% |\n| 11 | IFR30 m ,3 m | 2.91% |\n| 12 | IFR33 m ,3 m | 3.15% |\n| 13 | IFR36 m ,3 m | 3.39% |\n| 14 | IFR39 m ,3 m | 3.78% |\nBased on these forward rates, Esterr expects to make a net swap payment each quarter through the seventh period—since (MRR – sN) = (1.94% – 2.05%) < 0—and receive a net quarterly swap payment starting in the eighth period, where (MRR – sN) = (2.18% – 2.05%) > 0. Using Equation 1, consider the periodic settlement values for the first two periods from Esterr’s perspective as the fixed-rate payer:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "iodic settlement values for the first two periods from Esterr’s perspective as the fixed-rate payer:\n\n• Period 1: –CAD968,750 = (0.5% – 2.05%) × CAD250 million × 0.25.\n\n• Period 2: –CAD818,750 = (0.74% – 2.05%) × CAD250 million × 0.25.\n\nWhat is the swap MTM value from Esterr’s perspective immediately after the second periodic settlement if forward rates remain unchanged? Note that the swap price (the fixed swap rate of 2.05%) was set at inception to equate the present value of fixed versus floating payments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "p rate of 2.05%) was set at inception to equate the present value of fixed versus floating payments.\n\n [Figure: Quarterly period from 1 to 14 on x-axis and rate of 0.00% to 4.00% with increment of 0.50% on y-axis. Swap rate line passes through (1, 2), (7, 2), (14, 2). Forward curve rises from (1, 0.50), intersects swap rate line at (7, 2), ends at (14, 3.5). ] As we move forward in time with no change to interest rate expectations, the present value of remaining floating payments rises above the present value of fixed payments at 2.05%, as Esterr has made a net settlement payment in the first two periods.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ue of fixed payments at 2.05%, as Esterr has made a net settlement payment in the first two periods.\n\n [Figure: Quarterly period from 1 to 14 on x-axis and rate of 0.00% to 4.00% with increment of 0.50% on y-axis. New Swap rate line is formed parallel to original swap rate line. ] Expand / Collapse Extended DescriptionOriginal Swap rate line passes through (1, 2), (7, 2), (14, 2). Forward curve rises from (1, 0.50), intersects swap rate line at (7, 2), ends at (14, 3.5). A new swap rate dashed line is parallel to original swap rate line but starts from (2, 2.50). Forward curve intersects new swap rate line at (9, 2.50).As the diagram shows, as time progresses, Esterr realizes an MTM gain on the swap, since\n\nΣ PV(Floating payments received) > Σ PV(Fixed payments paid).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "alizes an MTM gain on the swap, since\n\nΣ PV(Floating payments received) > Σ PV(Fixed payments paid).\n\nNote that this result depends on the relative level of IFRs and shape of the forward curve, which in this case is upward sloping.\n\nIf we instead consider interest rate changes only, from Esterr’s perspective as the fixed-rate payer (and floating-rate receiver), we can show the conditions under which Esterr has a swap MTM gain or loss:\n\n• Esterr realizes an MTM gain on the swap as the fixed-rate payer if\n\nΣ PV(Floating payments received) > Σ PV(Fixed payments paid).\n\n• Esterr realizes an MTM loss on the swap as the fixed-rate payer if\n\nΣ PV(Floating payments received) < Σ PV(Fixed payments paid).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "n the swap as the fixed-rate payer if\n\nΣ PV(Floating payments received) < Σ PV(Fixed payments paid).\n\nA rise in the expected forward rates after inception will increase the present value of floating payments, while the fixed swap rate will remain the same. We show the effect of an immediate change in interest rates following trade inception in the following diagram:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "effect of an immediate change in interest rates following trade inception in the following diagram:\n\n [Figure: Quarterly period from 1 to 14 on x-axis and rate of 0.00% to 4.00% with increment of 0.50% on y-axis. New swap rate and new forward curve are formed parallel to original ones. ] Expand / Collapse Extended DescriptionOriginal Swap rate line passes through (1, 2), (7, 2), (14, 2). Forward curve rises from (1, 0.50), intersects swap rate line at (7, 2), ends at (14, 3.50). A new swap rate dashed line is parallel to original swap rate line starts from (2, 2.75) and ends at (14, 2.75). Forward curve intersects new swap rate line at (11, 2.75). A new forward curve is formed passing through (1, 1.25), intersects new swap rate line at (7.5, 2.75) and ends at (14, 4). The new forward curve in this diagram is composed of higher IFRs. If we were to now solve for a fixed swap rate using these higher IFRs by setting floating and fixed cash flows equal to one another, the new swap rate would be above the original swap rate. However, since Esterr has locked in future fixed payments at the lower original swap rate while receiving higher expected future MRRs, the swap has a positive MTM value to Esterr.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "swap rate while receiving higher expected future MRRs, the swap has a positive MTM value to Esterr.\n\nAnother interpretation of an interest rate swap is that the fixed-rate payer (floating-rate receiver) is long a floating-rate note (FRN) priced at the MRR and short a fixed-rate bond with a coupon equal to the fixed swap rate. Note that the combination of long and short bond positions causes both the purchase and sale prices of the two bonds at inception and the return of principal at maturity cancel one another out, and only the fixed versus variable coupon payments remain. The following example shows how the change in an interest rate swap’s value is similar to that of a fixed-income security using an earlier investor swap example.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "e swap’s value is similar to that of a fixed-income security using an earlier investor swap example.\n\n[Figure: Example 4]\nFyleton InvestmentsFyleton Investments entered a five-year, receive-fixed GBP200 million interest rate swap in an example from an earlier lesson to increase the duration of its fixed-income portfolio. Assume in this case that Fyleton receives a fixed swap rate of 2.38% on a semiannual basis versus six-month GBP MRR. Further assume that initial six-month GBP MRR sets at 0.71% and, as in the case of Esterr, the MRR forward curve is upward sloping. How will the value of Fyleton’s swap change as time passes and interest rates change?",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "pward sloping. How will the value of Fyleton’s swap change as time passes and interest rates change?\n\nFirst, consider the passage of time with no rate changes. The first-period swap settlement value (in six months) from Fyleton’s perspective as the fixed-rate receiver is\n\nGBP1,670,000 = (2.38% – 0.71%) × GBP200 million × 0.5.\n\nWhat is the MTM value from Fyleton’s perspective immediately following the first settlement if implied forward rates remain the same as at trade inception?\n\nAs the fixed-rate receiver, Fyleton will realize an MTM loss on the swap, since\n\nΣ PV(Floating payments paid) > Σ PV(Fixed payments received).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ealize an MTM loss on the swap, since\n\nΣ PV(Floating payments paid) > Σ PV(Fixed payments received).\n\nSecond, consider a change in forward rates. A decline in expected forward rates immediately following trade inception will reduce the present value of floating payments, while the fixed swap rate will remain the same. Fyleton will realize an MTM gain as the fixed-rate receiver, since\n\nΣ PV(Fixed payments received) > Σ PV(Floating payments paid).\n\nThis MTM gain is shown by the different size of the shaded areas under the original swap rate using the new forward curve in the following diagram.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "the shaded areas under the original swap rate using the new forward curve in the following diagram.\n\n [Figure: Time on x-axis with respect to rate of 0.00% to 4.00% with increment of 0.50% on y-axis. Present values of fixed and floating rates are highlighted. PV Fixed is greater than PV Floating. ] Expand / Collapse Extended DescriptionOriginal Swap rate line is horizontal and starts from just under 2.50 rate. New swap rate line is parallel to original swap line at rate 1.75. Original forward curve is increasing from rate 0.70 and rising until rate 3.50. New forward curve is parallel to original forward curve starting from origin. Area under original swap and intersection of new forward with original swap is shaded, PV fixed. Area above original swap and intersection of new forward with original swap is shaded, PV floating. Note the similarity between the receive-fixed swap exposure profile and that of a long cash fixed-rate bond position. In the first instance, we would expect a fixed-rate par bond to be priced at a discount as time passes if rates rise as per an upward-sloping forward curve, while an FRN priced at the MRR would remain at par. In the second instance, a decline in implied forward rates (or downward shift in the forward curve) would cause a fixed-rate par bond to be priced at a premium, while the FRN price would not change. We will explore how term structure and yield curve changes affect swap values and bond prices in greater detail later in the curriculum.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "nd yield curve changes affect swap values and bond prices in greater detail later in the curriculum.\n\n[Figure: Question Set]\nSwap Prices and Values\n• Determine the correct answers to fill in the blanks: A rise in the expected forward rates after inception will ______ the present value of floating payments, causing a fixed-rate receiver to realize a(n) ______ in MTM value on the swap contract.\n\nSolution:\n\nA rise in the expected forward rates after inception will increase the present value of floating payments, causing a fixed-rate receiver to realize a decline in MTM value on the swap contract.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ting payments, causing a fixed-rate receiver to realize a decline in MTM value on the swap contract.\n\n• Identify the following statement as true or false, and justify your response: The fixed rate on an interest rate swap is priced such that the present value of the floating payments (based on respective implied forward rates for each period) is equal to the present value of the fixed payments at t = 0.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ward rates for each period) is equal to the present value of the fixed payments at t = 0.\n\nSolution:\n\nThis statement is true. The fixed rate on an interest rate swap may be solved by setting the present value of floating payments equal to the present value of fixed payments. We use zero rates to derive implied forward rates, or breakeven reinvestment rates, between a shorter and a longer zero rate. These IFRs represent the respective floating rates that are expected to apply for each future period at time t = 0.\n\n• Identify which of the following statements is associated with which position in an interest rate swap contract.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ich of the following statements is associated with which position in an interest rate swap contract.\n\n| 1. Establishes a set of certain net future cash flows on a swap contract at inception | A. Fixed-rate payer (Floating-rate receiver) |\n| --- | --- |\n| 2. Realizes an MTM gain on a swap contract if the expected future floating-rate payments increase | B. Fixed-rate receiver (Floating-rate payer) |\n| 3. An investor may increase portfolio duration by entering this position in a swap contract | C. Neither a fixed-rate payer nor a fixed-rate receiver |\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "is position in a swap contract | C. Neither a fixed-rate payer nor a fixed-rate receiver |\nSolution:\n\n• C is correct. A swap contract establishes a set of certain fixed future cash flows that are exchanged for a set of expected (uncertain) floating future cash flows. Therefore, neither a fixed-rate payer nor a fixed-rate receiver knows the net future cash flows of a swap at inception.\n\n• A is correct. A fixed-rate payer realizes an MTM gain on a swap contract if the expected future floating-rate payments increase.\n\n• B is correct. A fixed-rate receiver may increase portfolio duration by entering this position on a swap, because receiving fixed is similar to a long bond position.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 63,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "ion by entering this position on a swap, because receiving fixed is similar to a long bond position.\n\n• Determine the correct answers to fill in the blanks: The value of a swap on any settlement date equals the ______ settlement value plus the present value of all remaining ______ swap settlements.\n\nSolution:\n\nThe value of a swap on any settlement date equals the current settlement value plus the present value of all remaining future swap settlements.\n\n• Describe how an investor may use an interest rate swap to reduce the duration of a fixed-income portfolio, and justify your response.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 64,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  },
+  {
+    "text": "rate swap to reduce the duration of a fixed-income portfolio, and justify your response.\n\nSolution:\n\nA pay-fixed swap is similar to a short bond position that reduces duration, because the fixed-rate payer (floating-rate receiver) is effectively long a floating-rate note priced at the MRR and short a fixed-rate bond with a coupon equal to the fixed swap rate.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 65,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1001",
+    "module_name": "Pricing and Valuation of Interest Rates and Other Swaps"
+  }
+]

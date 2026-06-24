@@ -1,0 +1,830 @@
+[
+  {
+    "text": "The statement of cash flows provides important information about a company’s cash receipts and cash payments during an accounting period, reconciling the cash accounts between balance sheet dates. Although the income statement provides similar measures on an accrual basis, cash flows and their timing are crucial to valuation as payments to investors are made in cash. Investors also use statement of cash flows to evaluate the company’s liquidity, solvency, and financial flexibility. In this module, we discuss the components of the cash flow statement and its links to the other financial statements.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "flow statement and its links to the other financial statements.\n\n[Figure: Learning Module Overview]\n\n• Understanding the interrelationships among the balance sheet, income statement, and cash flow statement is useful not only in evaluating the company’s financial health but also in detecting accounting irregularities.\n\n• The income statement and statement of cash flows provide key linkages between the current assets and current liabilities sections of the balance sheet.\n\n• Companies can use either the direct or the indirect method for reporting their operating cash flow:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Companies can use either the direct or the indirect method for reporting their operating cash flow:\n\n• The direct method discloses operating cash inflows by source (e.g., cash received from customers, cash received from investment income) and operating cash outflows by use (e.g., cash paid to suppliers, cash paid for interest) in the operating activities section of the cash flow statement.\n\n• The indirect method reconciles net income to operating cash flow by adjusting net income for all non-cash items and the net changes in working capital accounts.\n\n• Although the indirect method is most common, an analyst may desire to review direct-format operating cash flow to review trends in cash receipts and payments, such as cash received from customers or cash paid to suppliers.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "rends in cash receipts and payments, such as cash received from customers or cash paid to suppliers.\n\n• Cash flows from operating activities reported under the indirect method can generally be converted to an approximation of the direct format by following a simple three-step process.\n\n• Cash flows from investing activities and from financing activities are both reported using a direct method, regardless of the method used for reporting operating cash flows.\n\n• Compared with US GAAP, the International Financial Reporting Standards (IFRS) allow more flexibility in the classification of items as operating, investing, or financing activities, such as interest paid or received and dividends paid or received and in how income tax expense is classified.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe how the cash flow statement is linked to the income statement and the balance sheet",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 4,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Recall that the four primary financial statements are interrelated and each provides specific information to analysts about an entity. The primary financial statements are as follows:\n\n• Balance Sheet—shows the financial position of an entity at a point in time, reporting the balances of “permanent” or “stock” accounts showing the entity’s assets and how those assets are financed.",
+    "sectionPath": "Learning Outcome > 2.1. Primary Financial Statements",
+    "chunkIndex": 5,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "es of “permanent” or “stock” accounts showing the entity’s assets and how those assets are financed.\n\n• Income Statement—provides information about a company’s financial performance between balance sheet dates. The income statement is made up of revenue, expense, gain, and loss accounts. In contrast to the balance sheet, the income statement is a “flow” statement as it captures income activity between two balance sheet dates. Income statements prepared under IFRS or US GAAP are based on accrual accounting, so they do not necessarily reflect cash inflows and outflows.",
+    "sectionPath": "Learning Outcome > 2.1. Primary Financial Statements",
+    "chunkIndex": 6,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "GAAP are based on accrual accounting, so they do not necessarily reflect cash inflows and outflows.\n\n• Statement of Cash Flows—reports the change in an entity’s cash, cash equivalents, and restricted cash between balance sheet dates. The statement classifies cash inflows and outflows during the period as operating, investing, or financing activities. Because the cash flow statement reports performance over a period of time, it is also a “flow” statement, like the income statement.",
+    "sectionPath": "Learning Outcome > 2.1. Primary Financial Statements",
+    "chunkIndex": 7,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "reports performance over a period of time, it is also a “flow” statement, like the income statement.\n\n• Statement of Shareholder’s Equity—provides information about how a company’s equity has changed between balance sheet dates. The statement identifies the significant components of shareholders equity that are reported on the balance sheet (e.g., common stock and retained earnings) and the activities that occurred during the period that impacted these accounts (e.g., share issuance, net income or loss). Like the income statement and statement of cash flows, the statement of shareholders equity is also a “flow” statement.",
+    "sectionPath": "Learning Outcome > 2.1. Primary Financial Statements",
+    "chunkIndex": 8,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "As illustrated in Exhibit 1, the income statement, cash flow statement and statement of shareholders’ equity link the balance sheet from one period to the next.\n\n[Figure: Exhibit 1: Relationship between the Financial Statements]\n [Figure: A diagram showing the relationship between different financial statements, which are documents that summarize the financial performance and position of a business.]",
+    "sectionPath": "Learning Outcome > 2.2. Relationship between Financial Statements",
+    "chunkIndex": 9,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "atements, which are documents that summarize the financial performance and position of a business.]\n\nExpand / Collapse Extended DescriptionThere are three columns: point in time, period in time, and point in time. Balance sheet at the beginning of the period is connected to the income statement, the cash flow statement and statement of S by H equity by arrows. Which in turn are connected to balance sheet in the right most column.For example, the beginning and ending balances of cash are shown on the company’s 20X1 and 20X2 balance sheets, and the bottom of the 20X2 cash flow statement reconciles 20X1 cash to 20X2 cash. The relationship, stated in general terms, is as shown in Exhibit 2.\n\n[Figure: Exhibit 2: Beginning and Ending Balances]",
+    "sectionPath": "Learning Outcome > 2.2. Relationship between Financial Statements",
+    "chunkIndex": 10,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "ated in general terms, is as shown in Exhibit 2.\n\n[Figure: Exhibit 2: Beginning and Ending Balances]\n\n| Balance Sheet at 31 December 20X1 | Statement of Cash Flows for Year Ended 31 December 20X2 | Balance Sheet at 31 December 20X2 |\n| --- | --- | --- |\n| Beginning cash (as of Year-end 31 December 20x1) | Plus: Cash inflows (from operating, investing, and financing activities) | Less: Cash outflows (for operating, investing, and financing activities) | Ending cash (as of Year-end 31 December 20x2) |\nExhibit 3 adds greater detail to Exhibit 1, tracing specific linkages through the four financial statements.",
+    "sectionPath": "Learning Outcome > 2.2. Relationship between Financial Statements",
+    "chunkIndex": 11,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "3 adds greater detail to Exhibit 1, tracing specific linkages through the four financial statements.\n\n[Figure: Exhibit 3: Interaction of Financial Statement Accounts]\n [Figure: A flow chart of financial statements, which are documents that summarize the financial performance and position of a company.]",
+    "sectionPath": "Learning Outcome > 2.2. Relationship between Financial Statements",
+    "chunkIndex": 12,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "tatements, which are documents that summarize the financial performance and position of a company.]\n\nExpand / Collapse Extended DescriptionThe rectangles represent different financial statements such as the balance sheet, income statement, and statement of shareholder equity. The arrows show the flow of information between the different statements. The text in the rectangles provides details about the different financial statements and the information they contain.For example, the 20X2 statement of shareholders’ equity reconciles the equity accounts reported on 20X1 balance sheet to the equity accounts reported on the 20X2 balance sheet, including additions (or subtractions) resulting from net income or loss reported on the income statement and dividends paid that are also reported on the statement of cash flows if made in cash.",
+    "sectionPath": "Learning Outcome > 2.2. Relationship between Financial Statements",
+    "chunkIndex": 13,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The income statement and statement of cash flows also provide key linkages between the current assets and current liabilities sections of the balance sheet. Differences between the accrual and cash accounting recognition of operating activities result in an increase or decrease in a current asset or liability on the balance sheet. For example, accrual basis revenue in excess of cash collections will be accompanied by an increase in accounts receivable. If expenses reported using accrual accounting are lower than cash actually paid, the result will typically be a decrease in accounts payable or another accrued liability account. Finally, in situations in which a company is paid in advance for the delivery of a service or product in the future, it will recognize the cash received as an asset, but it also must recognize a liability for its obligation to deliver service or product in the future, typically referred to as deferred revenue. A deferred revenue liability account is derecognized upon the recognition of revenue when the entity satisfies its performance obligations.",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities",
+    "chunkIndex": 14,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "derecognized upon the recognition of revenue when the entity satisfies its performance obligations.\n\nIf an analyst knows beginning accounts receivable, revenues, and cash collected from customers, they can compute ending accounts receivable, as the accounts are linked as shown in Exhibit 4.\n\n[Figure: Exhibit 4: Ending Accounts Receivable]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities",
+    "chunkIndex": 15,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": ", as the accounts are linked as shown in Exhibit 4.\n\n[Figure: Exhibit 4: Ending Accounts Receivable]\n\n| Beginning Balance Sheet at 31 December 20X1 | Income Statement for Year Ended 31 December 20X2 | Statement of Cash Flows for Year Ended 31 December 20X2 | Ending Balance Sheet at 31 December 20X2 |\n| --- | --- | --- | --- |\n| Beginning accounts receivable | Plus: Revenues | Minus: Cash collected from customers | Equals: Ending accounts receivable |\nUnderstanding the interrelationships among the balance sheet, income statement, and cash flow statement is useful not only in evaluating the company’s financial health but also in detecting accounting irregularities. Recall the extreme illustration of a hypothetical company that makes sales on account without regard to future collections and thus reports healthy sales and significant income on its income statement yet lacks cash inflow. Such a pattern would occur if a company improperly recognized revenue.",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities",
+    "chunkIndex": 16,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "tement yet lacks cash inflow. Such a pattern would occur if a company improperly recognized revenue.\n\nExample 1–Example 4 demonstrate how common business transactions affect a company’s balance sheet, income statement, and statement of cash flows. Notice how all three financial statements are needed to fully account for the transactions.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities",
+    "chunkIndex": 17,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Assume fictional company ABC, a retailer, purchases USD100 of inventory on 1 January 1, 20X1 on credit with payment due to its supplier in 30 days. On 1 February, ABC sells the product to Customer X for USD150 with payment due by 16 February, 20X1. Customer X pays for the product on 15 February, 20X1.\n\nThis series of transaction would affect ABC’s financial statements as follows shown in Exhibit 5.\n\n[Figure: Exhibit 5: ABC’s Financial Statements]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Inventory Purchase and Sale Impact on Financial Statements",
+    "chunkIndex": 18,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "financial statements as follows shown in Exhibit 5.\n\n[Figure: Exhibit 5: ABC’s Financial Statements]\n\n| Date | Balance Sheet | Income Statement | Statement of Cash Flows |\n| --- | --- | --- | --- |\n| 1 January | Inventory (asset) increases by USD100Accounts Payable (liability) increases by USD100 | N/A | N/A |\n| 30 January | Cash (asset) decreases by USD100Accounts Payable (liability) decreases by USD100 | N/A | Cash flows from operating activities decreases by USD100 |\n| 1 February | Accounts Receivable (asset) increases by USD150Inventory (asset) decreases by USD100 | Revenue increases by USD150Cost of sales increases by USD100 | N/A |\n| 15 February | Cash (asset) increases by USD150Accounts receivable (asset) decreases by USD150 |  | Cash flows from operating activities increases by USD150 |\nNote the statement of cash flows is affected only when the company pays or receives cash, which differs from recognition on the income statement.",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Inventory Purchase and Sale Impact on Financial Statements",
+    "chunkIndex": 19,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "only when the company pays or receives cash, which differs from recognition on the income statement.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Inventory Purchase and Sale Impact on Financial Statements",
+    "chunkIndex": 20,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "On 1 January, fictional company Notion Ltd, a manufacturing company, owns USD100 of equipment used in the production of a product that is sold to wholesale customers. The equipment has a 10-year life and no salvage value. Notion uses straight-line depreciation, so the annual depreciation expense is USD10. On 1 July, Notion Ltd. makes a new capital investment for a different piece of equipment with a purchase price of USD200 and annual depreciation expense of USD50. Notion Ltd. pays for the equipment in cash upon receipt. Depreciation expense is recorded at the end of the fiscal year. The impact on Notion Ltd.’s financial statements is summarized in Exhibit 6.\n\n[Figure: Exhibit 6: Notion Ltd. Financial Statement]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Depreciation Impact on Financial Statements",
+    "chunkIndex": 21,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "nancial statements is summarized in Exhibit 6.\n\n[Figure: Exhibit 6: Notion Ltd. Financial Statement]\n\n| Date | Balance Sheet | Income Statement | Statement of Cash Flows |\n| --- | --- | --- | --- |\n| 1 January | Equipment (asset) of USD100 | N/A | N/A |\n| 1 July | Equipment (asset) increases by USD200Cash (asset) decreases by USD200 | N/A | Cash flows from investing activities decreases by USD200 |\n| 31 December | Accumulated Depreciation (contra asset) increases by USD35 | Depreciation expense increases by USD35 | N/A |\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Depreciation Impact on Financial Statements",
+    "chunkIndex": 22,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "On 31 March, fictional Geneva Company borrows USD500 from Stockholm Bank (also fictional). The terms of the loan are interest accrues at 10 percent and payment is due along with principal upon maturity of the loan on 30 September. Accordingly, Geneva is to pay USD525 to Stockholm Bank on 30 September consisting of USD500 in loan principal and USD25 of interest (USD500 loan × 10% × ½ year.) The impact on Geneva’s financial statements is summarized in Exhibit 7.\n\n[Figure: Exhibit 7: Geneva Financial Statement]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Borrowing Impact on Financial Statements",
+    "chunkIndex": 23,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "’s financial statements is summarized in Exhibit 7.\n\n[Figure: Exhibit 7: Geneva Financial Statement]\n\n| Date | Balance Sheet | Income Statement | Statement of Cash Flows |\n| --- | --- | --- | --- |\n| 31 March | Cash (asset) increases by USD500Loans payable (liability) increases by USD500 | N/A | Cash flows from financing activities increases by USD500 |\n| 30 September | Cash (asset) decreases by USD525Loans payable (liability) decreases by USD500 | Interest expense increases by USD25 | Cash flows from financing or operating activities decreases by USD25Cash flows from financing activities decreases by USD500 |\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Borrowing Impact on Financial Statements",
+    "chunkIndex": 24,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Assume Mountain Company, a fictional manufacturer, agrees to produce a custom-made piece of equipment for Cirrus Corp. (another fictional company) in two months for a sales price of USD1,000. On 1 October, Cirrus provides Mountain with a down payment of USD300 from Cirrus and agrees to pay the balance of USD700 when the equipment is delivered on 30 November. Mountain Company recognizes deferred revenue when it receives the USD300 on 1 October, which will be derecognized when Mountain fulfills its obligation and delivers the equipment. The impact on Mountain Company’s financial statement is summarized in Exhibit 8.\n\n[Figure: Exhibit 8: Mountain Company Financial Statement]",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Equipment Purchase Impact on Financial Statements",
+    "chunkIndex": 25,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "ial statement is summarized in Exhibit 8.\n\n[Figure: Exhibit 8: Mountain Company Financial Statement]\n\n| Date | Balance Sheet | Income Statement | Statement of Cash Flows |\n| --- | --- | --- | --- |\n| 1 October | Cash (asset) increases by USD300Deferred revenue (liability) increases by USD300 | N/A | Cash flows from operating activities increases by USD300 |\n| 30 September | Cash (asset) increases by USD700Deferred revenue (liability) decreases by USD300 | Revenue increases by USD1,000 | Cash flows from operating activities increases by USD700 |",
+    "sectionPath": "Learning Outcome > 2.3. Linkages Between Current Assets and Current Liabilities > Equipment Purchase Impact on Financial Statements",
+    "chunkIndex": 26,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the steps in the preparation of direct and indirect cash flow statements, including how cash flows can be computed using income statement and balance sheet data\nThe first step in preparing the cash flow statement is to determine cash flows from operating activities, which can be presented using the direct or indirect method. The direct method uses the major categories of gross cash receipts and payments, and the indirect method reconciles net income to net cash flow. Cash flows from investing activities and from financing activities are identical regardless of whether the direct or indirect method is used to present operating cash flows.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "entical regardless of whether the direct or indirect method is used to present operating cash flows.\n\n• Companies often disclose only indirect operating cash flow information but understanding how cash flow information is put together will enable you to take an indirect statement apart and reconfigure it to approximate a direct cash flow statement, which—while not perfectly accurate—can be useful. This lesson demonstrates the approximate preparation of a direct cash flow statement using the income statement and the comparative balance sheets for Acme Corporation (a fictitious retail company) shown in Exhibit 9 and Exhibit 10.\n\n[Figure: Exhibit 9: Acme Corporation Income Statement Year Ended 31 December 2018]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "and Exhibit 10.\n\n[Figure: Exhibit 9: Acme Corporation Income Statement Year Ended 31 December 2018]\n\n| Revenue (net) |  |  | USD23,598 |\n| --- | --- | --- | --- |\n| Cost of goods sold |  |  | 11,456 |\n| Gross profit |  |  | 12,142 |\n| Salary and wage expense | USD4,123 |  |  |\n| Depreciation expense | 1,052 |  |  |\n| Other operating expenses | 3,577 |  |  |\n| Total operating expenses |  |  | 8,752 |\n| Operating profit |  |  | 3,390 |\n| Other revenues (expenses): |  |  |  |\n| Gain on sale of equipment | 205 |  |  |\n| Interest expense | (246) |  | (41) |\n| Income before tax |  |  | 3,349 |\n| Income tax expense |  |  | 1,139 |\n| Net income |  |  | USD2,210 |\n\n[Figure: Exhibit 10: Acme Corporation Comparative Balance Sheets 31 December 2018 and 2017]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "2,210 |\n\n[Figure: Exhibit 10: Acme Corporation Comparative Balance Sheets 31 December 2018 and 2017]\n\n|  | 2018 |  | 2017 |  | Net Change |\n| --- | --- | --- | --- | --- | --- |\n| Cash | USD1,011 |  | USD1,163 |  | USD(152) |\n| Accounts receivable | 1,012 |  | 957 |  | 55 |\n| Inventory | 3,984 |  | 3,277 |  | 707 |\n| Prepaid expenses | 155 |  | 178 |  | (23) |\n| Total current assets | 6,162 |  | 5,575 |  | 587 |\n| Land | 510 |  | 510 |  | — |\n| Buildings | 3,680 |  | 3,680 |  | — |\n| Equipment* | 8,798 |  | 8,555 |  | 243 |\n| Less: accumulated depreciation | (3,443) |  | (2,891) |  | (552) |\n| Total long-term assets | 9,545 |  | 9,854 |  | (309) |\n| Total assets | USD15,707 |  | USD15,429 |  | USD278 |\n|  |  |  |  |  |  |\n| Accounts payable | USD3,588 |  | USD3,325 |  | USD263 |\n| Salary and wage payable | 85 |  | 75 |  | 10 |\n| Interest payable | 62 |  | 74 |  | (12) |\n| Income tax payable | 55 |  | 50 |  | 5 |\n| Other accrued liabilities | 1,126 |  | 1,104 |  | 22 |\n| Total current liabilities | 4,916 |  | 4,628 |  | 288 |\n| Long-term debt | 3,075 |  | 3,575 |  | (500) |\n| Common stock | 3,750 |  | 4,350 |  | (600) |\n| Retained earnings | 3,966 |  | 2,876 |  | 1,090 |\n| Total liabilities and equity | USD15,707 |  | USD15,429 |  | USD278 |\n* During 2018, Acme purchased new equipment for a total cost of $1,300. No items impacted retained earnings other than net income and dividends.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "We first determine how much cash Acme received from its customers (sometimes referred to as “cash collections”), followed by how much cash was paid to suppliers and to employees, as well as how much cash was paid for other operating expenses, interest, and income taxes.",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method",
+    "chunkIndex": 31,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The income statement for Acme reported revenue of USD23,598 for the year ended 31 December 2018. To determine the approximate cash receipts from its customers, it is necessary to adjust this revenue amount by the net change in accounts receivable for the year. If accounts receivable increase during the year, revenue on an accrual basis is higher than cash receipts from customers, and vice versa. For Acme Corporation, accounts receivable increased by USD55, so cash received from customers was USD23,543, as shown in Exhibit 11.\n\n[Figure: Exhibit 11: Cash Received from Customers]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.1. Cash Received From Customers",
+    "chunkIndex": 32,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "customers was USD23,543, as shown in Exhibit 11.\n\n[Figure: Exhibit 11: Cash Received from Customers]\n\n| Revenue | USD23,598 |\n| --- | --- |\n| Less: Increase in accounts receivable | (USD55) |\n| Cash received from customers | USD23,543 |\nCash received from customers affects the accounts receivable account as shown in Exhibit 12.\n\n[Figure: Exhibit 12: Effect on Accounts Receivable, 1]\n\n| Beginning accounts receivable | 957 |\n| --- | --- |\n| Plus revenue | 23,598 |\n| Minus cash collected from customers | (23,543) |\n| Ending accounts receivable | USD1,012 |\nThe accounts receivable account information can also be presented as shown in Exhibit 13.\n\n[Figure: Exhibit 13: Effect on Accounts Receivable, 2]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.1. Cash Received From Customers",
+    "chunkIndex": 33,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "an also be presented as shown in Exhibit 13.\n\n[Figure: Exhibit 13: Effect on Accounts Receivable, 2]\n\n| Beginning accounts receivable | USD957 |\n| --- | --- |\n| Plus revenue | 23,598 |\n| Minus ending accounts receivable | (1,012) |\n| Cash collected from customers | USD23,543 |\nAcme did not have any deferred or unearned revenue. If it did, further adjustment would be required to arrive at cash collected from customers (a decrease in deferred revenue would be a negative adjustment and vice versa).\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.1. Cash Received From Customers",
+    "chunkIndex": 34,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Blue Bayou, a fictitious advertising company, reported revenues of USD50 million, total expenses of USD35 million, and net income of USD15 million in the most recent year. If accounts receivable decreased by USD12 million, how much cash did the company receive from customers?\n\n• USD38 million\n\n• USD50 million\n\n• USD62 million\n\nSolution:\n\nC is correct. Revenues of USD50 million plus the decrease in accounts receivable of USD12 million equals USD62 million cash received from customers. The decrease in accounts receivable means that the company received more in cash than the amount of revenue it reported.",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.1. Cash Received From Customers > Computing Cash Received from Customers",
+    "chunkIndex": 35,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "For Acme, the cash paid to suppliers was USD11,900, determined as shown in Exhibit 14.\n\n[Figure: Exhibit 14: Cash Paid to Suppliers]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.2. Cash Paid to Suppliers",
+    "chunkIndex": 36,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "iers was USD11,900, determined as shown in Exhibit 14.\n\n[Figure: Exhibit 14: Cash Paid to Suppliers]\n\n| Cost of goods sold | USD11,456 |\n| --- | --- |\n| Plus: Increase in inventory | 707 |\n| Equals purchases from suppliers | USD12,163 |\n| Less: Increase in accounts payable | (263) |\n| Cash paid to suppliers | USD11,900 |\nThere are two pieces to this calculation: the amount of inventory purchased and the amount paid for it. To determine purchases from suppliers, cost of goods sold is adjusted for the change in inventory. If inventory increased during the year, then purchases during the year exceeded cost of goods sold, and vice versa. Acme reported cost of goods sold of USD11,456 for the year ended 31 December 2018. For Acme Corporation, inventory increased by USD707, so purchases from suppliers was USD12,163. Purchases from suppliers affect the inventory account, as shown in Exhibit 15.",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.2. Cash Paid to Suppliers",
+    "chunkIndex": 37,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "pliers was USD12,163. Purchases from suppliers affect the inventory account, as shown in Exhibit 15.\n\n[Figure: Exhibit 15: Effect on Inventory]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.2. Cash Paid to Suppliers",
+    "chunkIndex": 38,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "ers affect the inventory account, as shown in Exhibit 15.\n\n[Figure: Exhibit 15: Effect on Inventory]\n\n| Beginning inventory | USD3,277 |\n| --- | --- |\n| Plus purchases | 12,163 |\n| Minus cost of goods sold | (11,456) |\n| Ending inventory | USD3,984 |\nAcme purchased USD12,163 of inventory from suppliers in 2018, but is this the amount of cash that Acme paid to its suppliers during the year? Not necessarily. Acme may not have yet paid for all of these purchases and may yet owe for some of the purchases made this year. In other words, Acme may have paid less cash to its suppliers than the amount of this year’s purchases, in which case Acme’s liability (accounts payable) will have increased by the difference. Alternatively, Acme may have paid even more to its suppliers than the amount of this year’s purchases, in which case Acme’s accounts payable will have decreased.",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.2. Cash Paid to Suppliers",
+    "chunkIndex": 39,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "than the amount of this year’s purchases, in which case Acme’s accounts payable will have decreased.\n\nTherefore, once purchases have been determined, cash paid to suppliers can be calculated by adjusting purchases for the change in accounts payable. If the company made all purchases with cash, then accounts payable would not change and cash outflows would equal purchases. If accounts payable increased during the year, then purchases on an accrual basis would be higher than they would be on a cash basis, and vice versa. In this example, Acme made more purchases than it paid in cash, so the balance in accounts payable increased. For Acme, the cash paid to suppliers was USD11,900, determined as shown in Exhibit 16.\n\n[Figure: Exhibit 16: Cash Paid to Suppliers]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.2. Cash Paid to Suppliers",
+    "chunkIndex": 40,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "iers was USD11,900, determined as shown in Exhibit 16.\n\n[Figure: Exhibit 16: Cash Paid to Suppliers]\n\n| Purchases from suppliers | USD12,163 |\n| --- | --- |\n| Less: Increase in accounts payable | (263) |\n| Cash paid to suppliers | USD11,900 |\nThe amount of cash paid to suppliers is reflected in the accounts payable account, as shown in Exhibit 17.\n\n[Figure: Exhibit 17: Cash Paid to Suppliers]\n\n| Beginning accounts payable | USD3,325 |\n| --- | --- |\n| Plus purchases | 12,163 |\n| Minus cash paid to suppliers | (11,900) |\n| Ending accounts payable | USD3,588 |\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.2. Cash Paid to Suppliers",
+    "chunkIndex": 41,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Orange Beverages Plc., a fictitious manufacturer of tropical drinks, reported cost of goods sold for the year of USD100 million. Total assets increased by USD55 million, but inventory declined by USD6 million. Total liabilities increased by USD45 million, but accounts payable decreased by USD2 million. How much cash did the company pay to its suppliers during the year?\n\n• USD96 million\n\n• USD104 million\n\n• USD108 million\n\nSolution:\n\nA is correct. Cost of goods sold of USD100 million less the decrease in inventory of USD6 million equals purchases from suppliers of USD94 million. The decrease in accounts payable of USD2 million means that the company paid USD96 million in cash (USD94 million plus USD2 million).",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.2. Cash Paid to Suppliers > Computing Cash Paid to Suppliers",
+    "chunkIndex": 42,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "To determine the cash paid to employees, it is necessary to adjust salary and wage expenses by the net change in salary and wages payable for the year. If salary and wages payable increased during the year, then salary and wage expenses on an accrual basis would be higher than the amount of cash paid for this expense, and vice versa. For Acme, salary and wages payable increased by USD10, so cash paid for salary and wages was USD4,113, as shown in Exhibit 18.\n\n[Figure: Exhibit 18: Salary and Wages]\n\n| Salary and wages expense | USD4,123 |\n| --- | --- |\n| Less: Increase in salary and wages payable | (10) |\n| Cash paid to employees | USD4,113 |\nThe amount of cash paid to employees is reflected in the salary and wages payable account, as shown in Exhibit 19.",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.3. Cash Paid to Employees",
+    "chunkIndex": 43,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "cash paid to employees is reflected in the salary and wages payable account, as shown in Exhibit 19.\n\n[Figure: Exhibit 19: Cash Paid to Employees]\n\n| Beginning salary and wages payable | USD75 |\n| --- | --- |\n| Plus salary and wages expense | 4,123 |\n| Minus cash paid to employees | (4,113) |\n| Ending salary and wages payable | USD85 |",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.3. Cash Paid to Employees",
+    "chunkIndex": 44,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "To determine the cash paid for other operating expenses, it is necessary to adjust the other operating expense amounts on the income statement by the net changes in prepaid expenses and accrued expense liabilities for the year. If prepaid expenses increased during the year, other operating expenses on a cash basis would be higher than on an accrual basis, and vice versa. Likewise, if accrued expense liabilities increased during the year, other operating expenses on a cash basis would be lower than on an accrual basis, and vice versa. For Acme Corporation, the amount of cash paid for operating expenses in 2018 was USD3,532, as shown in Exhibit 20.\n\n[Figure: Exhibit 20: Cash Paid for Operating Expenses]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.4. Cash Paid for Other Operating Expenses",
+    "chunkIndex": 45,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "n 2018 was USD3,532, as shown in Exhibit 20.\n\n[Figure: Exhibit 20: Cash Paid for Operating Expenses]\n\n| Other operating expenses | USD3,577 |\n| --- | --- |\n| Less: Decrease in prepaid expenses | (23) |\n| Less: Increase in other accrued liabilities | (22) |\n| Cash paid for other operating expenses | USD3,532 |\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.4. Cash Paid for Other Operating Expenses",
+    "chunkIndex": 46,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Black Ice, a fictitious sportswear manufacturer, reported other operating expenses of USD30 million. Prepaid insurance expense increased by USD4 million, and accrued utilities payable decreased by USD7 million. Insurance and utilities are the only two components of other operating expenses. How much cash did the company pay in other operating expenses?\n\n• USD19 million\n\n• USD33 million\n\n• USD41 million\n\nSolution:\n\nC is correct. Other operating expenses of USD30 million plus the increase in prepaid insurance expense of USD4 million plus the decrease in accrued utilities payable of USD7 million equals USD41 million.",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.4. Cash Paid for Other Operating Expenses > Computing Cash Paid for Other Operating Expenses",
+    "chunkIndex": 47,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The cash paid for interest is included in operating cash flows under US GAAP and may be included in operating or financing cash flows under IFRS. To determine the cash paid for interest, it is necessary to adjust interest expense by the net change in interest payable for the year. If interest payable increases during the year, then interest expense on an accrual basis will be higher than the amount of cash paid for interest, and vice versa. For Acme Corporation, interest payable decreased by USD12, and cash paid for interest was USD258, as shown in Exhibit 21.\n\n[Figure: Exhibit 21: Cash Paid for Interest]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.5. Cash Paid for Interest",
+    "chunkIndex": 48,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "paid for interest was USD258, as shown in Exhibit 21.\n\n[Figure: Exhibit 21: Cash Paid for Interest]\n\n| Interest expense | USD246 |\n| --- | --- |\n| Plus: Decrease in interest payable | 12 |\n| Cash paid for interest | USD258 |\nAlternatively, cash paid for interest may also be determined by an analysis of the interest payable account, as shown in Exhibit 22.\n\n[Figure: Exhibit 22: Interest Payable Account]\n\n| Beginning interest payable | USD74 |\n| --- | --- |\n| Plus interest expense | 246 |\n| Minus cash paid for interest | (258) |\n| Ending interest payable | USD62 |",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.5. Cash Paid for Interest",
+    "chunkIndex": 49,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "To determine the cash paid for income taxes, it is necessary to adjust the income tax expense amount on the income statement by the net changes in taxes receivable, taxes payable, and deferred income taxes for the year. If taxes receivable or deferred tax assets increase during the year, income taxes on a cash basis will be higher than on an accrual basis, and vice versa. Likewise, if taxes payable or deferred tax liabilities increase during the year, income tax expense on a cash basis will be lower than on an accrual basis, and vice versa. For Acme Corporation, the amount of cash paid for income taxes in 2018 was USD1,134, as shown in Exhibit 23.\n\n[Figure: Exhibit 23: Cash Paid for Income Taxes]",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.6. Cash Paid for Income Taxes",
+    "chunkIndex": 50,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "axes in 2018 was USD1,134, as shown in Exhibit 23.\n\n[Figure: Exhibit 23: Cash Paid for Income Taxes]\n\n| Income tax expense | USD1,139 |\n| --- | --- |\n| Less: Increase in income tax payable | (5) |\n| Cash paid for income taxes | USD1,134 |",
+    "sectionPath": "Learning Outcome > 3.1. Operating Activities: Direct Method > 3.1.6. Cash Paid for Income Taxes",
+    "chunkIndex": 51,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the steps in the preparation of direct and indirect cash flow statements, including how cash flows can be computed using income statement and balance sheet data\nThe alternative approach to reporting cash from operating activities is the indirect method. In this lesson, we reconcile Acme’s net income to its operating cash flow using the indirect method.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "To perform this reconciliation, net income is adjusted for the following: (1) any non-operating activities, (2) any non-cash expenses, and (3) changes in operating working capital items.\n\nThe only non-operating activity in Acme’s income statement, the sale of equipment, resulted in a gain of USD205. This amount is removed from the operating cash flow section; the cash effects of the sale are shown in the investing section.\n\nAcme’s only non-cash expense was a depreciation expense of USD1,052. Under the indirect method, this depreciation expense must be added back to net income because it was a non-cash deduction in the calculation of net income.",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 53,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "st be added back to net income because it was a non-cash deduction in the calculation of net income.\n\nChanges in working capital accounts include increases and decreases in the current operating asset and liability accounts. The changes in these accounts arise from applying accrual accounting—that is, recognizing revenues when they are earned and expenses when they are incurred instead of when the cash is received or paid. To make the working capital adjustments under the indirect method, any increase in a current operating asset account is subtracted from net income and a net decrease is added to net income. As described previously, the increase in accounts receivable, for example, resulted from Acme recording income statement revenue higher than the amount of cash received from customers. Therefore, to reconcile back to operating cash flow, that increase in accounts receivable must be deducted from net income. For current operating liabilities, a net increase is added to net income and a net decrease is subtracted from net income. As described previously, the increase in wages payable, for example, resulted from Acme recording income statement expenses higher than the amount of cash paid to employees.",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 54,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "lted from Acme recording income statement expenses higher than the amount of cash paid to employees.\n\nExhibit 24 presents a tabulation of the most common types of adjustments that are made to net income when using the indirect method to determine net cash flow from operating activities.\n\n[Figure: Exhibit 24: Adjustments to Net Income Using the Indirect Method]",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 55,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "| Additions | Non-cash items Depreciation expense of tangible assets Amortization expense of intangible assets Depletion expense of natural resources Amortization of bond discount |\n| --- | --- |\n|  | Non-operating losses Loss on sale or write-down of assets Loss on retirement of debt Loss on investments accounted for under the equity method |\n|  | Increase in deferred income tax liability |\n|  | Changes in working capital resulting from accruing higher amounts for expenses than the amounts of cash payments or lower amounts for revenues than the amounts of cash receipts Decrease in current operating assets (e. g. , accounts receivable, inventory, and prepaid expenses) Increase in current operating liabilities (e. g.",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 56,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "counts receivable, inventory, and prepaid expenses) Increase in current operating liabilities (e. g., accounts payable and accrued expense liabilities) |\n| Subtractions | Non-cash items (e. g. , amortization of bond premium) |\n|  | Non-operating items Gain on sale of assets Gain on retirement of debt Income on investments accounted for under the equity method |\n|  | Decrease in deferred income tax liability |\n|  | Changes in working capital resulting from accruing lower amounts for expenses than for cash payments or higher amounts for revenues than for cash receipts Increase in current operating assets (e. g. , accounts receivable, inventory, and prepaid expenses) Decrease in current operating liabilities (e. g.",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 57,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "counts receivable, inventory, and prepaid expenses) Decrease in current operating liabilities (e. g., accounts payable and accrued expense liabilities) |\nAccordingly, for Acme Corporation (using  Exhibit 9 and  Exhibit 10), the USD55 increase in accounts receivable and the USD707 increase in inventory are subtracted from net income and the USD23 decrease in prepaid expenses is added to net income.  For Acme’s current liabilities, the increases in accounts payable, salary and wage payable, income tax payable, and other accrued liabilities (USD263, USD10, USD5, and USD22, respectively) are added to net income and the USD12 decrease in interest payable is subtracted from net income.",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 58,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "y) are added to net income and the USD12 decrease in interest payable is subtracted from net income. Exhibit 25 presents the cash flow statement for Acme Corporation under the indirect method using the information that we have determined from our analysis of the income statement and the comparative balance sheets.  Note that the investing and financing sections are identical to the statement of cash flows prepared using the direct method.\n\n[Figure: Exhibit 25: Acme Corporation Cash Flow Statement (Indirect Method) Year Ended 31 December\n                  2018]",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 59,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "cme Corporation Cash Flow Statement (Indirect Method) Year Ended 31 December\n                  2018]\n\n| Cash flow from operating activities: |  |\n| --- | --- |\n| Net income | USD2,210 |\n| Depreciation expense | 1,052 |\n| Gain on sale of equipment | (205) |\n| Increase in accounts receivable | (55) |\n| Increase in inventory | (707) |\n| Decrease in prepaid expenses | 23 |\n| Increase in accounts payable | 263 |\n| Increase in salary and wage payable | 10 |\n| Decrease in interest payable | (12) |\n| Increase in income tax payable | 5 |\n| Increase in other accrued liabilities | 22 |\n| Net cash provided by operating activities | 2,606 |",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 60,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "| Increase in other accrued liabilities | 22 |\n| Net cash provided by operating activities | 2,606 |\n\n| Cash flow from investing activities: |  |\n| --- | --- |\n| Cash received from sale of equipment | 762 |\n| Cash paid for purchase of equipment | (1,300) |\n| Net cash used for investing activities | (538) |\n\n| Cash flow from financing activities: |  |\n| --- | --- |\n| Cash paid to retire long-term debt | (500) |\n| Cash paid to retire common stock | (600) |\n| Cash paid for dividends | (1,120) |\n| Net cash used for financing activities | (2,220) |\n| Net decrease in cash | (152) |\n| Cash balance, 31 December 2017 | 1,163 |\n| Cash balance, 31 December 2018 | USD1,011 |",
+    "sectionPath": "Learning Outcome > 4.1. Operating Activities: Indirect Method",
+    "chunkIndex": 61,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ demonstrate the conversion of cash flows from the indirect to direct method\nAn analyst may desire to review direct-format operating cash flow to review trends in cash receipts and payments (such as cash received from customers or cash paid to suppliers). If a direct-format statement is not available, cash flows from operating activities reported under the indirect method can be converted to the direct method. Accuracy of conversion depends on adjustments using data available in published financial reports. The method described in this lesson is sufficiently accurate for most analytical purposes.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 62,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The three-step conversion process is demonstrated for Acme Corporation in Exhibit 26. Referring again to Exhibits 9 and 10 for Acme Corporation’s income statement and balance sheet information, begin by disaggregating net income of USD2,210 into total revenues and total expenses (Step 1). Next, remove any non-operating and non-cash items (Step 2). For Acme, we therefore remove the non-operating gain on the sale of equipment of USD205 and the non-cash depreciation expense of USD1,052. Then, convert accrual amounts of revenues and expenses to cash flow amounts of receipts and payments by adjusting for changes in working capital accounts (Step 3). The results of these adjustments are the items of information for the direct format of operating cash flows. These line items are shown as the results of Step 3.",
+    "sectionPath": "Learning Outcome > 5.1. Method to Convert Cash Flow from Indirect to Direct",
+    "chunkIndex": 63,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "for the direct format of operating cash flows. These line items are shown as the results of Step 3.\n\n[Figure: Exhibit 26: Conversion from the Indirect to the Direct Method]",
+    "sectionPath": "Learning Outcome > 5.1. Method to Convert Cash Flow from Indirect to Direct",
+    "chunkIndex": 64,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "n as the results of Step 3.\n\n[Figure: Exhibit 26: Conversion from the Indirect to the Direct Method]\n\n| Step 1 | Total revenues | USD23,803 |\n| --- | --- | --- |\n| Aggregate all revenue and all expenses | Total expenses | 21,593 |\n| Net income | USD2,210 |\n|  |  |  |\n| Step 2 | Total revenue less noncash item revenues: |  |\n| Remove all noncash items from aggregated revenues and expenses and break out remaining items into relevant cash flow items | (USD23,803 – USD205) = | USD23,598 |\n| Revenue | USD23,598 |\n| Total expenses less noncash item expenses: |  |\n|  | (USD21,593 – USD1,052) = | USD20,541 |\n|  | Cost of goods sold | USD11,456 |\n|  | Salary and wage expenses | 4,123 |\n|  | Other operating expenses | 3,577 |\n|  | Interest expense | 246 |\n|  | Income tax expense | 1,139 |\n|  | Total | USD20,541 |\n|  |  |  |\n| Step 3 | Cash received from customersa | USD23,543 |\n| Convert accrual amounts to cash flow amounts by adjusting for working capital changes | Cash paid to suppliersb | (11,900) |\n| Cash paid to employeesc | (4,113) |\n| Cash paid for other operating expensesd | (3,532) |\n|  | Cash paid for intereste | (258) |\n|  | Cash paid for income taxf | (1,134) |\n|  | Net cash provided by operating activities | USD2,606 |\nCalculations for Step 3:",
+    "sectionPath": "Learning Outcome > 5.1. Method to Convert Cash Flow from Indirect to Direct",
+    "chunkIndex": 65,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "axf | (1,134) |\n|  | Net cash provided by operating activities | USD2,606 |\nCalculations for Step 3:\n\n• aRevenue of $23,598 less increase in accounts receivable of $55.\n\n• bCost of goods sold of $11,456 plus increase in inventory of $707 less increase in accounts payable of $263.\n\n• cSalary and wage expense of $4,123 less increase in salary and wage payable of $10.\n\n• dOther operating expenses of $3,577 less decrease in prepaid expenses of $23 less increase in other accrued liabilities of $22.\n\n• eInterest expense of $246 plus decrease in interest payable of $12.\n\n• fIncome tax expense of $1,139 less increase in income tax payable of $5.",
+    "sectionPath": "Learning Outcome > 5.1. Method to Convert Cash Flow from Indirect to Direct",
+    "chunkIndex": 66,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the steps in the preparation of direct and indirect cash flow statements, including how cash flows can be computed using income statement and balance sheet data\nThe second and third steps in preparing the cash flow statement are to determine the total cash flows from investing activities and from financing activities. The presentation of this information is identical, regardless of whether the direct or indirect method is used for operating cash flows.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 67,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Purchases and sales of equipment were the only investing activities undertaken by Acme in 2018, as evidenced by the fact that the amounts reported for land and buildings were unchanged during the year. An informational note in Exhibit 10 tells us that Acme purchased new equipment in 2018 for a total cost of USD1,300. However, the amount of equipment shown on Acme’s balance sheet increased by only USD243 (ending balance of USD8,798 minus beginning balance of USD8,555); therefore, Acme must have also sold or otherwise disposed of some equipment during the year. To determine the cash inflow from the sale of equipment, we analyze the equipment and accumulated depreciation accounts as well as the gain on the sale of equipment from Exhibits 9 and 10. Assuming that the entire accumulated depreciation is related to equipment, the cash received from sale of equipment is determined as follows.",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 68,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "eciation is related to equipment, the cash received from sale of equipment is determined as follows.\n\nThe historical cost of the equipment sold was USD1,057. This amount is determined as shown in Exhibit 27:\n\n[Figure: Exhibit 27: Cost of Equipment Sold]\n\n| Beginning balance equipment (from balance sheet) | USD8,555 |\n| --- | --- |\n| Plus equipment purchased (from informational note) | 1,300 |\n| Minus ending balance equipment (from balance sheet) | (8,798) |\n| Equals historical cost of equipment sold | USD1,057 |\nThe accumulated depreciation on the equipment sold was USD500, determined as shown in Exhibit 28:\n\n[Figure: Exhibit 28: Accumulated Depreciation]",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 69,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "sold was USD500, determined as shown in Exhibit 28:\n\n[Figure: Exhibit 28: Accumulated Depreciation]\n\n| Beginning balance accumulated depreciation (from balance sheet) | USD2,891 |\n| --- | --- |\n| Plus depreciation expense (from income statement) | 1,052 |\n| Minus ending balance accumulated depreciation (from balance sheet) | (3,443) |\n| Equals accumulated depreciation on equipment sold | USD500 |\nThe historical cost information, accumulated depreciation information, and information from the income statement about the gain on the sale of equipment can be used to determine the cash received from the sale, as shown in Exhibit 29:\n\n[Figure: Exhibit 29: Cash Received from the Sale]",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 70,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "h received from the sale, as shown in Exhibit 29:\n\n[Figure: Exhibit 29: Cash Received from the Sale]\n\n| Historical cost of equipment sold (calculated above) | USD1,057 |\n| --- | --- |\n| Less accumulated depreciation on equipment sold (calculated above) | (500) |\n| Equals book value of equipment sold | USD557 |\n| Plus gain on sale of equipment (from the income statement) | 205 |\n| Equals cash received from sale of equipment | USD762 |\n\n[Figure: Question Set]\n\n• Copper, Inc., a fictitious brewery and restaurant chain, reported a gain on the sale of equipment of USD12 million. In addition, the company’s income statement shows depreciation expense of USD8 million and the cash flow statement shows capital expenditure of USD15 million, all of which was for the purchase of new equipment.",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 71,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "ment shows capital expenditure of USD15 million, all of which was for the purchase of new equipment.\n\n[Figure: Exhibit 30: Copper Inc.]\n\n| Balance sheet item | 31 December 2017 | 31 December 2018 | Change |\n| --- | --- | --- | --- |\n| Equipment | USD100 million | USD109 million | USD9 million |\n| Accumulated depreciation—equipment | USD30 million | USD36 million | USD6 million |\nUsing the information in Exhibit 30 from the comparative balance sheets, how much cash did the company receive from the equipment sale?\n\n• USD12 million\n\n• USD16 million\n\n• USD18 million\n\nSolution:",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 72,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "mpany receive from the equipment sale?\n\n• USD12 million\n\n• USD16 million\n\n• USD18 million\n\nSolution:\n\nB is correct. Selling price (cash inflow) minus book value equals gain or loss on sale; therefore, gain or loss on sale plus book value equals selling price (cash inflow). The amount of gain is given, USD12 million. To calculate the book value of the equipment sold, find the historical cost of the equipment and the accumulated depreciation on the equipment.\n\n• Beginning balance of equipment of USD100 million plus equipment purchased of USD15 million minus ending balance of equipment of USD109 million equals historical cost of equipment sold, or USD6 million.",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 73,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "ng balance of equipment of USD109 million equals historical cost of equipment sold, or USD6 million.\n\n• Beginning accumulated depreciation on equipment of USD30 million plus depreciation expense for the year of USD8 million minus ending balance of accumulated depreciation of USD36 million equals accumulated depreciation on the equipment sold, or USD2 million.\n\n• Therefore, the book value of the equipment sold was USD6 million minus USD2 million, or USD4 million.\n\n• Because the gain on the sale of equipment was USD12 million, the amount of cash received must have been USD16 million.",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 74,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "n the sale of equipment was USD12 million, the amount of cash received must have been USD16 million.\n\n• Silverago Incorporated, an international metals company, reported a loss on the sale of equipment of USD2 million in 2018. In addition, the company’s income statement shows depreciation expense of USD8 million and the cash flow statement shows capital expenditure of USD10 million, all of which was for the purchase of new equipment. Using the information in Exhibit 31 from the comparative balance sheets, how much cash did the company receive from the equipment sale?\n\n[Figure: Exhibit 31: Silverago Inc.]",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 75,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "how much cash did the company receive from the equipment sale?\n\n[Figure: Exhibit 31: Silverago Inc.]\n\n| Balance Sheet Item | 31 December 2017 | 31 December 2018 | Change |\n| --- | --- | --- | --- |\n| Equipment | USD100 million | USD105 million | USD5 million |\n| Accumulated depreciation—equipment | USD40 million | USD46 million | USD6 million |\n\n• USD1 million\n\n• USD2 million\n\n• USD3 million\n\nSolution:\n\nA is correct. Selling price (cash inflow) minus book value equals gain or loss on sale; therefore, gain or loss on sale plus book value equals selling price (cash inflow). The amount of loss is given—USD2 million. To calculate the book value of the equipment sold, find the historical cost of the equipment and the accumulated depreciation on the equipment.",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 76,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "t sold, find the historical cost of the equipment and the accumulated depreciation on the equipment.\n\n• Beginning balance of equipment of USD100 million plus equipment purchased of USD10 million minus ending balance of equipment of USD105 million equals the historical cost of equipment sold, or USD5 million.\n\n• Beginning accumulated depreciation of USD40 million plus depreciation expense for the year of USD8 million minus ending balance of accumulated depreciation of USD46 million equals accumulated depreciation on the equipment sold, or USD2 million.\n\n• Therefore, the book value of the equipment sold was USD5 million minus USD2 million, or USD3 million.\n\n• Because the loss on the sale of equipment was USD2 million, the amount of cash received must have been USD1 million.",
+    "sectionPath": "Learning Outcome > 6.1. Cash Flows from Investing Activities",
+    "chunkIndex": 77,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the steps in the preparation of direct and indirect cash flow statements, including how cash flows can be computed using income statement and balance sheet data\nAs with investing activities, the presentation of financing activities is identical, regardless of whether the direct or indirect method is used for operating cash flows.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 78,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The change in long-term debt, based on the beginning 2018 (ending 2017) and ending 2018 balances in Exhibit 10, was a decrease of USD500. Absent other information, this indicates that Acme retired USD500 of long-term debt. Retiring long-term debt is a cash outflow relating to financing activities.\n\nSimilarly, the change in common stock during 2018 was a decrease of USD600. Absent other information, this indicates that Acme repurchased USD600 of its common stock. Repurchase of common stock is also a cash outflow related to financing activity.",
+    "sectionPath": "Learning Outcome > 7.1. Cash Flow from Financing activities: Long-Term Debt and Common Stock",
+    "chunkIndex": 79,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Recall the following relationship:\n\nBeginning retained earnings + Net income – Dividends = Ending retained earnings\n\nBased on this relationship, the amount of cash dividends paid in 2018 can be determined from an analysis of retained earnings, as shown in Exhibit 32.\n\n[Figure: Exhibit 32: Analysis of Retained Earnings]\n\n| Beginning balance of retained earnings (from the balance sheet) | USD2,876 |\n| --- | --- |\n| Plus net income (from the income statement) | 2,210 |\n| Minus ending balance of retained earnings (from the balance sheet) | (3,966) |\n| Equals dividends paid | USD1,120 |\nNote that dividends paid are presented in the statement of changes in equity.\n\n[Figure: Example 8]",
+    "sectionPath": "Learning Outcome > 7.2. Computing Dividends Paid",
+    "chunkIndex": 80,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "Jaderong Plinkett Stores reported net income of USD25 million. The company has no outstanding debt. Using the information in Exhibit 33 from the comparative balance sheets (in millions), what should the company report in the financing section of the statement of cash flows in 2018?\n\n[Figure: Exhibit 33: Jaderong Plinkett Stores]\n\n| Balance Sheet Item | 31 December 2017 | 31 December 2018 | Change |\n| --- | --- | --- | --- |\n| Common stock | USD100 | USD102 | USD2 |\n| Additional paid-in capital common stock | USD100 | USD140 | USD40 |\n| Retained earnings | USD100 | USD115 | USD15 |\n| Total stockholders’ equity | USD300 | USD357 | USD57 |\n\n• Issuance of common stock of USD42 million; dividends paid of USD10 million\n\n• Issuance of common stock of USD38 million; dividends paid of USD10 million",
+    "sectionPath": "Learning Outcome > 7.2. Computing Dividends Paid > Computing Cash Flow from Financing Activity",
+    "chunkIndex": 81,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "paid of USD10 million\n\n• Issuance of common stock of USD38 million; dividends paid of USD10 million\n\n• Issuance of common stock of USD42 million; dividends paid of USD40 million\n\nSolution:\n\nA is correct. The increase of USD42 million in common stock and additional paid-in capital indicates that the company issued stock during the year. The increase in retained earnings of USD15 million indicates that the company paid USD10 million in cash dividends during the year, determined as beginning retained earnings of USD100 million plus net income of USD25 million minus ending retained earnings of USD115 million, which equals USD10 million in cash dividends.",
+    "sectionPath": "Learning Outcome > 7.2. Computing Dividends Paid > Computing Cash Flow from Financing Activity",
+    "chunkIndex": 82,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ contrast cash flow statements prepared under International Financial Reporting Standards (IFRS) and US generally accepted accounting principles (US GAAP)\nThe key differences between statements of cash flows prepared under IFRS and US GAAP are summarized in Exhibit 34. Most significantly, IFRS allow more flexibility in the reporting of such items as interest paid or received and dividends paid or received and in how income tax expense is classified.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 83,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "nterest paid or received and dividends paid or received and in how income tax expense is classified.\n\nUS GAAP classify interest and dividends received from investments as operating activities, whereas IFRS allow companies to classify those items as either operating or investing cash flows. Likewise, US GAAP classify interest expense as an operating activity, even though the principal amount of the debt issued is classified as a financing activity. IFRS allow companies to classify interest expense as either an operating activity or a financing activity. US GAAP classify dividends paid to stockholders as a financing activity, whereas IFRS allow companies to classify dividends paid as either an operating activity or a financing activity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 84,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "allow companies to classify dividends paid as either an operating activity or a financing activity.\n\nUS GAAP classify all income tax expenses as an operating activity. IFRS also classify income tax expense as an operating activity, unless the tax expense can be specifically identified with an investing or financing activity (e.g., the tax effect of the sale of a discontinued operation could be classified under investing activities).\n\n[Figure: Exhibit 34: Cash Flow Statements: Differences between IFRS and US GAAP]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 85,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "sting activities).\n\n[Figure: Exhibit 34: Cash Flow Statements: Differences between IFRS and US GAAP]\n\n| Topic | IFRS | US GAAP |\n| --- | --- | --- |\n| Classification of cash flows: |  |  |\n| • Interest received | Operating or investing | Operating |\n| • Interest paid | Operating or financing | Operating |\n| • Dividends received | Operating or investing | Operating |\n| • Dividends paid | Operating or financing | Financing |\n| • Bank overdrafts | Considered part of cash equivalents | Not considered part of cash and cash equivalents and classified as financing |\n| • Taxes paid | Generally operating, but a portion can be allocated to investing or financing if it can be specifically identified with these categories | Operating |\n| Format of statement: | Direct or indirect; direct is encouraged | Direct or indirect; direct is encouraged. A reconciliation of net income to cash flow from operating activities must be provided regardless of method used |\nSources: IAS 7; FASB ASC Topic 230; and “IFRS and US GAAP: Similarities and Differences,” PricewaterhouseCoopers (November 2017), available at www.pwc.com.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 86,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "AP: Similarities and Differences,” PricewaterhouseCoopers (November 2017), available at www.pwc.com.\n\n[Figure: Question Set]\n\n• Which of the following is an example of a financing activity on the cash flow statement under US GAAP?\n\n• Payment of interest\n\n• Receipt of dividends\n\n• Payment of dividends\n\nSolution:\n\nC is correct. Payment of dividends is a financing activity under US GAAP. Payment of interest and receipt of dividends are included in operating cash flows under US GAAP. Note that IFRS allow companies to include receipt of interest and dividends as either operating or investing cash flows and to include payment of interest and dividends as either operating or financing cash flows.\n\n• Interest paid is classified as an operating cash flow under:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 87,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "r operating or financing cash flows.\n\n• Interest paid is classified as an operating cash flow under:\n\n• US GAAP but may be classified as either operating or investing cash flows under IFRS.\n\n• IFRS but may be classified as either operating or investing cash flows under US GAAP.\n\n• US GAAP but may be classified as either operating or financing cash flows under IFRS.\n\nSolution:\n\nC is correct. Interest expense is always classified as an operating cash flow under US GAAP but may be classified as either an operating or financing cash flow under IFRS.\n\n• Cash flows from taxes on income must be separately disclosed under:\n\n• IFRS only.\n\n• US GAAP only.\n\n• both IFRS and US GAAP.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 88,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "t be separately disclosed under:\n\n• IFRS only.\n\n• US GAAP only.\n\n• both IFRS and US GAAP.\n\nSolution:\n\nC is correct. Taxes on income are required to be separately disclosed under IFRS and US GAAP. The disclosure may be in the cash flow statement or elsewhere.\n\n• Mabel Corporation (MC) reported accounts receivable of USD66 million at the end of its second fiscal quarter. MC had revenues of USD72 million for its third fiscal quarter and reported accounts receivable of USD55 million at the end of its third fiscal quarter. Based on this information, the amount of cash MC collected from customers during the third fiscal quarter is:\n\n• USD61 million.\n\n• USD72 million.\n\n• USD83 million.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 89,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "during the third fiscal quarter is:\n\n• USD61 million.\n\n• USD72 million.\n\n• USD83 million.\n\nSolution:\n\nC is correct. The amount of cash collected from customers during the quarter is equal to beginning accounts receivable plus revenues minus ending accounts receivable: USD66 million + USD72 million – USD55 million = USD83 million. A reduction in accounts receivable indicates that cash collected during the quarter was greater than revenue on an accrual basis.\n\n• Red Road Company, a consulting company, reported total revenues of USD100 million, total expenses of USD80 million, and net income of USD20 million in the most recent year. If accounts receivable increased by USD10 million, how much cash did the company receive from customers?\n\n• USD90 million.\n\n• USD100 million.\n\n• USD110 million.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 90,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  },
+  {
+    "text": "cash did the company receive from customers?\n\n• USD90 million.\n\n• USD100 million.\n\n• USD110 million.\n\nSolution:\n\nA is correct. Revenues of USD100 million minus the increase in accounts receivable of USD10 million equal USD90 million cash received from customers. The increase in accounts receivable means that the company received less in cash than it reported as revenue.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 91,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2420",
+    "module_name": "Analyzing Statements of Cash Flows I"
+  }
+]

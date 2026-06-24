@@ -1,0 +1,587 @@
+[
+  {
+    "text": "While duration is a linear approximation of the sensitivity of a bond’s price to changes in yield, the true relationship between a bond’s price and its yield-to-maturity is a curved (convex) line. We introduce convexity as a complementary risk measure to improve bond price change estimates based on modified duration alone to account for this non-linear relationship. The convexity adjustment becomes more important when considering larger moves in yield-to-maturity and longer-maturity bonds. These lessons will also show how to estimate duration and convexity for a portfolio of bonds, as well as highlight limitations due to underlying assumptions.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "convexity for a portfolio of bonds, as well as highlight limitations due to underlying assumptions.\n\nMost of the examples and exhibits used throughout the reading can be downloaded as a Microsoft Excel workbook. Each worksheet in the workbook is labeled with the corresponding example or exhibit number in the text.\n\n[Figure: Learning Module Overview]\n\n• Convexity is a complementary risk metric that measures the second-order (non-linear) effect of yield changes on price for an option-free fixed-rate bond. The convexity adjustment adds to the linear price estimate provided by modified duration.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "rate bond. The convexity adjustment adds to the linear price estimate provided by modified duration.\n\n• Convexity is always positive for an option-free fixed-rate bond, such that estimated price increases from a decline in yields are higher than duration alone would suggest and estimated price decreases from an increase in yields are lower than duration alone would suggest. Therefore, convexity is valuable to investors.\n\n• Convexity has the same relationship with bond features as duration: a fixed-rate bond will have greater convexity the longer its time-to-maturity, the lower its coupon rate, and the lower its yield-to-maturity.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "ity the longer its time-to-maturity, the lower its coupon rate, and the lower its yield-to-maturity.\n\n• Money convexity expresses convexity in terms of currency units or percent of par for a position in a bond because it is the product of a bond’s annual convexity and its full price.\n\n• Portfolio duration and convexity can be calculated (1) as the weighted average of time to receipt of the aggregate cash flows or (2) by using the weighted averages of the durations and convexities of the individual bonds that make up the portfolio.\n\n• While the first method is theoretically correct, it is difficult to use in practice. The second method is commonly used by portfolio managers but implicitly assumes parallel shifts in the yield curve, which are rare.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "sed by portfolio managers but implicitly assumes parallel shifts in the yield curve, which are rare.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of the learning module.\n\n• The annualized convexity of a four-year, 2.8% (semiannual) coupon bond priced at par at issuance on 1 August 2035 and maturing on 1 August 2039 is closest to:\n\n• 7.624.\n\n• 16.413.\n\n• 65.651.\n\nSolution:\n\nB is correct.\n\n[Figure: Four-Year, 2.8% Semiannual Bond at Issuance]\n\n| Fixed Coupon (%) | 2.80 |\n| --- | --- |\n| Periods p.a. | 2 |\n| Price (per 100 Par Value) | 100 |\n| Yield-to-Maturity (%) | 2.8000 |",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "| --- |\n| Periods p.a. | 2 |\n| Price (per 100 Par Value) | 100 |\n| Yield-to-Maturity (%) | 2.8000 |\n\n| (1) | (2) | (3) | (4) | (5) | (6) = (2) × (5) | (7) = Col. 2 × (Col. 2 + 1) × Col. 5 × (1 + YTM/2)–2 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Period | Time to Receipt | Cash Flow | Present Value | Weight | Time to Receipt × Weight | Convexity of Cash Flows |\n| 1 | 1.0 | 1.4 | 1.380671 | 0.01381 | 0.01381 | 0.02686 |\n| 2 | 2.0 | 1.4 | 1.361608 | 0.01362 | 0.02723 | 0.07946 |\n| 3 | 3.0 | 1.4 | 1.342809 | 0.01343 | 0.04028 | 0.15672 |\n| 4 | 4.0 | 1.4 | 1.324269 | 0.01324 | 0.05297 | 0.25759 |\n| 5 | 5.0 | 1.4 | 1.305985 | 0.01306 | 0.06530 | 0.38105 |\n| 6 | 6.0 | 1.4 | 1.287954 | 0.01288 | 0.07728 | 0.52611 |\n| 7 | 7.0 | 1.4 | 1.270171 | 0.01270 | 0.08891 | 0.69179 |\n| 8 | 8.0 | 101.4 | 90.726533 | 0.90727 | 7.25812 | 63.53176 |\n|  |  |  | 100.0000 | 1.00000 | 7.62391 | 65.65133 |\n| Annualized Macaulay Duration and Convexity | 3.81195 | 16.41283 |\nAnnualized convexity is 16.41283 and results from the sum of Column 7 (65.65133) divided by the square of the periods per year (two periods per year: 22 = 4).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "of Column 7 (65.65133) divided by the square of the periods per year (two periods per year: 22 = 4).\n\n• Identify which of the following statements is true. The convexity adjustment:\n\n• is always negative for an option-free fixed-rate bond.\n\n• accounts for the first-order effect of yield changes on a bond.\n\n• is added to the bond price change estimate provided by modified duration.\n\nSolution:\n\nC is correct. The convexity adjustment is added to the price change estimate provided by modified duration for a given change in yield-to-maturity:\n\n $% Δ P V^F u l l ≈ ( − A n n M o d D u r × Δ Y i e l d ) + [(1)/(2) × A n n C o n v e x i t y × ( Δ Y i e l d )^2] .$ \n\nA is incorrect because convexity is always positive for an option-free fixed-rate bond.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "d )^2] .$ \n\nA is incorrect because convexity is always positive for an option-free fixed-rate bond.\n\nB is incorrect because convexity accounts for the second-order effect of yield changes on a bond’s price and duration accounts for the first-order effect.\n\nQuestions 3 and 4 relate to the following information.\n\nAn investor holds a GBP50,000,000 position in a 10-year, 3.50% fixed-coupon bond (semiannual) trading at par value. Annualized modified duration is 8.376, and annualized convexity is 81.701. The investor expects interest rates to decline by 100 bps.\n\n• The expected percentage change in the price of the bond is closest to:\n\n• 7.97%.\n\n• 8.01%.\n\n• 8.78%.\n\nSolution:\n\nC is correct. The expected price change is calculated as follows:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "%.\n\n• 8.01%.\n\n• 8.78%.\n\nSolution:\n\nC is correct. The expected price change is calculated as follows:\n\n $% Δ P V^F u l l ≈ (− A n n M o d D u r × Δ Y i e l d) + [(1)/(2) × A n n C o n v e x i t y × (Δ Y i e l d)^2] .$ \n\n $% Δ P V^F u l l ≈ (− 8.376 × − 0.01) + [(1)/(2) × 81.701 × (− 0.01)^2] .$ \n\n%ΔPVFull ≈ 0.0878 = 8.78%\n\n• The addition of money convexity to the estimated change in the value of the bond position using money duration alone is closest to:\n\n• GBP204,252.\n\n• GBP408,503.\n\n• GBP4,188,220.\n\nSolution:\n\nA is correct. This question is asking for the money convexity adjustment. First we calculate money convexity:\n\nMoneyCon = AnnConvexity × PVFull.\n\nMoneyCon = 81.701 × GBP50,000,000.\n\nMoneyCon = GBP4,085,033,604.\n\nThen we calculate the money convexity adjustment:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "01 × GBP50,000,000.\n\nMoneyCon = GBP4,085,033,604.\n\nThen we calculate the money convexity adjustment:\n\n $M o n e y C o n v . A d j u s t m e n t ≈ [(1)/(2) × M o n e y C o n v e x i t y × (Δ Y i e l d)^2] .$ \n\n $M o n e y C o n v . A d j u s t m e n t ≈ [(1)/(2) × GBP 4,085,033 085,033,604 × (− 0.01)^2] .$ \n\nMoneyConv.Adjustment ≈ GBP204,252.\n\n• A EUR100 million bond portfolio contains the following bonds:\n\n| Bond | Maturity (yrs.) | YTM (%) | Market Value | Annualized Modified Duration | Annualized Convexity |\n| --- | --- | --- | --- | --- | --- |\n| A | 3 | 2.80% | EUR40,000,000 | 2.858 | 9.752 |\n| B | 10 | 3.50% | EUR60,000,000 | 8.376 | 81.701 |\nThe expected percentage price change of the bond portfolio given a 50 bp increase in yield-to-maturity is closest to:\n\n• 3.018%.\n\n• 3.085%.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "the bond portfolio given a 50 bp increase in yield-to-maturity is closest to:\n\n• 3.018%.\n\n• 3.085%.\n\n• 3.151%.\n\nSolution:\n\nA is correct. The weights of Bond A and Bond B are 40% and 60%, respectively. As a result, the portfolio weighted-average duration and convexity measures are 6.169 and 52.921, respectively. The expected portfolio percentage price change given a 50 bp increase in YTM is calculated as follows:\n\n $% Δ P V^F u l l ≈ (− A n n M o d D u r × Δ Y i e l d) + [(1)/(2) × A n n C o n v e x i t y × (Δ Y i e l d)^2] .$ \n\n $% Δ P V^F u l l ≈ (− 6.169 × 0.005) + [(1)/(2) × 52.921 × (0.005)^2] .$ \n\n%ΔPVFull ≈ −3.018%\n\n• Using weighted-average duration and convexity measures to estimate bond portfolio interest rate risk:\n\n• is difficult in practice.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "n and convexity measures to estimate bond portfolio interest rate risk:\n\n• is difficult in practice.\n\n• is the theoretically correct approach.\n\n• assumes a parallel shift in the yield curve.\n\nSolution:\n\nC is correct. Using the weighted-average duration and convexity measures to estimate bond portfolio interest rate risk is easy in practice, but it is not the theoretically correct approach (using the weighted average of time to receipt of the aggregate cash flows is theoretically correct). It does, however, implicitly assume a parallel shift in the yield curve.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret convexity and describe the convexity adjustment\nInterest rate risk, or the sensitivity of a bond’s price to changes in yield, is an important concept used to analyze fixed-income exposures. As a key risk metric, modified duration measures the first-order (linear) effect on a bond’s price change given a yield-to-maturity change. Convexity is a complementary risk metric that measures the second-order (non-linear) effect of yield changes on price for an option-free fixed-rate bond, as shown in Exhibit 1.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "-linear) effect of yield changes on price for an option-free fixed-rate bond, as shown in Exhibit 1.\n\n[Figure: Exhibit 1: Convexity of an Option-Free Fixed-Rate Bond]\n [Figure: Yield-to-maturity on x-axis and Price on y-axis. A horizontal line is parallel to x-axis. It is intersected by falling line that is tangent to the convex curve.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "line is parallel to x-axis. It is intersected by falling line that is tangent to the convex curve.]\n\nExpand / Collapse Extended DescriptionA falling line labeled line tangent to price-yield curve is tangent to convex price-yield curve. Difference between curve and line is labeled, estimated change due to convexity. Difference between horizontal line and falling line is labeeld estimated change due to duration.The true relationship between a bond’s price and its yield-to-maturity is the curved (convex) line that shows the actual bond price given its market discount rate. Duration (i.e., money duration) estimates the change in the bond price along the straight line tangent to the curved line. For small yield-to-maturity changes, there is little difference between the lines.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "the curved line. For small yield-to-maturity changes, there is little difference between the lines.\n\nHowever, for larger yield changes, the difference becomes significant and duration alone is an insufficient risk measure. In such cases, a proper assessment requires capturing the non-linear price effect of convexity. By considering duration and convexity metrics together for relatively large yield changes, the estimated bond prices are substantially closer to the actual bond prices. That is, when including convexity, bond prices rise more when yields decrease and fall less when yields increase than when estimated using duration alone.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "re when yields decrease and fall less when yields increase than when estimated using duration alone.\n\nAs shown in Equation 1, convexity adds to the estimate of the percentage (full) price change provided when using modified duration by itself, which was used in prior lessons.\n\nEquation 1 \n\n $% Δ P V^F u l l ≈ ( − A n n M o d D u r × Δ Y i e l d ) + [(1)/(2) × A n n C o n v e x i t y × ( Δ Y i e l d )^2] .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "( − A n n M o d D u r × Δ Y i e l d ) + [(1)/(2) × A n n C o n v e x i t y × ( Δ Y i e l d )^2] .$\n\nThe first expression in parentheses is the effect from modified duration. The expression in brackets is the convexity adjustment: the annual convexity statistic, AnnConvexity, times one-half times the change in the yield-to-maturity squared. This term is always positive for an option-free fixed-rate bond, so, as noted, the bond price is higher for either an increase or decrease in yield (see Exhibit 1).\n\nSimilar to Macaulay and modified durations, AnnConvexity can be calculated in several ways: (1) using a Microsoft Excel spreadsheet, (2) using an approximation method, and (3) using a closed-form equation derived from calculus. We will now demonstrate methods 1 and 2.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "and (3) using a closed-form equation derived from calculus. We will now demonstrate methods 1 and 2.\n\nConsider once again BRWA’s five-year, 3.2% (semiannual) coupon bond priced at par for settlement on 15 October 2025 and maturity on 15 October 2030. Exhibit 2 is an interactive spreadsheet in the downloadable Microsoft Excel workbook that shows the calculation of AnnConvexity for this bond; notice that it is very similar to the one used to calculate duration. The difference is the inclusion of a new column (Col. 7) for the following operation (where CF means cash flow) to calculate convexity:\n\n(Time to receipt of CF) × (Time to receipt of CF + 1) × (Weight of CF) × (1 + Periodic YTM)(–Periods per year).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "ceipt of CF) × (Time to receipt of CF + 1) × (Weight of CF) × (1 + Periodic YTM)(–Periods per year).\n\nNote that the intermediate result of multiplying the first two terms introduces non-linearity (Time to receipt of CF2). Dividing the sum of Column 7 (96.95578) by periods per year squared (22=4) results in an annualized convexity (AnnConvexity) statistic of 24.2389.\n\n[Figure: Exhibit 2: Convexity Calculation for an Option-Free Fixed-Rate Bond]\n\n[Figure: BRWA Corporation Five-Year, 3.2% Semiannual Bond at Issuance]\n\n| Principal | $300,000,000 |\n| --- | --- |\n| Fixed Coupon (%) | 3.20 |\n| Periods p.a. | 2 |\n| Price (per 100 Par Value) | 100 |\n| Yield-to-Maturity (%) | 3.20 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": ") | 3.20 |\n| Periods p.a. | 2 |\n| Price (per 100 Par Value) | 100 |\n| Yield-to-Maturity (%) | 3.20 |\n\n| Col. 1 | Col. 2 | Col. 3 | Col. 4 | Col. 5 | Col. 6 = Col. 2 × Col. 5 | Col. 7 = Col. 2 × (Col. 2 + 1) × Col. 5 × (1 + YTM/2)-2 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Period | Time to Receipt | Cash Flow | Present Value | Weight | Time to Receipt × Weight | Convexity of Cash Flows |\n| 1 | 1.0 | 1.6 | 1.5748 | 0.0157 | 0.0157 | 0.0305 |\n| 2 | 2.0 | 1.6 | 1.5500 | 0.0155 | 0.0310 | 0.0901 |\n| 3 | 3.0 | 1.6 | 1.5256 | 0.0153 | 0.0458 | 0.1774 |\n| 4 | 4.0 | 1.6 | 1.5016 | 0.0150 | 0.0601 | 0.2909 |\n| 5 | 5.0 | 1.6 | 1.4779 | 0.0148 | 0.0739 | 0.4295 |\n| 6 | 6.0 | 1.6 | 1.4546 | 0.0145 | 0.0873 | 0.5919 |\n| 7 | 7.0 | 1.6 | 1.4317 | 0.0143 | 0.1002 | 0.7767 |\n| 8 | 8.0 | 1.6 | 1.4092 | 0.0141 | 0.1127 | 0.9829 |\n| 9 | 9.0 | 1.6 | 1.3870 | 0.0139 | 0.1248 | 1.2093 |\n| 10 | 10.0 | 101.6 | 86.6875 | 0.8669 | 8.6688 | 92.3766 |\n|  |  |  | 100.0000 | 1.0000 | 9.3203 | 96.9558 |\n| Annualized Macaulay Duration and Convexity |  | 4.6601 | 24.2389 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "0 | 1.0000 | 9.3203 | 96.9558 |\n| Annualized Macaulay Duration and Convexity |  | 4.6601 | 24.2389 |\n\nExhibit 2 can also be viewed as a spreadsheet on the candidate learning ecosystem online in the downloadable Microsoft Excel workbook.\n\nAlternatively, Equation 2 can be used to approximate annualized convexity (ApproxCon). This approach is useful for bonds with uncertain cash flows, such as those with contingency features and default risk, which will be explored in later lessons. Note that this equation uses the same inputs as approximating modified duration.\n\nEquation 2 \n\n $A p p r o x C o n = ((P V_−) + (P V_+) − [2 × (P V_0)])/((Δ Y i e l d)^2 × (P V_0)) .$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "uation 2 \n\n $A p p r o x C o n = ((P V_−) + (P V_+) − [2 × (P V_0)])/((Δ Y i e l d)^2 × (P V_0)) .$\n\nFor BRWA’s bond, first raise the annual yield-to-maturity by 5 bps, from 3.20% to 3.25%, and determine PV+. Next, lower it by 5 bps, to 3.15%, and determine PV–. These are the new full prices (original price is PV0 = 100.00). Using Excel’s PRICE function,\n\nPRICE(settlement, maturity, rate, yield, redemption, frequency, [basis]),\n\nwe have the following:\n\nPV+ = PRICE(DATE(2025,10,15),DATE(2030,10,15),0.032,0.0325,100,2,0) = 99.770965.\n\nPV– = PRICE(DATE(2025,10,15),DATE(2030,10,15),0.032,0.0315,100,2,0) = 100.229641.\n\nApplying Equation 2, ApproxCon is estimated to be 24.23896, which is a very close approximation to the bond’s AnnConvexity of 24.23895 we calculated in Exhibit 2.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "ich is a very close approximation to the bond’s AnnConvexity of 24.23895 we calculated in Exhibit 2.\n\n $A p p r o x C o n = (100.229641 + 99.770965 − (2 × 100.00))/((0.0005)^2 × 100.00) = 24.23896.$ \n\nBond features that lead to greater convexity are the same as for duration. A fixed-rate bond will have greater convexity:\n\n• the longer its time-to-maturity,\n\n• the lower its coupon rate, and\n\n• the lower its yield-to-maturity.\n\nAnother factor is the dispersion of cash flows, meaning the degree to which payments are spread out over time. For two bonds with the same duration, the one with the greater dispersion of cash flows has greater convexity. The positive attributes of convexity for an investor are shown in Exhibit 3.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "has greater convexity. The positive attributes of convexity for an investor are shown in Exhibit 3.\n\n[Figure: Exhibit 3: Positive Attributes of Bond Convexity on an Option-Free Bond]\n [Figure: Yield-to-maturity on x-axis and Price on y-axis. A horizontal line is parallel to x-axis. A falling line labeled line tangent to price-yield curve is tangent to two convex curves. Upper curve is more convex bond; lower curve is less convex bond.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "is tangent to two convex curves. Upper curve is more convex bond; lower curve is less convex bond.]\n\nThe two bonds depicted in Exhibit 3 are assumed to have the same price, maturity, yield-to-maturity, and modified duration, so they share the same line tangent to their price–yield curves. The benefit of greater convexity arises when their yields change significantly. For the same decrease in yield-to-maturity, the more convex bond appreciates more in price, while for the same increase in yield-to-maturity, the more convex bond depreciates less in price. Consequently, the more convex bond outperforms the less convex bond in both falling and rising yield environments, so it is less risky for investors.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "e less convex bond in both falling and rising yield environments, so it is less risky for investors.\n\nThis conclusion assumes the difference in convexity is not reflected in the price of the more convex bond. If it is priced in, the more convex bond would have a higher price (and lower yield-to-maturity). The key point is that convexity is valuable to investors for risk reduction, so they must pay for it.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "A 30-year bond issued by the government of Romania has a coupon rate of 4.625% (paid annually) and currently trades at a yield-to-maturity of 4.75% on 15 October 2025, with a maturity date of 15 October 2055.\n\n• Use Excel’s PRICE function to calculate ApproxModDur and ApproxCon using a 5 bp increase and decrease in yield-to-maturity.\n\n• Compare and interpret the duration and convexity measures of the 30-year Romanian bond and BRWA’s 5-year bond.\n\nTo find ApproxModDur and ApproxCon, we must first calculate PV0 and then, using a 5 bp increase and decrease in YTM, calculate PV+ and PV–:\n\nPV0 = PRICE(DATE(2025,10,15),DATE(2055,10,15),0.04625,0.0475,100,1,0) = 98.022448.\n\nPV+ = PRICE(DATE(2025,10,15),DATE(2055,10,15),0.04625,0.0480,100,1,0) = 97.247386.",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": ",0) = 98.022448.\n\nPV+ = PRICE(DATE(2025,10,15),DATE(2055,10,15),0.04625,0.0480,100,1,0) = 97.247386.\n\nPV– = PRICE(DATE(2025,10,15),DATE(2055,10,15),0.04625,0.0470,100,1,0) = 98.806567.\n\n $A p p r o x M o d D u r = (98.806567 − 97.247386)/(2 × (0.0005) × 98.022448) = 15.90637.$ \n\n $A p p r o x C o n = (98.806567 + 97.247386 − (2 × 98.022448))/((0.0005)^2 × 98.022448) = 369.58881.$ \n\n[Figure: Duration and Convexity Comparison: Romanian and BRWA Bonds]",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "^2 × 98.022448) = 369.58881.$ \n\n[Figure: Duration and Convexity Comparison: Romanian and BRWA Bonds]\n\n| Bond | Maturity (Years) | Coupon (%) | YTM (%) | Approx-ModDur | ApproxCon |\n| --- | --- | --- | --- | --- | --- |\n| Romanian | 30 | 4.625Annual Pay | 4.75 | 15.90637 | 369.64203 |\n| BRWA | 5 | 3.20Semi-Annual | 3.20 | 4.58676 | 24.23896 |\nThe duration and convexity of the Romanian bond are significantly higher than BRWA’s bond primarily due to its much longer time-to-maturity (30 years versus 5 years), which outweighs the Romanian bond’s higher coupon rate and YTM, features that decrease duration and convexity.\n\n[Figure: Question Set]\nQuestions 1–5 relate to the following information.",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "e duration and convexity.\n\n[Figure: Question Set]\nQuestions 1–5 relate to the following information.\n\n| Bond | Issuance Date | Maturity | Annual Pay Coupon (%) | YTM (%) |\n| --- | --- | --- | --- | --- |\n| Bond X | 7/15/25 | 7/15/34 | 2.25 | 2.25 |\n| Bond Y | 7/15/25 | 7/15/35 | 5.33 | 2.34 |\n\n• Calculate the modified duration and convexity for Bond X at issuance.\n\nSolution:\n\n| Bond X |\n| --- |\n| Fixed Coupon (%) | 2.25 |\n| Periods p.a. | 1 |\n| Price (per 100 Par Value) | 100 |\n| Yield-to-Maturity (%) | 2.25 |",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": ") | 2.25 |\n| Periods p.a. | 1 |\n| Price (per 100 Par Value) | 100 |\n| Yield-to-Maturity (%) | 2.25 |\n\n| Col . 1 | Col. 2 | Col. 3 | Col. 4 | Col. 5 | Col. 6 = Col. 2 × Col. 5 | Col. 7 = Col. 2 × (Col. 2 + 1) × Col. 5 × (1 + YTM)–1 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Period | Time to Receipt | Cash Flow | Present Value | Weight | Time to Receipt × Weight | Convexity of Cash Flows |\n| 1 | 1.0 | 2.25 | 2.200489 | 0.02200 | 0.02200 | 0.04304 |\n| 2 | 2.0 | 2.25 | 2.152067 | 0.02152 | 0.04304 | 0.12628 |\n| 3 | 3.0 | 2.25 | 2.104711 | 0.02105 | 0.06314 | 0.24701 |\n| 4 | 4.0 | 2.25 | 2.058398 | 0.02058 | 0.08234 | 0.40262 |\n| 5 | 5.0 | 2.25 | 2.013103 | 0.02013 | 0.10066 | 0.59064 |\n| 6 | 6.0 | 2.25 | 1.968805 | 0.01969 | 0.11813 | 0.80870 |\n| 7 | 7.0 | 2.25 | 1.925481 | 0.01925 | 0.13478 | 1.05454 |\n| 8 | 8.0 | 2.25 | 1.883111 | 0.01883 | 0.15065 | 1.32601 |\n| 9 | 9.0 | 102.25 | 83.693835 | 0.83694 | 7.53245 | 73.66694 |\n|  |  |  | 100.0000 | 1.00000 | 8.24718 | 78.26579 |\n| Annualized Macaulay Duration and Convexity |  | 8.24718 | 78.26579 |\n| Modified Duration |  | 8.06571 | — |",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "zed Macaulay Duration and Convexity |  | 8.24718 | 78.26579 |\n| Modified Duration |  | 8.06571 | — |\n\n• Calculate ApproxModDur and ApproxCon for Bond Y using a 5 bp increase and decrease in the yield-to-maturity.\n\nSolution:\n\nTo find ApproxModDur and ApproxCon for Bond Y, we must first calculate PV0, PV+, and PV–.\n\nPV0 = PRICE(DATE(2025,7,15),DATE(2035,7,15),0.0533,0.0234,100,1,0) = 126.386358.\n\nPV+ = PRICE(DATE(2025,7,15),DATE(2035,7,15),0.0533,0.0239,100,1,0) = 125.877943.\n\nPV– = PRICE(DATE(2025,7,15),DATE(2035,7,15),0.0533,0.0229,100,1,0) = 126.897325.\n\n $A p p r o x M o d D u r = (126.897325 − 125.877943)/(2 × (0.0005) × 126.386358) = 8.06560.$ \n\n $A p p r o x C o n = (126.897325 + 125.877943 − (2 × 126.386358))/((0.0005)^2 × 126.386358) = 80.76704.$",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "p r o x C o n = (126.897325 + 125.877943 − (2 × 126.386358))/((0.0005)^2 × 126.386358) = 80.76704.$\n\n• Compare and interpret the risk measures from Questions 1 and 2 relative to a small anticipated change in yield-to-maturity.\n\nSolution:\n\nFor a small change in YTM, modified duration is a reasonable estimate of the price change risk of a bond. Since the modified duration (or ApproxModDur) values of Bond X and Bond Y are virtually identical (8.06571 and 8.06560, respectively), the estimated price change based on a small change in YTM (either positive or negative) would be nearly identical for each bond.\n\n• Compare and interpret the risk measures from Questions 1 and 2 relative to a large anticipated change in yield-to-maturity.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "sures from Questions 1 and 2 relative to a large anticipated change in yield-to-maturity.\n\nSolution:\n\nFor a large change in YTM, duration alone does not capture the expected price change of a bond. The convexity adjustment accounts for the non-linear nature of the relationship of price to YTM. Since both bonds have virtually the same duration, the higher convexity of Bond Y should result in a smaller percentage drop given a large increase in YTM and a larger percentage increase given a large decrease in YTM. In either case, Bond Y should perform better than Bond X for a large change in YTM.\n\n• Compare and interpret each of the following features for its effect on the convexity of Bond X versus Bond Y:\n\na. Maturity\n\nb. Coupon rate\n\nc. YTM\n\nSolution:",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "its effect on the convexity of Bond X versus Bond Y:\n\na. Maturity\n\nb. Coupon rate\n\nc. YTM\n\nSolution:\n\na. Bond Y has a longer maturity than Bond X (10 years versus 9 years), which would increase Bond Y’s convexity relative to Bond X.\n\nb. Bond X has a lower coupon rate compared to Bond Y (2.25% versus 5.33%), which would increase Bond X’s convexity relative to Bond Y.\n\nc. Bond X has a lower YTM compared to Bond Y (2.25% versus 2.34%), which would increase Bond X’s convexity relative to Bond Y.",
+    "sectionPath": "Learning Outcome > Duration and Convexity of 30-Year Romanian Bond",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate the percentage price change of a bond for a specified change in yield, given the bond’s duration and convexity\nWe now show how to estimate the percentage price change of a bond for a specified yield change, given the bond’s duration and convexity. As we will show, such an estimate is substantially closer to the bond’s actual price change than if estimated using duration alone, allowing for more efficient risk management.\n\nContinuing with our focus on BRWA’s five-year, 3.2% (semiannual) coupon bond priced at par for settlement on 15 October 2025 and maturity on 15 October 2030, if its yield-to-maturity changes by ±100 bps from 3.20%, then the actual prices, using Excel’s PRICE function, would be as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "s by ±100 bps from 3.20%, then the actual prices, using Excel’s PRICE function, would be as follows:\n\nPV+ = PRICE(DATE(2025,10,15),DATE(2030,10,15),0.032,0.0420,100,2,0) = 95.53212.\n\nPV– = PRICE(DATE(2025,10,15),DATE(2030,10,15),0.032,0.0220,100,2,0) = 104.71035.\n\nSo, the actual price–yield relationship for this bond is as follows:\n\n• 100 bp increase in yield (4.20%): Price = 95.53212; %∆PVFull = –4.46788%.\n\n• 100 bp decrease in yield (2.20%): Price = 104.71035; %∆PVFull = 4.71035%.\n\nThe modified duration for this bond was previously found to be 4.58676, so a 100 bp increase (decrease) in yield-to-maturity results in %∆PVFull ≈ –4.58676% (4.58676%).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "76, so a 100 bp increase (decrease) in yield-to-maturity results in %∆PVFull ≈ –4.58676% (4.58676%).\n\nWe now show the enhanced precision and risk reduction achieved by adding the convexity adjustment to the duration estimate when determining the BRWA bond’s percentage price changes. Using Equation 1 and the AnnConvexity metric, for ±100 bp changes in yield-to-maturity (from 3.20%), we have the following:\n\n%∆PVFull ≈ (–4.58676 × 0.0100) + [½ × 24.23895 × (0.0100)2] = –4.46556%.\n\n%∆PVFull ≈ (–4.58676 × –0.0100) + [½ × 24.23895 × (–0.0100)2] = 4.70795%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "× (0.0100)2] = –4.46556%.\n\n%∆PVFull ≈ (–4.58676 × –0.0100) + [½ × 24.23895 × (–0.0100)2] = 4.70795%.\n\nExhibit 4 compares the estimated percentage changes in BRWA’s bond prices for ±100 bp changes in yield using duration alone and using duration plus convexity against the exact changes from Excel’s PRICE function. It is clear that enhanced precision is achieved by adding the convexity adjustment, because the percentage price difference is less than ¼ of a basis point by adding convexity versus about 12 bps with duration alone. Note that this difference would be substantially greater for larger changes in yield or for longer-maturity or lower-coupon bonds.\n\n[Figure: Exhibit 4: Using Duration and Convexity to Estimate Bond Price Changes]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "ower-coupon bonds.\n\n[Figure: Exhibit 4: Using Duration and Convexity to Estimate Bond Price Changes]\n\n| Change in Bond Yield | Actual %∆PVFull | Estimated %∆PVFull Using ModDur | Difference from Actual Change | Estimated %∆PVFull Using ModDur + Convexity | Difference from Actual Change |\n| --- | --- | --- | --- | --- | --- |\n| + 100 bps | –4.46788 | –4.58676 | –0.11887 | –4.46556 | 0.00232 |\n| – 100 bps | 4.71035 | 4.58676 | –0.12359 | 4.70795 | –0.00239 |\nRecall that money duration indicates the first-order effect on the full price of a bond in currency units given a change in yield-to-maturity. Money convexity (MoneyCon) captures the second-order effect in currency terms and is the annual convexity multiplied by the full price, as in Equation 3.\n\nEquation 3",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "rency terms and is the annual convexity multiplied by the full price, as in Equation 3.\n\nEquation 3\n\nMoneyCon = AnnConvexity × PVFull.\n\nSimilar to estimating the percentage change in a bond’s full price, MoneyDur and MoneyCon are combined to achieve a more accurate, thus less risky, estimate of the change in a bond’s full price, as shown in Equation 4.\n\nEquation 4 \n\n $Δ P V^F u l l ≈ − (M o n e y D u r × Δ Y i e l d) + [(1)/(2) × M o n e y C o n × (Δ Y i e l d)^2] .$ \n\nFor a money convexity example, consider again BRWA’s five-year, 3.2% semiannual coupon bond, settling 15 October 2025, maturing 15 October 2030, and yielding 3.2%—thus, priced at par. We saw previously that annual modified duration and annual convexity for this bond are 4.58676 and 24.23895, respectively.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "annual modified duration and annual convexity for this bond are 4.58676 and 24.23895, respectively.\n\nSuppose the investor has a position in the bond with a par value of USD100 million and the yield-to-maturity increases by 100 bps. We saw earlier that the bond’s price declines to 95.53212, so the market value of the position decreases to $95,532,116 (= $100,000,000 × 0.9553212), a decline of $4,467,884.\n\nEstimating the market value change using MoneyDur alone results in a larger decline, $4,586,759 (= $458,675,875 × 0.0100), a difference of $118,875.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "r alone results in a larger decline, $4,586,759 (= $458,675,875 × 0.0100), a difference of $118,875.\n\nHowever, using Equation 3, the MoneyCon for this position is $2,423,894,503 (= 24.23895 × $100,000,000), and if we apply Equation 4, which uses both MoneyDur and MoneyCon, to estimate the market value change, the result is a decline of –$4,465,564, as follows:\n\n $− $ 4,465,564 ≈ − ($ 458,675,875 × 0.01) + [(1)/(2) × 2,423,894 423,894,503 × (0.01)^2] .$ \n\nBy using both MoneyDur and MoneyCon, the difference in the estimated versus the actual changes in bond position value is only $2,320. Exhibit 5 summarizes these results and shows the estimated and actual changes in position value for a 100 bp decrease in yield.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "results and shows the estimated and actual changes in position value for a 100 bp decrease in yield.\n\n[Figure: Exhibit 5: Using Money Duration and Money Convexity to Estimate Bond Price Changes]\n\n| Change in Bond Yield | Actual ∆PVFull | Estimated ∆PVFull Using MoneyDur | Difference from Actual Change | Estimated ∆PVFull Using MoneyDur + MoneyCon | Difference from Actual Change |\n| --- | --- | --- | --- | --- | --- |\n| + 100 BPS | –$4,467,884 | –$4,586,759 | $118,875 | –$4,465,564 | –$2,320 |\n| – 100 BPS | $4,710,348 | $4,586,759 | –$123,590 | 4,707,953 | –$2,395 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "| –$4,465,564 | –$2,320 |\n| – 100 BPS | $4,710,348 | $4,586,759 | –$123,590 | 4,707,953 | –$2,395 |\n\n[Figure: Knowledge Check]\nAn investor holds a position in five-year, zero-coupon Federal Republic of Germany bonds settling 11 May 2025 and maturing 11 April 2030. The yield-to-maturity is –0.72%, stated as an effective annual rate on an Act/Act basis. There are five annual periods, and settlement is 30 days into the 365-day year.\n\n• Calculate the full price of the bond per 100 of par value.\n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "days into the 365-day year.\n\n• Calculate the full price of the bond per 100 of par value.\n\nSolution:\n\nBecause Excel’s PRICE function does not work for negative yields, the equation for PV of a zero-coupon bond must be used. There are five annual periods, settlement is 30 days into the 365-day year, and because 1 + r = 1 + (–0.0072) = 0.9928, the full price of the bond is 103.6175 per 100 of par value:\n\n $P V_0 = [(100)/(( 0.9928 )^5)] × ( 0.9928 )^(30)/(365)$ \n\nPV0 = 103.617526.\n\n• Calculate ApproxModDur and ApproxCon using a 1 bp increase and decrease in the yield-to-maturity.\n\nSolution:\n\nPV+ = 103.566215, and PV– = 103.668868:\n\n $P V_+ = [(100)/(( 0.9929 )^5)] × ( 0.9929 )^(30)/(365)$ \n\nPV+ = 103.566215.\n\n $P V_− = [(100)/(( 0.9927 )^5)] × ( 0.9927 )^(30)/(365)$ \n\nPV− = 103.668868.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "$ \n\nPV+ = 103.566215.\n\n $P V_− = [(100)/(( 0.9927 )^5)] × ( 0.9927 )^(30)/(365)$ \n\nPV− = 103.668868.\n\nThe approximate modified duration is 4.9535:\n\n $A p p r o x M o d D u r = (103.668868 − 103.566215)/(2 × (0.0001) × 103.617526) = 4.9535.$ \n\nThe approximate convexity is 29.918:\n\n $A p p r o x C o n = (103.668868 + 103.566215 − (2 × 103.617526))/((0.0001)^2 × 103.617526) = 29.918.$ \n\n• Calculate the estimated convexity-adjusted percentage price change resulting from a 100 bp increase in the yield-to-maturity.\n\nSolution:\n\nThe convexity-adjusted percentage price change from a 100 bp increase in yield-to-maturity is estimated as –4.80391%. Modified duration alone estimates the change as –4.9535%. The convexity adjustment adds 14.96 bps.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": ". Modified duration alone estimates the change as –4.9535%. The convexity adjustment adds 14.96 bps.\n\n $% Δ P V^F u l l ≈ ( − A n n M o d D u r × Δ Y i e l d ) + [(1)/(2) × A n n C o n v e x i t y × ( Δ Y i e l d )^2] .$ \n\n $% Δ P V^F u l l ≈ ( − 4.9535 + 0.01 ) + [(1)/(2) × 29.918 × ( 0.01 )^2]$ \n\n%ΔPVFull ≈ −0.048039 = −4.8039%.\n\n• Compare the estimated percentage price change with the actual change, assuming the yield-to-maturity jumps 100 bps, to 0.28%, on the settlement date.\n\nSolution:\n\nThe new full price if the yield-to-maturity jumps from –0.72% to 0.28% on the settlement date is 98.634349:\n\n $P V^F u l l = [(100)/(( 1.0028 )^5)] × ( 1.0028 )^(30)/(365)$ \n\nPVFull = 98.634349",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "is 98.634349:\n\n $P V^F u l l = [(100)/(( 1.0028 )^5)] × ( 1.0028 )^(30)/(365)$ \n\nPVFull = 98.634349\n\nThe actual percentage change in the bond price is –4.80920% (98.634349/103.617526 − 1). The convexity-adjusted estimate is –4.80391%, whereas the estimated change using modified duration alone is –4.95350%.\n\n[Figure: Question Set]\nQuestions 1–4 relate to the following information.\n\nAn investor purchases a €10 million semi-annual 2.95% coupon bond with a yield-to-maturity of 2.95%, settling 30 June 2025 and maturing 30 June 2032.\n\n• Calculate ApproxModDur and ApproxCon for the bond using a 1 bp increase and decrease in yield-to-maturity.\n\nSolution:\n\nPV+ = PRICE(DATE(2025,6,30),DATE(2032,6,30),0.0295,0.0296,100,2,0) = 99.937.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "o-maturity.\n\nSolution:\n\nPV+ = PRICE(DATE(2025,6,30),DATE(2032,6,30),0.0295,0.0296,100,2,0) = 99.937.\n\nPV– = PRICE(DATE(2025,6,30),DATE(2032,6,30),0.0295,0.0294,100,2,0) = 100.063.\n\n $A p p r o x M o d D u r = (100.063 − 99.937)/(2 × (0.0001) × 100) = 6.283.$ \n\n $A p p r o x C o n = (100.063 + 99.937 − (2 × 100))/((0.0001)^2 × 100) = 44.965.$ \n\n• Calculate MoneyDur and MoneyCon for the bond position using the results from Question 1.\n\nSolution:\n\nMoneyDur ≈ 6.283 × EUR10,000,000 = EUR62,829,180.\n\nMoneyCon ≈ 44.965 × EUR10,000,000 = EUR449,647,660.\n\n• Calculate the estimated price change in the investor’s position in the bond using MoneyDur and MoneyCon for a 50 bp decrease in yield-to-maturity.\n\nSolution:\n\nΔPVFull ≈ –(EUR62,829,180 × –0.005) + [½ × EUR449,647,660 × (–0.005)2] = EUR319,767.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "ty.\n\nSolution:\n\nΔPVFull ≈ –(EUR62,829,180 × –0.005) + [½ × EUR449,647,660 × (–0.005)2] = EUR319,767.\n\n• Calculate the difference between the estimated price change and the actual price change given a 50 bp yield-to-maturity decrease.\n\nSolution:\n\nPVFull = PRICE(DATE(2025,6,30),DATE(2032,6,30),0.0295,0.0345,100,2,0) = 103.198.\n\nThe actual increase in the bond price is 3.1984%:\n\nΔPVFull = 3.1984% × $10,000,000 = EUR319,840.\n\nThe difference between the actual and the estimated price change is EUR73 (= 319,840 – 319,767).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate portfolio duration and convexity and explain the limitations of these measures\nJust as duration and convexity provide measures of the interest rate risk of a single bond, these metrics can also be used to measure the interest rate risk of a portfolio of bonds. There are two ways to calculate the duration and convexity of a bond portfolio:\n\n• Using the weighted average of time to receipt of the aggregate cash flows\n\n• Using the weighted averages of the durations and convexities of the individual bonds that make up the portfolio",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "eighted averages of the durations and convexities of the individual bonds that make up the portfolio\n\nThe first method is the theoretically correct approach, but it is difficult to use in practice. Our focus will be the second method since it is commonly used by fixed-income portfolio managers. We will also highlight its limitations.\n\nSuppose an institutional investor holds a two-bond portfolio consisting of $50 million par value each of the BRWA five-year bond and a government of Romania 30-year bond, with details as shown in Exhibit 6. Assume that both bonds are denominated in US dollars.\n\n[Figure: Exhibit 6: Inputs for Determining Portfolio Duration and Convexity]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "minated in US dollars.\n\n[Figure: Exhibit 6: Inputs for Determining Portfolio Duration and Convexity]\n\n| Bond | Maturity (Years) | Coupon (%) | Price | Yield (%) | Duration | Convexity |\n| --- | --- | --- | --- | --- | --- | --- |\n| BRWA | 5 | 3.200 | 100.000 | 3.200 | 4.58676 | 24.23896 |\n| Romania | 30 | 4.625 | 98.022 | 4.750 | 15.90637 | 369.64203 |\n\n| Bond | Par Value | Market Value | Portfolio Weight |\n| --- | --- | --- | --- |\n| BRWA | 50,000,000 | 50,000,000 | 0.5050 |\n| Romanian | 50,000,000 | 49,011,224 | 0.4950 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "| --- |\n| BRWA | 50,000,000 | 50,000,000 | 0.5050 |\n| Romanian | 50,000,000 | 49,011,224 | 0.4950 |\n\nThe total market value for the portfolio is $99,011,224, and the portfolio is nearly evenly weighted in terms of market value between the two bonds. As noted previously, duration and convexity for a portfolio are calculated as the weighted average of the statistics for the individual bonds, with the shares of overall portfolio market value as the weights. This weighted average approximates the theoretically correct portfolio duration and convexity and becomes more accurate when differences in the yields-to-maturity on the bonds are smaller and when the yield curve is flat.\n\nGiven the portfolio weights in this simple example, portfolio duration and convexity are calculated as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "ortfolio weights in this simple example, portfolio duration and convexity are calculated as follows:\n\nWeighted-average modified duration = (4.58676 × 0.5050) + (15.90637 × 0.4950) = 10.19004.\n\nWeighted-average convexity = (24.23896 × 0.5050) + (369.64203 × 0.4950) = 195.21581.\n\nThe main advantage of this weighted-average approach is that it is easily used as a measure of interest rate risk. For instance, if yields-to-maturity on each of the bonds in the portfolio increase by 100 bps, then the estimated decline in the portfolio value is 9.214%.\n\n%∆PVFull ≈ (–10.19004 × 0.0100) + [½ × 195.21581 × (0.0100)2] = –9.21396%.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "rtfolio value is 9.214%.\n\n%∆PVFull ≈ (–10.19004 × 0.0100) + [½ × 195.21581 × (0.0100)2] = –9.21396%.\n\nHowever, this approach also comes with a limitation: These measures of portfolio duration and convexity implicitly assume that yields of all maturities change by the same amount in the same direction, a parallel shift in the yield curve. In reality, pure parallel shifts are rare; rather, we frequently observe a steepening, flattening, or even twisting yield curve.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "An institutional investor considers adding a new USD50 million par value position in a 10-year US Treasury bond to its existing portfolio of BRWA and government of Romania bonds. The relevant data are shown in Exhibit 7.\n\n[Figure: Exhibit 7: Inputs for Determining Portfolio Duration and Convexity]\n\n| Bond | Maturity (Years) | Coupon (%) | Price | Yield (%) | Duration | Convexity |\n| --- | --- | --- | --- | --- | --- | --- |\n| BRWA | 5 | 3.200 | 100.000 | 3.200 | 4.58676 | 24.23896 |\n| Romanian | 30 | 4.625 | 98.022 | 4.750 | 15.90637 | 369.64203 |\n| US Treasury | 10 | 1.500 | 98.168 | 1.700 | 9.23693 | 93.87376 |",
+    "sectionPath": "Learning Outcome > Portfolio Duration and Convexity",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "| 4.750 | 15.90637 | 369.64203 |\n| US Treasury | 10 | 1.500 | 98.168 | 1.700 | 9.23693 | 93.87376 |\n\n| Bond | Par Value (USD) | Market Value (USD) | Portfolio Weight |\n| --- | --- | --- | --- |\n| BRWA | 50,000,000 | 50,000,000 | 0.33762 |\n| Romania | 50,000,000 | 49,011,224 | 0.33094 |\n| US Treasury | 50,000,000 | 49,083,948 | 0.33144 |\n\n• Calculate the weighted-average duration and convexity for the proposed portfolio.\n\nSolution:\n\nGiven the data in Exhibit 7, the weighted-average modified duration and convexity are calculated as follows:\n\nWeighted-average modified duration = (4.58676 × 0.33762) + (15.90637 × 0.33094) + (9.23693 × 0.33144) = 9.87415.\n\nWeighted-average convexity = (24.23896 × 0.33762) + (369.64203 × 0.33094) + (93.87376 × 0.33144) = 161.62749.",
+    "sectionPath": "Learning Outcome > Portfolio Duration and Convexity",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "average convexity = (24.23896 × 0.33762) + (369.64203 × 0.33094) + (93.87376 × 0.33144) = 161.62749.\n\n• Compare and interpret duration and convexity for the proposed portfolio versus the current portfolio.\n\nSolution:\n\nAdding the US Treasury position would decrease both the portfolio duration (from 10.19004 to 9.87415) and convexity (from 195.21581 to 161.62749). The reduction in duration would reduce the price risk of the portfolio against an upward parallel shift in the yield curve, but due to the lower convexity, this reduction in risk would be lessened for large shifts.\n\n• Recommend whether the US Treasury bond position should be added if the investor expects a 100 bp parallel shift downward in yields.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Portfolio Duration and Convexity",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "ition should be added if the investor expects a 100 bp parallel shift downward in yields.\n\nSolution:\n\nGiven an expected 100 bp parallel shift down in yields, the investor should not add the position in US Treasury bonds. Adding the position lowers both the portfolio duration and convexity, which would also reduce the expected increase in the value of the portfolio. Given the investor’s yield curve view, it should seek to increase both portfolio duration and convexity.\n\n[Figure: Question Set]\nQuestions 1–4 relate to the following information.\n\nAn investor purchases EUR10 million par value of a 5-year, zero-coupon bond and a 10-year, fixed-rate semiannual coupon bond. Details of the bonds are shown below.\n\n[Figure: Two-Bond Portfolio]",
+    "sectionPath": "Learning Outcome > Portfolio Duration and Convexity",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "xed-rate semiannual coupon bond. Details of the bonds are shown below.\n\n[Figure: Two-Bond Portfolio]\n\n| Bond | Maturity (Years) | Coupon (%) | Price | YTM (%) | Duration | Convexity |\n| --- | --- | --- | --- | --- | --- | --- |\n| Zero | 5 | 0.00 | 83.18777 | 3.750 | 4.81928 | 27.87052 |\n| Semi- annual | 10 | 5.50 | 105.91556 | 4.750 | 7.71210 | 72.54897 |\n\n• Calculate the weighted-average modified duration for the portfolio.\n\nSolution:\n\nThe market value of the bonds are as follows:\n\nZero-coupon: €10,000,000 × 83.18777/100 = €8,318,777.\n\nSemi-annual: €10,000,000 × 105.91556/100 = €10,591,556.\n\nTherefore, the weights are 43.991% for the zero-coupon bond and 56.009% for the semi-annual bond. As a result, the weighted-average modified duration is",
+    "sectionPath": "Learning Outcome > Portfolio Duration and Convexity",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "on bond and 56.009% for the semi-annual bond. As a result, the weighted-average modified duration is\n\n(4.81928 × 0.43991) + (7.71210 × 0.56009) = 6.43953.\n\n• Calculate the weighted-average convexity for the portfolio.\n\nSolution:\n\nUsing the weights calculated previously,\n\nWeighted-average convexity = (27.87052 × 0.43991) + (72.54897 × 0.56009) = 52.89463.\n\n• Calculate the estimated percentage price change of the portfolio given a 100 bp increase in yield-to-maturity on each of the bonds.\n\nSolution:\n\n%∆PVFull ≈ (–6.43953 × 0.0100) + [½ × 52.89463 × (0.0100)2] = –6.1751%.\n\n• Based on rising inflation and tightening monetary policy, the investor expects interest rates to rise. Given that view, which bond should the investor consider replacing the 10-year bond with?\n\n• A 20-year bond",
+    "sectionPath": "Learning Outcome > Portfolio Duration and Convexity",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  },
+  {
+    "text": "hat view, which bond should the investor consider replacing the 10-year bond with?\n\n• A 20-year bond\n\n• A 15-year floating-rate bond\n\n• A 10-year bond with a lower coupon\n\nSolution:\n\nB is correct. With interest rates expected to rise, the investor should choose a bond with lower interest rate risk. Both the 20-year bond and the 10-year bond with a lower coupon should have higher durations than the current 10-year bond, all else equal, and would be expected to experience a larger percentage price decrease if interest rates increase. Floating-rate bonds, however, have low interest rate risk because coupon payments adjust to changing interest rates.",
+    "sectionPath": "Learning Outcome > Portfolio Duration and Convexity",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2442",
+    "module_name": "Yield-Based Bond Convexity and Portfolio Properties"
+  }
+]

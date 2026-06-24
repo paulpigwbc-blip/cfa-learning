@@ -1,0 +1,551 @@
+[
+  {
+    "text": "Earlier lessons described markets for financial assets related to equities, fixed income, currencies, and commodities. These markets are known as cash markets or spot markets in which specific assets are exchanged at current prices referred to as cash prices or spot prices. Derivatives involve the future exchange of cash flows whose value is derived from or based on an underlying value. The following lessons define and describe features of derivative instruments and derivative markets.\n\n[Figure: Learning Module Overview]\n\n• A derivative is a financial contract that derives its value from the performance of an underlying asset, which may represent a firm commitment or a contingent claim.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "the performance of an underlying asset, which may represent a firm commitment or a contingent claim.\n\n• Derivative markets expand the set of opportunities available to market participants beyond the cash market to create or modify exposure to an underlying.\n\n• The most common derivative underlyings include equities, fixed income and interest rates, currencies, commodities, and credit.\n\n• Over-the-counter (OTC) derivative markets involve the initiation of customized, flexible contracts between derivatives end users and financial intermediaries.\n\n• Exchange-traded derivatives (ETDs) are standardized contracts traded on an organized exchange, which requires collateral on deposit to protect against counterparty default.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "an organized exchange, which requires collateral on deposit to protect against counterparty default.\n\n• For derivatives that are centrally cleared, a central counterparty (CCP) assumes the counterparty credit risk of the derivative counterparties and provides clearing and settlement services.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following statements does not provide an argument for using a derivative instrument?\n\n• Issuers may offset the financial market exposure associated with a commercial transaction.\n\n• Derivatives typically have lower transaction costs than transacting directly in the underlying.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": ".\n\n• Derivatives typically have lower transaction costs than transacting directly in the underlying.\n\n• Large exposures to an underlying can be created with derivatives for a similar cash outlay.\n\nSolution:\n\nC is correct. Derivative contracts create an exposure to the underlying with a small cash outlay, so this is the statement that does not provide an argument for using a derivative instrument. Statements A and B are statements that are valid arguments for using derivatives.\n\n• Which of the following words makes the following statement correct? Market participants use derivative agreements to exchange cash flows in the future based on a(n) _________________. \n\n• Underlying\n\n• Option\n\n• Hedge\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "sh flows in the future based on a(n) _________________. \n\n• Underlying\n\n• Option\n\n• Hedge\n\nSolution:\n\nA is correct. Market participants use derivative agreements to exchange cash flows in the future based on an underlying. B is incorrect because option refers to a specific derivative contract type. C is incorrect because hedge refers to a specific purpose of using a derivative contract.\n\n• Which of the following is a significant difference between exchange-traded derivative (ETD) and over the counter (OTC) derivative contracts?\n\n• ETDs create counterparty credit risk for derivative users, while OTC derivatives do not.\n\n• ETDs are standardized contracts, while OTC derivatives are customized.\n\n• ETDs have higher transaction costs compared to OTC derivatives.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "atives are customized.\n\n• ETDs have higher transaction costs compared to OTC derivatives.\n\nSolution:\n\nB is correct. Exchanges standardize contracts to facilitate trading volume. However, users often require specific customized features, and the OTC market can accommodate these needs. A is incorrect because exchanges bear the counterparty credit risk of derivatives. C is incorrect because ETDs have lower transaction costs compared to OTC derivatives. \n\n• If a corporate issuer enters into a centrally cleared OTC derivative contract, which of the following risks is likely of most concern to the issuer and other participants in this market?\n\n• Interest rate risk\n\n• Counterparty credit risk\n\n• Systemic risk\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ipants in this market?\n\n• Interest rate risk\n\n• Counterparty credit risk\n\n• Systemic risk\n\nSolution:\n\nC is correct. Because all the credit risk is taken on by the CCP, all participants in this market are most concerned that the CCP is able to satisfy its obligations to all contracts. A is incorrect because interest rate risk is an underlying risk that can be hedged or managed with certain OTC derivative contracts. B is incorrect because the CCP assumes the credit risk from all parties to the contracts.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define a derivative and describe basic features of a derivative instrument",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "A derivative is a financial instrument that derives its value from the performance of an underlying asset. The asset in a derivative is called the underlying. The underlying may not be an individual asset but rather a group of standardized assets or variables, such as interest rates or a credit index.\n\nMarket participants use derivative agreements to exchange cash flows in the future based on an underlying value. For example, Exhibit 1 shows the one-time future exchange of publicly traded shares of stock at a fixed price in a derivative known as a forward contract.\n\n[Figure: Exhibit 1: Forward Contract]\n [Figure: Forward contract at time, t = 0 and t = T between AMY Investments and financial intermediary for 1,000 Airbus shares. ]",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "time, t = 0 and t = T between AMY Investments and financial intermediary for 1,000 Airbus shares. ]\n\nExpand / Collapse Extended DescriptionOn left, at time, t = 0, a contract between financial intermediary and AMY Investments for 1,000 Airbus shares at S sub T for 30 Euros per share. On right, at time t = T, a contract between financial intermediary and AMY Investments for 1,000 Airbus shares at S sub T for 25 Euros per share, which gives 30,000 Euros to AMY.A derivative does not directly pass through the returns of the underlying but transforms the performance of the underlying. In Exhibit 1, AMY Investments agrees today (t = 0) to deliver 1,000 shares of Airbus (AIR) at a fixed price of €30 per share on a future date (t = T), which in our example is in six months. The forward contract allows AMY to transfer the price risk of underlying AIR shares to a second party, or a counterparty, by entering into this derivative contract. If the spot price of AIR (ST) is €25 per share at time T in six months, AMY will either receive €30,000 from its counterparty, a financial intermediary, for 1,000 AIR shares now worth just €25,000, or simply settle with the intermediary the €5,000 difference in cash. Derivative transactions usually involve at least one financial intermediary as a counterparty. As we will see later, counterparty credit risk, or the likelihood that a counterparty is unable to meet its financial obligations under the contract, is an important consideration for these instruments.",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "t its financial obligations under the contract, is an important consideration for these instruments.\n\nA derivative contract is a legal agreement between counterparties with a specific maturity, or length of time until the closing of the transaction, or settlement. The buyer of a derivative enters a contract whose value changes in a way similar to a long position in the underlying, and the seller has exposure similar to a short position. The contract size (sometimes referred to as notional principal or amount) is agreed upon at the outset and may remain constant or change over time.",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ional principal or amount) is agreed upon at the outset and may remain constant or change over time.\n\nExhibit 1 is an example of a stand-alone derivative, a distinct derivative contract, such as a derivative on a stock or bond. An embedded derivative is a derivative within an underlying, such as a callable, puttable, or convertible bond. Exhibit 2 provides a sample term sheet that includes key features of AMY Investment’s stand-alone forward contract with a financial intermediary.\n\n[Figure: Exhibit 2: Sample Forward Contract Term Sheet]",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ard contract with a financial intermediary.\n\n[Figure: Exhibit 2: Sample Forward Contract Term Sheet]\n\n| Contract Type: Firm commitment or contingent right to exchange future cash flows | Forward Transaction Term Sheet |\n| --- | --- |\n| Maturity: Final date upon which payment or settlement occurs | Start Date: | [Spot start] |\n| Maturity Date: | [Six months from Start Date] |\n| Counterparties: Legal entities entering the derivative contract | Forward Purchaser: | [Financial Intermediary] |\n| Forward Seller: | AMY Investments |\n| Underlying: Reference asset or variable used as source for contract value Contract Size: Amount(s) used for calculation to price and value the derivative | Forward Delivery: | 1,000 shares of Airbus (AIR) common stock traded on the Frankfurt Stock Exchange |\n| Underlying Price: Pre-agreed price for commitment or contingent claim settlement | Forward Price: | €30 per share |\n| Contract Details | Business Days: | Frankfurt |\n| Documentation: | ISDA Agreement and credit terms acceptable to both parties |\nThe derivative between AMY and the financial intermediary is a firm commitment, in which a pre-determined amount is agreed to be exchanged at settlement. Firm commitments include forward contracts, futures contracts, and swaps involving a periodic exchange of cash flows. Another type of derivative is a contingent claim, in which one of the counterparties determines whether and when the trade will settle. An option is the primary contingent claim.",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "arties determines whether and when the trade will settle. An option is the primary contingent claim.\n\nDerivative markets expand the set of opportunities available to market participants to create or modify exposure to an underlying in several ways:\n\n• Investors can sell short to benefit from an expected decline in the value of the underlying.\n\n• Investors may use derivatives as a tool for portfolio diversification.\n\n• Issuers may offset the financial market exposure associated with a commercial transaction.\n\n• Market participants may create large exposures to an underlying with a relatively small cash outlay.\n\n• Derivatives typically have lower transaction costs and are often more liquid than underlying spot market transactions.",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "lly have lower transaction costs and are often more liquid than underlying spot market transactions.\n\nIssuers and investors use derivatives to increase or decrease financial market exposures. For example, use of a derivative to offset or neutralize existing or anticipated exposure to an underlying is referred to as hedging, with the derivative itself commonly described as a hedge of the underlying transaction.\n\n[Figure: Question Set]\nDerivative Features\n• Identify one reason why an issuer may use a derivative instrument. \n\nSolution:\n\nAn issuer may use a derivative to offset the financial market exposure associated with a commercial transaction. An issuer may also use a derivative to offset or neutralize existing or anticipated exposure to an underlying.",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "may also use a derivative to offset or neutralize existing or anticipated exposure to an underlying.\n\n• Identify which example corresponds to each of the following stand-alone or embedded derivative contract types: \n\n| A. Firm commitment | 1. Callable bond |\n| --- | --- |\n| B. Contingent claim | 2. Fixed-price natural gas delivery contract |\n| C. Neither a firm commitment nor a contingent claim exchange-traded fund (ETF) | 3. Purchase of a FTSE 100 Index |\nSolution:\n\n1. B is correct. A callable bond is an example of an embedded derivative within an underlying, which is a contingent claim.\n\n2. A is correct. A fixed-price gas delivery contract is an example of a contract, which is a firm commitment with natural gas as the underlying.",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "contract is an example of a contract, which is a firm commitment with natural gas as the underlying.\n\n3. C is correct. A FTSE 100 Index exchange-traded fund (ETF) is neither a firm commitment nor a contingent claim but rather an example of a cash or spot market transaction.\n\n• Determine the correct answers to fill in the blanks: Equities are an example of a derivative ____________, and a _______________ is a legal entity entering a derivative contract. \n\nSolution:\n\nEquities are an example of a derivative underlying, and a counterparty is a legal entity entering a derivative contract.\n\n• Describe the use of a derivative for hedging purposes. \n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ntering a derivative contract.\n\n• Describe the use of a derivative for hedging purposes. \n\nSolution:\n\nUse of a derivative for hedging purposes involves offsetting or neutralizing an existing or anticipated exposure to an underlying, referred to as hedging.\n\n• Explain the settlement of a forward contract. \n\nSolution:\n\nA forward contract is a firm commitment. This contract results in a settlement payment on the maturity date equal to the difference between the current market price and a pre-agreed forward price.",
+    "sectionPath": "Learning Outcome > 2.1. Definition and Features of a Derivative",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define a derivative and describe basic features of a derivative instrument\nDerivatives are typically grouped by the underlying from which their value is derived. A derivative contract may reference more than one underlying. The most common derivative underlyings include equities, fixed income and interest rates, currencies, commodities, and credit.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Equity derivatives usually reference an individual stock, a group of stocks, or a stock index, such as the FTSE 100. Options are the most common derivatives on individual stocks. Index derivatives are commonly traded as options, forwards, futures, and swaps.",
+    "sectionPath": "Learning Outcome > 3.1. Equities",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "n individual stocks. Index derivatives are commonly traded as options, forwards, futures, and swaps.\n\nIndex swaps, or equity swaps, allow the investor to pay the return on one stock index and receive the return on another index or interest rate. An investment manager can use index swaps to increase or reduce exposure to an equity market or sector without trading the individual shares. These swaps are widely used in top-down asset allocation strategies. Finally, options, futures, and swaps are available based upon the realized volatility of equity index prices over a certain period. These contracts allow market participants to manage the risk, or dispersion, of price changes separately from the direction of equity price changes.",
+    "sectionPath": "Learning Outcome > 3.1. Equities",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "age the risk, or dispersion, of price changes separately from the direction of equity price changes.\n\nOptions on individual stocks are purchased and sold by investors and frequently used by issuers as compensation for their executives and employees. Stock options are granted to provide incentives to work toward stronger corporate performance in the expectation of higher stock prices. Stock options can result in companies paying lower cash compensation. Companies may also issue warrants, which are options granted to employees or sold to the public that allow holders to purchase shares at a fixed price in the future directly from the issuer.",
+    "sectionPath": "Learning Outcome > 3.1. Equities",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Bonds are a widely used underlying, and related derivatives include options, forwards, futures, and swaps. Government issuers, such as the US Treasury or Japanese Ministry of Finance, usually have many bond issues outstanding. A single standardized futures contract associated with such bonds therefore often specifies parameters that allow more than one bond issue to be delivered to settle the contract.",
+    "sectionPath": "Learning Outcome > 3.2. Fixed-Income Instruments",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ten specifies parameters that allow more than one bond issue to be delivered to settle the contract.\n\nAn interest rate is not an asset but rather a fixed-income underlying used in many interest rate derivatives, such as forwards, futures, and options. Interest rate swaps are a type of firm commitment frequently used by market participants to convert from fixed to floating interest rate exposure over a certain period. For example, an investment manager can use interest rate swaps to increase or reduce portfolio duration without trading bonds. An issuer, on the other hand, might use an interest rate swap to alter the interest rate exposure profile of its liabilities.",
+    "sectionPath": "Learning Outcome > 3.2. Fixed-Income Instruments",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "and, might use an interest rate swap to alter the interest rate exposure profile of its liabilities.\n\nA market reference rate (MRR) is the most common interest rate underlying used in interest rate swaps. These rates typically match those of loans or other short-term obligations. Survey-based Libor rates used as reference rates in the past have been replaced by rates based on a daily average of observed market transaction rates. For example, the Secured Overnight Financing Rate (SOFR) is an overnight cash borrowing rate collateralized by US Treasuries. Other MRRs include the euro short-term rate (€STR) and the Sterling Overnight Index Average (SONIA).",
+    "sectionPath": "Learning Outcome > 3.2. Fixed-Income Instruments",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Market participants frequently use derivatives to hedge the exposure of commercial and financial transactions that arise due to foreign exchange risk. For example, exporters often enter into forward contracts to sell foreign currency and purchase domestic currency under terms matching those of a delivery contract for goods or services in a foreign country. Alternatively, an investor might sell futures on a particular currency while retaining a securities portfolio denominated in that currency to benefit from a temporary decline in the value of that currency. Options, forwards, futures, and swaps based upon sovereign bonds and exchange rates are used to manage currency risk.",
+    "sectionPath": "Learning Outcome > 3.3. Currencies",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Cash or spot markets for soft and hard commodities involve the physical delivery of the underlying upon settlement. Soft commodities are agricultural products, such as cattle and corn, and hard commodities are natural resources, such as crude oil and metals. Commodity derivatives are widely used to manage either the price risk of an individual commodity or a commodity index separate from physical delivery. For example, an airline, shipping, or freight company might purchase oil futures as a hedge against rising operating expenses due to higher fuel costs. An investor might purchase a commodity index futures contract to increase exposure to commodity prices without taking physical delivery of the underlying.",
+    "sectionPath": "Learning Outcome > 3.4. Commodities",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Credit derivative contracts are based upon the default risk of a single issuer or a group of issuers in an index. Credit default swaps (CDS) allow an investor to manage the risk of loss from borrower default separately from the bond market. CDS contracts trade on a spread that represents the likelihood of default. For example, an investor might buy or sell a CDS contract on a high-yield index to change its portfolio exposure to high-yield credit without buying or selling the underlying bonds. Alternatively, a bank may purchase a CDS contract to offset existing credit exposure to an issuer’s potential default.",
+    "sectionPath": "Learning Outcome > 3.5. Credit",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Other derivative underlyings include weather, cryptocurrencies, and longevity, all of which can influence the financial performance of various market participants. For example, longevity risk is important to insurance companies and defined benefit pension plans that face exposure to increased life expectancy. Derivatives based upon these underlyings are less common and more difficult to price. Exhibit 3 provides a summary of common underlyings.\n\n[Figure: Exhibit 3: Common Derivative Underlyings]",
+    "sectionPath": "Learning Outcome > 3.6. Other",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ibit 3 provides a summary of common underlyings.\n\n[Figure: Exhibit 3: Common Derivative Underlyings]\n\n| Asset Class | Examples | Sample Uses |\n| --- | --- | --- |\n| Equities | Individual stocksEquity indexesEquity price volatility | Change exposure profile (Investors)Employee compensation (Issuers) |\n| Interest Rates | Sovereign bonds (domestic)Market reference rates | Change duration exposure (Investors)Alter debt exposure profile (Issuers) |\n| Foreign Exchange | Sovereign bonds (foreign)Market exchange rates | Manage global portfolio risks (Investors)Manage global trade risks (Issuers) |\n| Commodities | Soft and hard commoditiesCommodity indexes | Manage operating risks (Consumers/Producers)Portfolio diversification (Investors) |\n| Credit | Individual refence entitiesCredit indexes | Portfolio diversification (Investors)Manage credit risk (Financial Intermediaries) |\n| Other | WeatherCryptocurrenciesLongevity | Manage operating risks (Issuers)Manage portfolio risks (Investors) |",
+    "sectionPath": "Learning Outcome > 3.6. Other",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "therCryptocurrenciesLongevity | Manage operating risks (Issuers)Manage portfolio risks (Investors) |\n\n[Figure: Rare Earth Futures and the LME Lithium Contract]\nDerivative underlyings continue to adapt to the growing importance of environmental, social, and governance (ESG) factors affecting commercial and financial markets. For example, as the automotive industry shifts from internal combustion engine technology to electric vehicle (EV) production due to environmental concerns, demand for rare earth metals, such as lithium, as inputs into the EV battery production process are of increasing importance.",
+    "sectionPath": "Learning Outcome > 3.6. Other",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "als, such as lithium, as inputs into the EV battery production process are of increasing importance.\n\nIn response to growing demand from commodity producers and end users as well as investors, the London Metal Exchange (LME) introduced a lithium futures contract in 2021. The LME lithium contract is cash settled in USD against a weekly published spot price for battery-grade lithium hydroxide monohydrate deliverable in China, Japan, and Korea based upon a lot size of one metric ton per contract.",
+    "sectionPath": "Learning Outcome > 3.6. Other",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "The following scenarios consider the specific goals of two parties and review the most appropriate derivative contract for each.",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Hightest Capital is a US-based investment fund with a well-diversified domestic equity portfolio. Hightest’s senior portfolio manager believes that health care stocks will significantly outperform the overall index over the next six months. Ace Limited is a financial intermediary and member of the Chicago Board Options Exchange (CBOE).\n\nHightest purchases an option based upon a standardized contract on the S&P 500 Health Care Select Sector Index (SIXV) with Ace as the financial intermediary and the spot SIXV price as the underlying. SIXV is comprised of approximately 60 health care equities included in the S&P 500 Index. The contract is a contingent claim, which grants Hightest the right to purchase SIXV at a 5% premium to the current market price (spot SIXV × 1.05) in six months.",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.1. Scenario 1: Hightest Capital",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Esterr Inc. is a Toronto-based public company with a CAD250 million floating-rate term loan. The loan has a remaining maturity of three and a half years and is priced at three-month MRR (which is CORRA, or the Canadian Overnight Reference Rate Average) plus 150 bps. Esterr’s treasurer is concerned about higher Canadian interest rates over the remaining life of the loan and would like to fix Esterr’s interest expense.\n\nEsterr enters into a CAD250 million interest rate swap contract with a financial intermediary with MRR as the underlying. Under the swap, Esterr agrees to pay a fixed interest rate and receive three-month MRR on a notional principal of CAD250 million for three and a half years based upon payment dates that match the term loan. The swap contract is a firm commitment.",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.2. Scenario 2: Esterr Inc.",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "alf years based upon payment dates that match the term loan. The swap contract is a firm commitment.\n\n[Figure: Question Set]\nDerivative Underlyings\n• Describe how and why an underlying may be used in employee compensation. \n\nSolution:\n\nDerivatives with an equity underlying, in particular the stock of a particular issuer, may be included in the compensation of that company’s employees. Stock options are granted to provide incentives to work toward stronger corporate performance in the expectation of a higher stock price, which will cause the options to increase in value.\n\n• Explain how a UK-based importer of goods from the euro zone might use a derivative with a currency underlying to mitigate risk. \n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.2. Scenario 2: Esterr Inc.",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "s from the euro zone might use a derivative with a currency underlying to mitigate risk. \n\nSolution:\n\nA UK-based importer of goods from the euro zone will likely pay EUR for goods that she intends to sell for GBP. To address this currency mismatch, she may consider entering a firm commitment to purchase EUR in exchange for GBP at a pre-determined price in the future based upon terms matching the import contract to offset risk to changes in the underlying spot exchange rate (i.e., GBP depreciation against EUR).\n\n• Identify A, B, and C in the following diagram, as in  Exhibit 1, for the interest rate swap in Scenario 2 for Esterr Inc.",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.2. Scenario 2: Esterr Inc.",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "n the following diagram, as in  Exhibit 1, for the interest rate swap in Scenario 2 for Esterr Inc.\n\n [Figure: Esterr Inc. is a fictional company that specializes in providing innovative financial solutions.] Expand / Collapse Extended DescriptionEsterr Inc. is a fictional company that specializes in providing innovative financial solutions. They are known for their expertise in structuring asset-backed securities (ABS) and working with special purpose entities (SPEs) to create investment opportunities for covered bond investors. Additionally, Esterr Inc. focuses on bonds with structural enhancements to offer secure investments with attractive yields.Solution:",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.2. Scenario 2: Esterr Inc.",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "s on bonds with structural enhancements to offer secure investments with attractive yields.Solution:\n\n [Figure: Esterr Inc. on top and financial intermediary on bottom. Esterr offers fixed interest rate to financial intermediary represented by downward arrow. Financial intermediary offers CORRA, market reference rate, to Esterr represented by upward arrow.] Expand / Collapse Extended DescriptionEsterr Inc. on top and financial intermediary on bottom. Esterr Inc. offers fixed interest rate to financial intermediary represented by downward arrow. Financial intermediary offers CORRA, market reference rate, to Esterr Inc. represented by upward arrow.\n\n• Identify and describe the derivative features for the Esterr Inc. interest rate swap using the following term sheet, as in  Exhibit 2.",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.2. Scenario 2: Esterr Inc.",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "e features for the Esterr Inc. interest rate swap using the following term sheet, as in  Exhibit 2.\n\n Interest Rate Swap Term Sheet \n| Start Date: | [Spot start] |\n| --- | --- |\n| Maturity Date: | [Three years and six months from Start Date] |\n| Notional Principal: | CAD250,000,000 |\n| Fixed-Rate Payer: | Esterr Inc. |\n| Fixed Rate: | 2.05% on a semiannual, Act/365 basis |\n| Floating-Rate Payer: | [Financial Intermediary] |\n| Floating Rate: | Three-month Canadian Overnight Repo Rate Average (CORRA) as published each Business Day by the Bank of Canada |\n| Payment Dates: | Semiannual exchange on a net basis |\n| Business Days: | Toronto |\n| Documentation: | ISDA Agreement and credit terms to match Esterr Inc. Term Loan |\nA. Underlying: ___________________________",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.2. Scenario 2: Esterr Inc.",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "reement and credit terms to match Esterr Inc. Term Loan |\nA. Underlying: ___________________________\n\nB. Counterparties: ___________________ and _____________________\n\nC. Contract size: ___________________________\n\nD. Contract type: __________________________\n\nSolution:\n\nA. Underlying: Interest rate (Canadian market reference rate, CORRA)\n\nB. Counterparties: Esterr Inc. and Financial Intermediary\n\nC. Contract size: CAD250,000,000\n\nD. Contract type: Firm commitment (interest rate swap)\n\n• Identify which example corresponds to each derivative underlying type. \n\n| A. Soft commodities | 1. Aluminum futures |\n| --- | --- |\n| B. Hard commodities | 2. SOFR futures |\n| C. Neither soft nor hard commodities | 3. Soybean options |\nSolution:",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.2. Scenario 2: Esterr Inc.",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "modities | 2. SOFR futures |\n| C. Neither soft nor hard commodities | 3. Soybean options |\nSolution:\n\n1. B is correct. Aluminum futures are an example of a metals contract, which is a derivative with a hard commodity underlying.\n\n2. C is correct. SOFR futures are an example of an interest rate contract, not a commodity-based derivative contract.\n\n3. A is correct. Soybean options are an example of a derivative contract with an agricultural, or soft, commodity underlying.",
+    "sectionPath": "Learning Outcome > 3.7. Investor Scenarios > 3.7.2. Scenario 2: Esterr Inc.",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the basic features of derivative markets, and contrast over-the-counter and exchange-traded derivative markets\nDerivatives usage was historically dominated by exchange-traded futures markets in soft and hard commodities. Derivatives were expanded to over-the-counter (OTC) financial derivatives in interest rates and currencies in the 1980s, then credit derivatives in the 1990s.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "OTC markets can be formal organizations, such as NASDAQ, or informal networks of parties that buy from and sell to one another, as in the US fixed-income markets. OTC derivative markets involve contracts entered between derivatives end users and dealers, or financial intermediaries, such as commercial banks or investment banks. OTC dealers, known as market makers, typically enter into offsetting bilateral transactions with one another to transfer risk to other parties. The terms of OTC contracts can be customized to match a desired risk exposure profile. This flexibility is important to end users seeking to hedge a specific existing or anticipated underlying exposure based upon non-standard terms. The structure of the OTC derivative markets is shown in Exhibit 4.",
+    "sectionPath": "Learning Outcome > 4.1. Over-the-Counter (OTC) Derivative Markets",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "re based upon non-standard terms. The structure of the OTC derivative markets is shown in Exhibit 4.\n\n[Figure: Exhibit 4: Over-the-Counter Derivative Markets]\n [Figure: This exhibit illustrates the structure of the OTC derivative markets showing the interrelationships between financial intermediaries and derivatives end user. Each financial intermediary is connected with derivatives end user.  ]",
+    "sectionPath": "Learning Outcome > 4.1. Over-the-Counter (OTC) Derivative Markets",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "An exchange-traded derivative (ETD) includes futures, options, and other financial contracts available on exchanges, such as the National Stock Exchange (NSE) in India or the Brasil, Bolsa, Balcão (B3) exchange in Brazil. ETD contracts are more formal and standardized, which facilitates a more liquid and transparent market. Terms and conditions—such as the size of each contract, type, quality, and location of underlying for commodities and maturity date—are set by the exchange. Exhibit 5 shows the key terms of the London Metals Exchange (LME) lithium futures contract described earlier.\n\n[Figure: Exhibit 5: LME Lithium Futures Contract Specifications]",
+    "sectionPath": "Learning Outcome > 4.2. Exchange-Traded Derivative (ETD) Markets",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "utures contract described earlier.\n\n[Figure: Exhibit 5: LME Lithium Futures Contract Specifications]\n\n| Contract Maturities: | Monthly [from 1 month to 15 months] |\n| --- | --- |\n| Contract Size: | One metric ton |\n| Delivery Type: | Cash settled |\n| Price Quotation: | USD per metric ton |\n| Final Maturity: | Last LME business day of contract month |\n| Daily Settlement: | LME Trading Operations calculates daily settlement values based on its published procedures |\n| Final Settlement: | Based on the reported arithmetic monthly average of Fastmarkets’ lithium hydroxide monohydrate 56.5% LiOH.H2O min, battery grade, spot price cif China, Japan, and Korea, USD/kg price, which is available from Fastmarkets from 16.30 London time on the last trading day |\nExchange memberships are held by market makers (or dealers) that stand ready to buy at one price and sell at a higher price. With standard terms and an active market, they are often able to buy and sell simultaneously, earning a small bid–offer spread. When dealers cannot find a counterparty, risk takers (sometimes referred to as speculators) are often willing to take on exposure to changes in the underlying price.",
+    "sectionPath": "Learning Outcome > 4.2. Exchange-Traded Derivative (ETD) Markets",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "eferred to as speculators) are often willing to take on exposure to changes in the underlying price.\n\nStandardization also leads to an efficient clearing and settlement process. Clearing is the exchange’s process of verifying the execution of a transaction, exchange of payments, and recording the participants. Settlement involves the payment of final amounts and/or delivery of securities or physical commodities between the counterparties based upon exchange rules. Derivative exchanges require collateral on deposit upon inception and during the life of a trade in order to minimize counterparty credit risk. This deposit is paid by each counterparty via a financial intermediary to the exchange, which then provides a guarantee against counterparty default. Finally, ETD markets have transparency, which means that full information on all transactions is disclosed to exchanges and national regulators.",
+    "sectionPath": "Learning Outcome > 4.2. Exchange-Traded Derivative (ETD) Markets",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "h means that full information on all transactions is disclosed to exchanges and national regulators.\n\nOTC and ETD markets differ in several ways. OTC derivatives offer greater flexibility and customization than ETD. However, OTC instruments have less transparency, usually involve more counterparty risk, and may be less liquid. ETD contracts are more standardized, have lower trading and transaction costs, and may be more liquid than those in OTC markets, but their greater transparency and reduced flexibility may be a disadvantage to some market participants. The structure of the ETD markets is shown in Exhibit 6.",
+    "sectionPath": "Learning Outcome > 4.2. Exchange-Traded Derivative (ETD) Markets",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "a disadvantage to some market participants. The structure of the ETD markets is shown in Exhibit 6.\n\n[Figure: Exhibit 6: Exchange-Traded Derivative Markets]\n [Figure: This shows the Exchange-Traded Derivative market with interrelationships between exchange or central counterparty, financial intermediaries and derivatives end user. Each financial intermediary is interconnected with derivatives end user.]",
+    "sectionPath": "Learning Outcome > 4.2. Exchange-Traded Derivative (ETD) Markets",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Following the 2008 global financial crisis, global regulatory authorities instituted a central clearing mandate for most OTC derivatives. This mandate requires that a central counterparty (CCP) assume the credit risk between derivative counterparties, one of which is typically a financial intermediary. CCPs provide clearing and settlement for most derivative contracts. Issuers and investors are able to maintain the flexibility and customization available in the OTC markets when facing a financial intermediary, while the management of credit risk, clearing, and settlement of transactions between financial intermediaries occurs in a way similar to ETD markets. This arrangement seeks to benefit from the transparency, standardization, and risk reduction features of ETD markets. However, the systemic credit risk transfer from financial intermediaries to CCPs also leads to centralization and concentration of risks. Proper safeguards must be in place to avoid excessive risk being held in CCPs.",
+    "sectionPath": "Learning Outcome > 4.3. Central Clearing",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ncentration of risks. Proper safeguards must be in place to avoid excessive risk being held in CCPs.\n\nExhibit 7 shows the central clearing process for interest rate swaps which also applies to other swaps and derivative instruments. Under central clearing, a derivatives trade is executed in Step 1 on a swap execution facility (SEF), a swap trading platform accessed by multiple dealers. The original SEF transaction details are shared with the CCP in Step 2, and the CCP replaces the existing trade in Step 3. This novation process substitutes the initial SEF contract with identical trades facing the CCP. The CCP serves as counterparty for both financial intermediaries, eliminating bilateral counterparty credit risk and providing clearing and settlement services.",
+    "sectionPath": "Learning Outcome > 4.3. Central Clearing",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ries, eliminating bilateral counterparty credit risk and providing clearing and settlement services.\n\n[Figure: Exhibit 7: Central Clearing for Interest Rate Swaps]\n\n[Figure: Step 1: Trade executed on an SEF]\n [Figure: A transaction of Swap Execution Facility between the financial intermediaries. It is the continuous process where financial intermediary on right follows swap execution facility which again is followed by financial intermediary and so on.] \n\n[Figure: Step 2: SEF trade information submitted to CCP]\n [Figure: Financial intermediaries on left and right pass information to Central counterparty, CCP in center. Arrows from financial intermediaries are directed toward central counterparty.  ]",
+    "sectionPath": "Learning Outcome > 4.3. Central Clearing",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "y, CCP in center. Arrows from financial intermediaries are directed toward central counterparty.  ]\n\n[Figure: Step 3: CCP replaces (novates) existing trade, acting as new\n                        counterparty to both financial intermediaries]\n [Figure: A flow diagram in which financial intermediaries on left and right are directed toward Swap execution facility and Central counterparty in the center. ]",
+    "sectionPath": "Learning Outcome > 4.3. Central Clearing",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "eft and right are directed toward Swap execution facility and Central counterparty in the center. ]\n\nExpand / Collapse Extended DescriptionThe diagram has financial intermediaries on left and right and Swap execution facility and central counterparty in the center. Financial intermediaries on right are directed toward Swap execution facility and Central counterparty in center that passes toward financial intermediary on the left. Left financial intermediary follows same process toward financial intermediary on right.",
+    "sectionPath": "Learning Outcome > 4.3. Central Clearing",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "In this section, we assess the most appropriate derivative markets for the scenarios presented in the previous lesson.",
+    "sectionPath": "Learning Outcome > 4.4. Investor Scenarios",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Hightest’s index option contract would most likely be traded on the ETD derivative market. The trade has a standard size, exercise price, and maturity date.",
+    "sectionPath": "Learning Outcome > 4.4. Investor Scenarios > 4.4.1. Scenario 1. Hightest Capital.",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "Esterr’s interest rate swap is likely to be traded in the OTC market. The swap contract terms are tailored to match the payment dates and remaining maturity of Esterr’s term loan. Esterr’s counterparty will be a financial intermediary that executes the offsetting hedge on an SEF and then novates the original SEF trade to face a CCP, which serves as the credit risk intermediary between dealers.\n\n[Figure: Question Set]\nDerivative Markets\n• Describe the risk transfer process in OTC derivative markets.\n\nSolution:\n\nOTC dealers, known as market makers, typically enter into offsetting transactions with one another to transfer the risk of derivative contracts entered with end users.\n\n• Identify which of the following derivative markets corresponds to the following characteristics.",
+    "sectionPath": "Learning Outcome > 4.4. Investor Scenarios > 4.4.2. Scenario 2. Esterr Inc.",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "• Identify which of the following derivative markets corresponds to the following characteristics.\n\n| A. ETD | 1. Standardized contracts |\n| --- | --- |\n| B. OTC | 2. Includes market makers |\n| C. Both ETD and OTC | 3. Greater confidentiality |\nSolution:\n\n• A—ETD markets use standardized contracts.\n\n• C—Both ETD and OTC markets use market makers.\n\n• B—OTC markets have greater privacy.\n\n• Determine the correct answers to fill in the blanks: ____________ involves the payment of final amounts and/or delivery of securities or physical commodities, while __________ is the process of verifying the execution of a transaction, exchange of payments, and recording the participants.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.4. Investor Scenarios > 4.4.2. Scenario 2. Esterr Inc.",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "ing the execution of a transaction, exchange of payments, and recording the participants.\n\nSolution:\n\nSettlement involves the payment of final amounts and/or delivery of securities or physical commodities, while clearing is the process of verifying the execution of a transaction, exchange of payments, and recording the participants.\n\n• Identify one potential risk concern about the central clearing of derivatives. \n\nSolution:\n\nThe central clearing mandate transfers the systemic risk of derivatives transactions from the counterparties, typically financial intermediaries, to the CCPs. One concern is the centralization and concentration of risks in CCPs. Careful oversight must occur to ensure that these risks are properly managed.\n\n• Describe the steps for clearing a credit default swap.",
+    "sectionPath": "Learning Outcome > 4.4. Investor Scenarios > 4.4.2. Scenario 2. Esterr Inc.",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  },
+  {
+    "text": "re that these risks are properly managed.\n\n• Describe the steps for clearing a credit default swap.\n\nSolution:\n\nThe counterparties are financial intermediaries that first execute the trade on an SEF (swap execution facility). Then, trade details are shared with a CCP; the novation process substitutes the original contract with another where the CCP steps into the trade and acts as the new counterparty for each original party. The CCP clears and settles the trade.",
+    "sectionPath": "Learning Outcome > 4.4. Investor Scenarios > 4.4.2. Scenario 2. Esterr Inc.",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2374",
+    "module_name": "Derivative Instrument and Derivative Market Features"
+  }
+]

@@ -1,0 +1,641 @@
+[
+  {
+    "text": "Prior lessons priced fixed-income instruments by discounting all future cash flows using a single interest rate, such as the yield-to-maturity or a market reference rate (MRR) plus a discount margin. The next three lessons relax this assumption by introducing the term structure of interest rates, or the fact that interest rates vary with time-to-maturity. The ideal data to use for term structure analysis are default-risk-free zero-coupon bonds, known as spot rates or the spot curve. Since these are generally not directly observable, various estimation techniques are used. The spot curve is used to derive two other important yield curves: the par curve and the forward curve. A par curve involves bond yields for hypothetical benchmark securities priced at par, while the forward curve involves rates for interest periods starting in the future. All three of these curves are fundamental to fixed-income analysis and other applications because they represent default-risk-free rates of return for time periods that start today and in the future. We show the pricing of bonds using these different rates and establish their relationships.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "future. We show the pricing of bonds using these different rates and establish their relationships.\n\nMost of the examples and exhibits used throughout the reading can be downloaded as a Microsoft Excel workbook. Each worksheet in the workbook is labeled with the corresponding example or exhibit number in the text.\n\n[Figure: Learning Module Overview]\n\n• Spot rates are market discount rates on default-risk-free zero-coupon bonds, sometimes referred to as zero rates. By using a sequence of spot rates in calculating bond prices, a no-arbitrage bond price is obtained.\n\n• A par rate is the market discount rate for a specific maturity that would result in a bond priced at par. A par rate is derived from the spot rates up to and including the maturity date.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "bond priced at par. A par rate is derived from the spot rates up to and including the maturity date.\n\n• Implied forward rates are calculated using spot rates and can be interpreted as an incremental, or marginal, return for extending the time-to-maturity for an additional time period. As such, they reflect a breakeven reinvestment rate.\n\n• Since par and forward rates can be derived from spot rates, the shape of the spot curve is closely related to the shape of the par and forward curves.\n\n• In upward-sloping term structures, par rates will be lower than their corresponding spot rates and forward rates will be greater than spot rates. In downward-sloping term structures, par rates will be greater than spot rates and forward rates will be lower than spot rates.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ructures, par rates will be greater than spot rates and forward rates will be lower than spot rates.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Calculate the price and yield-to-maturity (YTM) of a 1% coupon, three-year bond with par value of 100 given the following spot rates:\n\n| 1-year | 1.0% |\n| --- | --- |\n| 2-year | 1.5% |\n| 3-year | 2.0% |\nSolution:\n\nThe price is 97.135:\n\n $[(PV=(P M T)/((1 + Z_1)^1)+(P M T)/((1 + Z_2)^2)+⋯+(P M T + F V)/((1 + Z_N)^N)); (); (PV=(1)/((1 + 0.01)^1)+(1)/((1 + 0.015)^2)+(101)/((1 + 0.02)^3))]$ \n\nPV = 97.135\n\nThe YTM is 1.993%:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "(PV=(1)/((1 + 0.01)^1)+(1)/((1 + 0.015)^2)+(101)/((1 + 0.02)^3))]$ \n\nPV = 97.135\n\nThe YTM is 1.993%:\n\n $[(PV=(P M T)/((1 + r)^1)+(P M T)/((1 + r)^2)+⋯+(P M T + F V)/((1 + r)^N)); (); (97.135=(1)/((1 + r)^1)+(1)/((1 + r)^2)+(101)/((1 + r)^3))]$ \n\nr = 0.01993 = 1.993%\n\n• Define what a par rate represents in the context of bond pricing.\n\nSolution:\n\nThe par rate is the yield-to-maturity that makes the present value of a bond’s cash flows (i.e., its price) equal to its par or face value.\n\n• Calculate an implied one-year forward rate two years from now (i.e., 2y1y) given the following spot rates, assuming annual compounding: \n\n| 1-year | 1.0% |\n| --- | --- |\n| 2-year | 1.5% |\n| 3-year | 2.0% |\nSolution:\n\n(1 + ZA)A × (1 + IFRA,B – A)B − A = (1 + ZB)B.\n\n(1 + 0.01)1 × (1 + IFR2,1)2 = (1 + 0.02)3.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "olution:\n\n(1 + ZA)A × (1 + IFRA,B – A)B − A = (1 + ZB)B.\n\n(1 + 0.01)1 × (1 + IFR2,1)2 = (1 + 0.02)3.\n\nIFR2,1 = 2.50%.\n\n• Explain the economic meaning of the forward rate result calculated in Question 3. \n\nSolution:\n\nThe one-year forward rate two years from now (2y1y) of 3.01% implies that investors expect the one-year interest rate to be 3.01% at the end of two years. This reflects the rate at which reinvestment would yield the same results over a three-year horizon regardless of whether the investor initially bought a two-year bond versus a three-year bond.\n\n• Contrast spot and forward rates. \n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "lly bought a two-year bond versus a three-year bond.\n\n• Contrast spot and forward rates. \n\nSolution:\n\nSpot rates reflect borrowing and investing rates for funds immediately (or in the next few days) over the specified tenor, while forward rates reflect rates applicable to agreements to borrow or invest beginning on a future date for a specified tenor.\n\n• True or false: One-year forward rates are higher compared to their corresponding spot rates when the spot rate curve is downward sloping. \n\n• True\n\n• False\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "corresponding spot rates when the spot rate curve is downward sloping. \n\n• True\n\n• False\n\nSolution:\n\nFalse. When the spot curve is downward sloping, the one-year forward rate curve will lie below the spot rate curve. Declining spot rates for longer maturities imply that investors should expect lower rates of reinvestment in future years, and the forward curve reflects these expectations.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define spot rates and the spot curve, and calculate the price of a bond using spot rates",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "Suppose that the yield-to-maturity is higher on one bond compared to another bond. There are several possible reasons for the difference, including credit risk, different currencies, liquidity, tax differences, and the periodicity assumption used in the yield calculation. Credit risk and currency differences were demonstrated in earlier lessons where Romania’s (Ministry of Finance) 30-year euro-denominated bonds were issued at a 4.657% yield-to-maturity, a 411 bp spread over Federal Republic of Germany bonds. Another reason bonds may have different yields-to-maturity is that they have different times-to-maturity. This factor explaining the differences in yields is called the maturity structure of interest rates or term structure of interest rates.",
+    "sectionPath": "Learning Outcome > 2.1. Maturity Structure of Interest Rates",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "es in yields is called the maturity structure of interest rates or term structure of interest rates.\n\nTerm structure is best analyzed using bonds that have all the same properties other than time-to-maturity; that is, the bonds should be denominated in the same currency and have the same credit risk, liquidity, tax status, and periodicity assumption and they should have the same coupon rate so that they each have the same degree of coupon reinvestment risk. This ideal dataset would be yields-to-maturity on a series of default-risk-free zero-coupon bonds, known as spot rates, for a full range of maturities. Developed market sovereign bonds are typically used for this purpose, because they represent the lowest default risk among issuers in a given market. Collectively, this dataset is the government bond spot curve, sometimes called the zero or “strip” curve (because the coupon payments are “stripped” off the bonds).",
+    "sectionPath": "Learning Outcome > 2.1. Maturity Structure of Interest Rates",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "metimes called the zero or “strip” curve (because the coupon payments are “stripped” off the bonds).\n\nThe government bond spot curve is ideal for analyzing maturity structure because it best meets the “other things being equal” assumption. These government bonds presumably have the same currency, credit risk, liquidity, and tax status. Most importantly, as zero-coupon bonds, they have no coupon reinvestment risk. A government bond spot curve is illustrated in Exhibit 1 for maturities ranging from 1 to 30 years. The annual yields are stated on a semiannual bond basis, which facilitates comparison to coupon-bearing bonds that make semiannual payments, like corporate bonds in many markets.\n\n[Figure: Exhibit 1: Government Bond Spot (Zero) Curve]\n [Figure: images/CFA2439-R-s02-EXH1.png]",
+    "sectionPath": "Learning Outcome > 2.1. Maturity Structure of Interest Rates",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "s.\n\n[Figure: Exhibit 1: Government Bond Spot (Zero) Curve]\n [Figure: images/CFA2439-R-s02-EXH1.png]\n\nThe spot curve in Exhibit 1 is upward sloping and flattens for longer times-to-maturity, meaning that the longer-term government bonds have higher yields than the shorter-term bonds. This pattern is typical under normal market conditions. Sometimes, a spot curve is downward sloping in that shorter-term yields are higher than longer-term yields. Such downward-sloping spot curves are called inverted yield curves. Theories that attempt to explain the shape of the yield curve and its implications for future financial market conditions are covered later.",
+    "sectionPath": "Learning Outcome > 2.1. Maturity Structure of Interest Rates",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "pe of the yield curve and its implications for future financial market conditions are covered later.\n\nWhile a spot curve comprised of zero-coupon government bonds is ideal for analysis, there are several practical issues to contend with. First, most actively traded government bonds make coupon payments. These coupon bonds might not have the same liquidity and tax status. Older (“seasoned”) bonds tend to be less liquid than newly issued debt because they are owned by “buy-and-hold” institutional and retail investors. Governments issue new debt for regular times-to-maturity—for instance, 5-year and 10-year bonds. The current 6-year bond could be a 10-year bond that was issued four years ago. Also, because interest rates fluctuate, older bonds can be priced at a discount or premium to par value, which can lead to tax differences because some tax jurisdictions distinguish capital gains and losses from interest income.",
+    "sectionPath": "Learning Outcome > 2.1. Maturity Structure of Interest Rates",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ifferences because some tax jurisdictions distinguish capital gains and losses from interest income.\n\nIn practice, therefore, only the most recently issued and actively traded government bonds are used to build a yield curve. These bonds have similar liquidity, and because they are priced closer to par value, they have fewer tax effects. Additionally, because there are limited data for the full range of maturities, interpolation is used to complete the curve. Exhibit 2 illustrates a yield curve for a government that issues 2-year, 3-year, 5-year, 7-year, 10-year, and 30-year bonds that make semiannual coupon payments. Straight-line interpolation is used between those points on the yield curve.\n\n[Figure: Exhibit 2: Government Coupon Bond Yield Curve]\n [Figure: images/CFA2439-R-s02-EXH2.png]",
+    "sectionPath": "Learning Outcome > 2.1. Maturity Structure of Interest Rates",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": ".\n\n[Figure: Exhibit 2: Government Coupon Bond Yield Curve]\n [Figure: images/CFA2439-R-s02-EXH2.png]\n\nExhibit 2 also includes yields for short-term government securities having 1 month, 3 months, 6 months, and 12 months to maturity. Although these money market instruments are issued and traded on a discount rate basis, they are converted to bond equivalent yields (i.e., add-on rates with a 365-day year). All bonds on the yield curve should also be converted to the same periodicity in order to facilitate comparisons across times-to-maturity. Conversion from discount rates to bond equivalent yields and across periodicities was demonstrated in prior lessons.",
+    "sectionPath": "Learning Outcome > 2.1. Maturity Structure of Interest Rates",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "Since interest rates vary by maturity and have a term structure, we can price bonds using a sequence of discount rates that correspond to the cash flow dates. One such sequence, representing default-risk-free rates, is the spot curve. Bond prices determined using spot rates establish “no-arbitrage” prices; if a bond’s price differs from its no-arbitrage value, an arbitrage opportunity exists in the absence of transaction costs.\n\nSuppose that the one-year spot rate is 2%, the two-year spot rate is 3%, and the three-year spot rate is 4%. Then, the price of a three-year bond that makes a 5% annual coupon payment is 102.960:\n\n $(5)/((1.02)^1) + (5)/((1.03)^2) + (105)/((1.04)^3) =$ \n\n4.902 + 4.713 + 93.345 = 102.960.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "02.960:\n\n $(5)/((1.02)^1) + (5)/((1.03)^2) + (105)/((1.04)^3) =$ \n\n4.902 + 4.713 + 93.345 = 102.960.\n\nThis three-year bond is priced at a premium, so its yield-to-maturity must be less than its 5% coupon rate. Using the basic bond pricing formula, the yield-to-maturity is 3.935%:\n\n $102.960 = (5)/((1 + r)^1) + (5)/((1 + r)^2) + (105)/((1 + r)^3) ; r = 0.03935.$ \n\nIf the cash flows are discounted using the yield-to-maturity, the same price is obtained:\n\n $(5)/((1.03935)^1) + (5)/((1.03935)^2) + (105)/((1.03935)^3) =$ \n\n4.811 + 4.629 + 93.520 = 102.960.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "$(5)/((1.03935)^1) + (5)/((1.03935)^2) + (105)/((1.03935)^3) =$ \n\n4.811 + 4.629 + 93.520 = 102.960.\n\nNotice that the present values of the individual cash flows discounted using spot rates differ from those discounted using the yield-to-maturity. The present value of the first coupon payment is 4.902 when discounted at 2%, but it is 4.811 when discounted at 3.935%. The present value of the final cash flow, which includes the redemption of principal, is 93.345 at 4% and 93.520 at 3.935%. Nevertheless, the sum of the present values using either approach is 102.960.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "and 93.520 at 3.935%. Nevertheless, the sum of the present values using either approach is 102.960.\n\nEquation 1 is a general formula for calculating a bond price given the sequence of spot rates. Note that for pricing a bond with a different risk profile than the spot curve (such as credit risk, as for corporate bonds, for example), a spread would have to be added to the spot rates.\n\nEquation 1 \n\n $P V = (P M T)/((1 + Z_1)^1) + (P M T)/((1 + Z_2)^2) + ⋯ + (P M T + F V)/((1 + Z_N)^N) ,$ \n\nwhere\n\nZ1 is the spot rate, or zero-coupon yield or zero rate, for period 1\n\nZ2 is the spot rate, or zero-coupon yield or zero rate, for period 2\n\nZN is the spot rate, or zero-coupon yield or zero rate, for period N",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "eld or zero rate, for period 2\n\nZN is the spot rate, or zero-coupon yield or zero rate, for period N\n\nWe’ll use spot rates on Canadian and Australian government bonds to demonstrate bond pricing with spot rates.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "spot rates on Canadian and Australian government bonds to demonstrate bond pricing with spot rates.\n\n[Figure: Exhibit 3: Government Bond Spot Rates: Canada and Australia]\n [Figure: The graph portrays a comparison of spot rates in percent between Canada and Australia over varying years until maturity. The horizontal x-axis represents the time remaining until maturity, while the vertical y-axis indicates the spot rates.] Expand / Collapse Extended DescriptionTwo distinct lines illustrate the trend for each country. The line representing Canada consistently remains above the line representing Australia up to the 10-year mark. Beyond this point, the scenario changes. Following the 10-year mark, the line for Australia rises above the line for Canada, indicating a shift in spot rates favoring Australia.\n| Maturity (Years) | 1 | 2 | 3 | 4 | 5 | 7 | 10 | 20 | 30 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Canada | 0.31% | 0.57% | 0.80% | 0.96% | 1.11% | 1.30% | 1.58% | 1.98% | 2.06% |\n| Australia | 0.03% | 0.07% | 0.30% | 0.59% | 0.81% | 1.17% | 1.52% | 2.35% | 2.47% |",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": ".98% | 2.06% |\n| Australia | 0.03% | 0.07% | 0.30% | 0.59% | 0.81% | 1.17% | 1.52% | 2.35% | 2.47% |\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "• Calculate the price (per 100 par value) of a five-year Canadian government bond with a 1.00% coupon given the spot rates shown in Exhibit 3.\n\nSolution:\n\n99.50. To calculate the price of the bond, we use Equation 1 and the spot rates provided for each cash flow.\n\n $[(PV=(P M T)/((1 + Z_1)^1)+(P M T)/((1 + Z_2)^2)+⋯+(P M T + F V)/((1 + Z_N)^N).); (); (PV=(1)/((1 + 0.0031)^1)+(1)/((1 + 0.0057)^2)+(1)/((1 + 0.0080)^3)+(1)/((1 + 0.0096)^4)+(101)/((1 + 0.0111)^5).)]$ \n\nPV = 99.50.\n\n• Calculate the price (per 100 par value) of a five-year Australian government bond with a 0.80% coupon given the spot rates shown in Exhibit 3.\n\nSolution:\n\n99.99. To calculate the price of the bond, we use Equation 1 and the spot rates provided for each cash flow.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates > Bond Prices and Yields-to-Maturity Based on Spot Rates",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "o calculate the price of the bond, we use Equation 1 and the spot rates provided for each cash flow.\n\n $[(PV=(P M T)/((1 + Z_1)^1)+(P M T)/((1 + Z_2)^2)+⋯+(P M T + F V)/((1 + Z_N)^N).); (); (PV=(0.80)/((1 + 0.0003)^1)+(0.80)/((1 + 0.0007)^2)+(0.80)/((1 + 0.0030)^3)+(0.80)/((1 + 0.0059)^4)+(100.80)/((1 + 0.0081)^5).)]$ \n\nPV = 99.99\n\n• Calculate the YTM of the five-year Canadian government bond, using the price obtained in Question 1.\n\nSolution:\n\n1.104%. Instead of solving for the price, we use Equation 1 to solve for the YTM, the IRR that equates the price computed in Question 1 with the present value of future cash flows. In Microsoft Excel or Google Sheets, the RATE or IRR function can be used to solve for r.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates > Bond Prices and Yields-to-Maturity Based on Spot Rates",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ash flows. In Microsoft Excel or Google Sheets, the RATE or IRR function can be used to solve for r.\n\n $[(PV=(P M T)/((1 + r)^1)+(P M T)/((1 + r)^2)+⋯+(P M T + F V)/((1 + r)^N)); (); (99.50=(1)/((1 + r)^1)+(1)/((1 + r)^2)+(1)/((1 + r)^3)+(1)/((1 + r)^4)+(101)/((1 + r)^5))]$ =\n\nr = 0.011036 = 1.104%\n\nNotice that the yield of the coupon bond is slightly below the five-year spot rate.\n\n[Figure: Question Set]\n\n• True or false: In practice, a spot curve is created by calculating the yields-to-maturity on recently issued coupon-paying government bonds of varying maturities.\n\n• True\n\n• False\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates > Bond Prices and Yields-to-Maturity Based on Spot Rates",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "on recently issued coupon-paying government bonds of varying maturities.\n\n• True\n\n• False\n\nSolution:\n\nTrue. While zero-coupon government risk-free bonds would be preferable, in practice, the spot curve is created using yields on recently issued coupon-paying government bonds and linear interpolation. These bonds best satisfy the conditions for term structure analysis.\n\n• Determine the missing word in the following sentence: Because there are usually limited data to calculate yields for the full range of maturities, it is usually necessary to __________ between observed yields to complete curve data.\n\nSolution:\n\nBecause there are usually limited data to calculate yields for the full range of maturities, it is usually necessary to interpolate between observed yields to complete curve data.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates > Bond Prices and Yields-to-Maturity Based on Spot Rates",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "f maturities, it is usually necessary to interpolate between observed yields to complete curve data.\n\n• Calculate the price and yield-to-maturity of a 2.5% coupon, five-year bond given the following spot rates. Assume annual compounding. \n\n| 1-year | 3.000% |\n| --- | --- |\n| 2-year | 2.800% |\n| 3-year | 2.600% |\n| 4-year | 2.400% |\n| 5-year | 2.200% |\nSolution:\n\nThe price is 101.314.\n\n $[(PV=(P M T)/((1 + Z_1)^1)+(P M T)/((1 + Z_2)^2)+⋯+(P M T + F V)/((1 + Z_N)^N).); (); (PV=(2.50)/((1 + 0.03)^1)+(2.50)/((1 + 0.028)^2)+(2.50)/((1 + 0.026)^3)+(2.50)/((1 + 0.024)^4)+(102.50)/((1 + 0.022)^5).)]$ \n\nPV = 101.34\n\nThe YTM is 2.22%.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates > Bond Prices and Yields-to-Maturity Based on Spot Rates",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "((1 + 0.026)^3)+(2.50)/((1 + 0.024)^4)+(102.50)/((1 + 0.022)^5).)]$ \n\nPV = 101.34\n\nThe YTM is 2.22%.\n\n $[(PV=(P M T)/((1 + r)^1)+(P M T)/((1 + r)^2)+⋯+(P M T + F V)/((1 + r)^N)); (); (101.34=(2.50)/((1 + r)^1)+(2.50)/((1 + r)^2)+(2.50)/((1 + r)^3)+(2.50)/((1 + r)^4)+(102.50)/((1 + r)^5))]$ \n\nr = 0.022195 = 2.22%\n\n• Suppose we observed the following term structure for Canadian government bonds. Calculate the price of a 0.50% coupon, three-year Canadian government bond. \n\n| Maturity | Yield-to-maturity |\n| --- | --- |\n| 1-Year | 1.1000% |\n| 2-Year | 0.9500% |\n| 3-Year | 0.7951% |\n| 4-Year | 0.5700% |\n| 5-Year | 0.3100% |\nSolution:\n\nThe price is 99.126.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates > Bond Prices and Yields-to-Maturity Based on Spot Rates",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "00% |\n| 3-Year | 0.7951% |\n| 4-Year | 0.5700% |\n| 5-Year | 0.3100% |\nSolution:\n\nThe price is 99.126.\n\n $[(PV=(P M T)/((1 + Z_1)^1)+(P M T)/((1 + Z_2)^2)+⋯+(P M T + F V)/((1 + Z_N)^N).); (); (PV=(0.50)/((1 + 0.011)^1)+(0.50)/((1 + 0.095)^2)+(100.50)/((1 + 0.007951)^3))]$ \n\nPV = 99.126\n\n• Example 1 includes a question for a 0.50% coupon, three-year Canadian government bond, in which the bond’s price is the same as the 99.126 price in Question 4 above. Contrast the Canadian spot curves in Example 1 and Question 4 and explain why these two different yield curves produced the same pricing result. \n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates > Bond Prices and Yields-to-Maturity Based on Spot Rates",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ion 4 and explain why these two different yield curves produced the same pricing result. \n\nSolution:\n\nExample 1 has an upward-sloping term structure, while in Question 4, the term structure is downward sloping. An important similarity is that, despite the vast difference in starting points (i.e., the one-year spot rates) between the two examples, the three-year spot rates are similar. In Example 1, the three-year rate is 0.7977%, and the three-year rate in Question 4 is 0.7951%. As a result of the similarity of the spot rates in the upward- and downward-sloping term structure examples, it is possible to exhibit the same price (and YTM) in upward- and downward-sloping term structure environments.",
+    "sectionPath": "Learning Outcome > 2.2. Bond Pricing Using Spot Rates > Bond Prices and Yields-to-Maturity Based on Spot Rates",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define par and forward rates, and calculate par rates, forward rates from spot rates, spot rates from forward rates, and the price of a bond using forward rates",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "An important use of spot rates is determining par rates. A par rate is a yield-to-maturity that makes the present value of a bond’s cash flows equal to par (100% of face value). Par rates derived for hypothetical government bonds with different times-to-maturity are commonly used for term structure analysis because they control for tax, trading, and other potential distortions associated with actual bonds priced at either a discount or premium. The widely cited US Treasury yield curve published each day by the US Department of the Treasury, for example, is composed of par rates. The most recently issued or on-the-run government securities introduced in an earlier lesson, however, are actual bonds whose yields-to-maturity are close to but not equal to par rates.",
+    "sectionPath": "Learning Outcome > 3.1. Par Rates from Spot Rates",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "lesson, however, are actual bonds whose yields-to-maturity are close to but not equal to par rates.\n\nOn a coupon payment date, the following equation can be used to calculate a par rate by solving for PMT given a sequence of spot rates Z1, Z2, . . . , Zn. Between coupon dates, we set the flat price, rather than the full price, equal to 100.\n\nEquation 2 \n\n $100 = (P M T)/((1 + z_1)^1) + (P M T)/((1 + z_2)^2) + ⋯ + (P M T + 100)/((1 + z_N)^N) .$ \n\nThis equation is very similar to Equation 1, except PV = FV = 100. Recall that for a bond to trade at par, its coupon rate and yield-to-maturity must be equal. So, by solving for PMT, we also solve for the yield-to-maturity for the bond to trade at par. This single rate, divided by 100, is the par rate per period.",
+    "sectionPath": "Learning Outcome > 3.1. Par Rates from Spot Rates",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "maturity for the bond to trade at par. This single rate, divided by 100, is the par rate per period.\n\nAn example illustrates the calculation of par rates given spot rates. Suppose the current one-, two-, three-, and four- year spot rates on government bonds are 5.263%, 5.616%, 6.359%, and 7.008%, respectively. These are effective annual rates.\n\nThe one-year par rate is 5.263%:\n\n $100 = (P M T + 100)/((1.05263)^1) ; P M T = 5.263.$ \n\nThe two-year par rate is 5.606%.\n\n $100 = (P M T)/((1.05263)^1) + (P M T + 100)/((1.05616)^2) ; P M T = 5.606.$ \n\nThe three-year and four-year par rates are 6.306% and 6.899%, respectively.\n\n $100 = (P M T)/((1.05263)^1) + (P M T)/((1.05616)^2) + (P M T + 100)/((1.06359)^3) ; P M T = 6.306.$",
+    "sectionPath": "Learning Outcome > 3.1. Par Rates from Spot Rates",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "100 = (P M T)/((1.05263)^1) + (P M T)/((1.05616)^2) + (P M T + 100)/((1.06359)^3) ; P M T = 6.306.$\n\n $100 = (P M T)/((1.05263)^1) + (P M T)/((1.05616)^2) + (P M T)/((1.06359)^3) + (P M T + 100)/((1.07008)^4) ; P M T = 6.899.$ \n\nWe can confirm that these are the par rates through the pricing formula. Using these par rates as the coupon and yield-to-maturity, the price of the two-year bond is 100:\n\n5.606/(1.05606)1 + 105.606/(1.05606)2 = 100.\n\nLikewise, the price of the four-year bond is also 100:\n\n6.899/(1.06899)1 + 6.899/(1.06899)2 + 6.899/(1.06899)3 + 106.899/(1.06899)4 = 100.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 3.1. Par Rates from Spot Rates",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "The par rate for a bond may be calculated from the set of spot rates reflecting maturities up to and including the maturity of the desired par rate. Using the spot rate data shown in Exhibit 1, calculate the par rate for a three-year Canadian government bond. In this example (and subsequent examples), annual payments and compounding are assumed.\n\nSolution:\n\nUse Equation 2 to solve for PMT, as follows:\n\n $[(100=(P M T)/((1 + z_1)^1)+(P M T)/((1 + z_2)^2)+⋯+(P M T + 100)/((1 + z_N)^N).); (); (100=(P M T)/((1 + 0.003117)^1)+(P M T)/((1 + 0.00568)^2)+(P M T + 100)/((1 + 0.007977)^3).)]$ \n\nWe can factor out PMT and then solve for it:\n\n $100 = P M T × ( (1)/((1 + 0.003117)^1) + (1)/((1 + 0.00568)^2) + (1)/((1 + 0.007977)^3) ) + (100)/((1 + 0.007977)^3) .$ \n\nPMT = 0.7952.",
+    "sectionPath": "Learning Outcome > 3.1. Par Rates from Spot Rates > Bond Prices and Yields-to-Maturity Based on Par Rates",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "^1) + (1)/((1 + 0.00568)^2) + (1)/((1 + 0.007977)^3) ) + (100)/((1 + 0.007977)^3) .$ \n\nPMT = 0.7952.\n\nTo convert the coupon payment to a par rate per period, we divide by 100 (i.e., 0.7952/100). Thus, the par rate equals 0.7952%.",
+    "sectionPath": "Learning Outcome > 3.1. Par Rates from Spot Rates > Bond Prices and Yields-to-Maturity Based on Par Rates",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "Spot rates can also be used to calculate implied forward rates (also known as forward yields), which are breakeven reinvestment rates. They link the return on an investment in a shorter-term zero-coupon bond to the return on an investment in a longer-term zero-coupon bond.\n\nSuppose that the yields-to-maturity on three-year and four-year zero-coupon bonds are 3.65% and 4.18%, respectively. An analyst would like to know how much extra return is implied by these rates for investing for four rather than three years (i.e., an incremental year). This would be the implied one-year forward yield three years into the future, depicted in Exhibit 4.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Rates from Spot Rates",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "This would be the implied one-year forward yield three years into the future, depicted in Exhibit 4.\n\n[Figure: Exhibit 4: The One-Year Implied Rate, Three Years from Today]\n [Figure: Time from t = 0, to t = 3 then t = 4. At 3-year zero, Z sub A = 3.65%. Implied forward rate = 3y1y. t = 0,  At 4-year zero. Z sub B = 4.18%.] \n\nThe most common market practice is to name this forward rate the “3y1y,” pronounced “three-year into one-year rate,” or simply “3’s, 1’s.” The first number refers to the length of the forward period in years from today, and the second number refers to the tenor of the underlying bond, or its remaining time-to-maturity. In the money market, the forward rate is usually expressed in months.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Rates from Spot Rates",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ts remaining time-to-maturity. In the money market, the forward rate is usually expressed in months.\n\nIf the investor’s view on future bond yields is that the one-year yield in three years’ time is likely to be lower than the 3y1y, it might be better to simply invest in the four-year zero-coupon bond. However, if the investor’s view is that the one-year yield will be more than the implied forward rate, the investor might prefer the three-year bond and then reinvest at the expected higher rate for an additional one year. That explains why an implied forward rate is the breakeven reinvestment rate.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Rates from Spot Rates",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "n additional one year. That explains why an implied forward rate is the breakeven reinvestment rate.\n\nEquation 3 is a general formula for the implied forward rate, IFRA,B–A, for a security begins at t = A and matures at t = B (tenor B – A). To solve for it, we need the spot rate, zA, and the longer-term spot rate, zB. This is illustrated in Exhibit 5.\n\nEquation 3 \n\n(1 + ZA)A × (1 + IFRA,B – A)B – A= (1 + ZB)B.\n\n[Figure: Exhibit 5: Implied Forward Rates]\n [Figure: Time from t = 0, to t = A to t = B. At shorter-term bond A, Z sub A until Z sub B. Implied forward rate, IFR A, B minus A. Longer-term bond B. Z sub B from t = 0 until t = B.   ]",
+    "sectionPath": "Learning Outcome > 3.2. Forward Rates from Spot Rates",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "B. Implied forward rate, IFR A, B minus A. Longer-term bond B. Z sub B from t = 0 until t = B.   ]\n\nUsing Equation 3, let’s solve for the 3y1y since we know that the yields-to-maturity on three-year and four-year zero-coupon bonds are 3.65% and 4.18%, respectively:\n\n(1 + ZA)A × (1 + IFRA,B – A)B – A= (1 + ZB)B.\n\n(1 + 0.0365)3 × (1 + IFR3,1)1 = (1 + 0.0418)4.\n\nIFR3,1 = 0.057863 = 5.79%\n\nThe “3y1y” implied forward yield is 5.79%. If the investor believes that the one-year yield will be higher than that in three years, she should invest in the three-year bond rather than the four-year bond (and vice versa).\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.2. Forward Rates from Spot Rates",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "Let’s return to the spot rates shown in Exhibit 1. In the following example, we will assume annual compounding (i.e., periodicity of 1). Calculate the 2y1y implied forward rate on Canadian government bonds.\n\nSolution:\n\nTo calculate the 2y1y implied forward rate, we recognize that we are estimating the one-year rate at a point two years from Time 0. Therefore, A = 2, B = 3, ZA is the two-year spot rate, and ZB is the three-year spot rate:\n\n(1 + ZA)A × (1 + IFRA,B – A)B – A = (1 + ZB)B.\n\n(1 + 0.0188) × (1 + 0.0277) = (1 + Z2)2.\n\nIFR2,1 = 0.0126.\n\nThus, the implied forward rate for a one-year bond two years from now is 1.26%.",
+    "sectionPath": "Learning Outcome > 3.2. Forward Rates from Spot Rates > Deriving Forward Rates from Spot Rates",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "While forward rates can be calculated from spot rates, spot rates can also be calculated from forward rates, and either can be used for pricing because they are interconnected. An example will illustrate this process.\n\nSuppose the current sequence of one-year rates today and the one-year rate one, two, and three years from now are as follows:\n\n| Time Period | Forward Rate |\n| --- | --- |\n| 0y1y | 1.88% |\n| 1y1y | 2.77% |\n| 2y1y | 3.54% |\n| 3y1y | 4.12% |\nThese are annual rates stated for a periodicity of 1. They are effective annual rates. The first rate, the 0y1y, is the one-year spot rate. The others are one-year forward rates. Spot rates can be calculated using Equation 3. The two-year implied spot rate is 2.324%:\n\n(1 + ZA)A × (1 + IFRA,B – A)B – A= (1 + ZB)B.",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "Equation 3. The two-year implied spot rate is 2.324%:\n\n(1 + ZA)A × (1 + IFRA,B – A)B – A= (1 + ZB)B.\n\n(1 + 0.0188)2 × (1 + 0.0277)1 = (1 + Z2)3.\n\nZ2 = 0.023240 = 2.324%\n\nNotice how the product of the 0y1y and 1y1y is the two-year spot rate. This property holds in general, because the spot curve can be calculated by taking the geometric average of the forward rates. This is evident if we solve for the implied three- and four-year spot rates. Using Equation 3, we can use the implied two-year spot rate we just found to solve for the three-year spot rate:\n\n(1 + ZA)A × (1 + IFRA,B – A)B – A= (1 + ZB)B.\n\n(1 + 0.023240)2 × (1 + 0.0277)1 = (1 + Z3)3.\n\nZ3 = 0.027278 = 2.73%",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "+ IFRA,B – A)B – A= (1 + ZB)B.\n\n(1 + 0.023240)2 × (1 + 0.0277)1 = (1 + Z3)3.\n\nZ3 = 0.027278 = 2.73%\n\nOr since the two-year spot rate is the product of the 0y1y and 1y1y rates, we can simply multiply across the forward curve for three- and four-year spot rates:\n\n(1.0188 × 1.0277 × 1.0354) = (1+ Z3)3; Z3 = 0.27278\n\n(1.0188 × 1.0277 × 1.0354 × 1.0412) = (1 + Z4)4; Z4 = 0.030741\n\nSuppose that an analyst needs to value a four-year 3.75% annual coupon payment bond that has the same risks as the bonds used to obtain the forward curve. Using the implied spot rates, the value of the bond is 102.637 per 100 of par value.\n\n $(3.75)/((1.0188)^1) + (3.75)/((1.023240)^2) + (3.75)/((1.027278)^3) + (103.75)/((1.030741)^4) = 102.637.$ \n\nThe bond also can be valued using the forward rates as follows:",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "103.75)/((1.030741)^4) = 102.637.$ \n\nThe bond also can be valued using the forward rates as follows:\n\n $[((3.75)/((1.0188))+(3.75)/((1.0188 × 1.0277))+(3.75)/((1.0188 × 1.0277 × 1.0354))); (+(103.75)/((1.0188 × 1.0277 × 1.0354 × 1.0412))=102.637.)]$ \n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "Suppose we have the following forward rates for Canadian government bonds:\n\n| Forward tenor | Rates |\n| --- | --- |\n| 0y1y | 0.3117% |\n| 1y1y | 0.8250% |\n| 2y1y | 1.2587% |\n| 1y2y | 1.0416% |\n\n• Calculate a three-year spot rate on Canadian government bonds using the forward rate information.\n\nSolution:\n\nThe three-year spot rate is calculated using three of the one-year forward rates above: the 0y1y, 1y1y, and 2y1y.\n\n(1.003117 × 1.008250 × 1.012587) = (1 + z3)3.\n\nz3 = 0.7977%.\n\n• Calculate the value of a three-year Canadian government bond paying a 0.50% coupon using forward rates. \n\nSolution:\n\n $P V = (0.5)/(1.003117) + (0.5)/(( 1.003117 × 1.008250 )) + (100.50)/(( 1.003117 × 1.008250 × 1.0012587 ))$ \n\nPV = 99.126",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates > Deriving Spot Rates from Forward Rates and Pricing Bonds Using Forward Rates",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "7) + (0.5)/(( 1.003117 × 1.008250 )) + (100.50)/(( 1.003117 × 1.008250 × 1.0012587 ))$ \n\nPV = 99.126\n\nThis example corresponds to Question 4 in the earlier Lesson Question Set. A review of the solution to that problem indicates that we have shown that the value of the three-year 0.50% coupon Canadian government bond is equal to 99.126 regardless of whether we use spot rates or forward rates.\n\n[Figure: Question Set]\n\n• Contrast a par rate and a yield-to-maturity.\n\nSolution:\n\nA par rate is the YTM and coupon rate assuming a bond is priced at par value and cash flows are discounted using spot rates, while the yield-to-maturity is the internal rate of return on a bond’s cash flows using a bond’s current price.",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates > Deriving Spot Rates from Forward Rates and Pricing Bonds Using Forward Rates",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ield-to-maturity is the internal rate of return on a bond’s cash flows using a bond’s current price.\n\n• Calculate a three-year par rate given the following spot rates. Assume annual compounding:\n\n| 1-year | 3.0000% |\n| --- | --- |\n| 2-year | 2.8000% |\n| 3-year | 2.6000% |\nSolution:\n\n2.607%.\n\n $[(100=(P M T)/(( 1 + z_1 )^1)+(P M T)/(( 1 + z_2 )^2)+...+(P M T + 100)/(( 1 + z_N )^N)); (); (100=(P M T)/(( 1 + 0.03 )^1)+(P M T)/(( 1 + 0.028 )^2)+(P M T)/(( 1 + 0.026 )^3)+(P M T + 100)/(( 1 + 0.026 )^3)); (); (100=PMT×((1)/(( 1 + 0.03 )^1)+(1)/(( 1 + 0.028 )^2)+(1)/(( 1 + 0.026 )^3))+(100)/(( 1 + 0.026 )^3))]$ \n\nPMT = 2.607%\n\n• Match the implied forward rate to the spot rates necessary to calculate it.",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates > Deriving Spot Rates from Forward Rates and Pricing Bonds Using Forward Rates",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "^3))]$ \n\nPMT = 2.607%\n\n• Match the implied forward rate to the spot rates necessary to calculate it.\n\n| 1. 1y2y | A. Three-year and two-year spot rates |\n| --- | --- |\n| 2. 3y2y | B. Three-year and one-year spot rates |\n| 3. 2y1y | C. Five-year and three-year spot rates |\nSolution:\n\n1. B. The 1y2y is a two-year forward rate in one year. Thus, we start with the three-year spot rate and use the one-year spot rate to find an implied two-year forward rate.\n\n2. C. The 3y2y is a two-year forward rate in three years. Thus, we start with the five-year spot rate and use the three-year spot rate to find an implied two-year forward rate.",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates > Deriving Spot Rates from Forward Rates and Pricing Bonds Using Forward Rates",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "h the five-year spot rate and use the three-year spot rate to find an implied two-year forward rate.\n\n3. A. The 2y1y is a one-year forward rate in two years. Thus, we start with the three-year spot rate and use the two-year spot rate to find an implied one-year forward rate.\n\n• Determine the missing words in the following sentence: An implied forward rate represents a ____________ reinvestment rate such that no arbitrage opportunities exist between spot and forward rates.\n\nSolution:\n\nAn implied forward rate represents a breakeven reinvestment rate such that no arbitrage opportunities exist between spot and forward rates.\n\n• Calculate the implied forward rate 2y3y given the following spot rates. Assume annual compounding.",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates > Deriving Spot Rates from Forward Rates and Pricing Bonds Using Forward Rates",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "Calculate the implied forward rate 2y3y given the following spot rates. Assume annual compounding.\n\n| Tenor | Spot Rate |\n| --- | --- |\n| 1-year | 2.0% |\n| 2-year | 2.3% |\n| 3-year | 2.5% |\n| 4-year | 2.6% |\n| 5-year | 2.4% |\nSolution:\n\n2.467%.\n\n(1 + ZA)A × (1 + IFRA,B – A)B – A = (1 + ZB)B\n\n(1 + 0.023)2 × (1 + IFR2,3)3 = (1 + 0.024)5\n\nZ3= 2.467%\n\n• Calculate the price of a 2% coupon bond with 100 par value maturing in three years given the following forward rates, and demonstrate that this price is equivalent regardless of whether spot rates or forward rates are used as discount rates. Assume annual compounding and the following forward rates. \n\n| Tenor | Forward Rate |\n| --- | --- |\n| 0y1y | 1.5% |\n| 1y1y | 2.5% |\n| 2y1y | 3.5% |\nSolution:\n\nThe price is 98.619.\n\nForward rate approach:",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates > Deriving Spot Rates from Forward Rates and Pricing Bonds Using Forward Rates",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "y1y | 1.5% |\n| 1y1y | 2.5% |\n| 2y1y | 3.5% |\nSolution:\n\nThe price is 98.619.\n\nForward rate approach:\n\n $P V = (2)/((1.015)) + (2)/((1.015 × 1.025)) + (102)/((1.015 × 1.025 × 1.035)) .$ \n\nPV = 98.6190.\n\nThe implied one-, two-, and three-year spot rates are as follows:\n\nOne-year = 1.5%.\n\nTwo-year = (1.015 × 1.025)(1/2) – 1 = 1.999%.\n\nThree-year = (1.015 × 1.025 × 1.035)(1/3) – 1 = 2.4967%.\n\nUsing the spot prices to price the bond gives the following:\n\n $P V = (2)/((1.015)^1) + (2)/((1.01999)^2) + (102)/((1.024967)^3) .$ \n\nPV = 98.6190.\n\n• Demonstrate how an investor with a five-year investment horizon would optimally decide between the two following strategies: \n\n• Buy a three-year government bond at the 3% spot rate, and then reinvest for two years at the expected future two-year rate.",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates > Deriving Spot Rates from Forward Rates and Pricing Bonds Using Forward Rates",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ment bond at the 3% spot rate, and then reinvest for two years at the expected future two-year rate.\n\n• Buy a five-year government bond at the 4% spot rate.\n\nSolution:\n\nCalculate the implied two-year forward rate in three years:\n\n(1 + ZA)A × (1 + IFRA,B – A)B – A = (1 + ZB)B.\n\n(1 + 0.03)3 × (1 + IFR3,2)2 = (1 + 0.04)5.\n\nIFR3,2 = 5.52%\n\nIf the investor believes that the two-year rate in three years will be greater than 5.52%, then the better strategy is to buy the three-year government bond and reinvest at a higher rate. If the investor believes that the two-year rate in three years will be less than 5.52%, then the five-year bond should be purchased. The implied forward rate represents the breakeven reinvestment rate.",
+    "sectionPath": "Learning Outcome > 3.3. Spot Rates from Forward Rates and Bond Pricing with Forward Rates > Deriving Spot Rates from Forward Rates and Pricing Bonds Using Forward Rates",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare the spot curve, par curve, and forward curve\nBecause spot, par, and forward rates are interconnected, so are the shapes of the spot, par, and forward curves. This analysis is best illustrated through an example. In an earlier lesson, we used spot rates to compute par rates and forward rates for Canadian and Australian government bonds. We can use these rates to build yield curves across a range of maturities.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "[Figure: A. Spot, Par, and Forward Curves: Canadian Government Bonds]\n [Figure: Spot, par and forward curves depicted for Canadian government bonds. Spot and par curves are identical, with positive slopes all along. Forward curve is not uniform in shape and is higher than the other two. ] \n\n[Figure: B. Spot, Par, and Forward Curves: Australian Government Bonds]\n [Figure: Spot, par and forward curves depicted for Australian government bonds. Spot and par curves are identical with slight difference at longer maturities and have positive slopes all along. Forward curve is higher than the other two.] \n\nWe can make the following general observations:\n\n• The spot rates are positive, and the spot curve is upward sloping.",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ollowing general observations:\n\n• The spot rates are positive, and the spot curve is upward sloping.\n\n• The spot and par curves are nearly identical; the par rates are slightly lower than the spot rates, and the (slight) difference between the spot and par curves is greater at longer maturities.\n\n• Forward rates are greater than the spot and par rates.",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ar curves is greater at longer maturities.\n\n• Forward rates are greater than the spot and par rates.\n\nThese observations stem from general relationships between the shapes of the curves. If the spot curve is upward sloping, par rates will be near—but below—spot rates, particularly at the long end of the curve. This is because the low short-term spot rates result in higher bond prices, particularly for longer-term bonds, which results in low par rates when we do the calculation that assumes the price is 100% of par. Forward rates being above spot rates, if the spot curve is upward sloping, follows from the prior lesson, which established forward rates as incremental rates of return.",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ping, follows from the prior lesson, which established forward rates as incremental rates of return.\n\nExhibit 6 shows the spot, par, and forward curves if the spot curve is flat, assumed to be 2.50% for all maturities. When the spot rate is constant across all maturities, the par and forward rates will equate to the spot rate across all maturities as well. In short, a flat spot rate curve reflects no expectations of changes in future interest rates; thus forward rates equal spot rates. In this particular example, government bonds would pay a 2.5% coupon rate, and the bonds would be priced at par value (thus, the par rate is also 2.5%).",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ay a 2.5% coupon rate, and the bonds would be priced at par value (thus, the par rate is also 2.5%).\n\n[Figure: Exhibit 6: Flat Term Structure]\n [Figure: Flat curves for spot, par and forward rates due to spot curve being flat, each at a constant value of 2.5 percent for all maturities, suggests no expected changes in future interest rates.]",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "nt value of 2.5 percent for all maturities, suggests no expected changes in future interest rates.]\n\nExhibit 7 shows the spot, par, and forward curves for a downward-sloping (inverted) spot curve or falling spot rates as maturities lengthen. Starting from a 4% 1-year spot rate, rates fall to 1.90% for a maturity of 10 years. As in the previous examples, the par rates are similar to the spot rates. The inverted term structure of spot rates reflects expectations of significantly lower one-year rates in future years, and this is shown by the forward curve. In this example, the spot rate term structure implies a one-year rate of 0.1175% expected in nine years.",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "his example, the spot rate term structure implies a one-year rate of 0.1175% expected in nine years.\n\n[Figure: Exhibit 7: Inverted Term Structure]\n [Figure: Spot, par and forward curves for inverted term structure. Spot rate as well as par rate falls from four percent to 1.9 percent in 10 years while forward curve shows a decline up to zero percent, suggesting lower one year rates in future.] \n\nWe conclude with Exhibit 8, which summarizes the general relationship between the spot, par, and forward curves for different spot curve shapes.\n\n[Figure: Exhibit 8: Spot, Par, and Forward Curve Relationship]",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "ves for different spot curve shapes.\n\n[Figure: Exhibit 8: Spot, Par, and Forward Curve Relationship]\n\n| Spot Curve Shape | Par Curve | Forward Curve |\n| --- | --- | --- |\n| Upward Sloping | Below spot curve | Above spot curve |\n| Flat | Equal to spot curve | Equal to spot curve |\n| Downward Sloping (Inverted) | Above spot curve | Below spot curve |\n\n[Figure: Question Set]\n\n• The chart below shows a spot curve and its implied forward curve. Identify the forward curve, and justify your choice.\n\n [Figure: Time from 0 to 10 on x axis, rates from 0 to 4.5 on y axis. Solid line passes from 3 at time 1, 2.3 at time 5, rises to 2.9 at time 10. It is overlapped by dotted line. Dashed line passes from 3 at time 1, 1.5 at time 5, rises to 4.3 at time 9.] Solution:",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "dotted line. Dashed line passes from 3 at time 1, 1.5 at time 5, rises to 4.3 at time 9.] Solution:\n\nThe forward curve is represented by the line that moves from 3.0% to approximately 1.5% in Year 5 and then slopes dramatically higher from Year 5 to 6, ending at about 4.5% in Year 10.\n\nWhen the spot curve is sloping downward (Years 1–5), forward rates will be below spot rates. When the spot curve is sloping upward (Years 6–10), forward rates will be above spot rates.",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "t rates. When the spot curve is sloping upward (Years 6–10), forward rates will be above spot rates.\n\nFor Questions 2 and 3, refer to the spot rate data shown in Exhibit 9. It is important to note that some bonds will trade at negative yield. This was prevalent among developed market sovereign bonds in the wake of the financial crisis as central banks pursued accommodative monetary policy in response to below-target inflation. Negative rates do not change the fundamental mathematics used in bond pricing.\n\n[Figure: Exhibit 9: Negative Spot Rates (Germany and Switzerland)]",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "athematics used in bond pricing.\n\n[Figure: Exhibit 9: Negative Spot Rates (Germany and Switzerland)]\n\n| Maturity | Germany | Switzerland |\n| --- | --- | --- |\n| 1-year | –0.6965% | –0.7882% |\n| 2-year | –0.7034% | –0.7133% |\n| 3-year | –0.7021% | –0.6435% |\n| 4-year | –0.6418% | –0.5615% |\n| 5-year | –0.5578% | –0.4757% |\n| 6-year | –0.4796% | –0.4080% |\n| 7-year | –0.4014% | –0.3402% |\n| 8-year | –0.3269% | –0.2673% |\n| 9-year | –0.2524% | –0.1945% |\n| 10-year | –0.1779% | –0.1216% |\n\n• Calculate the implied one-year forward rate in nine years in Switzerland.\n\nSolution:\n\nThe question is requesting the 9y1y forward rate. This is calculated from the 10-year and 9-year spot rates, as follows:\n\n(1 + ZA)A × (1 + IFRA,B – A)B – A = (1 + ZB)B\n\n(1 + -0.001945)9 × (1 + IFR9,1)1 = (1 + -0.001216)10",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "(1 + ZA)A × (1 + IFRA,B – A)B – A = (1 + ZB)B\n\n(1 + -0.001945)9 × (1 + IFR9,1)1 = (1 + -0.001216)10\n\nIFR9,1 = 0.537%\n\nThus, the implied one-year forward rate in nine years for Swiss government bonds is 0.537%.\n\n• Explain why a country with negative spot rates, such as Switzerland, may have positive forward rates. \n\nSolution:\n\nAs shown in earlier examples, an upward-sloping spot curve (which Switzerland has) will be characterized by forward rates that are greater than spot rates. As the negative rates become less negative and move closer to zero, the more likely that forward rates will be positive with an upward-sloping spot curve.",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "oser to zero, the more likely that forward rates will be positive with an upward-sloping spot curve.\n\n• The following chart shows spot and forward curves for German sovereign bonds. Explain why the forward curve is close to identical to the spot curve for two and three-year maturities. \n\n [Figure: The relationship between spot rates, par rates, and forward rates illustrated on a graph known as the yield curve. X-axis represents values ranging from negative 1.0 to 1.0 and y-axis features values from 0 to 10. ] Solution:",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  },
+  {
+    "text": "resents values ranging from negative 1.0 to 1.0 and y-axis features values from 0 to 10. ] Solution:\n\nIn flat term structure environments, forward rates equal spot rates. The spot rates in Germany for two and three-year maturities appear to be approximately equivalent to the one-year spot rate. Thus, Germany’s term structure is flat for the first three years, and forward rates should be approximately equal to spot rates.",
+    "sectionPath": "Learning Outcome > Spot, Par, and Forward Curves (Canada and Australia)",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2439",
+    "module_name": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves"
+  }
+]

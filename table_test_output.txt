@@ -1,0 +1,64 @@
+=== Page 1: Found 4 tables ===
+
+  Table 0:
+    ['', 'Exhibit 1: Five-Year Annual Returns', '']
+
+  Table 1:
+    ['Year', 'Return (%)']
+    ['Year 1', '19.5']
+    ['Year 2', '−1.']
+    ['Year 3', '919.']
+    ['Year 4', '735.']
+    ['Year 5', '0']
+
+  Table 2:
+    ['', 'Exhibit 1: Five-Year Purchase Prices', '']
+
+  Table 3:
+    ['Year', 'Purchase Price (euros per unit)']
+    ['Year 1', '62.00']
+    ['Year 2', '76.00']
+=== Page 2: Found 3 tables ===
+
+  Table 0:
+    ['Year', 'Purchase Price (euros per unit)']
+    ['Year 3', '84.00']
+    ['Year 4', '90.00']
+
+  Table 1:
+    ['', 'Exhibit 1: Investments and Returns for Three Years', '']
+
+  Table 2:
+    ['Year of Investment', 'Assets under Management at\nthe Beginning of each year', 'Return during Year of\nInvestment']
+    ['1', 'USD1,000', '15%']
+    ['2', 'USD4,000', '14%']
+    ['3', 'USD45,000', '−4%']
+=== Page 3: Found 2 tables ===
+
+  Table 0:
+    ['', 'Exhibit 1: Returns on ETFs', '']
+
+  Table 1:
+    ['ETF', 'Time Since Inception', 'Return Since Inception (%)']
+    ['1', '125 days', '4.25']
+    ['2', '8 weeks', '1.95']
+    ['3', '16 months', '17.18']
+=== Page 4: Found 2 tables ===
+
+  Table 0:
+    ['', 'Exhibit 1: Hedge Fund Investment', '']
+
+  Table 1:
+    ['Gross return', '8.46%']
+    ['Trading expenses', '1.10%']
+    ['Managerial and administrative expenses', '1.60%']
+=== Page 5: Found 1 tables ===
+
+  Table 0:
+    ['Year', '1', '2', '3']
+    ['Balance from previous year', '0', 'USD1,150', 'USD4,560']
+    ['New investment', 'USD1,000', 'USD2,850', 'USD40,440']
+    ['Net balance at the beginning of year', 'USD1,000', 'USD4,000', 'USD45,000']
+    ['Investment return for the year', '15%', '14%', '−4%']
+    ['Investment gain (loss)', 'USD150', 'USD560', '−USD1,800']
+    ['Balance at the end of year', 'USD1,150', 'USD4,560', 'USD43,200']

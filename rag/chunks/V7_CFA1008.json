@@ -1,0 +1,560 @@
+[
+  {
+    "text": "Previous lessons examined the payoff and profit profiles of call options and put options, the upper and lower bounds of an option’s value, and the factors impacting option values. In doing so, we contrasted the asymmetry of one-sided option payoffs with the linear or symmetric payoff of forwards and underlying assets.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "y of one-sided option payoffs with the linear or symmetric payoff of forwards and underlying assets.\n\nWe now extend this analysis further to show that there are ways to combine options to have an equivalent payoff to that of the underlying and a risk-free asset as well as a forward commitment. In the first lesson, we demonstrate that the value of a European call may be used to derive the value of a European put option with the same underlying details, and vice versa, under a no-arbitrage condition referred to as put–call parity. In the second lesson, we show how this may be extended to forward commitments and how the put–call parity relationship may be applied to option and other investment strategies. We will focus on European options on underlying assets with no income or benefit.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "stment strategies. We will focus on European options on underlying assets with no income or benefit.\n\n[Figure: Learning Module Overview]\n\n• Put–call parity establishes a relationship that allows the price of a call option to be derived from the price of a put option with the same underlying details and vice versa.\n\n• Put–call parity holds for European options with the same exercise price and expiration date, representing a no-arbitrage relationship between put option, call option, underlying asset, and risk-free asset prices.\n\n• If put–call parity does not hold, then riskless arbitrage profit opportunities may be available to investors.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "ll parity does not hold, then riskless arbitrage profit opportunities may be available to investors.\n\n• Put–call forward parity extends the put–call parity relationship to forward contracts given the equivalence of an underlying asset position and a long forward contract plus a risk-free bond.\n\n• Under put–call forward parity, we may demonstrate that a purchased put option and a sold call option are equivalent to a long risk-free bond and short forward position, and a sold put and purchased call are equivalent to a long forward and short risk-free bond.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "sition, and a sold put and purchased call are equivalent to a long forward and short risk-free bond.\n\n• Put–call parity may be applied beyond option-based strategies in finance—for example, to demonstrate that equity holders have a position equivalent to a purchased call option on the value of the firm with unlimited upside, while debtholders have a sold put option position on firm value with limited upside.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Which of the following statements correctly describes the equivalent to a long position in an underlying according to put–call parity?",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "correctly describes the equivalent to a long position in an underlying according to put–call parity?\n\n• Long a put option on the underlying, short a call option on the underlying, and long a risk-free bond\n\n• Short a put option on the underlying, long a call option on the underlying, and long a risk-free bond\n\n• Short a put option on the underlying, long a call option on the underlying, and short a risk-free bond\n\nSolution:\n\nB is correct. Put–call parity demonstrates that a long underlying position is equivalent to a sold put option, a purchased call option, and a long risk-free bond. This is shown in the following equation:\n\nPut–call parity: S0 + p0 = c0 + X(1 + r)–T implies S0 = –p0 + c0 + X(1 + r)–T.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "following equation:\n\nPut–call parity: S0 + p0 = c0 + X(1 + r)–T implies S0 = –p0 + c0 + X(1 + r)–T.\n\n• Identify which of the following positions has the same no-arbitrage value as which portfolio under put–call parity:\n\n| 1. Long call option (c 0) | A. Long underlying, short risk-free bond, and short call option |\n| --- | --- |\n| 2. Short risk-free bond (–X(1 + r)– T ) | B. Long underlying, long put option, and short risk-free bond |\n| 3. Short put option (–p 0) | C. Short underlying, long call option, and short put option |\nSolution:\n\nRecall that the put–call parity relationship may be expressed as\n\nS0 + p0 = c0 + X(1 + r)–T.\n\n1. B is correct. A long call option position is the no-arbitrage equivalent of a long underlying position, a long put option, and a short risk-free bond position.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "ge equivalent of a long underlying position, a long put option, and a short risk-free bond position.\n\n2. C is correct. A short risk-free bond position is equivalent to a short underlying position, a long call option, and a short put option.\n\n3. A is correct. A short put option is equivalent to a long underlying position, a short risk-free bond, and a short call option.\n\n• Which of the following statements correctly describes a synthetic protective put position according to put–call forward parity? \n\n• A long forward contract on the underlying, a long put option on the underlying, and short a risk-free bond\n\n• A short forward contract on the underlying, a long put option on the underlying, and short a risk-free bond",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "forward contract on the underlying, a long put option on the underlying, and short a risk-free bond\n\n• A short forward contract on the underlying, a short put option on the underlying, and short a risk-free bond\n\nSolution:\n\nA is correct. The formula for put–call forward parity is as follows:\n\nF0(T)(1 + r)–T + p0 = c0 + X(1 + r)–T.\n\nRearranging the terms as follows shows the synthetic protective put position on the left-hand side of the equation:\n\nF0(T)(1 + r)–T + p0 – X(1 + r)–T = c0.\n\n• Which of the following statements best describes a shareholder’s claim in terms of an option payoff? \n\n• Shareholder payoff resembles the payoff of a put option on firm value.\n\n• Shareholder payoff resembles the payoff of a covered call option on firm value.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "on on firm value.\n\n• Shareholder payoff resembles the payoff of a covered call option on firm value.\n\n• Shareholder payoff resembles the payoff of a call option on firm value.\n\nSolution:\n\nC is correct. When considering shareholder claims in option terms, the shareholder payoff resembles a call option on firm value.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain put–call parity for European options\nA prior lesson contrasted no-arbitrage pricing conditions and the replication of cash flows for forward commitments and contingent claims. Forwards have zero initial value and their certain payoff, which is replicated at inception by borrowing to purchase the underlying or selling the underlying and lending the sale proceeds. Option buyers pay an upfront premium, and their contingent payoff profiles lead us to establish upper and lower no-arbitrage price bounds. Option replication is similar to that of a forward but involves borrowing or lending to buy or sell a proportion of the underlying, which is adjusted as the moneyness of an option changes. We now extend this analysis using a combination of positions.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "as the moneyness of an option changes. We now extend this analysis using a combination of positions.\n\nIn this section, we show how combining cash and derivative instruments into a portfolio in a certain way enables us to price and value these positions without directly modeling them using no-arbitrage conditions. Consider an investor whose goal is to benefit from upward movements in the value of an underlying but who wants to protect her investment from downward movements in the underlying’s value. Consider the following two portfolios, shown in Exhibit 1:\n\n• At t = 0, an investor purchases a call option (c0) on an underlying with an exercise price of X and a risk-free bond today that pays X at t = T. The cost of this strategy is c0 + X(1 + r)–T, where we assume the option expires at time T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "t t = T. The cost of this strategy is c0 + X(1 + r)–T, where we assume the option expires at time T.\n\n• At t = 0, an investor purchases an underlying unit (S0) and a put option on the underlying (p0) with an exercise price of X at t = T. The cost of this strategy is p0 + S0.\n\nExhibit 1 shows the payoff of the individual components of these two portfolios.\n\n[Figure: Exhibit 1: Payoffs at Time T for Two Portfolios]\n [Figure: Set of 4 graphs. Payoffs at portfolio 1. fiduciary call composed of long call option and long risk-free bond and 2. protective put composed of long put option and long underlying. Time on x-axis and pay offs on y-axis. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "ctive put composed of long put option and long underlying. Time on x-axis and pay offs on y-axis. ]\n\nExpand / Collapse Extended DescriptionPortfolio 1, Long call. Vertical line on x-axis, at X. Line rises from origin, overlaps x-axis until point X on x-axis, and rises. Long risk-free bond, vertical line on x-axis, at point X. Horizontal line on y-axis at point X. Both lines intersect each other. Portfolio 2, Long put. Vertical line on x-axis, at point X. Line falls from y-axis to point X, overlaps x-axis. Long underlying, vertical line on x-axis, at point X. Rising line from third quadrant intersects point X and reaches first quadrant.At first glance, these portfolios appear to offer the investor a similar opportunity to benefit from underlying asset appreciation without exposure to an underlying price decline below the exercise price.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "erlying asset appreciation without exposure to an underlying price decline below the exercise price.\n\nIn the first case (Portfolio 1), the investor buys a call option with a positive payoff if the underlying asset price rises above the exercise price (ST > X) and invests cash in a risk-free bond. Since the risk-free asset pays X at time T, the investor pays c0 + X(1 + r)–T at time t = 0. This combination of a purchased call and a risk-free bond is known as a fiduciary call and is shown in Exhibit 2.\n\n[Figure: Exhibit 2: Portfolio 1 (Fiduciary Call) Payoff at Time T]\n [Figure: Set of 3 graphs. Long call option and long risk-free bond leading to combined payoff. Spot price on x-axis and pay off on y-axis. Vertical line on x-axis at point X. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "combined payoff. Spot price on x-axis and pay off on y-axis. Vertical line on x-axis at point X. ]\n\nExpand / Collapse Extended DescriptionLong call option, Payoff rises from origin until point X and then rises to first quadrant. Long risk-free bond, pay off starts from point X on y-axis become parallel to x-axis and intersects vertical line on x-axis. Combined pay off, payoff starts from point X, becomes parallel to x-axis, until vertical line on x-axis and rises upwards. Before point X, S sub T less than X and after point X, S sub T greater than X. In the second instance (Portfolio 2) in Exhibit 1, the investor pays S0 + p0 at inception and is hedged if the underlying price falls below X. This strategy of holding an underlying asset and purchasing a put on the same asset is sometimes called a protective put. The payoff for Portfolio 2 at time T is shown in Exhibit 3.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "et is sometimes called a protective put. The payoff for Portfolio 2 at time T is shown in Exhibit 3.\n\n[Figure: Exhibit 3: Portfolio 2 (Protective Put) Payoff at Time T]\n [Figure: Set of 6 graphs. Sold call option + long underlying = covered call. Sold put option + long risk-free bond = sold put + long risk-free bond. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "nderlying = covered call. Sold put option + long risk-free bond = sold put + long risk-free bond. ]\n\nExpand / Collapse Extended DescriptionSold call: Line starts from (0,0), overlaps x-axis until point X and then falls. Long underlying: Line rises from 3rd quadrant to 1st quadrant and intersects vertical line X. Covered call: Line rises from 3rd quadrant, intersects vertical line X in 1st quadrant and becomes parallel to x-axis. Sold put: Line rises from 3rd quadrant to point X and becomes parallel to x-axis. Long risk-free bond: Line from point X on y-axis is parallel to x-axis and intersects vertical line X. Sold put+long risk-free bond: Line rises from 3rd quadrant, intersects vertical line X and becomes parallel to x-axis. Despite their differences, these two portfolios have identical payoff profiles, as evidenced by Exhibit 2 and Exhibit 3. Recall that no-arbitrage conditions require two assets with identical future cash flows to trade at the same price, ignoring transaction costs. In Exhibit 4, we evaluate this in the case of the two portfolios by comparing their cash flows under all possible scenarios at time t = T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "case of the two portfolios by comparing their cash flows under all possible scenarios at time t = T.\n\n[Figure: Exhibit 4: Protective Put vs. Fiduciary Call at Expiration]\n\n| Portfolio Position | Put Exercised (ST < X) | No Exercise (ST = X) | Call Exercised (ST > X) |\n| --- | --- | --- | --- |\n| Protective Put: |  |  |  |\n| Underlying Asset | ST | ST | ST |\n| Put Option | X – ST | 0 | 0 |\n| Total: | X | ST (= X) | ST |\n| Fiduciary Call: |  |  |  |\n| Call Option | 0 | 0 | ST – X |\n| Risk-Free Asset | X | X | X |\n| Total: | X | X (= ST ) | ST |\nThese two portfolios have cash flows that are identical at time T under each scenario, and the prices of these portfolios must be equal at t = 0 to satisfy the no-arbitrage condition in a relationship commonly referred to as put–call parity:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "= 0 to satisfy the no-arbitrage condition in a relationship commonly referred to as put–call parity:\n\nEquation 1 \n\nS0 + p0 = c0 + X(1 + r)–T. \n\nIn other words, under put–call parity, at t = 0 the price of the long underlying asset plus the long put must equal the price of the long call plus the risk-free asset.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "g underlying asset plus the long put must equal the price of the long call plus the risk-free asset.\n\n[Figure: Example 1]\nBiomian Put–Call ParityIn an earlier example, the Viswan Family Office (VFO) held non-dividend-paying Biomian shares currently priced (S0) at INR295 per share. VFO is considering the purchase of a six-month put on Biomian shares at an exercise price, X, of INR265. If VFO’s chief investment officer observes a traded six-month call option price of INR59 per share for the same INR265 exercise price, what should he expect to pay for the put per share if the relevant risk-free rate is 4%?\n\nFrom Equation 1, the put–call parity relationship was shown as\n\nS0 + p0 = c0 + X(1 + r)–T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "e is 4%?\n\nFrom Equation 1, the put–call parity relationship was shown as\n\nS0 + p0 = c0 + X(1 + r)–T.\n\nWe can solve for the risk-free bond price as INR259.85 (= INR265(1.04)–0.5) and substitute into Equation 1:\n\nINR295 + p0 = INR59 + INR259.85.\n\np0 = INR23.85.\n\nVFO should expect to pay a six-month put option premium of p0 = INR23.85.\n\nArbitrage profit opportunities arise if these portfolios trade at different prices. As in the case of individual assets, an investor able to borrow and lend at the risk-free rate can earn a riskless profit if either portfolio is mispriced, as shown in the following example.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "rate can earn a riskless profit if either portfolio is mispriced, as shown in the following example.\n\n[Figure: Example 2]\nVFO Put–Call Parity Arbitrage OpportunityAs in Example 1, the Viswan Family Office holds non-dividend-paying Biomian shares at a price (S0) of INR295 per share. VFO is considering the purchase of a put for which it expects to pay INR23.85 but which is instead currently priced at INR30. Assuming a risk-free rate of 4%, identify the arbitrage opportunity and the steps VFO might take to earn a riskless profit.\n\nFrom Equation 1, the put–call parity relationship is\n\nS0 + p0 = c0 + X(1 + r)–T.\n\nSubstituting the values from Example 1 and the current put price into Equation 1 gives us the following result:\n\nINR295 + INR30 > INR59 + INR259.85,\n\nso, S0 + p0 > c0 + X(1 + r)–T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "gives us the following result:\n\nINR295 + INR30 > INR59 + INR259.85,\n\nso, S0 + p0 > c0 + X(1 + r)–T.\n\nBy selling the put and the shares and purchasing the call and the risk-free asset at t = 0, VFO has a positive cash flow of INR6.15 (= INR295 + INR30 – INR59 – INR259.85), or S0 + p0 – c0 – X(1 + r)–T, as shown in the following diagram.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "NR295 + INR30 – INR59 – INR259.85), or S0 + p0 – c0 – X(1 + r)–T, as shown in the following diagram.\n\n| Arbitrage Position | Cash Flow at t = 0 | Put Exercised (ST < X) | No Exercise (ST = X) | Call Exercised (ST > X) |\n| --- | --- | --- | --- | --- |\n| Protective Put: |  |  |  |  |\n| Sell Underlying Asset | S 0 | –ST | –ST | –ST |\n| Sell Put Option | p 0 | –(X – ST ) | 0 | 0 |\n| Total: | S 0 + p 0 | –X | –ST (= X) | –ST |\n| Fiduciary Call: |  |  |  |  |\n| Buy Call Option | –c 0 | 0 | 0 | (ST – X) |\n| Buy Risk-Free Asset | –X(1 + r)– T | X | X | X |\n| Total: | –c 0 – X(1 + r)– T | X | X (= ST ) | ST |\n| Overall Portfolio: | S 0 + p 0 – c 0 – X(1 + r)– T | 0 | 0 | 0 |\nNote that the combined cash flows of the two portfolios are equal to zero under each scenario at time t = T, leaving VFO with an arbitrage profit of INR6.15.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain put–call parity for European options\nThe put–call parity relationship established between call option, put option, underlying asset, and risk-free asset pricing in the previous section provides the foundation for thinking about replication and pricing of individual derivative positions, cash positions, and option-based strategies.\n\nFor example, if we rearrange Equation 1 to solve for the put option premium, p0, we find that it may be derived from a combination of a long call option (c0), a long risk-free bond (X(1 + r)–T), and a short position in the underlying (–S0), as shown in Equation 2 and Exhibit 5.\n\nEquation 2 \n\np0 = c0 + X(1 + r)–T – S0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "he underlying (–S0), as shown in Equation 2 and Exhibit 5.\n\nEquation 2 \n\np0 = c0 + X(1 + r)–T – S0.\n\nNote that Equation 2 is both a statement of what the price of the put option should be and also sets out a replicating portfolio for that put option using a call option, the underlying, and a risk-free bond, as shown in Exhibit 5.\n\n[Figure: Exhibit 5: Put Option as a Long Call, Long Bond, and Short Underlying]\n [Figure: Set of 4 graphs. Long call option + long risk-free bond minus short underlying = long put option. Spot price on x-axis and pay off on y-axis. Vertical line on x-axis at point X.]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "= long put option. Spot price on x-axis and pay off on y-axis. Vertical line on x-axis at point X.]\n\nExpand / Collapse Extended DescriptionLong call option, a line from a point near the origin is parallel to x-axis and intersects vertical line X and rises upwards. Long risk-free bond, a line from a point X on y-axis become parallel to x-axis intersecting vertical line on X. Short underlying, a decreasing line from y-axis toward x-axis passes intersection point of vertical and horizontal lines at X on both axes. Long put option, Payoff falls from y-axis, intersects vertical line on X at x-axis and becomes parallel to x-axis. What is more, we may also demonstrate that the asymmetric payoff profiles of put and call options effectively offset one another in a no-arbitrage condition when combined to solve for the price of the underlying, as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "ther in a no-arbitrage condition when combined to solve for the price of the underlying, as follows:\n\nEquation 3 \n\nS0 = c0 - p0 + X(1 + r)–T. \n\nExhibit 6 summarizes the equivalence of these individual positions in terms of replicating positions using other cash and derivative positions.\n\n[Figure: Exhibit 6: Replication of Individual Positions under Put–Call Parity]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "erivative positions.\n\n[Figure: Exhibit 6: Replication of Individual Positions under Put–Call Parity]\n\n| Position | Underlying (S 0) | Risk-Free Bond (X(1 + r)– T ) | Call Option (c 0) | Put Option (p 0) |\n| --- | --- | --- | --- | --- |\n| Underlying (S 0) | — | Long | Long | Short |\n| Risk-free bond (X(1 + r)– T ) | Long | — | Short | Long |\n| Call option (c 0) | Long | Short | — | Long |\n| Put option (p 0) | Short | Long | Long | — |\nThese building blocks are used not only to generate riskless profits in the case of mispricing but also to create other option-based strategies, such as in the following example.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "se of mispricing but also to create other option-based strategies, such as in the following example.\n\n[Figure: Example 3]\nVFO Covered Call StrategyRecall from an earlier example that the Viswan Family Office holds non-dividend-paying Biomian shares currently priced (S0) at INR295 per share. Since VFO’s chief investment officer believes Biomian’s share price will appreciate over the long term but remain relatively unchanged for the next six months, he would like to sell a six-month call option at a INR325 exercise price (X) to generate short-term income in what is known as a covered call strategy.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "INR325 exercise price (X) to generate short-term income in what is known as a covered call strategy.\n\nUsing put–call parity, how can he replicate this position using a risk-free bond (the risk-free rate is 4%) and a put option, and what is the expected call option premium if the put option has a price of INR56?\n\nThe covered call strategy consists of a long position in the underlying and a short call option, or (S0 – c0) at inception. Recall from Equation 1 that put–call parity is shown as\n\nS0 + p0 = c0 + X(1 + r)–T.\n\nWe may rearrange these terms to solve for (S0 – c0):\n\nS0 – c0 = X(1 + r)–T – p0.\n\nThe covered call position is therefore equivalent to a long risk-free bond and a short put option, as shown in the following diagram.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "efore equivalent to a long risk-free bond and a short put option, as shown in the following diagram.\n\n [Figure: Set of 6 graphs. Sold call option + long underlying = covered call. Sold put option + long risk-free bond = sold put + long risk free bond.] Expand / Collapse Extended DescriptionSold call: Line starts from (0,0), overlaps x-axis until point X and falls. Long underlying: Line rises from 3rd quadrant to 1st quadrant. Covered call: Line rises from 3rd quadrant, intersects vertical line X in 1st quadrant and become parallel to x-axis. Sold put: Line rises from 3rd quadrant to point X and become parallel to x-axis. Long risk-free bond: Line from point X on y-axis is parallel to x-axis and intersects vertical line X. Sold put + long risk-free bond: Line rises from 3rd quadrant, intersects vertical line X in 1st quadrant and become parallel to x-axis.We may solve for the no-arbitrage call price, c0, using put–call parity by substituting terms into the following equation:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "o-arbitrage call price, c0, using put–call parity by substituting terms into the following equation:\n\nS0 – c0 = X(1 + r)–T – p0.\n\nINR295 – c0 = INR325(1.04)–0.5 – INR56.\n\nc0 = INR32.31.\n\n[Figure: Question Set]\nPut–Call Parity\n• Determine the correct answers to complete the following sentence: If two portfolios have cash flows that are ________ at time T under each scenario, then the no-arbitrage prices of those portfolios must ________ one another at t = 0 in a relationship commonly referred to as put–call parity.\n\nSolution:\n\nIf two portfolios have cash flows that are identical at time T under each scenario, then the no-arbitrage prices of those portfolios must equal one another at t = 0 in a relationship commonly referred to as put–call parity.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "ortfolios must equal one another at t = 0 in a relationship commonly referred to as put–call parity.\n\n• Identify which of the following positions has the same no-arbitrage value as which portfolio under put–call parity:\n\n| 1. Short call option (–c 0) | A. Short underlying, long risk-free bond, and long call option |\n| --- | --- |\n| 2. Long risk-free bond (X(1 + r)– T ) | B. Short underlying, short put option, and long risk-free bond |\n| 3. Long put option (p 0) | C. Long underlying, short call option, and long put option |\nSolution:\n\nRecall that the put-call parity relationship may be expressed as\n\nS0 + p0 = c0 + X(1 + r)–T.\n\n1. B is correct. A short call option position is the no-arbitrage equivalent of a short underlying position, a short put option, and a long risk-free bond position.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "e equivalent of a short underlying position, a short put option, and a long risk-free bond position.\n\n2. C is correct. A long risk-free bond position is equivalent to a long underlying position, a short call option, and a long put option.\n\n3. A is correct. A long put option is equivalent to a short underlying position, a long risk-free bond, and a long call option.\n\n• Determine the correct answer to complete the following sentence: The combination of a ________ call and a risk-free bond position is known as a fiduciary call.\n\nSolution:\n\nThe combination of a purchased call and a risk-free bond position is known as a fiduciary call.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "on:\n\nThe combination of a purchased call and a risk-free bond position is known as a fiduciary call.\n\n• Identify the following statement as true or false, and justify your answer: The covered call strategy consists of a long position in the underlying and a long call option, or (S0 + c0) at inception.\n\nSolution:\n\nThe statement is false. The covered call strategy consists of a long position in the underlying and a short call option, or (S0 – c0) at inception.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain put–call forward parity for European options\nForward commitment replication was shown in earlier lessons to involve borrowing at the risk-free rate to purchase the underlying in the case of a long position or selling the underlying short and lending the proceeds at the risk-free rate for a short position. We also showed that a long underlying position combined with a short forward resulted in a risk-free return. We now incorporate these forward commitment building blocks into the put–call parity relationship shown in the prior lesson.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain put–call forward parity for European options\nIn an earlier lesson, we learned that a long underlying asset position can be replicated by entering a long forward contract and purchasing the risk-free asset. Combining the synthetic asset with the put–call parity relationship—so, substituting the present value of F0(T) for S0 in Equation 1—we have what is referred to as put–call forward parity:\n\nEquation 4 \n\nF0(T)(1 + r)–T + p0 = c0 + X(1 + r)–T. \n\nWe can demonstrate put–call forward parity by comparing a synthetic protective put position to the protective put and fiduciary call positions. Consider a modification of the portfolios used earlier to demonstrate put–call parity, as follows:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": ". Consider a modification of the portfolios used earlier to demonstrate put–call parity, as follows:\n\n• At t = 0, an investor purchases a forward contract and a risk-free bond with a face value equal to the forward price, F0(T), and a put option on the underlying (p0) with an exercise price of X at t = T.\n\n• At t = 0, an investor purchases a call option (c0) on the same underlying with an exercise price of X and a risk-free bond that pays X at t = T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "n (c0) on the same underlying with an exercise price of X and a risk-free bond that pays X at t = T.\n\nThe first portfolio has replaced the cash underlying position with a synthetic underlying position using a forward purchase and a risk-free bond. The combination of the synthetic underlying position and a purchased put on the underlying is known as a synthetic protective put. Exhibit 7 demonstrates the equivalence of the protective and synthetic protective puts by comparing their cash flows at both t = 0 and contract maturity, T.\n\n[Figure: Exhibit 7: Protective Put vs. Synthetic Protective Put]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "th t = 0 and contract maturity, T.\n\n[Figure: Exhibit 7: Protective Put vs. Synthetic Protective Put]\n\n| Position | Cash Flow at t = 0 | Put Exercised (ST < X) | No Exercise (ST ≥ X) |\n| --- | --- | --- | --- |\n| Protective Put: |  |  |  |\n| Purchased Put (p 0) | p 0 | X – ST | 0 |\n| Cash Underlying (S 0) | S 0 | ST | ST |\n| Total: | p 0 + S 0 | X | ST |\n| Synthetic Protective Put: |  |  |  |\n| Purchased Put (p 0) | p 0 | X – ST | 0 |\n| Forward Purchase | 0 | ST – F0(T) | ST – F0(T) |\n| Risk-Free Bond F 0(T)(1 + r)– T | F 0(T)(1 + r)– T | F 0(T) | F 0(T) |\n| Total: | p 0 + F 0(T)(1 + r)– T (= p 0 + S 0) | X | ST |\nExhibit 8 compares the future cash flows of the synthetic protective put with the fiduciary call under all possible scenarios at expiration.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "of the synthetic protective put with the fiduciary call under all possible scenarios at expiration.\n\n[Figure: Exhibit 8: Synthetic Protective Put vs. Fiduciary Call]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "possible scenarios at expiration.\n\n[Figure: Exhibit 8: Synthetic Protective Put vs. Fiduciary Call]\n\n| Portfolio Position | Put Exercised (ST < X) | No Exercise (ST = X) | Call Exercised (ST > X) |\n| --- | --- | --- | --- |\n| Synthetic Protective Put: |  |  |  |\n| Purchased Put (p 0) | X – ST | 0 | 0 |\n| Forward Purchase | ST – F 0(T) | ST – F 0(T) | ST – F 0(T) |\n| Risk-Free Bond F 0(T)(1 + r)– T | F 0(T) | F 0(T) | F 0(T) |\n| Total: | X | ST (= X) | ST |\n| Fiduciary Call: |  |  |  |\n| Purchased Call (c0) | 0 | 0 | ST – X |\n| Risk-Free Asset | X | X | X |\n| Total: | X | X (= ST ) | ST |\nIt follows that the cost of the fiduciary call must equal the cost of the synthetic protective put, thereby demonstrating the put–call forward parity relationship:\n\nF0(T)(1 + r)–T + p0 = c0 + X(1+ r)–T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "ereby demonstrating the put–call forward parity relationship:\n\nF0(T)(1 + r)–T + p0 = c0 + X(1+ r)–T.\n\nIf we rearrange these terms, we can demonstrate that a long put and a short call are equivalent to a long risk-free bond and short forward position:\n\nEquation 5 \n\np0 – c0 = [X – F0(T)](1 + r)–T. \n\nConsider the earlier put–call parity example using a synthetic underlying position, as in the following example.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "earlier put–call parity example using a synthetic underlying position, as in the following example.\n\n[Figure: Example 4]\nVFO Put–Call Forward ParityConsider the Viswan Family Office example using a long forward and a risk-free bond, rather than a cash underlying position as in the prior example. Biomian shares trade at a price (S0) of INR295 per share. VFO is considering the purchase of a six-month put on Biomian shares at an exercise price (X) of INR265. If VFO’s chief investment officer observes a traded six-month call option price of INR59 per share for the same INR265 exercise price, what should he expect to pay for the put option per share if the relevant risk-free rate is 4%?\n\nFrom Equation 5, the put–call forward parity relationship is\n\np0 – c0 = [X – F0(T)](1 + r)–T.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "s 4%?\n\nFrom Equation 5, the put–call forward parity relationship is\n\np0 – c0 = [X – F0(T)](1 + r)–T.\n\nSubstituting terms and solving for F0(T) = INR300.84 (= INR295(1.04)0.5),\n\np0 – INR59 = (INR265 – INR300.84)(1.04)–0.5.\n\np0 = INR23.86.\n\nVFO should expect to pay a six-month put option premium of p0 = INR23.86.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain put–call parity for European options\n\n• ☐ explain put–call forward parity for European options\nThe insights established by the put–call parity relationship go well beyond option trading strategies, extending to modeling the value of a firm to describe the interests and financial claims of capital providers—namely, the owners of a firm’s equity and the owners of its debt.\n\nAssume that at time t = 0, a firm with a market value of V0 has access to borrowed capital in the form of zero-coupon debt with a face value of D. The market value of the firm’s assets, V0, is equal to the present value of its outstanding debt obligation, PV(D), and equity, E0: V0 = E0 + PV(D).",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "ual to the present value of its outstanding debt obligation, PV(D), and equity, E0: V0 = E0 + PV(D).\n\nWhen the debt matures at T, the firm’s debt and assets are distributed between shareholders and debtholders with two possible outcomes depending on the firm’s value at time T (VT):\n\n• Solvency (VT > D): If the value of the firm (VT) exceeds the face value of the debt, or VT > D, at time T, we say the firm is solvent and able to return capital to both its shareholders and debtholders.\n\n• Debtholders receive D and are repaid in full.\n\n• Shareholders receive the residual: ET = VT – D.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "• Debtholders receive D and are repaid in full.\n\n• Shareholders receive the residual: ET = VT – D.\n\n• Insolvency (VT < D): If the value of the firm (VT) is below the face value of the debt, or VT < D, at time T, we say the firm is insolvent. In the event of insolvency, shareholders receive nothing and debtholders are owed more than the value of the firm’s assets. Debtholders therefore receive VT to settle their debt claim of D at time T.\n\n• Debtholders have a priority claim on assets and receive VT < D.\n\n• Shareholders receive the residual, ET = 0.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "rs have a priority claim on assets and receive VT < D.\n\n• Shareholders receive the residual, ET = 0.\n\nUnlike the risk-free bond shown in the prior put–call parity lesson, the firm has risky debt, because the bondholders receive D only in the case of solvency (when VT > D). Debtholders therefore demand a premium similar to a put option premium from shareholders in order to assume the risk of insolvency.\n\nShareholders retain unlimited upside potential (if the firm remains solvent and can pay off its debt) and limited downside potential (if the firm becomes insolvent). In contrast, debtholder upside is limited to receiving debt repayment in the event of solvency, and principal and interest are at risk in the downside event of insolvency.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "n the event of solvency, and principal and interest are at risk in the downside event of insolvency.\n\nNext, we examine the respective payoff profiles at maturity more closely. At t = T,\n\n• shareholder payoff is max(0, VT – D) and\n\n• debtholder payoff is min(VT, D).\n\nConsider these payoff profiles in terms of options:\n\n• Shareholders hold a long position in the underlying firm’s assets (VT) and have purchased a put option on firm value (VT) with an exercise price of D; that is, max(0, D – VT).\n\n• Debtholders hold a long position in a risk-free bond (D) and have sold a put option to shareholders on firm value (VT) with an exercise price of D.\n\nThe payoff profiles for shareholders versus debtholders is shown in Exhibit 9.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "[Figure: Exhibit 9: Shareholder and Debtholder Payoff at Time T]\nConstruction of Shareholder and Debtholder Payoffs [Figure: Set of 6 graphs.  Purchased put option + long firm assets = shareholder payoff.  Sold put option + long risk-free debt = debtholder payoff.  V sub t on x-axis with respect to pay off on y-axis.  ] Expand / Collapse Extended DescriptionPurchased put: Line falls from y-axis and becomes parallel to x-axis.  Long firm assets: Line rises from 3rd quadrant to 1st quadrant passes intersection point of vertical and horizontal lines.  Shareholder payoff: Line starts from (0,0), becomes parallel to x-axis until point D on x-axis and rises.  Sold put: Line rises from 3rd quadrant and becomes parallel to x-axis.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "point D on x-axis and rises.  Sold put: Line rises from 3rd quadrant and becomes parallel to x-axis. Long risk-free debt: Line starts from point D on y-axis becomes parallel to x-axis intersecting vertical line on x-axis at D.  Debtholder pay off: Line rises from 3rd quadrant, intersects point D on x-axis and then overlaps it.  Firm Value Distribution Between Shareholders and Debtholders [Figure: Set of 4 graphs.  Shareholder pay off + debtholder pay off = firm value distribution between shareholders and debtholders.  A horizontal line from point D at y-axis intersects the vertical line from point D on x-axis.  ] Expand / Collapse Extended DescriptionShareholder pay off: line starts from origin, rises from point D on x-axis.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "apse Extended DescriptionShareholder pay off: line starts from origin, rises from point D on x-axis. Debtholder pay off: Line rises from 3rd quadrant, passes intersection point of vertical and horizontal lines, overlaps horizontal line.  Firm value distribution between shareholders: line rises from origin, passes intersection points of horizontal and vertical lines.  Area shaded above horizontal line and rising line is shareholder payoff.  Between debtholders, area shaded below horizontal line and rising line is debtholder pay off.  Note that the shareholder’s combination of a purchased put option and a long position in the firm’s assets is equivalent to a call option on the firm’s assets.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "option and a long position in the firm’s assets is equivalent to a call option on the firm’s assets. The risky debt held by the debtholders is a combination of the risk-free debt, D, and the put option sold to shareholders.\n\nRevisiting the put–call parity relationship, S0 + p0 = c0 + PV(X), from Equation 1, we may substitute the value of the firm at time 0 (V0) for the underlying asset (S0), substitute the debt (D) for the risk-free bond (X), and solve for V0 as follows:\n\nV0 + p0 = c0 + PV(D).\n\nEquation 6 \n\nV0 = c0 + PV(D) – p0.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "e bond (X), and solve for V0 as follows:\n\nV0 + p0 = c0 + PV(D).\n\nEquation 6 \n\nV0 = c0 + PV(D) – p0.\n\nEquation 6 captures the value of the firm’s assets at t = 0 from a shareholder and debtholder perspective. The shareholder has a position with a payoff similar to that of a call option on firm value (c0). The debtholder has a position of PV(D) – p0, or risk-free debt of the firm plus a sold put option on firm value. The put option (p0) may be interpreted as the credit spread on the firm’s debt, or the premium above the risk-free rate the firm must pay to debtholders to assume insolvency risk. This put option increases in value to shareholders as the likelihood of insolvency increases. From a debtholder’s perspective, the more valuable the sold put, the more credit risk is present in the firm’s debt.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "r’s perspective, the more valuable the sold put, the more credit risk is present in the firm’s debt.\n\n[Figure: Question Set]\nPut–Call Forward Parity and Option Applications\n• Identify the following statement as true or false, and justify your answer: A key link between put–call parity and put–call forward parity is that the cash underlying position is replaced by a synthetic underlying position using a forward purchase and a risk-free bond.\n\nSolution:\n\nThe statement is true. The replacement of the cash underlying position by a synthetic underlying position using a forward purchase and a risk-free bond links call option, put option, and forward prices under put–call forward parity.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "nd a risk-free bond links call option, put option, and forward prices under put–call forward parity.\n\n• Identify which of the following positions has the same no-arbitrage value as which portfolio under put–call forward parity:\n\n| 1. Long call option (c 0) | A. Forward sale, long risk-free bond, and long call option |\n| --- | --- |\n| 2. Long risk-free bond (X(1 + r)– T ) | B. Forward purchase, long put option, and short risk-free bond |\n| 3. Long put option (p 0) | C. Long forward purchase, short call option, and long put option |\nSolution:\n\nRecall that the put–call forward parity relationship may be expressed as\n\nF0(T)(1 + r)–T + p0 = c0 + X(1 + r)–T.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "the put–call forward parity relationship may be expressed as\n\nF0(T)(1 + r)–T + p0 = c0 + X(1 + r)–T.\n\n1. B is correct. A long call option position is the no-arbitrage equivalent of a forward purchase, a long put option, and a short risk-free bond position.\n\n2. C is correct. A long risk-free bond position is equivalent to a long forward purchase, a short call option, and a long put option.\n\n3. A is correct. A long put option is equivalent to a forward sale, a long risk-free bond, and a long call option.\n\n• Describe the cash flows at the time of option expiration for a synthetic protective put.\n\nSolution:",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "Describe the cash flows at the time of option expiration for a synthetic protective put.\n\nSolution:\n\nA synthetic protective put is the combination of a synthetic underlying position (using a forward purchase and a long risk-free bond position equal to the exercise price) and a purchased put.\n\nAt the time of option expiration, time T, there are two possible scenarios:\n\nPut option exercised (X > ST): If the put option is exercised, an investor receives (X – ST). The risk-free asset returns F0(T), and the forward purchase returns ST – F0(T).\n\nThe total return equals (X – ST) + [ST – F0(T)] + F0(T) = X.\n\nPut option unexercised (X ≤ ST): If the put option is unexercised, it will expire worthless. The risk-free asset returns F0(T), and the forward purchase returns ST – F0(T).",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  },
+  {
+    "text": "ll expire worthless. The risk-free asset returns F0(T), and the forward purchase returns ST – F0(T).\n\nThe total return equals [ST – F0(T)] + F0(T) = ST.\n\n• Describe how a debtholder’s position may be considered similar to the sale of a put option on firm value.\n\nSolution:\n\nIf the value of the firm (VT) is below the face value of its debt outstanding, or VT < D at time T, we say the firm is insolvent and debtholders receive less than the face value (D) to settle their debt claim. Stated differently, a debtholder’s payoff is min(D, VT) = D – max(0, D – VT) and equals the debt face value (D) minus a put option on firm value (VT) with an exercise price of D, which represents a sold put on firm value.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA1008",
+    "module_name": "Option Replication Using Put–Call Parity"
+  }
+]

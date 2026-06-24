@@ -1,0 +1,1127 @@
+[
+  {
+    "text": "This module builds on the prior ones that provided an overview of asset-backed securities (ABS) and described the benefits of securitization, the securitization process, and typical securitization structures. This module focuses on the largest ABS market in the world, mortgage-backed securities (MBS). It introduces mortgage loans and their characteristic features; discusses residential MBS (RMBS), including mortgage pass-through securities and collateralized mortgage obligations (CMOs); and describes commercial MBS (CMBS). It shows how to measure, mitigate, and share securitization-related risks across different tranches and their characteristics, and it examines MBS cash flows and risks.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "their characteristics, and it examines MBS cash flows and risks.\n\n[Figure: Learning Module Overview]\n\n• Prepayment risk is the risk that the borrower does not repay the principal (or a portion of the principal) as scheduled. Contraction risk occurs when the borrower repays the principal faster than anticipated, while extension risk occurs when the borrower repays the principal more slowly than planned.\n\n• Mortgage-backed securities (MBS) are bonds created from securitizing mortgage loans. Mortgage loans provide borrowers the funds to purchase property and require borrowers to repay lenders on a mutually agreed schedule, otherwise the lender has the right to seize the property.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "pay lenders on a mutually agreed schedule, otherwise the lender has the right to seize the property.\n\n• MBS can be created based on either residential or commercial mortgages. Bonds created from the securitization of mortgages backed by residential properties are residential mortgage-backed securities (RMBS).\n\n• Because both scheduled principal repayments and unscheduled prepayments are made over the life of an MBS, the contractual maturity for an MBS does not reveal its actual payments and prepayments. The weighted average life is a measure widely used to assess when an MBS can be expected to be paid off.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "weighted average life is a measure widely used to assess when an MBS can be expected to be paid off.\n\n• A mortgage pass-through security is a security created when mortgage lenders pool mortgages together and use them to back securities that they sell to investors. The cash flows of a mortgage pass-through security depend on the monthly cash flows of the underlying pool of mortgages.\n\n• Collateralized mortgage obligations (CMOs) securitize mortgage pass-through securities or multiple pools of loans and are structured to redistribute the cash flows to different bond classes or tranches, thereby creating securities that have different exposures to prepayment risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "d classes or tranches, thereby creating securities that have different exposures to prepayment risk.\n\n• The tranching structure of a CMO can redistribute prepayment risk across the different tranches; the more senior a tranche is, the less exposure it has to prepayment risk and default risk.\n\n• Commercial mortgage-backed securities (CMBS) can consist of just a few underlying commercial mortgages, and so one default in a CMBS pool may significantly impact the CMBS investors. Investors must evaluate this unique concentration risk by analyzing the individual loans and properties backing the CMBS, the owners of the commercial properties themselves, as well as the CMBS structure.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "backing the CMBS, the owners of the commercial properties themselves, as well as the CMBS structure.\n\n• Unlike RMBS, CMBS offer investors call protection at either the structural or individual loan level and thus trade more like corporate bonds than RMBS. However, commercial mortgages often include a large balloon payment at maturity, making CMBS more vulnerable to a type of extension risk, balloon risk.\n\n[Figure: Self-Assessment]\n\n• Which of the following statements regarding the loan-to-value ratio (LTV) is most accurate?\n\n• The LTV for a given mortgage remains static for the life of the loan.\n\n• The higher the LTV, the more protection a lender has in the event of default.\n\n• LTV serves as a key measure in both residential and commercial mortgages.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "of default.\n\n• LTV serves as a key measure in both residential and commercial mortgages.\n\nSolution:\n\nThe correct answer is C. LTV serves as a key measure both in residential and commercial mortgages. LTV is calculated as the ratio of the amount of the mortgage to the property’s value. A is incorrect because over time, the LTV changes: As the borrower makes mortgage payments, including principal repayments, the outstanding balance on the loan is reduced and also, fluctuations in the market value of the property cause the borrower’s equity to change. B is incorrect because the higher the LTV, the less protection a lender has in the event of default.\n\n• Which of the following statements regarding mortgage-backed securities (MBS) is most accurate? MBS:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "Which of the following statements regarding mortgage-backed securities (MBS) is most accurate? MBS:\n\n• must be backed or guaranteed by a government or a quasi-government entity.\n\n• can be created by securitizing mortgages backed by residential or by commercial properties.\n\n• that use credit enhancements to reduce credit risk for securities backed by residential mortgages typically are agency RMBS.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "uce credit risk for securities backed by residential mortgages typically are agency RMBS.\n\nSolution:\n\nThe correct answer is B. The mortgages in MBS can either be residential mortgages or commercial mortgages. A is incorrect because MBS do not have to be guaranteed by the government or a quasi-government entity. But, when these mortgages or the securities issued backed by these mortgages are guaranteed by the government, there is a credit support. MBS backed by residential mortgages that are issued by private entities and not guaranteed by a federal agency or a government-sponsored enterprise (GSE) are called “non-agency RMBS.” C is incorrect because non-agency RMBS, not agency RMBS, typically use credit enhancements, such as insurance, letters of credit, guarantees, or subordinated interests, to mitigate the credit risk and improve the overall quality of the mortgage pool. These securities include credit enhancements because they are not guaranteed or insured by a government agency or by a GSE.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "e credit enhancements because they are not guaranteed or insured by a government agency or by a GSE.\n\n• When a mortgage is used as collateral for a mortgage pass-through security, the mortgage is most likely said to be:\n\n• enhanced.\n\n• securitized.\n\n• subordinated.\n\nSolution:\n\nThe correct answer is B. When a mortgage is used as collateral for a mortgage pass-through security, the mortgage is said to be securitized. A and C are incorrect because a mortgage that is used as collateral for a mortgage pass-through security is said to be securitized, not enhanced or subordinated.\n\n• Which of the following structures is created through time tranching?\n\n• Z-tranches\n\n• Floating-rate tranches\n\n• Principal-only (PO) securities\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "time tranching?\n\n• Z-tranches\n\n• Floating-rate tranches\n\n• Principal-only (PO) securities\n\nSolution:\n\nThe correct answer is A. Z-tranches and residual tranches are created through time tranching, which means they do not pay interest payments until a pre-set date. B is incorrect because floating-rate tranches carry interest rates that are linked to an index or a market reference rate (MRR) and are used to hedge interest rate risk in portfolios. C is incorrect because principal-only (PO) securities pay only the principal repayments from the pool and can be created either from mortgage pass-throughs or as a tranche in a CMO.\n\n• Which of the following risks most likely explains why the maturity of an MBS declines when interest rates decline?\n\n• Balloon risk\n\n• Extension risk\n\n• Contraction risk",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "f an MBS declines when interest rates decline?\n\n• Balloon risk\n\n• Extension risk\n\n• Contraction risk\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "clines when interest rates decline?\n\n• Balloon risk\n\n• Extension risk\n\n• Contraction risk\n\nSolution:\n\nThe correct answer is C. Contraction risk is the risk that the borrower might pay back the money borrowed more quickly than anticipated, reducing the amount of future payments the investor receives. When interest rates decline, actual prepayments will be higher than forecasted because homeowners will be more likely to refinance their mortgages. A is incorrect because balloon risk occurs when the borrower fails to make the balloon payment at the maturity of a loan with a balloon payment; it is a form of extension risk. B is incorrect because extension risk is the risk that the borrower might pay back the money borrowed more slowly than anticipated, extending rather than shortening the time of repayment and the maturity of the bond.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 12,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "an anticipated, extending rather than shortening the time of repayment and the maturity of the bond.\n\n• Which of the following statements related to mortgage-backed securities (MBS) is true?\n\n• The contractual maturity for an MBS accurately predicts future payments and prepayments.\n\n• A measure widely used by market participants for MBS is the weighted average life, or simply the average life, of the MBS.\n\n• A 30-year, option-free corporate bond and an MBS with a 30-year legal maturity with the same coupon rate offer equivalent interest rate risk.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 13,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "h a 30-year legal maturity with the same coupon rate offer equivalent interest rate risk.\n\nSolution:\n\nThe correct answer is B. A measure widely used by market participants for MBS is the weighted average life, or simply the average life, of the MBS. This measure gives investors an indication of how long they can expect to hold the MBS before it is paid off, assuming interest rates stay at current levels and thus expected prepayments are realized. A is incorrect because the contractual maturity for an MBS does not reveal its actual payments and prepayments. Unscheduled principal repayments will shorten the maturity of an MBS, but the pattern of repayments is driven by shifts in interest rates that are not known with certainty. C is incorrect because a 30-year, option-free corporate bond would not have the same prepayments/prepayment rates as an MBS with a 30-year legal maturity with the same coupon rate and thus would not offer equivalent interest rate risk.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 14,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ear legal maturity with the same coupon rate and thus would not offer equivalent interest rate risk.\n\n• A major difference between residential and commercial mortgage-backed securities is that:\n\n• CMBS securitize conforming mortgages and are collateralized by homogeneous properties as compared to properties backing an RMBS.\n\n• investors must evaluate the individual loans and properties backing a CMBS as well as the owners of the commercial properties themselves.\n\n• a CMBS pool may consist of thousands of mortgages from various parts of a country, while an RMBS may consist of a few homogenous residential mortgages.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 15,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "parts of a country, while an RMBS may consist of a few homogenous residential mortgages.\n\nSolution:\n\nThe correct answer is B. CMBS can consist of a few underlying commercial mortgages, whereas an RMBS pool may consist of thousands of mortgages from various parts of a country. Thus, one default in a CMBS pool may have a significant impact on the CMBS investors. Investors in the CMBS must consider explicitly this unique concentration risk by not only analyzing the CMBS structure but also the individual loans and properties backing the CMBS as well as the owners of the commercial properties themselves. A is incorrect because RMBS, not CMBS, securitize conforming mortgages and are collateralized by homogeneous (single-family) residential properties. C is incorrect because an RMBS pool, not a CMBS pool, may consist of thousands of mortgages from various parts of a country, while CMBS can consist of a few underlying commercial mortgages.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 16,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "es from various parts of a country, while CMBS can consist of a few underlying commercial mortgages.\n\n• Which of the following statements related to the debt service coverage (DSC) ratio, a key indicator of potential credit performance in commercial real estate lending, is most accurate? A DSC ratio:\n\n• is equal to the property’s annual net operating income (NOI) divided by its debt service.\n\n• is calculated as the ratio of the amount of the loan to the underlying property’s value.\n\n• that exceeds 1.0 indicates that the cash flows from the property are insufficient to cover the debt service while maintaining the property in its initial state of repair.\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 17,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "to cover the debt service while maintaining the property in its initial state of repair.\n\nSolution:\n\nThe correct answer is A. The DSC ratio is equal to the property’s annual NOI divided by its debt service. NOI is defined as the rental income reduced by cash operating expenses and a replacement reserve. Debt service is the annual amount of interest payments and principal repayments. B is incorrect because the ratio of the amount of the loan to the underlying property’s value is the LTV ratio, another key indicator of potential credit performance, not the DSC. C is incorrect because a DSC ratio that exceeds 1.0 indicates that the cash flows from the property are sufficient, not insufficient, to cover the debt service while maintaining the property in its initial state of repair.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 18,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 19,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ define prepayment risk and describe time tranching structures in securitizations and their purpose\nABS and MBS pass-through security cash flows are uncertain because scheduled and actual payments frequently differ. Borrower behavior, such as the early payment of interest and principal as well as payment delinquencies over the life of a loan, depends upon a number of factors, including the income of the borrower (household income or cash flows for a corporation), the terms and conditions of the loan (such as the original interest rate versus current rates and any prepayment penalties), and the sale of the underlying asset being financed. To correctly value these securities, investors make certain assumptions about the predicted contractual payments after factoring in prepayment risk. Prepayment risk is the risk that the principal or a proportion of the principal is paid back at a different pace from the contractually agreed scheduled payment plan by the borrower. Prepayment risk has two components: contraction risk and extension risk, both of which reflect changes in the general level of interest rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 20,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "When interest rates decline, actual prepayments for fixed-rate mortgages will be higher than forecasted because homeowners will refinance at lower interest rates. Mortgage refinancing is particularly common in the US given the absence of loan prepayment penalties, which are more prevalent in other countries. Thus, the maturity of an MBS will be shorter than what was anticipated at the time of purchase. Contraction risk is the risk that the borrower repays the principal or a portion of the principal in a shorter period of time than the contractually agreed scheduled payment, reducing the amount of future payments the investor receives. For investors, this has two adverse consequences. First, investors must reinvest the proceeds at lower interest rates. Second, the prepayment option reduces the potential price appreciation for the bond.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk",
+    "chunkIndex": 21,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "interest rates. Second, the prepayment option reduces the potential price appreciation for the bond.\n\nWhen interest rates increase, actual prepayments will be lower than forecasted because homeowners will become less likely to refinance their mortgages and may even delay new home purchases. Thus, the maturity of an MBS will be longer than what was anticipated at the time of purchase. Extension risk is the risk that the borrower repays the principal or a proportion of the principal in a longer time period than the contractually agreed scheduled payment. For investors, this has adverse consequences: Higher interest rates reduce the value of the cash flows investors receive. Therefore, payments the investors receive will be discounted at a higher interest rate, and the extension stretches out the payments the investors receive.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk",
+    "chunkIndex": 22,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "unted at a higher interest rate, and the extension stretches out the payments the investors receive.\n\nThe structure of a securitization may also allow the redistribution of “prepayment risk” among bond classes. An approach for reducing this risk is to create bond classes that possess different expected maturities. This is referred to as time tranching. For instance, a securitization pool may contain sequential tranching, where the principal repayments flow first to one tranche until the principal is fully repaid for that tranche and then to the sequential tranche until the principal is repaid for that tranche.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk",
+    "chunkIndex": 23,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "If the Residential Loan Trust (RLT) had issued the MBS with different expected maturities by bond class, rather than all the MBS being due in four years, the MBS investors also could select bonds based on their expected maturity. However, the investors could face prepayment or extension risk in this instance. The specific maturity dates are noted in Exhibit 1.\n\n[Figure: Exhibit 1: Overview of Notes Issued by Residential Loan Trust – Brief Summary of Maturity\n                        Terms]",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Time Tranching with Waterfall for RLT MBS",
+    "chunkIndex": 24,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "of Notes Issued by Residential Loan Trust – Brief Summary of Maturity\n                        Terms]\n\n| Maturity of Mortgage-Backed Notes Issued by the Residential Loan Trust |\n| --- |\n| Issuer: | Residential Loan Trust (RLT) |\n| Status and Ranking of Payments | Tranches |\n| Class A Notes rank senior to the Class B, C, & D Notes. | Tranche A Notes |\n| Face value: EUR825 millionInterest rate: MRR + 0.50%Maturity: One year |\n| Class B Notes rank senior to Class C & D Notes and rank junior to Class A Notes. | Tranche B Notes |\n| Face value: EUR100 millionInterest rate: MRR + 1.50%Maturity: Two years |\n| Class C Notes rank senior to the Class D Notes and rank junior to Class A & B Notes. | Tranche C Notes |\n| Face value: EUR50 millionInterest rate: MRR + 2.50%Maturity: Three years |\n| Class D Notes will rank junior to Class A, B, & C Notes. | Tranche D Notes |\n| Face value: EUR25 millionInterest rate: VariableMaturity: Four years |\n| Principal Payment: | To be paid on [Maturity Date] |\n| Seniority: | The Notes are secured obligations of RLT. |\n| Business Days: | Frankfurt |\nFor the investor purchasing EUR5 million across Tranche B and Tranche C notes, loan prepayments could impact principal repayment as noted below:",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Time Tranching with Waterfall for RLT MBS",
+    "chunkIndex": 25,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "oss Tranche B and Tranche C notes, loan prepayments could impact principal repayment as noted below:\n\n|  | Timing of Principal Repaid |\n| --- | --- |\n| Investor’s Initial RLT MBS Purchases | When principal is repaid if no prepayments in the RLT collateral pool | When principal is repaid if interest rates decline early in year two, thereby driving immediate prepayments in the RLT pool |\n| Class A Notes | EUR0 million | One year, per MBS terms | One year, per MBS terms |\n| Class B Notes | EUR3 million | Two years, per MBS terms | Less than two years |\n| Class C Notes | EUR2 million | Three years, per MBS terms | Less than three years |\n| Class D Notes | EUR0 million | Four years, per MBS terms | Less than four years |\nWe would require additional information about the value of all prepayments and their exact timing to identify the exact principal repayment date.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Time Tranching with Waterfall for RLT MBS",
+    "chunkIndex": 26,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "the value of all prepayments and their exact timing to identify the exact principal repayment date.\n\nAs seen in Exhibit 1, it is possible and quite common for a securitization to have structures with both credit tranching (subordinated structures) and time tranching (different expected maturities).\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Time Tranching with Waterfall for RLT MBS",
+    "chunkIndex": 27,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "Investors are exposed to certain types of idiosyncratic risks when buying asset-backed securities (ABS). For buyers of auto ABS, major automaker recalls are a known risk to bond investors. In 2015, the US Securities and Exchange Commission (SEC) accused Volkswagen (VW), one of the world’s largest carmakers, and its CEO Martin Winterkorn with defrauding American investors during an emissions scandal (the “Dieselgate” scandal). Volkswagen later admitted that it cheated on diesel emission tests, and this admission wiped billions of euros from the company’s market value and led to the resignation of Winterkorn. The emissions scandal that rocked Volkswagen also impacted ABS tied to car loans and leases. Sales of auto ABS were booming in the years just prior to the scandal as investors sought higher-yielding products given the low interest-rate environment.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 28,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "to the scandal as investors sought higher-yielding products given the low interest-rate environment.\n\nAbout USD5.6 billion worth of VW auto ABS were outstanding in 2015, with USD4.39 billion coming from bonds backed by loans and leases. Volkswagen, facing potential fines and litigation, found its ability to attract new business temporarily crimped, forcing down the values of the cars backing such loans. There were USD1.25 billion worth of bonds that were backed by car dealer inventories of VW cars, known as dealer floorplan ABS. For dealer floorplan ABS, the ABS trust benefits from VW financing assistance, including but not limited to VW’s pledge to repurchase unsold new vehicles and inventory. Car dealers, told to immediately halt sales of popular 2015 and 2016 models, including Volkswagen's Jetta and Beetle convertible, were saddled with unsalable product. Dealers had a number of cars that they could not sell, so inventory did not turn over as rapidly. The ABS most adversely affected by VW’s sales stoppage of certain 2015 and 2016 diesel models was the dealer floorplan securitization.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 29,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "VW’s sales stoppage of certain 2015 and 2016 diesel models was the dealer floorplan securitization.\n\nDebt investors were demanding greater compensation from Volkswagen after the company said its emissions-cheating scandal would cost the firm more than EUR6.5 billion. Volkswagen, a frequent issuer in Europe’s asset-backed securities market, said that EUR2.6 billion of loans or leases for vehicles built with engines using cheating software were packaged into its securitizations.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 30,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ases for vehicles built with engines using cheating software were packaged into its securitizations.\n\nLate in 2015, Volkswagen was marketing a new auto ABS with a yield premium that was three times bigger than a similar deal earlier that year. The German carmaker was offering to pay about 60 bps to 65 bps more than benchmark rates for top-ranking notes of the securitization of auto leases. In comparison, Volkswagen paid a spread of 20 bps over the one-month euro interbank offered rate for similar debt in April 2015.\n\n[Figure: Question Set]\n\n• Creating bond classes that possess different expected maturities is referred to as:\n\n• subordination.\n\n• time tranching.\n\n• credit tranching.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 31,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "d maturities is referred to as:\n\n• subordination.\n\n• time tranching.\n\n• credit tranching.\n\nSolution:\n\nThe correct answer is B. An approach for reducing “prepayment risk” or “extension risk” among bond classes is to create bond classes that possess different expected maturities. This is referred to as time tranching. A and C are incorrect because subordination, also commonly referred to as a “waterfall” structure, involves directing losses to the subordinated bond classes before the senior bond classes, not creating bond classes that possess different expected maturities.\n\n• Identify which of the following statements regarding securitized products is most accurate:\n\n• With time tranching, the tranches of a CMO amortize over time and all tranches mature at the same time.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 32,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "h time tranching, the tranches of a CMO amortize over time and all tranches mature at the same time.\n\n• Pass-through securities are the simplest securitized structure and involve issuers retaining the underlying assets.\n\n• In a true securitization, the underlying pool of assets is removed from the balance sheet and transferred into an independent legal entity that issues securities backed by these assets.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 33,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ansferred into an independent legal entity that issues securities backed by these assets.\n\nSolution:\n\nThe correct answer is C. In a true securitization, the specific pool of assets is removed from the balance sheet and transferred into a separate and independent legal entity that then issues securities backed by these pooled assets. A is incorrect because time tranching is an approach to reduce prepayment or extension risk by creating bond classes that possess different expected maturities. B is incorrect because covered bonds, not pass-through securities, are the simplest securitization structure; they involve the issuer retaining the underlying assets on its balance sheet.\n\n• Issuing the collateralized bond classes with different expected maturities is most likely designed to mitigate:",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 34,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "collateralized bond classes with different expected maturities is most likely designed to mitigate:\n\n• credit risk.\n\n• default risk.\n\n• prepayment risk.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 35,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "is most likely designed to mitigate:\n\n• credit risk.\n\n• default risk.\n\n• prepayment risk.\n\nSolution:\n\nThe correct answer is C. Prepayment risk is the uncertainty that the cash flows will be different from the scheduled cash flows as set forth in the lease agreement because of the lessors’ ability to alter payments. The creation of bond classes with different expected maturities, referred to as time tranching, allows prepayment risk to be redistributed among bond classes. A is incorrect because credit risk pertains to the risk of default in the assets backing the collateralized bonds, not to the timing of payments, and B is incorrect because default risk again pertains to the risk of default in the assets backing the collateralized bonds.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 36,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "e default risk again pertains to the risk of default in the assets backing the collateralized bonds.\n\n• Determine the correct answers to complete the following sentences:\n\n_______ is the risk that the borrower might pay back the money borrowed more quickly than anticipated, reducing the amount of future payments the investor receives. _______ is the risk that the borrower might pay back the money borrowed more slowly than anticipated, extending the time of repayment and the maturity of the bond.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 37,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "re slowly than anticipated, extending the time of repayment and the maturity of the bond.\n\nSolution:\n\nContraction risk is the risk that the borrower might pay back the money borrowed more quickly than anticipated, reducing the amount of future payments the investor receives. Extension risk is the risk that the borrower might pay back the money borrowed more slowly than anticipated, extending the time of repayment and the maturity of the bond.",
+    "sectionPath": "Learning Outcome > 2.1. Prepayment Risk > Volkswagen Emissions Scandal",
+    "chunkIndex": 38,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe fundamental features of residential mortgage loans that are securitized\nThis lesson describes fundamental features of mortgage loans, the building block of the largest ABS market, the mortgage-backed securities (MBS) market. MBS are bonds created from the securitization of mortgages. A mortgage loan is secured by the collateral of a specified real estate property that obliges the borrower to make a predetermined series of payments to the lender. The mortgage lender has a first lien and security interest in the property, which gives the lender the right to seize the collateral if the borrower does not pay as agreed. Upon a default on the mortgage loan, the lender can potentially foreclose on the property. The foreclosure would allow the lender to take possession of the property and ultimately sell the property to recover funds toward satisfying the outstanding debt obligation.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 40,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "and ultimately sell the property to recover funds toward satisfying the outstanding debt obligation.\n\nTypically, the amount of the loan advanced to buy the property is less than the property’s purchase price: The difference is the down payment. The ratio of the amount of the mortgage to the property’s value is called the loan-to-value ratio (LTV). The lower the LTV, the higher the borrower’s equity. From the lender’s perspective, the higher the borrower’s equity, the less likely the borrower is to default. Moreover, the lower the LTV, the more protection the lender has if the borrower does default and the lender repossesses and sells the property. When the loan is first taken out, the borrower’s equity in the property is equal to the down payment. Over time, the LTV changes: As the borrower makes mortgage payments, including principal repayments, the outstanding balance on the loan is reduced and as the market value of the property changes, the borrower’s equity also changes. LTV serves as a key measure both in residential and commercial mortgages.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 41,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "wer’s equity also changes. LTV serves as a key measure both in residential and commercial mortgages.\n\nThe capacity to sustain debt payments is another consideration. For residential lending, the metric is the debt-to-income ratio (DTI), which compares an individual’s monthly debt payments to their monthly pre-tax, gross income. Lenders, including mortgage lenders, use the DTI to measure an individual’s ability to manage monthly payments and repay debts. A low DTI shows a balance between income and debt and suggests that the borrower could sustain additional debt. A high DTI ratio signals that the borrower may carry too much debt for the amount of income earned each month. Typically, lenders want to see low DTI ratios before extending loans to a potential borrower.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "A borrower wishes to secure a mortgage loan to purchase a house. Information regarding the house, the desired loan, and the buyer’s finances is shown below:\n\n• House Price: EUR800,000\n\n• Desired Loan Amount: EUR600,000\n\n• Annual interest rate: 4.50%\n\n• Loan term: 20 years/240 months\n\n• Borrower’s annual pre-tax gross income EUR141,000\n\nThe associated loan-to-value ratio (LTV) can be calculated using the desired loan value and the anticipated house price, as shown here:\n\n $L T V = (L o a n A m o u n t)/(H o u s e P r i c e)$ \n\n $L T V = (E U R 600,000)/(E U R 800,000) = 75 %$  .\n\nTo calculate the debt-to-income ratio (DTI), we use the monthly debt payment and the borrower’s monthly pre-tax gross income:",
+    "sectionPath": "Learning Outcome > LTV and DTI Calculation",
+    "chunkIndex": 43,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "income ratio (DTI), we use the monthly debt payment and the borrower’s monthly pre-tax gross income:\n\n| Month | Total Monthly Payment | Monthly Interest Payment | Monthly Principal Payment | Remaining Principal |\n| --- | --- | --- | --- | --- |\n| 1 | 3,795.90 | 2,250.00 | 1,545.90 | 598,454.10 |\n| 2 | 3,795.90 | 2,244.20 | 1,551.69 | 596,902.41 |\n| 3 | 3,795.90 | 2,238.38 | 1,557.51 | 595,344.90 |\n| 4 | 3,795.90 | 2,232.54 | 1,563.35 | 593,781.55 |\n| 5 | 3,795.90 | 2,226.68 | 1,569.22 | 592,212.33 |\n| 236 | 3,795.90 | 70.38 | 3,725.52 | 15,042.30 |\n| 237 | 3,795.90 | 56.41 | 3,739.49 | 11,302.81 |\n| 238 | 3,795.90 | 42.39 | 3,753.51 | 7,549.30 |\n| 239 | 3,795.90 | 28.31 | 3,767.59 | 3,781.71 |\n| 240 | 3,795.90 | 14.18 | 3,781.71 | (0.00) |\nWe calculate the monthly debt payment, with the first five and final five monthly payments of the 20-year mortgage. Putting the borrower’s monthly pre-tax gross income and the monthly mortgage payment into the DTI formula provides the following DTI ratio:",
+    "sectionPath": "Learning Outcome > LTV and DTI Calculation",
+    "chunkIndex": 44,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "gross income and the monthly mortgage payment into the DTI formula provides the following DTI ratio:\n\n $D T I = (M o n t h l y D e b t P a y m e n t)/(M o n t h l y p r e − t a x g r o s s i n c o m e)$ \n\n $D T I = (E U R 3 , 795.90)/((E U R 141,000 / 12)) = 32.31 %$  .",
+    "sectionPath": "Learning Outcome > LTV and DTI Calculation",
+    "chunkIndex": 45,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "− t a x g r o s s i n c o m e)$ \n\n $D T I = (E U R 3 , 795.90)/((E U R 141,000 / 12)) = 32.31 %$  .\n\nIn the United States, market participants typically identify two types of mortgages based on the credit quality of the borrower: prime loans and subprime loans. Prime loans have borrowers of high credit quality with strong employment and credit histories, a low DTI, substantial equity in the underlying property, and a first lien on the mortgaged property serving as the collateral for the loan. Subprime loans have borrowers with lower credit quality, high DTI, and/or are loans with higher LTV, and include loans that are secured by second liens otherwise subordinated to other loans.",
+    "sectionPath": "Learning Outcome > LTV and DTI Calculation",
+    "chunkIndex": 46,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The mortgages in MBS can either be residential mortgages or commercial mortgages. The bonds created from the securitization of mortgages backed by residential properties are residential mortgage-backed securities (RMBS).\n\nIn the United States, Canada, Japan, and South Korea, there is a distinction between RMBS that are guaranteed by the government or a quasi-government entity and RMBS that are not. In the United States, securities backed by residential mortgages are divided into three sectors:\n\n• Guaranteed by a federal agency;\n\n• Guaranteed by government-sponsored enterprises (GSEs); and\n\n• Issued by private entities and thus not guaranteed by a federal agency or a GSE.",
+    "sectionPath": "Learning Outcome > 3.1. Agency and Non-Agency RMBS",
+    "chunkIndex": 47,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ises (GSEs); and\n\n• Issued by private entities and thus not guaranteed by a federal agency or a GSE.\n\nThe first two sectors are referred to as agency RMBS, and the third sector is referred to as non-agency RMBS. Agency RMBS include securities issued by government agencies. These RMBS carry the full faith and credit of the government, essentially a guarantee with respect to timely payment of interest and repayment of principal. Agency RMBS also include RMBS issued by GSEs. RMBS issued by GSEs do not carry the full faith and credit of the government, but rather the GSEs’ guarantee of the timely payment of interest and principal for the securities. The GSE’s charge a fee for this guarantee.",
+    "sectionPath": "Learning Outcome > 3.1. Agency and Non-Agency RMBS",
+    "chunkIndex": 48,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ely payment of interest and principal for the securities. The GSE’s charge a fee for this guarantee.\n\nDue to changing regulatory guidance and increased scrutiny, non-agency-RMBS all but disappeared after the global financial crisis. They were issued by banks, financial institutions, and other private businesses and were not beneficiaries of government guarantees. These private pass-throughs or private label MBS gained credit enhancement through pool insurance, letters of credit, guarantees, or subordination. Non-agency RMBS securitized mortgages were collateralized by non-conforming mortgages, or by subprime, highly risky mortgages. Some residential home improvement loans, such as solar ABS discussed in an earlier lesson, that are subordinated to primary mortgage liens are now securitized in increasing volume.",
+    "sectionPath": "Learning Outcome > 3.1. Agency and Non-Agency RMBS",
+    "chunkIndex": 49,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "Mortgages contain certain features that give the borrower and the lender certain rights throughout the contract. The most important right a borrower has is the option to prepay a mortgage by making any payment on the principal that exceeds the scheduled principal repayment. The prepayment option or an early repayment option may entitle the borrower to prepay all or part of the outstanding mortgage principal prior to maturity. This creates a risk from the lender’s or investor’s viewpoint: the cash flow amounts and timing cannot be known with certainty. This prepayment risk affects all mortgages that allow prepayment, not only the level-payment, fixed-rate, fully amortizing mortgages.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features",
+    "chunkIndex": 50,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "mortgages that allow prepayment, not only the level-payment, fixed-rate, fully amortizing mortgages.\n\nLenders reduce this risk by stipulating a monetary penalty for prepayment that compensates the lender for the difference between the contract rate and the prevailing mortgage rate if the borrower prepays when interest rates decline. It is an effective mechanism that provides some certainty for the lender and reduces the incentive to prepay a mortgage. Prepayment penalty mortgages are quite common in Europe, while in the United States few mortgages have prepayment penalties.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features",
+    "chunkIndex": 51,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ages are quite common in Europe, while in the United States few mortgages have prepayment penalties.\n\nWhen the borrower fails to make the contractual loan payments as stipulated in the note and loan documents, it may trigger a default on the mortgage loan that would allow the lender to potentially foreclose on the property and sell it. But the proceeds received from the sale of the property may be insufficient to recoup the losses. In a recourse loan, the lender has a claim against the borrower for the shortfall (deficiency) between the amount of the outstanding mortgage balance and the proceeds received from the sale of the property. In a non-recourse loan, the lender does not have such a claim against the borrower and thus can look only to the property to recover the outstanding mortgage balance. In the United States, recourse is typically determined by the state, and residential mortgages are non-recourse loans in many states. In contrast, residential mortgages in most European countries are recourse loans.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features",
+    "chunkIndex": 52,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ns in many states. In contrast, residential mortgages in most European countries are recourse loans.\n\nThe recourse/non-recourse feature of a mortgage has implications for projecting the likelihood of defaults by borrowers, particularly for mortgages where the LTV exceeds 100%—sometimes referred to as “underwater mortgages.”\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features",
+    "chunkIndex": 53,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "A mortgage is said to be in negative equity, or “underwater,” when a home is valued for less than the amount their owners owe the banks holding their mortgage loans. Being underwater is typically a precursor to foreclosure.\n\nThe most extreme example of widespread underwater mortgages occurred during the Global Financial Crisis of 2008–09 (GFC). At the end of 2009, almost 10.7 million, or 23% of, US residential properties were underwater. An additional 2.3 million mortgages were approaching negative equity, meaning they had less than 5% equity.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 54,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "tional 2.3 million mortgages were approaching negative equity, meaning they had less than 5% equity.\n\nThis phenomenon existed primarily because of loose credit underwriting standards and inflated home prices from 2004–06, followed by declining home prices and high leverage on non-recourse mortgage loans provided by banks and other debt capital providers.\n\nThe distribution of negative equity was heavily concentrated in five states: Nevada (65%), followed by Arizona (48%), Florida (45%), Michigan (37%), and California (35%). Among the top five states, the average negative equity share was 40%, compared to 14% for the remaining states.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 55,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "op five states, the average negative equity share was 40%, compared to 14% for the remaining states.\n\nThe rise in negative equity is closely tied to increases in pre-foreclosure activity. At one end of the spectrum, borrowers with equity tend to have very low default rates. At the other end, investors tend to more commonly default on their mortgages once in negative equity, as their default rate is typically 2% to 3% higher than owner-occupied homes with similar degrees of negative equity. For the highest level of negative equity, investors and owners behave very similarly and default at similar rates. Strategic default on the part of the owner occupier becomes more likely at such high levels of negative equity, especially when the mortgage loan is non-recourse.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 56,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "re likely at such high levels of negative equity, especially when the mortgage loan is non-recourse.\n\nIf the mortgage is non-recourse, the borrower may have an incentive to strategically default on an underwater mortgage and allow the lender to foreclose on the property, even if the borrower has resources available to continue to make mortgage payments. Although there are negative consequences to a “strategic default,” such as lower credit scores and a reduced ability to borrow in the future, some borrowers may make use of this approach. Where mortgages are recourse loans, a strategic default is less likely because the lender can recover the shortfall from the borrower’s other assets and/or income.\n\n[Figure: Question Set]\n\n• Determine the correct answers to complete the following sentences:",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 57,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ncome.\n\n[Figure: Question Set]\n\n• Determine the correct answers to complete the following sentences:\n\n___________ are bonds created from the securitization of mortgages. A ____________ is secured by the collateral of some specified real estate property that obliges the borrower to make a predetermined series of payments to the lender.\n\nSolution:\n\nMBS are bonds created from the securitization of mortgages. A mortgage loan is secured by the collateral of some specified real estate property that obliges the borrower to make a predetermined series of payments to the lender.\n\n• A borrower procures a JPY33,165,000 loan for a JPY36,850,000 house in Tokyo. Calculate the LTV for this transaction and explain why the lender uses this measure.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 58,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "kyo. Calculate the LTV for this transaction and explain why the lender uses this measure.\n\nSolution:\n\nThe LTV (loan-to-value ratio) is the ratio of the amount of the mortgage to the property’s value.\n\n $L T V = (Amount of the mortgage)/(Property's value)$ \n\n $L T V = (33,165,000)/(36,850,000)$ \n\n $L T V = 90.0 %$  .\n\nThe lender uses the LTV ratio to assess the likelihood that a borrower will default. The lower the LTV, the higher a borrower’s equity. The higher the borrower’s equity, the less likely a default.\n\n• Identify the mortgage feature below that corresponds to its description. (Matching)",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 59,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ly a default.\n\n• Identify the mortgage feature below that corresponds to its description. (Matching)\n\n| 1. Maturity | A. The contract or note rate |\n| --- | --- |\n| 2. Mortgage Interest Rate | B. The right of a borrower to pay more than the scheduled principal required |\n| 3. Amortization | C. The rights of a lender when the borrower fails to make required loan payments |\n| 4. Right to Prepay | D. The typical term |\n| 5. Rights in a Foreclosure | E. The set schedule for repayment of the mortgage |\nSolution:\n\n• D is correct. Maturity is the typical term or number of years to maturity of a mortgage.\n\n• A is correct. The interest rate on a mortgage is called the mortgage rate, contract rate, or note rate, and it varies among countries.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 60,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "a mortgage is called the mortgage rate, contract rate, or note rate, and it varies among countries.\n\n• E is correct. Amortization pertains to the pace at which the balance of a loan is gradually reduced over time according to a set schedule.\n\n• B is correct. A prepayment option (or early repayment option) may entitle the borrower to prepay all or part of a mortgage’s outstanding principal prior to maturity.\n\n• C is correct. When a borrower fails to make the contractual loan payments, the lender’s rights in a foreclosure allow foreclosure and sale of the property.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 61,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "tual loan payments, the lender’s rights in a foreclosure allow foreclosure and sale of the property.\n\n• A real estate investor has obtained a recourse mortgage loan on a shopping center from a bank. The loan has an outstanding balance of USD7,000,000, while the property is valued at only USD5,000,000. In the event of a default on the loan, the bank has a claim on:\n\n• the property.\n\n• the borrower’s personal assets.\n\n• both the property and the borrower’s personal assets.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 62,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "the borrower’s personal assets.\n\n• both the property and the borrower’s personal assets.\n\nSolution:\n\nThe correct answer is C. In a recourse loan, the lender has a claim against the borrower for the shortfall (deficiency) between the amount of the outstanding mortgage balance and the proceeds received from the sale of the property. A is incorrect because in a non-recourse loan, the lender has a claim against only the property for any shortfall between the amount of the outstanding mortgage balance and the proceeds received from the sale of the property. B is incorrect because mortgage lending entails a first lien and security interest in the property, which is the lender’s collateral.",
+    "sectionPath": "Learning Outcome > 3.2. Mortgage Contingency Features > Underwater Mortgages during the 2008–09 Global Financial Crisis",
+    "chunkIndex": 63,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe types and characteristics of residential mortgage-backed securities, including mortgage pass-through securities and collateralized mortgage obligations, and explain the cash flows and risks for each type\nThis section starts with a discussion of different RMBS types, to continue with an overview of mortgage pass-through securities and non-agency RMBS. It concludes with collateralized mortgage obligations.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 64,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "pass-through securities and non-agency RMBS. It concludes with collateralized mortgage obligations.\n\nA mortgage pass-through security is a security created when mortgage lenders pool mortgages together and sell securities to investors. The cash flow from the mortgage pool––monthly payments of principal, interest, and prepayments––are “passed through” to the security holders. A pool can consist of several thousand or only a few mortgages. When a mortgage is used as collateral for a mortgage pass-through security, the mortgage is said to be securitized.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 65,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The cash flows of a mortgage pass-through security depend on the monthly cash flows of the underlying pool of mortgages. The amount and the timing of the cash flows from the pool of mortgages cover both the cash flow passed through to the security holders and administrative charges for servicing the pool; the structure is depicted in Exhibit 2.\n\n[Figure: Exhibit 2: Mortgage Pass-Through]\n [Figure: Principal, interest, and prepayments are cash flows received by investors. Servicing fee is deducted from the principal, coupon, and prepayment amounts before being distributed to investors.] \n\nNote: WAC = weighted average coupon rate.",
+    "sectionPath": "Learning Outcome > 4.1. Mortgage Pass-Through Securities",
+    "chunkIndex": 66,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "epayment amounts before being distributed to investors.] \n\nNote: WAC = weighted average coupon rate.\n\nThese administrative charges include collecting monthly payments from borrowers, forwarding proceeds to owners of the loan, sending payment notices to borrowers, maintaining records of the outstanding mortgage balance, initiating foreclosure proceedings if necessary, and providing tax information to borrowers when applicable. Additionally, the issuer or financial guarantor of the mortgage pass-through security may charge fees for guaranteeing the issue. All these fees are typically calculated as a portion of the mortgage rate.\n\nA comparison of MBS and RMBS can be found in Exhibit 3.\n\n[Figure: Exhibit 3: Comparison of MBS and RMBS]",
+    "sectionPath": "Learning Outcome > 4.1. Mortgage Pass-Through Securities",
+    "chunkIndex": 67,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "mparison of MBS and RMBS can be found in Exhibit 3.\n\n[Figure: Exhibit 3: Comparison of MBS and RMBS]\n\n|  | Mortgage-Backed Securities (MBS) | Residential Mortgage-Backed Securities (RMBS) |\n| --- | --- | --- |\n| Underlying collateral | Residential or commercial mortgages | Residential mortgages and/or mortgage pass-through securities |\n| Subtype | RMBS CMBS | Mortgage pass-through securities Collateralized mortgage obligations (CMOs), including sequential pay, planned amortization class (PAC), and support tranches Agency RMBS Non-Agency RMBS |\nA mortgage pass-through security’s coupon rate is called the pass-through rate and is lower than the weighted average mortgage rate earned on the underlying pool of mortgages because of administrative charges. The pass-through rate that the investor receives is said to be “net interest” or “net coupon.”",
+    "sectionPath": "Learning Outcome > 4.1. Mortgage Pass-Through Securities",
+    "chunkIndex": 68,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "rges. The pass-through rate that the investor receives is said to be “net interest” or “net coupon.”\n\nThe mortgages in a securitization pool are heterogeneous: outstanding principal, interest rates, and maturities vary across the mortgages. Consequently, for each mortgage pass-through security, a weighted average coupon rate (WAC) and a weighted average maturity (WAM) are determined. The WAC is calculated by weighting the mortgage rate of each mortgage in the pool by the percentage of the outstanding mortgage balance relative to the outstanding amount of all the mortgages in the pool. Similarly, the WAM is calculated by weighting the remaining number of months to maturity of each mortgage in the pool by the outstanding mortgage balance relative to the outstanding amount of all the mortgages in the pool.",
+    "sectionPath": "Learning Outcome > 4.1. Mortgage Pass-Through Securities",
+    "chunkIndex": 69,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "he outstanding mortgage balance relative to the outstanding amount of all the mortgages in the pool.\n\nExhibit 4 shows the five mortgages underlying a specific mortgage-backed security.\n\n[Figure: Exhibit 4: Weighted Average Coupon Rate and Weighted Average Maturity]",
+    "sectionPath": "Learning Outcome > 4.1. Mortgage Pass-Through Securities",
+    "chunkIndex": 70,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ge-backed security.\n\n[Figure: Exhibit 4: Weighted Average Coupon Rate and Weighted Average Maturity]\n\n| Mortgage | Interest rate (i) | Beginning Balance (BB) | Current Balance (CB) | Original Term (months) | Number of Months to Maturity (MM) |\n| --- | --- | --- | --- | --- | --- |\n| A | 2.50% | EUR300,000 | EUR238,000 | 240 | 180 |\n| B | 3.30% | EUR420,000 | EUR380,000 | 600 | 480 |\n| C | 2.80% | EUR100,000 | EUR87,000 | 288 | 240 |\n| D | 4.00% | EUR280,000 | EUR132,000 | 360 | 120 |\n| E | 3.70% | EUR350,000 | EUR312,000 | 384 | 312 |\n|  |  | EUR1,450,000 | EUR1,149,000 |  |  |\nThe weighted average coupon rate for this MBS is calculated as follows:\n\n $W A C = i_A ((C B_A)/(∑_C B)) + i_B ((C B_B)/(∑_C B)) + i_C ((C B_C)/(∑_C B)) + i_D ((C B_D)/(∑_C B)) + i_E ((C B_E)/(∑_C B))$",
+    "sectionPath": "Learning Outcome > 4.1. Mortgage Pass-Through Securities",
+    "chunkIndex": 71,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": ")) + i_B ((C B_B)/(∑_C B)) + i_C ((C B_C)/(∑_C B)) + i_D ((C B_D)/(∑_C B)) + i_E ((C B_E)/(∑_C B))$\n\n $[(WAC=2.50%((238,000)/(1,149,000))+3.30%((380,000)/(1,149,000))+2.80%((87,000)/(1,149,000))); (+4.00%((132,000)/(1,149,000))+3.70%((312,000)/(1,149,000)))]$ \n\nWAC = 3.29%.\n\nThe weighted average maturity for this MBS is calculated as follows:\n\n $[(WAM=MM_A((C B_A)/(∑_C B))+MM_B((C B_B)/(∑_C B))+MM_C((C B_C)/(∑_C B))); (+MM_D((C B_D)/(∑_C B))+MM_E((C B_E)/(∑_C B)))]$ \n\n $[(WAM=180((238,000)/(1,149,000))+480((380,000)/(1,149,000))+240((87,000)/(1,149,000))); (+120((132,000)/(1,149,000))+312((312,000)/(1,149,000))month)]$ \n\nWAM =313 months.",
+    "sectionPath": "Learning Outcome > 4.1. Mortgage Pass-Through Securities",
+    "chunkIndex": 72,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "Collateralized mortgage obligations securitize mortgage pass-through securities or multiple pools of loans. CMOs are structured to redistribute the cash flows to different bond classes or tranches and create securities that have different exposures to prepayment risk. Exhibit 5 depicts a simplified CMO structure where the cash flows are pooled and redistributed across the different tranches.\n\n[Figure: Exhibit 5: Collateralized Mortgage Obligation (CMO)]\n [Figure: Complex cash flow dynamics and structure of a C M O S P E, providing insight into how cash flows are generated from mortgage assets, distributed to investors through various tranches, and ultimately paid out to different classes of security holders.]",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs)",
+    "chunkIndex": 73,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "estors through various tranches, and ultimately paid out to different classes of security holders.]\n\nExpand / Collapse Extended DescriptionCash flow hierarchy within the C M O structure. Tranche A, with the lowest risk and return, receives and pays first, followed by Tranche B, Tranche C, and Tranche F, which carries the highest risk and potential return. This reflects the concept of \"trenching\" in C M Os, where different investors can choose tranches based on their risk tolerance and investment objectives.The tranching structure in the CMOs cannot eliminate prepayment risk, but it can redistribute the prepayment risk across the different tranches, insulating some tranches more than others. The CMO tranche structures reduce the uncertainties of the size and timing of payments investors receive. The features of these tranches are designed to specifically meet the various needs of institutional investors. Across the range of CMO structures, the more senior a tranche is, the less exposure it has to prepayment risk and default risk.",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs)",
+    "chunkIndex": 74,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "In sequential-pay CMO structures, each tranche would be retired sequentially. This is an example of time tranching. One class begins to receive principal payments from the underlying securities only after the principal on any previous class has been completely paid off and retired. All principal payments are made to Tranche A until the principal balance for Tranche A is zero. After Tranche A is paid off, the principal payments go to Tranche B until the principal balance for Tranche B is zero. This continues until all the tranches are repaid.",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs) > 4.2.1. Sequential-Pay CMO",
+    "chunkIndex": 75,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "until the principal balance for Tranche B is zero. This continues until all the tranches are repaid.\n\nTo illustrate a sequential-pay CMO, let us use a hypothetical transaction with the terms outlined above. The collateral for this CMO is the mortgage pass-through security described in Exhibit 2, where the total par value of the collateral is USD100 million, the pass-through coupon rate is 4%, the WAC is 4.55%, and the WAM is 360 months (about 30 years). From this collateral, three tranches are created, as shown in Exhibit 6. The coupon rate varies with the differences in maturity and reflects the term structure of interest rates, among other factors. Exhibit 6 shows the resulting structure.",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs) > 4.2.1. Sequential-Pay CMO",
+    "chunkIndex": 76,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "the term structure of interest rates, among other factors. Exhibit 6 shows the resulting structure.\n\n[Figure: Exhibit 6: Sequential-Pay CMO]\n [Figure: Special purpose entity refers to a legally separate entity created for a specific purpose, such as issuing asset-backed securities or managing a collateralized loan obligation.]",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs) > 4.2.1. Sequential-Pay CMO",
+    "chunkIndex": 77,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "fic purpose, such as issuing asset-backed securities or managing a collateralized loan obligation.]\n\nSome protection against prepayment risk is provided for each tranche. The protection arises because prioritizing the distribution of principal (that is, establishing the payment rule for the principal repayment) effectively protects the shorter-term tranche (A in this structure) against extension risk. This protection comes from the longer-term tranches B and C. At the same time, Tranches B and C benefit because they are provided protection against contraction risk from Tranche A. Thus, the sequential-pay CMO structure allows investors concerned about extension risk to invest in Tranche A, and those concerned about contraction risk to invest in Tranches B and C.",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs) > 4.2.1. Sequential-Pay CMO",
+    "chunkIndex": 78,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "sk to invest in Tranche A, and those concerned about contraction risk to invest in Tranches B and C.\n\nAlthough the payment rules for the distribution of the principal repayments are known, the actual principal repayment amount in each month is not, as it depends on the actual prepayment rate of the collateral. In the sequential-pay CMO structure, the tranches have average lives that are shorter or longer than the collateral, thereby attracting investors who have preferences for different average lives. A pension fund that expects a significant increase in the number of retirements after several years may opt for a tranche with a longer average life, such as Tranche B. An endowment that looks to finance large building projects over the next few years may choose a tranche with lower average life, such as Tranche A. And long-term investors willing to assume more risk may select Tranche C.",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs) > 4.2.1. Sequential-Pay CMO",
+    "chunkIndex": 79,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "e life, such as Tranche A. And long-term investors willing to assume more risk may select Tranche C.\n\n[Figure: Knowledge Check]\nReferring to the sequential-pay CMO in Exhibit 6, match each investor type to the tranche that most closely fits its needs.",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs) > 4.2.1. Sequential-Pay CMO",
+    "chunkIndex": 80,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "• A pension fund looking for higher returns in exchange for accepting more risk\n\n• A mutual fund seeking safe returns for a small portion of its portfolio.\n\n• An insurance company that sells annuities to clients expected to retire starting in approximately fifteen years\n\n| Tranche | Investor Type |\n| --- | --- |\n| Tranche A Notes Principal Amount: USD50 millionCoupon Rate: 3.75%Maturity Date: [Five Years from Settlement Date] |  |\n| Tranche B Notes Principal Amount: USD30 millionCoupon Rate: 3.95%Maturity Date: [Fifteen Years from Settlement Date] |  |\n| Tranche C Notes Principal Amount: USD20 millionCoupon Rate: 4.05%Maturity Date: [Thirty Years from Settlement Date] |  |\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs) > 4.2.1. Sequential-Pay CMO > Investor Types:",
+    "chunkIndex": 81,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "t: USD20 millionCoupon Rate: 4.05%Maturity Date: [Thirty Years from Settlement Date] |  |\n\nSolution:\n\n| Tranche | Investor Type |\n| --- | --- |\n| Tranche A Notes Principal Amount: USD50 millionCoupon Rate: 3.75%Maturity Date: [Five Years from Settlement Date] | b) A mutual fund seeking safe returns for a small portion of its portfolio. |\n| Tranche B Notes Principal Amount: USD30 millionCoupon Rate: 3.95%Maturity Date: [Fifteen Years from Settlement Date] | c) An insurance company that sells annuities to clients expected to retire starting in approximately fifteen years. |\n| Tranche C Notes Principal Amount: USD20 millionCoupon Rate: 4.05%Maturity Date: [Thirty Years from Settlement Date] | a) A pension fund looking for higher returns in exchange for accepting more risk. |",
+    "sectionPath": "Learning Outcome > 4.2. Collateralized Mortgage Obligations (CMOs) > 4.2.1. Sequential-Pay CMO > Investor Types:",
+    "chunkIndex": 82,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The cash flows from an underlying mortgage pool can be structured in additional ways. The structures below describe various tranches that are created through time tranching (Z-tranche and residual tranche) or by splitting up cash flows from the pool.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 83,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "through time tranching (Z-tranche and residual tranche) or by splitting up cash flows from the pool.\n\n• Z-Tranches do not pay interest payments until a pre-set date, when both principal and accrued interest payments start. During the accrual period at each payment date, the principal value of the Z-tranche is credited by the stated coupon rate. Typically, Z-tranches are the last tranche in a series of sequential or PAC and companion tranches. A Z-tranche benefits the other tranches because it frees up cash flows that other tranches can distribute. At the same time, holders of the Z-tranche do not face reinvestment risk when market yields decline. Z-tranches usually have average lives in excess of 20 years. This makes these tranches risky and hard to value. Z-tranches are also known as accretion bonds or accrual bonds.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 84,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ese tranches risky and hard to value. Z-tranches are also known as accretion bonds or accrual bonds.\n\n• Principal-Only (PO) securities pay only the principal repayments from the pool. These securities can be created either from mortgage pass-throughs or as a tranche in a CMO. Because PO investors receive the face value of their securities through scheduled principal payments and prepayments, the value of these securities is very sensitive to prepayment rates and interest rates. With falling interest rates or when prepayments accelerate, the value of the PO will increase.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 85,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ates. With falling interest rates or when prepayments accelerate, the value of the PO will increase.\n\n• Interest-Only (IO) securities pay their holders only the interest payments from the pool. IO securities are a companion of the PO securities in a CMO transaction. These securities have no face or par value. With increased prepayments, the cash flows paid to the IO investors decline. That is why investors use IOs to hedge their portfolios against interest rate risk.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 86,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "vestors decline. That is why investors use IOs to hedge their portfolios against interest rate risk.\n\n• Floating-Rate tranches carry interest rates that are linked to an index or a market reference rate. The interest rates are variable and are often subject to both a cap and a floor rate. These tranches are impacted by how interest rate movements affect prepayment rates. Floating-rate tranches can also be structured as inverse floaters, where the interest paid changes in the opposite direction of the change in interest rates. They are used to hedge interest rate risk in portfolios.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 87,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "direction of the change in interest rates. They are used to hedge interest rate risk in portfolios.\n\n• Residual tranches collect any remaining cash flow from the pool after all the obligations to the other tranches are met. These investments are appropriate for investors that can assume the risk and hedge it. Such investors include hedge funds and long-term institutional investors. Banks typically avoid such investments due to capital requirements.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 88,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ng-term institutional investors. Banks typically avoid such investments due to capital requirements.\n\n• A further evolution of the sequential pay CMO are CMOs that include Planned Amortization Class (PAC) tranches, occasionally accompanied by support tranches. PAC tranches offer greater predictability and stability of the cash flows. These tranches make scheduled and fixed principal payments over a predetermined time period to their investors if the prepayment levels in the pool are within a certain maximum and minimum range. If the prepayment rate is within the specified range, all prepayment risk is absorbed by the support tranche.\n\n[Figure: Question Set]\nThe following table is used for questions 1, 2, and 3:",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 89,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "the support tranche.\n\n[Figure: Question Set]\nThe following table is used for questions 1, 2, and 3:\n\nShown below are five mortgages that comprise the entire pool in a mortgage-backed security.\n\n| Mortgage | Interest Rate (i) | Beginning Balance (BB) | Current Balance (CB) | Original Term (Months) | Number of Months to Maturity |\n| --- | --- | --- | --- | --- | --- |\n| A | 2.00% | CAD200,000 | CAD83,000 | 420 | 140 |\n| B | 3.00% | CAD300,000 | CAD193,000 | 360 | 192 |\n| C | 4.00% | CAD400,000 | CAD315,000 | 360 | 240 |\n| D | 5.00% | CAD500,000 | CAD357,000 | 240 | 144 |\n| E | 6.00% | CAD600,000 | CAD548,000 | 420 | 324 |\n|  |  | CAD2,000,000 | CAD1,496,000 |  |  |\n\n• The WAC for this security is closest to:\n\n• 4.00%.\n\n• 4.50%.\n\n• 4.73%.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 90,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "496,000 |  |  |\n\n• The WAC for this security is closest to:\n\n• 4.00%.\n\n• 4.50%.\n\n• 4.73%.\n\nSolution:\n\nThe correct answer is C. The weighted average coupon is calculated by weighting the mortgage rate of each mortgage in the pool by the percentage of the outstanding mortgage balance relative to the outstanding amount of all the mortgages in the pool, as shown in the equation below.\n\n $W A C = i_A ((C B_A)/(∑_C B)) + i_B ((C B_B)/(∑_C B)) + i_C ((C B_C)/(∑_C B)) + i_D ((C B_D)/(∑_C B)) + i_E ((C B_E)/(∑_C B))$ \n\n $[(WAC=2.00%((83,000)/(1,496,000))+3.00%((193,000)/(1,496,000))+4.00%((315,000)/(1,496,000))); (+5.00%((357,000)/(1,496,000))+6.00%((548,000)/(1,496,000)))]$ \n\nWAC = 4.73%.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 91,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "15,000)/(1,496,000))); (+5.00%((357,000)/(1,496,000))+6.00%((548,000)/(1,496,000)))]$ \n\nWAC = 4.73%.\n\nA is incorrect because it is calculated as a straight average of the five interest rates of the five mortgages in the pool.\n\nB is incorrect because it is calculated by weighting the mortgage rate of each mortgage in the pool by its percentage of the pool’s total beginning mortgage balance, not by its percentage of the pool’s current mortgage balance.\n\n• Referring to the Summary of Terms for the Sequential-Pay CMO Structure with Three Tranches Government Housing Trust, pool 917-37 shown in Exhibit 3, identify the investor most likely to select each tranche.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 92,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ing Trust, pool 917-37 shown in Exhibit 3, identify the investor most likely to select each tranche.\n\n| Investor | Tranche |\n| --- | --- |\n| 1. A fund that is expected to provide retirement benefits beginning in about ten years | A. Tranche A |\n| 2. A long-term fund seeking high returns | B. Tranche B |\n| 3. A foundation that expects to award sizeable grants for medical research within the next few years and wants to avoid extension risk | C. Tranche C |\nSolution:",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 93,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ical research within the next few years and wants to avoid extension risk | C. Tranche C |\nSolution:\n\n• B is correct. A fund that expects to provide retirement benefits in about ten years may opt for a tranche, such as Tranche B. (In the sequential-pay CMO structure, the tranches have average lives that are shorter or longer than the underlying collateral, thereby attracting investors who have preferences for different average lives.)\n\n• C is correct. A long-term fund seeking high returns would most likely be willing to assume more risk in order to achieve those higher returns. Tranche C has the longest term and is the riskiest of the three tranches.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 94,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ieve those higher returns. Tranche C has the longest term and is the riskiest of the three tranches.\n\n• A is correct. A foundation that requires funding within the next few years and thus wants to avoid extension risk (the risk that borrowers will slow down payments and not meet scheduled payment timelines) most likely would opt for Tranche A.\n\n• Determine the correct answers to complete the following sentences:\n\nThe tranching structure in the CMOs cannot eliminate _________________ but can redistribute it across the different tranches, insulating some more than others. Across the range of CMO structures, the more senior a tranche is, the less exposure it has to _____________________ and _________________.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 95,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "or a tranche is, the less exposure it has to _____________________ and _________________.\n\nSolution:\n\nThe tranching structure in the CMOs cannot eliminate prepayment risk but can redistribute it across the different tranches, insulating some more than others. Across the range of CMO structures, the more senior a tranche is, the less exposure it has to prepayment risk and default risk.",
+    "sectionPath": "Learning Outcome > 4.3. Other CMO Structures",
+    "chunkIndex": 96,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 97,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe characteristics and risks of commercial mortgage-backed securities\nCommercial mortgage-backed securities (CMBS) are backed by a pool of commercial mortgages on income-producing property, such as multifamily properties (e.g., apartment buildings), office buildings, industrial properties (including warehouses), shopping centers, hotels, and health care facilities (e.g., senior housing care facilities). Repayment can be made from leases and other revenue the property generates. The collateral is a pool of commercial loans that were originated either to finance a commercial property acquisition or to refinance a prior mortgage obligation. Exhibit 7 provides an example of a CMBS structure where the mortgages on several properties owned by the hypothetical car manufacturer Bright Wheel Automotive (BRWA), used in previous lessons, are securitized.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 98,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "thetical car manufacturer Bright Wheel Automotive (BRWA), used in previous lessons, are securitized.\n\n[Figure: Exhibit 7: Sequential Pay CMBS, Summary of Terms]\n [Figure: A table divided into assets and liabilities for CMBS SPE Commercial Finance Partners. Assets include office buildings, factory building and warehouse. Liabilities for Tranches A, B, C and D are shown.\n]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 99,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "fice buildings, factory building and warehouse. Liabilities for Tranches A, B, C and D are shown.\n]\n\nExpand / Collapse Extended DescriptionAssets: WAC = 4.66%. WAM = 88 mos. Office building, GBP 21m. FMV, GBP 27m , 4.0%. Maturity, 5 years. Factory Building, GBP 32m. FMV, GBP, 40m, 6.0%. Maturity, 5 years. Office building, GBP 30m. FMV, GBP 36m, 3.5%. Maturity, 10 years. Warehouse, GBP 17m. FMV, GBP 20m, 5.0%. Maturity, 10 years. Liabilities: GBP 100 million. Tranche A, 2.5% Maturity 3 years. Tranche B, 4.25%, Maturity, 10 years. Tranche C, 4.75%, Maturity, 10 years. Tranche D, 5.75%, Maturity, 10 years. In this specific transaction, properties valued at GBP123 million serve as collateral for GBP100 million mortgages, giving an LTV of 81.3%, which provides GBP23 million excess collateral for the mortgage lender. The lender then transfers the GBP100 million mortgages to an independent entity, Commercial Finance Associates, which then through the securitization process issues securities backed by the mortgages. Effectively, the weighted average proceeds from the mortgages (WAMP) are 4.66% and the weighted coupon payment 4.075%, where the spread provides compensation for arranging the securitization. For simplicity, all the mortgages are fully amortizing; in practice, commercial mortgages are balloon loans and not fully amortizing.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 100,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "are fully amortizing; in practice, commercial mortgages are balloon loans and not fully amortizing.\n\nAn additional feature of this transaction is that the cash flows do not immediately match across time horizons, including a Tranche A that is repaid in 3 years and carries a lower interest rate than any of the mortgages. However, the pool generates sufficient cash flows to make these payments, and the mortgages do not allow any prepayment during their first 5 years.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 101,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ws to make these payments, and the mortgages do not allow any prepayment during their first 5 years.\n\nCMBS transactions are common in many markets. In the United States, CMBS transactions pool a larger number of commercial mortgages. Some transactions focus on mortgages on specific property types (such as warehouses and multi-family residential) or specific geographic areas (such as the Northeast or the Southwest United States). Others pool commercial mortgages from one lender. A small, but sizable, portion of the US market focuses on securitizing a single loan backed typically by one high value, marquee property in a major city. Akin to these single asset deals are single borrower deals where the CMBS transaction securitizes multiple commercial mortgage loans from one borrower.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 102,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "r deals where the CMBS transaction securitizes multiple commercial mortgage loans from one borrower.\n\nOutside the United States, the volume of CMBS transactions is growing, particularly in Europe. European CMBS transactions have some structural differences reflecting differences in legal standards, commercial credit conventions, and bankruptcy. For instance, many European CMBS securitize a few loans in each transaction, but these loans can originate from different European countries. This introduces legal risk to the transaction because in the event of foreclosure or bankruptcy, the sale of the property must follow local rules that can be vastly different across Europe. Typically, European CMBS carry a floating rate, but that rate may be capped, while US CMBS usually pay a fixed rate and only occasionally offer a floating rate. Overall, CMBS deals require more direct understanding of the legal, financial, and commercial structures underlying each mortgage in the securitization transaction.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 103,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "Both the CMBS and RMBS securitization processes and securitization structures, respectively are highly similar. However, two features specific to CMBS structures are worth mentioning: the presence of call protection and the balloon maturity provision.",
+    "sectionPath": "Learning Outcome > 5.1. CMBS Structure",
+    "chunkIndex": 104,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "A critical investment feature that distinguishes CMBS from RMBS is the protection against early prepayments. Call protection is available to investors in CMBS, which results in CMBS trading more like corporate bonds than RMBS. The call protection comes either at the structure level or at the loan level.\n\nStructural call protection is achieved through sequential-pay tranches in the CMBS: A lower-rated tranche cannot be paid down until the higher-rated tranche is completely retired. Principal losses are always borne by the junior tranches first.",
+    "sectionPath": "Learning Outcome > 5.1. CMBS Structure > 5.1.1. Call Protection",
+    "chunkIndex": 105,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "rated tranche is completely retired. Principal losses are always borne by the junior tranches first.\n\nCall protection on the individual loan level relies on three mechanisms, usually through covenants. The first is prepayment lockout, a contractual agreement that prohibits any prepayments during a specified period. Second, the loan agreement can also stipulate prepayment penalty points, predetermined penalties that a borrower who wants to refinance must pay to the CMBS SPE. A point is equal to 1.00% of the outstanding loan balance.",
+    "sectionPath": "Learning Outcome > 5.1. CMBS Structure > 5.1.1. Call Protection",
+    "chunkIndex": 106,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "ts to refinance must pay to the CMBS SPE. A point is equal to 1.00% of the outstanding loan balance.\n\nThird, defeasance is a mechanism that allows prepayment, but the borrower must purchase a portfolio of government securities that fully replicates the cash flows of the remaining scheduled principal and interest payments, including the balloon loan balance, on the loan. When the last obligation is paid off, the value of the portfolio is zero (that is, no funds remain). The cost of assembling such a portfolio is the cost of defeasing the loan that must be paid by the issuer.",
+    "sectionPath": "Learning Outcome > 5.1. CMBS Structure > 5.1.1. Call Protection",
+    "chunkIndex": 107,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "Another material difference lies in the structure of commercial mortgages. Unlike most residential mortgages, which are self-amortizing, commercial real estate loans are not fully amortizing. They usually pay interest payments and some principal repayments throughout the loan with the balance of the unamortized principal repaid at maturity through a large “balloon” payment. At loan maturity (e.g., the end of year 5 or year 10), the borrower must make the remaining balloon payment to pay down the principal.",
+    "sectionPath": "Learning Outcome > 5.1. CMBS Structure > 5.1.2. Balloon Maturity Provision",
+    "chunkIndex": 108,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "year 5 or year 10), the borrower must make the remaining balloon payment to pay down the principal.\n\nMany commercial loans backing CMBS are balloon loans that require a substantial principal repayment at the maturity of the loan. There are several reasons why a borrower may fail to make the balloon payment at maturity. First, the borrower may not be able to refinance the existing mortgage to roll the balloon loan into a new loan due to the borrower’s deteriorating debt service coverage or LTV ratios. Lenders also may not be able to extend the terms of the existing loan given the economic environment. Finally, the borrower may not be able to sell the property to generate sufficient funds to pay off the outstanding principal balance.",
+    "sectionPath": "Learning Outcome > 5.1. CMBS Structure > 5.1.2. Balloon Maturity Provision",
+    "chunkIndex": 109,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "able to sell the property to generate sufficient funds to pay off the outstanding principal balance.\n\nBalloon risk is the risk that the borrower fails to make the balloon payment at maturity and is in default. In this case, the lender may extend the loan over a period known as the “workout period,” and modify the original terms of the loan during the workout period. Because the life of the loan is extended by the lender during the workout period, balloon risk is a type of extension risk.",
+    "sectionPath": "Learning Outcome > 5.1. CMBS Structure > 5.1.2. Balloon Maturity Provision",
+    "chunkIndex": 110,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "Another significant difference between RMBS and CMBS is that a RMBS pool may consist of thousands of mortgages from various parts of a country, while CMBS can consist of a few underlying commercial mortgages. With RMBS collateralized by relatively homogeneous single-family residential properties, individual defaults can be frequent but have minimal impact on security holders due to the small size of any one mortgage in the RMBS pool. A single default in a CMBS pool, on the other hand, can have a significant impact on the CMBS investors. Investors in the CMBS must explicitly consider this unique concentration risk by not only analyzing the CMBS structure but also by analyzing the individual loans and properties backing the CMBS and the owners of the commercial properties themselves.",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks",
+    "chunkIndex": 111,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "vidual loans and properties backing the CMBS and the owners of the commercial properties themselves.\n\nIn commercial real estate lending, the key indicators of potential credit performance are the loan-to-value ratio (LTV), which was discussed earlier, and the debt service coverage ratio (DSCR or DSC ratio), like the debt-to-income ratio. The DSC ratio is equal to the property’s annual net operating income (NOI) divided by the debt service.\n\n $D S C = (N e t O p e r a t i n g I n c o m e)/(D e b t S e r v i c e)$ \n\nNOI is defined as the rental income reduced by cash operating expenses and a non-cash replacement reserve reflecting the depreciation of the property over time.",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks",
+    "chunkIndex": 112,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "g expenses and a non-cash replacement reserve reflecting the depreciation of the property over time.\n\n $N O I = (R e n t a l i n c o m e − c a s h o p e r a t i n g e x p e n s e s) − r e p l a c e m e n t r e s e r v e s$  .\n\nNOI excludes principal and interest payments on loans, capital expenditures, depreciation, and amortization.\n\nNote that debt service is the annual amount of interest payments and principal repayments. A DSC ratio that exceeds 1.0× indicates that the cash flows from the property are sufficient to cover the debt service while maintaining the property in its initial state of repair. The higher the DSC ratio, the more likely it is that the borrower will be able to meet debt-servicing requirements from the property’s cash flows.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks",
+    "chunkIndex": 113,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "The first property listed in Exhibit 7 has an estimated fair market value of GBP27 million. Its net operating income is GBP7,590,000 million. With annual debt service of GBP4,717,169 its DSC ratio is 1.61×, as shown below. This DSC level indicates that the property’s cash flows are more than sufficient to cover the debt service while maintaining the property in its initial state of repair. \n\n $D S C = (G B P 7,590,000)/(G B P 4,717,169)$ = 1.61×.\n\nLenders must evaluate the cash flow generating capacity of the property closely because commercial mortgages are non-recourse loans, where the lenders can look only to the income-producing property serving as collateral for the loan to satisfy the debt in foreclosure.\n\nExhibit 8 compares representative aspects of CMBS and RMBS.",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 114,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "oan to satisfy the debt in foreclosure.\n\nExhibit 8 compares representative aspects of CMBS and RMBS.\n\n[Figure: Exhibit 8: CMBS vs. RMBS]",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 115,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "|  | CMBS | RMBS |\n| --- | --- | --- |\n| Underlying assets | From one to a pool of commercial mortgages on income-producing property | A pool of mortgages backed by residential properties or a pool of RMBS |\n| Issuer | Lenders, commercial banks, investment banks, or syndicates of banks | A government or a quasi-government entity or by a bank, financial institution, or other private business |\n| Rate for security | Europe – Floating rate; may be capped US – typically fixed rate | Either fixed or floating rate |\n| Risk aspect: Credit Risk | May be high, since the assets backing the CMBS can be concentrated in one mortgage or a small number (as compared to the number backing an RMBS) | Agency RMBS – Issued and fully guaranteed by the government or a quasi-government entity Non-agency RMBS – Issued by banks, financial institutions, or other private businesses that use credit enhancements to reduce credit risk |\n| Risk aspect: Prepayment Risk | contraction risk – Low No prepayment risk since commercial loans either do not offer a prepayment option or make prepayment uneconomical extension risk - High Balloon risk – Many commercial loans backing CMBS are balloon.",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 116,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "nt uneconomical extension risk - High Balloon risk – Many commercial loans backing CMBS are balloon. If balloon payment not made, the lender may extend the life of the loan, leading to extension risk | contraction risk – High Particularly during periods of declining or persistently low interest rates, or when the value of the underlying properties increase.  extension risk – High Particularly during periods of increasing interest rates or high interest rates, or when the value of the underlying properties stays stable or declines.  |\n| Risk aspect: Default Risk | Depends on: Security held: Pool based on few mortgages (high) or RMBS pools (lower) Concentration of pool: Pool of few mortgages (high) vs.",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 117,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "n few mortgages (high) or RMBS pools (lower) Concentration of pool: Pool of few mortgages (high) vs. a diversified pool (lower) | Aggregate risk may be lower due to diversification from many small, uniform underlying mortgages.\n\n[Figure: Question Set]\n\n• Determine the correct answers to complete the following sentences:\n\nA critical investment feature that distinguishes CMBS from RMBS is the protection against early prepayments. Call protection is available to investors in _______, which results in the securities trading more like corporate bonds than _______.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 118,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "_______, which results in the securities trading more like corporate bonds than _______.\n\nSolution:\n\nA critical investment feature that distinguishes CMBS from RMBS is the protection against early prepayments. Call protection is available to investors in CMBS, which results in the securities trading more like corporate bonds than RMBS.\n\n• Using the information below for a 3,000 square foot warehouse and its loan, determine if the debt service coverage (DSC) ratio in year 5 is most likely:",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 119,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "warehouse and its loan, determine if the debt service coverage (DSC) ratio in year 5 is most likely:\n\n| 5.0%, Ten-Year CAD450,000 Loan with Twenty Year Amortization |\n| --- |\n| Rental Rate | USD20/square foot/year |\n| Rental Income | USD60,000 |\n| Cash Operating Expenses |  |\n| Property Taxes | USD6,000 |\n| Insurance | USD2,000 |\n| Property Maintenance | USD1,500 |\n| Depreciation | USD10,000 |\n|  |  |\n| Annual payment (principal & interest) – years 1–10 | USD36,110 |\n\n• above 1.\n\n• 1.\n\n• below 1.\n\nSolution:\n\nThe correct answer is A. The debt service coverage ratio (DSC) is calculated as:\n\n $D S C = (N e t O p e r a t i n g I n c o m e)/(D e b t S e r v i c e)$",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 120,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "o (DSC) is calculated as:\n\n $D S C = (N e t O p e r a t i n g I n c o m e)/(D e b t S e r v i c e)$\n\n $D S C = ((R e n t a l I n c o m e − C a s h O p e r a t i n g E x p e n s e s))/(A n n u a l D e b t S e r v i c e (p r i n c i p a l + i n t e r e s t p a y m e n t s))$ \n\n $D S C = ((60,000 − 9,500))/(36,110)$ \n\n $D S C = (U S D 50,500)/(36,110) = 1.3985$  ×.\n\nB and C are incorrect because the calculated DSC ratio is above 1.0×, not equal to or below 1.\n\n• Which of the following mechanisms is least likely to offer investors protection from default on the individual loan level?\n\n• Defeasance\n\n• Balloon payment structure\n\n• Prepayment penalty points\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 121,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "idual loan level?\n\n• Defeasance\n\n• Balloon payment structure\n\n• Prepayment penalty points\n\nSolution:\n\nThe correct answer is B. Typically, commercial real estate loans are not fully amortizing and thus require the unamortized principal to be repaid at maturity through a large “balloon” payment. If the borrower fails to make the balloon payment at maturity and is in default, then balloon risk results. Thus, the balloon payment structure increases risk to investors, rather than protecting against it. A is incorrect because defeasance, a mechanism that requires the borrower to purchase a portfolio of government securities that replicates the cash flows of the remaining scheduled principal and interest payments remaining on the loan, protects the investor. C is incorrect because prepayment penalty points (i.e., predetermined penalties that a borrower who wants to refinance must pay to the lender) offer investors call protection on the individual loan level.",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 122,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "s to refinance must pay to the lender) offer investors call protection on the individual loan level.\n\n• Relative to RMBS loan pools, CMBS loan pools exhibit less:\n\n• credit risk.\n\n• prepayment risk.\n\n• concentration risk.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 123,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  },
+  {
+    "text": "CMBS loan pools exhibit less:\n\n• credit risk.\n\n• prepayment risk.\n\n• concentration risk.\n\nSolution:\n\nThe correct answer is B. CMBS loans exhibit less prepayment risk because commercial loans either do not offer prepayment options or make prepayment uneconomical. Conversely, RMBS loans are freely prepayable, thus prepayment risk is higher. A is incorrect because CMBS loans have higher credit risk because the assets backing the CMBS can be concentrated in one mortgage or a small number of mortgages (as compared to the large number backing an RMBS). In addition, agency RMBS are issued and fully guaranteed by the government or a quasi-government entity, and non-agency RMBS are issued by banks, financial institutions, or other private businesses, which use credit enhancements to reduce credit risk. C is incorrect because CMBS loan pools exhibit more concentration risk than RMBS loan pools. CMBS loan pools exhibit a fewer number of loans and will have some larger loans that create concentration risk.",
+    "sectionPath": "Learning Outcome > 5.2. CMBS Risks > Debt Service Coverage Ratio Calculation",
+    "chunkIndex": 124,
+    "volume": 6,
+    "volume_name": "Fixed Income",
+    "module_code": "CFA2448",
+    "module_name": "Mortgage-Backed Security (MBS) Instrument and Market Features"
+  }
+]

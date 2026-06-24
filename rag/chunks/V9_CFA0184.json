@@ -1,0 +1,1559 @@
+[
+  {
+    "text": "To build a suitable portfolio for a client, investment advisers should first seek to understand the client’s investment goals, resources, circumstances, and constraints. Investors can be categorized into broad groups based on shared characteristics with respect to these factors (e.g., various types of individual investors and institutional investors). Even investors within a given type, however, will invariably have a number of distinctive requirements. In this reading, we consider in detail the planning for investment success based on an individualized understanding of the client.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "n detail the planning for investment success based on an individualized understanding of the client.\n\nThis reading is organized as follows: Section 2 discusses the investment policy statement, a written document that captures the client’s investment objectives and the constraints. Section 3 discusses the portfolio construction process, including the first step of specifying a strategic asset allocation for the client. Section 4 concludes and summarizes the reading.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the reasons for a written investment policy statement (IPS)",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 2,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ndidate should be able to:\n\n• ☐ describe the reasons for a written investment policy statement (IPS)\n\n• ☐ describe the major components of an IPS\nPortfolio planning can be defined as a program developed in advance of constructing a portfolio that is expected to define the client’s investment objectives. The written document governing this process is the investment policy statement (IPS). The IPS is sometimes complemented by a document outlining policy on responsible investing—the broadest (umbrella) term used to describe principles that typically address one or more environmental, social, and governance themes that an investor requires to be considered when evaluating whether to invest in a particular company, as well as during the period of ownership. Sustainable investing, a term used in a similar context to responsible investing, focuses on factoring in sustainability issues during the investment process. Policies on responsible investing may also be integrated within the IPS itself. In the remainder of this reading, the integration of responsible investing within the IPS will be our working assumption.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 3,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The IPS is the starting point of the portfolio management process. Without a full understanding of the client’s situation and requirements, it is unlikely that successful results will be achieved. “Success” can be defined as a client achieving his important investment goals using means that he is comfortable with (in terms of risks taken and other concerns). The IPS essentially communicates a plan for achieving investment success.",
+    "sectionPath": "Learning Outcomes > 2.1. The Investment Policy Statement",
+    "chunkIndex": 4,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "taken and other concerns). The IPS essentially communicates a plan for achieving investment success.\n\nThe IPS is typically developed following a fact-finding discussion with the client. This discussion can include the use of a questionnaire designed to articulate the client’s risk tolerance as well as address expectations in connection with specific circumstances. In the case of institutional clients, the fact finding may involve asset–liability management reviews, identification of liquidity needs, and a wide range of tax, legal, and other considerations.\n\nThe IPS can take a variety of forms.1 A typical format will include the client’s investment objectives and the constraints that apply to the client’s portfolio.",
+    "sectionPath": "Learning Outcomes > 2.1. The Investment Policy Statement",
+    "chunkIndex": 5,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "include the client’s investment objectives and the constraints that apply to the client’s portfolio.\n\nThe client’s objectives are specified in terms of risk tolerance and return requirements. These elements must be consistent with each other: a client is unlikely to be able to find a portfolio that offers a relatively high expected return without taking on a relatively high level of expected risk. As part of their financial planning, clients may specify specific spending goals, which need to be considered when setting risk tolerance and return requirements.",
+    "sectionPath": "Learning Outcomes > 2.1. The Investment Policy Statement",
+    "chunkIndex": 6,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "fic spending goals, which need to be considered when setting risk tolerance and return requirements.\n\nThe constraints section covers factors that need to be taken into account when constructing a portfolio for the client that meets the objectives. The typical categories are liquidity requirements, time horizon, regulatory requirements, tax status, and unique needs. The constraints may be either internal (i.e., set by the client) or external (i.e., set by law or regulation), as we discuss in detail later.",
+    "sectionPath": "Learning Outcomes > 2.1. The Investment Policy Statement",
+    "chunkIndex": 7,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": ".e., set by the client) or external (i.e., set by law or regulation), as we discuss in detail later.\n\nHaving a well-constructed IPS for all clients should be standard procedure for an investment manager. The investment manager should build the portfolio with reference to the IPS and be able to refer to it to assess a particular investment’s suitability for the client. In some cases, the need for the IPS goes beyond simply being a matter of standard procedure. In certain countries, the IPS (or an equivalent document) is a legal or regulatory requirement. For example, UK pension schemes must have a statement of investment principles under the Pensions Act 1995 (Section 35), and this statement is in essence an IPS. The UK Financial Services Authority also has requirements for investment firms to “know their customers.” The European Union’s Markets in Financial Instruments Directive (“MiFID”) requires firms to assign clients to categories (eligible counterparties, institutional clients, or retail clients), with the category type determining the types of protections and limitations relevant for the client by law.",
+    "sectionPath": "Learning Outcomes > 2.1. The Investment Policy Statement",
+    "chunkIndex": 8,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "e category type determining the types of protections and limitations relevant for the client by law.\n\nIn the case of an institution, such as a pension plan or university endowment, the IPS may set out the governance arrangements that apply to the investment portfolio. For example, this information could cover the investment committee’s approach to appointing and reviewing investment managers for the portfolio, and the discretion that those managers have.",
+    "sectionPath": "Learning Outcomes > 2.1. The Investment Policy Statement",
+    "chunkIndex": 9,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ng and reviewing investment managers for the portfolio, and the discretion that those managers have.\n\nThe IPS should be reviewed on a regular basis to ensure that it remains consistent with the client’s circumstances and requirements. For example, the UK Pensions Regulator suggests that a pension scheme’s statements of investment principles—a form of IPS—should be reviewed at least every three years. The IPS should also be reviewed if the manager becomes aware of a material change in the client’s circumstances, as well as on the initiative of the client when her objectives, time horizon, or liquidity needs change.",
+    "sectionPath": "Learning Outcomes > 2.1. The Investment Policy Statement",
+    "chunkIndex": 10,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "There is no single standard format for an IPS. Many IPS and investment governance documents with a similar purpose (as noted previously), however, include the following sections:\n\n• Introduction. This section describes the client.\n\n• Statement of Purpose. This section states the purpose of the IPS.\n\n• Statement of Duties and Responsibilities. This section details the duties and responsibilities of the client, the custodian of the client’s assets, and the investment managers.\n\n• Procedures. This section explains the steps to take to keep the IPS current and the procedures to follow to respond to various contingencies.\n\n• Investment Objectives. This section explains the client’s objectives in investing.",
+    "sectionPath": "Learning Outcomes > 2.2. Major Components of an IPS",
+    "chunkIndex": 11,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "contingencies.\n\n• Investment Objectives. This section explains the client’s objectives in investing.\n\n• Investment Constraints. This section presents the factors that constrain the client in seeking to achieve the investment objectives.\n\n• Investment Guidelines. This section provides information about how policy should be executed (e.g., on the permissible use of leverage and derivatives) and on specific types of assets excluded from investment, if any.\n\n• Evaluation and Review. This section provides guidance on obtaining feedback on investment results.",
+    "sectionPath": "Learning Outcomes > 2.2. Major Components of an IPS",
+    "chunkIndex": 12,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "• Evaluation and Review. This section provides guidance on obtaining feedback on investment results.\n\n• Appendices: (A) Strategic Asset Allocation and (B) Rebalancing Policy. Many investors specify a strategic asset allocation (SAA), also known as the policy portfolio, which is the baseline allocation of portfolio assets to asset classes in view of the investor’s investment objectives and the investor’s policy with respect to rebalancing asset class weights. This SAA may include a statement of policy concerning hedging risks such as currency risk and interest rate risk.",
+    "sectionPath": "Learning Outcomes > 2.2. Major Components of an IPS",
+    "chunkIndex": 13,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "include a statement of policy concerning hedging risks such as currency risk and interest rate risk.\n\nThe sections that are most closely linked to the client’s distinctive needs, and probably the most important from a planning perspective, are those dealing with investment objectives and constraints. An IPS focusing on these two elements has been called an IPS in an “objectives and constraints” format.",
+    "sectionPath": "Learning Outcomes > 2.2. Major Components of an IPS",
+    "chunkIndex": 14,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "IPS focusing on these two elements has been called an IPS in an “objectives and constraints” format.\n\nIn the following sections, we discuss the investment objectives and constraints format of an IPS beginning with risk and return objectives. The process of developing the IPS is the basic mechanism for evaluating and trying to improve an investor’s overall expected return–risk stance. In a portfolio context, return objectives and expectations must be tailored to be consistent with risk objectives. The risk and return objectives must also be consistent with the constraints that apply to the portfolio. A growing proportion of investors explicitly include non-financial considerations when formulating their investment policies. This approach is often referred to as responsible investing (discussed earlier alongside related terms), which reflects environmental, social, and governance (ESG) considerations. Responsible investing recognizes that ESG considerations may eventually affect the portfolio’s financial risk–return profile and may express the investor’s societal convictions. In this reading, we discuss responsible investing aspects of investment policy, where relevant.",
+    "sectionPath": "Learning Outcomes > 2.2. Major Components of an IPS",
+    "chunkIndex": 15,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the major components of an IPS\n\n• ☐ describe risk and return objectives and how they may be developed for a client\n\n• ☐ explain the difference between the willingness and the ability (capacity) to take risk in analyzing an investor’s financial risk tolerance\nWhen constructing a portfolio for a client, it is important to ensure that the risk of the portfolio is suitable for the client. The IPS should state clearly the risk tolerance of the client. Risk objectives are specifications for portfolio risk that reflect the client’s risk tolerance. Quantitative risk objectives can be absolute, relative, or a combination of the two.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 16,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "risk tolerance. Quantitative risk objectives can be absolute, relative, or a combination of the two.\n\nExamples of an absolute risk objective would be a desire not to suffer any loss of capital or not to lose more than a given percentage of capital in any 12-month period. Note that these objectives are unrelated to investment market performance, good or bad, and are absolute in the sense of being self-standing. The fulfillment of such objectives could be achieved by not taking any risk—for example, by investing in an insured bank certificate of deposit at a creditworthy bank. If investments in risky assets are undertaken, however, such statements could be restated as a probability statement to be more operational (i.e., practically useful). For example, the desire not to lose more than 4% of capital in any 12-month period might be restated as an objective that with 95% probability the portfolio not lose more than 4% in any 12-month period. Measures of absolute risk include the variance or standard deviation of returns and value at risk.2",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 17,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Measures of absolute risk include the variance or standard deviation of returns and value at risk.2\n\nSome clients may choose to express relative risk objectives, which relate risk relative to one or more benchmarks perceived to represent appropriate risk standards. For example, investments in large-cap UK equities could be benchmarked to an equity market index, such as the FTSE 100 Index. The S&P 500 Index could be used as a benchmark for large-cap US equities; for investments with cash-like characteristics, the benchmark could be an interest rate such as Treasury bill rate. For risk relative to a benchmark, the measure could be tracking risk, or tracking error.3 In practice, such risk objectives are used in situations where the total wealth management activities on behalf of a client are divided into partial mandates.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 18,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "here the total wealth management activities on behalf of a client are divided into partial mandates.\n\nOther clients take both the investor’s assets and liabilities into consideration when establishing an IPS risk objective. In some cases where the size, timing and/or relative certainty of future investor financial obligations are known, an IPS may be tailored to meet these objectives in what is called a liability-driven investment (LDI) approach. Examples of LDI include life insurance companies, defined benefit pension plans or an individual’s budget after retirement. For example, a pension plan must meet the pension payments as they come due, and the risk objective will be to minimize the probability that it will fail to do so. A related return objective might be to outperform the discount rate used in finding the present value of liabilities over a multi-year time horizon.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 19,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "m the discount rate used in finding the present value of liabilities over a multi-year time horizon.\n\nWhen a policy portfolio (that is, a specified set of long-term asset class weightings and hedge ratios) is used, the risk objective may be expressed as a desire for the portfolio return to be within a band of plus or minus X% of the benchmark return calculated by assigning an index or benchmark to represent each asset class present in the policy portfolio. Again, this objective may be more usefully interpreted as a statement of probability—for example, a 95% probability that the portfolio return will be within X% of the benchmark return over a stated period. Example 1 reviews this material.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 20,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "A Japanese institutional investor has a portfolio valued at ¥10 billion. The investor expresses her first risk objective as a desire not to lose more than ¥1 billion in the coming 12-month period. She specifies a second risk objective of achieving returns within 4% of the return to the TOPIX stock market index, which is her benchmark. Based on this information, address the following:\n\n• \n• Characterize the first risk objective as absolute or relative.\n\n• Give an example of how the risk objective could be restated in a practical manner.\n\nSolution\n\n• This is an absolute risk objective.\n\n• This risk objective could be restated in a practical manner by specifying that the 12-month 95% value at risk of the portfolio must be no more than ¥1 billion.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 21,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "by specifying that the 12-month 95% value at risk of the portfolio must be no more than ¥1 billion.\n\n• \n• Characterize the second risk objective as absolute or relative.\n\n• Identify a measure for quantifying the risk objective.\n\nSolution\n\n• This is a relative risk objective.\n\n• This risk objective could be quantified using the tracking risk as a measure. For example, assuming returns follow a normal distribution, an expected tracking risk of 2% would imply a return within 4% of the index return approximately 95% of the time. Remember that tracking risk is stated as a one standard deviation measure.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 22,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ximately 95% of the time. Remember that tracking risk is stated as a one standard deviation measure.\n\nA client’s overall risk tolerance is a function of the client’s ability to bear (accept) risk and her “risk attitude,” which might be considered as the client’s willingness to take risk. For ease of expression, from this point on we will refer to ability to bear risk and willingness to take risk as the two components of risk tolerance. Above-average ability to bear risk and above-average willingness to take risk imply above-average risk tolerance. Below-average ability to bear risk and below-average willingness to take risk imply below-average risk tolerance. These interactions are shown in Exhibit 1.\n\n[Figure: Exhibit 1: Risk Tolerance]",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 23,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "rage risk tolerance. These interactions are shown in Exhibit 1.\n\n[Figure: Exhibit 1: Risk Tolerance]\n\n| Willingness to Take Risk | Ability to Bear Risk |\n| --- | --- |\n| Below Average | Above Average |\n| Below Average | Below-average risk tolerance | Resolution needed |\n| Above Average | Resolution needed | Above-average risk tolerance |\nThe ability to bear risk is measured mainly in terms of objective factors, such as time horizon, expected income, and level of wealth relative to liabilities. For example, an investor with a 20-year time horizon can be considered to have a greater ability to bear risk, other things being equal, than an investor with a 2-year horizon. This difference is because over 20 years, there is more scope for losses to be recovered or other adjustments made to circumstances than there is over 2 years.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 24,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "pe for losses to be recovered or other adjustments made to circumstances than there is over 2 years.\n\nSimilarly, an investor whose assets are comfortably in excess of their liabilities has more ability to bear risk than an investor whose wealth and expected future expenditure are more closely balanced. For example, a wealthy individual who can sustain a comfortable lifestyle after a very substantial investment loss has a relatively high ability to bear risk. A pension plan that has a large surplus of assets over liabilities has a relatively high ability to bear risk.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 25,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "plan that has a large surplus of assets over liabilities has a relatively high ability to bear risk.\n\nThe willingness to take risk, or risk attitude, is a more subjective factor based on the client’s psychology and perhaps also his current circumstances. Although the list of factors related to an individual’s risk attitude remains open to debate, it is believed that some psychological factors, such as personality type, self-esteem, and inclination to independent thinking, are correlated with risk attitude. Some individuals are comfortable taking financial and investment risk, whereas others find it distressing. Although there is no single agreed-upon method for measuring risk tolerance, a willingness to take risk may be gauged by discussing risk with the client or by asking the client to complete a psychometric questionnaire. For example, financial planning academic John Grable and collaborators have developed 13-item and 5-item risk attitude questionnaires that have undergone some level of technical validation. The five-item questionnaire is shown in Exhibit 2.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 26,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ave undergone some level of technical validation. The five-item questionnaire is shown in Exhibit 2.\n\n[Figure: Exhibit 2: A Five-Item Risk Assessment Instrument]\n\n• Investing is too difficult to understand.\n\n• Strongly agree\n\n• Tend to agree\n\n• Tend to disagree\n\n• Strongly disagree\n\n• I am more comfortable putting my money in a bank account than in the stock market.\n\n• Strongly agree\n\n• Tend to agree\n\n• Tend to disagree\n\n• Strongly disagree\n\n• When I think of the word “risk,” the term “loss” comes to mind immediately.\n\n• Strongly agree\n\n• Tend to agree\n\n• Tend to disagree\n\n• Strongly disagree\n\n• Making money in stocks and bonds is based on luck.\n\n• Strongly agree\n\n• Tend to agree\n\n• Tend to disagree\n\n• Strongly disagree\n\n• In terms of investing, safety is more important than returns.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 27,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "nd to disagree\n\n• Strongly disagree\n\n• In terms of investing, safety is more important than returns.\n\n• Strongly agree\n\n• Tend to agree\n\n• Tend to disagree\n\n• Strongly disagree\n\nSource: Grable and Joo (2004).\n\nThe responses, a), b), c), and d), are coded 1, 2, 3, and 4, respectively, and summed. The lowest score is 5 and the highest score is 20, with higher scores indicating greater risk tolerance. For two random samples drawn from the faculty and staff of large US universities (n = 406), the mean score was 12.86 with a standard deviation of 3.01 and a median score (i.e., the middle score) of 13.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 28,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "score was 12.86 with a standard deviation of 3.01 and a median score (i.e., the middle score) of 13.\n\nNote that a question, such as the first one in Exhibit 2, indicates that risk attitude may be associated with non-psychological factors (such as level of financial knowledge and understanding and decision-making style) as well as psychological factors.\n\nThe adviser needs to examine whether a client’s ability to accept risk is consistent with the client’s willingness to take risk. For example, a wealthy investor with a 20-year time horizon, who is thus able to take risk, may also be comfortable taking risk; in this case the factors are consistent. If the wealthy investor has a low willingness to take risk, there would be a conflict.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 29,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "e consistent. If the wealthy investor has a low willingness to take risk, there would be a conflict.\n\nThe conflict between ability and willingness to take risk can also arise in the institutional context. In addition, different stakeholders within the institution may take different views. For example, the trustees of a well-funded pension plan may desire a low-risk approach to safeguard the funding of the scheme and beneficiaries of the scheme may take a similar view. The sponsor, however, may wish a higher-risk/higher-return approach in an attempt to reduce future funding costs. When a trustee bears a fiduciary responsibility to pension beneficiaries and the interests of the pension sponsor and the pension beneficiaries conflict, the trustee should act in the best interests of the beneficiaries.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 30,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "e pension beneficiaries conflict, the trustee should act in the best interests of the beneficiaries.\n\nWhen both the ability and willingness to take risk are consistent, the investment adviser’s task is the simplest. When ability to take risk is below average and willingness to take risk is above average, the investor’s risk tolerance should be assessed as below average overall. When ability to take risk is above average but willingness is below average, the portfolio manager or adviser may seek to counsel the client and explain the conflict and its implications. For example, the adviser could outline the reasons why the client is considered to have a high ability to take risk and explain the likely consequences, in terms of reduced expected return, of not taking risk. The investment adviser, however, should not aim to change a client’s willingness to take risk that is not a result of a miscalculation or misperception. Modification of elements of personality is not within the purview of the investment adviser’s role. The prudent approach is to reach a conclusion about risk tolerance consistent with the lower of the two factors (ability and willingness) and to document the decisions made.",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 31,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "tent with the lower of the two factors (ability and willingness) and to document the decisions made.\n\nExample 2 is the first of a set that follows the analysis of an investment client through the preparation of the major elements of an IPS.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcomes > Types of Risk Objectives",
+    "chunkIndex": 32,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Henri Gascon is an energy trader who works for a major French oil company based in Paris. He is 30 years old and married with one son, aged 5. Gascon has decided that it is time to review his financial situation and consults a financial adviser, who notes the following aspects of Gascon’s situation:\n\n• Gascon’s annual salary of €250,000 is more than sufficient to cover the family’s outgoings.\n\n• Gascon owns his apartment outright and has €1,000,000 of savings.\n\n• Gascon perceives that his job is reasonably secure.\n\n• Gascon has a good knowledge of financial matters and is confident that equity markets will deliver positive returns over the long term.",
+    "sectionPath": "Learning Outcomes > The Case of Henri Gascon: Risk Tolerance",
+    "chunkIndex": 33,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ncial matters and is confident that equity markets will deliver positive returns over the long term.\n\n• In the risk tolerance questionnaire, Gascon strongly disagrees with the statements that “making money in stocks and bonds is based on luck” and “in terms of investing, safety is more important than returns.”\n\n• Gascon expects that most of his savings will be used to fund his retirement, which he hopes to start at age 50.\n\nBased only on the information given, which of the following statements is most accurate?\n\n• Gascon has a low ability to take risk but a high willingness to take risk.\n\n• Gascon has a high ability to take risk but a low willingness to take risk.\n\n• Gascon has a high ability to take risk and a high willingness to take risk.",
+    "sectionPath": "Learning Outcomes > The Case of Henri Gascon: Risk Tolerance",
+    "chunkIndex": 34,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "C is correct. Gascon has a high income relative to outgoings, a high level of assets, a secure job, and a time horizon of 20 years. This information suggests a high ability to take risk. At the same time, Gascon is knowledgeable and confident about financial markets and responds to the questionnaire with answers that suggest risk tolerance. This result suggests he also has a high willingness to take risk.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 35,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Marie Gascon is so pleased with the services provided by her financial adviser that she suggests to her brother Jacques that he should also consult the adviser. Jacques thinks it is a good idea. Jacques, a self-employed computer consultant also based in Paris, is 40 years old and divorced with four children, aged between 12 and 16. The financial adviser notes the following aspects of Jacques’ situation:\n\n• Jacques’ consultancy earnings average €40,000 per annum but are quite volatile.\n\n• Jacques is required to pay €10,000 per year to his ex-wife and children.\n\n• Jacques has a mortgage on his apartment of €100,000 and €10,000 of savings.\n\n• Jacques has a good knowledge of financial matters and expects that equity markets will deliver very high returns over the long term.",
+    "sectionPath": "Learning Outcomes > Solution: > The Case of Jacques Gascon: Risk Tolerance",
+    "chunkIndex": 36,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "financial matters and expects that equity markets will deliver very high returns over the long term.\n\n• In the risk tolerance questionnaire, Jacques strongly disagrees with the statements “I am more comfortable putting my money in a bank account than in the stock market” and “When I think of the word ‘risk’, the term ‘loss’ comes to mind immediately.”\n\n• Jacques expects that most of his savings will be required to support his children at university.\n\nBased only on the information given, which statement is correct?\n\n• Jacques has a low ability to take risk but a high willingness to take risk.\n\n• Jacques has a high ability to take risk but a low willingness to take risk.\n\n• Jacques has a high ability to take risk and a high willingness to take risk.",
+    "sectionPath": "Learning Outcomes > Solution: > The Case of Jacques Gascon: Risk Tolerance",
+    "chunkIndex": 37,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "A is correct. Jacques does not have a particularly high income, his income is unstable, and he has reasonably high outgoings for his mortgage and maintenance payments. His investment time horizon is approximately two to six years given the ages of his children and his desire to support them at university. This finely balanced financial situation and short time horizon suggests a low ability to take risk. In contrast, his expectations for financial market returns and risk tolerance questionnaire answers suggest a high willingness to take risk. The financial adviser may wish to explain to Jacques how finely balanced his financial situation is and suggest that, despite his desire to take more risk, a relatively cautious portfolio might be the most appropriate approach to take.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 38,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "A client’s return objectives can be stated in a number of ways. Similar to risk objectives, return objectives may be stated on an absolute or a relative basis.\n\nAs an example of an absolute objective, the client may want to achieve a particular percentage rate of return. This objective could be a nominal rate of return or could be expressed in real (inflation-adjusted) terms.\n\nAlternatively, the return objective can be stated on a relative basis—for example, relative to a benchmark return. The benchmark could be an equity market index, such as the S&P 500 or the FTSE 100, or a cash rate of interest such as the market reference rate (MRR). A relative return objective might be stated as, for example, a desire to outperform the benchmark index by one percentage point per year.",
+    "sectionPath": "Learning Outcomes > 3.1. Return Objectives",
+    "chunkIndex": 39,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "stated as, for example, a desire to outperform the benchmark index by one percentage point per year.\n\nSome institutions also set their return objectives relative to a peer group or universe of managers—for example, an endowment aiming for a return that is in the top 50% of returns of similar institutions, or a private equity mandate aiming for returns in the top quartile among the private equity universe. This objective can be problematic when limited information is known about the investment strategies or the return calculation methodology being used by peers, and we must bear in mind the impossibility of all institutions being “above average.” Furthermore, a good benchmark should be investable—that is, able to be replicated by the investor—and a peer benchmark typically does not meet that criterion.",
+    "sectionPath": "Learning Outcomes > 3.1. Return Objectives",
+    "chunkIndex": 40,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": ", able to be replicated by the investor—and a peer benchmark typically does not meet that criterion.\n\nIn each case, the return requirement can be stated before or after fees. Care should be taken that the fee basis used is clear and understood by both the manager and client. The return can also be stated on either a pre- or post-tax basis when the investor is required to pay tax. For a taxable investor, the baseline is to state and analyze returns on an after-tax basis.\n\nThe return objective could be a required return—that is, the amount the investor needs to earn to meet a particular future goal—such as a certain level of retirement income.",
+    "sectionPath": "Learning Outcomes > 3.1. Return Objectives",
+    "chunkIndex": 41,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "nvestor needs to earn to meet a particular future goal—such as a certain level of retirement income.\n\nThe manager or adviser must ensure that the return objective is realistic. Care should be taken that client and manager are in agreement on whether the return objective is nominal (which is more convenient for measurement purposes) or real (i.e., inflation-adjusted, which usually relates better to the objective). It must be consistent with the client’s risk objective (high expected returns are unlikely to be possible without high levels of risk) and also with the current economic and market environment. For example, 15% nominal returns might be possible when inflation is 10% but will be unlikely when inflation is 3%.",
+    "sectionPath": "Learning Outcomes > 3.1. Return Objectives",
+    "chunkIndex": 42,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "% nominal returns might be possible when inflation is 10% but will be unlikely when inflation is 3%.\n\nWhen a client has unrealistic return expectations, the manager or adviser will need to counsel her about what is achievable in the current market environment and within the client’s tolerance for risk.",
+    "sectionPath": "Learning Outcomes > 3.1. Return Objectives",
+    "chunkIndex": 43,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "out what is achievable in the current market environment and within the client’s tolerance for risk.\n\n[Figure: Example 4]\nThe Case of Marie Gascon: Return ObjectivesHaving assessed her risk tolerance, Marie Gascon now begins to discuss her retirement income needs with the financial adviser. She wishes to retire at age 50, which is 20 years from now. Her salary meets current and expected future expenditure requirements, but she does not expect to be able to make any additional pension contributions to her fund. Gascon sets aside €100,000 of her savings as an emergency fund to be held in cash. The remaining €900,000 is invested for her retirement.",
+    "sectionPath": "Learning Outcomes > 3.1. Return Objectives",
+    "chunkIndex": 44,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ings as an emergency fund to be held in cash. The remaining €900,000 is invested for her retirement.\n\nGascon estimates that a before-tax amount of €2,000,000 in today’s money will be sufficient to fund her retirement income needs. The financial adviser expects inflation to average 2% per year over the next 20 years. Pension fund contributions and pension fund returns in France are exempt from tax, but pension fund distributions are taxable upon retirement.\n\n• Which of the following is closest to the amount of money Gascon will have to accumulate in nominal terms by her retirement date to meet her retirement income objective (i.e., expressed in money of the day in 20 years)?\n\n• €900,000\n\n• €2,000,000\n\n• €3,000,000",
+    "sectionPath": "Learning Outcomes > 3.1. Return Objectives",
+    "chunkIndex": 45,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "C is correct. At 2% annual inflation, €2,000,000 in today’s money equates to €2,971,895 in 20 years measured in money of the day [€2,000,000 × (1 + 2%)20].\n\n• Which of the following is closest to the annual rate of return that Gascon must earn on her pension portfolio to meet her retirement income objective?\n\n• 2.0%\n\n• 6.2%\n\n• 8.1%",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 46,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "B is correct. €900,000 growing at 6.2% per year for 20 years will accumulate to €2,997,318, which is just above the required amount. (The solution of 6.2% comes from €2,997,318/€900,000 = (1 + X)20, where X is the required rate of return.)",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 47,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the major components of an IPS\n\n• ☐ describe the investment constraints of liquidity, time horizon, tax concerns, legal and regulatory factors, and unique circumstances and their implications for the choice of portfolio assets\nIn the following sections, we analyze five major types of constraints on portfolio selection: liquidity, time horizon, tax concerns, legal and regulatory factors, and unique circumstances.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 48,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The IPS should state what the likely requirements are to withdraw funds from the portfolio. Examples for an individual investor would be outlays for covering healthcare payments or tuition fees. For institutions, it could be spending rules and requirements for endowment funds, the existence of claims coming due in the case of property and casualty insurance, or benefit payments for pension funds and life insurance companies.",
+    "sectionPath": "Learning Outcomes > 4.1. Liquidity Requirements",
+    "chunkIndex": 49,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "property and casualty insurance, or benefit payments for pension funds and life insurance companies.\n\nWhen the client does have such a requirement, the manager should allocate part of the portfolio to cover the liability. This part of the portfolio will be invested in assets that are liquid—that is, easily converted to cash—and have low risk when the liquidity need is actually present (e.g., a bond maturing at the time when private education expenses will be incurred), so that their value is known with reasonable certainty. For example, the asset allocation in the insurance portfolios of US insurer Progressive Corporation (see Exhibit 3) shows a large allocation to fixed-income investments (called “Fixed maturities” by the company), some of which are either highly liquid or have a short maturity. These investments enable the company, in the case of automobile insurance, to pay claims for which the timing is unpredictable.",
+    "sectionPath": "Learning Outcomes > 4.1. Liquidity Requirements",
+    "chunkIndex": 50,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "e company, in the case of automobile insurance, to pay claims for which the timing is unpredictable.\n\n[Figure: Exhibit 3: Asset Allocation of Progressive Corporation]\n [Figure: This chart shows the asset allocation in the insurance portfolios of US insurer Progressive Corporation.]",
+    "sectionPath": "Learning Outcomes > 4.1. Liquidity Requirements",
+    "chunkIndex": 51,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "hart shows the asset allocation in the insurance portfolios of US insurer Progressive Corporation.]\n\nExpand / Collapse Extended DescriptionThis chart shows the asset allocation in the portfolios of US insurer Progressive Corporation. There is a large allocation (76.9%) to fixed-income investments (Fixed maturities), some of which are either highly liquid or have a short maturity. These investments enable the company, in the case of automobile insurance, to pay claims for which the timing is unpredictable. The other assets are Short-term investments (10.4%), Common equities (10.2%), and Nonredeemable preferred stocks (2.5%).Source: Progressive Corporation, 2018 Second Quarter Report.",
+    "sectionPath": "Learning Outcomes > 4.1. Liquidity Requirements",
+    "chunkIndex": 52,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The IPS should state the time horizon over which the investor is investing. It may be the period over which the portfolio is accumulating before any assets need to be withdrawn; it could also be the period until the client’s circumstances are likely to change. For example, a 55-year-old pension plan investor hoping to retire at age 65 has a 10-year horizon. The portfolio may not be liquidated at age 65, but its structure may need to change, for example, as the investor begins to draw an income from the fund.",
+    "sectionPath": "Learning Outcomes > 4.2. Time Horizon",
+    "chunkIndex": 53,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "s structure may need to change, for example, as the investor begins to draw an income from the fund.\n\nThe time horizon of the investor will affect the nature of investments used in the portfolio. Illiquid or risky investments may be unsuitable for an investor with a short time horizon because the investor may not have enough time to recover from investment losses, for example. Such investments, however, may be suitable for an investor with a longer horizon, especially if the risky investments are expected to have higher returns.\n\n[Figure: Example 5]\nInvestment Time Horizon\n• Frank Johnson is investing for retirement and has a 20-year horizon. He has an average risk tolerance. Which investment is likely to be the least suitable for a major allocation in Johnson’s portfolio?\n\n• Listed equities",
+    "sectionPath": "Learning Outcomes > 4.2. Time Horizon",
+    "chunkIndex": 54,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "is likely to be the least suitable for a major allocation in Johnson’s portfolio?\n\n• Listed equities\n\n• Private equity\n\n• US Treasury bills",
+    "sectionPath": "Learning Outcomes > 4.2. Time Horizon",
+    "chunkIndex": 55,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "C is correct. With a 20-year horizon and average risk tolerance, Johnson can accept the additional risk of listed equities and private equity compared with US Treasury bills.\n\n• Al Smith has to pay a large tax bill in six months and wants to invest the money in the meantime. Which investment is likely to be the least suitable for a major allocation in Smith’s portfolio?\n\n• Listed equities\n\n• Private equity\n\n• US Treasury bills",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 56,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "B is correct. Private equity is risky, has no public market, and is the least liquid among the assets mentioned.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 57,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Tax status varies among investors. Some investors will be subject to taxation on investment returns and some will not. For example, in many countries, returns to pension funds are exempt from tax. Some investors will face a different tax rate on income (dividends and interest payments) than they do on capital gains (associated with increases in asset prices). Typically, when there is a differential, income is taxed more highly than gains. Gains may be subject to a lower tax rate, or part or all of the gain may be exempt from taxation. Furthermore, income may be taxed as it is earned, whereas gains may be taxed when they are realized. Hence, in such cases there is a time value of money benefit in the deferment of taxation of gains relative to income.",
+    "sectionPath": "Learning Outcomes > 4.3. Tax Concerns",
+    "chunkIndex": 58,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ses there is a time value of money benefit in the deferment of taxation of gains relative to income.\n\nIn many cases, the portfolio should reflect the tax status of the client. For example, a taxable investor may wish to hold a portfolio that emphasizes capital gains and receives little income. A taxable investor based in the United States is also likely to consider including US municipal bonds (“munis”) in his portfolio because interest income from munis, unlike from Treasuries and corporate bonds, is exempt from taxes. A tax-exempt investor, such as a pension fund, will be relatively indifferent to the form of returns.",
+    "sectionPath": "Learning Outcomes > 4.3. Tax Concerns",
+    "chunkIndex": 59,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The IPS should state any legal and regulatory restrictions that constrain how the portfolio is invested.\n\nIn some countries, such institutional investors as pension funds are subject to restrictions on portfolio composition. For example, there may be a limit on the proportion of equities or other risky assets in the portfolio or on the proportion of the portfolio that may be invested overseas. The United States has no limits on pension fund asset allocation, but some countries do, examples of which are shown in Exhibit 4. Pension funds also often face restrictions on the percentage of assets that can be invested in securities issued by the plan sponsor, so called self-investment limits.\n\n[Figure: Exhibit 4: Examples of Pension Fund Investment\n                  Restrictions]",
+    "sectionPath": "Learning Outcomes > 4.4. Legal and Regulatory Factors",
+    "chunkIndex": 60,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ent limits.\n\n[Figure: Exhibit 4: Examples of Pension Fund Investment\n                  Restrictions]\n\n| Country | Listed Equity | Real Estate | Government Bonds | Corporate Bonds | Foreign Currency Exposure |\n| --- | --- | --- | --- | --- | --- |\n| Switzerland | 50% | 30% | 100% | 100% | Unhedged 30% |\n| Japan | 100% | Not permitted | 100% | 100% | No limits |\n| South Africa | 75% | 25% | 100% | 75% | 25% |\nSource: OECD “Survey of Investment Regulations of Pension Funds,” July 2018.",
+    "sectionPath": "Learning Outcomes > 4.4. Legal and Regulatory Factors",
+    "chunkIndex": 61,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "5% | 100% | 75% | 25% |\nSource: OECD “Survey of Investment Regulations of Pension Funds,” July 2018.\n\nWhen an individual has access to material nonpublic information about a particular security, this situation may also form a constraint. For example, the directors of a public company may need to refrain from trading the company’s stock at certain points of the year before financial results are published. The IPS should note this constraint so that the portfolio manager does not inadvertently trade the stock on the client’s behalf.",
+    "sectionPath": "Learning Outcomes > 4.4. Legal and Regulatory Factors",
+    "chunkIndex": 62,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "This section of the IPS should cover any other aspect of the client’s circumstances, including beliefs and values, that is likely to have a material impact on portfolio composition. A client may have considerations derived from her faith or moral values that could constrain investment choices. For instance, an investor seeking compliance with Shari’a (the Islamic law) will avoid investing in businesses and financial instruments inconsistent with Shari’a, such as casinos and bonds, because Shari’a prohibits gambling and lending money on interest. Similarly, an investor may wish to avoid investments that he believes are inconsistent with his faith. Charitable and pension fund investors may have constituencies that want to express their values in an investment portfolio.",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations",
+    "chunkIndex": 63,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "fund investors may have constituencies that want to express their values in an investment portfolio.\n\nWhether rooted in religious beliefs or not, a client may have personal objections to certain products (e.g., weapons, tobacco, gambling) or practices (e.g., environmental impact of business activities, human impact of government policies, labor standards), which could lead to the exclusion of certain companies, countries, or types of securities (e.g., interest-bearing debt) from the investable universe as well as the client’s benchmark. Investing in accordance with such considerations is referred to as socially responsible investing (SRI).",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations",
+    "chunkIndex": 64,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "sting in accordance with such considerations is referred to as socially responsible investing (SRI).\n\nSpecific ESG investment approaches can be classified in a variety of ways, and the investment community lacks clear consensus on terminology. We define six generic ESG investment approaches:\n\n• Negative screening: Excluding companies or sectors based on business activities or environmental or social concerns;\n\n• Positive screening: Including sectors or companies based on specific ESG criteria, typically ESG performance relative to industry peers;\n\n• ESG integration: Systematic consideration of material ESG factors in asset allocation, security selection, and portfolio construction decisions;\n\n• Thematic investing: Investing in themes or assets related to ESG factors;",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations",
+    "chunkIndex": 65,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "construction decisions;\n\n• Thematic investing: Investing in themes or assets related to ESG factors;\n\n• Engagement/active ownership: Using shareholder power to influence corporate behavior to achieve targeted ESG objectives along with financial returns; and\n\n• Impact investing: Investments made with the intention to generate positive, measurable social and environmental impact alongside a financial return.\n\nThese ESG investment approaches may impact a portfolio manager’s investment universe and may also require the investment management firm to put in place a process to systematically incorporate ESG factors into the investment process.",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations",
+    "chunkIndex": 66,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "irm to put in place a process to systematically incorporate ESG factors into the investment process.\n\n[Figure: Example 6]\nEthical PreferencesThe BMO Responsible UK Equity Fund is designed for investors who wish to have ethical and ESG principles applied to the selection of their investments. The fund’s managers apply both positive (features to be emphasized in the portfolio) and negative (features to be avoided in the portfolio) screening criteria:",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations",
+    "chunkIndex": 67,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "• Alcohol\n\n• Arctic and oil sands\n\n• Coal mining\n\n• Gambling\n\n• Nuclear power generation\n\n• Pornography\n\n• Tobacco\n\n• Weapons",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations > Product-Based Screening Criteria",
+    "chunkIndex": 68,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Environmental\n\n• Environmental management\n\nSocial\n\n• Animal welfare\n\n• Health and safety\n\n• Human rights and oppressive regimes\n\n• Labor standards\n\nGovernance\n\n• Business ethics\n\n[Excerpted from BMO Responsible UK Equity Fund documents; https://www.bmogam.com/gb-en/intermediary/bmo-responsible-uk-equity-2-inc/.]",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations > Conduct-Based Screening Criteria",
+    "chunkIndex": 69,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Equity Fund documents; https://www.bmogam.com/gb-en/intermediary/bmo-responsible-uk-equity-2-inc/.]\n\nWhen the portfolio represents only part of the client’s total wealth, there may be aspects or portions of wealth not under the control of the manager that have implications for the portfolio. For example, an employee of a public company whose labor income and retirement income provision are reliant on that company, and who may have substantial investment exposure to the company through employee share options and stock holdings, may decide that his portfolio should not invest additional amounts in that stock. An entrepreneur may be reluctant to see her portfolio invested in the shares of competing businesses or in any business that has risk exposures aligned with her entrepreneurial venture.",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations > Conduct-Based Screening Criteria",
+    "chunkIndex": 70,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ting businesses or in any business that has risk exposures aligned with her entrepreneurial venture.\n\nA client’s income may rely on a particular industry or asset class. Appropriate diversification requires that industry or asset class to be de-emphasized in the client’s investments. For example, a stockbroker should consider having a relatively low weighting in equities, as his skills and thus his income-generating ability are worth less when equities do not perform well. Employees should similarly be wary of having concentrated share positions in the equity of the company where they work. If the employer encounters difficulties, not only may its employees lose their jobs but their investment portfolios could also suffer a significant loss of value.",
+    "sectionPath": "Learning Outcomes > 4.5. Unique Circumstances and ESG Considerations > Conduct-Based Screening Criteria",
+    "chunkIndex": 71,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe risk and return objectives and how they may be developed for a client",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 72,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ould be able to:\n\n• ☐ describe risk and return objectives and how they may be developed for a client\n\n• ☐ describe the investment constraints of liquidity, time horizon, tax concerns, legal and regulatory factors, and unique circumstances and their implications for the choice of portfolio assets\nAs noted earlier, it is important for portfolio managers and investment advisers to know their clients. For example, in the EU, MiFID II requires financial intermediaries to undertake substantial fact finding. This is required not only in the case of full-service wealth management or in the context of an IPS but also in “lighter” forms of financial intermediation, such as advisory relationships (in which clients make investment decisions after consultation with their investment adviser or broker) or execution-only relationships (in which the client makes investment decisions independently).",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 73,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ker) or execution-only relationships (in which the client makes investment decisions independently).\n\nAn exercise in fact finding about the customer should take place at the beginning of the client relationship. This process will involve gathering information about the client’s circumstances as well as discussing the client’s objectives and requirements.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 74,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ion about the client’s circumstances as well as discussing the client’s objectives and requirements.\n\nImportant data to gather from a client should cover family and employment situation as well as financial information. If the client is an individual, it may also be necessary to know about the situation and requirements of the client’s spouse or other family members. The health of the client and her dependents is also relevant information. In an institutional relationship, it will be important to know about key stakeholders in the organization and what their perspective and requirements are. Information gathering may be done in an informal way or may involve structured interviews, questionnaires, or analysis of data. Many advisers will capture data electronically and use special systems that record data and produce customized reports.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 75,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "capture data electronically and use special systems that record data and produce customized reports.\n\nGood recordkeeping is very important and may be crucial in a case in which any aspect of the client relationship comes into dispute at a later stage.\n\n[Figure: Example 7]\nMarie Gascon: Description of ConstraintsMarie Gascon continues to discuss her investment requirements with her financial adviser. The adviser begins to draft the constraints section of the IPS.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 76,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "irements with her financial adviser. The adviser begins to draft the constraints section of the IPS.\n\nGascon expects that she will continue to work for the oil company and that her relatively high income will continue for the foreseeable future. Gascon and her husband plan to have no additional children but expect that their son will go to a university at age 18. They expect that their son’s education costs can be met out of their salary income.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 77,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "rsity at age 18. They expect that their son’s education costs can be met out of their salary income.\n\nGascon’s emergency reserve of €100,000 is considered to be sufficient as a reserve for unforeseen expenditures and emergencies. Her retirement savings of €900,000 has been contributed to her defined-contribution pension plan account to fund her retirement. Under French regulation, pension fund contributions are paid from gross income (i.e., income prior to deduction of tax), and pension fund returns are exempt from tax, but pension payments from a fund to retirees are taxed as income to the retiree.\n\nWith respect to Gascon’s retirement savings portfolio, refer back to  Example 2 as needed and address the following:\n\n• As concerns liquidity,",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 78,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "s portfolio, refer back to  Example 2 as needed and address the following:\n\n• As concerns liquidity,\n\n• a maximum of 50% of the portfolio should be invested in liquid assets.\n\n• the portfolio should be invested entirely in liquid assets because of high spending needs.\n\n• the portfolio has no need for liquidity because there are no short-term spending requirements.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 79,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "C is correct. The assets are for retirement use, which is 20 years away. Any short-term spending needs will be met from other assets or income.\n\n• The investment time horizon is closest to\n\n• 5 years.\n\n• 20 years.\n\n• 40 years.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 80,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "B is correct. The relevant time horizon is to the retirement date, which is 20 years away. The assets may not be liquidated at that point, but a restructuring of the portfolio is to be expected as Gascon starts to draw an income from it.\n\n• As concerns taxation, the portfolio\n\n• should emphasize capital gains because income is taxable.\n\n• should emphasize income because capital gains are taxable.\n\n• is tax exempt and thus indifferent between income and capital gains.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 81,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "C is correct. Because no tax is paid in the pension fund, it does not matter whether returns come in the form of income or capital gains.\n\n• The principle legal and regulatory factors applying to the portfolio are\n\n• US securities laws.\n\n• European banking laws.\n\n• French pension fund regulations.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 82,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "C is correct. Management of the portfolio will have to comply with any rules relating to French pension funds.\n\n• As concerns unique needs, the portfolio should\n\n• have a high weighting in oil and other commodity stocks.\n\n• be invested only in responsible and sustainable investments.\n\n• not have significant exposure to oil and other commodity stocks.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 83,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "C is correct. Gascon’s human capital (i.e., future labor income) is affected by the prospects of the oil industry. If her portfolio has significant exposure to oil stocks, she would be increasing a risk exposure she already has.\n\nExample 8, the final one based on Marie Gascon, shows how the information obtained from the fact-finding exercises might be incorporated into the objectives and constraints section of an IPS.\n\n[Figure: Example 8]\nMarie Gascon: Outline of an IPSFollowing is a simplified excerpt from the IPS the adviser prepares for Marie Gascon, covering objectives and constraints.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 84,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "• The portfolio may take on relatively high amounts of risk in seeking to meet the return requirements. With a 20-year time horizon and significant assets and income, the client has an above-average ability to take risk. The client is a knowledgeable investor, with an above-average willingness to take risk. Hence, the client’s risk tolerance is above average, explaining the aforementioned portfolio risk objective.\n\n• The portfolio should be well diversified with respect to asset classes and concentration of positions within an asset class. Although the client has above-average risk tolerance, his investment assets should be diversified to control the risk of catastrophic loss.",
+    "sectionPath": "Learning Outcomes > Solution: > Risk Objectives:",
+    "chunkIndex": 85,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "• The portfolio’s long-term return requirement is 6.2% per year, in nominal terms and net of fees, to meet the client’s retirement income goal.",
+    "sectionPath": "Learning Outcomes > Solution: > Return Objectives:",
+    "chunkIndex": 86,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "• Liquidity: The portfolio consists of pension fund assets, and there is no need for liquidity in the short to medium term.\n\n• Time Horizon: The portfolio will be invested with a 20-year time horizon. The client intends to retire in 20 years, at which time an income will be drawn from the portfolio.\n\n• Tax Status: Under French law, contributions to the fund are made gross of tax and returns in the fund are tax-free. Hence, the client is indifferent between income and capital gains in the fund.\n\n• Legal and Regulatory Factors: Management of the portfolio must comply with French pension fund regulations.\n\n• Unique Needs: The client is an executive in the oil industry. The portfolio should strive to minimize additional exposures to oil and related stocks.",
+    "sectionPath": "Learning Outcomes > Solution: > Constraints:",
+    "chunkIndex": 87,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the specification of asset classes in relation to asset allocation",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 88,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "e should be able to:\n\n• ☐ explain the specification of asset classes in relation to asset allocation\n\n• ☐ describe the principles of portfolio construction and the role of asset allocation in relation to the IPS\nOnce the IPS has been compiled, the investment manager can construct a suitable portfolio. Strategic asset allocation is a traditional focus of the first steps in portfolio construction. The strategic asset allocation is stated in terms of percentage allocations to asset classes. An asset class is a category of assets that have similar characteristics, attributes, and risk–return relationships. The strategic asset allocation (SAA) is the set of exposures to IPS-permissible asset classes that is expected to achieve the client’s long-term objectives given the client’s risk profile and investment constraints. An SAA could include a policy of hedging portfolio risks not explicitly covered by asset class weights. The obvious examples are hedge ratios for foreign currency exposure, or the management of interest rate risk resulting from asset-liability mismatch, and the hedging of inflation risk. So-called “overlay” portfolios of derivatives are often used for this purpose.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 89,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ng of inflation risk. So-called “overlay” portfolios of derivatives are often used for this purpose.\n\nThe focus on the SAA is the result of a number of important investment principles. One principle is that a portfolio’s systematic risk accounts for most of its change in value over the long term. Systematic risk is risk related to the economic system (e.g., risk related to business cycle) that cannot be eliminated by holding a diversified portfolio. This risk is different from nonsystematic risk, defined as the unique risks of particular assets, which may be avoided by holding other assets with offsetting risks. A second principle is that the returns to groups of similar assets (e.g., long-term debt claims) predictably reflect exposures to certain sets of systematic factors (e.g., for the debt claims, unexpected changes in the interest rate). Thus, the SAA is a means of providing the investor with exposure to the systematic risks of asset classes in proportions that meet the risk and return objectives.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 90,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "re to the systematic risks of asset classes in proportions that meet the risk and return objectives.\n\nThe process of formulating a strategic asset allocation is based on the IPS, already discussed, and capital market expectations.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 91,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Capital market expectations are the investor’s expectations concerning the risk and return prospects of asset classes, however broadly or narrowly the investor defines those asset classes. When associated with the client’s investment objectives, the result is the strategic asset allocation that is expected to allow the client to achieve his investment objectives (at least under normal capital market conditions).",
+    "sectionPath": "Learning Outcomes > 6.1. Capital Market Expectations",
+    "chunkIndex": 92,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "w the client to achieve his investment objectives (at least under normal capital market conditions).\n\nTraditionally, capital market expectations are quantified in terms of asset class expected returns, standard deviation of returns, and correlations among pairs of asset classes. Formally, the expected return of an asset class consists of the risk-free rate and one or more risk premium(s) associated with the asset class. Expected returns are in practice developed in a variety of ways, including the use of historical estimates, economic analysis, and various kinds of valuation models. Standard deviations and correlation estimates are frequently based on historical data and risk models.",
+    "sectionPath": "Learning Outcomes > 6.1. Capital Market Expectations",
+    "chunkIndex": 93,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the specification of asset classes in relation to asset allocation",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 94,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "e should be able to:\n\n• ☐ explain the specification of asset classes in relation to asset allocation\n\n• ☐ describe the principles of portfolio construction and the role of asset allocation in relation to the IPS\nTraditionally, investors have distinguished cash, equities, bonds (government and corporate), and real estate as the major asset classes. In recent years, this list has been expanded with private equity, hedge funds, high-yield and emerging market bonds, and commodities. In addition, such assets as art and intellectual property rights may be considered asset classes for those investors prepared to take a more innovative approach and to accept some illiquidity. Combining such new asset classes as well as hedge funds and private equity under the header “alternative investments” has become accepted practice.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 95,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ge funds and private equity under the header “alternative investments” has become accepted practice.\n\nAs the strategic asset allocation is built up by asset classes, the decision about how to define those asset classes is an important one. Defining the asset classes also determines the extent to which the investor controls the risk and return characteristics of the eventual investment portfolio. For example, separating bonds into government bonds and corporate bonds, and then further separating corporate bonds into investment grade and non-investment grade (high yield) and government bonds into domestic and foreign government bonds, creates four bond categories. For these categories, risk–return expectations can be expressed and correlations with other asset classes (and, in an asset–liability management context, with the liabilities) can be estimated. An investment manager who wants to explicitly consider the risk–return characteristics of those bond categories in the strategic asset allocation may choose to treat them as distinct asset classes. Similarly, in equities, some investors distinguish between emerging market and developed market equities, between domestic and international equities, or between large-cap and small-cap equities. In some regulatory environments for institutional investors, asset class definitions are mandatory, thereby forcing investment managers to articulate risk–return expectations (and apply risk management) on the asset classes specified. Conversely, a broader categorization of asset classes leaves the allocation between different categories of bonds and equities, for example, to managers responsible for these asset classes.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 96,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "rent categories of bonds and equities, for example, to managers responsible for these asset classes.\n\nWhen defining asset classes, a number of criteria apply. Intuitively, an asset class should contain relatively homogeneous assets while providing diversification relative to other asset classes. In statistical terms, risk and return expectations should be similar, and paired correlations of assets should be relatively high within an asset class but should be lower versus assets in other asset classes. Also, the asset classes, while being mutually exclusive, should add up to a sufficient approximation of the relevant investable universe. Applying these criteria ensures that the strategic asset allocation process has considered all available investment alternatives.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 97,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "es that the strategic asset allocation process has considered all available investment alternatives.\n\n[Figure: Example 9]\nSpecifying Asset ClassesThe strategic asset allocations of many institutional investors make a distinction between domestic equities and international equities or between developed market equities and emerging market equities. Often, equities are separated into different market capitalization brackets, resulting, for example, in an asset class such as domestic small-cap equity.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 98,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "apitalization brackets, resulting, for example, in an asset class such as domestic small-cap equity.\n\nThe correlation matrix in Exhibit 5 shows the paired correlations of monthly returns between different equity asset classes and other asset classes. Specifically, these correlations are measured over the period from December 2000 through August 2018. In addition, the exhibit shows the annualized volatility of monthly returns.\n\n[Figure: Exhibit 5: Asset Class Correlation Matrix]",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 99,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "s the annualized volatility of monthly returns.\n\n[Figure: Exhibit 5: Asset Class Correlation Matrix]\n\n| Correlations | US Equities | Emerging Markets | European Equities | Japanese Equities | US Small-Cap Equities | Commodities | European Gov’t. Bonds | US Treasuries | US Credits | US High-Yield Credit |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| US Equities | 1.00 | 0.78 | 0.88 | 0.59 | 0.89 | 0.32 | 0.08 | –0.37 | 0.19 | 0.66 |\n| Emerging Markets Equities | 0.78 | 1.00 | 0.84 | 0.64 | 0.75 | 0.46 | 0.21 | –0.24 | 0.34 | 0.70 |\n| European Equities | 0.88 | 0.84 | 1.00 | 0.64 | 0.79 | 0.43 | 0.16 | –0.28 | 0.29 | 0.68 |\n| Japanese Equities | 0.59 | 0.64 | 0.64 | 1.00 | 0.57 | 0.32 | 0.24 | –0.18 | 0.29 | 0.52 |\n| US Small-Cap Equities | 0.89 | 0.75 | 0.79 | 0.57 | 1.00 | 0.32 | 0.09 | –0.36 | 0.19 | 0.69 |\n| Commodities | 0.32 | 0.46 | 0.43 | 0.32 | 0.32 | 1.00 | 0.13 | –0.18 | 0.12 | 0.36 |\n| European Gov’t. Bonds | 0.08 | 0.21 | 0.16 | 0.24 | 0.09 | 0.13 | 1.00 | 0.45 | 0.60 | 0.30 |\n| US Treasuries | –0.37 | –0.24 | –0.28 | –0.18 | –0.36 | –0.18 | 0.45 | 1.00 | 0.58 | –0.19 |\n| US Credits | 0.19 | 0.34 | 0.29 | 0.29 | 0.19 | 0.12 | 0.60 | 0.58 | 1.00 | 0.54 |\n| US High-Yield Credit | 0.66 | 0.70 | 0.68 | 0.52 | 0.69 | 0.36 | 0.30 | –0.19 | 0.54 | 1.00 |\n| Volatility | 14.3% | 21.6% | 18.4% | 15.6% | 18.4% | 22.3% | 4.9% | 4.4% | 5.5% | 9.3% |\nCorrelations and volatilities have been calculated using monthly returns from December 2000 through August 2018, unhedged, in USD.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 100,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "have been calculated using monthly returns from December 2000 through August 2018, unhedged, in USD.\n\nSource: MSCI Bloomberg, S&P\n\nBased only on the information given, address the following:\n\n• Contrast the correlations between equity asset classes with the correlations between equity asset classes and US Treasuries.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 101,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The matrix reveals very strong correlation between the equity asset classes. For example, the correlation between European equities and US equities is 0.88. The correlation of equities with bonds, however, is much lower. For example, US equities, emerging markets equities, European equities, and Japanese equities all have negative correlation with US government bonds (–0.37, –0.24 and –0.28, and –0.18, respectively). It is worth noting, however, that correlations can vary through time and the values shown may be specific to the sample period used.\n\n• The monthly returns of which equity asset class differ the most from US equities?",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 102,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Among equity asset classes as listed in the table, the correlation between US and Japanese equities is the lowest, at 0.59. By contrast, correlations between US equities and emerging markets, European, and US small cap equities are 0.78 or higher.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 103,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ns between US equities and emerging markets, European, and US small cap equities are 0.78 or higher.\n\nUsing correlation as a metric, Example 9 tends to indicate that only emerging markets were well differentiated from European equities. So, why do investors still often subdivide equities? Apart from any regulatory reasons, one explanation might be that this decomposition into smaller asset classes corresponds to the way the asset allocation is structured in portfolios. Many investment managers have expertise exclusively in specific areas of the market, such as emerging market equities, US small-cap equity, or international investment-grade credit. Bringing the asset class definitions of the asset allocation in line with investment products actually available in the market may simplify matters from an organizational perspective.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 104,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "t products actually available in the market may simplify matters from an organizational perspective.\n\nThe risk–return profile of the strategic asset allocation depends on the expected returns and risks of the individual asset classes, as well as the correlation between those asset classes. In general, adding assets classes with low correlation improves the risk–return trade-off (more return for similar risk). Typically, the strategic asset allocation for risk-averse investors will have a large weight in government bonds and cash, whereas those with more willingness and ability to take risk will have more of their assets in risky asset classes, such as equities and many types of alternative investments.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 105,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "of their assets in risky asset classes, such as equities and many types of alternative investments.\n\nIt is customary to represent asset classes using benchmarks and universes calculated by providers such as FTSE, MSCI, or Bloomberg. A negative screening or a best-in-class policy (discussed previously) limits the number of securities to choose from, potentially impacting the risk and expected return estimates for these asset classes. Some examples of exclusions may be controversial weaponry or tobacco companies, or investments in certain countries. When such exclusions apply, risk and return estimates based on non-traditional (“off-the-shelf”) asset class benchmarks may not be applicable. Separate benchmark indices reflecting the exclusions may be available from the providers to mitigate this issue.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 106,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "chmark indices reflecting the exclusions may be available from the providers to mitigate this issue.\n\nABP is the pension fund for the Dutch government sector employees. The fund offers teachers, police officers, members of the military, and other civil servants a defined benefit pension plan, aiming for a pension of 70% of the average career real income for employees. As of the first quarter of 2018, ABP had €405 billion under management. The strategic asset allocation as of this period is shown in Exhibit 6.\n\n[Figure: Exhibit 6: Strategic Asset Allocation for ABP]",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 107,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "on as of this period is shown in Exhibit 6.\n\n[Figure: Exhibit 6: Strategic Asset Allocation for ABP]\n\n| Equity |  |\n| --- | --- |\n| Equities, developed countries | 27% |\n| Equities, emerging markets | 9% |\n| Total equity | 36% |\n|  |  |\n| Alternatives |  |\n| Real estate | 10% |\n| Private equity | 5% |\n| Hedge funds | 4% |\n| Commodities | 5% |\n| Infrastructure | 3% |\n| Total alternatives | 27% |\n|  |  |\n| Fixed-income securities |  |\n| Government bonds | 13% |\n| Corporate bonds | 13% |\n| Inflation-linked bonds | 8% |\n| Emerging market bonds | 3% |\n| Total fixed income | 37% |\n| Total | 100% |\nSource: ABP Quarterly Report Q1 2018",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 108,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "rket bonds | 3% |\n| Total fixed income | 37% |\n| Total | 100% |\nSource: ABP Quarterly Report Q1 2018\n\nA strategic asset allocation results from combining the constraints and objectives articulated in the IPS and long-term capital market expectations regarding the asset classes. The strategic asset allocation or policy portfolio will subsequently be implemented into real portfolios. Exhibit 7 illustrates conceptually how investment objectives and constraints and long-term capital market expectations combine into a policy portfolio.\n\n[Figure: Exhibit 7: Strategic Asset Allocation Process]\n [Figure: This diagram shows how investment objectives/constraints and long-term capital market expectations combine into a portfolio.]",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 109,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "estment objectives/constraints and long-term capital market expectations combine into a portfolio.]\n\nExpand / Collapse Extended DescriptionThis diagram illustrates conceptually how investment objectives and constraints and long-term capital market expectations combine into a policy portfolio. The combination of investment objectives/constraints and capital market expectations theoretically occurs using optimization and/or simulation techniques, which then produces the strategic asset allocation. In some frameworks used in practice, the asset allocation is an integral part of the investment policy statement. This presentation, however, keeps the asset allocation separate from the investment policy statement because clients’ investment objectives and constraints qualitatively differ in nature from capital market expectations, thus requiring different types of analysis, different sources of information, and different review cycles.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 110,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "equiring different types of analysis, different sources of information, and different review cycles.\n\nThe combination of investment objectives/constraints and capital market expectations theoretically occurs using optimization techniques. In this section, we apply mean–variance optimization to a sample set of investment objectives and constraints, using an investment universe with associated market expectations. We assume that investors choosing from a range of asset allocations with similar returns would prefer those with lower risk. Choosing from allocations with similar levels of risk, investors would prefer those with the highest return. Formally, investors’ risk and return objectives can be described as a utility function, in which utility increases with higher expected returns and lower risk. This assumption could yield an expected utility equation such as that shown in Equation 1.4",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 111,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "er risk. This assumption could yield an expected utility equation such as that shown in Equation 1.4\n\nEquation 1 \n\n $U_p = E ( R_p ) − λ σ_p^2$ \n\nwhere\n\nUp = the investor’s expected utility from the portfolio\n\nE(Rp) = the expected return of the portfolio\n\nσp = the standard deviation of returns of the portfolio\n\nλ = a measure of the investor’s risk aversion",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 112,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "= the standard deviation of returns of the portfolio\n\nλ = a measure of the investor’s risk aversion\n\nThis utility function expresses a positive relationship between utility and expected portfolio return (i.e., higher expected return increases utility, all else equal) and a negative relationship between utility and volatility of portfolio return as measured by the variance of portfolio returns. The stronger the negative relationship, the greater the investor’s risk aversion. The portfolio is understood to represent a particular asset allocation. The asset allocation providing the highest expected utility is the one that is optimal for the investor given his or her risk aversion.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 113,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "highest expected utility is the one that is optimal for the investor given his or her risk aversion.\n\nFor different values of Up, a line can be plotted that links those combinations of risk and expected return that produces that level of utility: an indifference curve. An investor would attain equal utility from all risk–return combinations on that curve.\n\nCapital market expectations, specified in asset classes’ expected returns, standard deviations of return, and correlations, translate into an efficient frontier of portfolios. A multi-asset class portfolio’s expected return is given by\n\nEquation 2 \n\n $E ( R_p ) = ∑_i = 1^n w_i E ( R_i )$ \n\nwhere wi equals the weight of asset class i in the portfolio, and its risk is given by\n\nEquation 3",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 114,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "where wi equals the weight of asset class i in the portfolio, and its risk is given by\n\nEquation 3\n\n $σ_p = sqrt(∑_i = 1^n ∑_j = 1^n w_p , i w_p , j Cov ( R_i , R_j ))$ \n\nThe covariance between the returns on asset classes i and j is given by the product of the correlation between the two asset classes and their standard deviations of return:\n\nEquation 4 \n\nCov(Ri,Rj) = ρi,jσiσj\n\nwhere\n\nCov(Ri,Rj) = the covariance between the return of asset classes i and j\n\nρi,j = the correlation between the returns of asset classes i and j",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 115,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "return of asset classes i and j\n\nρi,j = the correlation between the returns of asset classes i and j\n\nThe resulting portfolios can be represented as a scatter of dots in a chart depicting their risk and expected return. Because a portfolio’s risk is a positive function of the risk of its assets and the correlations among them, a portfolio consisting of risky assets with low correlation has lower risk than one with similarly risky assets with high correlation. It is therefore possible to construct different portfolios with equal expected returns but with different levels of risk. The line that connects those portfolios with the minimal risk for each level of expected return (above that of the minimum-variance portfolio—the portfolio with the minimum variance for each given level of expected return) is the efficient frontier. Clearly, the efficient frontier will move “upward” as more low-correlation assets with sufficient expected return are added to the mix because it lowers the risk in the portfolios for equal expected returns. Similarly, when return expectations increase for asset classes while volatility and correlation assumptions remain unchanged, the efficient frontier will move upward because each portfolio is able to generate higher returns for the same level of risk.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 116,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ll move upward because each portfolio is able to generate higher returns for the same level of risk.\n\nBoth the efficient frontier and a range of indifference curves can be plotted in the risk–return space. In Exhibit 8, the dark-colored curves that are concave from below represent efficient frontiers associated with different assumed expected returns. The lighter-colored curves are indifference curves. The point where the efficient frontier intersects with the indifference curve with the highest utility attainable (i.e., the point of tangency) represents the optimal asset allocation for the client/investor. In Exhibit 8, efficient frontier 1 has a point of tangency with indifference curve 1. Higher levels of utility, such as those associated with indifference curve 0, can apparently not be reached with the assets underlying the efficient frontier. It is clear that when capital market expectations change, this change moves the efficient frontier away from its original location. In the chart, this movement is illustrated by efficient frontier 2, which incorporates different capital market expectations. This new efficient frontier has a point of tangency with indifference curve 2, which is associated with a lower level of expected utility. Because the point of tangency represents the strategic asset allocation, it implies the asset allocation should be adjusted. Similarly, should investment objectives or constraints change, the indifference curves will change their shape and location. This change will again move the point of tangency, and hence change the asset allocation.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 117,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "location. This change will again move the point of tangency, and hence change the asset allocation.\n\n[Figure: Exhibit 8: Strategic Asset Allocation Efficient Frontier]\n [Figure: This graph shows the efficient frontier and a range of indifference curves plotted in risk–return space. ]",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 118,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "aph shows the efficient frontier and a range of indifference curves plotted in risk–return space. ]\n\nExpand / Collapse Extended DescriptionThis graph shows the efficient frontier and a range of indifference curves plotted in risk–return space. The dark-colored curves that are concave from below represent efficient frontiers. The lighter-colored curves are indifference curves. Efficient frontier 1 has a point of tangency with indifference curve 1. The points on Indifference curve 0 cannot be reached with the underlying assets. Efficient frontier 2 has a point of tangency with indifference curve 2. This framework describes how investor objectives and capital market expectations should theoretically be reconciled. It will, however, not be the exact procedure that in practice will be followed. First, an IPS does not necessarily translate the client’s investment objectives and constraint into a utility function. Rather, an IPS gives threshold levels for risk and expected return, combined with a number of additional constraints that cannot be captured in this model. Second, the model illustrated is a single-period model, whereas in practice, the constraints from the IPS will make it more appropriate to use multi-period models. Multi-period problems can be more effectively addressed using simulation.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 119,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "o use multi-period models. Multi-period problems can be more effectively addressed using simulation.\n\n[Figure: Example 10]",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 120,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Rainer Gottschalk recently sold his local home construction company in the south of Germany to a large homebuilder with a nationwide reach. Upon selling his company, he accepted a job as regional manager for that nationwide homebuilder. Gottschalk is now considering his and his family’s financial future. He looks forward to his new job—he likes his new role, and the position provides him with income to fulfill his family’s short-term and medium-term liquidity needs. Gottschalk feels strongly that he should not invest the proceeds of the sale of his company in real estate because his income already depends on the state of the real estate market. Also, reflecting family values, he feels strongly that his savings should not support the tobacco industry. He therefore wants his equity allocation to exclude any stocks of tobacco product manufacturers or retailers. Gottschalk consults a financial adviser from his bank about how to invest his money to retire in good wealth in 20 years.",
+    "sectionPath": "Learning Outcomes > Solution: > Approaching a SAA for a Private Investor",
+    "chunkIndex": 121,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "financial adviser from his bank about how to invest his money to retire in good wealth in 20 years.\n\nThe IPS developed by his adviser suggests a return objective of 5%, with a standard deviation of 10%. The bank’s asset management division provides Gottschalk and his adviser with the following data (Exhibit 9, Panel 1) on market expectations. The adviser estimates that excluding the tobacco industry from the investment universe affects expected equity returns of European equities by –0.2% and annual standard deviation by +0.1%. The impact on emerging market equities, and on the correlation structure, was considered negligible. Gottschalk accepts the results of these calculations as shown in Exhibit 9, Panel 2.\n\n[Figure: Exhibit 9: Risk, Return, and Correlation Estimates]",
+    "sectionPath": "Learning Outcomes > Solution: > Approaching a SAA for a Private Investor",
+    "chunkIndex": 122,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ations as shown in Exhibit 9, Panel 2.\n\n[Figure: Exhibit 9: Risk, Return, and Correlation Estimates]\n\n|  | Expected Return | Standard Deviation | Correlation Matrix |\n| --- | --- | --- | --- |\n| European Equities | Emerging Mkt Equities | European Govt Bonds |\n| Panel 1 |  |  |  |  |  |\n| European equities | 6.0% | 15.0% | 1.00 | 0.78 | –0.08 |\n| Emerging market equities | 8.0% | 20.1% | 0.78 | 1.00 | –0.07 |\n| European government bonds | 2.0% | 7.8% | –0.08 | –0.07 | 1.00 |\n| Panel 2 |  |  |  |  |  |\n| European equities | 5.8% | 15.1% | 1.00 | 0.78 | –0.08 |\n| Emerging market equities | 8.0% | 20.1% | 0.78 | 1.00 | –0.07 |\n| European government bonds | 2.00% | 7.8% | –0.08 | –0.07 | 1.00 |\nStandard deviation and correlation calculated over the period March 1999–August 2018. All data in unhedged euros.",
+    "sectionPath": "Learning Outcomes > Solution: > Approaching a SAA for a Private Investor",
+    "chunkIndex": 123,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ation and correlation calculated over the period March 1999–August 2018. All data in unhedged euros.\n\nSources: MSCI, Bloomberg",
+    "sectionPath": "Learning Outcomes > Solution: > Approaching a SAA for a Private Investor",
+    "chunkIndex": 124,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ulated over the period March 1999–August 2018. All data in unhedged euros.\n\nSources: MSCI, Bloomberg\n\nTo illustrate the possibilities, the adviser presents Gottschalk with the following plot (Exhibit 10), in which the points forming the shaded curve outline the risk–return characteristics of the portfolios that can be constructed out of the three asset classes. An imaginary line linking the points with the lowest standard deviation for each attainable level of return would be the efficient frontier. The two straight lines show the risk and return objectives. Gottschalk should aim for portfolios that offer an expected return of at least 6% (the straight horizontal line or above) and a standard deviation of return of 12% or lower (the straight vertical line to the left).",
+    "sectionPath": "Learning Outcomes > Solution: > Approaching a SAA for a Private Investor",
+    "chunkIndex": 125,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "above) and a standard deviation of return of 12% or lower (the straight vertical line to the left).\n\n[Figure: Exhibit 10: Efficient Frontier]\n [Figure: This graph shows the risk–return characteristics of the portfolios that can be constructed out of the three asset classes. ]",
+    "sectionPath": "Learning Outcomes > Solution: > Approaching a SAA for a Private Investor",
+    "chunkIndex": 126,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "–return characteristics of the portfolios that can be constructed out of the three asset classes. ]\n\nExpand / Collapse Extended DescriptionThis graph shows the risk–return characteristics of the portfolios that can be constructed out of the three asset classes - European equities, Emerging market equities, and European government bonds. The two straight lines show the risk and return objectives. The investor should aim for portfolios that offer an expected return of at least 6% and a standard deviation of return of 12% or lower. No portfolio satisfies the two objectives (return of 5% and standard deviation of 10%) exactly. Exhibit 10 shows that no portfolio satisfies the two objectives (return of 5% and standard deviation of 10%) exactly, because the highest expected return that can be attained at a maximum volatility of 10% is 4.9%. This difference, Gottschalk and the adviser agree, is acceptable. The portfolio that would correspond with this expected return consists of 16% European stocks, 38% emerging market equities, and 46% government bonds.",
+    "sectionPath": "Learning Outcomes > Solution: > Approaching a SAA for a Private Investor",
+    "chunkIndex": 127,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the principles of portfolio construction and the role of asset allocation in relation to the IPS\nThe strategic asset allocation in itself does not yet represent an actual investment portfolio. It is the first step in implementing an investment strategy. For quantitatively oriented portfolio managers, the next step is often risk budgeting.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 128,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ent strategy. For quantitatively oriented portfolio managers, the next step is often risk budgeting.\n\nAs used in this reading, risk budgeting is the process of deciding on the amount of risk to assume in a portfolio (the overall risk budget) and subdividing that risk over the sources of investment return (e.g., strategic asset allocation, tactical asset allocation, and security selection). Because the decision about the total amount of risk to be taken is made in constructing the IPS, at this stage we are concerned about the subdivision of that risk.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 129,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "is made in constructing the IPS, at this stage we are concerned about the subdivision of that risk.\n\nApart from the exposures to systematic risk factors specified in the strategic asset allocation, the returns of an investment strategy depend on two other sources: tactical asset allocation and security selection. Tactical asset allocation is the decision to deliberately deviate from the policy exposures to systematic risk factors (i.e., the policy weights of asset classes) with the intent to add value based on forecasts of the near-term returns of those asset classes. For instance, an investor may decide to temporarily invest more of the portfolio in equities than the SAA prescribes if the investor anticipates that equities will deliver a higher return over the short term than other asset classes. Security selection is an attempt to generate higher returns than the asset class benchmark by selecting securities with a higher expected return. For example, an investment manager may decide to add more IBM stock in her portfolio than the weight in her equity benchmark if she expects this stock to do better than the benchmark. To fund this purchase, she may sell another stock expected to do worse than either the benchmark or IBM. Obviously, deciding to deviate from policy weights or to select securities aiming to beat the benchmark creates additional uncertainty about returns. This risk is over and above the risk inherent in the policy portfolio. Hence, an investment policy should set risk limits and desired payoffs for each of these three activities.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 130,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "an investment policy should set risk limits and desired payoffs for each of these three activities.\n\nRisk budgeting implies that the portfolio manager has to choose, for every asset class, whether to deploy security selection as a return generator. This choice is generally referred to as the choice between active or passive management. Contrary to strategic asset allocation, where exposures to sources of systematic risk are selected and sized, security selection is not rewarded with a long-run payoff to risk. Security selection is a zero-sum game: All investors in an asset class are competing with each other to identify a typically limited number of assets that are misvalued. In total, the gross returns of all market participants average out to the market return (the reward for taking systematic risk). This implies that the average active investor will match the market return and that one investor’s gain versus the market return is the other investor’s loss versus the market return. Because active managers tend to trade more and have to pay people (including themselves) to generate investment ideas or information leading to such ideas, however, the average active manager will underperform the market, net of costs. This fact does not imply that there are no skillful investment managers who, with some consistency, beat their benchmarks. Neither does it imply that all passive managers will be able to match the benchmark. The higher the turnover of an index, the more trading costs a passive manager will incur, making the task of matching the return of an index more difficult.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 131,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "sts a passive manager will incur, making the task of matching the return of an index more difficult.\n\nThe likelihood of adding a significant amount of value from security selection depends on the skills of the manager and the informational efficiency of the market for the asset class his skill relates to. The more efficient an asset class or a subset of that asset class (such as a regional stock, bond, or real estate market or a size category within the stock market), the more skillful an asset manager has to be to add value. Broadly speaking, an efficient market is a market in which prices, on average, very quickly reflect newly available information. That requires a sizeable participation of investors trading risk against expected return, acting on rational expectations, using the same or similar pricing models, and having equal opportunities to access relevant information. Clearly, the market for US large-capitalization equities would be quite efficient. By contrast, some regional bond and equity markets do not have the technical and regulatory systems for information dissemination that are sufficient to serve all investors on a timely basis. Skilled managers should be able to exploit the resulting inefficiencies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 132,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "nvestors on a timely basis. Skilled managers should be able to exploit the resulting inefficiencies.\n\nSometimes the choice between active and passive management is actually made implicitly when the asset class is included in the asset allocation. The markets for some assets—such as those for non-listed real estate and infrastructure assets—are so illiquid that it is very difficult to buy a diversified exposure. As a result, participating in that market is not possible without engaging in security selection.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 133,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "e. As a result, participating in that market is not possible without engaging in security selection.\n\nAs the portfolio is constructed and its value changes with the returns of the asset classes and securities in which it is invested, the weights of the asset classes will gradually deviate from the policy weights in the strategic asset allocation. This process is referred to as drift. Periodically, or when a certain threshold deviation from the policy weight (the bandwidth) has been breached, the portfolio should be rebalanced back to the policy weights. The set of rules that guide the process of restoring the portfolio’s original exposures to systematic risk factors is known as the rebalancing policy. Even absent a formal risk budget, formulating a rebalancing policy is an important element of risk management, as the following example illustrates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 134,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "rebalancing policy is an important element of risk management, as the following example illustrates.\n\n[Figure: Example 11]\nStrategic and Tactical Asset Allocation for a European CharityA European charity has an asset allocation at the beginning of the year consisting of the asset classes and weights shown in Exhibit 11.\n\n[Figure: Exhibit 11: Asset Allocation of a European Charity (beginning\n                     of year)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 135,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Figure: Exhibit 11: Asset Allocation of a European Charity (beginning\n                     of year)]\n\n| Asset Class | Policy Weight | Corridor (+/–) | Upper Limit | Lower Limit |\n| --- | --- | --- | --- | --- |\n| European equities | 30.0% | 2.0% | 32.0% | 28.0% |\n| International equities | 15.0% | 2.0% | 17.0% | 13.0% |\n| European government bonds | 20.0% | 2.0% | 22.0% | 18.0% |\n| Corporate bonds | 20.0% | 2.0% | 22.0% | 18.0% |\n| Cash and money market instruments | 15.0% | 2.0% | 17.0% | 13.0% |\n| Total | 100.0% |  |  |  |\nAs Exhibit 11 reveals, the charity has a policy that the asset class weights cannot deviate from the policy weights by more than 2% (the corridor). The resulting upper and lower limits for the asset class weights are shown in the rightmost columns of the table. There are two reasons for asset class actual weights to deviate from policy weights: by deliberate choice (tactical asset allocation or market timing) and as a result of divergence of the returns of the different asset classes (drift). In this example, the asset class weights start the year exactly in line with policy weights.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 136,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "drift). In this example, the asset class weights start the year exactly in line with policy weights.\n\nAfter half a year, the investment portfolio is as shown in Exhibit 12.\n\n[Figure: Exhibit 12: Asset Allocation for a European Charity (six\n                     months later)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 137,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Figure: Exhibit 12: Asset Allocation for a European Charity (six\n                     months later)]\n\n| Asset Class | Policy Weight | Corridor (+/–) | Upper Limit | Lower Limit | Period Return | Ending Weight |\n| --- | --- | --- | --- | --- | --- | --- |\n| European equities | 30.0% | 2.0% | 32.0% | 28.0% | 15.0% | 32.4% |\n| International equities | 15.0% | 2.0% | 17.0% | 13.0% | 10.0% | 15.5% |\n| European government bonds | 20.0% | 2.0% | 22.0% | 18.0% | 0.5% | 18.9% |\n| Corporate bonds | 20.0% | 2.0% | 22.0% | 18.0% | 1.5% | 19.1% |\n| Cash and money market instruments | 15.0% | 2.0% | 17.0% | 13.0% | 1.0% | 14.2% |\n| Total | 100.0% |  |  |  | 6.6% | 100.0% |\n\n• Discuss the returns of the portfolio and comment on the main asset weight changes.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 138,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The investment portfolio generated a return calculated on beginning (policy) weights of 6.55%, rounded to 6.6% (= 0.30 × 15% + 0.15 × 10% + 0.20 × 0.5% + 0.20 × 1.5% + 0.15 × 1.0%), mainly driven by a strong equity market. Bond returns were more subdued, leading to considerable drift in asset class weights. In particular, the European equity weight breached the upper limit of its allowed actual weight.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 139,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ts. In particular, the European equity weight breached the upper limit of its allowed actual weight.\n\n• The investment committee decides against reducing European equities back to policy weight and adding to the fixed income and cash investments toward policy weights. Although this rebalancing would be prudent, the committee decides to engage in tactical asset allocation based on the view that this market will continue to be strong over the course of the year. It decides to just bring European equities back to within its bandwidth (a 32% portfolio weight) and add the proceeds to cash. Exhibit 13 shows the outcome after another half year.\n\n[Figure: Exhibit 13: Asset Allocation for a European Charity (an\n                           additional six months later)]",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 140,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Asset Allocation for a European Charity (an\n                           additional six months later)]\n\n| Asset Class | Policy Weight | Starting Weight | Corridor (+/–) | Upper Limit | Lower Limit | Period Return | Ending Weight |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| European equities | 30.0% | 32.0% | 2.0% | 32.0% | 28.0% | –9.0% | 29.7% |\n| International equities | 15.0% | 15.5% | 2.0% | 17.0% | 13.0% | –6.0% | 14.9% |\n| European government bonds | 20.0% | 18.9% | 2.0% | 22.0% | 18.0% | 4.0% | 20.0% |\n| Corporate bonds | 20.0% | 19.1% | 2.0% | 22.0% | 18.0% | 4.0% | 20.2% |\n| Cash and money market instruments | 15.0% | 14.6% | 2.0% | 17.0% | 13.0% | 2.0% | 15.2% |\n| Total | 100.0% |  |  |  |  | –2.0% | 100.0% |\nThe prior decision not to rebalance to policy weights did not have a positive result. Contrary to the investment committee’s expectations, both European and international equities performed poorly while bonds recovered. The return of the portfolio was −2.0%.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 141,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "nternational equities performed poorly while bonds recovered. The return of the portfolio was −2.0%.\n\nHow much of this return can be attributed to tactical asset allocation?",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 142,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Because tactical asset allocation is the deliberate decision to deviate from policy weights, the return contribution from tactical asset allocation equals the difference between the actual return and the return that would have been made if the asset class weights were equal to the policy weights. Exhibit 14 shows this difference to be −0.30%.\n\n[Figure: Exhibit 14: Returns to Tactical Asset Allocation]",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 143,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "t 14 shows this difference to be −0.30%.\n\n[Figure: Exhibit 14: Returns to Tactical Asset Allocation]\n\n| Asset Class | Policy Weight I | Starting Weight II | Weights Difference III (= II – I) | Period Return IV | TAA Contribution V(= III × IV) |\n| --- | --- | --- | --- | --- | --- |\n| European equities | 30.0% | 32.0% | 2.0% | –9.0% | –0.18% |\n| International equities | 15.0% | 15.5% | 0.5% | –6.0% | –0.03% |\n| European government bonds | 20.0% | 18.9% | –1.1% | 4.0% | –0.05% |\n| Corporate bonds | 20.0% | 19.1% | –0.9% | 4.0% | –0.04% |\n| Cash and money market instruments | 15.0% | 14.6% | –0.4% | 2.0% | –0.01% |\n| Total | 100.0% |  |  | –2.0% | –0.30% |",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 144,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "rket instruments | 15.0% | 14.6% | –0.4% | 2.0% | –0.01% |\n| Total | 100.0% |  |  | –2.0% | –0.30% |\n\nThe process of executing an investment strategy continues with selecting the appropriate manager(s) for each asset class and allocating funds to them. The investment portfolio management process is then well into the execution stage.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 145,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "g funds to them. The investment portfolio management process is then well into the execution stage.\n\nThe investment managers’ performance will be monitored, as well as the results of the tactical and strategic asset allocation. When asset class weights move outside their corridors, money is transferred from the asset classes that have become too large compared with the SAA to those that fall short. Managers as well as the strategic asset allocation will be reviewed on the basis of the outcome of the monitoring process. In addition, capital market expectations may change, as may the circumstances and objectives of the client. These changes could result in an adjustment of the strategic asset allocation.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 146,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The portfolio planning and construction framework presented so far relies on a somewhat rigid process. Nonetheless, there are two newer, less structured developments that deserve specific mention.",
+    "sectionPath": "Learning Outcome > 8.1. New Developments in Portfolio Management",
+    "chunkIndex": 147,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ocess. Nonetheless, there are two newer, less structured developments that deserve specific mention.\n\nThe first development is the growth in the offering of exchange traded funds, or ETFs, in combination with algorithm-based financial advice (or robo-advice). ETFs are funds that track the performance of an asset class index or sub-index, are easily tradable, and are relatively cheap compared with actively managed funds or managed accounts. The broad array of ETF offerings, covering the main equity and fixed-income indices as well as commodities, enable retail investors to obtain fast, inexpensive, and liquid exposure to asset classes. Robo-advice has further reduced the costs for retail investors to create a well-diversified portfolio.",
+    "sectionPath": "Learning Outcome > 8.1. New Developments in Portfolio Management",
+    "chunkIndex": 148,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "bo-advice has further reduced the costs for retail investors to create a well-diversified portfolio.\n\nThe second development relates to criticism of asset class return forecasts over relevant time horizons, as well as the perceived instability of asset class correlations and volatilities. Some market participants argue that poor investment portfolio results reflect the sensitivity of modern portfolio theory-based portfolio construction methodologies to small errors in return forecasts or estimated correlations. In response, practitioners developed an investment approach where asset classes were weighted according to risk contribution. This approach is known as risk parity investing. Proponents of risk parity investing argue that traditionally constructed portfolios have considerable risk from equities. That is, the typically high (60% or more) weight of equities in institutional portfolios understates the risk impact: equities tend to be much more volatile than fixed income. Opponents of risk parity argue that following the global financial crisis of 2007–2009, favorable results of risk parity portfolios were caused by the long period of decline in interest rates that benefited bond market performance.",
+    "sectionPath": "Learning Outcome > 8.1. New Developments in Portfolio Management",
+    "chunkIndex": 149,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 150,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "• ☐ describe how environmental, social, and governance (ESG) considerations may be integrated into portfolio planning and construction\nThe implementation of a policy on responsible investing affects both strategic asset allocation and implementation of the portfolio construction process.  The ESG investment approaches described previously require a set of instructions for investment managers with regard to the selection of securities, the exercise of shareholder rights, and the selection of investment strategies.  Examples of issues driving the integration of environmental and social factors in the investment process include scarcity of natural resources, physical impacts of climate change, global economic and demographic trends, diversity and inclusion, and the rise of social media.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 151,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ange, global economic and demographic trends, diversity and inclusion, and the rise of social media. ESG investment approaches can be implemented with structured, numeric data for many of these issues (e. g. , executive salaries and bonuses, carbon footprint, employee turnover, lost time injuries and fatalities, and employee absenteeism).  Although companies often are not required to disclose such data, that is changing as many stock exchanges and other regulatory bodies across developed and emerging markets have set up guidelines related to corporate sustainability disclosures for listed companies.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 152,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "markets have set up guidelines related to corporate sustainability disclosures for listed companies. In addition, many organizations and regulatory bodies have derived frameworks setting out standards on a number of these issues—examples include the Principles of Responsible Investment, the UN Global Compact, and the OECD Guidelines for Multinational Enterprises.  These standards help form the basis of responsible investing policies for asset owners.  In turn, asset owners may exclude or engage with companies in accordance with these issues, or demand from their selected investment managers consider these issues in their investment process.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 153,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "or demand from their selected investment managers consider these issues in their investment process.\n\nWe previously discussed that the limitation in the investment universe from using negative screening policies affects the expected returns and risk. When selecting or instructing active or passive managers, these managers will clearly prefer to see their performance measured against a benchmark that reflects the limited universe. There are benchmarks and investment vehicles (both active and passive) available, particularly in equities, that reflect many commonly excluded companies or sectors. It is also worth noting that with the proliferation of the ESG integration approach, more and more asset owners expect their asset managers to beat the regular benchmarks, because integration of ESG factors into traditional financial analysis and portfolio construction is viewed more as a process enhancement rather than an entirely new way to invest.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 154,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "olio construction is viewed more as a process enhancement rather than an entirely new way to invest.\n\n[Figure: Example 12]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 155,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "Based in South Africa, Mountain Materials (Mountain) is a fictitious cement manufacturing company that ranks as one of the largest cement and concrete manufacturers in the world. Mountain operates mostly in South Africa, where environmental regulations have been gradually strengthening since 2015. Because of the large scale of its operations, Mountain is a significant emitter of greenhouse gases (GHGs). During 2019, by setting a carbon price on the country's largest GHG emitters, South Africa launched a new, crucial endeavor in its efforts to tackle air pollution and climate change. Despite having some ad hoc initiatives to manage its carbon emissions, the company lacks firmwide programs to limit energy use or carbon emissions, thereby remaining exposed to increased costs to offset excess emissions. The average price on carbon across seven pilot markets in South Africa was between $5 and $15 per ton of carbon dioxide. In addition, the company’s performance in managing toxic air emissions as well as employee health and safety falls short of industry best practices, leaving Mountain exposed to related risks.",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 156,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "health and safety falls short of industry best practices, leaving Mountain exposed to related risks.\n\nVed Disha, CFA, is analyzing the effects of the environmental and social factors on Mountain’s financial statements. Exhibit 15 illustrates Disha’s expected internal rate of return (IRR) in the base, bear, and bull case scenarios for Mountain based on his fundamental analysis, and Exhibit 16 illustrates the same scenarios following the integration of these material environmental and social risks.\n\n[Figure: Exhibit 15: Pre-ESG Integration: Bear/Base/Bull Case\n                     Scenario]",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 157,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "risks.\n\n[Figure: Exhibit 15: Pre-ESG Integration: Bear/Base/Bull Case\n                     Scenario]\n\n|  | Bear Case | Base Case | Bull Case |\n| --- | --- | --- | --- |\n| Revenue growth | 0.0% | 10.0% | 15.0% |\n| Margin improvement | –5.0% | 3.0% | 5.0% |\n| Cash dividend | 1.0% | 2.0% | 2.0% |\n| Multiple expansion | –10.0% | 0.0% | 5.0% |\n| IRR | –14.0% | 15.0% | 27.0% |\n\n[Figure: Exhibit 16: Post-ESG Integration: Bear/Base/Bull Case\n                     Scenario]",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 158,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "|  | Bear Case | Base Case | Bull Case |\n| --- | --- | --- | --- |\n| Revenue growth | –5. 0% | 10. 0% | 20. 0% |\n| Margin improvement | –10. 0% | –3. 0% | 0. 0% |\n| Cash dividend | 0. 0% | 0. 0% | 2. 0% |\n| Multiple expansion | –5. 0% | –2. 0% | 0. 0% |\n| IRR | –20. 0% | 5. 0% | 22. 0% |\nDisha assumed that compliance with national and provincial carbon regulations would require the company to increase spending on equipment, resulting in a 1% erosion in operating margin.  Moreover, to limit toxic emissions, the company would have to switch to relatively cleaner sources of energy such as gas-based powered plants.  This change is expected to further dampen operating margin by 2% because of increased fuel costs.",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 159,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": ".  This change is expected to further dampen operating margin by 2% because of increased fuel costs. As a result of higher spending, it was assumed that the previously stable cash dividend policy would turn conservative in the short term, and hence Disha reduced the expected dividend from 2% to 0% for the base case.  Lastly, there is a downside to multiples as a result of the concerns related to management of health and safety risks, because the company’s performance is below that of its peers and capital markets tend to discount the share price in the event of safety incidents.  Based on all of these changes, the base case IRR for the cement company case became less attractive.  This outlook led Disha to undertake a relatively smaller position of 0. 5% (versus 1.",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 160,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "s attractive.  This outlook led Disha to undertake a relatively smaller position of 0. 5% (versus 1.5% in the absence of ESG risks) in his portfolio because of the various unmanaged ESG risks at Mountain.  Disha also decided to engage with company management to influence better disclosures and management of these environmental and social risks.  In this manner, key ESG risks and growth opportunities were integrated with traditional financial analysis to help arrive at a more robust investment decision.",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 161,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "integrated with traditional financial analysis to help arrive at a more robust investment decision.\n\nIn this example, a high level of unmanaged ESG risks led to a significant change in expected IRR following the ESG integration and hence impacted the position size significantly. It is prudent to note, however, that ESG is one of the many factors that influence investment decision making. Therefore, in many cases, ESG risk and opportunities may have limited effect on a company’s financial attractiveness and thereby may not cause a large change in the portfolio. These risks and opportunities have to be analyzed and interpreted on a case-by-case basis.",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 162,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ortfolio. These risks and opportunities have to be analyzed and interpreted on a case-by-case basis.\n\nShareholder engagement requires good cooperation between investor (client) and investment manager. Engagement efforts are time-consuming, and the interest in such efforts is often that of the clients rather than that of the investment managers. Clients and investment managers must be clear with each other about the exercise of voting rights, filing of shareholder proposals, or entering into conversations with company management. It may be that the engagement and voting is delegated by the client to the investment manager and implemented according to the manager’s stewardship policy. Alternatively, the client may instruct some proxy agent to vote on its behalf and according to its own stewardship policies, or the client may instruct voting and maintain dialogue with its investee companies through either individual engagements or collaborative engagements. Collaborative engagement initiatives have gained popularity because it is easier to gain the attention of and encourage positive action from corporations on material ESG issues through collective action. Climate Action 100+ is one such initiative that aims to ensure the world’s largest corporate GHG emitters take necessary action on climate change. The initiative aims to engage with more than 100 systemically important carbon emitters, accounting for two-thirds of annual global industrial emissions, alongside more than 60 other companies with significant opportunity to drive the clean energy transition.",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 163,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "side more than 60 other companies with significant opportunity to drive the clean energy transition.\n\nSelecting thematic investments, particularly in liquid asset classes, requires finding specialist managers who can identify the right opportunities and manage thematic investment portfolios. In particular, an allocation to thematic investments will bias the total asset class portfolio toward a particular theme, so it is important for the investment manager to demonstrate the impact of the thematic investment on the total risk–return profile of the portfolio. Impact investing specifically selects investment opportunities based on their intention to create a positive environmental and social impact.",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 164,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "estment opportunities based on their intention to create a positive environmental and social impact.\n\nThe effort and costs associated with limiting the investment universe as part of responsible investing may suggest a negative impact on investment returns. Responsible investing proponents argue, however, that potential improvements in governance, as well as the avoidance of material risks by companies that screen, favorably improve returns. Significant empirical research has been conducted on the performance of ESG factors in equities, including the return differences of ESG equity portfolios relative to mainstream equity portfolios. Academic research remains mixed on the impact of ESG factors on portfolio returns. Nevertheless, ESG investing continues to see strong adoption, with nearly US$31 trillion of AUM dedicated toward responsible investment mandates at the start of 2018. The ESG integration approach that integrates material qualitative and quantitative environmental, social, and governance factors into traditional security and industry analysis as well as portfolio construction is now widely adopted across mainstream funds and not just limited to client-specific separate accounts.",
+    "sectionPath": "Learning Outcome > ESG Factors Directly Impacting Portfolio Construction",
+    "chunkIndex": 165,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "In this reading, we have discussed construction of a client’s investment policy statement, including discussion of risk and return objectives and the various constraints that will apply to the portfolio. We have also discussed the portfolio construction process, with emphasis on the strategic asset allocation decisions that must be made.\n\n• The IPS is the starting point of the portfolio management process. Without a full understanding of the client’s situation and requirements, it is unlikely that successful results will be achieved.\n\n• The IPS can take a variety of forms. A typical format will include the client’s investment objectives and also list the constraints that apply to the client’s portfolio.",
+    "sectionPath": "Summary",
+    "chunkIndex": 166,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "e client’s investment objectives and also list the constraints that apply to the client’s portfolio.\n\n• The client’s objectives are specified in terms of risk tolerance and return requirements.\n\n• The constraints section covers factors that need to be considered when constructing a portfolio for the client that meets the objectives. The typical constraint categories are liquidity requirements, time horizon, regulatory requirements, tax status, and unique needs.\n\n• Clients may have personal objections to certain products or practices, which could lead to the exclusion of certain companies, countries, or types of securities from the investable universe as well as the client’s benchmark. Such considerations are often referred to as ESG (environmental, social, governance).",
+    "sectionPath": "Summary",
+    "chunkIndex": 167,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "t’s benchmark. Such considerations are often referred to as ESG (environmental, social, governance).\n\n• ESG considerations can be integrated into an investment policy by negative screening, positive screening, ESG integration, thematic investing, engagement/active ownership, and impact investing.\n\n• Risk objectives are specifications for portfolio risk that reflect the risk tolerance of the client. Quantitative risk objectives can be absolute, relative, or a combination of the two.\n\n• The client’s overall risk tolerance is a function of both the client’s ability to accept risk and the client’s “risk attitude,” which can be considered the client’s willingness to take risk.",
+    "sectionPath": "Summary",
+    "chunkIndex": 168,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "isk and the client’s “risk attitude,” which can be considered the client’s willingness to take risk.\n\n• The client’s return objectives can be stated on an absolute or a relative basis. As an example of an absolute objective, the client may want to achieve a particular percentage rate of return. Alternatively, the return objective can be stated on a relative basis—for example, relative to a benchmark return.\n\n• The liquidity section of the IPS should state what the client’s requirements are to draw cash from the portfolio.\n\n• The time horizon section of the IPS should state the time horizon over which the investor is investing. This horizon may be the period during which the portfolio is accumulating before any assets need to be withdrawn.",
+    "sectionPath": "Summary",
+    "chunkIndex": 169,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "may be the period during which the portfolio is accumulating before any assets need to be withdrawn.\n\n• Tax status varies among investors, and a client’s tax status should be stated in the IPS.\n\n• The IPS should state any legal or regulatory restrictions that constrain the investment of the portfolio.\n\n• The unique circumstances section of the IPS should cover any other aspect of a client’s circumstances that is likely to have a material impact on portfolio composition. Certain ESG implementation approaches may be discussed in this section.",
+    "sectionPath": "Summary",
+    "chunkIndex": 170,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "ct on portfolio composition. Certain ESG implementation approaches may be discussed in this section.\n\n• Asset classes are the building blocks of an asset allocation. An asset class is a category of assets that have similar characteristics, attributes, and risk–return relationships. Traditionally, investors have distinguished cash, equities, bonds, and real estate as the major asset classes.\n\n• A strategic asset allocation results from combining the constraints and objectives articulated in the IPS and capital market expectations regarding the asset classes.\n\n• As time goes on, a client’s asset allocation will drift from the target allocation, and the amount of allowable drift as well as a rebalancing policy should be formalized.",
+    "sectionPath": "Summary",
+    "chunkIndex": 171,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  },
+  {
+    "text": "allocation, and the amount of allowable drift as well as a rebalancing policy should be formalized.\n\n• In addition to taking systematic risk, an investment committee may choose to take tactical asset allocation risk or security selection risk. The amount of return attributable to these decisions can be measured.\n\n• ESG considerations may be integrated into the portfolio planning and construction process. ESG implementation approaches require a set of instructions for investment managers with regard to the selection of securities, the exercise of shareholder rights, and the selection of investment strategies.",
+    "sectionPath": "Summary",
+    "chunkIndex": 172,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0184",
+    "module_name": "Basics of Portfolio Planning and Construction"
+  }
+]

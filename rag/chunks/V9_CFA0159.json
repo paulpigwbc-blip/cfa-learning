@@ -1,0 +1,1856 @@
+[
+  {
+    "text": "Construction of an optimal portfolio is an important objective for an investor. In this reading, we will explore the process of examining the risk and return characteristics of individual assets, creating all possible portfolios, selecting the most efficient portfolios, and ultimately choosing the optimal portfolio tailored to the individual in question.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "nt portfolios, and ultimately choosing the optimal portfolio tailored to the individual in question.\n\nDuring the process of constructing the optimal portfolio, several factors and investment characteristics are considered. The most important of those factors are risk and return of the individual assets under consideration. Correlations among individual assets along with risk and return are important determinants of portfolio risk. Creating a portfolio for an investor requires an understanding of the risk profile of the investor. Although we will not discuss the process of determining risk aversion for individuals or institutional investors, it is necessary to obtain such information for making an informed decision. In this reading, we will explain the broad types of investors and how their risk–return preferences can be formalized to select the optimal portfolio from among the infinite portfolios contained in the investment opportunity set.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "he optimal portfolio from among the infinite portfolios contained in the investment opportunity set.\n\nThe reading is organized as follows: Sections 2–3 discuss the investment characteristics of assets. Sections 4–6 discuss risk aversion and how indifference curves, which incorporate individual preferences, can be constructed. The indifference curves are then applied to the selection of an optimal portfolio using two risky assets. Sections 7–9 provide an understanding and computation of portfolio risk. The role of correlation and diversification of portfolio risk are examined in detail. Sections 10–12 begins with the risky assets available to investors and constructs a large number of risky portfolios. It illustrates the process of narrowing the choices to an efficient set of risky portfolios before identifying the optimal risky portfolio. The risky portfolio is combined with investor risk preferences to generate the investor’s optimal portfolio. A summary concludes this reading.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe characteristics of the major asset classes that investors consider in forming portfolios\nBefore examining historical data, it is useful to distinguish between the historical mean return and expected return, which are very different concepts but easy to confuse. Historical return is what was actually earned in the past, whereas expected return is what an investor anticipates to earn in the future.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 3,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "y earned in the past, whereas expected return is what an investor anticipates to earn in the future.\n\nExpected return is the nominal return that would cause the marginal investor to invest in an asset based on the real risk-free interest rate (rrF), expected inflation [E(π)], and expected risk premium for the risk of the asset [E(RP)]. The real risk-free interest rate is expected to be positive as compensation for postponing consumption. Similarly, the risk premium is expected to be positive in most cases.1 The expected inflation rate is generally positive, except when the economy is in a deflationary state and prices are falling. Thus, expected return is generally positive. The relationship between the expected return and the real risk-free interest rate, inflation rate, and risk premium can be expressed by the following equation:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 4,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "isk-free interest rate, inflation rate, and risk premium can be expressed by the following equation:\n\n1 + E(R) = (1 + rrF) × [1 + E(π)] × [1 + E(RP)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 5,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "premium can be expressed by the following equation:\n\n1 + E(R) = (1 + rrF) × [1 + E(π)] × [1 + E(RP)]\n\nThe historical mean return for investment in a particular asset, however, is obtained from the actual return that was earned by an investor. Because the investment is risky, there is no guarantee that the actual return will be equal to the expected return. In fact, it is very unlikely that the two returns are equal for a specific time period being considered. Given a long enough period of time, we can expect that the future (expected) return will equal the average historical return. Unfortunately, we do not know how long that period is—10 years, 50 years, or 100 years. As a practical matter, we often assume that the historical mean return is an adequate representation of the expected return, although this assumption may not be accurate. For example, Exhibit 1 shows that the historical equity returns in the last eight years (2010–2017) for large US company stocks were positive whereas the actual return was negative the prior decade, but nearly always positive historically. Nonetheless, longer-term returns (1926–2017) were positive and could be consistent with expected return. Though it is unknown if the historical mean returns accurately represent expected returns, it is an assumption that is commonly made.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "rical mean returns accurately represent expected returns, it is an assumption that is commonly made.\n\n[Figure: Exhibit 1: Risk and Return for US Asset Classes by Decade (%)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "tion that is commonly made.\n\n[Figure: Exhibit 1: Risk and Return for US Asset Classes by Decade (%)]\n\n|  |  | 1930s | 1940s | 1950s | 1960s | 1970s | 1980s | 1990s | 2000s | 2010s* | 1926–2017 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Large company stocks | Return | −0.1 | 9.2 | 19.4 | 7.8 | 5.9 | 17.6 | 18.2 | −1.0 | 13.9 | 10.2 |\n| Risk | 41.6 | 17.5 | 14.1 | 13.1 | 17.2 | 19.4 | 15.9 | 16.3 | 13.6 | 19.8 |\n| Small company stocks | Return | 1.4 | 20.7 | 16.9 | 15.5 | 11.5 | 15.8 | 15.1 | 6.3 | 14.8 | 12.1 |\n| Risk | 78.6 | 34.5 | 14.4 | 21.5 | 30.8 | 22.5 | 20.2 | 26.1 | 19.4 | 31.7 |\n| Long-term corporate bonds | Return | 6.9 | 2.7 | 1 | 1.7 | 6.2 | 13 | 8.4 | 7.7 | 8.3 | 6.1 |\n| Risk | 5.3 | 1.8 | 4.4 | 4.9 | 8.7 | 14.1 | 6.9 | 11.7 | 8.8 | 8.3 |\n| Long-term government bonds | Return | 4.9 | 3.2 | −0.1 | 1.4 | 5.5 | 12.6 | 8.8 | 7.7 | 6.8 | 5.5 |\n| Risk | 5.3 | 2.8 | 4.6 | 6 | 8.7 | 16 | 8.9 | 12.4 | 10.8 | 9.9 |\n| Treasury bills | Return | 0.6 | 0.4 | 1.9 | 3.9 | 6.3 | 8.9 | 4.9 | 2.8 | 0.2 | 3.4 |\n| Risk | 0.2 | 0.1 | 0.2 | 0.4 | 0.6 | 0.9 | 0.4 | 0.6 | 0.1 | 3.1 |\n| Inflation | Return | −2.0 | 5.4 | 2.2 | 2.5 | 7.4 | 5.1 | 2.9 | 2.5 | 1.7 | 2.9 |\n| Risk | 2.5 | 3.1 | 1.2 | 0.7 | 1.2 | 1.3 | 0.7 | 1.6 | 1.1 | 4.0 |\n* Through 31 December 2017",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": ".9 |\n| Risk | 2.5 | 3.1 | 1.2 | 0.7 | 1.2 | 1.3 | 0.7 | 1.6 | 1.1 | 4.0 |\n* Through 31 December 2017\n\nNote: Returns are measured as annualized geometric mean returns.\n\nRisk is measured by annualizing monthly standard deviations.\n\nSource: 2018 SBBI Yearbook (Exhibits 1.2,1.3, 2.3 and 6.2).\n\nGoing forward, be sure to distinguish between expected return and historical mean return. We will alert the reader whenever historical returns are used to estimate expected returns.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "We focus on three major asset categories in Exhibit 1: stocks, bonds, and T-bills. The mean nominal returns for US asset classes are reported decade by decade since the 1930s. The total for the 1926–2017 period is in the last column. All returns are annual geometric mean returns. Large company stocks had an overall annual return of 10.2 percent during the 92-year period. The return was negative in the 1930s and 2000s, and positive in all remaining decades. The 1950s and 1990s were the best decades for large company stocks. Small company stocks fared even better. The nominal return was never negative for any decade, and had double-digit growth in all decades except two, leading to an overall 92-year annual return of 12.1 percent.",
+    "sectionPath": "Learning Outcome > 2.1. Nominal Returns of Major US Asset Classes",
+    "chunkIndex": 10,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "digit growth in all decades except two, leading to an overall 92-year annual return of 12.1 percent.\n\nLong-term corporate bonds and long-term government bonds earned overall returns of 6.1 percent and 5.5 percent, respectively. The corporate bonds did not have a single negative decade, although government bonds recorded a negative return in the 1950s when stocks were doing extremely well. Bonds also had some excellent decades, earning double-digit returns in the 1980s and 2000s.",
+    "sectionPath": "Learning Outcome > 2.1. Nominal Returns of Major US Asset Classes",
+    "chunkIndex": 11,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ly well. Bonds also had some excellent decades, earning double-digit returns in the 1980s and 2000s.\n\nTreasury bills (short-term government securities) did not earn a negative return in any decade. In fact, Treasury bills earned a negative return only in 1938 (–0.02 percent) when the inflation rate was –2.78 percent. Consistently positive returns for Treasury bills are not surprising because nominal interest rates are almost never negative and the Treasury bills suffer from little interest rate or inflation risk. Since the Great Depression, there has been no deflation in any decade, although inflation rates were highly negative in 1930 (–6.03 percent), 1931 (–9.52 percent), and 1932 (–10.30 percent). Conversely, inflation rates were very high in the late 1970s and early 1980s, reaching 13.31 percent in 1979. Inflation rates have been largely range bound between 1 and 3 percent from 1991 to 2017. Overall, the inflation rate was 2.9 percent for the 92-year period.",
+    "sectionPath": "Learning Outcome > 2.1. Nominal Returns of Major US Asset Classes",
+    "chunkIndex": 12,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Because annual inflation rates can vary greatly, from –10.30 percent to +13.31 percent in the last 92 years, comparisons across various time periods are difficult and misleading using nominal returns. Therefore, it is more effective to rely on real returns. Real returns on stocks, bonds, and T-bills are reported from 1900 in Exhibit 2 and Exhibit 3.\n\n[Figure: Exhibit 2: Cumulative Returns on US Asset Classes in Real Terms, 1900–2017]\n [Figure: Years 1900 to 2017 on x-axis with respect to cumulative returns on y-axis. Three curves, equities 6.5% per year, bonds 2.0% per year and bills, 0.8% per year. All curves rise from USD 1 return. Equities curve is greater than other two curves. ]",
+    "sectionPath": "Learning Outcome > 2.2. Real Returns of Major US Asset Classes",
+    "chunkIndex": 13,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": ".8% per year. All curves rise from USD 1 return. Equities curve is greater than other two curves. ]\n\nExpand / Collapse Extended DescriptionYears 1900 to 2017 on x-axis with respect to cumulative returns on y-axis. Equities curve 6.5% per year with small ups and downs rises from USD 1 in 1900 to USD 100 in 1970 and to USD 1,654 in year 2017. Bonds curve 2.0% per year rises from USD 1 in 1900, falls to USD 0.8 in 1920 and rises to USD 10.2 in year 2017. Bills curve 0.8% per year rises from USD 1 in 1900 to USD 2.5 in 1970 and reaches USD 2.6 in 2017. Source: E. Dimson, P. Marsh, and M. Staunton, Credit Suisse Global Investment Returns Yearbook 2018, Credit Suisse Research Institute (February 2018). This chart is updated annually and can be found at https://www.credit-suisse.com/media/assets/corporate/docs/about-us/media/media-release/2018/02/giry-summary-2018.pdf.",
+    "sectionPath": "Learning Outcome > 2.2. Real Returns of Major US Asset Classes",
+    "chunkIndex": 14,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "t-suisse.com/media/assets/corporate/docs/about-us/media/media-release/2018/02/giry-summary-2018.pdf.\n\nExhibit 2 shows that $1 would have grown to $1,654 if invested in stocks, to only $10.20 if invested in bonds, and to $2.60 if invested in T-bills. The difference in growth among the three asset categories is huge, although the difference in real returns does not seem that large: 6.5 percent per year for equities compared with 2.0 percent per year for bonds. This difference represents the effect of compounding over a 118-year period.",
+    "sectionPath": "Learning Outcome > 2.2. Real Returns of Major US Asset Classes",
+    "chunkIndex": 15,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "nt per year for bonds. This difference represents the effect of compounding over a 118-year period.\n\nExhibit 3 reports real rates of return. As we discussed earlier and as shown in the table, geometric mean is never greater than the arithmetic mean. Our analysis of returns focuses on the geometric mean because it is a more accurate representation of returns for multiple holding periods than the arithmetic mean. We observe that the real returns for stocks are higher than the real returns for bonds.\n\n[Figure: Exhibit 3: Real Returns and Risk Premiums for Asset Classes (1900–2017)]",
+    "sectionPath": "Learning Outcome > 2.2. Real Returns of Major US Asset Classes",
+    "chunkIndex": 16,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "eturns for bonds.\n\n[Figure: Exhibit 3: Real Returns and Risk Premiums for Asset Classes (1900–2017)]\n\n|  |  | United States |  | World |  | World excluding United States |\n| --- | --- | --- | --- | --- | --- | --- |\n|  | Asset | GM (%) | AM (%) | SD (%) |  | GM (%) | AM (%) | SD (%) |  | GM (%) | AM (%) | SD (%) |\n| Real Returns | Equities | 6.5 | 8.4 | 20.0 |  | 5.2 | 6.6 | 17.4 |  | 4.5 | 6.2 | 18.9 |\n| Bonds | 2.0 | 2.5 | 10.4 |  | 2.0 | 2.5 | 11.0 |  | 1.7 | 2.7 | 14.4 |\n| Premiums | Equities vs. bonds | 4.4 | 6.5 | 20.7 |  | 3.2 | 4.4 | 15.3 |  | 2.8 | 3.8 | 14.4 |\nNote: All returns are in percent per annum measured in US$. GM = geometric mean, AM = arithmetic mean, SD = standard deviation.",
+    "sectionPath": "Learning Outcome > 2.2. Real Returns of Major US Asset Classes",
+    "chunkIndex": 17,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "rcent per annum measured in US$. GM = geometric mean, AM = arithmetic mean, SD = standard deviation.\n\n“World” consists of 21 developed countries: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Ireland, Italy, Japan, the Netherlands, New Zealand, Norway, Portugal, South Africa, Spain, Sweden, Switzerland, United Kingdom, and the United States. Weighting is by each country’s relative market capitalization size. See source for details of calculations.\n\nSource: Credit Suisse Global Investment Returns Sourcebook, 2018.",
+    "sectionPath": "Learning Outcome > 2.2. Real Returns of Major US Asset Classes",
+    "chunkIndex": 18,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Along with US returns, real returns of major asset classes for a 21-country world and the world excluding the United States are also presented in Exhibit 3. Equity returns are weighted by each country’s GDP before 1968 because of a lack of reliable market capitalization data. Returns are weighted by a country’s market capitalization beginning with 1968. Similarly, bond returns are defined by a 21-country bond index, except GDP is used to create the weights because equity market capitalization weighting is inappropriate for a bond index and bond market capitalizations were not readily available.",
+    "sectionPath": "Learning Outcome > 2.3. Nominal and Real Returns of Asset Classes in Major Countries",
+    "chunkIndex": 19,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ghting is inappropriate for a bond index and bond market capitalizations were not readily available.\n\nThe real geometric mean return for the world stock index over the last 117 years was 5.2 percent, and bonds had a real geometric mean return of 2.0 percent. The real geometric mean return for the world excluding the United States were 4.5 percent for stocks and 1.7 percent for bonds. For both stocks and bonds, the United States earned higher returns than the world excluding the United States. Similarly, real returns for stocks and bonds in the United States were higher than the real returns for rest of the world.",
+    "sectionPath": "Learning Outcome > 2.3. Nominal and Real Returns of Asset Classes in Major Countries",
+    "chunkIndex": 20,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Risk for major asset classes in the United States is reported for 1926–2017 in Exhibit 1, and the risk for major asset classes for the United States, the world, and the world excluding the United States are reported for 1900–2017 in Exhibit 3. Exhibit 1 shows that US small company stocks had the highest risk, 31.7 percent, followed by US large company stocks, 19.8 percent. Long-term government bonds and long-term corporate bonds had lower risk at 9.9 percent and 8.3 percent, with Treasury bills having the lowest risk at about 3.1 percent.",
+    "sectionPath": "Learning Outcome > 2.4. Risk of Major Asset Classes",
+    "chunkIndex": 21,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "isk at 9.9 percent and 8.3 percent, with Treasury bills having the lowest risk at about 3.1 percent.\n\nExhibit 3 shows that the risk for world stocks is 17.4 percent and for world bonds is 11.0 percent. The world excluding the United States has risks of 18.9 percent for stocks and 14.4 percent for bonds. The effect of diversification is apparent when world risk is compared with US risk and world excluding US risk. Although the risk of US stocks is 20.0 percent and the risk of world excluding US stocks is 18.9 percent, the combination gives a risk of only 17.4 percent for world stocks.",
+    "sectionPath": "Learning Outcome > 2.4. Risk of Major Asset Classes",
+    "chunkIndex": 22,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The expression “risk–return trade-off” refers to the positive relationship between expected risk and return. In other words, a higher return is not possible to attain in efficient markets and over long periods of time without accepting higher risk. Expected returns should be greater for assets with greater risk.",
+    "sectionPath": "Learning Outcome > 2.5. Risk–Return Trade-off",
+    "chunkIndex": 23,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "time without accepting higher risk. Expected returns should be greater for assets with greater risk.\n\nThe historical data presented above show the risk–return trade-off. Exhibit 1 shows for the United States that small company stocks had higher risk and higher return than large company stocks. Large company stocks had higher returns and higher risk than both long-term corporate bonds and government bonds. Bonds had higher returns and higher risk than Treasury bills. Uncharacteristically, however, long-term government bonds had higher total risk than long-term corporate bonds, although the returns of corporate bonds were slightly higher. These factors do not mean that long-term government bonds had greater default risk, just that they were more variable than corporate bonds during this historic period.",
+    "sectionPath": "Learning Outcome > 2.5. Risk–Return Trade-off",
+    "chunkIndex": 24,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "er default risk, just that they were more variable than corporate bonds during this historic period.\n\nExhibit 3 reveals that the risk and return for stocks were the highest of the asset classes, and the risk and return for bonds were lower than stocks for the United States, the world, and the world excluding the United States.",
+    "sectionPath": "Learning Outcome > 2.5. Risk–Return Trade-off",
+    "chunkIndex": 25,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "were lower than stocks for the United States, the world, and the world excluding the United States.\n\nAnother way of looking at the risk–return trade-off is to focus on the risk premium, which is the extra return investors can expect for assuming additional risk, after accounting for the risk-free interest rate. The nominal risk premium is the nominal risky return minus the nominal risk-free rate (which includes both compensation for expected inflation and the real risk-free interest rate). The real risk premium is the real risky return minus the real risk-free rate. Worldwide equity risk premiums reported at the bottom of Exhibit 3 show that equities outperformed bonds. Investors in equities earned a higher return than investors in bonds because of the higher risk in equities.",
+    "sectionPath": "Learning Outcome > 2.5. Risk–Return Trade-off",
+    "chunkIndex": 26,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "in equities earned a higher return than investors in bonds because of the higher risk in equities.\n\nA more dramatic representation of the risk–return trade-off is shown in Exhibit 2, which shows the cumulative returns of US asset classes in real terms. The line representing T-bills is much less volatile than the other lines. Adjusted for inflation, the average real return on T-bills was 0.8 percent per year. The line representing bonds is more volatile than the line for T-bills but less volatile than the line representing stocks. The total return for equities including dividends and capital gains shows how $1 invested at the beginning of 1900 grows to $1,654, generating an annualized return of 6.5 percent in real terms.",
+    "sectionPath": "Learning Outcome > 2.5. Risk–Return Trade-off",
+    "chunkIndex": 27,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "the beginning of 1900 grows to $1,654, generating an annualized return of 6.5 percent in real terms.\n\nOver long periods of time, we observe that higher risk does result in higher mean returns. Thus, it is reasonable to claim that, over the long term, market prices reward higher risk with higher returns, which is a characteristic of a risk-averse investor, a topic that we discuss in Section 4.",
+    "sectionPath": "Learning Outcome > 2.5. Risk–Return Trade-off",
+    "chunkIndex": 28,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe characteristics of the major asset classes that investors consider in forming portfolios\nIn evaluating investments using only the mean (expected return) and variance (risk), we are implicitly making two important assumptions: 1) that the returns are normally distributed and can be fully characterized by their means and variances and 2) that markets are not only informationally efficient but that they are also operationally efficient. To the extent that these assumptions are violated, we need to consider additional investment characteristics. These are discussed below.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "As explained in an earlier reading, a normal distribution has three main characteristics: its mean and median are equal; it is completely defined by two parameters, mean and variance; and it is symmetric around its mean with:\n\n• 68 percent of the observations within ±1σ of the mean,\n\n• 95 percent of the observations within ±2σ of the mean, and\n\n• 99 percent of the observations within ±3σ of the mean.",
+    "sectionPath": "Learning Outcome > 3.1. Distributional Characteristics",
+    "chunkIndex": 30,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "e observations within ±2σ of the mean, and\n\n• 99 percent of the observations within ±3σ of the mean.\n\nUsing only mean and variance would be appropriate to evaluate investments if returns were distributed normally. Returns, however, are not normally distributed; deviations from normality occur both because the returns are skewed, which means they are not symmetric around the mean, and because the probability of extreme events is significantly greater than what a normal distribution would suggest. The latter deviation is referred to as kurtosis or fat tails in a return distribution. The next sections discuss these deviations more in-depth.",
+    "sectionPath": "Learning Outcome > 3.1. Distributional Characteristics",
+    "chunkIndex": 31,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Skewness refers to asymmetry of the return distribution, that is, returns are not symmetric around the mean. A distribution is said to be left skewed or negatively skewed if most of the distribution is concentrated to the right, and right skewed or positively skewed if most is concentrated to the left. Exhibit 4 shows a typical representation of negative and positive skewness, whereas Exhibit 5 demonstrates the negative skewness of stock returns by plotting a histogram of US large company stock returns for 1926–2017. \n\n[Figure: Exhibit 4: Skewness]\n [Figure: This exhibit shows a typical representation of negative and positive skewness. Two graphs. Left graph, distribution skewed to the right showing positive skewness. Right graph, Distribution skewed to the left showing negative skewness.]",
+    "sectionPath": "Learning Outcome > 3.1. Distributional Characteristics > 3.1.1.1. Skewness",
+    "chunkIndex": 32,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "showing positive skewness. Right graph, Distribution skewed to the left showing negative skewness.]\n\nSource: Reprinted from Fixed Income Readings for the Chartered Financial Analyst® Program. Copyright CFA Institute.\n\n[Figure: Exhibit 5: Histogram of US Large Company Stock Returns, 1926–2017\n                        (Percent)]\n [Figure: Stock returns from negative 60% to 70% on x-axis with respect to different years. Highest stock return of 10% to 20% achieved in 19 different years. Lowest stock return of nearly negative 50% achieved in 1931 only.]",
+    "sectionPath": "Learning Outcome > 3.1. Distributional Characteristics > 3.1.1.1. Skewness",
+    "chunkIndex": 33,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "achieved in 19 different years. Lowest stock return of nearly negative 50% achieved in 1931 only.]\n\nExpand / Collapse Extended DescriptionThis exhibit demonstrates the negative skewness of stock returns by plotting a histogram of US large company stock returns for 1926–2017. Stock returns from negative 60% to 70% on x-axis with respect to different years. Highest stock return of 10% to 20% achieved in 19 different years. Lowest stock return of nearly negative 50% achieved in 1931 only.Source: 2018 SBBI Yearbook (Appendix A1)",
+    "sectionPath": "Learning Outcome > 3.1. Distributional Characteristics > 3.1.1.1. Skewness",
+    "chunkIndex": 34,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Kurtosis refers to fat tails or higher than normal probabilities for extreme returns and has the effect of increasing an asset’s risk that is not captured in a mean–variance framework, as illustrated in Exhibit 6. Investors try to evaluate the effect of kurtosis by using such statistical techniques as value at risk (VaR) and conditional tail expectations.2 Several market participants note that the probability and the magnitude of extreme events is underappreciated and was a primary contributing factor to the financial crisis of 2008.3 The higher probability of extreme negative outcomes among stock returns can also be observed in Exhibit 5.",
+    "sectionPath": "Learning Outcome > 3.1. Distributional Characteristics > 3.1.1.2. Kurtosis",
+    "chunkIndex": 35,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "gher probability of extreme negative outcomes among stock returns can also be observed in Exhibit 5.\n\n[Figure: Exhibit 6: Kurtosis]\n [Figure: Standard deviations from negative 5% to 5% on x-axis. Normal distribution is surrounded by a steeper bell-shaped curve, labeled fat tails distribution. ] \n\nExpand / Collapse Extended DescriptionKurtosis has the effect of increasing an asset’s risk that is not captured in a mean–variance framework, as illustrated in this exhibit. Standard deviations from negative 5% to 5% are on the x-axis. Normal distribution is surrounded by a steeper bell-shaped curve, labeled fat tails distribution. Source: Reprinted from Fixed Income Readings for the Chartered Financial Analyst® Program. Copyright CFA Institute.",
+    "sectionPath": "Learning Outcome > 3.1. Distributional Characteristics > 3.1.1.2. Kurtosis",
+    "chunkIndex": 36,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "In the previous analysis, we implicitly assumed that markets are both informationally and operationally efficient. Although informational efficiency of markets is a topic beyond the purview of this reading, we should highlight certain operational limitations of the market that affect the choice of investments. One such limitation is liquidity.",
+    "sectionPath": "Learning Outcome > 3.2. Market Characteristics",
+    "chunkIndex": 37,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "l limitations of the market that affect the choice of investments. One such limitation is liquidity.\n\nThe cost of trading has three main components—brokerage commission, bid–ask spread, and price impact. Liquidity affects the latter two. Stocks with low liquidity can have wide bid–ask spreads. The bid–ask spread, which is the difference between the buying price and the selling price, is incurred as a cost of trading a security. The larger the bid–ask spread, the higher the cost of trading. If a $100 stock has a spread of 10 cents, the bid–ask spread is only 0.1 percent ($0.10/$100). On the other hand, if a $10 stock has a spread of 10 cents, the bid–ask spread is 1 percent. Clearly, the $10 stock is more expensive to trade and an investor will need to earn 0.9 percent extra to make up the higher cost of trading relative to the $100 stock.",
+    "sectionPath": "Learning Outcome > 3.2. Market Characteristics",
+    "chunkIndex": 38,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ill need to earn 0.9 percent extra to make up the higher cost of trading relative to the $100 stock.\n\nLiquidity also has implications for the price impact of trade. Price impact refers to how the price moves in response to an order in the market. Small orders usually have little impact, especially for liquid stocks. For example, an order to buy 100 shares of a $100 stock with a spread of 1 cent may have no effect on the price. On the other hand, an order to buy 100,000 shares may have a significant impact on the price as the buyer has to induce more and more stockholders to tender their shares. The extent of the price impact depends on the liquidity of the stock. A stock that trades millions of shares a day may be less affected than a stock that trades only a few hundred thousand shares a day. Investors, especially institutional investors managing large sums of money, must keep the liquidity of a stock in mind when making investment decisions.",
+    "sectionPath": "Learning Outcome > 3.2. Market Characteristics",
+    "chunkIndex": 39,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ng large sums of money, must keep the liquidity of a stock in mind when making investment decisions.\n\nLiquidity is a bigger concern in emerging markets than in developed markets because of the smaller volume of trading in those markets. Similarly, liquidity is a more important concern in corporate bond markets and especially for bonds of lower credit quality than in equity markets because an individual corporate bond issue may not trade for several days or weeks. This certainly became apparent during the global financial crisis.",
+    "sectionPath": "Learning Outcome > 3.2. Market Characteristics",
+    "chunkIndex": 40,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "trade for several days or weeks. This certainly became apparent during the global financial crisis.\n\nThere are other market-related characteristics that affect investment decisions because they might instill greater confidence in the security or might affect the costs of doing business. These include analyst coverage, availability of information, firm size, etc. These characteristics about companies and financial markets are essential components of investment decision making.",
+    "sectionPath": "Learning Outcome > 3.2. Market Characteristics",
+    "chunkIndex": 41,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain risk aversion and its implications for portfolio selection\nAs we have seen, stocks, bonds, and T-bills provide different levels of returns and have different levels of risk. Although investment in equities may be appropriate for one investor, another investor may not be inclined to accept the risk that accompanies a share of stock and may prefer to hold more cash. In the last section, we considered investment characteristics of assets in understanding their risk and return. In this section, we consider the characteristics of investors, both individual and institutional, in an attempt to pair the right kind of investors with the right kind of investments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 42,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "institutional, in an attempt to pair the right kind of investors with the right kind of investments.\n\nFirst, we discuss risk aversion and utility theory. Later we discuss their implications for portfolio selection.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 43,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The concept of risk aversion is related to the behavior of individuals under uncertainty. Assume that an individual is offered two alternatives: one where he will get £50 for sure and the other is a gamble with a 50 percent chance that he gets £100 and 50 percent chance that he gets nothing. The expected value in both cases is £50, one with certainty and the other with uncertainty. What will an investor choose? There are three possibilities: an investor chooses the gamble, the investor chooses £50 with certainty, or the investor is indifferent. Let us consider each in turn. However, please understand that this is only a representative example, and a single choice does not determine the risk aversion of an investor.",
+    "sectionPath": "Learning Outcome > 4.1. The Concept of Risk Aversion",
+    "chunkIndex": 44,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "If an investor chooses the gamble, then the investor is said to be risk loving or risk seeking. The gamble has an uncertain outcome, but with the same expected value as the guaranteed outcome. Thus, an investor choosing the gamble means that the investor gets extra “utility” from the uncertainty associated with the gamble. How much is that extra utility worth? Would the investor be willing to accept a smaller expected value because he gets extra utility from risk? Indeed, risk seekers will accept less return because of the risk that accompanies the gamble. For example, a risk seeker may choose a gamble with an expected value of £45 in preference to a guaranteed outcome of £50.",
+    "sectionPath": "Learning Outcome > 4.1. The Concept of Risk Aversion > 4.1.1. Risk Seeking",
+    "chunkIndex": 45,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "eker may choose a gamble with an expected value of £45 in preference to a guaranteed outcome of £50.\n\nThere is a little bit of gambling instinct in many of us. People buy lottery tickets although the expected value is less than the money they pay to buy it. Or people gamble at casinos with the full knowledge that the expected return is negative, a characteristic of risk seekers. These or any other isolated actions, however, cannot be taken at face value except for compulsive gamblers.",
+    "sectionPath": "Learning Outcome > 4.1. The Concept of Risk Aversion > 4.1.1. Risk Seeking",
+    "chunkIndex": 46,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "If an investor is indifferent about the gamble or the guaranteed outcome, then the investor may be risk neutral. Risk neutrality means that the investor cares only about return and not about risk, so higher return investments are more desirable even if they come with higher risk. Many investors may exhibit characteristics of risk neutrality when the investment at stake is an insignificant part of their wealth. For example, a billionaire may be indifferent about choosing the gamble or a £50 guaranteed outcome.",
+    "sectionPath": "Learning Outcome > 4.1. The Concept of Risk Aversion > 4.1.2. Risk Neutral",
+    "chunkIndex": 47,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "If an investor chooses the guaranteed outcome, he/she is said to be risk averse because the investor does not want to take the chance of not getting anything at all. Depending on the level of aversion to risk, an investor may be willing to accept a guaranteed outcome of £45 instead of a gamble with an expected value of £50.\n\nIn general, investors are likely to shy away from risky investments for a lower, but guaranteed return. That is why they want to minimize their risk for the same amount of return, and maximize their return for the same amount of risk. The risk–return trade-off discussed earlier is an indicator of risk aversion. A risk-neutral investor would maximize return irrespective of risk and a risk-seeking investor would maximize both risk and return.",
+    "sectionPath": "Learning Outcome > 4.1. The Concept of Risk Aversion > 4.1.3. Risk Averse",
+    "chunkIndex": 48,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "aximize return irrespective of risk and a risk-seeking investor would maximize both risk and return.\n\nData presented in the last section illustrate the historically positive relationship between risk and return, which demonstrates that market prices were based on transactions and investments by risk-averse investors and reflect risk aversion. Therefore, for all practical purposes and for our future discussion, we will assume that the representative investor is a risk-averse investor. This assumption is the standard approach taken in the investment industry globally.",
+    "sectionPath": "Learning Outcome > 4.1. The Concept of Risk Aversion > 4.1.3. Risk Averse",
+    "chunkIndex": 49,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Risk tolerance refers to the amount of risk an investor can tolerate to achieve an investment goal. The higher the risk tolerance, the greater is the willingness to take risk. Thus, risk tolerance is negatively related to risk aversion.",
+    "sectionPath": "Learning Outcome > 4.1. The Concept of Risk Aversion > 4.1.4. Risk Tolerance",
+    "chunkIndex": 50,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain risk aversion and its implications for portfolio selection\nContinuing with our previous example, a risk-averse investor would rank the guaranteed outcome of £50 higher than the uncertain outcome with an expected value of £50. We can say that the utility that an investor or an individual derives from the guaranteed outcome of £50 is greater than the utility or satisfaction or happiness he/she derives from the alternative. In general terms, utility is a measure of relative satisfaction from consumption of various goods and services or in the case of investments, the satisfaction that an investor derives from a portfolio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 51,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "services or in the case of investments, the satisfaction that an investor derives from a portfolio.\n\nBecause individuals are different in their preferences, all risk-averse individuals may not rank investment alternatives in the same manner. Consider the £50 gamble again. All risk-averse individuals will rank the guaranteed outcome of £50 higher than the gamble. What if the guaranteed outcome is only £40? Some risk-averse investors might consider £40 inadequate, others might accept it, and still others may now be indifferent about the uncertain £50 and the certain £40.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 52,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ight accept it, and still others may now be indifferent about the uncertain £50 and the certain £40.\n\nA simple implementation of utility theory allows us to quantify the rankings of investment choices using risk and return. There are several assumptions about individual behavior that we make in the definition of utility given in the equation below. We assume that investors are risk averse. They always prefer more to less (greater return to lesser return). They are able to rank different portfolios in the order of their preference and that the rankings are internally consistent. If an individual prefers X to Y and Y to Z, then he/she must prefer X to Z. This property implies that the indifference curves (see Exhibit 7) for the same individual can never touch or intersect. An example of a utility function is given below",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 53,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "or the same individual can never touch or intersect. An example of a utility function is given below\n\n $U = E (r) − (1)/(2) A σ^2$ \n\nwhere, U is the utility of an investment, E(r) is the expected return, and σ2 is the variance of the investment.\n\nIn the above equation, A is a measure of risk aversion, which is measured as the marginal reward that an investor requires to accept additional risk. More risk-averse investors require greater compensation for accepting additional risk. Thus, A is higher for more risk-averse individuals. As was mentioned previously, a risk-neutral investor would maximize return irrespective of risk and a risk-seeking investor would maximize both risk and return.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 54,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "aximize return irrespective of risk and a risk-seeking investor would maximize both risk and return.\n\nWe can draw several conclusions from the utility function. First, utility is unbounded on both sides. It can be highly positive or highly negative. Second, higher return contributes to higher utility. Third, higher variance reduces the utility but the reduction in utility gets amplified by the risk aversion coefficient, A. Utility can always be increased, albeit marginally, by getting higher return or lower risk. Fourth, utility does not indicate or measure satisfaction itself—it can be useful only in ranking various investments. For example, a portfolio with a utility of 4 is not necessarily two times better than a portfolio with a utility of 2. The portfolio with a utility of 4 could increase our happiness 10 times or just marginally. But we do prefer a portfolio with a utility of 4 to a portfolio with a utility of 2. Utility cannot be compared among individuals or investors because it is a very personal concept. From a societal point of view, by the same argument, utility cannot be summed among individuals.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "pt. From a societal point of view, by the same argument, utility cannot be summed among individuals.\n\nLet us explore the utility function further. The risk aversion coefficient, A, is greater than zero for a risk-averse investor. So any increase in risk reduces his/her utility. The risk aversion coefficient for a risk-neutral investor is 0, and changes in risk do not affect his/her utility. For a risk lover, the risk aversion coefficient is negative, creating an inverse situation so that additional risk contributes to an increase in his/her utility. Note that a risk-free asset (σ2 = 0) generates the same utility for all individuals.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "An indifference curve plots the combinations of risk–return pairs that an investor would accept to maintain a given level of utility (i.e., the investor is indifferent about the combinations on any one curve because they would provide the same level of overall utility). Indifference curves are thus defined in terms of a trade-off between expected rate of return and variance of the rate of return. Because an infinite number of combinations of risk and return can generate the same utility for the same investor, indifference curves are continuous at all points.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 57,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "n generate the same utility for the same investor, indifference curves are continuous at all points.\n\n[Figure: Exhibit 7: Indifference Curves for Risk-Averse Investors]\n [Figure: Standard deviation verses expected return. 3 indifference curves from y-axis. 1, high utility. 2, moderate utility. 3, low utility. a sub x and b sub x are marked on curve 1, where b sub x is above a sub x, and xc is marked on curve 2. ]",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 58,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "x and b sub x are marked on curve 1, where b sub x is above a sub x, and xc is marked on curve 2. ]\n\nExpand / Collapse Extended DescriptionStandard deviation on x-axis and expected return on y-axis. Three rising indifference curves from y-axis are labeled, 1, 2 and 3. 1 is high utility curve, 2 is moderate utility curve and 3 is low utility curve. a sub x and b sub x are marked on curve 1, where b sub x is above a sub x, and xc is marked on curve 2. A set of indifference curves is plotted in Exhibit 7. By definition, all points on any one of the three curves have the same utility. An investor does not care whether he/she is at Point a or Point b on indifference Curve 1. Point a has lower risk and lower return than Point b, but the utility of both points is the same because the higher return at Point b is offset by the higher risk.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 59,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "tility of both points is the same because the higher return at Point b is offset by the higher risk.\n\nLike Curve 1, all points on Curve 2 have the same utility and an investor is indifferent about where he/she is on Curve 2. Now compare Point c with Point b. Point c has the same risk but significantly lower return than Point b, which means that the utility at Point c is less than the utility at Point b. Given that all points on Curve 1 have the same utility and all points on Curve 2 have the same utility and Point b has higher utility than Point c, Curve 1 has higher utility than Curve 2. Therefore, a risk-averse investor with indifference Curves 1 and 2 will prefer Curve 1 to Curve 2. The utility of a risk-averse investor always increases as you move northwest—higher return with lower risk. Because all investors prefer more utility to less, investors want to move northwest to the indifference curve with the highest utility.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 60,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "tility to less, investors want to move northwest to the indifference curve with the highest utility.\n\nThe indifference curve for risk-averse investors runs from the southwest to the northeast because of the risk–return trade-off. If risk increases (going east) then it must be compensated by higher return (going north) to generate the same utility. The indifference curves are convex because of diminishing marginal utility of return (or wealth). As risk increases, an investor needs greater return to compensate for higher risk at an increasing rate (i.e., the curve gets steeper). The upward-sloping convex indifference curve has a slope coefficient closely related to the risk aversion coefficient. The greater the slope, the higher is the risk aversion of the investor as a greater increment in return is required to accept a given increase in risk.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 61,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ion of the investor as a greater increment in return is required to accept a given increase in risk.\n\nIndifference curves for investors with different levels of risk aversion are plotted in Exhibit 8. The most risk-averse investor has an indifference curve with the greatest slope. As volatility increases, this investor demands increasingly higher returns to compensate for risk. The least risk-averse investor has an indifference curve with the least slope and so the demand for higher return as risk increases is not as acute as for the more risk-averse investor. The risk-loving investor’s indifference curve, however, exhibits a negative slope, implying that the risk-lover is happy to substitute risk for return. For a risk lover, the utility increases both with higher risk and higher return. Finally, the indifference curves of risk-neutral investors are horizontal because the utility is invariant with risk.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 62,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "fference curves of risk-neutral investors are horizontal because the utility is invariant with risk.\n\n[Figure: Exhibit 8: Indifference Curves for Various Types of Investors]\n [Figure: Standard deviation on x-axis and expected return on y-axis. Five indifference curves for five types of investors, high risk aversion, moderate risk aversion, low risk aversion, risk neutral, and risk lover. ]",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 63,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ors, high risk aversion, moderate risk aversion, low risk aversion, risk neutral, and risk lover. ]\n\nExpand / Collapse Extended DescriptionShapes of five indifference curves for investors. All curves start from same point on y-axis. High risk aversion, curve rising from a point on y-axis and remains nearest to y-axis. Moderate risk aversion, curve rising from y-axis and rises parallel to curve 1. Low risk aversion, curve rising from y-axis and become parallel to x axis and then rises slowly. Risk neutral, a line from y-axis and parallel to x-axis. Risk lover, a curve from y-axis and falls toward x-axis. In the remaining parts of this reading, all investors are assumed to be risk averse unless stated otherwise.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 64,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "emaining parts of this reading, all investors are assumed to be risk averse unless stated otherwise.\n\n[Figure: Example 1]\nComparing a Gamble with a Guaranteed OutcomeAssume that you are given an investment with an expected return of 10 percent and a risk (standard deviation) of 20 percent, and your risk aversion coefficient is 3.\n\n• What is your utility of this investment?\n\nSolution:\n\nU = 0.10 − 0.5 × 3 × 0.202 = 0.04.\n\n• What must be the minimum risk-free return you should earn to get the same utility?\n\nSolution:\n\nA risk-free return’s σ is zero, so the second term disappears. To get the same utility (0.04), the risk-free return must be at least 4 percent. Thus, in your mind, a risky return of 10 percent is equivalent to a risk-free return or a guaranteed outcome of 4 percent.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 65,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "risky return of 10 percent is equivalent to a risk-free return or a guaranteed outcome of 4 percent.\n\n[Figure: Example 2]\nComputation of UtilityBased on investment information given below and the utility formula U = E(r) − 0.5Aσ2, answer the following questions. Returns and standard deviations are both expressed as percent per year. When using the utility formula, however, returns and standard deviations must be expressed in decimals.\n\n| Investment | Expected Return E(r) | Standard Deviation σ |\n| --- | --- | --- |\n| 1 | 12% | 30% |\n| 2 | 15 | 35 |\n| 3 | 21 | 40 |\n| 4 | 24 | 45 |\n\n• Which investment will a risk-averse investor with a risk aversion coefficient of 4 choose, and which investment will a risk-averse investor with a risk aversion coefficient of 2 choose?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 66,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "hich investment will a risk-averse investor with a risk aversion coefficient of 2 choose?\n\nSolution:\n\nThe utility for risk-averse investors with A = 4 and A = 2 for each of the four investments are shown in the following table. Complete calculations for Investment 1 with A = 4 are as follows: U = 0.12 − 0.5 × 4 × 0.302= –0.06.\n\n| Investment | Expected Return E(r) | Standard Deviation σ | Utility A = 4 | Utility A = 2 |\n| --- | --- | --- | --- | --- |\n| 1 | 12% | 30% | −0.0600 | 0.0300 |\n| 2 | 15 | 35 | −0.0950 | 0.0275 |\n| 3 | 21 | 40 | −0.1100 | 0.0500 |\n| 4 | 24 | 45 | −0.1650 | 0.0375 |\nThe risk-averse investor with a risk aversion coefficient of 4 should choose Investment 1. The risk-averse investor with a risk aversion coefficient of 2 should choose Investment 3.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 67,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "stment 1. The risk-averse investor with a risk aversion coefficient of 2 should choose Investment 3.\n\n• Which investment will a risk-neutral investor choose?\n\nSolution:\n\nA risk-neutral investor cares only about return. In other words, his risk aversion coefficient is 0. Therefore, a risk-neutral investor will choose Investment 4 because it has the highest return.\n\n• Which investment will a risk-loving investor choose?\n\nSolution:\n\nA risk-loving investor likes both higher risk and higher return. In other words, his risk aversion coefficient is negative. Therefore, a risk-loving investor will choose Investment 4 because it has the highest return and highest risk among the four investments.",
+    "sectionPath": "Learning Outcome > 5.1. Indifference Curves",
+    "chunkIndex": 68,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain risk aversion and its implications for portfolio selection\n\n• ☐ explain the selection of an optimal portfolio, given an investor’s utility (or risk aversion) and the capital allocation line\nThe simplest application of utility theory and risk aversion is to a portfolio of two assets, a risk-free asset and a risky asset. The risk-free asset has zero risk and a return of Rf. The risky asset has a risk of σi (> 0) and an expected return of E(Ri). Because the risky asset has risk that is greater than that of the risk-free asset, the expected return from the risky asset will be greater than the return from the risk-free asset, that is, E(Ri) > Rf.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 69,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "from the risky asset will be greater than the return from the risk-free asset, that is, E(Ri) > Rf.\n\nWe can construct a portfolio of these two assets with a portfolio expected return, E(Rp), and portfolio risk, σp, based on the formulas provided below. In the equations given below, w1 is the weight in the risk-free asset and (1 − w1) is the weight in the risky asset. Because σf = 0 for the risk-free asset, the first and third terms in the formula for variance are zero leaving only the second term. We arrive at the last equation by taking the square root of both sides, which shows the expression for standard deviation for a portfolio of two assets when one asset is the risk-free asset:",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 70,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "pression for standard deviation for a portfolio of two assets when one asset is the risk-free asset:\n\n $[(E(R_p)=w_1R_f+(1 − w_1)E(R_i)); (σ_P^2=w_1^2σ_f^2+(1 − w_1)^2σ_i^2+2w_1(1 − w_1)ρ_12σ_fσ_i=(1 − w_1)^2σ_i^2); (σ_p=(1 − w_1)σ_i)]$",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 71,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "(σ_P^2=w_1^2σ_f^2+(1 − w_1)^2σ_i^2+2w_1(1 − w_1)ρ_12σ_fσ_i=(1 − w_1)^2σ_i^2); (σ_p=(1 − w_1)σ_i)]$\n\nThe two-asset portfolio is drawn in Exhibit 9 by varying w1 from 0 percent to 100 percent. The portfolio standard deviation is on the horizontal axis and the portfolio return is on the vertical axis. If only these two assets are available in the economy and the risky asset represents the market, the line in Exhibit 9 is called the capital allocation line. The capital allocation line represents the portfolios available to an investor. The equation for this line can be derived from the above two equations by rewriting the second equation as  $w_1 = 1 − (σ_p)/(σ_i)$ . Substituting the value of w1 in the equation for expected return, we get the following equation for the capital allocation line:",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 72,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "in the equation for expected return, we get the following equation for the capital allocation line:\n\n $E (R_p) = (1 − (σ_p)/(σ_i)) R_f + (σ_p)/(σ_i) E (R_i)$ \n\nThis equation can be rewritten in a more usable form:\n\n $E (R_p) = R_f + ((E (R_i) − R_f))/(σ_i) σ_p$ \n\nThe capital allocation line has an intercept of Rf, and a slope of  $((E (R_i) − R_f))/(σ_i)$ , which is the additional required return for every increment in risk, and is sometimes referred to as the market price of risk.\n\n[Figure: Exhibit 9: Capital Allocation Line with Two Assets]\n [Figure: Portfolio standard deviation on x-axis verses expected return on y-axis. An increasing line from y = R sub f rises to the point x (i, E of R sub i).]",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 73,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "cted return on y-axis. An increasing line from y = R sub f rises to the point x (i, E of R sub i).]\n\nBecause the equation is linear, the plot of the capital allocation line is a straight line. The line begins with the risk-free asset as the leftmost point with zero risk and a risk-free return, Rf. At that point, the portfolio consists of only the risk-free asset. If 100 percent is invested in the portfolio of all risky assets, however, we have a return of E(Ri) with a risk of σi.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 74,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "invested in the portfolio of all risky assets, however, we have a return of E(Ri) with a risk of σi.\n\nWe can move further along the line in pursuit of higher returns by borrowing at the risk-free rate and investing the borrowed money in the portfolio of all risky assets. If 50 percent is borrowed at the risk-free rate, then w1 = –0.50 and 150 percent is placed in the risky asset, giving a return = 1.50E(Ri) − 0.50Rf, which is > E(Ri) because E(Ri) > Rf.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 75,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "laced in the risky asset, giving a return = 1.50E(Ri) − 0.50Rf, which is > E(Ri) because E(Ri) > Rf.\n\nThe line plotted in Exhibit 9 is comprised of an unlimited number of risk–return pairs or portfolios. Which one of these portfolios should be chosen by an investor? The answer lies in combining indifference curves from utility theory with the capital allocation line from portfolio theory. Utility theory gives us the utility function or the indifference curves for an individual, as in Exhibit 9, and the capital allocation line gives us the set of feasible investments. Overlaying each individual’s indifference curves on the capital allocation line will provide us with the optimal portfolio for that investor. Exhibit 10 illustrates this process of portfolio selection.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 76,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "the optimal portfolio for that investor. Exhibit 10 illustrates this process of portfolio selection.\n\n[Figure: Exhibit 10: Portfolio Selection]\n [Figure: Portfolio standard deviation on x-axis verses expected portfolio return on y-axis. 3 indifference curves, 1, 2 and 3 from y-axis where 1 is steeper than 2 and 2 is steeper than 3. ]",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 77,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "3 indifference curves, 1, 2 and 3 from y-axis where 1 is steeper than 2 and 2 is steeper than 3. ]\n\nExpand / Collapse Extended DescriptionPortfolio standard deviation on x-axis verses expected portfolio return on y-axis. 3 indifference curves, 1, 2 and 3 from y-axis where 1 is steeper than 2 and 2 is steeper than 3. A rising line from y-axis below the curves intersect the curve 3 at b, becomes tangential to curve 2 at m and then intersect curve 3 again at a. The capital allocation line consists of the set of feasible portfolios. Points under the capital allocation line may be attainable but are not preferred by any investor because the investor can get a higher return for the same risk by moving up to the capital allocation line. Points above the capital allocation line are desirable but not achievable with available assets.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 78,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Three indifference curves for the same individual are also shown in Exhibit 10.  Curve 1 is above the capital allocation line, Curve 2 is tangential to the line, and Curve 3 intersects the line at two points.  Curve 1 has the highest utility and Curve 3 has the lowest utility.  Because Curve 1 lies completely above the capital allocation line, points on Curve 1 are not achievable with the available assets on the capital allocation line.  Curve 3 intersects the capital allocation line at two Points, a and b.  The investor is able to invest at either Point a or b to derive the risk–return trade-off and utility associated with Curve 3.  Comparing points with the same risk, observe that Point n on Curve 3 has the same risk as Point m on Curve 2, yet Point m has the higher expected return.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 79,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "nt n on Curve 3 has the same risk as Point m on Curve 2, yet Point m has the higher expected return. Therefore, all investors will choose Curve 2 instead of Curve 3.  Curve 2 is tangential to the capital allocation line at Point m.  Point m is on the capital allocation line and investable.  Point m and the utility associated with Curve 2 is the best that the investor can do because he/she cannot move to a higher utility indifference curve.  Thus, we have been able to select the optimal portfolio for the investor with indifference Curves 1, 2, and 3.  Point m, the optimal portfolio for one investor, may not be optimal for another investor.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 80,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "2, and 3.  Point m, the optimal portfolio for one investor, may not be optimal for another investor. We can follow the same process, however, for finding the optimal portfolio for other investors: the optimal portfolio is the point of tangency between the capital allocation line and the indifference curve for that investor.  In other words, the optimal portfolio maximizes the return per unit of risk (as it is on the capital allocation line), and it simultaneously supplies the investor with the most satisfaction (utility).",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 81,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "allocation line), and it simultaneously supplies the investor with the most satisfaction (utility).\n\nAs an illustration, Exhibit 11 shows two indifference curves for two different investors: Kelly with a risk aversion coefficient of 2 and Jane with a risk aversion coefficient of 4. The indifference curve for Kelly is to the right of the indifference curve for Jane because Kelly is less risk averse than Jane and can accept a higher amount of risk, i.e. has a higher tolerance for risk. Accordingly, their optimal portfolios are different: Point k is the optimal portfolio for Kelly and Point j is the optimal portfolio for Jane. In addition, for the same return, the slope of Jane’s curve is higher than Kelly’s suggesting that Jane needs greater incremental return as compensation for accepting an additional amount of risk compared with Kelly.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 82,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "r incremental return as compensation for accepting an additional amount of risk compared with Kelly.\n\n[Figure: Exhibit 11: Portfolio Selection for Two Investors with Various Levels of Risk\n               Aversion]\n [Figure: Portfolio standard deviation on x-axis verses expected portfolio return on y-axis. Capital allocation line is tangential to two indifference curves at points j and k.] \n\nExpand / Collapse Extended DescriptionPortfolio standard deviation on x-axis verses expected portfolio return on y-axis. A rising capital allocation line from y-axis is tangential to two indifference curves at points j and k. Indifference curve on left is tangential at point j with A = 4, indifference curve on right is tangential at point k with A = 2.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 83,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the mean, variance, and covariance (or correlation) of asset returns based on historical data\n\n• ☐ calculate and interpret portfolio standard deviation\n\n• ☐ describe the effect on a portfolio’s risk of investing in assets that are less than perfectly correlated\nWe have seen before that investors are risk averse and demand a higher return for a riskier investment. Therefore, ways of controlling portfolio risk without affecting return are valuable. As a precursor to managing risk, this section explains and analyzes the components of portfolio risk. In particular, it examines and describes how a portfolio consisting of assets with low correlations have the potential of reducing risk without necessarily reducing return.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 84,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The return and risk of a portfolio of two assets was introduced in Sections 2–3 of this reading. In this section, we briefly review the computation of return and extend the concept of portfolio risk and its components.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets",
+    "chunkIndex": 85,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "When several individual assets are combined into a portfolio, we can compute the portfolio return as a weighted average of the returns in the portfolio. The portfolio return is simply a weighted average of the returns of the individual investments, or assets. If Asset 1 has a return of 20 percent and constitutes 25 percent of the portfolio’s investment, then the contribution to the portfolio return is 5 percent (= 25% of 20%). In general, if Asset i has a return of Ri and has a weight of wi in the portfolio, then the portfolio return, RP, is given as:\n\n $R_P = ∑_i = 1^N w_i R_i , ∑_i = 1^N w_i = 1$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.1. Portfolio Return",
+    "chunkIndex": 86,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "tfolio, then the portfolio return, RP, is given as:\n\n $R_P = ∑_i = 1^N w_i R_i , ∑_i = 1^N w_i = 1$\n\nNote that the weights must add up to 1 because the assets in a portfolio, including cash, must account for 100 percent of the investment. Also, note that these are single period returns, so there are no cash flows during the period and the weights remain constant.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.1. Portfolio Return",
+    "chunkIndex": 87,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "single period returns, so there are no cash flows during the period and the weights remain constant.\n\nWhen two individual assets are combined in a portfolio, we can compute the portfolio return as a weighted average of the returns of the two assets. Consider Assets 1 and 2 with weights of 25 percent and 75 percent in a portfolio. If their returns are 20 percent and 5 percent, the weighted average return = (0.25 × 20%) + (0.75 × 5%) = 8.75%. More generally, the portfolio return can be written as below, where Rp is return of the portfolio, w1 and w2 are the weights of the two assets, and R1, R2 are returns on the two assets:\n\n $R_p = w_1 R_1 + (1 − w_1) R_2$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.1. Portfolio Return",
+    "chunkIndex": 88,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Like a portfolio’s return, we can calculate a portfolio’s variance. Although the return of a portfolio is simply a weighted average of the returns of each security, this is not the case with the standard deviation of a portfolio (unless all securities are perfectly correlated—that is, correlation equals one). Variance can be expressed more generally for N securities in a portfolio using the notation from the portfolio return calculation above:\n\n $[(∑_i = 1^N w_i = 1); (σ_P^2=Var(R_P)=Var(∑_i = 1^N w_i R_i))]$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 89,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "tfolio return calculation above:\n\n $[(∑_i = 1^N w_i = 1); (σ_P^2=Var(R_P)=Var(∑_i = 1^N w_i R_i))]$\n\nNote that the weights must add up to 1. The right side of the equation is the variance of the weighted average returns of individual securities. Weight is a constant, but the returns are variables whose variance is shown by Var(Ri). We can rewrite the equation as shown next. Because the covariance of an asset with itself is the variance of the asset, we can separate the variances from the covariances in the second equation:\n\n $[(σ_P^2=∑_i , j = 1^N w_i w_j Cov (R_i , R_j)); (σ_P^2=∑_i = 1^N w_i^2 Var (R_i)+∑_i , j = 1 , i ≠ j^N w_i w_j Cov (R_i , R_j))]$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 90,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Cov (R_i , R_j)); (σ_P^2=∑_i = 1^N w_i^2 Var (R_i)+∑_i , j = 1 , i ≠ j^N w_i w_j Cov (R_i , R_j))]$\n\nCov(Ri,Rj) is the covariance of returns, Ri and Rj, and can be expressed as the product of the correlation between the two returns (ρ1,2) and the standard deviations of the two assets. Thus, Cov(Ri,Rj) = ρijσiσj.\n\nFor a two asset portfolio, the expression for portfolio variance simplifies to the following using covariance and then using correlation:\n\n $[(σ_P^2=w_1^2σ_1^2+w_2^2σ_2^2+2w_1w_2Cov(R_1 , R_2)); (σ_P^2=w_1^2σ_1^2+w_2^2σ_2^2+2w_1w_2ρ_12σ_1σ_2)]$ \n\nThe standard deviation of a two asset portfolio is given by the square root of the portfolio’s variance:\n\n $σ_P = sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 w_1 w_2 Cov (R_1 , R_2))$ \n\nor,",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 91,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "he portfolio’s variance:\n\n $σ_P = sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 w_1 w_2 Cov (R_1 , R_2))$ \n\nor,\n\n $σ_P = sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 w_1 w_2 ρ_12 σ_1 σ_2)$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 92,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "w_1 w_2 Cov (R_1 , R_2))$ \n\nor,\n\n $σ_P = sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 w_1 w_2 ρ_12 σ_1 σ_2)$\n\n[Figure: Example 3]\nReturn and Risk of a Two-Asset PortfolioAssume that as a US investor, you decide to hold a portfolio with 80 percent invested in the S&P 500 US stock index and the remaining 20 percent in the MSCI Emerging Markets index. The expected return is 9.93 percent for the S&P 500 and 18.20 percent for the Emerging Markets index. The risk (standard deviation) is 16.21 percent for the S&P 500 and 33.11 percent for the Emerging Markets index. What will be the portfolio’s expected return and risk given that the covariance between the S&P 500 and the Emerging Markets index is 0.5 percent or 0.0050? Note that units for covariance and variance are written as %2 when not expressed as a fraction. These are units of measure like squared feet and the numbers themselves are not actually squared.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 93,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "n. These are units of measure like squared feet and the numbers themselves are not actually squared.\n\nSolution:\n\nPortfolio return, RP = w1R1 + (1 − w1), R2 = (0.80 × 0.0993) + (0.20 × 0.1820) = 0.1158 = 11.58%.\n\n $Portfolio risk = σ_P = sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 w_1 w_2 C o v (R_1 , R_2))$ \n\n $[(σ_p^2=w_U S^2σ_U S^2+w_E M^2σ_E M^2+2w_U Sw_E MCov_U S , E M); (σ_p^2=(0.80^2 × 0.1621^2)+(0.20^2 × 0.3311^2)); (+(2 × 0.80 × 0.20 × 0.0050)); (σ_p^2=0.01682+0.00439+0.00160=0.02281); (σ_p=0.15103=15.10%)]$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 94,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "2)); (+(2 × 0.80 × 0.20 × 0.0050)); (σ_p^2=0.01682+0.00439+0.00160=0.02281); (σ_p=0.15103=15.10%)]$\n\nThe portfolio’s expected return is 11.58 percent and the portfolio’s risk is 15.10 percent. Look at this example closely. It shows that we can take the portfolio of a US investor invested only in the S&P 500, combine it with a riskier portfolio consisting of emerging markets securities, and the return of the US investor increases from 9.93 percent to 11.58 percent while the risk of the portfolio actually falls from 16.21 percent to 15.10 percent. Exhibit 12 depicts how the combination of the two assets results in a superior risk–return trade-off. Not only does the investor get a higher return, but he also gets it at a lower risk. That is the power of diversification as you will see later in this reading.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 95,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "gets it at a lower risk. That is the power of diversification as you will see later in this reading.\n\n[Figure: Exhibit 12: Combination of Two Assets]\n [Figure: Portfolio standard deviation on x-axis verses expected portfolio return on y-axis. Return is higher and risk is lower by investing in 2-asset portfolio as compared to investing in S&P 500 and emerging markets. ]",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 96,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "lower by investing in 2-asset portfolio as compared to investing in S&P 500 and emerging markets. ]\n\nExpand / Collapse Extended DescriptionPortfolio standard deviation on x-axis verses expected portfolio return on y-axis. Return is higher and risk is lower by investing in 2-asset portfolio as compared to investing in S&P 500 and emerging markets. An investment in S&P 500 has standard deviation 17% and expected portfolio return of 9%. An investment in emerging markets has standard deviation 30% and expected return 18%. An investment in 2-asset portfolio has standard deviation 15.10% and expected return, 11.58%. rho = 0.093.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.2. Portfolio Risk",
+    "chunkIndex": 97,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The covariance in the formula for portfolio standard deviation can be expanded as Cov(R1,R2) = ρ12σ1σ2 where ρ12 is the correlation between returns, R1, R2. Although covariance is important, it is difficult to interpret because it is unbounded on both sides. It is easier to understand the correlation coefficient (ρ12), which is bounded but provides similar information.\n\nCorrelation is a measure of the consistency or tendency for two investments to act in a similar way. The correlation coefficient, ρ12, can be positive or negative and ranges from –1 to +1. Consider three different values of the correlation coefficient:\n\n• ρ12 = +1: Returns of the two assets are perfectly positively correlated. Assets 1 and 2 move together 100 percent of the time.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 98,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "wo assets are perfectly positively correlated. Assets 1 and 2 move together 100 percent of the time.\n\n• ρ12 = –1: Returns of the two assets are perfectly negatively correlated. Assets 1 and 2 move in opposite directions 100 percent of the time.\n\n• ρ12 = 0: Returns of the two assets are uncorrelated. Movement of Asset 1 provides no prediction regarding the movement of Asset 2.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 99,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "sets are uncorrelated. Movement of Asset 1 provides no prediction regarding the movement of Asset 2.\n\nThe correlation coefficient between two assets determines the effect on portfolio risk when the two assets are combined. To see how this works, consider two different values of ρ12. You will find that portfolio risk is unaffected when the two assets are perfectly correlated (ρ12 = +1). In other words, the portfolio’s standard deviation is simply a weighted average of the standard deviations of the two assets and as such a portfolio’s risk is unchanged with the addition of assets with the same risk parameters. Portfolio risk falls, however, when the two assets are not perfectly correlated (ρ12 < +1). Sufficiently low values of the correlation coefficient can make the portfolio riskless under certain conditions.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 100,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "low values of the correlation coefficient can make the portfolio riskless under certain conditions.\n\nFirst, let ρ12 = +1\n\n $[(σ_p^2=w_1^2σ_1^2+w_2^2σ_2^2+2w_1w_2ρ_12σ_1σ_2=w_1^2σ_1^2+w_2^2σ_2^2+2w_1w_2σ_1σ_2); (=(w_1 σ_1 + w_2 σ_2)^2); (σ_p=w_1σ_1+w_2σ_2)]$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 101,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "w_2ρ_12σ_1σ_2=w_1^2σ_1^2+w_2^2σ_2^2+2w_1w_2σ_1σ_2); (=(w_1 σ_1 + w_2 σ_2)^2); (σ_p=w_1σ_1+w_2σ_2)]$\n\nThe first set of terms on the right side of the first equation contain the usual terms for portfolio variance. Because the correlation coefficient is equal to +1, the right side can be rewritten as a perfect square. The third row shows that portfolio risk is a weighted average of the risks of the individual assets’ risks. We showed earlier that the portfolio return is a weighted average of the assets’ returns. Because both risk and return are just weighted averages of the two assets in the portfolio there is no reduction in risk when ρ12 = +1.\n\nNow let ρ12 < +1",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 102,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "es of the two assets in the portfolio there is no reduction in risk when ρ12 = +1.\n\nNow let ρ12 < +1\n\nThe above analysis showed that portfolio risk is a weighted average of asset risks when ρ12 = + 1. When ρ12 < +1, the portfolio risk is less than the weighted average of the individual assets’ risks. \n\nTo show this, we begin by reproducing the general formula for portfolio risk, which is expressed by the terms to the left of the “<” sign below. The term to the right of “<” shows the portfolio risk when ρ12 = + 1:\n\n $[(σ_p=sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 w_1 w_2 ρ_12 σ_1 σ_2)<sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 w_1 w_2 σ_1 σ_2)); (=(w_1 σ_1 + w_2 σ_2)); (σ_p<(w_1 σ_1 + w_2 σ_2))]$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 103,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 w_1 w_2 σ_1 σ_2)); (=(w_1 σ_1 + w_2 σ_2)); (σ_p<(w_1 σ_1 + w_2 σ_2))]$\n\nThe left side is smaller than the right side because the correlation coefficient on the left side for the new portfolio is <1. Thus, the portfolio risk is less than the weighted average of risks while the portfolio return is still a weighted average of returns.\n\nAs you can see, we have achieved diversification by combining two assets that are not perfectly correlated. For an extreme case in which ρ12 = –1 (that is, the two asset returns move in opposite directions), the portfolio can be made risk free.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 104,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "1 (that is, the two asset returns move in opposite directions), the portfolio can be made risk free.\n\n[Figure: Example 4]\nEffect of Correlation on Portfolio RiskTwo stocks have the same return and risk (standard deviation): 10 percent return with 20 percent risk. You form a portfolio with 50 percent each of Stock 1 and Stock 2 to examine the effect of correlation on risk.\n\n• Calculate the portfolio return and risk if the correlation is 1.0.\n\nSolution:\n\n $[(R_1=R_2=10%=0.10;σ_1=σ_2=20%=0.20;w_1=w_2=50%); (=0.50.Case 1:ρ_12=+1); (R_p=w_1R_1+w_2R_2); (R_p=(0.5 × 0.1)+(0.5 × 0.1)=0.10=10%); (σ_p^2=w_1^2σ_1^2+w_2^2σ_2^2+2w_1w_2σ_1σ_2ρ_12); (σ_p^2=(0.5^2 × 0.2^2)+(0.5^2 × 0.2^2)+(2 × 0.5 × 0.5 × 0.2 × 0.2 × 1)=0.04); (σ_p=sqrt(0.04)=0.20=20%)]$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 105,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "=(0.5^2 × 0.2^2)+(0.5^2 × 0.2^2)+(2 × 0.5 × 0.5 × 0.2 × 0.2 × 1)=0.04); (σ_p=sqrt(0.04)=0.20=20%)]$\n\nThis equation demonstrates the earlier point that with a correlation of 1.0 the risk of the portfolio is the same as the risk of the individual assets.\n\n• Calculate the portfolio return and risk if the correlation is 0.0.\n\nSolution:\n\n $[(ρ_12=0); (R_p=w_1R_1+w_2R_2=0.10=10%); (σ_p^2=w_1^2σ_1^2+w_2^2σ_2^2+2w_1w_2σ_1σ_2ρ_12); (σ_p^2=(0.5^2 × 0.2^2)+(0.5^2 × 0.2^2)); (+(2 × 0.5 × 0.5 × 0.2 × 0.2 × 0)=0.02); (σ_p=sqrt(0.02)=0.14=14%)]$ \n\nThis equation demonstrates the earlier point that, when assets have correlations of less than 1.0, they can be combined in a portfolio that has less risk than either of the assets individually.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 106,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "1.0, they can be combined in a portfolio that has less risk than either of the assets individually.\n\n• Calculate the portfolio return and risk if the correlation is –1.0.\n\nSolution:\n\n $[(ρ_12=−1); (R_p=w_1R_1+w_2R_2=0.10=10%); (σ_p^2=w_1^2σ_1^2+w_2^2σ_2^2+2w_1w_2σ_1σ_2ρ_12); (σ_p^2=(0.5^2 × 0.2^2)+(0.5^2 × 0.2^2)); (+(2 × 0.5 × 0.5 × 0.2 × 0.2 × − 1)=0); (σ_p=0%)]$ \n\nThis equation demonstrates the earlier point that, if the correlation of assets is low enough, in this case 100 percent negative correlation or –1.00 (exactly inversely related), a portfolio can be designed that eliminates risk. The individual assets retain their risk characteristics, but the portfolio is risk free.\n\n• Compare the return and risk of portfolios with different correlations.\n\nSolution:",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 107,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "o is risk free.\n\n• Compare the return and risk of portfolios with different correlations.\n\nSolution:\n\nThe expected return is 10 percent in all three cases; however, the returns will be more volatile in Case 1 and least volatile in Case 3. In the first case, there is no diversification of risk (same risk as before of 20 percent) and the return remains the same. In the second case, with a correlation coefficient of 0, we have achieved diversification of risk (risk is now 14 percent instead of 20 percent), again with the same return. In the third case with a correlation coefficient of –1, the portfolio is risk free, although we continue to get the same return of 10 percent. This example shows the power of diversification that we expand on further in Section 9.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.3. Covariance and Correlation",
+    "chunkIndex": 108,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The previous example illustrated the effect of correlation on portfolio risk while keeping the weights in the two assets equal and unchanged. In this section, we consider how portfolio risk and return vary with different portfolio weights and different correlations. \n\nAsset 1 has an annual return of 7 percent and annualized risk of 12 percent, whereas Asset 2 has an annual return of 15 percent and annualized risk of 25 percent. The relationship is tabulated in Exhibit 13 for the two assets and graphically represented in Exhibit 14.\n\n[Figure: Exhibit 13: Relationship between Risk and Return]",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 109,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "d graphically represented in Exhibit 14.\n\n[Figure: Exhibit 13: Relationship between Risk and Return]\n\n| Weight in Asset 1 (%) | Portfolio Return |  | Portfolio Risk with Correlation of |\n| --- | --- | --- | --- |\n|  | 1.0 | 0.5 | 0.2 | −1.0 |\n| 0 | 15.0 |  | 25.0 | 25.0 | 25.0 | 25.0 |\n| 10 | 14.2 |  | 23.7 | 23.1 | 22.8 | 21.3 |\n| 20 | 13.4 |  | 22.4 | 21.3 | 20.6 | 17.6 |\n| 30 | 12.6 |  | 21.1 | 19.6 | 18.6 | 13.9 |\n| 40 | 11.8 |  | 19.8 | 17.9 | 16.6 | 10.2 |\n| 50 | 11.0 |  | 18.5 | 16.3 | 14.9 | 6.5 |\n| 60 | 10.2 |  | 17.2 | 15.0 | 13.4 | 2.8 |\n| 70 | 9.4 |  | 15.9 | 13.8 | 12.3 | 0.9 |\n| 80 | 8.6 |  | 14.6 | 12.9 | 11.7 | 4.6 |\n| 90 | 7.8 |  | 13.3 | 12.2 | 11.6 | 8.3 |\n| 100 | 7.0 |  | 12.0 | 12.0 | 12.0 | 12.0 |",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 110,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "11.7 | 4.6 |\n| 90 | 7.8 |  | 13.3 | 12.2 | 11.6 | 8.3 |\n| 100 | 7.0 |  | 12.0 | 12.0 | 12.0 | 12.0 |\n\n[Figure: Exhibit 14: Relationship between Risk and Return]\n [Figure: Portfolio standard deviation on x-axis and expected portfolio return on y-axis. Different curves are formed with different correlation coefficients that are negative 1, 0.2, 0.5 and 1 and together form a shape of a triangle.  ]",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 111,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "lation coefficients that are negative 1, 0.2, 0.5 and 1 and together form a shape of a triangle.  ]\n\nExpand / Collapse Extended DescriptionPortfolio standard deviation on x-axis form 0% to 25% with an increment of 5% and expected return on y-axis from 0% to 14%. Correlation Negative 1, a line rises from (0, 9.5) and ends at (25, 13). Correlation 0.2, a curve rises from (11, 7), (15, 10.5), and ends at (25, 13). Correlation 0.5, a curve rises from (11, 7), and ends at (25, 13). Correlation 1, a line rises from (11, 7) and ends at (25, 13). The table shows the portfolio return and risk for four correlation coefficients ranging from +1.0 to –1.0 and 11 weights ranging from 0 percent to 100 percent. The portfolio return and risk are 15 percent and 25 percent, respectively, when 0 percent is invested in Asset 1, versus 7 percent and 12 percent when 100 percent is invested in Asset 1. The portfolio return varies with weights but is unaffected by the correlation coefficient.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 112,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Asset 1. The portfolio return varies with weights but is unaffected by the correlation coefficient.\n\nPortfolio risk becomes smaller with each successive decrease in the correlation coefficient, with the smallest risk when ρ12 = –1. The graph in Exhibit 14 shows that the risk–return relationship is a straight line when ρ12 = +1. As the correlation falls, the risk becomes smaller and smaller as in the table. The curvilinear nature of a portfolio of assets is recognizable in all investment opportunity sets (except at the extremes where ρ12 = –1 or +1).",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 113,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ts is recognizable in all investment opportunity sets (except at the extremes where ρ12 = –1 or +1).\n\n[Figure: Example 5]\nPortfolio of Two AssetsAssume you are a UK investor holding a portfolio invested 60% in UK large-capitalization equities (as proxied by the FTSE 100 Index) and 40% in local medium-duration Treasury bonds (“gilts”). The expected return on the FTSE 100 is 5.5% and on the medium-duration gilts it is 0.7%. The risk (standard deviation of returns) is 13.2% and 4.2%, respectively. The correlation between the two assets is –0.01.\n\nThe expected return of this portfolio is\n\nRp = w1 × R1 + (1 – w1) × R2 = 0.6 × 0.055 + 0.4 × 0.007 = 0.0358 ≈ 3.6%.\n\nThe risk of this portfolio is\n\n $σ_p = sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 × w_1 w_2 × ρ × σ_1 σ_2) .$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 114,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "e risk of this portfolio is\n\n $σ_p = sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + 2 × w_1 w_2 × ρ × σ_1 σ_2) .$\n\n $σ_p = sqrt((0.6^2 × 0.132^2) + (0.4^2 × 0.042^2) + 2 × 0.6 × 0.4 × − 0.01 × 0.132 × 0.042) .$ \n\nσp = 0.0808 ≈ 8.1%\n\nYou notice that compared with US Treasury bonds, the expected return on gilts is lower and the risk of gilts is higher. US Treasury bonds have an expected return for a US-based investor of 1.5% and a risk of 4.0%. You wonder whether replacing the gilts in your portfolio with US Treasury bonds (“Treasuries”) would improve the risk and return profile of your portfolio. \n\n• Do the given risk and return assumptions for US Treasury bonds allow you as a UK-based investor to calculate the expected return and risk of your portfolio with US Treasury bonds replacing UK gilts?\n\nSolution:",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 115,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "the expected return and risk of your portfolio with US Treasury bonds replacing UK gilts?\n\nSolution:\n\nNo. The expected return and risk for Treasuries apply to a US investor, who invests in US dollars. To calculate expected return and risk in sterling for a UK-based portfolio of FTSE 100 equities and US Treasuries, one needs to take into account the exchange rate between the US dollar and UK pound sterling. This exchange rate has a volatility (risk) of its own, and a return expectation for the GBP/USD exchange rate has to be specified.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 116,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "lity (risk) of its own, and a return expectation for the GBP/USD exchange rate has to be specified.\n\nFor the purpose of calculating the return and risk of a foreign asset in a domestic investor’s portfolio, the foreign asset can be seen as a “portfolio” of two assets. The return of a foreign asset in domestic (i.e., non-foreign) currency can be decomposed into a local currency return component and an exchange rate component: \n\nRD = (1 + Rlc) × (1 + RFX) – 1",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 117,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "o a local currency return component and an exchange rate component: \n\nRD = (1 + Rlc) × (1 + RFX) – 1\n\nBecause the portfolio is fully exposed to the movement in both the asset’s value in local currency and the currency exchange rate, the foreign currency and the asset each have a 100% portfolio weight. Note that the exchange rate must be specified as domestic currency/foreign currency to convert the foreign currency return into the investor’s domestic currency. The risk can be calculated as follows:\n\n $σ_D = sqrt(w_1^2 σ_l c^2 + w_2^2 σ_F X^2 + 2 × w_1 w_2 × ρ × σ_l c σ_F X) = sqrt(σ_l c^2 + σ_F X^2 + 2 × ρ × σ_l c × σ_F X) .$",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 118,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "w_2^2 σ_F X^2 + 2 × w_1 w_2 × ρ × σ_l c σ_F X) = sqrt(σ_l c^2 + σ_F X^2 + 2 × ρ × σ_l c × σ_F X) .$\n\nAssume in what follows that the risk (measured as expected standard deviation) of the GBP/USD currency exchange rate is 9.0% and the returns on Treasuries have a correlation with the GBP/USD exchange rate of 0.33. Assume also that you have no forecast for the future value of the USD/GBP exchange rate, and hence assume a 0% return.\n\n• What would be the expected risk of US Treasuries to you as a UK investor?\n\nSolution:\n\n $σ_D = sqrt(σ_l c^2 + σ_F X^2 + 2 × ρ × σ_l c × σ_F X) = sqrt(0.040^2 + 0.090^2 + 2 × 0.33 × 0.040 + 0.090) .$ \n\nσD = 0.110 = 11.0%.\n\nThe correlations between the FTSE 100, US Treasuries, and the USD/GBP exchange rate are as depicted in the following correlation matrix.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 119,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": ", US Treasuries, and the USD/GBP exchange rate are as depicted in the following correlation matrix.\n\n|  | FTSE 100 | US Treasuries | GBP/USD |\n| --- | --- | --- | --- |\n| FTSE 100 | 1.00 | –0.32 | –0.06 |\n| US Treasuries | –0.32 | 1.00 | 0.33 |\n| GBP/USD | –0.06 | 0.33 | 1.00 |\n\n• What would be the expected return and risk for your portfolio if you replace the UK gilts with US Treasuries?\n\nSolution:\n\nThe expected return is the weighted average of the expected returns in British pound sterling (GBP) of UK large-capitalization equities and of US Treasuries. Recall that the return of a foreign asset in domestic currency consists of a foreign currency component and an asset component. All expected returns can be found above.\n\nRp = w1 × R1 + (1 – w1) × [(1 + Rlc) × (1 + RFX) – 1].",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 120,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "nt. All expected returns can be found above.\n\nRp = w1 × R1 + (1 – w1) × [(1 + Rlc) × (1 + RFX) – 1].\n\nRp = 0.6 × 0.055 + 0.4 × [(1 + 0.015) × (1 + 0.0) – 1] = 0.039 = 3.9%.\n\nCalculation of the risk of the portfolio involves a slightly more complicated formula. Recall that the risk of a two-asset portfolio depends on the risk and the weights of the individual assets and the co-movements between the two. For a three-asset portfolio (an equity portion, a foreign fixed-income portion, and the associated foreign currency exposure), the calculation is essentially the same, however there are three pairs of co-movements between assets, rather than one. \n\nThe formula for the standard deviation of a three-asset portfolio is therefore",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 121,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "s, rather than one. \n\nThe formula for the standard deviation of a three-asset portfolio is therefore\n\n $σ_p = sqrt(w_1^2 σ_1^2 + w_2^2 σ_2^2 + w_3^2 σ_3^2 + 2 ρ_1 , 2 w_1 w_2 σ_1 σ_2 + 2 ρ_1 , 3 w_1 w_3 σ_1 σ_3 + 2 ρ_2 , 3 w_2 w_3 σ_2 σ_3) .$ \n\nThe portfolio weight of the foreign currency exposure is equal to the portfolio weight of the US Treasuries.\n\nUsing the information provided above, we can calculate the risk of the portfolio with UK large-capitalization equities and US Treasuries as follows: \n\nσp = (0.62 × 0.1322 + 0.42 × 0.0402 + 0.42 × 0.0902 + 2 × –0.32 × 0.6 × 0.4 × 0.132 × 0.040 + 2 × –0.06 × 0.6 × 0.4 × 0.132 × 0.090 + 2 × 0.33 × 0.4 × 0.4 × 0.040 × 0.090)1⁄2.\n\nσp = 0.0841 ≈ 8.4%.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 122,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "× –0.06 × 0.6 × 0.4 × 0.132 × 0.090 + 2 × 0.33 × 0.4 × 0.4 × 0.040 × 0.090)1⁄2.\n\nσp = 0.0841 ≈ 8.4%.\n\nCompared to the UK equity/gilt portfolio, the UK equity/US Treasury portfolio has a higher expected return, because the UK gilts were replaced with an asset with superior return expectations. The risk of the new portfolio, however, is slightly higher despite the lower risk in local currency terms of US Treasuries compared to gilts. Owning US Treasuries as a non-US investor means being exposed to exchange rate risk, which should be considered when evaluating the risk profile.",
+    "sectionPath": "Learning Outcomes > 7.1. Portfolio of Two Risky Assets > 7.1.4. Relationship between Portfolio Risk and Return",
+    "chunkIndex": 123,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret portfolio standard deviation\n\n• ☐ describe the effect on a portfolio’s risk of investing in assets that are less than perfectly correlated\nIn the previous section, we discussed how the correlation between two assets can affect the risk of a portfolio and the smaller the correlation the lower is the risk. The above analysis can be extended to a portfolio with many risky assets (N). Recall the previous equations for portfolio return and variance:\n\n $E (R_p) = ∑_i = 1^N w_i E (R_i) , σ_P^2 = (∑_i = 1^N w_i^2 σ_i^2 + ∑_i , j = 1 , i ≠ j^N w_i w_j Cov (i , j)) , ∑_i = 1^N w_i = 1$",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 124,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": ", σ_P^2 = (∑_i = 1^N w_i^2 σ_i^2 + ∑_i , j = 1 , i ≠ j^N w_i w_j Cov (i , j)) , ∑_i = 1^N w_i = 1$\n\nTo examine how a portfolio with many risky assets works and the ways in which we can reduce the risk of a portfolio, assume that the portfolio has equal weights (1/N) for all N assets. In addition, assume that  $σbar^2$  and  $Covbar$  are the average variance and average covariance. Given equal weights and average variance/covariance, we can rewrite the portfolio variance as below (intermediate steps are omitted to focus on the main result):\n\n $[(σ_P^2=(∑_i = 1^N w_i^2 σ_i^2 + ∑_i , j = 1 , i ≠ j^N w_i w_j Cov (i , j))); (σ_P^2=(σbar^2)/(N)+((N − 1))/(N)Covbar)]$",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 125,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "i^2 σ_i^2 + ∑_i , j = 1 , i ≠ j^N w_i w_j Cov (i , j))); (σ_P^2=(σbar^2)/(N)+((N − 1))/(N)Covbar)]$\n\nThe equation in the second line shows that as N becomes large, the first term on the right side with the denominator of N becomes smaller and smaller, implying that the contribution of one asset’s variance to portfolio variance gradually becomes negligible. The second term, however, approaches the average covariance as N increases. It is reasonable to say that for portfolios with a large number of assets, covariance among the assets accounts for almost all of the portfolio’s risk.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 126,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The analysis becomes more instructive and interesting if we assume that all assets in the portfolio have the same variance and the same correlation among assets. In that case, the portfolio risk can then be rewritten as:\n\n $σ_p = sqrt((σ^2)/(N) + ((N − 1))/(N) ρ σ^2)$ \n\nThe first term under the root sign becomes negligible as the number of assets in the portfolio increases leaving the second term (correlation) as the main determining factor for portfolio risk. If the assets are unrelated to one another, the portfolio can have close to zero risk. In the next section, we review these concepts to learn how portfolios can be diversified.",
+    "sectionPath": "Learning Outcomes > 8.1. Importance of Correlation in a Portfolio of Many Assets",
+    "chunkIndex": 127,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe characteristics of the major asset classes that investors consider in forming portfolios\n\n• ☐ describe the effect on a portfolio’s risk of investing in assets that are less than perfectly correlated\nDiversification is one of the most important and powerful concepts in investments. Because investors are risk averse, they are interested in reducing risk preferably without reducing return. In other cases, investors may accept a lower return if it will reduce the chance of catastrophic losses. In previous sections of this reading, you learned the importance of correlation and covariance in managing risk. This section applies those concepts to explore ways for risk diversification. We begin with a simple but intuitive example.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 128,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ose concepts to explore ways for risk diversification. We begin with a simple but intuitive example.\n\n[Figure: Example 6]\nDiversification with Rain and ShineAssume a company Beachwear rents beach equipment. The annual return from the company’s operations is 20 percent in years with many sunny days but falls to 0 percent in rainy years with few sunny days. The probabilities of a sunny year and a rainy year are equal at 50 percent. Thus, the average return is 10 percent, with a 50 percent chance of 20 percent return and a 50 percent chance of 0 percent return. Because Beachwear can earn a return of 20 percent or 0 percent, its average return of 10 percent is risky.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 129,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "e Beachwear can earn a return of 20 percent or 0 percent, its average return of 10 percent is risky.\n\nYou are excited about investing in Beachwear but do not like the risk. Having heard about diversification, you decide to add another business to the portfolio to reduce your investment risk.\n\n• There is a snack shop on the beach that sells all the healthy food you like. You estimate that the annual return from the Snackshop is also 20 percent in years with many sunny days and 0 percent in other years. As with the Beachwear shop, the average return is 10 percent.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 130,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "nny days and 0 percent in other years. As with the Beachwear shop, the average return is 10 percent.\n\nYou decide to invest 50 percent each in Snackshop and Beachwear. The average return is still 10 percent, with 50 percent of 10 percent from Snackshop and 50 percent of 10 percent from Beachwear. In a sunny year, you would earn 20 percent (= 50% of 20% from Beachwear + 50% of 20% from Snackshop). In a rainy year, you would earn 0 percent (=50% of 0% from Beachwear + 50% of 0% from Snackshop). The results are tabulated in Exhibit 15.\n\n[Figure: Exhibit 15]",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 131,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "eachwear + 50% of 0% from Snackshop). The results are tabulated in Exhibit 15.\n\n[Figure: Exhibit 15]\n\n| Type | Company | Percent Invested |  | Return in Sunny Year (%) |  | Return in Rainy Year (%) |  | Average Return (%) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Single stock | Beachwear | 100 |  | 20 |  | 0 |  | 10 |\n| Single stock | Snackshop | 100 |  | 20 |  | 0 |  | 10 |\n|  |  |  |  |  |  |  |  |  |\n| Portfolio of two stocks | Beachwear | 50 |  | 20 |  | 0 |  | 10 |\n| Snackshop | 50 |  | 20 |  | 0 |  | 10 |\n|  | Total | 100 |  | 20 |  | 0 |  | 10 |\nThese results seem counterintuitive. You thought that by adding another business you would be able to diversify and reduce your risk, but the risk is exactly the same as before. What went wrong? Note that both businesses do well when it is sunny and both businesses do poorly when it rains. The correlation between the two businesses is +1.0. No reduction in risk occurs when the correlation is +1.0.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 132,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "lation between the two businesses is +1.0. No reduction in risk occurs when the correlation is +1.0.\n\n• To reduce risk, you must consider a business that does well in a rainy year. You find a company that rents DVDs. DVDrental company is similar to the Beachwear company, except that its annual return is 20 percent in a rainy year and 0 percent in a sunny year, with an average return of 10 percent. DVDrental’s 10 percent return is also risky just like Beachwear’s return.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 133,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "age return of 10 percent. DVDrental’s 10 percent return is also risky just like Beachwear’s return.\n\nIf you invest 50 percent each in DVDrental and Beachwear, then the average return is still 10 percent, with 50 percent of 10 percent from DVDrental and 50 percent of 10 percent from Beachwear. In a sunny year, you would earn 10 percent (= 50% of 20% from Beachwear + 50% of 0% from DVDrental). In a rainy year also, you would earn 10 percent (=50% of 0% from Beachwear + 50% of 20% from DVDrental). You have no risk because you earn 10 percent in both sunny and rainy years. Thus, by adding DVDrental to Beachwear, you have reduced (eliminated) your risk without affecting your return. The results are tabulated in Exhibit 16.\n\n[Figure: Exhibit 16]",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 134,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "r risk without affecting your return. The results are tabulated in Exhibit 16.\n\n[Figure: Exhibit 16]\n\n| Type | Company | Percent Invested |  | Return in Sunny Year (%) |  | Return in Rainy Year (%) |  | Average Return (%) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Single stock | Beachwear | 100 |  | 20 |  | 0 |  | 10 |\n| Single stock | DVDrental | 100 |  | 0 |  | 20 |  | 10 |\n|  |  |  |  |  |  |  |  |  |\n| Portfolio of two stocks | Beachwear | 50 |  | 20 |  | 0 |  | 10 |\n| DVDrental | 50 |  | 0 |  | 20 |  | 10 |\n|  | Total | 100 |  | 10 |  | 10 |  | 10 |\nIn this case, the two businesses have a correlation of –1.0. When two businesses with a correlation of –1.0 are combined, risk can always be reduced to zero.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 135,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Correlation is the key in diversification of risk. Notice that the returns from Beachwear and DVDrental always go in the opposite direction. If one of them does well, the other does not. Therefore, adding assets that do not behave like other assets in your portfolio is good and can reduce risk. The two companies in the above example have a correlation of –1.0.\n\nEven when we expand the portfolio to many assets, correlation among assets remains the primary determinant of portfolio risk. Lower correlations are associated with lower risk. Unfortunately, most assets have high positive correlations. The challenge in diversifying risk is to find assets that have a correlation that is much lower than +1.0.",
+    "sectionPath": "Learning Outcomes > 9.1. Correlation and Risk Diversification",
+    "chunkIndex": 136,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "When we previously discussed asset returns, we were careful to distinguish between historical or past returns and expected or future returns because historical returns may not be a good indicator of future returns. Returns may be highly positive in one period and highly negative in another period depending on the risk of that asset.  Exhibit 1 showed that returns for large US company stocks were high in the 1990s but were very low in the 2000s.",
+    "sectionPath": "Learning Outcomes > 9.2. Historical Risk and Correlation",
+    "chunkIndex": 137,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "owed that returns for large US company stocks were high in the 1990s but were very low in the 2000s.\n\nRisk for an asset class, however, does not usually change dramatically from one period to the next. Stocks have been risky even in periods of low returns. T-bills are always less risky even when they earn high returns. From  Exhibit 1, we can see that risk has typically not varied much from one decade to the next, except that risk for bonds has been much higher in recent decades when compared with earlier decades. Therefore, it is not unreasonable to assume that historical risk can work as a good proxy for future risk.",
+    "sectionPath": "Learning Outcomes > 9.2. Historical Risk and Correlation",
+    "chunkIndex": 138,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ore, it is not unreasonable to assume that historical risk can work as a good proxy for future risk.\n\nAs with risk, correlations are quite stable among assets of the same country. Intercountry correlations, however, have been on the rise in the last few decades as a result of globalization and the liberalization of many economies. A correlation above 0.90 is considered high because the assets do not provide much opportunity for diversification of risk Low correlations—generally less than 0.50—are desirable for portfolio diversification.",
+    "sectionPath": "Learning Outcomes > 9.2. Historical Risk and Correlation",
+    "chunkIndex": 139,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Correlations among major US asset classes and international stocks are reported in Exhibit 17 for 1970–2017. The highest correlation is between US large company stocks and US small company stocks at about 70 percent, whereas the correlation between US large company stocks and international stocks is approximately 66 percent. Although these are the highest correlations, they still provide diversification benefits because the correlations are less than 100 percent. The correlation between international stocks and US small company stocks is lower, at 50 percent. The lowest correlations are between stocks and bonds, with some correlations being negative, such as that between US small company stocks and US long-term government bonds. Similarly, the correlation between T-bills and stocks is close to zero.4",
+    "sectionPath": "Learning Outcomes > 9.3. Historical Correlation among Asset Classes",
+    "chunkIndex": 140,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "long-term government bonds. Similarly, the correlation between T-bills and stocks is close to zero.4\n\n[Figure: Exhibit 17: Correlation Among US Assets and International Stocks (1970–2017)]",
+    "sectionPath": "Learning Outcomes > 9.3. Historical Correlation among Asset Classes",
+    "chunkIndex": 141,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "se to zero.4\n\n[Figure: Exhibit 17: Correlation Among US Assets and International Stocks (1970–2017)]\n\n| Series | International Stocks | US Large Company Stocks | US Small Company Stocks | US Long-Term Corporate Bonds | US Long-Term Treasury Bonds | US T-Bills | US Inflation |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| International stocks | 1.00 |  |  |  |  |  |  |\n| US large company stocks | 0.66 | 1.00 |  |  |  |  |  |\n| US small company stocks | 0.50 | 0.72 | 1.00 |  |  |  |  |\n| US long-term corporate bonds | 0.02 | 0.23 | 0.06 | 1.00 |  |  |  |\n| US long-term Treasury bonds | −0.13 | 0.01 | −0.15 | 0.89 | 1.00 |  |  |\n| US T-bills | 0.01 | 0.04 | 0.02 | 0.05 | 0.09 | 1.00 |  |\n| US inflation | −0.06 | −0.11 | 0.04 | −0.32 | −0.26 | 0.69 | 1.00 |\nSource: 2018 SBBI Yearbook (Exhibit 12.13).",
+    "sectionPath": "Learning Outcomes > 9.3. Historical Correlation among Asset Classes",
+    "chunkIndex": 142,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "n | −0.06 | −0.11 | 0.04 | −0.32 | −0.26 | 0.69 | 1.00 |\nSource: 2018 SBBI Yearbook (Exhibit 12.13).\n\nThe low correlations between stocks and bonds are attractive for portfolio diversification. Similarly, including international securities in a portfolio can also control portfolio risk. It is not surprising that most diversified portfolios of investors contain domestic stocks, domestic bonds, foreign stocks, foreign bonds, real estate, cash, and other asset classes.",
+    "sectionPath": "Learning Outcomes > 9.3. Historical Correlation among Asset Classes",
+    "chunkIndex": 143,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The reason for diversification is simple. By constructing a portfolio with assets that do not move together, you create a portfolio that reduces the ups and downs in the short term but continues to grow steadily in the long term. Diversification thus makes a portfolio more resilient to gyrations in financial markets.\n\nWe describe a number of approaches for diversification, some of which have been discussed previously and some of which might seem too obvious. Diversification, however, is such an important part of investing that it cannot be emphasized enough, especially when we continue to meet and see many investors who are not properly diversified.",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 144,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "enough, especially when we continue to meet and see many investors who are not properly diversified.\n\n• Diversify with asset classes. Correlations among major asset classes5 are not usually high, as can be observed from the few US asset classes listed in Exhibit 17. Correlations for other asset classes and other countries are also typically low, which provides investors the opportunity to benefit from diversifying among many asset classes to achieve the biggest benefit from diversification. A partial list of asset classes includes domestic large caps, domestic small caps, growth stocks, value stocks, domestic corporate bonds, long-term domestic government bonds, domestic Treasury bills (cash), emerging market stocks, emerging market bonds, developed market stocks (i.e., developed markets excluding domestic market), developed market bonds, real estate, and gold and other commodities. In addition, industries and sectors are used to diversify portfolios. For example, energy stocks may not be well correlated with health care stocks. The exact proportions in which these assets should be included in a portfolio depend on the risk, return, and correlation characteristics of each and the home country of the investor.",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 145,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "d on the risk, return, and correlation characteristics of each and the home country of the investor.\n\n• Diversify with index funds. Diversifying among asset classes can become costly for small portfolios because of the number of securities required. For example, creating diversified exposure to a single category, such as a domestic large company asset class, may require a group of at least 30 stocks. Exposure to 10 asset classes may require 300 securities, which can be expensive to trade and track. Instead, it may be effective to use exchange-traded funds or mutual funds that track the respective indexes, which could bring down the costs associated with building a well-diversified portfolio. Therefore, many investors should consider index mutual funds as an investment vehicle as opposed to individual securities.",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 146,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ors should consider index mutual funds as an investment vehicle as opposed to individual securities.\n\n• Diversification among countries. Countries are different because of industry focus, economic policy, and political climate. The US economy produces many financial and technical services and invests a significant amount in innovative research. The Chinese and Indian economies, however, are focused on manufacturing. Countries in the European Union are vibrant democracies whereas East Asian countries are experimenting with democracy. Thus, financial returns in one country over time are not likely to be highly correlated with returns in another country. Country returns may also be different because of different currencies. In other words, the return on a foreign investment may be different when translated to the home country’s currency. Because currency returns are uncorrelated with stock returns, they may help reduce the risk of investing in a foreign country even when that country, in isolation, is a very risky emerging market from an equity investment point of view. Investment in foreign countries is an essential part of a well-diversified portfolio.",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 147,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "point of view. Investment in foreign countries is an essential part of a well-diversified portfolio.\n\n• Diversify by not owning your employer’s stock. Companies encourage their employees to invest in company stock through employee stock plans and retirement plans. You should evaluate investing in your company, however, just as you would evaluate any other investment. In addition, you should consider the nonfinancial investments that you have made, especially the human capital you have invested in your company. Because you work for your employer, you are already heavily invested in it—your earnings depend on your employer. The level of your earnings, whether your compensation improves or whether you get a promotion, depends on how well your employer performs. If a competitor drives your employer out of the market, you will be out of a job. Additional investments in your employer will concentrate your wealth in one asset even more so and make you less diversified.",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 148,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "your employer will concentrate your wealth in one asset even more so and make you less diversified.\n\n• Evaluate each asset before adding to a portfolio. Every time you add a security or an asset class to the portfolio, recognize that there is a cost associated with diversification. There is a cost of trading an asset as well as the cost of tracking a larger portfolio. In some cases, the securities or assets may have different names but belong to an asset class in which you already have sufficient exposure. A general rule to evaluate whether a new asset should be included to an existing portfolio is based on the following risk–return trade-off relationship:\n\n $E (R_n e w) = R_f + (σ_n e w ρ_n e w , p)/(σ_p) × [E (R_p) − R_f]$",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 149,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "eturn trade-off relationship:\n\n $E (R_n e w) = R_f + (σ_n e w ρ_n e w , p)/(σ_p) × [E (R_p) − R_f]$\n\nwhere E(R) is the return from the asset, Rf is the return on the risk-free asset, σ is the standard deviation, ρ is the correlation coefficient, and the subscripts new and p refer to the new stock and existing portfolio. If the new asset’s risk-adjusted return benefits the portfolio, then the asset should be included. The condition can be rewritten using the Sharpe ratio on both sides of the equation as:\n\n $(E (R_n e w) − R_f)/(σ_n e w) > (E (R_p) − R_f)/(σ_p) × ρ_n e w , p$ \n\nIf the Sharpe ratio of the new asset is greater than the Sharpe ratio of the current portfolio times the correlation coefficient, it is beneficial to add the new asset.",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 150,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "o of the current portfolio times the correlation coefficient, it is beneficial to add the new asset.\n\n• Buy insurance for risky portfolios. It may come as a surprise, but insurance is an investment asset—just a different kind of asset. Insurance has a negative correlation with your assets and is thus very valuable. Insurance gives you a positive return when your assets lose value, but pays nothing if your assets maintain their value. Over time, insurance generates a negative average return. Many individuals, however, are willing to accept a small negative return because insurance reduces their exposure to an extreme loss. In general, it is reasonable to add an investment with a negative return if that investment significantly reduces risk (an example of a classic case of the risk–return trade-off).",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 151,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "t investment significantly reduces risk (an example of a classic case of the risk–return trade-off).\n\nAlternatively, investments with negative correlations also exist. Historically, gold has a negative correlation with stocks; however, the expected return is usually small and sometimes even negative. Investors often include gold and other commodities in their portfolios as a way of reducing their overall portfolio risk, including currency risk and inflation risk.\n\nBuying put options is another way of reducing risk. Because put options pay when the underlying asset falls in value (negative correlation), they can protect an investor’s portfolio against catastrophic losses. Of course, put options cost money, and the expected return is zero or marginally negative.",
+    "sectionPath": "Learning Outcomes > 9.4. Avenues for Diversification",
+    "chunkIndex": 152,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the effect on a portfolio’s risk of investing in assets that are less than perfectly correlated\n\n• ☐ describe and interpret the minimum-variance and efficient frontiers of risky assets and the global minimum-variance portfolio\nIn this section, we formalize the effect of diversification and expand the set of investments to include all available risky assets in a mean–variance framework. The addition of a risk-free asset generates an optimal risky portfolio and the capital allocation line. We can then derive an investor’s optimal portfolio by overlaying the capital allocation line with the indifference curves of investors.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 153,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "If two assets are perfectly correlated, the risk–return opportunity set is represented by a straight line connecting those two assets. The line contains portfolios formed by changing the weight of each asset invested in the portfolio. This correlation was depicted by the straight line (with ρ = 1) in  Exhibit 14. If the two assets are not perfectly correlated, the portfolio’s risk is less than the weighted average risk of the components, and the portfolio formed from the two assets bulges on the left as shown by curves with the correlation coefficient (ρ) less than 1.0 in  Exhibit 14. All of the points connecting the two assets are achievable (or feasible). The addition of new assets to this portfolio creates more and more portfolios that are either a linear combination of the existing portfolio and the new asset or a curvilinear combination, depending on the correlation between the existing portfolio and the new asset.",
+    "sectionPath": "Learning Outcomes > 10.1. Investment Opportunity Set",
+    "chunkIndex": 154,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "vilinear combination, depending on the correlation between the existing portfolio and the new asset.\n\nAs the number of available assets increases, the number of possible combinations increases rapidly. When all investable assets are considered, and there are hundreds and thousands of them, we can construct an opportunity set of investments. The opportunity set will ordinarily span all points within a frontier because it is also possible to reach every possible point within that curve by judiciously creating a portfolio from the investable assets.",
+    "sectionPath": "Learning Outcomes > 10.1. Investment Opportunity Set",
+    "chunkIndex": 155,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ery possible point within that curve by judiciously creating a portfolio from the investable assets.\n\nWe begin with individual investable assets and gradually form portfolios that can be plotted to form a curve as shown in Exhibit 18. All points on the curve and points to the right of the curve are attainable by a combination of one or more of the investable assets. This set of points is called the investment opportunity set. Initially, the opportunity set consists of domestic assets only and is labeled as such in Exhibit 18.",
+    "sectionPath": "Learning Outcomes > 10.1. Investment Opportunity Set",
+    "chunkIndex": 156,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "nitially, the opportunity set consists of domestic assets only and is labeled as such in Exhibit 18.\n\n[Figure: Exhibit 18: Investment Opportunity Set]\n [Figure: Standard deviation verses expected return. Scattered dots in center, labeled, individual assets, form a rightward opening parabola labeled, domestic assets only. Curve bordering the rising portion of parabola, labeled, with international assets. ]",
+    "sectionPath": "Learning Outcomes > 10.1. Investment Opportunity Set",
+    "chunkIndex": 157,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "assets only. Curve bordering the rising portion of parabola, labeled, with international assets. ]\n\nExpand / Collapse Extended DescriptionThis exhibit shows the effect of adding international assets to domestic assets. Portfolio standard deviation on x-axis verses portfolio expected return on y-axis. Scattered dots in center, labeled, individual assets, form a rightward opening parabola labeled, domestic assets only. Curve bordering the rising portion of parabola, labeled, with international assets.",
+    "sectionPath": "Learning Outcomes > 10.1. Investment Opportunity Set",
+    "chunkIndex": 158,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Exhibit 18 shows the effect of adding a new asset class, such as international assets. As long as the new asset class is not perfectly correlated with the existing asset class, the investment opportunity set will expand out further to the northwest, providing a superior risk–return trade-off.\n\nThe investment opportunity set with international assets dominates the opportunity set that includes only domestic assets. Adding other asset classes will have the same impact on the opportunity set. Thus, we should continue to add asset classes until they do not further improve the risk–return trade-off. The benefits of diversification can be fully captured in this way in the construction of the investment opportunity set, and eventually in the selection of the optimal portfolio.",
+    "sectionPath": "Learning Outcomes > 10.1. Investment Opportunity Set > 10.1.1. Addition of Asset Classes",
+    "chunkIndex": 159,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ruction of the investment opportunity set, and eventually in the selection of the optimal portfolio.\n\nIn the discussion that follows in this section, we will assume that all investable assets available to an investor are included in the investment opportunity set and no special attention needs to be paid to new asset classes or new investment opportunities.",
+    "sectionPath": "Learning Outcomes > 10.1. Investment Opportunity Set > 10.1.1. Addition of Asset Classes",
+    "chunkIndex": 160,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The investment opportunity set consisting of all available investable sets is shown in Exhibit 19. There are a large number of portfolios available for investment, but we must choose a single optimal portfolio. In this subsection, we begin the selection process by narrowing the choice to fewer portfolios.\n\n[Figure: Exhibit 19: Minimum-Variance Frontier]\n [Figure: Portfolio standard deviation on x-axis with respect to portfolio expected return on y-axis. A parabola opens toward right and its different parts labeled.]",
+    "sectionPath": "Learning Outcomes > 10.2. Minimum-Variance Portfolios",
+    "chunkIndex": 161,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ortfolio expected return on y-axis. A parabola opens toward right and its different parts labeled.]\n\nExpand / Collapse Extended DescriptionPortfolio standard deviation on x-axis and portfolio expected return on y-axis. The center point of the parabola is labeled, global minimum variance portfolio, Z. Points marked on the rising portion of the parabola are A and D. A point near D is labeled, efficient frontier. A point B is inside the rising portion and point X outside the rising portion. Point C is marked on falling portion of the parabola. Minimum variance frontier is labeled on rising and falling part of the parabola.",
+    "sectionPath": "Learning Outcomes > 10.2. Minimum-Variance Portfolios",
+    "chunkIndex": 162,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Risk-averse investors seek to minimize risk for a given return. Consider Points A, B, and X in Exhibit 19 and assume that they are on the same horizontal line by construction. Thus, the three points have the same expected return, E(R1), as do all other points on the imaginary line connecting A, B, and X. Given a choice, an investor will choose the point with the minimum risk, which is Point X. Point X, however, is unattainable because it does not lie within the investment opportunity set. Thus, the minimum risk that we can attain for E(R1) is at Point A. Point B and all points to the right of Point A are feasible but they have higher risk. Therefore, a risk-averse investor will choose only Point A in preference to any other portfolio with the same return.",
+    "sectionPath": "Learning Outcomes > 10.2. Minimum-Variance Portfolios > 10.2.1. Minimum-Variance Frontier",
+    "chunkIndex": 163,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "-averse investor will choose only Point A in preference to any other portfolio with the same return.\n\nSimilarly, Point C is the minimum variance point for the return earned at C. Points to the right of C have higher risk. We can extend the above analysis to all possible returns. In all cases, we find that the minimum-variance portfolio is the one that lies on the solid curve drawn in Exhibit 19. The entire collection of these minimum-variance portfolios is referred to as the minimum-variance frontier. The minimum-variance frontier defines the smaller set of portfolios in which investors would want to invest. Note that no risk-averse investor will choose to invest in a portfolio to the right of the minimum-variance frontier because a portfolio on the minimum-variance frontier can give the same return but at a lower risk.",
+    "sectionPath": "Learning Outcomes > 10.2. Minimum-Variance Portfolios > 10.2.1. Minimum-Variance Frontier",
+    "chunkIndex": 164,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The left-most point on the minimum-variance frontier is the portfolio with the minimum variance among all portfolios of risky assets, and is referred to as the global minimum-variance portfolio. An investor cannot hold a portfolio consisting of risky assets that has less risk than that of the global minimum-variance portfolio. Note the emphasis on “risky” assets. Later, the introduction of a risk-free asset will allow us to relax this constraint.",
+    "sectionPath": "Learning Outcomes > 10.2. Minimum-Variance Portfolios > 10.2.2. Global Minimum-Variance Portfolio",
+    "chunkIndex": 165,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The minimum-variance frontier gives us portfolios with the minimum variance for a given return. However, investors also want to maximize return for a given risk. Observe Points A and C on the minimum-variance frontier shown in Exhibit 19. Both of them have the same risk. Given a choice, an investor will choose Portfolio A because it has a higher return. No one will choose Portfolio C. The same analysis applies to all points on the minimum-variance frontier that lie below the global minimum-variance portfolio. Thus, portfolios on the curve below the global minimum-variance portfolio and to the right of the global minimum-variance portfolio are not beneficial and are inefficient portfolios for an investor.",
+    "sectionPath": "Learning Outcomes > 10.2. Minimum-Variance Portfolios > 10.2.3. Efficient Frontier of Risky Assets",
+    "chunkIndex": 166,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "global minimum-variance portfolio are not beneficial and are inefficient portfolios for an investor.\n\nThe curve that lies above and to the right of the global minimum-variance portfolio is referred to as the Markowitz efficient frontier because it contains all portfolios of risky assets that rational, risk-averse investors will choose.",
+    "sectionPath": "Learning Outcomes > 10.2. Minimum-Variance Portfolios > 10.2.3. Efficient Frontier of Risky Assets",
+    "chunkIndex": 167,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "because it contains all portfolios of risky assets that rational, risk-averse investors will choose.\n\nAn important observation that is often ignored is the slope at various points on the efficient frontier. As we move right from the global minimum-variance portfolio (Point Z) in Exhibit 19, there is an increase in risk with a concurrent increase in return. The increase in return with every unit increase in risk, however, keeps decreasing as we move from left to the right because the slope continues to decrease. The slope at Point D is less than the slope at Point A, which is less than the slope at Point Z. The increase in return by moving from Point Z to Point A is the same as the increase in return by moving from Point A to Point D. It can be seen that the additional risk in moving from Point A to Point D is 3 to 4 times more than the additional risk in moving from Point Z to Point A. Thus, investors obtain decreasing increases in returns as they assume more risk.",
+    "sectionPath": "Learning Outcomes > 10.2. Minimum-Variance Portfolios > 10.2.3. Efficient Frontier of Risky Assets",
+    "chunkIndex": 168,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the selection of an optimal portfolio, given an investor’s utility (or risk aversion) and the capital allocation line\nUntil now, we have only considered risky assets in which the return is risky or uncertain. Most investors, however, have access to a risk-free asset, most notably from securities issued by the government. The addition of a risk-free asset makes the investment opportunity set much richer than the investment opportunity set consisting only of risky assets.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 169,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "By definition, a risk-free asset has zero risk so it must lie on the y-axis in a mean-variance graph. A risk-free asset with a return of Rf is plotted in Exhibit 20. This asset can now be combined with a portfolio of risky assets. The combination of a risk-free asset with a portfolio of risky assets is a straight line, such as in Section 6 (see  Exhibit 9). Unlike in Section 6, however, we have many risky portfolios to choose from instead of a single risky portfolio.\n\n[Figure: Exhibit 20: Optimal Risky Portfolio]\n [Figure: Portfolio standard deviation on x-axis with respect to portfolio expected return on y-axis. Two rising lines from y = R sub f labeled CAL of P and CAL of A and a curve intersecting them gives efficient frontier of risky assets.   ]",
+    "sectionPath": "Learning Outcome > 11.1. Capital Allocation Line and Optimal Risky Portfolio",
+    "chunkIndex": 170,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "d CAL of P and CAL of A and a curve intersecting them gives efficient frontier of risky assets.   ]\n\nExpand / Collapse Extended DescriptionPortfolio standard deviation on x-axis with respect to portfolio expected return on y-axis. Two rising lines from y = R sub f labeled CAL of P and CAL of A and a curve intersecting them gives efficient frontier of risky assets. CAL of P is above the CAL of A. A curve starts above the x-axis, rises toward y-axis intersects the CAL of A at A and CAL of P at P and then moves toward right intersecting point X between the lines. All portfolios on the efficient frontier are candidates for being combined with the risk-free asset. Two combinations are shown in Exhibit 20: one between the risk-free asset and efficient Portfolio A and the other between the risk-free asset and efficient Portfolio P. Comparing capital allocation line A and capital allocation line P reveals that there is a point on CAL(P) with a higher return and same risk for each point on CAL(A). In other words, the portfolios on CAL(P) dominate the portfolios on CAL(A). Therefore, an investor will choose CAL(P) over CAL(A). We would like to move further northwest to achieve even better portfolios. None of those portfolios, however, is attainable because they are above the efficient frontier.",
+    "sectionPath": "Learning Outcome > 11.1. Capital Allocation Line and Optimal Risky Portfolio",
+    "chunkIndex": 171,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ios. None of those portfolios, however, is attainable because they are above the efficient frontier.\n\nWhat about other points on the efficient frontier? For example, Point X is on the efficient frontier and has the highest return of all risky portfolios for its risk. However, Point Y on CAL(P), achievable by leveraging Portfolio P as seen in Section 6, lies above Point X and has the same risk but higher return. In the same way, we can observe that not only does CAL(P) dominate CAL(A) but it also dominates the Markowitz efficient frontier of risky assets.",
+    "sectionPath": "Learning Outcome > 11.1. Capital Allocation Line and Optimal Risky Portfolio",
+    "chunkIndex": 172,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "does CAL(P) dominate CAL(A) but it also dominates the Markowitz efficient frontier of risky assets.\n\nCAL(P) is the optimal capital allocation line and Portfolio P is the optimal risky portfolio. Thus, with the addition of the risk-free asset, we are able to narrow our selection of risky portfolios to a single optimal risky portfolio, P, which is at the tangent of CAL(P) and the efficient frontier of risky assets.",
+    "sectionPath": "Learning Outcome > 11.1. Capital Allocation Line and Optimal Risky Portfolio",
+    "chunkIndex": 173,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The two-fund separation theorem states that all investors regardless of taste, risk preferences, and initial wealth will hold a combination of two portfolios or funds: a risk-free asset and an optimal portfolio of risky assets.6\n\nThe separation theorem allows us to divide an investor’s investment problem into two distinct steps: the investment decision and the financing decision. In the first step, as in the previous analysis, the investor identifies the optimal risky portfolio. The optimal risky portfolio is selected from numerous risky portfolios without considering the investor’s preferences. The investment decision at this step is based on the optimal risky portfolio’s (a single portfolio) return, risk, and correlations.",
+    "sectionPath": "Learning Outcome > 11.2. The Two-Fund Separation Theorem",
+    "chunkIndex": 174,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "step is based on the optimal risky portfolio’s (a single portfolio) return, risk, and correlations.\n\nThe capital allocation line connects the optimal risky portfolio and the risk-free asset. All optimal investor portfolios must be on this line. Each investor’s optimal portfolio on the CAL(P) is determined in the second step. Considering each individual investor’s risk preference, using indifference curves, determines the investor’s allocation to the risk-free asset (lending) and to the optimal risky portfolio. Portfolios beyond the optimal risky portfolio are obtained by borrowing at the risk-free rate (i.e., buying on margin). Therefore, the individual investor’s risk preference determines the amount of financing (i.e., lending to the government instead of investing in the optimal risky portfolio or borrowing to purchase additional amounts of the optimal risky portfolio).",
+    "sectionPath": "Learning Outcome > 11.2. The Two-Fund Separation Theorem",
+    "chunkIndex": 175,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "optimal risky portfolio or borrowing to purchase additional amounts of the optimal risky portfolio).\n\n[Figure: Example 7]\nChoosing the Right PortfolioIn Exhibit 21, the risk and return of the points marked are as follows:\n\n| Point | Return (%) | Risk (%) | Point (%) | Return (%) | Risk (%) |\n| --- | --- | --- | --- | --- | --- |\n| A | 15 | 10 | B | 11 | 10 |\n| C | 15 | 30 | D | 25 | 30 |\n| F | 4 | 0 | G (gold) | 10 | 30 |\n| P | 16 | 17 |  |  |  |\n\n[Figure: Exhibit 21]\n [Figure: Standard deviation on x-axis with respect to expected return on y-axis. A line Optimal CAL rises from F on the y-axis and is intersected by the curve at point P. ]",
+    "sectionPath": "Learning Outcome > 11.2. The Two-Fund Separation Theorem",
+    "chunkIndex": 176,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "y-axis. A line Optimal CAL rises from F on the y-axis and is intersected by the curve at point P. ]\n\nExpand / Collapse Extended DescriptionStandard deviation on x-axis with respect to expected return on y-axis. Standard deviation from 0% to 40% with an increment of 10% and expected return from 0% to 25% with an increment of 5%. A line Optimal CAL passes through F (0, 4), B (10, 11), P, (20, 16) and D (30, 24). A curve falls from point P to point G (30, 9). Curve above point P is labeled stocks and below point P is labeled gold. Point A outside is marked at (10, 15) and point C at (30, 15).Answer the following questions with reference to the points plotted on Exhibit 21 and explain your answers. The investor is choosing one portfolio based on the graph.",
+    "sectionPath": "Learning Outcome > 11.2. The Two-Fund Separation Theorem",
+    "chunkIndex": 177,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "d on Exhibit 21 and explain your answers. The investor is choosing one portfolio based on the graph.\n\n• Which of the above points is not achievable?\n\nSolution:\n\nPortfolio A is not attainable because it lies outside the feasible set and not on the capital allocation line.\n\n• Which of these portfolios will not be chosen by a rational, risk-averse investor?\n\nSolution:\n\nPortfolios G and C will not be chosen because D provides higher return for the same risk. G and C are the only investable points that do not lie on the capital allocation line.\n\n• Which of these portfolios is most suitable for a risk-neutral investor?\n\nSolution:\n\nPortfolio D is most suitable because a risk-neutral investor cares only about return and portfolio D provides the highest return. A = 0 in the utility formula.",
+    "sectionPath": "Learning Outcome > 11.2. The Two-Fund Separation Theorem",
+    "chunkIndex": 178,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "r cares only about return and portfolio D provides the highest return. A = 0 in the utility formula.\n\n• Gold is on the inefficient part of the feasible set. Nonetheless, gold is owned by many rational investors as part of a larger portfolio. Why?\n\nSolution:\n\nGold may be owned as part of a portfolio (not as the portfolio) because gold has low or negative correlation with many risky assets, such as stocks. Being part of a portfolio can thus reduce overall risk even though its standalone risk is high and return is low. Note that gold’s price is not stable—its return is very risky (30 percent). Even risk seekers will choose D over G, which has the same risk but higher return.\n\n• What is the utility of an investor at point P with a risk aversion coefficient of 3?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 11.2. The Two-Fund Separation Theorem",
+    "chunkIndex": 179,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": ".\n\n• What is the utility of an investor at point P with a risk aversion coefficient of 3?\n\nSolution:\n\nU = E(r) − 0.5Aσ2 = 0.16 − 0.5 × 3 × 0.0289 = 0.1167 = 11.67%.",
+    "sectionPath": "Learning Outcome > 11.2. The Two-Fund Separation Theorem",
+    "chunkIndex": 180,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the selection of an optimal portfolio, given an investor’s utility (or risk aversion) and the capital allocation line\nThe CAL(P) in Exhibit 22 contains the best possible portfolios available to investors. Each of those portfolios is a linear combination of the risk-free asset and the optimal risky portfolio. Among the available portfolios, the selection of each investor’s optimal portfolio depends on the risk preferences of an investor. In Sections 4–6, we discussed that the individual investor’s risk preferences are incorporated into their indifference curves. These can be used to select the optimal portfolio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 181,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "are incorporated into their indifference curves. These can be used to select the optimal portfolio.\n\nExhibit 22 shows an indifference curve that is tangent to the capital allocation line, CAL(P). Indifference curves with higher utility than this one lie above the capital allocation line, so their portfolios are not achievable. Indifference curves that lie below this one are not preferred because they have lower utility. Thus, the optimal portfolio for the investor with this indifference curve is portfolio C on CAL(P), which is tangent to the indifference curve.\n\n[Figure: Exhibit 22: Optimal Investor Portfolio]\n [Figure: Standard deviation on x-axis with respect to expected return on y-axis. CAL line is tangential to indifference convex curve at point C and concave curve at point P. ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 182,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "xis. CAL line is tangential to indifference convex curve at point C and concave curve at point P. ]\n\nExpand / Collapse Extended DescriptionStandard deviation on x-axis with respect to expected return on y-axis. CAL line is tangential to indifference convex curve at point C and concave curve at point P. A rising line CAL of P from y = R sub f is tangential to indifference curve at point C which is the optimum investor portfolio. Another curve, efficient frontier of risky assets, is concave in shape and tangential to CAL of P at point P, labeled optimal risky portfolio. \n[Figure: Example 8]\nComprehensive Example on Portfolio SelectionThis comprehensive example reviews many concepts learned in this reading. The example begins with simple information about available assets and builds an optimal investor portfolio for the Lohrmanns.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 183,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "imple information about available assets and builds an optimal investor portfolio for the Lohrmanns.\n\nSuppose the Lohrmanns can invest in only two risky assets, A and B. The expected return and standard deviation for asset A are 20 percent and 50 percent, and the expected return and standard deviation for asset B are 15 percent and 33 percent. The two assets have zero correlation with one another.\n\n• Calculate portfolio expected return and portfolio risk (standard deviation) if an investor invests 10 percent in A and the remaining 90 percent in B.\n\nSolution:\n\nThe subscript “rp” means risky portfolio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 184,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ercent in A and the remaining 90 percent in B.\n\nSolution:\n\nThe subscript “rp” means risky portfolio.\n\n $[(R_r p=[0.10 × 20 %]+[(1 − 0.10) × 15 %]=0.155=15.50%); (σ_r p=sqrt(w_A^2 σ_A^2 + w_B^2 σ_B^2 + 2 w_A w_B ρ_A B σ_A σ_B)); (=sqrt((0.10^2 × 0.50^2) + (0.90^2 × 0.33^2) + (2 × 0.10 × 0.90 × 0.0 × 0.50 × 0.33))); (=0.3012=30.12%)]$ \n\nNote that the correlation coefficient is 0, so the last term for standard deviation is zero.\n\n• Generalize the above calculations for portfolio return and risk by assuming an investment of wA in Asset A and an investment of (1 − wA) in Asset B. \n\nSolution:\n\n $[(R_r p=w_A×20%+(1 − w_A)×15%=0.05w_A+0.15); (σ_r p=sqrt(w_A^2 × 0.5^2 + (1 − w_A)^2 × 0.33^2)=sqrt(0.25 w_A^2 + 0.1089 (1 − 2 w_A + w_A^2))); (=sqrt(0.3589 w_A^2 − 0.2178 w_A + 0.1089))]$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 185,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "33^2)=sqrt(0.25 w_A^2 + 0.1089 (1 − 2 w_A + w_A^2))); (=sqrt(0.3589 w_A^2 − 0.2178 w_A + 0.1089))]$\n\nThe investment opportunity set can be constructed by using different weights in the expressions for E(Rrp) and σrp in Part 1 of this example. Exhibit 23 shows the combination of Assets A and B.\n\n[Figure: Exhibit 23]\n [Figure: Portfolio standard deviation from 0% to 60% with an increment of 10% on x-axis and expected portfolio return from 0% to 25% with an increment of 5% on y-axis. A curve passes through point B, (33, 15),(27, 17), (40, 18.50) and ends at A, (50, 20).  ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 186,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "y-axis. A curve passes through point B, (33, 15),(27, 17), (40, 18.50) and ends at A, (50, 20).  ]\n\n• Now introduce a risk-free asset with a return of 3 percent. Write an equation for the capital allocation line in terms of wA that will connect the risk-free asset to the portfolio of risky assets. (Hint: use the equation in Section 6 and substitute the expressions for a risky portfolio’s risk and return from Part 2 above). \n\nSolution:\n\nThe equation of the line connecting the risk-free asset to the portfolio of risky assets is given below (see Section 6), where the subscript “rp” refers to the risky portfolio instead of “i,” and the subscript “p” refers to the new portfolio of two risky assets and one risk-free asset.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 187,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "“i,” and the subscript “p” refers to the new portfolio of two risky assets and one risk-free asset.\n\n $[(E(R_p)=R_f+(E (R_i) − R_f)/(σ_i)σ_p,); (Rewritten as); (E(R_p)=R_f+(E (R_r p) − R_f)/(σ_r p)σ_p); (=0.03+(0.05 w_A + 0.15 − 0.03)/(sqrt(0.3589 w_A^2 − 0.2178 w_A + 0.1089))σ_p); (=0.03+(0.05 w_A + 0.12)/(sqrt(0.3589 w_A^2 − 0.2178 w_A + 0.1089))σ_p)]$ \n\nThe capital allocation line is the line that has the maximum slope because it is tangent to the curve formed by portfolios of the two risky assets. Exhibit 24 shows the capital allocation line based on a risk-free asset added to the group of assets.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 188,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "xhibit 24 shows the capital allocation line based on a risk-free asset added to the group of assets.\n\n[Figure: Exhibit 24]\n [Figure: Standard deviation from 0% to 60% with increment of 10% on x-axis and portfolio return from 0% to 25% with increment of 5% on y-axis. Curve passes through point B, (33, 15), (27, 17), ends at A, (50, 20). Capital allocation line intersects (27, 17). ] \n\nExpand / Collapse Extended DescriptionPortfolio standard deviation from 0% to 60% with increment of 10% on x-axis and expected portfolio return from 0% to 25% with increment of 5% on y-axis. Curve passes through point B, (33, 15), (27, 17), ends at A, (50, 20). Capital allocation line intersects (27, 17).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 189,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ough point B, (33, 15), (27, 17), ends at A, (50, 20). Capital allocation line intersects (27, 17).\n\n• The slope of the capital allocation line is maximized when the weight in Asset A is 38.20 percent.7 What is the equation for the capital allocation line using wA of 38.20 percent?\n\nSolution:\n\nBy substituting 38.20 percent for wA in the equation in Part 3, we get E(Rp) = 0.03 + 0.4978σp as the capital allocation line.\n\n• Having created the capital allocation line, we turn to the Lohrmanns. What is the standard deviation of a portfolio that gives a 20 percent return and is on the capital allocation line? How does this portfolio compare with asset A? \n\nSolution:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 190,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "urn and is on the capital allocation line? How does this portfolio compare with asset A? \n\nSolution:\n\nSolve the equation for the capital allocation line to get the standard deviation: 0.20 = 0.03 + 0.4978σp. σp = 34.2%. The portfolio with a 20 percent return has the same return as Asset A but a lower standard deviation, 34.2 percent instead of 50.0 percent.\n\n• What is the risk of portfolios with returns of 3 percent, 9 percent, 15 percent, and 20 percent? \n\nSolution:\n\nYou can find the risk of the portfolio using the equation for the capital allocation line: E(Rp) = 0.03 + 0.4978σp.\n\nFor a portfolio with a return of 15 percent, write 0.15 = 0.03 + 0.4978σp. Solving for σp gives 24.1 percent. You can similarly calculate risks of other portfolios with the given returns.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 191,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "σp gives 24.1 percent. You can similarly calculate risks of other portfolios with the given returns.\n\nThe risk of the portfolio for a return of 3 percent is 0.0 percent, for a return of 9 percent is 12.1 percent, for a return of 15 percent is 24.1 percent, and for a return of 20 percent is 34.2 percent. The points are plotted in Exhibit 25.\n\n[Figure: Exhibit 25]\n [Figure: Standard deviation with respect to return. A curve passes through point B, (33, 15), (27, 17), (40, 18.50) and ends at A, (50, 20).  A capital allocation line from (0,3), passes through (11, 9), (25, 15), intersects (27, 17) and ends at (35, 20). ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 192,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "tion line from (0,3), passes through (11, 9), (25, 15), intersects (27, 17) and ends at (35, 20). ]\n\nExpand / Collapse Extended DescriptionPortfolio standard deviation from 0% to 50% with 10% increments on x-axis and expected portolio return from 0% to 25% with 5% increments on y-axis. A curve passes through point B, (33, 15), (27, 17), (40, 18.50) and ends at A, (50, 20). A capital allocation line from (0,3), passes through (11, 9), (25, 15), intersects (27, 17) and ends at (35, 20). \n\n• What is the utility that the Lohrmanns derive from a portfolio with a return of 3 percent, 9 percent, 15 percent, and 20 percent? The risk aversion coefficient for the Lohrmanns is 2.5. \n\nSolution:\n\nTo find the utility, use the utility formula with a risk aversion coefficient of 2.5:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 193,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": ". \n\nSolution:\n\nTo find the utility, use the utility formula with a risk aversion coefficient of 2.5:\n\n $[(Utility=E(R_p)−0.5×2.5σ_p^2); (Utility(3 %)=0.0300); (Utility(9 %)=0.09−0.5×2.5×0.121^2=+0.0717); (Utility(15 %)=0.15−0.5×2.5×0.241^2=+0.0774); (Utility(20 %)=0.20−0.5×2.5×0.341^2=+0.0546)]$ \n\nBased on the above information, the Lohrmanns choose a portfolio with a return of 15 percent and a standard deviation of 24.1 percent because it has the highest utility: 0.0774. Finally, Exhibit 26 shows the indifference curve that is tangent to the capital allocation line to generate Lohrmanns’ optimal investor portfolio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 194,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ve that is tangent to the capital allocation line to generate Lohrmanns’ optimal investor portfolio.\n\n[Figure: Exhibit 26]\n [Figure: Standard deviation from 0% to 50% with an increment of 10% with respect to portfolio return from 0% to 20% with an increment of 5%. The intersection of Lohrmanns' utility curve with capital allocation line is labeled, Lohrmanns' optimal portfolio.   ]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 195,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "Lohrmanns' utility curve with capital allocation line is labeled, Lohrmanns' optimal portfolio.   ]\n\nExpand / Collapse Extended DescriptionPortfolio standard deviation from 0% to 50% with an increment of 10% with respect to expected portfolio return from 0% to 20% with an increment of 5%. A curve passes through point B, (33, 15), (27, 17), (40, 18.50) and ends at A, (50, 20). Capital allocation line from (0,3), passes through (11, 9), (25, 15), intersects (27, 17) and ends at (35, 20). A convex shaped curve, Lohrmanns' utility curve, intersects the capital allocation line at point (25, 15) labeled, Lohrmanns' optimal portfolio.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 196,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "The location of an optimal investor portfolio depends on the investor’s risk preferences. A highly risk-averse investor may invest a large proportion, even 100 percent, of his/her assets in the risk-free asset. The optimal portfolio in this investor’s case will be located close to the y-axis. A less risk-averse investor, however, may invest a large portion of his/her wealth in the optimal risky asset. The optimal portfolio in this investor’s case will lie closer to Point P in Exhibit 22.",
+    "sectionPath": "Learning Outcome > 12.1. Investor Preferences and Optimal Portfolios",
+    "chunkIndex": 197,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "risky asset. The optimal portfolio in this investor’s case will lie closer to Point P in Exhibit 22.\n\nSome less risk-averse investors (i.e., with a high risk tolerance) may wish to accept even more risk because of the chance of higher return. Such an investor may borrow money to invest more in the risky portfolio. If the investor borrows 25 percent of his wealth, he/she can invest 125 percent in the optimal risky portfolio. The optimal investor portfolio for such an investor will lie to the right of Point P on the capital allocation line.",
+    "sectionPath": "Learning Outcome > 12.1. Investor Preferences and Optimal Portfolios",
+    "chunkIndex": 198,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "stor portfolio for such an investor will lie to the right of Point P on the capital allocation line.\n\nThus, moving from the risk-free asset along the capital allocation line, we encounter investors who are willing to accept more risk. At Point P, the investor is 100 percent invested in the optimal risky portfolio. Beyond Point P, the investor accepts even more risk by borrowing money and investing in the optimal risky portfolio.",
+    "sectionPath": "Learning Outcome > 12.1. Investor Preferences and Optimal Portfolios",
+    "chunkIndex": 199,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "the investor accepts even more risk by borrowing money and investing in the optimal risky portfolio.\n\nNote that we are able to accommodate all types of investors with just two portfolios: the risk-free asset and the optimal risky portfolio. Exhibit 22 is also an illustration of the two-fund separation theorem. Portfolio P is the optimal risky portfolio that is selected without regard to investor preferences. The optimal investor portfolio is selected on the capital allocation line by overlaying the indifference curves that incorporate investor preferences.",
+    "sectionPath": "Learning Outcome > 12.1. Investor Preferences and Optimal Portfolios",
+    "chunkIndex": 200,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "This reading provides a description and computation of investment characteristics, such as risk and return, that investors use in evaluating assets for investment. This was followed by sections about portfolio construction, selection of an optimal risky portfolio, and an understanding of risk aversion and indifference curves. Finally, the tangency point of the indifference curves with the capital allocation line allows identification of the optimal investor portfolio. Key concepts covered in the reading include the following:\n\n• Holding period return is most appropriate for a single, predefined holding period.\n\n• Multiperiod returns can be aggregated in many ways. Each return computation has special applications for evaluating investments.",
+    "sectionPath": "Summary",
+    "chunkIndex": 201,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ggregated in many ways. Each return computation has special applications for evaluating investments.\n\n• Risk-averse investors make investment decisions based on the risk–return trade-off, maximizing return for the same risk, and minimizing risk for the same return. They may be concerned, however, by deviations from a normal return distribution and from assumptions of financial markets’ operational efficiency.\n\n• Investors are risk averse, and historical data confirm that financial markets price assets for risk-averse investors.",
+    "sectionPath": "Summary",
+    "chunkIndex": 202,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "k averse, and historical data confirm that financial markets price assets for risk-averse investors.\n\n• The risk of a two-asset portfolio is dependent on the proportions of each asset, their standard deviations and the correlation (or covariance) between the assets’ returns. As the number of assets in a portfolio increases, the correlation among asset risks becomes a more important determinant of portfolio risk.\n\n• Combining assets with low correlations reduces portfolio risk.",
+    "sectionPath": "Summary",
+    "chunkIndex": 203,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "ant determinant of portfolio risk.\n\n• Combining assets with low correlations reduces portfolio risk.\n\n• The two-fund separation theorem allows us to separate decision making into two steps. In the first step, the optimal risky portfolio and the capital allocation line are identified, which are the same for all investors. In the second step, investor risk preferences enable us to find a unique optimal investor portfolio for each investor.\n\n• The addition of a risk-free asset creates portfolios that are dominant to portfolios of risky assets in all cases except for the optimal risky portfolio.",
+    "sectionPath": "Summary",
+    "chunkIndex": 204,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  },
+  {
+    "text": "that are dominant to portfolios of risky assets in all cases except for the optimal risky portfolio.\n\nBy successfully understanding the content of this reading, you should be comfortable calculating an investor’s optimal portfolio given the investor’s risk preferences and universe of investable assets available.",
+    "sectionPath": "Summary",
+    "chunkIndex": 205,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0159",
+    "module_name": "Portfolio Risk and Return: Part I"
+  }
+]

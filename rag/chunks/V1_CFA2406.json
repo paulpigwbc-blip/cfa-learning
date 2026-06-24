@@ -1,0 +1,704 @@
+[
+  {
+    "text": "Hypothesis testing is covered extensively in the pre-read. This learning module builds on that coverage and assumes a functional understanding of the topic gained there or elsewhere.\n\nLesson 1 summaries the hypothesis testing process by exemplifying its use in finance and investment management. Lesson 2 brings forward the impact of errors in the hypothesis testing process. Lesson 3 introduces nonparametric tests and their applications in investment management.\n\n[Figure: Learning Module Overview]\n\n• The steps in testing a hypothesis are as follows:\n\n• State the hypotheses.\n\n• Identify the appropriate test statistic and its probability distribution.\n\n• Specify the significance level.\n\n• State the decision rule.\n\n• Collect the data and calculate the test statistic.\n\n• Make a decision.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "• State the decision rule.\n\n• Collect the data and calculate the test statistic.\n\n• Make a decision.\n\n• A test statistic is a quantity, calculated using a sample, whose value is the basis for deciding whether to reject or not reject the null hypothesis. We compare the computed value of the test statistic to a critical value for the same test statistic to determine whether to reject or not reject the null hypothesis.\n\n• In reaching a statistical decision, two possible errors can be made: reject a true null hypothesis (a Type I error, or false positive), or fail to reject a false null hypothesis (a Type II error, or false negative).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "or false positive), or fail to reject a false null hypothesis (a Type II error, or false negative).\n\n• The level of significance of a test is the probability of a Type I error when conducting a hypothesis test. The standard approach to hypothesis testing involves specifying a level of significance (i.e., the probability of a Type I error). The complement of the level of significance is the confidence level.\n\n• For hypothesis tests concerning the population mean of a normally distributed population with an unknown variance, the theoretically correct test statistic is the t-statistic.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "ed population with an unknown variance, the theoretically correct test statistic is the t-statistic.\n\n• To test whether the observed difference between two means is statistically significant, the analyst must first decide whether the samples are independent or dependent (related). If the samples are independent, a test concerning differences between means is employed. If the samples are dependent, a test of mean differences (paired comparisons test) is employed.\n\n• To determine whether the difference between two population means from normally distributed populations with unknown but equal variances, the appropriate test is a t-test based on pooling the observations of the two samples to estimate the common but unknown variance. This test is based on an assumption of independent samples.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "stimate the common but unknown variance. This test is based on an assumption of independent samples.\n\n• In tests concerning two means based on two samples that are not independent, the data are often arranged in paired observations and a test of mean differences (a paired comparisons test) is conducted. When the samples are from normally distributed populations with unknown variances, the appropriate test statistic is t-distributed.\n\n• In tests concerning the variance of a single normally distributed population, the test statistic is chi-square with n − 1 degrees of freedom, where n is sample size.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "population, the test statistic is chi-square with n − 1 degrees of freedom, where n is sample size.\n\n• For tests concerning differences between the variances of two normally distributed populations based on two random, independent samples, the appropriate test statistic is based on an F-test (the ratio of the sample variances). The degrees of freedom for this F-test are n1 − 1 and n2 − 1, where n1 corresponds to the number of observations in the calculation of the numerator, and n2 is the number of observations in the calculation of the denominator of the F-statistic.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "ator, and n2 is the number of observations in the calculation of the denominator of the F-statistic.\n\n• A parametric test is a hypothesis test concerning a population parameter, or a hypothesis test based on specific distributional assumptions. In contrast, a nonparametric test either is not concerned with a parameter or makes minimal assumptions about the population from which the sample was taken.\n\n• A nonparametric test is primarily used when data do not meet distributional assumptions, when there are outliers, when data are given in ranks, or when the hypothesis we are addressing does not concern a parameter.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain hypothesis testing and its components, including statistical significance, Type I and Type II errors, and the power of a test\nWe use hypothesis testing to make decisions using data. Hypothesis testing is part of statistical inference, the process of making judgments about a larger group (a population) based on a smaller group of observations (a sample).\n\nIn hypothesis testing, we test to determine whether a sample statistic is likely to come from a population with the hypothesized value of the population parameter.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "atistic is likely to come from a population with the hypothesized value of the population parameter.\n\nThe concepts and tools of hypothesis testing provide an objective means to gauge whether the available evidence supports the hypothesis. After applying a statistical test, we should have a clearer idea of the probability that a hypothesis is true or not, although our conclusion always stops short of certainty.\n\nThe main focus of this lesson is on the framework of hypothesis testing and tests concerning mean and variance, two measures frequently used in investments.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "Hypothesis testing is part of the branch of statistics known as statistical inference. In statistical inference, there is estimation and hypothesis testing. Estimation involves point estimates and interval estimates. Consider a sample mean, which is a point estimate, that we can use to form a confidence interval. In hypothesis testing, the focus is examining how a sample statistic informs us about a population parameter. A hypothesis is a statement about one or more populations that we test using sample statistics.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing",
+    "chunkIndex": 9,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "ter. A hypothesis is a statement about one or more populations that we test using sample statistics.\n\nThe process of hypothesis testing begins with the formulation of a theory to organize and explain observations. We judge the correctness of the theory by its ability to make accurate predictions—for example, to predict the results of new observations. If the predictions are correct, we continue to maintain the theory as a possibly correct explanation of our observations. Risk plays a role in the outcomes of observations in finance, so we can only try to make unbiased, probability-based judgments about whether the new data support the predictions. Statistical hypothesis testing fills that key role of testing hypotheses when there is uncertainty. When an analyst correctly formulates the question into a testable hypothesis and carries out a test of hypotheses, the use of well-established scientific methods supports the conclusions and decisions made on the basis of this test.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing",
+    "chunkIndex": 10,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "stablished scientific methods supports the conclusions and decisions made on the basis of this test.\n\nWe organize this introduction to hypothesis testing around the six steps presented in Exhibit 1, which illustrate the standard approach to hypothesis testing.\n\n[Figure: Exhibit 1: The Process of Hypothesis Testing]\n [Figure: A six step process of hypothesis testing. Step one is to state the hypotheses, followed by identifying the test statistic, specify the significance level, state the decision rule, collect data and calculate the test statistic, and make a decision.]",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing",
+    "chunkIndex": 11,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "For each hypothesis test, we always state two hypotheses: the null hypothesis (or null), designated H0, and the alternative hypothesis, designated Ha. The null hypothesis is a statement concerning a population parameter or parameters considered to be true unless the sample we use to conduct the hypothesis test gives convincing evidence that the null hypothesis is false. In fact, the null hypothesis is what we want to reject. If there is sufficient evidence to indicate that the null hypothesis is not true, we reject it in favor of the alternative hypothesis.\n\nImportantly, the null and alternative hypotheses are stated in terms of population parameters, and we use sample statistics to test these hypotheses.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.1. Stating the Hypotheses",
+    "chunkIndex": 12,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "are stated in terms of population parameters, and we use sample statistics to test these hypotheses.\n\nSecond, the null and alternative hypotheses must be mutually exclusive and collectively exhaustive; in other words, all possible values are contained in either the null or the alternative hypothesis.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.1. Stating the Hypotheses",
+    "chunkIndex": 13,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "A test statistic is a value calculated on the basis of a sample that, when used in conjunction with a decision rule, is the basis for deciding whether to reject the null hypothesis.\n\nThe focal point of our statistical decision is the value of the test statistic. The test statistic that we use depends on what we are testing.\n\nFollowing the identification of the appropriate test statistic, we must be concerned with the distribution of the test statistic. We show examples of test statistics, and their corresponding distributions, in Exhibit 2.\n\n[Figure: Exhibit 2: Test Statistics and Their Distribution]",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.2. Identify the Appropriate Test Statistic and Distribution",
+    "chunkIndex": 14,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "responding distributions, in Exhibit 2.\n\n[Figure: Exhibit 2: Test Statistics and Their Distribution]\n\n| What We Want to Test | Test Statistic | Probability Distribution of the Statistic | Degrees of Freedom |\n| --- | --- | --- | --- |\n| Test of a single mean | $t = (Xbar − μ_0)/((s)/(sqrt(n)))$ | t-distributed | n − 1 |\n| Test of the difference in means | $t = ((Xbar_d 1 − Xbar_d 2) − (μ_d 1 − μ_d 2))/(sqrt((s_p^2)/(n_d 1) + (s_p^2)/(n_d 2)))$ | t-distributed | n 1 + n 2 − 2 |\n| Test of the mean of differences | $t = (dbar − μ_d 0)/(s_dbar)$ | t-distributed | n − 1 |\n| Test of a single variance | $χ^2 = (( n − 1 ) s^2)/(σ_0^2)$ | Chi-square distributed | n − 1 |\n| Test of the difference in variances | $F = (s_B e f o r e^2)/(s_A f t e r^2)$ | F-distributed | n 1 − 1, n 2 − 1 |\n| Test of a correlation | $t = (r sqrt(n − 2))/(sqrt(1 − r^2))$ | t-Distributed | n − 2 |\n| Test of independence (categorical data) | $χ^2 = ∑_i = 1^m ((O_i j − E_i j )^2))/(E_i j)$ | Chi-square distributed | (r − 1)(c − 1) |\nNote: μ0, μd0, and  $σ_0^2$  denote hypothesized values of the mean, mean difference, and variance, respectively. The  $xbar$ ,  $dbar$ , s2 , s, and r denote for a sample the mean, mean of the differences, variance, standard deviation, and correlation, respectively, with subscripts indicating the sample, if appropriate. The sample size is indicated as n, and the subscript indicates the sample, if appropriate. Oij and Eij are observed and expected frequencies, respectively, with r indicating the number of rows and c indicating the number of columns in the contingency table.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.2. Identify the Appropriate Test Statistic and Distribution",
+    "chunkIndex": 15,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "The level of significance reflects how much sample evidence we require to reject the null hypothesis. The required standard of proof can change according to the nature of the hypotheses and the seriousness of the consequences of making a mistake.\n\nThere are four possible outcomes when we test a null hypothesis, as shown in Exhibit 3. A Type I error is a false positive (reject when the null is true), whereas a Type II error is a false negative (fail to reject when the null is false).\n\n[Figure: Exhibit 3: Correct and Incorrect Decisions in Hypothesis Testing]",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.3. Specify the Level of Significance",
+    "chunkIndex": 16,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "when the null is false).\n\n[Figure: Exhibit 3: Correct and Incorrect Decisions in Hypothesis Testing]\n\n| Decision | H 0 True | H 0 False |\n| --- | --- | --- |\n| Fail to reject H 0 | Correct decision: | Type II error: |\n| Do not reject a true null hypothesis. | Fail to reject a false null hypothesis. |\n|  | False negative |\n| Reject H 0 | Type I error: | Correct decision: |\n| Reject a true null hypothesis. | Reject a false null hypothesis. |\n| False positive |  |\nWhen we make a decision in a hypothesis test, we run the risk of making either a Type I or a Type II error. As shown in Exhibit 3, these errors are mutually exclusive: If we mistakenly reject the true null, we can only be making a Type I error; if we mistakenly fail to reject the false null, we can only be making a Type II error.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.3. Specify the Level of Significance",
+    "chunkIndex": 17,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "Type I error; if we mistakenly fail to reject the false null, we can only be making a Type II error.\n\nThe probability of a Type I error is denoted by the lowercase Greek letter alpha, α. This probability is also known as the level of significance of the test, and its complement, (1 − α), is the confidence level. For example, a level of significance of 5 percent for a test means that there is a 5 percent probability of rejecting a true null hypothesis and corresponds to the 95 percent confidence level.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.3. Specify the Level of Significance",
+    "chunkIndex": 18,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "probability of rejecting a true null hypothesis and corresponds to the 95 percent confidence level.\n\nControlling the probabilities of the two types of errors involves a trade-off. All else equal, if we decrease the probability of a Type I error by specifying a smaller significance level (say, 1 percent rather than 5 percent), we increase the probability of making a Type II error because we will reject the null less frequently, including when it is false. Both Type I and Type II errors are risks of being wrong. Whether to accept more of one type versus the other depends on the consequences of the errors, such as costs. This trade-off weighs the impact of errors we are willing to accept and if so, at what cost. The only way to reduce the probabilities of both types of errors simultaneously is to increase the sample size, n.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.3. Specify the Level of Significance",
+    "chunkIndex": 19,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "o reduce the probabilities of both types of errors simultaneously is to increase the sample size, n.\n\nWhereas the significance level of a test is the probability of incorrectly rejecting the true null, the power of a test is the probability of correctly rejecting the null—that is, the probability of rejecting the null when it is false. The power of a test is, in fact, the complement of the Type II error. The probability of a Type II error is often denoted by the lowercase Greek letter beta, β. We can classify the different probabilities in Exhibit 4 to reflect the notation that is often used.\n\n[Figure: Exhibit 4: Probabilities Associated with Hypothesis Testing Decisions]\n\n| Decision | H 0 True | H 0 False |\n| --- | --- | --- |\n| Fail to reject H 0 | 1 − α | β |\n| Reject H 0 | α | 1 − β |",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.3. Specify the Level of Significance",
+    "chunkIndex": 20,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "The fourth step in hypothesis testing is stating the decision rule: When do we reject the null hypothesis, and when do we not? The action we take is based on comparing the calculated sample test statistic with a specified value or values, which are referred to as critical values.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.4. State the Decision Rule",
+    "chunkIndex": 21,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "ed sample test statistic with a specified value or values, which are referred to as critical values.\n\nThe critical value or values we choose are based on the level of significance and the probability distribution associated with the test statistic. If we find that the calculated value of the test statistic is more extreme than the critical value or values, then we reject the null hypothesis; we say the result is statistically significant. Otherwise, we fail to reject the null hypothesis; there is not sufficient evidence to reject the null hypothesis. Recall that the smallest level of significance at which the null hypothesis can be rejected is the p-value, the area in the probability distribution outside the calculated test statistic.\n\n[Figure: Question Set]",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.4. State the Decision Rule",
+    "chunkIndex": 22,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "area in the probability distribution outside the calculated test statistic.\n\n[Figure: Question Set]\n\n• Willco is a manufacturer in a mature cyclical industry. During the most recent industry cycle, its net income averaged USD30 million per year with a standard deviation of USD10 million (n = 6 observations). Management claims that Willco’s performance during the most recent cycle results from new approaches and that Willco’s profitability will exceed the average of USD24 million per year observed in prior cycles.\n\n• With μ as the population value of mean annual net income, formulate null and alternative hypotheses consistent with testing Willco management’s claim.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.4. State the Decision Rule",
+    "chunkIndex": 23,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "income, formulate null and alternative hypotheses consistent with testing Willco management’s claim.\n\n• Assuming that Willco’s net income is at least approximately normally distributed, identify the appropriate test statistic and calculate the degrees of freedom.\n\n• Based on a critical value of 2.015, determine whether to reject the null hypothesis.\n\nSolution:\n\n• We often set up the “hoped for” or “suspected” condition as the alternative hypothesis. Here, that condition is that the population value of Willco’s mean annual net income exceeds USD24 million. Thus, we have H0: μ ≤ 24 versus Ha: μ > 24.\n\n• Given that net income is normally distributed with unknown variance, the appropriate test statistic is a t-statistic with n − 1 = 6 − 1 = 5 degrees of freedom.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.4. State the Decision Rule",
+    "chunkIndex": 24,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "variance, the appropriate test statistic is a t-statistic with n − 1 = 6 − 1 = 5 degrees of freedom.\n\n• We reject the null if the calculated t-statistic is greater than 2.015. The calculated t-statistic is \n\n $t = (30 − 24)/((10)/(sqrt(6))) = 1.4697$  . \n\n• Because the calculated test statistic does not exceed 2.015, we fail to reject the null hypothesis. There is not sufficient evidence to indicate that the mean net income is greater than USD24 million.\n\n• All else equal, is specifying a smaller significance level in a hypothesis test likely to increase the probability of a:\n\n|  | Type I error? | Type II error? |\n| --- | --- | --- |\n| A. | No | No |\n| B. | No | Yes |\n| C. | Yes | No |\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.4. State the Decision Rule",
+    "chunkIndex": 25,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "Type II error? |\n| --- | --- | --- |\n| A. | No | No |\n| B. | No | Yes |\n| C. | Yes | No |\nSolution:\n\nB is correct. Specifying a smaller significance level decreases the probability of a Type I error (rejecting a true null hypothesis) but increases the probability of a Type II error (not rejecting a false null hypothesis). As the level of significance decreases, the null hypothesis is less frequently rejected.\n\n• For each of the following hypothesis tests concerning the population mean, μ, state the conclusion regarding the test of the hypotheses. \n\n• H0: μ = 10 versus Ha: μ ≠ 10, with a calculated t-statistic of 2.05 and critical t-values of ±1.984.\n\n• H0: μ ≤ 10 versus Ha: μ > 10, with a calculated t-statistic of 2.35 and a critical t-value of +1.679",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.4. State the Decision Rule",
+    "chunkIndex": 26,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "H0: μ ≤ 10 versus Ha: μ > 10, with a calculated t-statistic of 2.35 and a critical t-value of +1.679\n\n• H0: μ = 10 versus Ha: μ ≠ 10, with a calculated t-statistic of 2.05, a p-value of 4.6352%, and a level of significance of 5%.\n\n• H0: μ ≤ 10 versus Ha: μ > 10, with a 2% level of significance and a calculated test statistic with a p-value of 3%.\n\nSolution:\n\nWe make the decision either by comparing the calculated test statistic with the critical values or by comparing the p-value for the calculated test statistic with the level of significance.\n\n• Reject the null hypothesis because the calculated test statistic of 2.05 is outside the bounds of the critical values of ±1.984.",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.4. State the Decision Rule",
+    "chunkIndex": 27,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "ecause the calculated test statistic of 2.05 is outside the bounds of the critical values of ±1.984.\n\n• Reject the null hypothesis because the calculated test statistic of 2.35 is outside the bounds of the critical value of +1.679.\n\n• The p-value corresponding to the calculated test statistic of 4.6352% is less than the level of significance (5%), so we reject the null hypothesis.\n\n• We fail to reject because the p-value for the calculated test statistic of 3% is greater than the level of significance (2%).",
+    "sectionPath": "Learning Outcome > 2.1. The Process of Hypothesis Testing > 2.1.4. State the Decision Rule",
+    "chunkIndex": 28,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ construct hypothesis tests and determine their statistical significance, the associated Type I and Type II errors, and power of the test given a significance level\nHypothesis tests concerning return and risk are among the most common in finance. The sampling distribution of the mean, when the population standard deviation is unknown, is t-distributed, and when the population standard deviation is known, it is normally distributed, or z-distributed. Since the population standard deviation is unknown in almost all cases, we will focus on the use of a t-distributed test statistic.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "eviation is unknown in almost all cases, we will focus on the use of a t-distributed test statistic.\n\n[Figure: Test of a Single Mean: Risk and Return Characteristics of an Equity Mutual Fund]\nSuppose you are analyzing Sendar Equity Fund,. During the past 24 months, it has achieved a mean monthly return of 1.50%, with a sample standard deviation of monthly returns of 3.60 percent. Given its level of market risk and according to a pricing model, this mutual fund was expected to have earned a 1.10 percent mean monthly return during that time period.\n\nAssuming returns are normally distributed, are the actual results consistent with a population mean monthly return of 1.10 percent?",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 30,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "istributed, are the actual results consistent with a population mean monthly return of 1.10 percent?\n\nFormulate and test a hypothesis that the fund's performance was different than the mean return of 1.1 percent inferred from the pricing model. Use a 5 percent level of significance.\n\n[Figure: Exhibit 5: Test of a Single Mean]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 31,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "he pricing model. Use a 5 percent level of significance.\n\n[Figure: Exhibit 5: Test of a Single Mean]\n\n| Step 1 | State the hypotheses. | H 0: μ = 1.1% versus Ha : μ ≠ 1.1% |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $t = (Xbar − μ_0)/((s)/(sqrt(n)))$ with 24 − 1 = 23 degrees of freedom. |\n| Step 3 | Specify the level of significance. | α = 5% (two tailed). |\n| Step 4 | State the decision rule. | Critical t-values = ±2.069. |\n| Reject the null if the calculated t-statistic is less than −2.069, and reject the null if the calculated t-statistic is greater than +2.069. |\n| Excel |\n| Lower: T.INV(0.025,23) |\n| Upper: T.INV(0.975,23) |\n| R qt(c(.025,.975),23) |\n| Python from scipy.stats import t |\n| Lower: t.ppf(.025,23) |\n| Upper: t.ppf(.975,23) |\n| Step 5 | Calculate the test statistic. | $t = (1.5 − 1.1)/((3.6)/(sqrt(24))) = 0.54433$ |\n| Step 6 | Make a decision. | Fail to reject the null hypothesis because the calculated t-statistic falls between the two critical values. There is not sufficient evidence to indicate that the population mean monthly return is different from 1.10%. |\nTest the hypothesis using the 95 percent confidence interval.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 32,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "thly return is different from 1.10%. |\nTest the hypothesis using the 95 percent confidence interval.\n\nThe 95 percent confidence interval is  $Xbar ± Critical value ((s)/(sqrt(n))) ,$ so\n\n $[({1.5 − 2.069 ((3.6)/(sqrt(24))) , 1.5 + 2.069 ((3.6)/(sqrt(24)))}); ({1.5 − 1.5204 , 1.5 + 1.5204}); ({− 0.0204 , 3 .0204})]$ \n\nThe hypothesized value of 1.1 percent is within the bounds of the 95 percent confidence interval, so we fail to reject the null hypothesis.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 33,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "s within the bounds of the 95 percent confidence interval, so we fail to reject the null hypothesis.\n\n[Figure: Test of a Single Variance: Risk Characteristics of an Equity Mutual Fund]\nSuppose we want to use the observed sample variance of the fund to test whether the true variance of the fund is less than some trigger level, say 4 percent. Performing a test of a population variance requires specifying the hypothesized value of the variance. We can formulate hypotheses concerning whether the variance is equal to a specific value or whether it is greater than or less than a hypothesized value:\n\nOne-sided alternative (left tail):  $H_0 : σ^2 ≥ σ_0^2 versus H_a : σ^2 < σ_0^2$  .",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 34,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "thesized value:\n\nOne-sided alternative (left tail):  $H_0 : σ^2 ≥ σ_0^2 versus H_a : σ^2 < σ_0^2$  .\n\nNote that the fund’s variance is less than the trigger level  $σ_0^2 = 4 %$  if the null hypothesis is rejected in favor of the alternative hypothesis. In tests concerning the variance of a single normally distributed population, we make use of a chi-square test statistic, denoted  $χ^2$ .",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 35,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "single normally distributed population, we make use of a chi-square test statistic, denoted  $χ^2$ .\n\nYou continue with your analysis of Sendar Equity Fund, a midcap growth fund that has been in existence for only 24 months. During this period, Sendar Equity achieved a mean monthly return of 1.50 percent and a standard deviation of monthly returns of 3.60 percent. Using a 5 percent level of significance, test whether the standard deviation of returns is less than 4 percent. Recall that the standard deviation is the square root of the variance, hence a standard deviation of 4 percent or 0.04, is a variance of 0.0016.\n\n[Figure: Exhibit 6: Test of Single Variance]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 36,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "viation of 4 percent or 0.04, is a variance of 0.0016.\n\n[Figure: Exhibit 6: Test of Single Variance]\n\n| Step 1 | State the hypotheses. | H 0: σ2 ≥ 16 versus Ha: σ2 < 16 |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $χ^2 = (( n − 1 ) s^2)/(σ_0^2)$ |\n| Step 3 | Specify the level of significance. | 5% |\n| Step 4 | State the decision rule. | With 24 − 1 = 23 degrees of freedom, the critical value is 13.09051. |\n| We reject the null hypothesis if the calculated χ2 statistic is greater than 13.09051. |\n|  |  | Excel CHISQ.INV(0.05,23) |\n| R qchisq(.05,23) |\n| Python from scipy.stats import chi2 chi2.ppf(.05,23) |\n| Step 5 | Calculate the test statistic. | $χ^2 = (( 24 − 1 ) 12.96)/(16) = 18.63000$ |\n| Step 6 | Make a decision. | Reject the null hypothesis because the calculated $χ^2$ statistic is greater than the critical value. There is sufficient evidence to indicate that the variance is less than 16% (or, equivalently, that the standard deviation is less than 4%). |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 37,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "hat the variance is less than 16% (or, equivalently, that the standard deviation is less than 4%). |\n\n[Figure: Test Concerning Differences between Means with Independent Samples]\nWe often want to know whether a mean value—for example, a mean return—differs for two groups. Is an observed difference due to chance or to different underlying values for the mean? We test this by drawing a sample from each group. When it is reasonable to believe that the samples are from populations that are approximately normally distributed and that the samples are also independent of each other, we use the test of the difference in the means. We may assume that population variances are equal or unequal. However, our focus in discussing the test of the difference of means is using the assumption that the population variances are equal. In the calculation of the test statistic, we combine the observations from both samples to obtain a pooled estimate of the common population variance.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 38,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "ne the observations from both samples to obtain a pooled estimate of the common population variance.\n\nLet μ1 and μ2 represent, respectively, the population means of the first and second populations, respectively. Most often we want to test whether the population means are equal or whether one is larger than the other. Thus, we formulate the following hypotheses:\n\nH0: μ1 − μ2 = 0 versus Ha: μ1 − μ2 ≠ 0.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 39,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "Suppose we want to test whether the returns of the ACE High Yield Total Return Index, shown in Exhibit 7, are different for two different time periods, Period 1 and Period 2.\n\n[Figure: Exhibit 7: Descriptive Statistics for ACE High Yield Total Return Index for Periods\n                     1 and 2]\n\n|  | Period 1 | Period 2 |\n| --- | --- | --- |\n| Mean | 0.01775% | 0.01134% |\n| Standard deviation | 0.31580% | 0.38760% |\n| Sample size | 445 days | 859 days |\nNote that these periods are of different lengths and the samples are independent; that is, there is no pairing of the days for the two periods.\n\n• Is there a difference between the mean daily returns in Period 1 and in Period 2, using a 5% level of significance?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Comparison of Returns on the ACE High Yield Index for Two Periods",
+    "chunkIndex": 40,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "een the mean daily returns in Period 1 and in Period 2, using a 5% level of significance?\n\nSolution:\n\n| Step 1 | State the hypotheses. | H 0: μ Period 1 = μ Period 2 versus Ha: μ Period 1 ≠ μ Period 2 |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $t = (( Xbar_P e r i o d 1 − Xbar_P e r i o d 2 ) − ( μ_P e r i o d 1 − μ_P e r i o d 2 ))/(sqrt((s_p^2)/(n_p e r i o d 1) + (s_p^2)/(n_p e r i o d 2))) ,$ where $s_p^2 = (( n_p e r i o d 1 − 1 ) s_P e r i o d 1^2 + ( n_p e r i o d 2 − 1 ) s_P e r i o d 2^2)/(n_p e r i o d 1 + n_p e r i o d 2 − 2)$ with 445 + 859 − 2 = 1,302 degrees of freedom. |\n| Step 3 | Specify the level of significance. | α = 5% |\n| Step 4 | State the decision rule. | Critical t-values = ±1.962 |\n| Reject the null if the calculated t-statistic is less than −1.962, and reject the null if the calculated t-statistic is greater than +1.962. |\n|  |  | Excel |\n| Lower: T.INV(0.025,1302) |\n| Upper: T.INV(0.975,1302) |\n| R qt(c(.025,.975),1302) |\n| Python from scipy.stats import t |\n| Lower: t.ppf(.025,1302) |\n| Upper: t.ppf(.975,1302) |\n| Step 5 | Calculate the test statistic. | $[(s_p^2=(( 445 − 1 ) 0.09973 + ( 859 − 1 ) 0.15023)/(445 + 859 − 2)=0.1330); (t=(( 0.01775 − 0.01134 ) − 0)/(sqrt((0.1330)/(445) + (0.1330)/(859)))=(0.0064)/(0.0213)=0.3009.)]$ |\n| Step 6 | Make a decision. | Fail to reject the null because the calculated t-statistic falls within the bounds of the two critical values. We conclude that there is insufficient evidence to indicate that the returns are different for the two time periods. |",
+    "sectionPath": "Learning Outcome > Comparison of Returns on the ACE High Yield Index for Two Periods",
+    "chunkIndex": 41,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "When we compare two independent samples, we use a t-distributed test statistic that uses the difference in the means and a pooled variance. An assumption for the validity of those tests is that the samples are independent—that is, unrelated to each other. When we want to conduct tests on two means based on samples that we believe are dependent, we use the test of the mean of the differences (a paired comparisons test).",
+    "sectionPath": "Learning Outcome > 3.1. Test Concerning Differences between Means with Dependent Samples",
+    "chunkIndex": 42,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "e believe are dependent, we use the test of the mean of the differences (a paired comparisons test).\n\nHow is this test of paired differences different from the test of the difference in means in independent samples? The test of paired comparisons is more powerful than the test of the difference in the means because by using the common element (such as the same periods or companies), we eliminate the variation between the samples that could be caused by something other than what we are testing.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 3.1. Test Concerning Differences between Means with Dependent Samples",
+    "chunkIndex": 43,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "Suppose we want to compare the returns of the ACE High Yield Index with those of the ACE BBB Index. We collect data over the same 1,304 days for both indexes and calculate their means and standard deviations as shown in Exhibit 8.\n\n[Figure: Exhibit 8: Mean and Standard Deviations for the ACE High Yield Index and the ACE BBB\n                        Index]\n\n|  | ACE High Yield Index (%) | ACE BBB Index (%) | Difference (%) |\n| --- | --- | --- | --- |\n| Mean return | 0.0157 | 0.0135 | −0.0021 |\n| Standard deviation | 0.3157 | 0.3645 | 0.3622 |\n\n• Using a 5 percent level of significance, is the mean of the differences is different from zero?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.1. Test Concerning Differences between Means with Dependent Samples > A Comparison of the Returns of Two Indexes",
+    "chunkIndex": 44,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "a 5 percent level of significance, is the mean of the differences is different from zero?\n\nSolution:\n\n| Step 1 | State the hypotheses. | H 0: μd0 = 0 versus Ha: μd0 ≠ 0 |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $t = (dbar − μ_d 0)/(s_dbar)$ |\n| Step 3 | Specify the level of significance. | 5% |\n| Step 4 | State the decision rule. | With 1,304 − 1 = 1,303 degrees of freedom, the critical values are ±1.962. |\n| We reject the null hypothesis if the calculated t-statistic is less than −1.962 or greater than +1.962. |\n| Excel |\n| Lower: T.INV(0.025,1303) |\n| Upper: T.INV(0.975,1303) |\n| R qt(c(.025,.975),1303 |\n| Python from scipy.stats import t |\n| Lower: t.ppf(.025,1303) |\n| Upper: t.ppf(.975,1303) |\n| Step 5 | Calculate the test statistic. | $[(dbar=−0.0021%); (s_dbar=(s_d)/(sqrt(n))=(0.3622)/(sqrt(1,304))=0.01003%); (t=(− 0.00210 − 0)/(0.01003)=−0.20937)]$ |\n| Step 6 | Make a decision. | Fail to reject the null hypothesis because the calculated t-statistic falls within the bounds of the two critical values. There is insufficient evidence to indicate that the mean of the differences of returns is different from zero. |",
+    "sectionPath": "Learning Outcome > 3.1. Test Concerning Differences between Means with Dependent Samples > A Comparison of the Returns of Two Indexes",
+    "chunkIndex": 45,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "There are many instances in which we want to compare the volatility of two samples, in which case we can test for the equality of two variances. Examples include comparisons of baskets of securities against indexes or benchmarks, as well as comparisons of volatility in different periods.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances",
+    "chunkIndex": 46,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "You are investigating whether the population variance of returns on a stock market index changed after a change in market regulation. The first 418 weeks occurred before the regulation change, and the second 418 weeks occurred after the regulation change. You gather the data in Exhibit 9 for 418 weeks of returns both before and after the change in regulation. You have specified a 5 percent level of significance.\n\n[Figure: Exhibit 9: Index Returns and Variances before and after the Market Regulation Change]\n\n|  | N | Mean Weekly Return (%) | Variance of Returns |\n| --- | --- | --- | --- |\n| Before regulation change | 418 | 0.250 | 4.644 |\n| After regulation change | 418 | 0.110 | 3.919 |\n\n• Are the variance of returns different before the regulation change versus after the regulation change?",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 47,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "the variance of returns different before the regulation change versus after the regulation change?\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 48,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "nce of returns different before the regulation change versus after the regulation change?\n\nSolution:\n\n| Step 1 | State the hypotheses. | $H_0 : σ_B e f o r e^2 = σ_A f t e r^2 versus H_a : σ_B e f o r e^2 ≠ σ_A f t e r^2$ |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $F = (s_B e f o r e^2)/(s_A f t e r^2)$ |\n| Step 3 | Specify the level of significance. | 5% |\n| Step 4 | State the decision rule. | With 418 − 1 = 417 and 418 − 1 = 417 degrees of freedom, the critical values are 0.82512 and 1.21194. |\n| Reject the null if the calculated F-statistic is less than 0.82512 or greater than 1.21194. |\n| Excel |\n| Left side: F.INV(0.025,417,417) |\n| Right side: F.INV(0.975,417,417) |\n| R qf(c(.025,.975),417,417) |\n| Python from scipy.stats import f |\n| Left side: f.ppf(.025,417,417) |\n| Right side: f.ppf(.975,417,417) |\n| Step 5 | Calculate the test statistic. | $F = (4.644)/(3.919) = 1.18500$ |\n| Step 6 | Make a decision. | Fail to reject the null hypothesis since the calculated F-statistic falls within the bounds of the two critical values. There is not sufficient evidence to indicate that the weekly variances of returns are different in the periods before and after the regulation change. |",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 49,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "e weekly variances of returns are different in the periods before and after the regulation change. |\n\n• Is the variance of returns greater before the regulation change versus after the regulation change? \n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 50,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "ance of returns greater before the regulation change versus after the regulation change? \n\nSolution:\n\n| Step 1 | State the hypotheses. | $H_0 : σ_B e f o r e^2 ≤ σ_A f t e r^2 versus H_a : σ_B e f o r e^2 > σ_A f t e r^2$ |\n| --- | --- | --- |\n| Step 2 | Identify the appropriate test statistic. | $F = (s_B e f o r e^2)/(s_A f t e r^2)$ |\n| Step 3 | Specify the level of significance. | 5% |\n| Step 4 | State the decision rule. | With 418 − 1 = 417 and 418 − 1 = 417 degrees of freedom, the critical value is 1.17502. |\n| We reject the null hypothesis if the calculated F-statistic is greater than 1.17502. |\n| Excel F.INV(0.95,417,417) |\n| R qf(.95,417,417) |\n| Python from scipy.stats import f f.ppf(.95,417,417) |\n| Step 5 | Calculate the test statistic. | $F = (4.644)/(3.919) = 1.18500$ |\n| Step 6 | Make a decision. | Reject the null hypothesis since the calculated F-statistic is greater than 1.17502. There is sufficient evidence to indicate that the weekly variances of returns before the regulation change are greater than the variances after the regulation change. |",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 51,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "f returns before the regulation change are greater than the variances after the regulation change. |\n\n[Figure: Question Set]\nInvestment analysts often use earnings per share (EPS) forecasts. One test of forecasting quality is the zero-mean test, which states that optimal forecasts should have a mean forecasting error of zero. The forecasting error is the difference between the predicted value of a variable and the actual value of the variable.\n\nYou have collected data (shown in Exhibit 10) for two analysts who cover two different industries: Analyst A covers the telecom industry; Analyst B covers automotive parts and suppliers.\n\n[Figure: Exhibit 10: Test of Return and Risk]",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 52,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "try; Analyst B covers automotive parts and suppliers.\n\n[Figure: Exhibit 10: Test of Return and Risk]\n\n| Performance in Forecasting Quarterly Earnings per Share |\n| --- |\n|  | Number of Forecasts | Mean Forecast Error (Predicted − Actual) | Standard Deviation of Forecast Errors |\n| Analyst A | 10 | 0.05 | 0.10 |\n| Analyst B | 15 | 0.02 | 0.09 |\nCritical t-values:",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 53,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "recast Errors |\n| Analyst A | 10 | 0.05 | 0.10 |\n| Analyst B | 15 | 0.02 | 0.09 |\nCritical t-values:\n\n| Degrees of Freedom | Area in the Right-Side Rejection Area |\n| --- | --- |\n| p = 0.05 | p = 0.025 |\n| 8 | 1.860 | 2.306 |\n| 9 | 1.833 | 2.262 |\n| 10 | 1.812 | 2.228 |\n| 11 | 1.796 | 2.201 |\n| 12 | 1.782 | 2.179 |\n| 13 | 1.771 | 2.160 |\n| 14 | 1.761 | 2.145 |\n| 15 | 1.753 | 2.131 |\n| 16 | 1.746 | 2.120 |\n| 17 | 1.740 | 2.110 |\n| 18 | 1.734 | 2.101 |\n| 19 | 1.729 | 2.093 |\n| 20 | 1.725 | 2.086 |\n| 21 | 1.721 | 2.080 |\n| 22 | 1.717 | 2.074 |\n| 23 | 1.714 | 2.069 |\n| 24 | 1.711 | 2.064 |\n| 25 | 1.708 | 2.060 |\n| 26 | 1.706 | 2.056 |\n| 27 | 1.703 | 2.052 |\n\n• With μ as the population mean forecasting error, formulate null and alternative hypotheses for a zero-mean test of forecasting quality.",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 54,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "asting error, formulate null and alternative hypotheses for a zero-mean test of forecasting quality.\n\n• For Analyst A, determine whether to reject the null at the 0.05 level of significance.\n\n• For Analyst B, determine whether to reject the null at the 0.05 level of significance.\n\nSolution:\n\nH0: μ = 0 versus Ha: μ ≠ 0.\n\n• The t-test is based on  $t = (Xbar − μ_0)/(s / sqrt(n))$  with n − 1 = 10 − 1 = 9 degrees of freedom. At the 0.05 significance level, we reject the null if the calculated t-statistic is outside the bounds of ±2.262 (from the table for 9 degrees of freedom and 0.025 in the right side of the distribution). For Analyst A, we have a calculated test statistic of \n\n $t = (0.05 − 0)/((0.10)/(sqrt(10))) = 1.58114$  .",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 55,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "lyst A, we have a calculated test statistic of \n\n $t = (0.05 − 0)/((0.10)/(sqrt(10))) = 1.58114$  .\n\nWe, therefore, fail to reject the null hypothesis at the 0.05 level.\n\n• For Analyst B, the t-test is based on t with 15 − 1 = 14 degrees of freedom. At the 0.05 significance level, we reject the null if the calculated t-statistic is outside the bounds of ±2.145 (from the table for 14 degrees of freedom). The calculated test statistic is \n\n $t = (0.02 − 0)/((0.09)/(sqrt(15))) = 0.86066$  . \n\nBecause 0.86066 is within the range of ±2.145, we fail to reject the null at the 0.05 level.",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 56,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "6$  . \n\nBecause 0.86066 is within the range of ±2.145, we fail to reject the null at the 0.05 level.\n\n• Reviewing the EPS forecasting performance data for Analysts A and B, you want to investigate whether the larger average forecast errors of Analyst A relative to Analyst B are due to chance or to a higher underlying mean value for Analyst A. Assume that the forecast errors of both analysts are normally distributed and that the samples are independent. \n\n• Formulate null and alternative hypotheses consistent with determining whether the population mean value of Analyst A’s forecast errors (μ1) are larger than Analyst B’s (μ2).\n\n• Identify the test statistic for conducting a test of the null hypothesis formulated in Part A.",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 57,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": ").\n\n• Identify the test statistic for conducting a test of the null hypothesis formulated in Part A.\n\n• Identify the rejection point or points for the hypotheses tested in Part A at the 0.05 level of significance.\n\n• Determine whether to reject the null hypothesis at the 0.05 level of significance.\n\nSolution:\n\n• Stating the suspected condition as the alternative hypothesis, we have\n\nH0: μA − μB ≤ 0 versus Ha: μA − μB > 0,\n\nwhere\n\nμA = the population mean value of Analyst A’s forecast errors\n\nμB = the population mean value of Analyst B’s forecast errors",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 58,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "value of Analyst A’s forecast errors\n\nμB = the population mean value of Analyst B’s forecast errors\n\n• We have two normally distributed populations with unknown variances. Based on the samples, it is reasonable to assume that the population variances are equal. The samples are assumed to be independent; this assumption is reasonable because the analysts cover different industries. The appropriate test statistic is t using a pooled estimate of the common variance: \n\n $t = (( Xbar_1 − Xbar_2 ) − ( μ_1 − μ_2 ))/(sqrt((s_p^2)/(n_1) + (s_p^2)/(n_2))) ,$  where  $s_p^2 = (( n_1 − 1 ) s_1^2 + ( n_2 − 1 ) s_2^2)/(n_1 + n_2 − 2)$  . \n\nThe number of degrees of freedom is nA + nB − 2 = 10 +15 − 2 = 23.",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 59,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "1 ) s_2^2)/(n_1 + n_2 − 2)$  . \n\nThe number of degrees of freedom is nA + nB − 2 = 10 +15 − 2 = 23.\n\n• For df = 23, according to the table, the rejection point for a one-sided (right side) test at the 0.05 significance level is 1.714.\n\n• We first calculate the pooled estimate of variance:\n\n $s_p^2 = (( 10 − 1 ) 0.01 + ( 15 − 1 ) 0.0081)/(10 + 15 − 2) = 0.0088435$  .\n\nWe then calculate the t-distributed test statistic:\n\n $t = (( 0.05 − 0.02 ) − 0)/(sqrt((0.0088435)/(10) + (0.0088435)/(15))) = (0.03)/(0.0383916) = 0.78142.$ \n\nBecause 0.78142 < 1.714, we fail to reject the null hypothesis. There is not sufficient evidence to indicate that the mean for Analyst A exceeds that for Analyst B.",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 60,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "There is not sufficient evidence to indicate that the mean for Analyst A exceeds that for Analyst B.\n\nAn investment consultant gathers two independent random samples of five-year performance data for US and European absolute return hedge funds. Noting a return advantage of 50 bps for US managers, the consultant decides to test whether the two means are different from one another at a 0.05 level of significance. The two populations are assumed to be normally distributed with unknown but equal variances. Results of the hypothesis test are contained in the Exhibit 11.\n\n[Figure: Exhibit 11: Hypothesis Test Results]",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 61,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "the hypothesis test are contained in the Exhibit 11.\n\n[Figure: Exhibit 11: Hypothesis Test Results]\n\n|  | Sample Size | Mean Return (%) | Standard Deviation |\n| --- | --- | --- | --- |\n| US managers | 50 | 4.7 | 5.4 |\n| European managers | 50 | 4.2 | 4.8 |\n| Null and alternative hypotheses | H 0: μ US − μE = 0; Ha : μ US − μE ≠ 0 |\n| Calculated test statistic | 0.4893 |\n| Critical value rejection points | ±1.984 |\nNote: The mean return for US funds is μUS, and μE is the mean return for European funds.\n\n• The consultant should conclude that the:\n\n• null hypothesis is not rejected.\n\n• alternative hypothesis is statistically confirmed.\n\n• difference in mean returns is statistically different from zero.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 62,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "tistically confirmed.\n\n• difference in mean returns is statistically different from zero.\n\nSolution:\n\nA is correct. The calculated t-statistic value of 0.4893 falls within the bounds of the critical t-values of ±1.984. Thus, H0 cannot be rejected; the result is not statistically significant at the 0.05 level.\n\n• During a 10-year period, the standard deviation of annual returns on a portfolio you are analyzing was 15 percent a year. You want to see whether this record is sufficient evidence to support the conclusion that the portfolio’s underlying variance of return was less than 400, the return variance of the portfolio’s benchmark. \n\n• Formulate null and alternative hypotheses consistent with your objective.",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 63,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "portfolio’s benchmark. \n\n• Formulate null and alternative hypotheses consistent with your objective.\n\n• Identify the test statistic for conducting a test of the hypotheses in Part A, and calculate the degrees of freedom.\n\n• Determine whether the null hypothesis is rejected or not rejected at the 0.05 level of significance using a critical value of 3.325.\n\nSolution:\n\n• We have a “less than” alternative hypothesis, where σ2 is the variance of return on the portfolio. The hypotheses are H0: σ2 ≥ 400 versus Ha: σ2 < 400, where 400 is the hypothesized value of variance. This means that the rejection region is on the left side of the distribution.\n\n• The test statistic is chi-square distributed with 10 − 1 = 9 degrees of freedom.\n\n• The test statistic is calculated as",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 64,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "is chi-square distributed with 10 − 1 = 9 degrees of freedom.\n\n• The test statistic is calculated as\n\n $χ^2 = ((n − 1) s^2)/(σ_0^2) = (9 × 15^2)/(400) = (2,025)/(400) = 5.0625 , or 5 .06 .$ \n\nBecause 5.06 is greater than 3.325, we reject the null hypothesis; the calculated test statistic falls to the right of the critical value, where the critical value separates the left-side region from the region where we reject the null.\n\nWe can determine the critical value for this test using software:\n\n• Excel[CHISQ.INV(0.05,9)]\n\n• [qchisq(.05,9)]\n\n• Python\n\n[from scipy.stats import chi2 and chi2.ppf(.05,9)]\n\nWe can determine the p-value for the calculated test statistic of 17.0953 using software:\n\n• Excel[CHISQ.DIST(5.06,9,TRUE)]\n\n• [pchisq(5.06,9,lower.tail=TRUE)]\n\n• Python",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 65,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "0953 using software:\n\n• Excel[CHISQ.DIST(5.06,9,TRUE)]\n\n• [pchisq(5.06,9,lower.tail=TRUE)]\n\n• Python\n\n[from scipy.stats import chi2 and chi2.cdf(5.06,9)]\n\n• You are investigating whether the population variance of returns on an index changed subsequent to a market disruption. You gather the following data for 120 months of returns before the disruption and for 120 months of returns after the disruption. You have specified a 0.05 level of significance. \n\n[Figure: Exhibit 12: Data for 120 Months of Returns]\n\n| Time Period | N | Mean Monthly Return (%) | Variance of Returns |\n| --- | --- | --- | --- |\n| Before disruption | 120 | 1.416 | 22.367 |\n| After disruption | 120 | 1.436 | 15.795 |\n\n• Formulate null and alternative hypotheses consistent with the research goal.",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 66,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "0 | 1.436 | 15.795 |\n\n• Formulate null and alternative hypotheses consistent with the research goal.\n\n• Identify the test statistic for conducting a test of the hypotheses in Part A, and calculate the degrees of freedom.\n\n• Determine whether to reject the null hypothesis at the 0.05 level of significance if the critical values are 0.6969 and 1.4349.\n\nSolution:\n\n• We have a “not equal to” alternative hypothesis:\n\n $H_0 : σ_B e f o r e^2 = σ_A f t e r^2 versus H_a : σ_B e f o r e^2 ≠ σ_A f t e r^2$  .\n\n• To test a null hypothesis of the equality of two variances, we use an F-test:\n\n $F = (s_1^2)/(s_2^2) .$ \n\nF = 22.367/15.795 = 1.416, with 120 − 1 = 119 numerator and 120 − 1 = 119 denominator degrees of freedom.",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 67,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "2.367/15.795 = 1.416, with 120 − 1 = 119 numerator and 120 − 1 = 119 denominator degrees of freedom.\n\n• Because this is a two-tailed test, we use critical values for the 0.05/2 = 0.025 level. The calculated test statistic falls within the bounds of the critical values (i.e., between 0.6969 and 1.4349), so we fail to reject the null hypothesis; there is not enough evidence to indicate that the variances are different before and after the disruption. Note that we could also have formed the F-statistic as 15.796/22.367 = 0.706 and draw the same conclusion.\n\nWe could also use software to calculate the critical values:\n\n• Excel\n\n[F.INV(0.025,119,119)  and \n\nF.INV(0.975,119,119)]\n\n• [qf(c(.025,.975),119,119)]\n\n• Python\n\nfrom scipy.stats import f and f.ppf\n\n[(.025,119,119) and\n\nf.ppf(.975,119,119)]",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 68,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": ",119,119)]\n\n• Python\n\nfrom scipy.stats import f and f.ppf\n\n[(.025,119,119) and\n\nf.ppf(.975,119,119)]\n\nAdditionally, we could use software to calculate the p-value of the calculated test statistic, which is 5.896 percent, and then compare it with the level of significance:\n\n• Excel\n\n[(1-F.DIST(22.367/15.796,119,119,TRUE))*2 or\n\nF.DIST(15.796/22.367,119,119,TRUE)*2]\n\n• R\n\n[(1-pf(22.367/15.796,119,119))*2 or\n\npf(15.796/22.367,119,119)*2]\n\n• Python\n\nfrom scipy.stats import f and f.cdf\n\n[(15.796/22.367,119,119)*2 or\n\n(1-f.cdf(22.367/15.796,119,119))*2]",
+    "sectionPath": "Learning Outcome > 3.2. Test Concerning the Equality of Two Variances > Volatility and Regulation",
+    "chunkIndex": 69,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ compare and contrast parametric and nonparametric tests, and describe situations where each is the more appropriate type of test\nThe hypothesis testing procedures we have discussed up to this point have two characteristics in common. First, they are concerned with parameters, and second, their validity depends on a definite set of assumptions. Mean and variance, for example, are two parameters, or defining quantities, of a normal distribution. The tests also make specific assumptions—in particular, assumptions about the distribution of the population producing the sample. Any test or procedure with either of these two characteristics is a parametric test or procedure.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 70,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "e. Any test or procedure with either of these two characteristics is a parametric test or procedure.\n\nIn some cases, however, we are concerned about quantities other than parameters of distributions. In other cases, we may believe that the assumptions of parametric tests do not hold. In cases where we are examining quantities other than population parameters or where assumptions of the parameters are not satisfied, a nonparametric test or procedure can be useful.\n\nA nonparametric test is a test that is not concerned with a parameter or a test that makes minimal assumptions about the population from which the sample comes. Exhibit 13 presents examples of nonparametric alternatives to the parametric, t-distributed tests concerning means.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 71,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "ents examples of nonparametric alternatives to the parametric, t-distributed tests concerning means.\n\n[Figure: Exhibit 13: Nonparametric Alternatives to Parametric Tests Concerning Means]\n\n|  | Parametric | Nonparametric |\n| --- | --- | --- |\n| Tests concerning a single mean | t-distributed test z-distributed test | Wilcoxon signed-rank test |\n| Tests concerning differences between means | t-distributed test | Mann–Whitney U test (Wilcoxon rank sum test) |\n| Tests concerning mean differences (paired comparisons tests) | t-distributed test | Wilcoxon signed-rank testSign test |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 72,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "Nonparametric procedures are primarily used in four situations: (1) when the data do not meet distributional assumptions, (2) when there are outliers, (3) when the data are given in ranks or use an ordinal scale, or (4) when the relevant hypotheses do not concern a parameter.",
+    "sectionPath": "Learning Outcome > 4.1. Uses of Nonparametric Tests",
+    "chunkIndex": 73,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "en in ranks or use an ordinal scale, or (4) when the relevant hypotheses do not concern a parameter.\n\nThe first situation occurs when the data available for analysis suggest that the distributional assumptions of the parametric test are not satisfied. For example, we may want to test a hypothesis concerning the mean of a population but believe that neither t- nor z-distributed tests are appropriate because the sample is small and may come from a markedly non-normally distributed population. In that case, we may use a nonparametric test. The nonparametric test will frequently involve the conversion of observations (or a function of observations) into ranks according to magnitude, and sometimes it will involve working with only “greater than” or “less than” relationships (using the + and − signs to denote those relationships). Characteristically, one must refer to specialized statistical tables to determine the rejection points of the test statistic, at least for small samples. Such tests, then, typically interpret the null hypothesis as a hypothesis about ranks or signs.",
+    "sectionPath": "Learning Outcome > 4.1. Uses of Nonparametric Tests",
+    "chunkIndex": 74,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "les. Such tests, then, typically interpret the null hypothesis as a hypothesis about ranks or signs.\n\nSecond, whereas the underlying distribution of the population may be normal, there may be extreme values or outliers that influence the parametric statistics but not the nonparametric statistics. For example, we may want to use a nonparametric test of the median, in the case of outliers, instead of a test of the mean.\n\nThird, we may have a sample in which observations are ranked. In those cases, we also use nonparametric tests because parametric tests generally require a stronger measurement scale than ranks. For example, if our data were the rankings of investment managers, we would use nonparametric procedures to test the hypotheses concerning those rankings.",
+    "sectionPath": "Learning Outcome > 4.1. Uses of Nonparametric Tests",
+    "chunkIndex": 75,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "nt managers, we would use nonparametric procedures to test the hypotheses concerning those rankings.\n\nA fourth situation in which we use nonparametric procedures occurs when our question does not concern a parameter. For example, if the question concerns whether a sample is random or not, we use the appropriate nonparametric test (a “runs test”). The nonparametric runs test is used to test whether stock price changes can be used to forecast future stock price changes—in other words, a test of the random walk theory. Another type of question that nonparametric methods can address is whether a sample came from a population following a particular probability distribution.",
+    "sectionPath": "Learning Outcome > 4.1. Uses of Nonparametric Tests",
+    "chunkIndex": 76,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  },
+  {
+    "text": "Nonparametric statistical procedures extend the reach of inference because they make few assumptions, can be used on ranked data, and may address questions unrelated to parameters. Quite frequently, nonparametric tests are reported alongside parametric tests; the user can then assess how sensitive the statistical conclusion is to the assumptions underlying the parametric test. However, if the assumptions of the parametric test are met, the parametric test (where available) is generally preferred over the nonparametric test because the parametric test may have more power—that is, a greater ability to reject a false null hypothesis.",
+    "sectionPath": "Learning Outcome > 4.2. Nonparametric Inference: Summary",
+    "chunkIndex": 77,
+    "volume": 1,
+    "volume_name": "Quantitative Methods",
+    "module_code": "CFA2406",
+    "module_name": "Hypothesis Testing"
+  }
+]

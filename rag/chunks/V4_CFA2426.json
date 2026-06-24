@@ -1,0 +1,1010 @@
+[
+  {
+    "text": "Differences between tax laws and financial accounting standards result in differences between accounting profit (i.e., income before taxes on the income statement) and taxable income, or income computed under the prevailing tax laws in a given jurisdiction. These differences can be temporary or permanent. Temporary differences result in deferred tax assets and liabilities on the balance sheet and are important for capturing the income tax effects of all current period activities, even if tax consequences occur in the future. Current and deferred income tax expenses are used to calculate the effective tax rate, which is commonly used by analysts in estimating after-tax profitability measures like free cash flow. Given temporary and permanent differences, the effective tax rate typically differs from the statutory and cash tax rates for an issuer. Company disclosures of income tax related information in the notes to financial statements is typically one of the most extensive note disclosures.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "mation in the notes to financial statements is typically one of the most extensive note disclosures.\n\n[Figure: Learning Module Overview]\n\n• Accounting profit is reported on a company’s income statement in accordance with prevailing accounting standards and does not include a provision for income tax expense.\n\n• A company’s taxable income is its income subject to income taxes under the tax laws of the relevant jurisdiction and is the basis for its income tax payable (a liability), which appears on its balance sheet.\n\n• Taxable and deductible temporary differences reverse in future periods while permanent differences do not.\n\n• Deferred tax assets and liabilities arise from temporary differences in accounting profit and taxable income.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "tax assets and liabilities arise from temporary differences in accounting profit and taxable income.\n\n• Deferred tax assets represent taxes that have been paid but have not yet been recognized on the income statement, and deferred tax liabilities occur when financial accounting income tax expense is greater than regulatory income tax expense.\n\n• The changes in deferred tax assets and liabilities are added to income tax payable to determine the company’s income tax expense as it is reported on the income statement.\n\n• Income taxes payable are primarily determined by the geographic composition of taxable income and the tax rates in each jurisdiction.\n\n• Three types of tax rates are relevant to analysts: the statutory tax rate, the effective tax rate, and the cash tax rate.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "tes are relevant to analysts: the statutory tax rate, the effective tax rate, and the cash tax rate.\n\n• The notes in the financial statements disclose a reconciliation of the statutory tax rate to the effective rate and identify the items that significantly contribute to a temporarily high or low effective tax rate.\n\n• Companies present and disclose income tax–related information through income statements, balance sheets, and income tax note disclosures.\n\n• Companies will disclose how the income tax provision was derived from the US federal statutory rate.\n\n• In the income tax note disclosure, companies will provide detailed information about the derivation of the deferred tax assets and deferred tax liabilities.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 4,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ contrast accounting profit, taxable income, taxes payable, and income tax expense and temporary versus permanent differences between accounting profit and taxable income\nA company’s accounting profit is reported on its income statement in accordance with prevailing accounting standards. Accounting profit (also referred to as income before taxes or pretax income) does not include a provision for income tax expense.1 A company’s taxable income is its income subject to income taxes under the tax laws of the relevant jurisdiction. A company’s taxable income is the basis for its income tax payable (a liability) or recoverable (an asset), which appears on its balance sheet. Income tax paid in a period is the cash amount paid for income and reduces the income tax payable.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 5,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": ". Income tax paid in a period is the cash amount paid for income and reduces the income tax payable.\n\nThe tax base of an asset or liability is the amount at which the asset or liability is valued for tax purposes, whereas the carrying amount is the amount at which the asset or liability is recorded in the financial statements.2 The tax bases and carrying amounts of assets and liabilities can differ based on differences in accounting standards and the relevant tax laws. Common differences are as follows:\n\n• Revenues and expenses may be recognized in one period for accounting purposes and a different period for tax purposes.\n\n• Specific revenues and expenses may be either recognized for accounting purposes and not at all for tax purposes, or vice versa.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 6,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ses may be either recognized for accounting purposes and not at all for tax purposes, or vice versa.\n\n• The deductibility of gains and losses of assets and liabilities may vary for accounting and income tax purposes.\n\n• Subject to tax rules, tax losses in prior years might be used to reduce taxable income in later years, resulting in differences in accounting and taxable income (tax loss carryforward).\n\n• Adjustments of reported financial data from prior years might not be recognized equally for accounting and tax purposes or might be recognized in different periods.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 7,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "t be recognized equally for accounting and tax purposes or might be recognized in different periods.\n\nA common example is accelerated depreciation of an asset for tax reporting (to increase expense and lower tax payments in the early years) while using the straight-line depreciation method on the financial statements. Although different on a year-to-year basis (e.g., depreciation of 10 percent on a straight-line basis may be used for accounting purposes, whereas 50 percent might be allowed for tax purposes in the first year) both approaches allow for the total cost of the asset to be depreciated over its useful life.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 8,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "year) both approaches allow for the total cost of the asset to be depreciated over its useful life.\n\nDifferences between the tax base and carrying amount of liabilities (and, by extension, between taxable income and accounting profit) can either be temporary or permanent. Temporary differences, like the aforementioned accelerated versus straight-line depreciation example, reverse in future periods, whereas permanent differences do not.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 9,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "Temporary differences are further divided into two categories, namely taxable temporary differences and deductible temporary differences. Taxable temporary differences result from the carrying amount of an asset exceeding its tax base (like the aforementioned accelerated depreciation example at the end of Year 1) or when the tax base of a liability exceeds its carrying amount. Taxable temporary differences result in the recognition of deferred tax liabilities.",
+    "sectionPath": "Learning Outcome > 2.1. Taxable Temporary Differences",
+    "chunkIndex": 10,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "Deductible temporary differences are temporary differences that result in a reduction or deduction of taxable income in a future period when the balance sheet item is recovered or settled. Deductible temporary differences result in a deferred tax asset when the tax base of an asset exceeds its carrying amount and, in the case of a liability, when the carrying amount of the liability exceeds its tax base. The recognition of a deferred tax asset is allowed only to the extent there is a reasonable expectation of future profits against which the asset or liability (that gave rise to the deferred tax asset) can be recovered or settled.",
+    "sectionPath": "Learning Outcome > 2.2. Deductible Temporary Differences",
+    "chunkIndex": 11,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "which the asset or liability (that gave rise to the deferred tax asset) can be recovered or settled.\n\nTo determine the probability of sufficient future profits for utilization, one must consider the following: (1) sufficient taxable temporary differences must exist that are related to the same tax authority and the same taxable entity; and (2) the taxable temporary differences that are expected to reverse in the same periods as expected for the reversal of the deductible temporary differences.",
+    "sectionPath": "Learning Outcome > 2.2. Deductible Temporary Differences",
+    "chunkIndex": 12,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "Exhibit 1 summarizes how differences between the tax bases and carrying amounts of assets and liabilities give rise to deferred tax assets or deferred tax liabilities.\n\n[Figure: Exhibit 1: Treatment of Temporary Differences]",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences",
+    "chunkIndex": 13,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "red tax assets or deferred tax liabilities.\n\n[Figure: Exhibit 1: Treatment of Temporary Differences]\n\n| Balance Sheet Item | Carrying Amount vs. Tax Base | Results in Deferred Tax Asset/Liability |\n| --- | --- | --- |\n| Asset | Carrying amount > tax base | Deferred tax liability |\n| Asset | Carrying amount < tax base | Deferred tax asset |\n| Liability | Carrying amount > tax base | Deferred tax asset |\n| Liability | Carrying amount < tax base | Deferred tax liability |\nExample 1 and Example 2 illustrate the difference in the tax base and carrying amount of the assets and liabilities, whether they are temporary or permanent differences, and whether a deferred tax asset or liability will be recognized.\n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences",
+    "chunkIndex": 14,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "[Figure: Exhibit 2: Tax Base and Carrying Amounts]\n\n|  | Carrying Amount (euros) | Tax Base (euros) | Temporary Difference (euros) | Will Result in Deferred Tax Asset/Liability |\n| --- | --- | --- | --- | --- |\n| 1. Dividends receivable | 1,000,000 | 1,000,000 | 0 | N/A |\n| 2. Development costs | 2,500,000 | 2,250,000 | 250,000 | Deferred tax liability |\n| 3. Research costs | 0 | 375,000 | (375,000) | Deferred tax asset |\n| 4. Accounts receivable | 1,500,000 | 1,218,750 | 281,250 | Deferred tax liability |",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences > Differences in Tax Base and Carrying Amount of Assets and Liabilities",
+    "chunkIndex": 15,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ed tax asset |\n| 4. Accounts receivable | 1,500,000 | 1,218,750 | 281,250 | Deferred tax liability |\n\n• Dividends receivable: As a result of non-taxability, the carrying amount equals the tax base of dividends receivable. This constitutes a permanent difference and will not result in the recognition of any deferred tax asset or liability. A temporary difference constitutes a difference that will, at some future date, be reversed. Although the timing of recognition is different for tax and accounting purposes, in the end the full carrying amount will be expensed/recognized as income. A permanent difference will never be reversed. Based on tax legislation, dividends from a subsidiary are not recognized as income. Therefore, no amount will be reflected as dividend income when calculating the taxable income, and the tax base of dividends receivable must be the total amount received, namely EUR1,000,000. The taxable income and accounting profit will permanently differ with the amount of dividends receivable, even on future financial statements as an effect on the retained earnings reflected on the balance sheet.",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences > Differences in Tax Base and Carrying Amount of Assets and Liabilities",
+    "chunkIndex": 16,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "on future financial statements as an effect on the retained earnings reflected on the balance sheet.\n\n• Development costs: The difference between the carrying amount and tax base is a temporary difference that, in the future, will reverse. In this fiscal year, it will result in a deferred tax liability.",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences > Differences in Tax Base and Carrying Amount of Assets and Liabilities",
+    "chunkIndex": 17,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "that, in the future, will reverse. In this fiscal year, it will result in a deferred tax liability.\n\n• Research costs: The difference between the carrying amount and tax base is a temporary difference that results in a deferred tax asset. Remember that a deferred tax asset arises because of an excess amount paid for taxes (when taxable income is greater than accounting profit), which is expected to be recovered from future operations. Based on accounting principles, the full amount was deducted resulting in a lower accounting profit, while the taxable income by implication, should be greater because of the lower amount expensed.\n\n• Accounts receivable: The difference between the carrying amount and tax base of the asset is a temporary difference that will result in a deferred tax liability.",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences > Differences in Tax Base and Carrying Amount of Assets and Liabilities",
+    "chunkIndex": 18,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "nt and tax base of the asset is a temporary difference that will result in a deferred tax liability.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences > Differences in Tax Base and Carrying Amount of Assets and Liabilities",
+    "chunkIndex": 19,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "[Figure: Exhibit 3: Tax Base and Carrying Amounts]\n\n|  | Carrying Amount (euros) | Tax Base (euros) | Temporary Difference (euros) | Will Result in Deferred Tax Asset/Liability |\n| --- | --- | --- | --- | --- |\n| 1. Donations | 0 | 0 | 0 | N/A |\n| 2. Interest received in advance | 300,000 | 0 | (300,000) | Deferred tax asset |\n| 3. Rent received in advance | 10,000,000 | 0 | (10,000,000) | Deferred tax asset |\n| 4. Loan (capital) | 550,000 | 550,000 | 0 | N/A |\n| 4. Interest paid | 0 | 0 | 0 | N/A |\n\n• Donations: It was assumed that tax legislation does not allow donations to be deducted for tax purposes. No temporary difference results from donations, and thus a deferred tax asset or liability will not be recognized. This constitutes a permanent difference.",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences > Differences in Tax Base and Carrying Amount of Assets and Liabilities",
+    "chunkIndex": 20,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "s a deferred tax asset or liability will not be recognized. This constitutes a permanent difference.\n\n• Interest received in advance: Interest received in advance results in a temporary difference that gives rise to a deferred tax asset. A deferred tax asset arises because of an excess amount paid for taxes (when taxable income is greater than accounting profit), which is expected to be recovered from future operations.\n\n• Rent received in advance: The difference between the carrying amount and tax base is a temporary difference that leads to the recognition of a deferred tax asset.\n\n• Loan: There are no temporary differences, as a result of the loan or interest paid, and thus no deferred tax item is recognized.",
+    "sectionPath": "Learning Outcome > 2.3. Taxable and Deductible Temporary Differences > Differences in Tax Base and Carrying Amount of Assets and Liabilities",
+    "chunkIndex": 21,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "Permanent differences are differences between tax laws and accounting standards that will not be reversed at some future date. Because they will not be reversed at a future date, these differences do not give rise to deferred tax. These items typically include the following:\n\n• income or expense items not allowed by tax legislation, such as penalties and fines that are considered expenses for financial reporting purposes, but are not deductible for tax purposes; and\n\n• tax credits for some expenditures that directly reduce taxes. An example is tax credits provided by tax authorities to encourage the purchase of solar power or an electric vehicle.",
+    "sectionPath": "Learning Outcome > 2.4. Permanent Differences",
+    "chunkIndex": 22,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "credits provided by tax authorities to encourage the purchase of solar power or an electric vehicle.\n\nBecause no deferred tax item is created for permanent differences, all permanent differences result in a difference between the company’s tax rate and its statutory corporate income tax rate.",
+    "sectionPath": "Learning Outcome > 2.4. Permanent Differences",
+    "chunkIndex": 23,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "A company’s tax expense or its provision for income taxes, appears on its income statement and is an aggregate of its income tax payable (or recoverable in the case of a tax benefit) and any changes in deferred tax assets and liabilities. This approach, rather than simply reporting income taxes paid, follows the matching principle by reporting the tax consequences of all current period activities.\n\n[Figure: Question Set]\n\n• When accounting standards require recognition of an expense that is not permitted under tax laws, the result is a:\n\n• deferred tax liability.\n\n• temporary difference.\n\n• permanent difference.\n\nSolution:\n\nC is correct. Accounting items that are not deductible for tax purposes will not be reversed and thus result in permanent differences.",
+    "sectionPath": "Learning Outcome > 2.5. Tax Expense",
+    "chunkIndex": 24,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "t are not deductible for tax purposes will not be reversed and thus result in permanent differences.\n\n• When certain expenditures result in tax credits that directly reduce taxes, the company will most likely record:\n\n• a deferred tax asset.\n\n• a deferred tax liability.\n\n• no deferred tax asset or liability.\n\nSolution:\n\nC is correct. Tax credits that directly reduce taxes are a permanent difference, and permanent differences do not give rise to deferred tax.\n\n• In early 2018, Sanborn Company must pay the tax authority EUR37,000 on the income it earned in 2017. This amount was most likely recorded on the company’s 31 December 2017 financial statements as:\n\n• taxes payable.\n\n• income tax expense.\n\n• a deferred tax liability.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 2.5. Tax Expense",
+    "chunkIndex": 25,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "cial statements as:\n\n• taxes payable.\n\n• income tax expense.\n\n• a deferred tax liability.\n\nSolution:\n\nA is correct. The taxes a company must pay in the immediate future are taxes payable.",
+    "sectionPath": "Learning Outcome > 2.5. Tax Expense",
+    "chunkIndex": 26,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 27,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how deferred tax liabilities and assets are created and the factors that determine how a company’s deferred tax liabilities and assets should be treated for the purposes of financial analysis\nDeferred tax assets and liabilities arise from temporary differences in accounting profit and taxable income. Deferred tax assets represent taxes that have been paid (or often the carrying forward of losses from previous periods) but have not yet been recognized on the income statement. Deferred tax liabilities occur when financial accounting income tax expense is greater than regulatory income tax expense. At the end of each reporting period, deferred tax assets and liabilities are recalculated by comparing the tax bases and carrying amounts of the balance sheet items. The changes in deferred tax assets and liabilities are added to income tax payable to determine the company’s income tax expense (or credit) as it is reported on the income statement.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 28,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "to determine the company’s income tax expense (or credit) as it is reported on the income statement.\n\nIf statutory tax rates change, the recorded value of a deferred tax asset or deferred tax liability would also change. For example, assume a tax authority reduces the statutory corporate tax rate from 35 percent to 21 percent. Because the future tax benefit would be reduced, the recorded value of a deferred tax asset would decrease. Similarly, because the amount of a future tax obligation decreases, the value of a corresponding deferred tax liability would also decrease.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 29,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "Pinto Construction receives advance payments from customers that are immediately taxable but these payments are not recognized as accounting income until Pinto Construction fulfills its obligations in later reporting periods. A deferred tax liability may be created only if the company expects to be able to realize the economic benefit of the deferred tax liability in the future. In this example, the equipment is used in the core business of Pinto Construction. If the company is a going concern and has stable earnings, there should be no doubt that future economic benefits will result from the equipment, and it would be appropriate to create the deferred tax item.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets",
+    "chunkIndex": 30,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "enefits will result from the equipment, and it would be appropriate to create the deferred tax item.\n\nIf, however, it were doubtful that future economic benefits will be realized from a temporary difference (i.e., if Pinto Construction was being liquidated), the temporary difference will not lead to recognition of a deferred tax asset. If a deferred tax asset was recognized previously, but there was sufficient doubt about the economic benefits being realized, then, under IFRS, an existing deferred tax asset would be reversed. Under US GAAP, a valuation allowance would be established to reduce the amount of the deferred tax asset to the amount that is more likely than not to be realized. In assessing future economic benefits, much is left to the discretion of management in assessing the temporary differences and the issue of future economic benefits.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets",
+    "chunkIndex": 31,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "tion of management in assessing the temporary differences and the issue of future economic benefits.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets",
+    "chunkIndex": 32,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The information in Exhibit 4 pertains to a hypothetical company, Reston Partners.\n\n[Figure: Exhibit 4: Reston Partners Consolidated Income Statement]",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 33,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "etical company, Reston Partners.\n\n[Figure: Exhibit 4: Reston Partners Consolidated Income Statement]\n\n| Period Ending 31 March | Year 3 | Year 2 | Year 1 |\n| --- | --- | --- | --- |\n| Revenue | GBP40,000 | GBP30,000 | GBP25,000 |\n| Other net gains | 2,000 | 0 | 0 |\n| Changes in inventories of finished goods and work in progress | 400 | 180 | 200 |\n| Raw materials and consumables used | (5,700) | (4,000) | (8,000) |\n| Depreciation expense | (2,000) | (2,000) | (2,000) |\n| Other expenses | (6,000) | (5,900) | (4,500) |\n| Interest expense | (2,000) | (3,000) | (6,000) |\n| Profit before tax | GBP26,700 | GBP15,280 | GBP4,700 |\nThe financial performance and accounting profit of Reston Partners on this income statement is based on accounting principles appropriate for the jurisdiction in which Reston Partners operates. The principles used to calculate accounting profit (profit before tax) may differ from the principles applied for tax purposes (the calculation of taxable income). For illustrative purposes, however, assume that all income and expenses on the income statement are treated identically for tax and accounting purposes except depreciation.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 34,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "on the income statement are treated identically for tax and accounting purposes except depreciation.\n\nThe depreciation is related to equipment owned by Reston Partners. For simplicity, assume that the equipment was purchased at the beginning of Year 1. Depreciation should thus be calculated and expensed for the full year. Assume that accounting standards permit equipment to be depreciated on a straight-line basis over a 10-year period, whereas the tax standards in the jurisdiction specify that equipment should be depreciated on a straight-line basis over a seven-year period. For simplicity, assume a salvage value of GBP0 at the end of the equipment’s useful life. Both methods will result in the full depreciation of the asset over the respective tax or accounting life.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 35,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ethods will result in the full depreciation of the asset over the respective tax or accounting life.\n\nThe equipment was originally purchased for GBP20,000. In accordance with accounting standards, over the next 10 years the company will recognize annual depreciation of GBP2,000 (GBP20,000 ÷ 10) as an expense on its income statement and for the determination of accounting profit. For tax purposes, however, the company will recognize GBP2,857 (GBP20,000 ÷ 7) in depreciation each year. Each fiscal year the depreciation expense related to the use of the equipment will, therefore, differ for tax and accounting purposes (tax base vs. carrying amount), resulting in a difference between accounting profit and taxable income.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 36,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "x base vs. carrying amount), resulting in a difference between accounting profit and taxable income.\n\nThe previous income statement reflects accounting profit (depreciation at GBP2,000 per year). Exhibit 5 shows the taxable income for each fiscal year.\n\n[Figure: Exhibit 5: Taxable Income (British pound millions)]",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 37,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "e taxable income for each fiscal year.\n\n[Figure: Exhibit 5: Taxable Income (British pound millions)]\n\n| Taxable Income | Year 3 | Year 2 | Year 1 |\n| --- | --- | --- | --- |\n| Revenue | GBP40,000 | GBP30,000 | GBP25,000 |\n| Other net gains | 2,000 | 0 | 0 |\n| Changes in inventories of finished goods and work in progress | 400 | 180 | 200 |\n| Raw materials and consumables used | (5,700) | (4,000) | (8,000) |\n| Depreciation expense | (2,857) | (2,857) | (2,857) |\n| Other expenses | (6,000) | (5,900) | (4,500) |\n| Interest expense | (2,000) | (3,000) | (6,000) |\n| Taxable income | GBP25,843 | GBP14,423 | GBP3,843 |\nThe carrying amount and tax base for the equipment is shown in Exhibit 6:\n\n[Figure: Exhibit 6: Tax Base for Equipment (British pound millions)]",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 38,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "uipment is shown in Exhibit 6:\n\n[Figure: Exhibit 6: Tax Base for Equipment (British pound millions)]\n\n|  | Year 3 | Year 2 | Year 1 |\n| --- | --- | --- | --- |\n| Equipment value for accounting purposes (carrying amount) (depreciation of GBP2,000/year) | GBP14,000 | GBP16,000 | GBP18,000 |\n| Equipment value for tax purposes (tax base) (depreciation of GBP2,857/year) | GBP11,429 | GBP14,286 | GBP17,143 |\n| Difference | GBP2,571 | GBP1,714 | GBP857 |\nAt each balance sheet date, the tax base and carrying amount of all assets and liabilities must be determined. The income tax payable by Reston Partners will be based on the taxable income of each fiscal year. If a tax rate of 30 percent is assumed, then the income taxes payable for years 1, 2, and 3 are GBP1,153 (30% × 3,843), GBP4,327 (30% × 14,423), and GBP7,753 (30% × 25,843), respectively.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 39,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "nd 3 are GBP1,153 (30% × 3,843), GBP4,327 (30% × 14,423), and GBP7,753 (30% × 25,843), respectively.\n\nRemember, though, that if the tax obligation is calculated based on accounting profits, it will differ because of the differences between the tax base and the carrying amount of equipment. The difference in each fiscal year is reflected in the table above. In each fiscal year the carrying amount of the equipment exceeds its tax base. For tax purposes, therefore, the asset tax base is less than its carrying value under financial accounting principles. The difference results in a deferred tax liability as shown in Exhibit 7.\n\n[Figure: Exhibit 7: \n                        Deferred Tax Liability (British pound millions)]",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 40,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "it 7.\n\n[Figure: Exhibit 7: \n                        Deferred Tax Liability (British pound millions)]\n\n| Deferred tax liability | Year 3 | Year 2 | Year 1 |\n| --- | --- | --- | --- |\n| GBP771 | GBP514 | GBP257 |\n| (Difference between tax base and carrying amount) × tax rate |\n| Year 1: GBP(18,000 − 17,143) × 30 percent = 257 |  |  |  |\n| Year 2: GBP(16,000 − 14,286) × 30 percent = 514 |  |  |  |\n| Year 3: GBP(14,000 − 11,429) × 30 percent = 771 |  |  |  |\nThe comparison of the tax base and carrying amount of equipment shows what the deferred tax liability should be on a particular balance sheet date. In each fiscal year, only the change in the deferred tax liability should be included in the calculation of the income tax expense reported on the income statement prepared for accounting purposes.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 41,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ulation of the income tax expense reported on the income statement prepared for accounting purposes.\n\nOn the income statement, the company’s income tax expense will be the sum of change in the deferred tax liability and the income tax payable.\n\n[Figure: Exhibit 8: Deferred Tax Liability (British pound millions)]",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 42,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ty and the income tax payable.\n\n[Figure: Exhibit 8: Deferred Tax Liability (British pound millions)]\n\n|  | Year 3 | Year 2 | Year 1 |\n| --- | --- | --- | --- |\n| Income tax payable (based on tax accounting) | GBP7,753 | GBP4,327 | GBP1,153 |\n| Change in deferred tax liability | 257 | 257 | 257 |\n| Income tax (based on financial accounting) | GBP8,010 | GBP4,584 | GBP1,410 |\nNote that because the different treatment of depreciation is a temporary difference, the income tax on the income statement is 30 percent of the accounting profit, although only a part is income tax payable and the rest is a deferred tax liability.\n\nThe consolidated income statement of Reston Partners including income tax is presented in Exhibit 9:",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 43,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The consolidated income statement of Reston Partners including income tax is presented in Exhibit 9:\n\n[Figure: Exhibit 9: Reston Partners Consolidated Income Statement (British pound millions)]",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 44,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ibit 9:\n\n[Figure: Exhibit 9: Reston Partners Consolidated Income Statement (British pound millions)]\n\n| Period Ending 31 March | Year 3 | Year 2 | Year 1 |\n| --- | --- | --- | --- |\n| Revenue | GBP40,000 | GBP30,000 | GBP25,000 |\n| Other net gains | 2,000 | 0 | 0 |\n| Changes in inventories of finished goods and work in progress | 400 | 180 | 200 |\n| Raw materials and consumables used | (5,700) | (4,000) | (8,000) |\n| Depreciation expense | (2,000) | (2,000) | (2,000) |\n| Other expenses | (6,000) | (5,900) | (4,500) |\n| Interest expense | (2,000) | (3,000) | (6,000) |\n| Profit before tax | GBP26,700 | GBP15,280 | GBP4,700 |\n| Income tax | (8,010) | (4,584) | (1,410) |\n| Profit after tax | GBP18,690 | GBP10,696 | GBP3,290 |\nAny amount paid to the tax authorities will reduce the liability for income tax payable and be reflected on the statement of cash flows of the company.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 45,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "the liability for income tax payable and be reflected on the statement of cash flows of the company.\n\n[Figure: Question Set]\n\n• Using the straight-line method of depreciation for reporting purposes and accelerated depreciation for tax purposes would most likely result in a:\n\n• deferred tax asset.\n\n• valuation allowance.\n\n• temporary difference.\n\nSolution:\n\nC is correct. Because the differences between tax and financial accounting will correct over time, the resulting deferred tax liability, for which the expense was charged to the income statement but the tax authority has not yet been paid, will be a temporary difference. A valuation allowance would only arise if there was doubt over the company’s ability to earn sufficient income in the future to require paying the tax.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 46,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "doubt over the company’s ability to earn sufficient income in the future to require paying the tax.\n\n• Income tax expense reported on a company’s income statement equals taxes payable, plus the net increase in:\n\n• deferred tax assets and deferred tax liabilities.\n\n• deferred tax assets, less the net increase in deferred tax liabilities.\n\n• deferred tax liabilities, less the net increase in deferred tax assets.\n\nSolution:\n\nC is correct. Higher reported tax expense relative to taxes paid will increase the deferred tax liability, whereas lower reported tax expense relative to taxes paid increases the deferred tax asset.\n\n• Analysts should treat deferred tax liabilities that are expected to reverse as:\n\n• equity.\n\n• liabilities.\n\n• neither liabilities nor equity.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 47,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "are expected to reverse as:\n\n• equity.\n\n• liabilities.\n\n• neither liabilities nor equity.\n\nSolution:\n\nB is correct. If the liability is expected to reverse (and thus require a cash tax payment) the deferred tax represents a future liability.\n\n• When accounting standards require an asset to be expensed immediately but tax rules require the item to be capitalized and amortized, the company will most likely record:\n\n• a deferred tax asset.\n\n• a deferred tax liability.\n\n• no deferred tax asset or liability.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 48,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "a deferred tax asset.\n\n• a deferred tax liability.\n\n• no deferred tax asset or liability.\n\nSolution:\n\nA is correct. The capitalization will result in an asset with a positive tax base and zero carrying value. The amortization means the difference is temporary. Because there is a temporary difference on an asset resulting in a higher tax base than carrying value, a deferred tax asset is created.\n\n• A company incurs a capital expenditure that may be amortized over five years for accounting purposes, but over four years for tax purposes. The company will most likely record:\n\n• a deferred tax asset.\n\n• a deferred tax liability.\n\n• no deferred tax asset or liability.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 49,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "a deferred tax asset.\n\n• a deferred tax liability.\n\n• no deferred tax asset or liability.\n\nSolution:\n\nB is correct. The difference is temporary, and the tax base will be lower (because of more rapid amortization) than the carrying value of the asset. The result will be a deferred tax liability.\n\n• A company receives advance payments from customers that are immediately taxable but will not be recognized for accounting purposes until the company fulfills its obligation. The company will most likely record:\n\n• a deferred tax asset.\n\n• a deferred tax liability.\n\n• no deferred tax asset or liability.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 50,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "a deferred tax asset.\n\n• a deferred tax liability.\n\n• no deferred tax asset or liability.\n\nSolution:\n\nA is correct. The advances represent a liability for the company. The carrying value of the liability exceeds the tax base (which is now zero). A deferred tax asset arises when the carrying value of a liability exceeds its tax base.\n\nThe information in Exhibit 10 pertains to questions 7–9.\n\nThe tax effects of temporary differences that give rise to deferred tax assets and liabilities are as follows (US dollar thousands):\n\n[Figure: Exhibit 10: Tax Assets and Liabilities]",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 51,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "liabilities are as follows (US dollar thousands):\n\n[Figure: Exhibit 10: Tax Assets and Liabilities]\n\n|  | Year 3 | Year 2 |\n| --- | --- | --- |\n| Deferred tax assets: |  |  |\n| Accrued expenses | USD8,613 | USD7,927 |\n| Tax credit and net operating loss carryforwards | 2,288 | 2,554 |\n| LIFO and inventory reserves | 5,286 | 4,327 |\n| Other | 2,664 | 2,109 |\n| Deferred tax assets | 18,851 | 16,917 |\n| Valuation allowance | (1,245) | (1,360) |\n| Net deferred tax assets | USD17,606 | USD15,557 |\n| Deferred tax liabilities: |  |  |\n| Depreciation and amortization | (USD27,338) | (USD29,313) |\n| Compensation and retirement plans | (3,831) | (8,963) |\n| Other | (1,470) | (764) |\n| Deferred tax liabilities | (32,639) | (39,040) |\n| Net deferred tax liability | (USD15,033) | (USD23,483) |",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 52,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "d tax liabilities | (32,639) | (39,040) |\n| Net deferred tax liability | (USD15,033) | (USD23,483) |\n\n• A reduction in the statutory tax rate would most likely benefit the company’s:\n\n• income statement and balance sheet.\n\n• income statement but not the balance sheet.\n\n• balance sheet but not the income statement.\n\nSolution:\n\nA is correct. A lower tax rate would increase net income on the income statement, and because the company has a net deferred tax liability, the net liability position on the balance sheet would also improve (be smaller).\n\n• If the valuation allowance had been the same in Year 3 as it was in Year 2, the company would have reported USD115 higher:\n\n• net income.\n\n• deferred tax assets.\n\n• income tax expense.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 53,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ave reported USD115 higher:\n\n• net income.\n\n• deferred tax assets.\n\n• income tax expense.\n\nSolution:\n\nC is correct. The reduction in the valuation allowance resulted in a corresponding reduction in the income tax provision.\n\n• Relative to the provision for income taxes in Year 3, the company’s cash tax payments were:\n\n• lower.\n\n• higher.\n\n• the same.\n\nSolution:\n\nB is correct. The net deferred tax liability was smaller in Year 3 than it was in Year 2, indicating that in addition to meeting the tax payments provided for in Year 3 the company also paid taxes that had been deferred in prior periods.",
+    "sectionPath": "Learning Outcome > 3.1. Realizability of Deferred Tax Assets > Reston Partners",
+    "chunkIndex": 54,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate, interpret, and contrast an issuer’s effective tax rate, statutory tax rate, and cash tax rate\nIncome taxes payable are primarily determined by the geographic composition of taxable income and the tax rates in each jurisdiction but can also be influenced by the nature of a business. Some companies benefit from special tax treatment—for example, from R&D tax credits or accelerated depreciation of fixed assets. Analysts should also be aware of any governmental or business changes that can alter tax rates.\n\nDifferences in tax rates can be an important driver of value. Generally, three types of tax rates are relevant to analysts:\n\n• The statutory tax rate, which is the corporate income tax rate in the country in which the company is domiciled.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 55,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "y tax rate, which is the corporate income tax rate in the country in which the company is domiciled.\n\n• The effective tax rate, which is calculated as the reported income tax expense amount on the income statement divided by the pre-tax income.\n\n• The cash tax rate, which is the tax paid in cash that period (cash tax) divided by pre-tax income.\n\nAs discussed previously, differences between cash taxes and reported taxes typically result from differences between financial accounting standards and tax laws and result from changes in deferred tax assets or deferred tax liabilities.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 56,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "g standards and tax laws and result from changes in deferred tax assets or deferred tax liabilities.\n\nIn forecasting tax expense and cash taxes, respectively, the effective tax rate and cash tax rate are key. A good understanding of their operational drivers and the financial structure of a company is useful in forecasting these tax rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 57,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "erational drivers and the financial structure of a company is useful in forecasting these tax rates.\n\nDifferences between the statutory tax rate and the effective tax rate can arise for many reasons. Tax credits, withholding tax on dividends, adjustments to previous years, and expenses not deductible for tax purposes are among the reasons for differences. Effective tax rates can also differ when companies are active outside the country in which they are domiciled. The effective tax rate becomes a blend of the different tax rates of the countries in which the activities take place in relation to the profit generated in each country. If a company reports a high profit in a country with a high tax rate and a low profit in a country with a low tax rate, the effective tax rate will be the weighted average of the rates and higher than the simple average tax rate of both countries.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 58,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "be the weighted average of the rates and higher than the simple average tax rate of both countries.\n\nIn general, an effective tax rate that is consistently lower than statutory rates or the effective tax rates reported by competitors is not necessarily unusual but might warrant additional attention when forecasting future tax expenses. The notes in the financial statements should disclose a reconciliation of the statutory tax rate to the effective rate and identify the items that significantly contribute to a temporarily high or low effective tax rate. The cash tax rate is used for forecasting cash flows, and the effective tax rate is relevant for projecting earnings on the income statement.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "cash flows, and the effective tax rate is relevant for projecting earnings on the income statement.\n\nIn developing an estimated tax rate for forecasts, analysts should adjust for one-time events. If the income from equity-method investees is a substantial part of pre-tax income and, also a volatile component of it, the effective tax rate excluding this amount is likely to be a better estimate for the future tax costs for a company. The tax impact from income from participations is disclosed in the notes on the financial statements.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "he tax impact from income from participations is disclosed in the notes on the financial statements.\n\nOften, a good starting point for estimating future tax expense is a tax rate based on normalized operating income, before the results from associates and special items. This normalized tax rate should be a good indication of the future tax expense, adjusted for special items, in an analyst’s earnings model.\n\nBuilding a model allows the effective tax amount to be found in the profit and loss projections and the cash tax amount on the cash flow statement (or given as supplemental information). The reconciliation between the profit and loss tax amount and the cash flow tax figures should be the change in the deferred tax asset or liability.\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ABC, a hypothetical company, operates in Countries A and B. The tax rate in Country A is 40 percent, and the tax rate in Country B is 10 percent. In the first year, the company generates an equal amount of profit before tax in each country, as shown in Exhibit 11.\n\n[Figure: Exhibit 11: Tax Rates That Differ by Jurisdiction]\n\n|  | A | B | Total |\n| --- | --- | --- | --- |\n| Profit before tax | 100 | 100 | 200 |\n| Effective tax rate | 40% | 10% | 25% |\n| Tax | 40 | 10 | 50 |\n| Net profit | 60 | 90 | 150 |\n\n• What will happen to the effective tax rate for the next three years if the profit before tax in Country A is stable but the profit before tax in Country B grows 15 percent annually?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 62,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "in Country A is stable but the profit before tax in Country B grows 15 percent annually?\n\nSolution:\n\nThe effective tax rate will gradually decline because a higher proportion of profit will be generated in the country with the lower tax rate each year. In Exhibit 12, the effective tax rate declines from 25 percent in the beginning to 22 percent in the third year.\n\n[Figure: Exhibit 12: Worksheet for Tax Rate Estimates Problem]",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 63,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ing to 22 percent in the third year.\n\n[Figure: Exhibit 12: Worksheet for Tax Rate Estimates Problem]\n\n|  | Year |\n| --- | --- |\n| 0 | 1 | 2 | 3 |\n| Profit before tax, Country A | 100 | 100 | 100 | 100 |\n| Growth rate |  | 0% | 0% | 0% |\n| Profit before tax, Country B | 100 | 115 | 132 | 152 |\n| Growth rate |  | 15% | 15% | 15% |\n| Total profit before tax | 200 | 215 | 232 | 252 |\n|  |  |  |  |  |\n| Effective tax rate, Country A | 40% | 40% | 40% | 40% |\n| Effective tax rate, Country B | 10% | 10% | 10% | 10% |\n|  |  |  |  |  |\n| Total tax | 50 | 52 | 53 | 55 |\n| Total effective tax rate | 25% | 24% | 23% | 22% |",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 64,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "|  |  |  |  |\n| Total tax | 50 | 52 | 53 | 55 |\n| Total effective tax rate | 25% | 24% | 23% | 22% |\n\n• Evaluate the cash tax and effective tax rates for the next three years if the tax authorities in Country A allow some costs (e.g., accelerated depreciation) to be taken sooner for tax purposes. Specifically, assume for Country A, the result is a 50 percent reduction in taxes paid in the current year (Year 0) but an increase in taxes paid by the same amount in the following year (Year 1) and in subsequent years. Assume stable profit before tax in Country A and 15 percent annual before-tax-profit growth in Country B.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 65,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ofit before tax in Country A and 15 percent annual before-tax-profit growth in Country B.\n\nSolution:\n\nThe combined cash tax rate (last line in Exhibit 13) will be 15 percent in the first year and then rebound in subsequent years. Only the rate for the first year will benefit from a tax deferral; in subsequent years, the deferral for a given year will be offset by the addition of the amount postponed from the previous year. The combined effective tax rate will be unaffected by the deferral. As shown in Exhibit 13, beginning with the second year (Year 1), the combined cash tax and effective tax rates decline over time because the growth in taxable income occurs in Country B, which has the lower tax rate.\n\n[Figure: Exhibit 13: Worksheet for Tax Rate Estimates Problem]",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 66,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "try B, which has the lower tax rate.\n\n[Figure: Exhibit 13: Worksheet for Tax Rate Estimates Problem]\n\n|  | Year |\n| --- | --- |\n| 0 | 1 | 2 | 3 |\n| Profit before tax, Country A | 100 | 100 | 100 | 100 |\n| Growth rate |  | 0% | 0% | 0% |\n| Profit before tax, Country B | 100 | 115 | 132 | 152 |\n| Growth rate |  | 15% | 15% | 15% |\n| Total profit before tax | 200 | 215 | 232 | 252 |\n|  |  |  |  |  |\n| Effective tax rate, Country A | 40% | 40% | 40% | 40% |\n| Effective tax rate, Country B | 10% | 10% | 10% | 10% |\n|  |  |  |  |  |\n| Total tax per income statement | 50 | 52 | 53 | 55 |\n| Total effective tax rate | 25% | 24% | 23% | 22% |\n|  |  |  |  |  |\n| Cash taxes, Country A | 20 | 40 | 40 | 40 |\n| Cash taxes, Country B | 10 | 12 | 13 | 15 |\n| Total cash tax | 30 | 52 | 53 | 55 |\n| Cash tax rate | 15% | 24% | 23% | 22% |",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 67,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "10 | 12 | 13 | 15 |\n| Total cash tax | 30 | 52 | 53 | 55 |\n| Cash tax rate | 15% | 24% | 23% | 22% |\n\n• Repeat the exercise of the Tax Rate Estimates Problem, but now assume that Country B, rather than Country A, allows some costs to be taken sooner for tax purposes and that the tax effect described applies to Country B. Continue to assume stable profit before tax in Country A and 15 percent annual profit growth in Country B.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 68,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "e stable profit before tax in Country A and 15 percent annual profit growth in Country B.\n\nSolution:\n\nThe combined effective tax rate is unchanged from Exhibit 12 and Exhibit 13. Because of the growth assumed for Country B, however, the annual tax postponement will result in a lower cash tax rate in Country B than the effective tax rate in Country B. Consequently, as shown in Exhibit 14, the combined cash tax rate will be less than the effective tax rate in Year 0.\n\n[Figure: Exhibit 14: Worksheet for Tax Rate Estimates Problem]",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 69,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "an the effective tax rate in Year 0.\n\n[Figure: Exhibit 14: Worksheet for Tax Rate Estimates Problem]\n\n|  | Year |\n| --- | --- |\n| 0 | 1 | 2 | 3 |\n| Profit before tax, Country A | 100 | 100 | 100 | 100 |\n| Growth rate |  | 0% | 0% | 0% |\n| Profit before tax, Country B | 100 | 115 | 132 | 152 |\n| Growth rate |  | 15% | 15% | 15% |\n| Total profit before tax | 200 | 215 | 232 | 252 |\n|  |  |  |  |  |\n| Effective tax rate, Country A | 40% | 40% | 40% | 40% |\n| Effective tax rate, Country B | 10% | 10% | 10% | 10% |\n|  |  |  |  |  |\n| Total tax per income statement | 50 | 52 | 53 | 55 |\n| Total effective tax rate | 25% | 24% | 23% | 22% |\n|  |  |  |  |  |\n| Cash taxes, Country A | 40 | 40 | 40 | 40 |\n| Cash taxes, Country B | 5 | 11 | 12 | 14 |\n| Total cash tax | 45 | 51 | 52 | 54 |\n| Cash tax rate | 23% | 24% | 23% | 22% |",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 70,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "5 | 11 | 12 | 14 |\n| Total cash tax | 45 | 51 | 52 | 54 |\n| Cash tax rate | 23% | 24% | 23% | 22% |\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > Tax Rate Estimates",
+    "chunkIndex": 71,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The difference between the effective tax rate and the cash tax rate for Johnson & Johnson (JNJ) is shown in Exhibit 15.\n\n[Figure: Exhibit 15: Johnson & Johnson Consolidated Statement of Earnings (US dollar millions)]",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 72,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "15.\n\n[Figure: Exhibit 15: Johnson & Johnson Consolidated Statement of Earnings (US dollar millions)]\n\n|  | 2021 | 2020 | 2019 |\n| --- | --- | --- | --- |\n| Sales to customers | 93,775 | 82,584 | 82,059 |\n| Cost of products sold | 29,855 | 28,427 | 27,556 |\n| Gross profit | 63,920 | 54,157 | 54,503 |\n| Selling, marketing, and administrative expense | 24,659 | 22,084 | 22,178 |\n| Research and development expense | 14,714 | 12,159 | 11,355 |\n| In-process research and development | 900 | 181 | 890 |\n| Interest income | (53) | (111) | (357) |\n| Interest expense | 183 | 201 | 318 |\n| Other (income) expense, net | 489 | 2,899 | 2,525 |\n| Restructuring | 252 | 247 | 266 |\n| Income before income taxes | 22,776 | 16,497 | 17,328 |\n| Provision for income taxes | 1,898 | 1,783 | 2,209 |\n| Net income | 20,878 | 14,714 | 15,119 |\nJNJ’s income tax expense for 2021 was USD1,898 million. Accordingly, JNJ’s effective tax rate was 8.3 percent (USD1,898/USD22,776). This is substantially lower than JNJ’s statutory tax rate of 21 percent as a US corporation. JNJ’s reconciliation of its statutory tax rate to its effective tax rate reported in its notes to financial statements shows that the primary driver of this differences is a lower tax rate on its business outside the United States.",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 73,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "he primary driver of this differences is a lower tax rate on its business outside the United States.\n\n| Tax rates: | 2021 | 2020 | 2019 |\n| --- | --- | --- | --- |\n| US statutory rate | 21.0% | 21.0% | 21.0% |\n| International operations | (16.4) | (9.9) | (5.9) |\n| US taxes on international income | 6.7 | 2.7 | 1.8 |\n| Tax benefits from loss on capital assets | (1.3) | (1.2) | (0.3) |\n| Tax benefits on share-based compensation | (1.0) | (1.5) | (0.5) |\n| Tax Cuts And Jobs Act related impacts | (0.5) | 0.7 | (3.9) |\n| All Other | (0.2) | (1.0) | 0.5 |\n| Effective tax rate | 8.3% | 10.8% | 12.7% |\n\n[Figure: Question Set]\n\n• Which of the following best describes a statutory tax rate?\n\n• Tax paid in cash that period divided by pre-tax income",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 74,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "owing best describes a statutory tax rate?\n\n• Tax paid in cash that period divided by pre-tax income\n\n• Corporate income tax rate in the country in which the company is domiciled\n\n• Reported income tax expense amount on the income statement divided by the pre-tax income\n\nSolution:\n\nB is correct. The statutory tax rate is the corporate income tax rate in the country in which the company is domiciled. A is incorrect because it describes the cash tax rate. C is incorrect because it describes the effective tax rate.\n\nPlease use the following information and Exhibit 16 and Exhibit 17 from Walmart’s 2021 Form 10-K to answer questions 2 and 3:",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 75,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "information and Exhibit 16 and Exhibit 17 from Walmart’s 2021 Form 10-K to answer questions 2 and 3:\n\nWalmart reported total revenues of USD572,762 million, income before taxes of USD18,696 million and consolidated net income of USD13,940 million. In addition, it disclosed the following information in its tax footnote:\n\n[Figure: Exhibit 16: Walmart’s 2021 Form 10-K]\n\n| Note 9: Taxes |\n| --- |\n| The components of income before income taxes are as follows: |\n\n| (in millions USD) | Fiscal Years Ended 31 January |\n| --- | --- |\n| 2022 | 2021 | 2020 |\n| US | 15,536 | 18,068 | 15,019 |\n| Non-US | 3,160 | 2,496 | 5,097 |\n| Total income before income taxes | 18,696 | 20,564 | 20,116 |\nA summary of the provision for income taxes is as follows:\n\n[Figure: Exhibit 17: Walmart’s 2021 Form 10-K]",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 76,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ary of the provision for income taxes is as follows:\n\n[Figure: Exhibit 17: Walmart’s 2021 Form 10-K]\n\n| (in millions USD) | Fiscal Years Ended 31 January |\n| --- | --- |\n| 2022 | 2021 | 2020 |\n| Current: |  |  |  |\n| US Federal | 3,313 | 2,991 | 2,794 |\n| US State and Local | 649 | 742 | 587 |\n| International | 1,553 | 1,127 | 1,205 |\n| Total current tax provision | 5,515 | 4,860 | 4,586 |\n|  |  |  |  |\n| Deferred: |  |  |  |\n| US Federal | (671) | 2,316 | 663 |\n| US State and Local | 41 | 23 | 35 |\n| International | (129) | (341) | (369) |\n| Total deferred tax expense (benefit) | (759) | 1,998 | 329 |\n| Total provision for income taxes | 4,756 | 6,858 | 4,915 |\n\n• Based on the information in Exhibit 16 and Exhibit 17, Walmart’s effective tax rate is closest to:\n\n• 25.4 percent.",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 77,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "formation in Exhibit 16 and Exhibit 17, Walmart’s effective tax rate is closest to:\n\n• 25.4 percent.\n\n• 29.5 percent.\n\n• 34.1 percent.\n\nSolution:\n\nA is correct. The effective tax rate is calculated as the total provision for income taxes (USD4,756 million) divided by Total income before taxes (USD18,696 million).\n\n• Based on the information in Exhibit 16 and Exhibit 17, Walmart’s cash tax rate is closest to:\n\n• 25.4 percent.\n\n• 29.5 percent.\n\n• 34.1 percent.\n\nSolution:\n\nB is correct. The cash tax rate is calculated as the current tax expense (USD5,515 million) divided by Total income before taxes (USD18,696 million).\n\nPlease use the following information to answer questions 4 and 5 below:",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 78,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "taxes (USD18,696 million).\n\nPlease use the following information to answer questions 4 and 5 below:\n\nNeutrino is a hypothetical company that is domiciled in the United States and that has significant operations in Ireland. The Statutory Tax rate in the United States is 21 percent, and the statutory tax rate in Ireland is 12 percent. Assume that Neutrino earns USD1,000 in profit before taxes in each country during year 20X1.\n\n• Assuming that there are no other differences between Neutrino’s effective and statutory tax rates, Neutrino’s combined effective tax rate is closest to:\n\n• 12.0 percent.\n\n• 16.5 percent.\n\n• 21.0 percent.\n\nSolution:\n\nB is correct. Taxes are calculated as: (USD1,000 × 21%) + (USD1,000 × 12%) = USD330; Effective tax rate = USD330/USD2,000 = 16.5%.",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 79,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ated as: (USD1,000 × 21%) + (USD1,000 × 12%) = USD330; Effective tax rate = USD330/USD2,000 = 16.5%.\n\n• Assume on January 1 the following year, 20X2, Neutrino acquires company EFG, which is domiciled in South Korea. The statutory tax rate in South Korea is 25 percent. EFG earns USD500 in profits in 20X2. Assuming US and Ireland operations each increase pre-tax profits by 25 percent, the effective tax rate in 20X2 for the consolidated entity is closest to:\n\n• 6.5 percent.\n\n• 17.9 percent.\n\n• 22.0 percent.\n\nSolution:\n\nB is correct. The effective tax rate in 20X2 for the consolidated entity is calculated as follows:",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 80,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "B is correct. The effective tax rate in 20X2 for the consolidated entity is calculated as follows:\n\n| Country | Taxable Income | Statutory Rate | Taxes |\n| --- | --- | --- | --- |\n| United States | USD1,250 | 21% | USD262.50 |\n| Ireland | 1,250 | 12 | 150.00 |\n| South Korea | 500 | 25 | 125.00 |\n| Total | USD3,000 |  | 537.50 |\n|  |  |  |  |\n| Effective tax rate: | 537.50/3,000 | 17.9% |",
+    "sectionPath": "Learning Outcome > Johnson & Johnson",
+    "chunkIndex": 81,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ analyze disclosures relating to deferred tax items and the effective tax rate reconciliation and explain how information included in these disclosures affects a company’s financial statements and financial ratios\nThe Consolidated Statements of Operations (Income Statements) and Consolidated Balance Sheets for Micron Technology (MU), a global technology company based in the US, are provided in Exhibit 18 and Exhibit 19, respectively. Exhibit 18 provides the income tax note disclosures for MU for the 2015, 2016, and 2017 fiscal years.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 82,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "xhibit 18 provides the income tax note disclosures for MU for the 2015, 2016, and 2017 fiscal years.\n\nMU’s income tax provision (i.e., income tax expense) for fiscal year 2017 is USD114 million (see Exhibit 18). The income tax note disclosure in Exhibit 20 reconciles how the income tax provision was determined beginning with MU’s reported income before taxes (shown in Exhibit 20 as USD5,196 million for fiscal year 2017). The note disclosure then denotes the income tax provision for 2017 that is current (USD153 million), which is then offset by the deferred tax benefit for foreign taxes (USD39 million), for a net income tax provision of USD114 million. Exhibit 20 further shows a reconciliation of how the income tax provision was derived from the US federal statutory rate. Many public companies comply with this required disclosure by displaying the information in percentage terms, but MU has elected to provide the disclosure in absolute dollar amounts. From this knowledge, for 2017, we can see that the dollar amount shown for US federal income tax provision at the statutory rate (USD1,819 million) was determined by multiplying MU’s income before taxes by the 35 percent US federal statutory rate (USD5,196 × 0.35 = USD1,819).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 83,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "g MU’s income before taxes by the 35 percent US federal statutory rate (USD5,196 × 0.35 = USD1,819).\n\nIn addition, the note disclosure in Exhibit 20 provides detailed information about the derivation of the deferred tax assets (USD766 million for 2017) and deferred tax liabilities (USD17 million for 2017). These deferred tax assets are shown separately on MU’s consolidated balance sheet for fiscal year 2017 with noncurrent assets (see Exhibit 19), while the deferred tax liabilities are included in other noncurrent liabilities (also see Exhibit 19).\n\n[Figure: Exhibit 18: Micron Technology, Inc. Consolidated Statements of Operations (US dollar millions, except per share)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 84,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "icron Technology, Inc. Consolidated Statements of Operations (US dollar millions, except per share)]\n\n| For the Year Ended | 31 Aug. 2017 |  | 1 Sept. 2016 |  | 3 Sept. 2015 |\n| --- | --- | --- | --- | --- | --- |\n| Net sales | 20,322 |  | USD12,399 |  | USD16,192 |\n| Cost of goods sold | 11,886 |  | 9,894 |  | 10,977 |\n| Gross margin | 8,436 |  | 2,505 |  | 5,215 |\n| Selling, general and administrative | 743 |  | 659 |  | 719 |\n| Research and development | 1,824 |  | 1,617 |  | 1,540 |\n| Restructure and asset impairments | 18 |  | 67 |  | 3 |\n| Other operating (income) expense, net | (17) |  | (6) |  | (45) |\n| Operating income | 5,868 |  | 168 |  | 2,998 |\n| Interest income (expense), net | (560) |  | (395) |  | (336) |\n| Other non-operating income (expense), net | (112) |  | (54) |  | (53) |\n| Income tax (provision) benefit | (114) |  | (19) |  | (157) |\n| Equity in net income (loss) of equity method investees | 8 |  | 25 |  | 447 |\n| Net income (loss) attributable to noncontrolling interests | (1) |  | (1) |  | — |\n| Net income (loss) attributable to Micron | USD5,089 |  | USD(276) |  | USD2,899 |\n| Earnings (loss) per share: |  |  |  |  |  |\n| Basic | USD4.67 |  | USD(0.27) |  | USD2.71 |\n| Diluted | USD4.41 |  | USD(0.27) |  | USD2.47 |\n| Number of shares used in per share calculations: |  |  |  |  |  |\n| Basic | 1,089 |  | 1,036 |  | 1,070 |\n| Diluted | 1,154 |  | 1,036 |  | 1,170 |",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 85,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": ": |  |  |  |  |  |\n| Basic | 1,089 |  | 1,036 |  | 1,070 |\n| Diluted | 1,154 |  | 1,036 |  | 1,170 |\n\n[Figure: Exhibit 19: Micron Technology, Inc. Consolidated Balance Sheets (US dollar millions)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 86,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "| As of | 31 Aug.  2017 |  | 1 Sept.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 87,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "| As of | 31 Aug.  2017 |  | 1 Sept. 2016 |\n| --- | --- | --- | --- |\n| Assets |  |  |  |\n| Cash and equivalents | USD5,109 |  | USD4,140 |\n| Short-term investments | 319 |  | 258 |\n| Receivables | 3,759 |  | 2,068 |\n| Inventories | 3,123 |  | 2,889 |\n| Other current assets | 147 |  | 140 |\n| Total current assets | 12,457 |  | 9,495 |\n| Long-term marketable investments | 617 |  | 414 |\n| Property, plant and equipment, net | 19,431 |  | 14,686 |\n| Equity method investments | 16 |  | 1,364 |\n| Intangible assets, net | 387 |  | 464 |\n| Deferred tax assets | 766 |  | 657 |\n| Other noncurrent assets | 1,662 |  | 460 |\n| Total assets | USD35,336 |  | USD27,540 |\n| Liabilities and shareholders’ equity |\n| Accounts payable and accrued expenses | USD3,664 |  | USD3,879 |\n| Deferred income | 408 |  | 200 |\n| Current debt | 1,262 |  | 756 |\n| Total current liabilities | 5,334 |  | 4,835 |\n| Long-term debt | 9,872 |  | 9,154 |\n| Other noncurrent liabilities | 639 |  | 623 |\n| Total liabilities | 15,845 |  | 14,612 |\n| Redeemable convertible notes | 21 |  | — |\n| Micron shareholder’s equity |  |  |  |\n| Common stock of USD0.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 88,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ble convertible notes | 21 |  | — |\n| Micron shareholder’s equity |  |  |  |\n| Common stock of USD0.\n\n[Figure: Exhibit 20: \n               Micron Technology, Inc. Income Taxes Note to the Consolidated Financial Statements]\nIncome (loss) before taxes and the income tax (provision) benefit consisted of the following:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 89,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ments]\nIncome (loss) before taxes and the income tax (provision) benefit consisted of the following:\n\n| (USD millions) | 2017 |  | 2016 |  | 2015 |\n| --- | --- | --- | --- | --- | --- |\n| Income (loss) before income taxes, net income (loss) attributable to noncontrolling interests, and equity in net income (loss) of equity method investees |  |  |  |  |  |\n| Foreign | USD5,252 |  | (USD353) |  | USD2,431 |\n| US | (56) |  | 72 |  | 178 |\n|  | USD5,196 |  | (USD281) |  | USD2,609 |\n| Income tax (provision) benefit: |  |  |  |  |  |\n| Current: |  |  |  |  |  |\n| Foreign | (USD152) |  | (USD27) |  | (USD93) |\n| State | (1) |  | (1) |  | (1) |\n| US federal | — |  | — |  | 6 |\n|  | (153) |  | (28) |  | (88) |\n| Deferred: |  |  |  |  |  |\n| US federal | — |  | 39 |  | 15 |\n| State | — |  | 2 |  | 1 |\n| Foreign | 39 |  | (32) |  | (85) |\n|  | 39 |  | 9 |  | (69) |\n| Income tax (provision) | (USD114) |  | (USD19) |  | (USD157) |\nThe company’s income tax (provision) computed using the US federal statutory rate and the company’s income tax (provision) benefit is reconciled as shown in Exhibit 21:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 90,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "tatutory rate and the company’s income tax (provision) benefit is reconciled as shown in Exhibit 21:\n\n[Figure: Exhibit 21: Company Income Tax (US dollar millions)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 91,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "is reconciled as shown in Exhibit 21:\n\n[Figure: Exhibit 21: Company Income Tax (US dollar millions)]\n\n|  | 2017 |  | 2016 |  | 2015 |\n| --- | --- | --- | --- | --- | --- |\n| US federal income tax (provision) benefit at statutory rate | (USD1,819) |  | USD98 |  | (USD913) |\n| Foreign tax rate differential | 1,571 |  | (300) |  | 515 |\n| Change in valuation allowance | 64 |  | 63 |  | 260 |\n| Change in unrecognized tax benefits | 12 |  | 52 |  | (118) |\n| Tax credits | 66 |  | 48 |  | 53 |\n| Noncontrolling investment transactions | — |  | — |  | 57 |\n| Other | (8) |  | 20 |  | (11) |\n| Income tax (provision) benefit | (114) |  | (USD19) |  | (USD157) |\nState taxes reflect investment tax credits of USD233 million at 31 August 2017. Deferred income taxes reflect the net tax effects of temporary differences between the bases of assets and liabilities for financial reporting and income tax purposes. The company’s deferred tax assets and liabilities consist of the following as of the end of the periods shown in Exhibit 22:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 92,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ax assets and liabilities consist of the following as of the end of the periods shown in Exhibit 22:\n\n[Figure: Exhibit 22: Deferred Tax Assets and Liabilities (US dollar millions)]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 93,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "|  | 2017 |  | 2016 |\n| --- | --- | --- | --- |\n| Deferred tax assets: |  |  |  |\n| Net operating loss and tax credit carryforwards | USD3,426 |  | USD3,014 |\n| Accrued salaries, wages, and benefits | 211 |  | 142 |\n| Other accrued liabilities | 59 |  | 76 |\n| Other | 86 |  | 65 |\n| Gross deferred assets | 3,782 |  | 3,297 |\n| Less valuation allowance | (2,321) |  | (2,107) |\n| Deferred tax assets, net of valuation allowance | 1,461 |  | 1,190 |\n| Deferred tax liabilities: |  |  |  |\n| Debt discount | (145) |  | (170) |\n| Property, plant, and equipment | (300) |  | (135) |\n| Unremitted earnings on certain subsidiaries | (123) |  | (121) |\n| Product and process technology | (85) |  | (81) |\n| Other | (59) |  | (28) |\n| Deferred tax liabilities | (712) |  | (535) |\n| Net deferred tax assets | USD749 |  | USD655 |\n| Reported as: |  |  |  |\n| Current deferred tax assets (included in other current assets) | USD— |  | USD— |\n| Deferred tax assets | 766 |  | 657 |\n| Current deferred tax liabilities (included in accounts payable and accrued expenses) | — |  | — |\n| Deferred tax liabilities (included in other noncurrent liabilities) | (17) |  | (2) |\n| Net deferred tax assets | USD749 |  | USD655 |\nThe company has a valuation allowance against substantially all of its US net deferred tax assets.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 94,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "|\nThe company has a valuation allowance against substantially all of its US net deferred tax assets. As of 31 August 2017, the company had aggregate US tax net operating loss carryforwards of USD3. 88 billion and unused US tax credit carryforwards of USD416 million.  The company also has unused state tax net operating loss carryforwards of USD1. 95 billion and unused state tax credits of USD233 million.  The net operating loss carryforwards and the tax credit carryforwards expire between 2018 to 2037.\n\nThe changes in valuation allowance of USD64 million and USD63 million in 2017 and 2016, respectively, are primarily a result of uncertainties of realizing certain US and foreign net operating losses and certain tax credit carryforwards.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 95,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "nties of realizing certain US and foreign net operating losses and certain tax credit carryforwards.\n\nProvision has been made for deferred taxes on undistributed earnings of non-US subsidiaries to the extent that dividend payments from such companies are expected to result in additional tax liability. Remaining undistributed earnings of USD12.91 billion as of 31 August 2017 have been indefinitely reinvested. Determination of the amount of unrecognized deferred tax liability on these unremitted earnings is not practicable.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 96,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "Use the financial statement information and disclosures provided by MU in Exhibit 18–Exhibit 20 to answer the following questions:\n\n• MU discloses a valuation allowance of USD2,321 million (see Exhibit 20) against gross deferred assets of USD3,782 million in 2017. Does the existence of this valuation allowance have any implications concerning MU’s future earnings prospects?\n\nSolution:\n\nAccording to Exhibit 20, MU’s deferred tax assets expire gradually until 2037 (2018 to 2037 for the net operating loss carryforwards and the tax credit carryforwards).",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 97,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "until 2037 (2018 to 2037 for the net operating loss carryforwards and the tax credit carryforwards).\n\nBecause the company is still relatively young, it is likely that most of these expirations occur toward the end of that period. Because cumulative US tax net operating loss carryforwards total USD3.88 billion, the valuation allowance could imply that MU is not reasonably expected to earn USD3.88 billion over the next 20 years. However, as we can see in Exhibit 18, MU earned a profit for 2017 and 2015, thereby showing that the allowance could be adjusted downward if the company continues to generate profits in the future and making it more likely than not that the deferred tax asset would be recognized.",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 98,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ts in the future and making it more likely than not that the deferred tax asset would be recognized.\n\n• How would MU’s deferred tax assets and deferred tax liabilities be affected if the federal statutory tax rate was changed to 21 percent?\n\nSolution:\n\nMU’s total deferred tax assets exceed total deferred tax liabilities by USD749 million. A change in the federal statutory tax rate to 21 percent from the current rate of 35 percent would make these net deferred assets less valuable. Also, because it is possible that the deferred tax asset valuation allowance could be adjusted downward in the future (see discussion to solution 1), the impact could be far greater in magnitude.\n\n• How would reported earnings have been affected if MU were not using a valuation allowance?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 99,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ow would reported earnings have been affected if MU were not using a valuation allowance?\n\nSolution:\n\nThe disclosure in Exhibit 20 shows that the increase in the valuation allowance increased the income tax provision as reported on the income statement by USD64 million in 2017. Additional potential reductions in the valuation allowance could similarly reduce reported income taxes (actual income taxes would not be affected by a valuation allowance established for financial reporting) in future years (see discussion to solution 1).\n\n• How would MU’s USD3.88 billion in net operating loss carryforwards in 2017 (see Exhibit 20) affect the valuation that an acquiring company would be willing to offer?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 100,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "see Exhibit 20) affect the valuation that an acquiring company would be willing to offer?\n\nSolution:\n\nIf an acquiring company is profitable, it may be able to use MU’s tax loss carryforwards to offset its own tax liabilities. The value to an acquirer would be the present value of the carryforwards, based on the acquirer’s tax rate and expected timing of realization. The higher the acquiring company’s tax rate, and the more profitable the acquirer, the sooner it would be able to benefit. Therefore, an acquirer with a high current tax rate would theoretically be willing to pay more than an acquirer with a lower tax rate.",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 101,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "current tax rate would theoretically be willing to pay more than an acquirer with a lower tax rate.\n\n• Under what circumstances should the analyst consider MU’s deferred tax liability as debt or as equity? Under what circumstances should the analyst exclude MU’s deferred tax liability from both debt and equity when calculating the debt-to-equity ratio?\n\nSolution:",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 102,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ferred tax liability from both debt and equity when calculating the debt-to-equity ratio?\n\nSolution:\n\nThe analyst should classify the deferred tax liability as debt if the liability is expected to reverse with subsequent tax payment. If the liability is not expected to reverse, there is no expectation of a cash outflow and the liability should be treated as equity. By way of example, future company losses may preclude the payment of any income taxes, or changes in tax laws could result in taxes that are never paid. The deferred tax liability should be excluded from both debt and equity when both the amounts and timing of tax payments resulting from the reversals of temporary differences are uncertain.\n\n[Figure: Question Set]\n\n• Deferred tax liabilities should be treated as equity when:",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 103,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "are uncertain.\n\n[Figure: Question Set]\n\n• Deferred tax liabilities should be treated as equity when:\n\n• they are not expected to reverse.\n\n• the timing of tax payments is uncertain.\n\n• the amount of tax payments is uncertain.\n\nSolution:\n\nA is correct. If the liability will not reverse, there will be no required tax payment in the future and the “liability” should be treated as equity.\n\n• When both the timing and amount of tax payments are uncertain, analysts should treat deferred tax liabilities as:\n\n• equity.\n\n• liabilities.\n\n• neither liabilities nor equity.\n\nSolution:\n\nC is correct. The deferred tax liability should be excluded from both debt and equity when both the amounts and timing of tax payments resulting from the reversals of temporary differences are uncertain.",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 104,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "unts and timing of tax payments resulting from the reversals of temporary differences are uncertain.\n\nNote I: Income Taxes\n\nThe components of earnings before income taxes are shown in Exhibit 23:\n\n[Figure: Exhibit 23: \n                     Earnings before Income Taxes (US dollar thousands)]\n\n|  | Year 3 |  | Year 2 |  | Year 1 |\n| --- | --- | --- | --- | --- | --- |\n| Earnings before income taxes: |\n| United States | USD88,157 |  | USD75,658 |  | USD59,973 |\n| Foreign | 116,704 |  | 113,509 |  | 94,760 |\n| Total | USD204,861 |  | USD189,167 |  | USD154,733 |\nThe components of the provision for income taxes are shown in Exhibit 24:\n\n[Figure: Exhibit 24: \n                     Provision for Income Taxes (US dollar thousands)]",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 105,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "it 24:\n\n[Figure: Exhibit 24: \n                     Provision for Income Taxes (US dollar thousands)]\n\n|  | Year 3 |  | Year 2 |  | Year 1 |\n| --- | --- | --- | --- | --- | --- |\n| Income taxes |\n| Current: |  |  |  |  |  |\n| Federal | USD30,632 |  | USD22,031 |  | USD18,959 |\n| Foreign | 28,140 |  | 27,961 |  | 22,263 |\n|  | USD58,772 |  | USD49,992 |  | USD41,222 |\n| Deferred: |  |  |  |  |  |\n| Federal | (USD4,752) |  | USD5,138 |  | USD2,336 |\n| Foreign | 124 |  | 1,730 |  | 621 |\n|  | (4,628) |  | 6,868 |  | 2,957 |\n| Total | USD54,144 |  | USD56,860 |  | USD44,179 |\n\n• In Year 3, the company’s US GAAP income statement recorded a provision for income taxes closest to:\n\n• USD30,632.\n\n• USD54,144.\n\n• USD58,772.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 106,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "corded a provision for income taxes closest to:\n\n• USD30,632.\n\n• USD54,144.\n\n• USD58,772.\n\nSolution:\n\nB is correct. The income tax provision in Year 3 was USD54,144, consisting of USD58,772 in current income taxes, of which USD4,628 were deferred.\n\n• The company’s effective tax rate was highest in:\n\n• Year 1.\n\n• Year 2.\n\n• Year 3.\n\nSolution:\n\nB is correct. The effective tax rate of 30.1 percent (USD56,860/USD189,167) was higher than the effective rates in Year 1 and Year 3.\n\n• Relative to the company’s effective tax rate on US income, the company’s effective tax rate on foreign income was:\n\n• lower in each year presented.\n\n• higher in each year presented.\n\n• higher in some periods and lower in others.\n\nSolution:",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 107,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "esented.\n\n• higher in each year presented.\n\n• higher in some periods and lower in others.\n\nSolution:\n\nA is correct. In Year 3 the effective tax rate on foreign operations was 24.2 percent [(USD28,140 + USD124)/USD116,704], and the effective US tax rate was [(USD30,632 − USD4,752)/USD88,157] = 29.4 percent. In Year 2 the effective tax rate on foreign operations was 26.2 percent, and the US rate was 35.9 percent. In Year 1 the foreign rate was 24.1 percent, and the US rate was 35.5 percent.\n\nA company’s provision for income taxes resulted in effective tax rates attributable to loss from continuing operations before cumulative effect of change in accounting principles that varied from the statutory federal income tax rate of 34 percent, as summarized in Exhibit 25.",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 108,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "s that varied from the statutory federal income tax rate of 34 percent, as summarized in Exhibit 25.\n\n[Figure: Exhibit 25: Effective Tax Rates]\n\n| Year Ended 30 June | Year 3 |  | Year 2 |  | Year 1 |\n| --- | --- | --- | --- | --- | --- |\n| Expected federal income tax expense (benefit) from continuing operations at 34 percent | (USD112,000) |  | USD768,000 |  | USD685,000 |\n| Expenses not deductible for income tax purposes | 357,000 |  | 32,000 |  | 51,000 |\n| State income taxes, net of federal benefit | 132,000 |  | 22,000 |  | 100,000 |\n| Change in valuation allowance for deferred tax assets | (150,000) |  | (766,000) |  | (754,000) |\n| Income tax expense | USD227,000 |  | USD56,000 |  | USD82,000 |\n\n• In Year 3, the company’s net income (loss) was closest to:\n\n• (USD217,000).",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 109,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": ",000 |  | USD82,000 |\n\n• In Year 3, the company’s net income (loss) was closest to:\n\n• (USD217,000).\n\n• (USD329,000).\n\n• (USD556,000).\n\nSolution:\n\nC is correct. The income tax provision at the statutory rate of 34 percent is a benefit of USD112,000, suggesting that the pre-tax income was a loss of USD112,000/0.34 = (USD329,412). The income tax provision was USD227,000. (USD329,412) − USD227,000 = (USD556,412).\n\n• The USD357,000 adjustment in Year 3 most likely resulted in:\n\n• an increase in deferred tax assets.\n\n• an increase in deferred tax liabilities.\n\n• no change to deferred tax assets and liabilities.\n\nSolution:\n\nC is correct. Accounting expenses that are not deductible for tax purposes result in a permanent difference, and thus do not give rise to deferred taxes.",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 110,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  },
+  {
+    "text": "ible for tax purposes result in a permanent difference, and thus do not give rise to deferred taxes.\n\n• Over the three years presented, changes in the valuation allowance for deferred tax assets were most likely indicative of:\n\n• decreased prospect for future profitability.\n\n• increased prospects for future profitability.\n\n• assets being carried at a higher value than their tax base.\n\nSolution:\n\nB is correct. Over the three-year period, changes in the valuation allowance reduced cumulative income taxes by USD1,670,000. The reductions to the valuation allowance were a result of the company being “more likely than not” to earn sufficient taxable income to offset the deferred tax assets.",
+    "sectionPath": "Learning Outcome > Financial Analysis",
+    "chunkIndex": 111,
+    "volume": 4,
+    "volume_name": "Financial Statement Analysis",
+    "module_code": "CFA2426",
+    "module_name": "Analysis of Income Taxes"
+  }
+]

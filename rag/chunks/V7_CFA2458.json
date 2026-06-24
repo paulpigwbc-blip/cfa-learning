@@ -1,0 +1,893 @@
+[
+  {
+    "text": "Earlier lessons introduced forward commitment features, payoff profiles, and concepts used in pricing these derivative instruments. In particular, the relationship between spot and forward commitment prices was established as the opportunity cost of owning the underlying asset (represented by the risk-free rate) as well as any additional cost or benefit associated with holding the underlying asset. This price relationship both prevents arbitrage and allows a forward commitment to be replicated using spot market transactions and risk-free borrowing or lending.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "rward commitment to be replicated using spot market transactions and risk-free borrowing or lending.\n\nIn the first lesson, we explore the pricing and valuation of forward commitments on a mark-to-market basis from inception through maturity. This analysis is essential for issuers, investors, and financial intermediaries alike to assess the value of any asset or liability portfolio that includes these instruments. The second lesson addresses forward pricing for the special case of underlying assets with different maturities such as interest rates, credit spreads, and volatility. The prices of these forward commitments across the so-called term structure are an important building block for pricing swaps and related instruments in later lessons.\n\n[Figure: Learning Module Overview]",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "lock for pricing swaps and related instruments in later lessons.\n\n[Figure: Learning Module Overview]\n\n• A forward commitment price agreed upon at contract inception remains fixed and establishes the basis on which the underlying asset (or cash) will be exchanged in the future versus the spot price at maturity.\n\n• For an underlying asset that does not generate cash flows, the value of a long forward commitment prior to expiration equals the current spot price of the underlying asset minus the present value of the forward price discounted at the risk-free rate. The reverse is true for a short forward commitment. Foreign exchange represents a special case in which the spot versus forward price is a function of the difference between risk-free rates across currencies.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "spot versus forward price is a function of the difference between risk-free rates across currencies.\n\n• For an underlying asset with additional costs and benefits, the forward contract mark-to-market (MTM) value is adjusted by the sum of the present values of all additional cash flows through maturity.\n\n• Underlying assets with a term structure, such as interest rates, have different rates or prices for different times-to-maturity. These zero or spot and forward rates are derived from coupon bonds and market reference rates and establish the building blocks of interest rate derivatives pricing.\n\n• Implied forward rates represent a breakeven reinvestment rate linking short-dated and long-dated zero-coupon bonds over a specific period.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 3,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "keven reinvestment rate linking short-dated and long-dated zero-coupon bonds over a specific period.\n\n• A forward rate agreement (FRA) is a contract in which counterparties agree to apply a specific interest rate to a future period.\n\n[Figure: Learning Module Self-Assessment]\nThese initial questions are intended to help you gauge your current level of understanding of this learning module.\n\n• Match the following situations with their corresponding forward contract valuation for an asset with no additional costs or benefits.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 4,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "th their corresponding forward contract valuation for an asset with no additional costs or benefits.\n\n| 1. At time t = 0, the spot price of the underlying asset rises instantaneously and other market parameters remain unchanged. | A. The forward contract buyer has an MTM gain. |\n| --- | --- |\n| 2. At time t, the present value of the forward price discounted at the risk-free rate (r) equals the current spot price (St ). | B. The forward contract seller has an MTM gain. |\n| 3. At time T, the forward contract price, F 0(T), is greater than the current spot price, ST . | C. The MTM value of the forward contract is zero. |\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 5,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "er than the current spot price, ST . | C. The MTM value of the forward contract is zero. |\nSolution:\n\n1. A is correct. In order to satisfy the no-arbitrage condition, the original spot price, S0 at t = 0, must equal the present value of the forward price discounted at the risk-free rate, r. An immediate increase in the spot price to S0+ > S0 results in an MTM gain for the forward buyer.\n\n2. C is correct. At any time t, the MTM value, Vt(T), is equal to the difference between the current spot price, St, and the present value of the forward price discounted at the risk-free rate, r, or F0(T)(1 + r)-(T-t). When St = F0(T)(1 + r)-(T-t), then Vt(T) = 0.\n\n3. B is correct. The MTM value to the forward contract seller upon settlement at time T is equal to the settlement value of F0(T) − ST.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 6,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "he forward contract seller upon settlement at time T is equal to the settlement value of F0(T) − ST.\n\n• An increase in the risk-free rate, r, following the inception of a forward contract will cause which of the following to the forward contract’s MTM value to the forward seller if other parameters remain unchanged.\n\n• The forward contract’s MTM value to the forward seller will be unchanged.\n\n• The forward contract’s MTM value to the forward seller will increase.\n\n• The forward contract’s MTM value to the forward seller will decrease.\n\nSolution:\n\nC is correct. The mark-to-market value from the forward seller’s perspective is equal to Vt(T) in the following equation:\n\nVt(T) = F0(T)(1 + r)–(T–t) − St.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 7,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "seller’s perspective is equal to Vt(T) in the following equation:\n\nVt(T) = F0(T)(1 + r)–(T–t) − St.\n\nAn increase in the risk-free rate, r, following the inception of a forward contract will cause the present value of the forward price, F0(T), to fall, and this will reduce the MTM value from the contract seller’s perspective. \n\n• Which of the following is closest to the two-year zero rate given a 3% annual coupon bond priced at 99 per 100 face value if a one-year annual coupon bond from the same issuer has a yield-to-maturity of 2.50%?\n\n• 3.5266%\n\n• 3.5000%\n\n• 3.5422%\n\nSolution:",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 8,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "d from the same issuer has a yield-to-maturity of 2.50%?\n\n• 3.5266%\n\n• 3.5000%\n\n• 3.5422%\n\nSolution:\n\nC is correct. The yield-to-maturity and the zero rate for a bond with a single cash flow at maturity in one period are identical, so the one-year zero rate, z1, equals 2.50%. Solve for the two-year zero rate (z2) in the following equation:\n\n99 = 3/1.025 + 103/(1 + z2)2.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 9,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "50%. Solve for the two-year zero rate (z2) in the following equation:\n\n99 = 3/1.025 + 103/(1 + z2)2.\n\nSolve for z2 to get 3.5422%. A is incorrect because 3.5266% is the internal rate of return (IRR) solved for cash flows of –99 at t = 0, 3 at t = 1, and 103 at t = 2. This response assumes a flat term structure, which is not a correct assumption given the question. B is incorrect because this response implies that we can find the correct answer by assuming the coupon rate is the simple average of the one- and two-year zero rates. \n\n• Which of the following is a correct description of a 2y3y forward rate?\n\n• The implied two-year rate beginning three years in the future.\n\n• The implied three-year rate beginning two years in the future.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 10,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ginning three years in the future.\n\n• The implied three-year rate beginning two years in the future.\n\n• The implied one-year rate beginning two years in the future.\n\nSolution:\n\nB is correct. In the terminology of forward rates, the first number reflects the point in time when a forward rate begins; thus, the forward rate stated above reflects a rate starting two years in the future. The second number reflects the maturity of the rate. Thus, the 2y3y forward rate reflects a three-year rate starting in two years. A is incorrect because this is the description of the 3y2y forward rate. C is incorrect because this is the description of the 2y1y rate.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 11,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how the value and price of a forward contract are determined at initiation, during the life of the contract, and at expiration",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 12,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "When counterparties enter into forward, futures, or swap contracts with one another, these contracts have an initial value of zero (ignoring trading and transaction costs as well as counterparty credit exposure). While forward commitments require no cash outlay at inception, their price incorporates the opportunity cost of a long cash position as measured by the risk-free rate. The forward price or forward rate established at inception remains fixed and determines the basis on which the underlying asset (or cash) will be exchanged in the future versus the spot price at maturity.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts",
+    "chunkIndex": 13,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ch the underlying asset (or cash) will be exchanged in the future versus the spot price at maturity.\n\nAs time passes and/or the underlying asset spot price and other parameters change, the value of a forward contract changes. This mark-to-market value of a contract reflects the change in the underlying price and other factors that would result in a gain or loss to a counterparty if the forward contract were to be settled immediately. The MTM gain of the forward seller will equal the MTM loss of the forward buyer and vice versa. Recall that a key difference between exchange-traded futures and over-the-counter forwards is that the futures clearinghouse settles these MTM changes in cash on a daily basis, while forward contract settlement typically occurs at maturity.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts",
+    "chunkIndex": 14,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "The prior learning module established that a forward contract agreed at time t = 0 occurs at a forward price, F0(T), that satisfies no-arbitrage conditions for the underlying spot price (S0), the risk-free rate of return (r), and any additional costs or benefits associated with underlying asset ownership until the forward contract matures at time T. In an earlier example, AMY Investments agreed to purchase 1,000 Airbus (AIR) shares trading at the spot price (ST) at maturity at an agreed upon forward price, F0(T), of EUR30 per share, as shown in Exhibit 1.\n\n[Figure: Exhibit 1: Forward Contract Value at Initiation]\n [Figure: A relationship between A M Y investments, a contract, and a financial intermediary in terms of contractual obligations and fund flows.]",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.1. Pricing and Valuation of Forward Contracts at Initiation",
+    "chunkIndex": 15,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ents, a contract, and a financial intermediary in terms of contractual obligations and fund flows.]\n\nIf we assume S0 = EUR29.70, r = 1.00% and T is one year, F0(T) of EUR30 satisfies the no-arbitrage condition at t = 0 (ignoring transaction costs). The forward contract is neither an asset nor a liability to AMY Investments (the buyer) or the financial intermediary (the seller) and therefore has a value of zero to both parties:\n\nEquation 1 \n\nV0(T) = 0",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.1. Pricing and Valuation of Forward Contracts at Initiation",
+    "chunkIndex": 16,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "Recall from an earlier lesson that a forward commitment has a symmetric payoff profile. That is, at time T a forward contract is settled based on the difference between the forward price, F0(T), and the underlying spot price, ST, or ST − F0(T), from the buyer’s perspective, as shown in Exhibit 2.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.2. Pricing and Valuation of Forward Contracts at Maturity",
+    "chunkIndex": 17,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "d the underlying spot price, ST, or ST − F0(T), from the buyer’s perspective, as shown in Exhibit 2.\n\n[Figure: Exhibit 2: Forward Contract Value at Maturity]\n [Figure: The relationship between AMY investments, contract, financial intermediary and time. The diagram shows how AMY investments can use a contract with a financial intermediary to hedge against market risk or achieve a desired return.] \n| Outcome | VT (T) (long position) | VT (T) (short position) |\n| --- | --- | --- |\n| ST > F 0(T) | ST − F 0(T) > 0 | F 0(T) − ST < 0 |\n| ST < F 0(T) | ST − F 0(T) < 0 | F 0(T) − ST > 0 |\n| ST = F 0(T) | ST − F 0(T) = 0 | F 0(T) − ST = 0 |",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.2. Pricing and Valuation of Forward Contracts at Maturity",
+    "chunkIndex": 18,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "T < F 0(T) | ST − F 0(T) < 0 | F 0(T) − ST > 0 |\n| ST = F 0(T) | ST − F 0(T) = 0 | F 0(T) − ST = 0 |\n\nAMY must pay the agreed upon price of F0(T) in exchange for the underlying asset at the current spot price of ST. Since the contract settles at maturity, its value at maturity is equal to the settlement amount from each counterparty’s perspective. For example, at time t = T, the value of the forward contract at maturity, VT(T), from the perspective of AMY (the forward buyer) equals:\n\nEquation 2 \n\nVT(T) = ST − F0(T) \n\n[Figure: Example 1]",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.2. Pricing and Valuation of Forward Contracts at Maturity",
+    "chunkIndex": 19,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "The Viswan Family Office (VFO) currently owns 10,000 common non-dividend-paying shares of Biomian Limited, a Mumbai-based biotech company, at a spot price of INR 295 per share. VFO agrees to sell forward 1,000 shares of Biomian stock to a financial intermediary for INR300.84 per share in six months. Calculate the contract value at maturity, VT(T), from both the buyer’s and the seller’s perspective if the spot price at maturity (ST) is:\n\n (1) ST = INR 287\n\n (2) ST = INR 312",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.2. Pricing and Valuation of Forward Contracts at Maturity > Value of Biomian Forward Positions at Maturity",
+    "chunkIndex": 20,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "At contract inception, VFO enters into a forward contract with a financial intermediary to sell Biomian for F0(T) = INR 300.84. The forward contract value at initiation for both VFO and the financial intermediary, V0(T), is zero.\n\n(1) ST = INR287 and F0(T) = INR300.84. The contract value per share at maturity equals its settlement value from the perspective of both the financial intermediary (buyer) and VFO (seller), as follows:\n\n• Buyer (long forward position): VT(T) = ST − F0(T)\n\nVT(T) = −INR13.84 = 287 − 300.84\n\n• Viswan Family Office (short forward position): VT(T) = F0(T) − ST\n\nVT(T) = INR13.84 = 300.84 − 287",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.2. Pricing and Valuation of Forward Contracts at Maturity > Solution:",
+    "chunkIndex": 21,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "• Viswan Family Office (short forward position): VT(T) = F0(T) − ST\n\nVT(T) = INR13.84 = 300.84 − 287\n\n(2) ST = INR312 and F0(T) = INR300.84. The contract value per share at maturity equals its settlement value from the perspective of both the financial intermediary (buyer) and VFO (seller), as follows:\n\n• Buyer (long forward position): VT(T) = ST − F0(T)\n\nVT(T) = INR11.16 = 312 − 300.84\n\n• Viswan Family Office (short forward position): VT(T) = F0(T) − ST\n\nVT(T) = −INR11.16 = 300.84 − 312",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.2. Pricing and Valuation of Forward Contracts at Maturity > Solution:",
+    "chunkIndex": 22,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "Once a forward contract is initiated between two counterparties, the passage of time and changes in the underlying asset’s spot price, among other factors, will cause the forward contract value to change. The mark-to-market value of a contract at any point in time from inception to maturity, Vt(T), reflects the relationship between the current spot price at time t (St) and the present value of the forward price at time t discounted at the current risk-free rate. Exhibit 3 shows this relationship for the Airbus equity forward example from AMY Investments’ perspective (the long forward position).",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract",
+    "chunkIndex": 23,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "for the Airbus equity forward example from AMY Investments’ perspective (the long forward position).\n\n[Figure: Exhibit 3: Forward Contract Value at Inception, over Time, and at Maturity]\n [Figure: An explanation of how A M Y investments, a contract, and a financial intermediary are related in terms of mark-to-market  valuation and cash flows. M T M is a method of valuing an asset based on its current market price.]",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract",
+    "chunkIndex": 24,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "valuation and cash flows. M T M is a method of valuing an asset based on its current market price.]\n\nExpand / Collapse Extended DescriptionA diagram that shows the relationship between A M Y investments, contract, M T M, financial intermediary and time. The diagram has three columns, each representing a different time period: time 0, time t, and time T. It shows how A M Y investments can use a contract with a financial intermediary to hedge against market risk and how the contract value changes over time according to the M T M.Recall that under no-arbitrage conditions, the forward price of an underlying asset with no additional cost or benefit of ownership equals the future value of the spot price at the risk-free rate, r:\n\nEquation 3 \n\nF0(T) = S0(1 + r)T",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract",
+    "chunkIndex": 25,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "equals the future value of the spot price at the risk-free rate, r:\n\nEquation 3 \n\nF0(T) = S0(1 + r)T\n\nAt any time t over the life of the contract where t < T, we can show the present value of the forward price, F0(T), at time t as follows:\n\nEquation 4 \n\nPVt of F0(T) = F0(T)(1 + r)-(T-t)\n\nIf St is the spot price of the underlying asset at time t, Equation 5 shows the forward contract MTM value at time t, Vt(T), from the long forward position’s perspective:\n\nEquation 5 \n\nVt(T) = St − F0(T)(1 + r)-(T-t)\n\nExhibit 4 shows the relationship between the spot price, the forward price, and the present value of the forward price, F0(T)(1 + r)-(T-t), over time as represented by the dashed line. The slope of the dashed line is equal to r.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract",
+    "chunkIndex": 26,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "+ r)-(T-t), over time as represented by the dashed line. The slope of the dashed line is equal to r.\n\n[Figure: Exhibit 4: Present Value of the Forward Price over Time]\n [Figure: The relationship between the spot price, the forward price, and the present value of the forward price over time is represented by the dashed line. ] \n\nWe explore these relationships, as well as the MTM impact of an instantaneous change in the spot price (S0), in the following example.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract",
+    "chunkIndex": 27,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "As in Example 1, VFO enters into a six-month forward contract with a financial intermediary to sell Biomian shares for F0(T) = INR300.84 per share. The current spot price is INR295 per share.\n\n• Calculate the risk-free rate implied by the spot and forward prices.\n\n• Calculate the forward contract MTM from VFO’s perspective if Biomian’s share price rises instantaneously to INR325 at contract inception (t = 0).",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract > Implied Risk-Free Rate and Biomian Forward Contract MTM",
+    "chunkIndex": 28,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "• We can use Equation 3—with S0 = 295, F0(T) = 300.84, and T = 0.5—to solve for the risk-free rate, r:\n\nF0(T) = S0(1 + r)T\n\n300.84 = 295(1 + r)0.5\n\nr = 0.04 or 4%\n\n• As the forward contract seller, we must rearrange Equation 5 to solve for the contract MTM value from VFO’s perspective as follows:\n\nVt(T) = F0(T)(1 + r)-(T-t) − St\n\nNote that if t = 0, F0(T)(1 + r)-(T-t) simplifies to F0(T)(1 + r)-T = S0, so the contract value from VFO’s perspective can be shown simply as:\n\nVt(T) = S0 − St\n\n−INR30 = INR295 − INR325\n\nIf we consider the new higher Biomian price as S0+ = INR325, we can show this MTM change in the following diagram:",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract > Solution:",
+    "chunkIndex": 29,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "the new higher Biomian price as S0+ = INR325, we can show this MTM change in the following diagram:\n\n [Figure: A graph showing the difference between spot and forward prices of an asset. The horizontal axis shows the time in years and the vertical axis shows the price of the asset (S), which is the current market price.] The combination of spot price changes over the life of a forward contract and the passage of time causes the MTM value of a forward contract to fluctuate over time, representing a gain or loss to contract participants so long as St ≠ F0(T)(1 + r)-(T-t). Exhibit 5 shows this relationship, assuming a constant risk-free rate over the life of a contract for long and short forward contract positions.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract > Solution:",
+    "chunkIndex": 30,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "a constant risk-free rate over the life of a contract for long and short forward contract positions.\n\n[Figure: Exhibit 5: Forward Contract MTM]\n [Figure: The combination of changes in spot price over the life of a forward contract and the passage of time causes the M T M value to fluctuate. ] \n| Outcome | Vt (T) (long position) | Vt (T) (short position) |\n| --- | --- | --- |\n| St > F 0(T)(1 + r)-( T - t) | MTM gain | MTM loss |\n| St < F 0(T)(1 + r)-( T - t ) | MTM loss | MTM gain |\n| St = F 0(T)(1 + r)-( T - t ) | No MTM gain or loss | No MTM gain or loss |\n\nExample 3 illustrates these combined effects for VFO’s Biomian forward contract and examines the effect of a change in the risk-free rate.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract > Solution:",
+    "chunkIndex": 31,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "As in earlier examples, VFO enters into a six-month forward contract with a financial intermediary to sell Biomian shares at F0(T) = INR300.84 per share. The spot price at t = 0 is INR295 per share and the risk-free rate is 4%.\n\n• Calculate the forward contract MTM from VFO’s perspective in three months (t = 0.25) if Biomian’s spot price (St) falls to INR285 per share.\n\n• Show the forward contract MTM from VFO’s perspective in Question (1) if the risk-free rate doubles from 4% to 8%, and interpret the results.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract > Biomian Forward Contract MTM over Time and Changes in Risk-Free Rate",
+    "chunkIndex": 32,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "(1) From VFO’s perspective as the forward contract seller, rearrange Equation 5 to solve for the contract MTM value as follows:\n\nVt(T) = F0(T)(1 + r)-(T-t) − St\n\nSolve for Vt(T) where F0(T) = 300.84, r = 0.04, T = 0.5, t = 0.25, and St = 285:\n\nVt(T) = 300.84(1.04)-(0.25) − 285\n\nVt(T) = INR12.90 MTM gain\n\n(2) Solve for Vt(T) using the same equation and inputs as in Question (1) except that r = 0.08:\n\nVt(T) = F0(T)(1 + r)-(T-t) − St\n\nSolve for Vt(T) where F0(T) = 300.84, r = 0.08, T = 0.5, t = 0.25, and St = 285:\n\nVt(T) = 300.84(1.08)-(0.25) − 285\n\nVt(T) = INR10.11 MTM gain",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract > Solution:",
+    "chunkIndex": 33,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "0.08, T = 0.5, t = 0.25, and St = 285:\n\nVt(T) = 300.84(1.08)-(0.25) − 285\n\nVt(T) = INR10.11 MTM gain\n\nVFO’s MTM gain on the contract has declined by INR2.79 (12.90 − 10.11). The higher risk-free rate increases the opportunity cost of a cash position and lowers the present value of the forward price, reducing VFO’s MTM gain, Vt(T), as represented by the present value of F0(T) − St.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.3. Pricing and Valuation of Forward Contracts during the Life of the Contract > Solution:",
+    "chunkIndex": 34,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "The pricing and valuation of forward contracts in this lesson have assumed that there are no cash flows associated with the underlying asset. We showed that the contract MTM value at any time t equals the difference between the current spot price and the present value of the forward price discounted at the risk-free rate. Now we turn our attention to how the cost of carry, or the net of all costs and benefits related to owning an underlying asset or index, affects the valuation of a forward contract. Recall the relationship between spot and forward prices for underlying assets with ownership benefits or income (I) or costs (C), which is expressed as a present value at time t = 0 in discrete compounding terms:\n\nEquation 6 \n\nF0(T) = (S0 − PV0(I) + PV0(C)) (1 + r)T",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits",
+    "chunkIndex": 35,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "e at time t = 0 in discrete compounding terms:\n\nEquation 6 \n\nF0(T) = (S0 − PV0(I) + PV0(C)) (1 + r)T\n\nEquation 6 incorporates the cost of carry and satisfies the no-arbitrage condition at t = 0 (ignoring transaction costs). A forward contract at a price, F0(T), that incorporates these known costs and benefits is neither an asset nor a liability to the buyer or seller at inception: V0(T) = 0. Also, since the forward price, F0(T), incorporates the cost of carry, the value at maturity, VT(T), is equal to the difference between the spot price (ST) at maturity and the original forward price, F0(T).",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits",
+    "chunkIndex": 36,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ual to the difference between the spot price (ST) at maturity and the original forward price, F0(T).\n\nAt any time t over the life of the contract, the MTM value of the forward contract, Vt(T), will depend on the difference between the current spot price adjusted for any remaining costs or benefits from time t through maturity, St − PVt(I) + PVt(C), and the present value of the forward price, PVtF0(T) = F0(T)(1 + r)-(T-t). This result is shown in Equation 7 from the long forward counterparty’s perspective:\n\nEquation 7 \n\nVt(T) = (St − PVt(I) + PVt(C)) − F0(T)(1 + r)-(T-t)\n\n[Figure: Example 4]",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits",
+    "chunkIndex": 37,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "In an earlier example, Hightest Capital agreed to deliver 1,000 Unilever (UL) shares to a financial intermediary in six months under a forward contract at a price of EUR 50,631.10, or EUR 50.6311 per share. Unilever pays a quarterly dividend of EUR 0.30 three months after contract inception and at time T, and the risk-free rate (r) is 5%. Calculate the forward contract breakeven price, St, where Vt(T) = MTM = 0 four months after contract inception if the risk-free rate, r, remains unchanged at 5%.\n\nUse Equation 7 with PVt(C) = 0 to solve for Vt(T) = 0 four months after contract inception:\n\nVt(T) = (St − PVt(I)) − F0(T)(1 + r)-(T-t)\n\nFirst, solve for the present value of the dividend per share, PVt(I), given that the second dividend will be paid in two months:\n\nPVt(I) = EUR0.30(1.05)-0.167",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Hightest Equity Forward Valuation",
+    "chunkIndex": 38,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "re, PVt(I), given that the second dividend will be paid in two months:\n\nPVt(I) = EUR0.30(1.05)-0.167\n\n= EUR0.2976\n\n [Figure: The present value  for a cash flow discounted by a rate of 1.05 for a period of two months, you divide the cash flow by 1.05 raised to the power of 2 divided 12. ] Substitute PVt(I) = EUR0.2976 into Equation 5 to solve for Vt(T) = 0:\n\n0 = (St − 0.2976) − 50.6311(1.05)-0.167\n\nSt = EUR50.2202 + EUR0.2976\n\n= EUR50.5178\n\nHightest Capital’s breakeven spot rate, St (i.e., where Vt(T) = 0), four months after inception of the forward contract is therefore EUR50.5178 per share.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Hightest Equity Forward Valuation",
+    "chunkIndex": 39,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "e Vt(T) = 0), four months after inception of the forward contract is therefore EUR50.5178 per share.\n\nForward commitments on underlying indexes such as equity indexes or commodity indexes are predominantly exchange-traded index futures contracts. An earlier lesson used the rate of return over the life of the contract under continuous compounding to establish the relationship between spot and forward pricing for these instruments. The valuation of index futures and other futures contracts will be addressed in a later lesson.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Hightest Equity Forward Valuation",
+    "chunkIndex": 40,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "nts. The valuation of index futures and other futures contracts will be addressed in a later lesson.\n\nRecall that for a foreign exchange forward, both spot (S0,f/d) and forward (F0,f/d(T)) prices are expressed in terms of units of a price currency (f or foreign currency) per single unit of a base currency (d or domestic currency). The spot price versus forward price relationship reflects the difference between the foreign risk-free rate, rf, and the domestic risk-free rate, rd, as shown in Equation 8:\n\nEquation 8 \n\nF0,f/d(T) = S0,f/d e(rf–rd)T",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Hightest Equity Forward Valuation",
+    "chunkIndex": 41,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "the domestic risk-free rate, rd, as shown in Equation 8:\n\nEquation 8 \n\nF0,f/d(T) = S0,f/d e(rf–rd)T\n\nAt trade inception at t = 0, the currency with the lower risk-free rate for the forward period is said to trade at a forward premium—that is, fewer units of currency are required to purchase one unit of the other—while the currency with the higher risk-free rate trades at a forward discount.\n\nAt any given time t, the MTM value of the FX forward is the difference between the current spot FX price (St,f/d) and the present value of the forward price discounted by the current difference in risk-free rates (rf − rd) for the remaining period through maturity, as shown in Equation 9:\n\nEquation 9 \n\nVt(T) = St,f/d − F0,f/d(T)e-(rf–rd)(T–t)",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Hightest Equity Forward Valuation",
+    "chunkIndex": 42,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "iod through maturity, as shown in Equation 9:\n\nEquation 9 \n\nVt(T) = St,f/d − F0,f/d(T)e-(rf–rd)(T–t)\n\nChanges in the interest rate differential (rf − rd) represent a change in the relative opportunity cost between currencies. As described in an earlier lesson, a price change of one currency in terms of another is referred to as appreciation or depreciation. For example, if fewer USD are required to purchase one EUR, then the USD/EUR exchange rate falls and the USD is said to appreciate against the EUR.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Hightest Equity Forward Valuation",
+    "chunkIndex": 43,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ase one EUR, then the USD/EUR exchange rate falls and the USD is said to appreciate against the EUR.\n\nA greater interest rate differential—that is, an increase in (rf − rd)—causes the price, or foreign, currency to depreciate on a forward basis and the base, or domestic, currency to appreciate. The following example illustrates the effect of an interest rate change on the FX forward contract MTM value.\n\n[Figure: Example 5]",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Hightest Equity Forward Valuation",
+    "chunkIndex": 44,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "Rook Point Investors LLC has entered into a long one-year USD/EUR forward contract. That is, it has agreed to purchase EUR1,000,000 in exchange for USD1,201,000 in one year. At time t = 0 when the contract is initiated, the USD/EUR spot exchange rate is 1.192 (i.e., USD1.192 = EUR1), the one-year USD risk-free rate is 0.50%, and the one-year EUR risk-free rate is −0.25%.\n\nDescribe the MTM impact on the FX forward contract from Rook Point’s perspective if the one-year USD risk-free rate instantaneously rises by 0.25% once the contract is initiated, with other details unchanged.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 45,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ee rate instantaneously rises by 0.25% once the contract is initiated, with other details unchanged.\n\nThe instantaneous rise in the USD risk-free rate by 0.25% (from 0.5% to 0.75%) increases the difference between the foreign and domestic risk-free rates (rf − rd), increasing the discount rate used to calculate the present value of the forward rate, F0,f/d(T). Since S0,f/d > F0,f/d(T)e-(rf–rd)(T–t), V0(T) > 0 from Rook Point’s perspective and it realizes an MTM gain.\n\nWe can solve for the MTM value at time t = 0 by first rewriting Equation 9:\n\nVt(T) = S0,USD/EUR − F0,USD/EUR (T)e-(rUSD–rEUR)T\n\nSolve for Vt(T) from Rook Point’s perspective, with S0,f/d = 1.192 USD/EUR, F0,f/d = 1.201 USD/EUR, rf = 0.75%, rd = −0.25%, and T = 1.\n\n= 1.192 − 1.201e-(0.0075 + 0.0025)\n\n= 0.00295 USD/EUR",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 46,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "USD/EUR, rf = 0.75%, rd = −0.25%, and T = 1.\n\n= 1.192 − 1.201e-(0.0075 + 0.0025)\n\n= 0.00295 USD/EUR\n\nNote that this positive exchange rate difference of 0.00295 USD/EUR can be shown in Equation 9 if we instead substitute the USD needed to purchase EUR1,000,000 to arrive at a USD contract value:\n\n= USD1,192,000 − USD1,201,000e-(0.0075 + 0.0025)\n\n= USD2,950.15 MTM gain\n\nIn this and other examples involving interest rates, we have assumed constant risk-free rates both over time and across maturities. In the next lesson, we will explore how spot and forward prices change for variables, with different prices across maturities.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 47,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "l explore how spot and forward prices change for variables, with different prices across maturities.\n\n[Figure: Question Set]\nPricing and Valuation of Forward ContractsIdentify which MTM situation corresponds to which forward price versus spot price relationship for an underlying asset with no additional costs or benefits.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 48,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "d price versus spot price relationship for an underlying asset with no additional costs or benefits.\n\n| 1. At time t = 0 once the forward price is agreed, the spot price of the underlying asset immediately falls and other market parameters remain unchanged. | A. The forward contract seller has an MTM loss. |\n| --- | --- |\n| 2. At time T, the forward contract price, F 0(T), equals the current spot price, ST . | B. The forward contract seller has an MTM gain. |\n| 3. At time T, the forward contract price, F 0(T), is below the current spot price, ST . | C. The MTM value of the forward contract is zero. |\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 49,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "s below the current spot price, ST . | C. The MTM value of the forward contract is zero. |\nSolution:\n\n1. B is correct. To satisfy the no-arbitrage condition, the original spot price, S0 at t = 0, must equal the present value of the forward price discounted at the risk-free rate, r. Therefore, an immediate fall in the spot price to S0- < S0 results in an MTM gain for the forward contract seller.\n\n2. C is correct. At time T, the MTM value, Vt(T), is equal to contract settlement, or the difference between F0(T) and ST, which in this case is zero.\n\n3. A is correct. The MTM value to the forward seller upon settlement at time T equals F0(T) − ST, so the seller has a loss if F0(T) < ST.\n\n• Identify the following statement as true or false and justify your answer:",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 50,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "a loss if F0(T) < ST.\n\n• Identify the following statement as true or false and justify your answer:\n\nAt time t, a forward contract with no additional cash flows has a value equal to the difference between the current spot price and the present value of the forward price. Therefore, the MTM value of the forward contract from the seller’s perspective is St − PV of F0(T). \n\nSolution:\n\nThis statement is false. Although the forward contract MTM equals the difference between the current spot price and the present value of the forward price, the MTM value of the forward contract from the seller’s perspective is PV of F0(T) − St.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 51,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ward price, the MTM value of the forward contract from the seller’s perspective is PV of F0(T) − St.\n\n• Assume that Hightest Capital enters into a six-month forward contract to purchase Unilever (UL) shares at EUR51.23. UL shares pay no dividend, and the risk-free rate across all maturities is 5%. Calculate the forward contract MTM value from Hightest’s perspective in three months’ time if the current UL spot rate, St, is EUR50.50 and the risk-free rate does not change.\n\nSolution:\n\nUse Equation 5 to solve for the forward contract value in three months from Hightest’s perspective:\n\nVt(T) = St − F0(T)(1 + r)-(T-t)\n\nIf St = EUR50.50, F0(T) = EUR51.23, r = 5%, and T − t = 0.25:\n\nVt(T) = EUR50.50 − (EUR51.23)(1.05)-0.25\n\n= −EUR0.1089",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 52,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "F0(T) = EUR51.23, r = 5%, and T − t = 0.25:\n\nVt(T) = EUR50.50 − (EUR51.23)(1.05)-0.25\n\n= −EUR0.1089\n\nHightest therefore has an MTM loss of EUR0.11 on the forward contract in three months’ time.\n\n• Match the following statements with their corresponding MTM situation for an underlying asset with additional costs and benefits.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 53,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "s with their corresponding MTM situation for an underlying asset with additional costs and benefits.\n\n| 1. At time t, the present value of the benefits of owning the underlying asset is greater than the present value of the costs. | A. The forward contract has an MTM value equal to the difference between the current spot price and the present value of the forward price. |\n| --- | --- |\n| 2. At time t, the present value of the benefits of owning the underlying asset is equal to the present value of the costs. | B. The forward contract has an MTM value greater than the difference between the current spot price and the present value of the forward price. |\n| 3. At time t, the present value of the benefits of owning the underlying asset is less than the present value of the costs. | C. The forward contract has an MTM value less than the difference between the current spot price and the present value of the forward price. |\nSolution:",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 54,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "he difference between the current spot price and the present value of the forward price. |\nSolution:\n\nRecall the forward contract MTM value, Vt(T), for underlying assets with additional costs and benefits from the long forward counterparty’s perspective in Equation 7:\n\nVt(T) = (St − PVt(I) + PVt(C)) − F0(T)(1 + r)-(T-t)\n\n1. C is correct. A higher present value of the benefits of owning the underlying asset versus the present value of the costs will reduce the MTM below the difference between the current spot price and the present value of the forward price. For Equation 7, if PVt(C) − PVt(I) < 0, then:\n\nVt(T) < St − F0(T)(1 + r)-(T-t)",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 55,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "of the forward price. For Equation 7, if PVt(C) − PVt(I) < 0, then:\n\nVt(T) < St − F0(T)(1 + r)-(T-t)\n\n2. A is correct. If the present values of the remaining benefits and costs of owning the underlying asset offset each other, then the forward contract MTM equals the difference between the current spot price and the present value of the forward price. For Equation 7, if PVt(C) − PVt(I) = 0, then:\n\nVt(T) = St − F0(T)(1 + r)-(T-t)\n\n3. B is correct. A lower present value of the benefits of owning the underlying asset versus the present value of the costs will increase the MTM beyond the difference between the current spot price and the present value of the forward price. For Equation 7, if PVt(C) − PVt(I) > 0, then:\n\nVt(T) > St − F0(T)(1 + r)-(T-t)",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 56,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "of the forward price. For Equation 7, if PVt(C) − PVt(I) > 0, then:\n\nVt(T) > St − F0(T)(1 + r)-(T-t)\n\n• Rook Point Investors LLC has entered into a six-month FX forward contract in which it agrees to sell South African rand (ZAR) and buy EUR at a forward ZAR/EUR price of 17.2506 in six months. The ZAR/EUR spot price is 16.909, the six-month South African risk-free rate is 3.5%, and the six-month EUR risk-free rate is −0.5%. Describe the FX forward MTM impact from Rook Point’s perspective of an immediate appreciation in ZAR/EUR to 16.5 if other parameters are unchanged.\n\nSolution:\n\nAn immediate appreciation in the ZAR/EUR spot price after contract inception will result in an MTM loss from Rook Point’s perspective as the forward seller of ZAR/EUR.",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 57,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "inception will result in an MTM loss from Rook Point’s perspective as the forward seller of ZAR/EUR.\n\nThe FX forward MTM from Rook Point’s perspective equals the present value of the forward price discounted at the interest rate differential between the foreign currency and the domestic currency minus the spot price:\n\nV0(T) = F0,f/d (T) e-(rf–rd)T − S0,f/d\n\nNote that ZAR is the price, or foreign, currency and EUR is the base, or domestic, currency, so we can rewrite the equation as:\n\nV0(T) = F0,ZAR/EUR (T) e-(rZAR–rEUR)T − S0,ZAR/EUR\n\nIf the ZAR price (S0,ZAR/EUR) appreciates from 16.909 to 16.5, we can show that Rook Point would have a 0.4090 loss, as follows:\n\nVt(T) = 17.2506e-(0.035 – -0.005)×(0.5) − 16.5\n\n= 16.909 − 16.5\n\n= 0.4090",
+    "sectionPath": "Learning Outcome > 2.1. Pricing versus Valuation of Forward Contracts > 2.1.4. Pricing and Valuation of Forward Contracts with Additional Costs or Benefits > Rook Point Investors LLC FX Forward MTM",
+    "chunkIndex": 58,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain how forward rates are determined for interest rate forward contracts and describe the uses of these forward rates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 59,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "The relationship between spot and forward prices of underlying assets uses a constant risk-free interest rate as the opportunity cost of owning the underlying asset. Unlike equities and commodities, addressed earlier, interest rates are characterized by a term structure—that is, different interest rates exist for different times-to-maturity. While this lesson focuses on interest rates, similar principles apply to other underlying variables with a term structure, including credit spreads and implied volatility as well as foreign exchange, where two interest rate term structures are involved.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts",
+    "chunkIndex": 60,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "The relationships between spot and forward interest rates, established in earlier fixed-income lessons, are key building blocks for interest rate derivatives pricing. These building blocks are usually based on a government benchmark or market reference rate. While most fixed-income instruments have coupon cash flows prior to maturity, interest rate derivatives pricing and valuation are based on the price and yield of single cash flows on a future date. The transformation of these cash flows from one form into another is a first step in the process, as in the following example.\n\n[Figure: Example 6]",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.1. Spot Rates and Discount Factors",
+    "chunkIndex": 61,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "Assume we observe three most recently issued annual fixed-coupon government bonds, with coupons and prices as follows:\n\n| Years to Maturity | Annual Coupon | PV (per 100 FV) |\n| --- | --- | --- |\n| 1 | 1.50% | 99.125 |\n| 2 | 2.50% | 98.275 |\n| 3 | 3.25% | 98.000 |\nNote that each bond trades at a discount (PV < FV). As a first step, we solve for each bond’s yield-to-maturity (YTM) using the Excel RATE function (=RATE(nper, pmt, pv, [fv],[type])). For example, for the three-year bond, we use nper = 3, pmt = 3.25, pv = −98, fv = 100, and type = 0 (indicating payment at the end of the period) to solve for the three-year bond YTM of 3.9703%.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.1. Spot Rates and Discount Factors > Zero Rate",
+    "chunkIndex": 62,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "e = 0 (indicating payment at the end of the period) to solve for the three-year bond YTM of 3.9703%.\n\n| Years to Maturity | Annual Coupon | PV (per 100 FV) | YTM |\n| --- | --- | --- | --- |\n| 1 | 1.50% | 99.125 | 2.3960% |\n| 2 | 2.50% | 98.275 | 3.4068% |\n| 3 | 3.25% | 98.000 | 3.9703% |\nWe can use these government yields-to-maturity to solve for a sequence of yields-to-maturity on zero-coupon bonds, or zero rates (z1, … zN), where zi is the zero rate for period i.\n\nStarting with the one-year bond, which consists of a single cash flow at maturity, we can solve for the one-year zero rate (z1) as follows:\n\nOne-year:\n\n $99.125 = (101.5)/(( 1 + z_1 )^1) ; z_1 = 2.3960 %$",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.1. Spot Rates and Discount Factors > Zero Rate",
+    "chunkIndex": 63,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ne-year zero rate (z1) as follows:\n\nOne-year:\n\n $99.125 = (101.5)/(( 1 + z_1 )^1) ; z_1 = 2.3960 %$\n\nThe yield-to-maturity rate and the zero rate for a bond with a single cash flow at maturity in one period are identical. Since all cash flows at time t = 1 are discounted at z1, we can substitute z1 into the two-year fixed-coupon bond calculation to solve for the zero-coupon rate at the end of the second period (z2):\n\nTwo-year:\n\n $98.275 = (2.5)/(1.02396) + (102.5)/(( 1 + z_2 )^2) ; z_2 = 3.4197 %$ \n\nWe then substitute both z1 and z2 into the three-year bond equation to solve for the zero-coupon cash flow at the end of year three (z3):\n\nThree-year:\n\n $98.00 = (3.25)/(( 1.02396 )) + (3.25)/(( 1.034197 )^2) + (103.25)/(( 1 + z_3 )^3) ; z_3 = 4.0005 %$",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.1. Spot Rates and Discount Factors > Zero Rate",
+    "chunkIndex": 64,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "98.00 = (3.25)/(( 1.02396 )) + (3.25)/(( 1.034197 )^2) + (103.25)/(( 1 + z_3 )^3) ; z_3 = 4.0005 %$\n\nThe zero rates are summarized in the following diagram:\n\n [Figure: A yield percent to term graph showing 3 different lines indicated by z sub 1. The second line labelled z sub 2 and the third one z sub 3. ] This process of deriving zero or spot rates from coupon bonds using forward substitution, as shown in Example 6, is sometimes referred to as bootstrapping. The price equivalent of a zero rate is the present value of a currency unit on a future date, known as a discount factor. The discount factor for period i (DFi) is:\n\nEquation 10 \n\n $D F_i = (1)/(( 1 + z_i )^i)$ \n\nFor each of the zero rates shown in Example 6, an equivalent discount factor can be derived as follows:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.1. Spot Rates and Discount Factors > Zero Rate",
+    "chunkIndex": 65,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "each of the zero rates shown in Example 6, an equivalent discount factor can be derived as follows:\n\nOne-year: DF1 = 1/(1 + z1); DF1 = 0.976601\n\nTwo-year: DF2 = 1/(1 + z2)2; DF2 = 0.934961\n\nThree-year: DF3 = 1/(1 + z3)3; DF3 = 0.888982\n\nA discount factor may also be interpreted as the price of a zero-coupon cash flow or bond. We can use the discount factor for any period to demonstrate the same no-arbitrage condition from an earlier lesson—namely, that an asset with a known future price must trade at the present value of its future price as determined by using an appropriate discount rate.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.1. Spot Rates and Discount Factors > Zero Rate",
+    "chunkIndex": 66,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "trade at the present value of its future price as determined by using an appropriate discount rate.\n\nFor example, assume a two-year GBP risk-free zero rate (z2) of 3.42% and a two-year zero-coupon bond with a face value of GBP100 trading at a price of GBP92.45. The no-arbitrage price of the zero-coupon bond is equal to GBP93.4955: GBP100/(1.0342)2. In order to earn a riskless arbitrage profit, we can take the following steps, as shown in Exhibit 6.\n\n[Figure: Exhibit 6: Asset with Known Future Price Does Not Trade at Its Present Value]\n [Figure: At t equal to 0, G B P 92.45 is borrowed at the risk-free rate of 3.42 percent.  The two-year zero-coupon note is purchased for G B P 92.45. In 2 years at time equal to T, G B P 100 is received on the zero-coupon bond maturity.] \n\nAt time t = 0:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.1. Spot Rates and Discount Factors > Zero Rate",
+    "chunkIndex": 67,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "years at time equal to T, G B P 100 is received on the zero-coupon bond maturity.] \n\nAt time t = 0:\n\n• Borrow GBP92.45 at the risk-free rate of 3.42%.\n\n• Purchase the two-year zero-coupon note for GBP92.45.\n\nAt time t = T (in two years):\n\n• Receive GBP100 on the zero-coupon bond maturity date.\n\n• Repay loan of GBP98.88—GBP92.45 × (1.0342)2—and earn a riskless arbitrage profit of GBP1.12.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.1. Spot Rates and Discount Factors > Zero Rate",
+    "chunkIndex": 68,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "As in the case of other underlying assets, the forward market for interest rates involves a delivery date beyond the usual cash market settlement date. Given the term structures of different interest rates for different maturities, an interest rate forward contract specifies both the length of the forward period and the tenor of the underlying rate.\n\nFor example, a two-year forward contract that references a three-year underlying interest rate (which starts at the end of year two and matures at the end of year five) is referred to as a “2y3y” forward rate, which we will denote as F2,3. Short-term market reference rates (MRRs) usually reference a forward rate in months—for instance, F3m,6m references a six-month MRR that begins in three months and matures nine months from today.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates",
+    "chunkIndex": 69,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "e, F3m,6m references a six-month MRR that begins in three months and matures nine months from today.\n\nThe breakeven reinvestment rate linking a short-dated and a long-dated zero-coupon bond is an implied forward rate. That is, the implied forward rate is the interest rate for a period in the future at which an investor earns the same return from:\n\n• investing for a period from today until the forward start date and rolling over the proceeds at the implied forward rate, or\n\n• investing today through the final maturity of the forward rate.\n\nThe fact that these strategies have equal returns establishes the no-arbitrage condition for the implied forward rate. The following example demonstrates how spot rates can be used to derive forward rates.\n\n[Figure: Example 7]",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates",
+    "chunkIndex": 70,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "We return to the earlier example of three most recently issued annual fixed-coupon government bonds, with coupons and prices as well as yields-to-maturity and zero or spot rates as follows:\n\n| Years to Maturity | Annual Coupon | PV (per 100 FV) | YTM |\n| --- | --- | --- | --- |\n| 1 | 1.50% | 99.125 | 2.3960% |\n| 2 | 2.50% | 98.275 | 3.4068% |\n| 3 | 3.25% | 98.000 | 3.9703% |\n\n| Years to Maturity | Zero Rate |\n| --- | --- |\n| 1 | 2.3960% |\n| 2 | 3.4197% |\n| 3 | 4.0005% |\nUsing the one-year and two-year zero rates from the prior example, an investor faces the following investment choices over a two-year period:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 71,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "s from the prior example, an investor faces the following investment choices over a two-year period:\n\n• Invest USD100 for one year today at the zero rate (z1) of 2.396% and reinvest the proceeds of USD102.40 at the one-year rate in one year’s time, or the “1y1y” implied forward rate (IFR1,1).\n\n• Invest USD100 for two years at the two-year zero rate (z2) of 3.4197% to receive USD100(1 + z2)2, or USD106.96.\n\n [Figure: To calculate the 1-year rate, 2-year rate, and implied forward rate, we need the corresponding bond prices or yields for each maturity. By comparing the bond prices or yields, we can determine the implied rates for different time periods.] In order to arrive at the same return for investment choices 1.) and 2.), we set them equal to each other and solve for IFR1,1 as follows:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 72,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "for investment choices 1.) and 2.), we set them equal to each other and solve for IFR1,1 as follows:\n\nUSD100 × (1 + z1) × (1 + IFR1,1) = USD100 × (1 + z2)2\n\nUSD100 × (1.02396) × (1 + IFR1,1) = USD100 × (1.034197)2\n\nIFR1,1 = 4.4536%\n\nWe can demonstrate that the IFR1,1 of 4.4536% creates identical returns for the first and second strategies by calculating the return on the first strategy as follows:\n\nUSD100 × (1.02396) × (1.044536) = USD106.96",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 73,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "alculating the return on the first strategy as follows:\n\nUSD100 × (1.02396) × (1.044536) = USD106.96\n\nIn general, assume a shorter-term bond matures in A periods and a longer-term bond matures in B periods. The yields-to-maturity per period on these bonds are denoted as zA and zB. The first bond is an A-period zero-coupon bond trading in the cash market. The second is a B-period zero-coupon cash market bond. The implied forward rate between period A and period B is denoted as IFRA,B–A. It is a forward rate on a bond that starts in period A and ends in period B. Its tenor is B − A periods.\n\nEquation 11 is a general formula for the relationship between the two spot rates (zA, zB) and the implied forward rate (IFRA,B–A):\n\nEquation 11 \n\n(1 + zA)A × (1 + IFRA,B–A)B–A = (1 + zB)B",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 74,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "B) and the implied forward rate (IFRA,B–A):\n\nEquation 11 \n\n(1 + zA)A × (1 + IFRA,B–A)B–A = (1 + zB)B\n\nExhibit 7 shows the possible implied forward rates over three periods.\n\n[Figure: Exhibit 7: Implied Forward Rate Example]\n [Figure: Transactions at time t = 0, t =1, t = 2 and t = 3. Three types of transactions are given at rates, z sub 1, z sub 2 and z sub 3. ]",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 75,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "1, t = 2 and t = 3. Three types of transactions are given at rates, z sub 1, z sub 2 and z sub 3. ]\n\nExpand / Collapse Extended Description1, t = 0. USD 1 at rate z sub 2 at t =1 to receive USD 1 left parenthesis 1 + z sub 2 right parenthesis squared. I F R sub 2, 1 to receive USD 1 left parenthesis 1 + z sub 2 right parenthesis squared left parenthesis 1 + I F R sub 2, 1 right parenthesis. t = 0. 2, USD 1 at forward rate z sub 1 to receive USD 1 left parenthesis 1 + z sub 1 right parenthesis. I F R sub 1, 2 to receive another value. 3, USD 1 at rate z sub 3, to receive USD 1 left parenthesis 1 + z sub 3 right parenthesis cubed.Using Equation 11, we can solve for the one-period rate in two periods (IFR2,1) as follows:\n\n(1 + z2)2 × (1 + IFR2,1)1 = (1 + z3)3",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 76,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "e for the one-period rate in two periods (IFR2,1) as follows:\n\n(1 + z2)2 × (1 + IFR2,1)1 = (1 + z3)3\n\n(1.034197)2 × (1 + IFR2,1) = (1.040005)3\n\nIFR2,1 = 5.1719%\n\nA series of forward rates can be used to construct a forward curve of rates with the same time frame that are implied by cash market transactions or may be observed in the interest rate derivatives market. Exhibit 8 summarizes the relationship between spot or zero rates and the forward curve for one-year rates from the earlier government bond example.\n\n[Figure: Exhibit 8: Interest Rate Spot or Zero Curve and Forward Curve]\n [Figure: The forward curve represents the expected future interest rates for different time periods, while the spot or zero curve shows the current interest rates for different maturities. ]",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 77,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "periods, while the spot or zero curve shows the current interest rates for different maturities. ]\n\nExpand / Collapse Extended DescriptionA graph of yield percentage against term showing the difference between two interest rate futures contracts. The x-axis shows the term in years and the y-axis shows the yield percentage. Comparison of two contracts is shown. Spot or zero curve rises from 1% to 2.5%, which is Y T M sub 1 = z sub 1 to 4.50% at term 2, which is z sub 2, ends at z sub 3, 4% in term 3. From z sub 1, a dashed line rises to I F R sub 1, 1 at 4.5% in term 2 to I F R sub 2, 1 at 5.5% in term 3While our examples so far have focused on government benchmark rates, we now turn our attention to short-term market reference rates. Assume, for example, that today we observe a current three-month MRR of 1.25% and a current six-month MRR of 1.75%. How can we solve for the three-month implied forward MRR in three months’ time (IFR3m, 3m)?",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 78,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "f 1.75%. How can we solve for the three-month implied forward MRR in three months’ time (IFR3m, 3m)?\n\nIn order to apply Equation 11 in this case, we must first ensure that the time frames, or periodicities, of the interest rates are the same. Here, the six-month rate has two periods per year and the three-month rate has four. Recall from an earlier fixed-income lesson that we can convert an annual percentage rate for m periods per year, denoted as APRm, into an annual percentage rate for n periods per year, APRn, as follows:\n\nEquation 12 \n\n $(1 + (A P R_m)/(m))^m = (1 + (A P R_n)/(n))^n .$ \n\nFirst, we must convert the 1.75% semiannual MRR into a quarterly rate:\n\n(1 + APR4/4)4 = (1 + 0.0175/2)2\n\nAPR4 = 1.74619%\n\nWe can use this to solve Equation 11 for IFR3m,3m:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 79,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "(1 + APR4/4)4 = (1 + 0.0175/2)2\n\nAPR4 = 1.74619%\n\nWe can use this to solve Equation 11 for IFR3m,3m:\n\n(1 + z3m/4) × (1 + IFR3m,3m/4) = (1 + z6m/4)2\n\n(1 + 0.0125/4) × (1 + IFR3m,3m/4) = (1 + 0.0174619/4)2\n\nIFR3m,3m = 2.24299%\n\nOur result can be confirmed by showing that CNY100,000,000 invested at:\n\n• 1.25% for three months and reinvested at 2.24299% for the following three months, or\n\n• 1.75% for six months\n\nwill both return CNY100,875,000 in six months:\n\n• CNY100,875,000 (= CNY100,000,000 × (1 + 0.0125/4) × (1 + 0.0224299/4))\n\n• CNY100,875,000 (= CNY100,000,000 × (1 + 0.0175/2))\n\nAs we will see in the next section, this breakeven reinvestment rate between zero rates of different maturities establishes a no-arbitrage price for a one-period interest rate forward contract.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.2. Forward Rates > Implied Forward Rate (IFR 1,1)",
+    "chunkIndex": 80,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "An OTC derivatives contract in which counterparties agree to apply a specific interest rate to a future period is a forward rate agreement (FRA). The underlying is a hypothetical deposit of a notional amount in the future at a market reference rate that is fixed at contract inception (t = 0). The FRA buyer, or long position, agrees to pay the deposit interest based on the agreed upon fixed rate and receives deposit interest based on a market reference rate that begins in A periods and ends in B periods (with a tenor of B − A periods) and is determined on or just before the forward settlement date at time t = A.\n\nExhibit 9 shows FRA mechanics at t = 0 and settlement at time A.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs)",
+    "chunkIndex": 81,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ard settlement date at time t = A.\n\nExhibit 9 shows FRA mechanics at t = 0 and settlement at time A.\n\n[Figure: Exhibit 9: Forward Rate Agreement (FRA) Mechanics]\n [Figure: A financial contract between two parties, a fixed rate player and a floating rate player. The fixed rate player and the floating rate player enter into a contract inscribed as S,  representing the variable of interest.]",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs)",
+    "chunkIndex": 82,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "floating rate player enter into a contract inscribed as S,  representing the variable of interest.]\n\nExpand / Collapse Extended DescriptionThe dynamic interplay between two interconnected functions over a temporal span. Set against a noir backdrop, the graph hosts a striking red line and a dashed blue line, which grab attention against the dark canvas. The x-axis bears the temporal annotation Time, while the y-axis is meticulously inscribed as S, representing the variable of interest.If Exhibit 9 looks familiar, it is because an FRA is a one-period version of the interest rate swap introduced as a series of exchanges in an earlier lesson. Similar to the swap, fixed versus floating payments on an FRA occur on a net basis and the notional is not exchanged but is used solely for interest calculations. The implied forward rates shown in the previous section represent the FRA fixed rate for a given period where no riskless profit opportunities exist. This no-arbitrage interest rate ensures that, similar to other forward contracts, the forward rate agreement has a value of zero (V0(T) = 0) to both parties at inception. FRA settlement and other details are best demonstrated by extending our earlier implied forward rate example.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs)",
+    "chunkIndex": 83,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ement and other details are best demonstrated by extending our earlier implied forward rate example.\n\n[Figure: Example 8]",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs)",
+    "chunkIndex": 84,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "In a prior example, we solved for a three-month implied forward MRR in three months’ time (IFR3m,3m) of 2.24299%. Yangzi Bank enters into an agreement to pay the three-month rate in three months’ time and receive MRR as in Exhibit 9. Yangzi Bank uses the FRA to offset or hedge an underlying liability in three months on which it will owe MRR.\n\nConsider the following FRA term sheet:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 85,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "derlying liability in three months on which it will owe MRR.\n\nConsider the following FRA term sheet:\n\n Yangzi Bank CNY Forward Rate Agreement Term Sheet \n| Start Date: | [Today] |\n| --- | --- |\n| Maturity Date: | [Three months from Start Date] |\n| Notional Principal: | CNY 100,000,000 |\n| Fixed-Rate Payer: | Yangzi Bank |\n| Fixed Rate: | 2.24299% on a quarterly actual/360 basis |\n| Floating-Rate Payer: | [Financial Intermediary] |\n| Floating Rate: | Three-month CNY MRR on a quarterly actual/360 basis |\n| Payment Date: | Maturity Date |\n| Business Days: | Shanghai |\n| Documentation: | ISDA Agreement and credit terms acceptable to both parties |\nSimilar to forward agreements for other underlying assets, the FRA settlement amount is a function of the difference between F0(T) (here, a forward interest rate, IFRA,B-A) and ST (the market reference rate MRRB-A, or the MRR for B − A periods, which ends at time B). In our example, MRR3m is the three-month market reference rate, which sets in three months’ time. FRAs are usually cash settled at the beginning of the period during which the reference rate applies. We calculate the net payment amount from the perspective of Yangzi Bank (the FRA buyer or fixed-rate payer) at the end of the interest period as follows:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 86,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ive of Yangzi Bank (the FRA buyer or fixed-rate payer) at the end of the interest period as follows:\n\nNet Payment = (MRRB-A − IFRA,B-A) × Notional Principal × Period\n\nIf MRRB-A in three months’ time sets at 2.15% and we assume a 90-day interest period, we calculate the net payment at the end of the period as follows:\n\nNet Payment = (MRRB-A − IFRA,B-A) × Notional Principal × Period\n\n(2.15% − 2.24299%) × CNY100,000,000 × 90/360\n\n= −CNY23,247.50",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 87,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "RA,B-A) × Notional Principal × Period\n\n(2.15% − 2.24299%) × CNY100,000,000 × 90/360\n\n= −CNY23,247.50\n\nThis is the net payment amount at the end of six months. However, the FRA settles at the beginning rather than the end of the interest period, which is three months in our example. We must therefore calculate the present value of the settlement amount to the beginning of the period during which the reference rate applies, using MRRB-A as the discount rate:\n\nCash Settlement (PV): −CNY23,123.21 = −CNY23,247.50/(1 + 0.0215/4)",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 88,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ing MRRB-A as the discount rate:\n\nCash Settlement (PV): −CNY23,123.21 = −CNY23,247.50/(1 + 0.0215/4)\n\n [Figure: A transaction between Yangzi bank and financial intermediary at different time periods, t = 0, t = 3 months and t = 6 months.] Expand / Collapse Extended DescriptionAt t = 0, contract between Yangzi bank and financial intermediary, at I F R su b A, B minus A, set at t =0. M R R sub B minus A time 100000000 Japanese Yen, times 90 over 360. 2.24299% times 100000000 times 90 over 360. At t = 3 months. Cash settlement, P V, = negative 23123.21 Japanese Yen. At t = 6 months. Net payment = negative 23247.50 Japanese Yen. Contract between Yangzi bank and Financial intermediary. 2.15% times 100000000 times 90 over 360. 2.24299% times 100000000 times 90 over 360.In this case, since MRRB-A sets below the fixed rate, as the fixed-rate payer and floating-rate (MRRB-A) receiver, Yangzi Bank must make a net settlement payment to the financial intermediary. Because Yangzi Bank has used the FRA to offset or hedge an underlying liability on which it owes MRR, the net settlement payment it makes on the FRA is offset by a lower MRR payment on its liability.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 89,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "R, the net settlement payment it makes on the FRA is offset by a lower MRR payment on its liability.\n\nForward rate agreements are almost exclusively used by financial intermediaries to manage rate-sensitive assets or liabilities on their balance sheets. The forward rate agreement and its single-period swap equivalent that settles at the end of an interest period form the basic building blocks for interest rate swaps, which are more frequently used by issuers and investors to manage interest rate risk.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 90,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "st rate swaps, which are more frequently used by issuers and investors to manage interest rate risk.\n\n[Figure: Question Set]\nInterest Rate Forward Contracts\n• Determine the correct answers to complete the following sentences: The yield-to-maturity rate and the zero rate for a bond with a single cash flow at maturity in one period are _________. The price equivalent of a zero rate is the present value of a currency unit on a future date, known as a _______________.\n\nSolution:\n\nThe yield-to-maturity rate and the zero rate for a bond with a single cash flow at maturity in one period are identical. The price equivalent of a zero rate is the present value of a currency unit on a future date, known as a discount factor.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 91,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "of a zero rate is the present value of a currency unit on a future date, known as a discount factor.\n\n• An analyst observes three- and four-year government benchmark zero-coupon bonds priced at 93 and 90 per 100 face value, respectively. Calculate IFR3,1 (the implied one-year forward rate in three years’ time).\n\nSolution:\n\nFirst, use the three-year (DF3) and four-year (DF4) discount factors provided per unit of currency to derive three-year (z3) and four-year (z4) zero rates, which can be calculated as follows:\n\n $D F_i = (1)/(( 1 + z_i )^i)$ \n\nTherefore:\n\n0.93 = 1/(1 + z3)3; z3 = 2.4485%\n\n0.90 = 1/(1 + z4)4; z4 = 2.6690%\n\nSolve for IFR3,1 as follows:\n\n(1 + z3)3 × (1 + IFR3,1) = (1 + z4)4\n\n(1.024485)3 × (1 + IFR3,1) = (1.02669)4\n\nIFR3,1 = 3.3333%",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 92,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ws:\n\n(1 + z3)3 × (1 + IFR3,1) = (1 + z4)4\n\n(1.024485)3 × (1 + IFR3,1) = (1.02669)4\n\nIFR3,1 = 3.3333%\n\n• Match the following descriptions with their corresponding interest rate derivative building block.\n\n| A. Forward rate agreement | 1. The breakeven reinvestment rate linking a short-dated and long-dated zero-coupon bond |\n| --- | --- |\n| B. Implied forward rate | 2. The present value of a currency unit on a future date |\n| C. Discount factor | 3. A derivative in which counterparties agree to apply a specific interest rate to a future time period |\nSolution:\n\n1. B is correct. The breakeven reinvestment rate linking a short-dated and a long-dated zero-coupon bond is the implied forward rate.",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 93,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "investment rate linking a short-dated and a long-dated zero-coupon bond is the implied forward rate.\n\n2. C is correct. The price equivalent of a zero rate is the present value of a currency unit on a future date, known as a discount factor.\n\n3. A is correct. A forward rate agreement is a derivative in which counterparties agree to apply a specific interest rate to a future period.\n\n• A trader observes one-year and two-year zero-coupon bonds that yield 4% and 5%, respectively, and would like to protect herself against a rise in one-year rates a year from now. Explain the position she should take in the FRA contract to achieve this objective and the forward interest rate she should expect on the contract.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 94,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "o achieve this objective and the forward interest rate she should expect on the contract.\n\nSolution:\n\nA forward rate agreement involves an underlying hypothetical future deposit at a market reference rate fixed at contract inception (t = 0). To protect against higher rates, the trader should enter into a fixed-rate payer FRA in order to realize a gain if one-year spot rates one year from now exceed the current forward rate. A long FRA position, or fixed-rate payer, agrees to pay interest based on the fixed rate and receives interest based on a variable market reference rate determined at settlement. The FRA is priced based on the implied forward rate, or breakeven reinvestment rate between a shorter and a longer zero rate. We can solve for IFR1,1 as follows:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 95,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "even reinvestment rate between a shorter and a longer zero rate. We can solve for IFR1,1 as follows:\n\n(1 + z1) × (1 + IFR1,1) = (1 + z2)2\n\n(1.04) × (1 + IFR1,1) = (1.05)2\n\nIFR1,1 = 6.0096%\n\n• A counterparty agrees to be the FRA fixed-rate receiver on a one-month AUD MRR in three months’ time based on a AUD150,000,000 notional amount. If IFR3m,1m at contract inception is 0.50% and one-month AUD MRR sets at 0.35% for settlement of the contract, calculate the settlement amount and interpret the results.\n\nSolution:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 96,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "or settlement of the contract, calculate the settlement amount and interpret the results.\n\nSolution:\n\nA short FRA position, or fixed-rate receiver, agrees to pay interest based on a market reference rate determined at settlement and receives interest based on a pre-agreed fixed rate, the implied forward rate (IFR3m,1m). Since AUD MRRB-A at settlement is below the pre-agreed fixed rate, the FRA fixed-rate receiver realizes a gain and receives a net payment based on the following calculation:\n\nNet Payment = (IFRA,B-A − MRRB-A) × Notional Principal × Period\n\n= (0.50% − 0.35%) × AUD150,000,000 × (1/12)\n\n= AUD18,750 at the end of the period\n\nSolve for the present value of settlement given the contract is settled at the beginning of the period, using MRRB-A as the discount rate:",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 97,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  },
+  {
+    "text": "ent given the contract is settled at the beginning of the period, using MRRB-A as the discount rate:\n\nCash Settlement (PV) = AUD18,750.00/(1 + 0.35%/12)\n\n= AUD18,744.53",
+    "sectionPath": "Learning Outcome > 3.1. Interest Rate Forward Contracts > 3.1.3. Forward Rate Agreements (FRAs) > CNY Forward Rate Agreement",
+    "chunkIndex": 98,
+    "volume": 7,
+    "volume_name": "Derivatives",
+    "module_code": "CFA2458",
+    "module_name": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying\n                  Maturities"
+  }
+]

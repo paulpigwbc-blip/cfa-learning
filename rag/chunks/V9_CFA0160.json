@@ -1,0 +1,1937 @@
+[
+  {
+    "text": "Our objective in this reading is to identify the optimal risky portfolio for all investors by using the capital asset pricing model (CAPM). The foundation of this reading is the computation of risk and return of a portfolio and the role that correlation plays in diversifying portfolio risk and arriving at the efficient frontier. The efficient frontier and the capital allocation line consist of portfolios that are generally acceptable to all investors. By combining an investor’s individual indifference curves with the market-determined capital allocation line, we are able to illustrate that the only optimal risky portfolio for an investor is the portfolio of all risky assets (i.e., the market).",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 0,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "nly optimal risky portfolio for an investor is the portfolio of all risky assets (i.e., the market).\n\nAdditionally, we discuss the capital market line, a special case of the capital allocation line that is used for passive investor portfolios. We also differentiate between systematic and nonsystematic risk, and explain why investors are compensated for bearing systematic risk but receive no compensation for bearing nonsystematic risk. We discuss in detail the CAPM, which is a simple model for estimating asset returns based only on the asset’s systematic risk. Finally, we illustrate how the CAPM allows security selection to build an optimal portfolio for an investor by changing the asset mix beyond a passive market portfolio.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 1,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ld an optimal portfolio for an investor by changing the asset mix beyond a passive market portfolio.\n\nThe reading is organized as follows. In Section 2, we discuss the consequences of combining a risk-free asset with the market portfolio and provide an interpretation of the capital market line. Section 3 decomposes total risk into systematic and nonsystematic risk and discusses the characteristics of and differences between the two kinds of risk. We also introduce return-generating models, including the single-index model, and illustrate the calculation of beta. In Section 4, we introduce the capital asset pricing model and the security market line. Our focus on the CAPM does not suggest that the CAPM is the only viable asset pricing model. Although the CAPM is an excellent starting point, more advanced readings expand on these discussions and extend the analysis to other models that account for multiple explanatory factors. Section 5 covers several post-CAPM developments in theory. Section 6 covers measures for evaluating the performance of a portfolio which take account of risk. Section 7 covers some applications of the CAPM in portfolio construction. A summary and practice problems conclude the reading.",
+    "sectionPath": "1. Introduction",
+    "chunkIndex": 2,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe the implications of combining a risk-free asset with a portfolio of risky assets\n\n• ☐ explain the capital allocation line (CAL) and the capital market line (CML)\nYou have learned how to combine a risk-free asset with one risky asset and with many risky assets to create a capital allocation line. In this section, we will expand our discussion of multiple risky assets and consider a special case of the capital allocation line, called the capital market line. While discussing the capital market line, we will define the market and its role in passive portfolio management. Using these concepts, we will illustrate how leveraged portfolios can enhance both risk and return.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 3,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Although investors desire an asset that produces the highest return and carries the lowest risk, such an asset does not exist. As the risk–return capital market theory illustrates, one must assume higher risk in order to earn a higher return. We can improve an investor’s portfolio, however, by expanding the opportunity set of risky assets because this allows the investor to choose a superior mix of assets.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets",
+    "chunkIndex": 4,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "opportunity set of risky assets because this allows the investor to choose a superior mix of assets.\n\nSimilarly, an investor’s portfolio improves if a risk-free asset is added to the mix. In other words, a combination of the risk-free asset and a risky asset can result in a better risk–return trade-off than an investment in only one type of asset because the risk-free asset has zero correlation with the risky asset. The combination is called the capital allocation line (and is depicted in Exhibit 2). Superimposing an investor’s indifference curves on the capital allocation line will lead to the optimal investor portfolio.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets",
+    "chunkIndex": 5,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "or’s indifference curves on the capital allocation line will lead to the optimal investor portfolio.\n\nInvestors with different levels of risk aversion will choose different portfolios. Highly risk-averse investors choose to invest most of their wealth in the risk-free asset and earn low returns because they are not willing to assume higher levels of risk. Less risk-averse investors, in contrast, invest more of their wealth in the risky asset, which is expected to yield a higher return. Obviously, the higher return cannot come without higher risk, but the less risk-averse investor is willing to accept the additional risk.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets",
+    "chunkIndex": 6,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "We can extend the analysis of one risky asset to a portfolio of risky assets. For convenience, assume that the portfolio contains all available risky assets (N), although an investor may not wish to include all of these assets in the portfolio because of the investor’s specific preferences. If an asset is not included in the portfolio, its weight will be zero. The risk–return characteristics of a portfolio of N risky assets are given by the following equations:\n\n $[(E( R_p )=∑_i = 1^N w_i E ( R_i )); (σ_p^2=( ∑_i = 1 , j = 1^N w_i w_j Cov ( i , j ) ),and∑_i = 1^N w_i = 1)]$",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 7,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "_i = 1^N w_i E ( R_i )); (σ_p^2=( ∑_i = 1 , j = 1^N w_i w_j Cov ( i , j ) ),and∑_i = 1^N w_i = 1)]$\n\nThe expected return on the portfolio, E(Rp), is the weighted average of the expected returns of individual assets, where wi is the fractional weight in asset i and Ri is the expected return of asset i. The risk of the portfolio (σp), however, depends on the weights of the individual assets, the risk of the individual assets, and their interrelationships. The covariance between assets i and j, Cov(i,j), is a statistical measure of the interrelationship between each pair of assets in the portfolio and can be expressed as follows, where ρij is the correlation between assets i and j and σi is the risk of asset i:\n\nCov(i,j) = ρijσiσj",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 8,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ere ρij is the correlation between assets i and j and σi is the risk of asset i:\n\nCov(i,j) = ρijσiσj\n\nNote from the equation below that the correlation of an asset with itself is 1; therefore:\n\nCov(i,i) = ρiiσiσi =  $σ_i^2$ \n\nBy substituting the above expressions for covariance, we can rewrite the portfolio variance equation as\n\n $σ_p^2 = ( ∑_i = 1^N w_i^2 σ_i^2 + ∑_i , j = 1 , i ≠ j^N w_i w_j ρ_i j σ_i σ_j )$",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 9,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "nce equation as\n\n $σ_p^2 = ( ∑_i = 1^N w_i^2 σ_i^2 + ∑_i , j = 1 , i ≠ j^N w_i w_j ρ_i j σ_i σ_j )$\n\nThe suggestion that portfolios have lower risk than the assets they contain may seem counterintuitive. These portfolios can be constructed, however, as long as the assets in the portfolio are not perfectly correlated. As an illustration of the effect of asset weights on portfolio characteristics, consider a simple two-asset portfolio with zero weights in all other assets. Assume that Asset 1 has a return of 10 percent and a standard deviation (risk) of 20 percent. Asset 2 has a return of 5 percent and a standard deviation (risk) of 10 percent. Furthermore, the correlation between the two assets is zero. Exhibit 1 shows risks and returns for Portfolio X with a weight of 25 percent in Asset 1 and 75 percent in Asset 2, Portfolio Y with a weight of 50 percent in each of the two assets, and Portfolio Z with a weight of 75 percent in Asset 1 and 25 percent in Asset 2.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 10,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "of the two assets, and Portfolio Z with a weight of 75 percent in Asset 1 and 25 percent in Asset 2.\n\n[Figure: Exhibit 1: Portfolio Risk and Return]",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 11,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "of 75 percent in Asset 1 and 25 percent in Asset 2.\n\n[Figure: Exhibit 1: Portfolio Risk and Return]\n\n| Portfolio | Weight inAsset 1(%) | Weight inAsset 2(%) | PortfolioReturn(%) | PortfolioStandardDeviation (%) |\n| --- | --- | --- | --- | --- |\n| X | 25.0 | 75.0 | 6.25 | 9.01 |\n| Y | 50.0 | 50.0 | 7.50 | 11.18 |\n| Z | 75.0 | 25.0 | 8.75 | 15.21 |\n|  |  |  |  |  |\n| Return | 10.0 | 5.0 |  |  |\n| Standard deviation | 20.0 | 10.0 |  |  |\n| Correlation between Assets 1 and 2 |  | 0.0 |  |  |\nFrom this example we observe that the three portfolios are quite different in terms of their risk and return. Portfolio X has a 6.25 percent return and only 9.01 percent standard deviation, whereas the standard deviation of Portfolio Z is more than two-thirds higher (15.21 percent), although the return is only slightly more than one-third higher (8.75 percent). These portfolios may become even more dissimilar as other assets are added to the mix.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 12,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": ".75 percent). These portfolios may become even more dissimilar as other assets are added to the mix.\n\nConsider three portfolios of risky assets, A, B, and C, as in Exhibit 2, that may have been presented to a representative investor by three different investment advisers. Each portfolio is combined with the risk-free asset to create three capital allocation lines, CAL(A), CAL(B), and CAL(C). The exhibit shows that Portfolio C is superior to the other two portfolios because it has a greater expected return for any given level of risk. As a result, an investor will choose the portfolio that lies on the capital allocation line for Portfolio C. The combination of the risk-free asset and the risky Portfolio C that is selected for an investor depends on the investor’s degree of risk aversion.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 13,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "isky Portfolio C that is selected for an investor depends on the investor’s degree of risk aversion.\n\n[Figure: Exhibit 2: Risk-Free Asset and Portfolio of Risky\n                     Assets]\n [Figure: The CAL joins the risk-free asset with a risky asset.\n\nThe CAL with the highest expected return for a given risk is preferred]",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 14,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "asset with a risky asset.\n\nThe CAL with the highest expected return for a given risk is preferred]\n\nExpand / Collapse Extended DescriptionThe Capital Allocation Line (C-A-L) joins the risk-free asset with a risky asset. The Y-axis is the Expected Return of the portfolio & the X-axis is the portfolio standard deviation. The investor's indifference curve shows the investor's tradeoff between risk and return & is convex to the origin. 3 (C-A-L)s are shown for 3 different risky assets. The investor prefers the portfolio that is tangent to her highest indifference curve providing the highest expected return for a given level of risk",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.1. Combining a Risk-Free Asset with a Portfolio of Risky Assets",
+    "chunkIndex": 15,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "We assume that all investors have the same economic expectation and thus have the same expectations of prices, cash flows, and other investment characteristics. This assumption is referred to as homogeneity of expectations. Given these investment characteristics, everyone goes through the same calculations and should arrive at the same optimal risky portfolio. Therefore, assuming homogeneous expectations, only one optimal portfolio exists. If investors have different expectations, however, they might arrive at different optimal risky portfolios. To illustrate, we begin with an expression for the price of an asset:\n\n $P = ∑_t = 0^T (CF_t)/(( 1 + r_t )^t)$",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.2. Does a Unique Optimal Risky Portfolio Exist?",
+    "chunkIndex": 16,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "te, we begin with an expression for the price of an asset:\n\n $P = ∑_t = 0^T (CF_t)/(( 1 + r_t )^t)$\n\nwhere CFt is the cash flow at the end of period t and rt is the discount rate or the required rate of return for that asset for period t. Period t refers to all periods beginning from now until the asset ceases to exist at the end of time T. Because the current time is the end of period 0, which is the same as the beginning of period 1, there are (T + 1) cash flows and (T + 1) required rates of return. These conditions are based on the assumption that a cash flow, such as an initial investment, can occur now (t = 0). Ordinarily, however, CF0 is zero.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.2. Does a Unique Optimal Risky Portfolio Exist?",
+    "chunkIndex": 17,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "a cash flow, such as an initial investment, can occur now (t = 0). Ordinarily, however, CF0 is zero.\n\nWe use the formula for the price of an asset to estimate the intrinsic value of an asset. Assume that the asset we are valuing is a share of Siemens AG which trades on Xetra. In the case of corporate stock, there is no expiration date, so T could be extremely large, meaning we will need to estimate a large number of cash flows and rates of return. Fortunately, the denominator reduces the importance of distant cash flows, so it may be sufficient to estimate, say, 20 annual cash flows and 20 rates of returns. How much will Siemens earn next year and the year after next? What will the product markets Siemens operates in look like in five years’ time? Different analysts and investors will have their own estimates that may be quite different from one another. Also, as we delve further into the future, more serious issues in estimating future revenue, expenses, and growth rates arise. Therefore, to assume that cash flow estimates for Siemens will vary among these investors is reasonable. In addition to the numerator (cash flows), it is also necessary to estimate the denominator, the required rates of return. We know that riskier companies will require higher returns because risk and return are positively correlated. Siemens stock is riskier than a risk-free asset, but by how much? And what should the compensation for that additional risk be? Again, it is evident that different analysts will view the riskiness of Siemens differently and, therefore, arrive at different required rates of return.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.2. Does a Unique Optimal Risky Portfolio Exist?",
+    "chunkIndex": 18,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "w the riskiness of Siemens differently and, therefore, arrive at different required rates of return.\n\nSiemens closed at €111.84 on Xetra on 31 August 2018. The traded price represents the value that a marginal investor attaches to a share of Siemens, say, corresponding to Analyst A’s expectation. Analyst B may think that the price should be €95, however, and Analyst C may think that the price should be €125. Given a price of €111.84, the expected returns of Siemens are quite different for the three analysts. Analyst B, who believes the price should be €95, concludes that Siemens is overvalued and may assign a weight of zero to Siemens in the recommended portfolio even though the market capitalization of Siemens was in excess of €100 billion as of the date of the quotation. In contrast, Analyst C, with a valuation of €125, thinks Siemens is undervalued and may significantly overweight Siemens in a portfolio.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.2. Does a Unique Optimal Risky Portfolio Exist?",
+    "chunkIndex": 19,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "tion of €125, thinks Siemens is undervalued and may significantly overweight Siemens in a portfolio.\n\nOur discussion illustrates that analysts can arrive at different valuations that necessitate the assignment of different asset weights in a portfolio. Given the existence of many asset classes and numerous assets in each asset class, one can visualize that each investor will have his or her own optimal risky portfolio depending on his or her assumptions underlying the valuation computations. Therefore, market participants will have their own and possibly different optimal risky portfolios.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.2. Does a Unique Optimal Risky Portfolio Exist?",
+    "chunkIndex": 20,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Therefore, market participants will have their own and possibly different optimal risky portfolios.\n\nIf investors have different valuations of assets, then the construction of a unique optimal risky portfolio is not possible. If we make a simplifying assumption of homogeneity in investor expectations, we will have a single optimal risky portfolio as previously mentioned. Even if investors have different expectations, market prices are a proxy of what the marginal, informed investor expects, and the market portfolio becomes the base case, the benchmark, or the reference portfolio that other portfolios can be judged against. For Siemens, the market price was €111.84 per share and the market capitalization was about €108 billion. In constructing the market portfolio, Siemens’s weight in the market portfolio will be equal to its market value divided by the value of all other assets included in the market portfolio.",
+    "sectionPath": "Learning Outcomes > 2.1. Portfolio of Risk-Free and Risky Assets > 2.1.2. Does a Unique Optimal Risky Portfolio Exist?",
+    "chunkIndex": 21,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the capital allocation line (CAL) and the capital market line (CML)\nIn the previous section, we discussed how the risk-free asset could be combined with a risky portfolio to create a capital allocation line (CAL). In this section, we discuss a specific CAL that uses the market portfolio as the optimal risky portfolio and is known as the capital market line. We also discuss the significance of the market portfolio and applications of the capital market line (CML).",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 22,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "In the above subsection, we hypothesized three possible valuations for each share of Siemens: €95, €111.84, and €125. Which one is correct?",
+    "sectionPath": "Learning Outcome > 3.1. Passive and Active Portfolios",
+    "chunkIndex": 23,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "d three possible valuations for each share of Siemens: €95, €111.84, and €125. Which one is correct?\n\nIf the market is an informationally efficient market, the price in the market, €111.84, is an unbiased estimate of all future discounted cash flows (recall the formula for the price of an asset). In other words, the price aggregates and reflects all information that is publicly available, and investors cannot expect to earn a return that is greater than the required rate of return for that asset. If, however, the price reflects all publicly available information and there is no way to outperform the market, then there is little point in investing time and money in evaluating Siemens to arrive at your price using your own estimates of cash flows and rates of return.",
+    "sectionPath": "Learning Outcome > 3.1. Passive and Active Portfolios",
+    "chunkIndex": 24,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "aluating Siemens to arrive at your price using your own estimates of cash flows and rates of return.\n\nIn that case, a simple and convenient approach to investing is to rely on the prices set by the market. Portfolios that are based on the assumption of unbiased market prices are referred to as passive portfolios. Passive portfolios most commonly replicate and track market indexes, which are passively constructed on the basis of market prices and market capitalizations. Examples of market indexes are the S&P 500 Index, the Nikkei 300, and the CAC 40. Passive portfolios based on market indexes are called index funds and generally have low costs because no significant effort is expended in valuing securities that are included in an index.",
+    "sectionPath": "Learning Outcome > 3.1. Passive and Active Portfolios",
+    "chunkIndex": 25,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "costs because no significant effort is expended in valuing securities that are included in an index.\n\nIn contrast to passive investors’ reliance on market prices and index funds, active investors may not rely on market valuations. They have more confidence in their own ability to estimate cash flows, growth rates, and discount rates. Based on these estimates, they value assets and determine whether an asset is fairly valued. In an actively managed portfolio, assets that are undervalued, or have a chance of offering above-normal returns, will have a positive weight (i.e., overweight compared to the market weight in the benchmark index), whereas other assets will have a zero weight, or even a negative weight if short selling is permitted (i.e., some assets will be underweighted compared with the market weight in the benchmark index). (Short selling is a transaction in which borrowed securities are sold with the intention to repurchase them at a lower price at a later date and return them to the lender.) This style of investing is called active investment management, and the portfolios are referred to as active portfolios. Most open-end mutual funds and hedge funds practice active investment management, and most analysts believe that active investing adds value. Whether these analysts are right or wrong is the subject of continuing debate.",
+    "sectionPath": "Learning Outcome > 3.1. Passive and Active Portfolios",
+    "chunkIndex": 26,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "In the previous discussion, we referred to the “market” on numerous occasions without actually defining the market. The optimal risky portfolio and the capital market line depend on the definition of the market. So what is the market?",
+    "sectionPath": "Learning Outcome > 3.2. What Is the “Market”?",
+    "chunkIndex": 27,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "portfolio and the capital market line depend on the definition of the market. So what is the market?\n\nTheoretically, the market includes all risky assets or anything that has value, which includes stocks, bonds, real estate, and even human capital. Not all assets are tradable, however, and not all tradable assets are investable. For example, the Taj Mahal in India is an asset but is not a tradable asset. Similarly, human capital is an asset that is not tradable. Moreover, assets may be tradable but not investable because of restrictions placed on certain kinds of investors. For example, all stocks listed on the Shanghai Stock Exchange are tradable. However, whereas Class A shares are listed in RMB and open to domestic investors and qualified foreign investors, Class B shares are listed in USD and open to foreign investors and domestic investors holding foreign currency dealing accounts.",
+    "sectionPath": "Learning Outcome > 3.2. What Is the “Market”?",
+    "chunkIndex": 28,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "USD and open to foreign investors and domestic investors holding foreign currency dealing accounts.\n\nIf we consider all stocks, bonds, real estate assets, commodities, etc., probably hundreds of thousands of assets are tradable and investable. The “market” should contain as many assets as possible; we emphasize the word “possible” because it is not practical to include all assets in a single risky portfolio. Even though advancements in technology and interconnected markets have made it much easier to span the major equity markets, we are still not able to easily invest in other kinds of assets like bonds and real estate except in the most developed countries.",
+    "sectionPath": "Learning Outcome > 3.2. What Is the “Market”?",
+    "chunkIndex": 29,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "y invest in other kinds of assets like bonds and real estate except in the most developed countries.\n\nFor the rest of this reading, we will define the “market” quite narrowly because it is practical and convenient to do so. Typically, a local or regional stock market index is used as a proxy for the market because of active trading in stocks and because a local or regional market is most visible to the local investors. For our purposes, we will use the S&P 500 Index as the market’s proxy. The S&P 500 is commonly used by analysts as a benchmark for market performance throughout the United States. It contains 500 of the largest stocks that are domiciled in the United States, and these stocks are weighted by their market capitalization (price times the number of outstanding shares).",
+    "sectionPath": "Learning Outcome > 3.2. What Is the “Market”?",
+    "chunkIndex": 30,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e stocks are weighted by their market capitalization (price times the number of outstanding shares).\n\nAs of mid-2018, the stocks in the S&P 500 account for approximately 80 percent of the total equity market capitalization in the United States, and because the US stock markets represent about 40 percent of the world markets, the S&P 500 represents roughly 32 percent of worldwide publicly traded equity. Our definition of the market does not include non-US stock markets, bond markets, real estate, and many other asset classes, and therefore, “market” return and the “market” risk premium refer to US equity return and the US equity risk premium, respectively. The use of this proxy, however, is sufficient for our discussion, and is relatively easy to expand to include other tradable assets.",
+    "sectionPath": "Learning Outcome > 3.2. What Is the “Market”?",
+    "chunkIndex": 31,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "A capital allocation line includes all possible combinations of the risk-free asset and an investor’s optimal risky portfolio. The capital market line is a special case of the capital allocation line, where the risky portfolio is the market portfolio. The risk-free asset is a debt security with no default risk, no inflation risk, no liquidity risk, no interest rate risk, and no risk of any other kind. US Treasury bills are usually used as a proxy of the risk-free return, Rf.",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 32,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "o risk of any other kind. US Treasury bills are usually used as a proxy of the risk-free return, Rf.\n\nThe S&P 500 is a proxy of the market portfolio, which is the optimal risky portfolio. Therefore, the expected return on the risky portfolio is the expected market return, expressed as E(Rm). The capital market line is shown in Exhibit 3, where the standard deviation (σp), or total risk, is on the x-axis and expected portfolio return, E(Rp), is on the y-axis. Graphically, the market portfolio is the point on the Markowitz efficient frontier where a line from the risk-free asset is tangent to the Markowitz efficient frontier. All points on the interior of the Markowitz efficient frontier are inefficient portfolios in that they provide the same level of return with a higher level of risk or a lower level of return with the same amount of risk. When plotted together, the point at which the CML is tangent to the Markowitz efficient frontier is the optimal combination of risky assets, on the basis of market prices and market capitalizations. The optimal risky portfolio is the market portfolio.",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 33,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "is of market prices and market capitalizations. The optimal risky portfolio is the market portfolio.\n\n[Figure: Exhibit 3: Capital Market Line]\n [Figure: The CML is shown. It is the tangency portfolio between the risk-free asset & the Markowitz efficient frontier of risky assets]",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 34,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "tangency portfolio between the risk-free asset & the Markowitz efficient frontier of risky assets]\n\nExpand / Collapse Extended DescriptionThe Capital Market Line (CML) is shown. The Y-axis is the Expected Portfolio Returns & the X-axis is the standard deviation of portfolio returns. The CML is the line drawn from the risk-free asset to the tangency portfolio on the Markowitz efficient frontier of risky assets. This tangency portfolio is called the Market portfolio & it represents the optimal combination of all risky assets in market value proportions.The CML’s intercept on the y-axis is the risk-free return (Rf) because that is the return associated with zero risk. The CML passes through the point represented by the market return, E(Rm). With respect to capital market theory, any point above the CML is not achievable and any point below the CML is dominated by and inferior to any point on the CML.",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 35,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "is not achievable and any point below the CML is dominated by and inferior to any point on the CML.\n\nNote that we identify the CML and CAL as lines even though they are a combination of two assets. Unlike a combination of two risky assets, which is usually not a straight line, a combination of the risk-free asset and a risky portfolio is a straight line, as illustrated below by computing the combination’s risk and return.\n\nRisk and return characteristics of the portfolio represented by the CML can be computed by using the return and risk expressions for a two-asset portfolio:\n\nE(Rp) = w1Rf + (1 – w1)E(Rm),\n\nand\n\n $σ_p = sqrt(w_1^2 σ_f^2 + ( 1 − w_1 )^2 σ_m^2 + 2 w_1 ( 1 − w_1 ) Cov ( R_f , R_m ))$",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 36,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "E(Rm),\n\nand\n\n $σ_p = sqrt(w_1^2 σ_f^2 + ( 1 − w_1 )^2 σ_m^2 + 2 w_1 ( 1 − w_1 ) Cov ( R_f , R_m ))$\n\nThe proportion invested in the risk-free asset is given by w1, and the balance is invested in the market portfolio, (1 – w1). The risk of the risk-free asset is given by σf, the risk of the market is given by σm, the risk of the portfolio is given by σp, and the covariance between the risk-free asset and the market portfolio is represented by Cov(Rf,Rm).",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 37,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "nd the covariance between the risk-free asset and the market portfolio is represented by Cov(Rf,Rm).\n\nBy definition, the standard deviation of the risk-free asset is zero. Because its risk is zero, the risk-free asset does not co-vary or move with any other asset. Therefore, its covariance with all other assets, including the market portfolio, is zero, making the first and third terms under the square root sign zero. As a result, the portfolio return and portfolio standard deviation can be simplified and rewritten as:\n\nE(Rp) = w1Rf + (1 – w1)E(Rm),\n\nand\n\nσp = (1 – w1)σm\n\nBy substitution, we can express E(Rp) in terms of σp. Substituting for w1, we get:\n\n $E ( R_p ) = R_f + ( (E ( R_m ) − R_f)/(σ_m) ) × σ_p$",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 38,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "n terms of σp. Substituting for w1, we get:\n\n $E ( R_p ) = R_f + ( (E ( R_m ) − R_f)/(σ_m) ) × σ_p$\n\nNote that the expression is in the form of a line, y = a + bx. The y-intercept is the risk-free rate, and the slope of the line referred to as the market price of risk is [E(Rm) – Rf]/σm. The CML has a positive slope because the market’s risky return is larger than the risk-free return. As the amount of the total investment devoted to the market increases—that is, as we move up the line—both standard deviation (risk) and expected return increase.",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 39,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "creases—that is, as we move up the line—both standard deviation (risk) and expected return increase.\n\n[Figure: Example 1]\nRisk and Return on the CMLMr. Miles is a first time investor and wants to build a portfolio using only US T-bills and an index fund that closely tracks the S&P 500 Index. The T-bills have a return of 5 percent. The S&P 500 has a standard deviation of 20 percent and an expected return of 15 percent.\n\n• Draw the CML and mark the points where the investment in the market is 0 percent, 25 percent, 75 percent, and 100 percent.",
+    "sectionPath": "Learning Outcome > 3.3. The Capital Market Line (CML)",
+    "chunkIndex": 40,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "We calculate the equation for the CML as E(Rp) = 5% + 0.50 × σp by substituting the given information into the general CML equation. The intercept of the line is 5 percent, and its slope is 0.50. We can draw the CML by arbitrarily taking any two points on the line that satisfy the above equation.\n\nAlternatively, the CML can be drawn by connecting the risk-free return of 5 percent on the y-axis with the market portfolio at (20 percent, 15 percent). The CML is shown in Exhibit 4.\n\n[Figure: Exhibit 4: Risk and Return on the CML]\n [Figure: The CML is drawn for a given risk-free asset & market portfolio.\n\nVarious % investments in the market are shown along the CML]",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 41,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "n risk-free asset & market portfolio.\n\nVarious % investments in the market are shown along the CML]\n\nExpand / Collapse Extended DescriptionThe CML is drawn with a Risk-free rate of 5% and a market portfolio with expected return of 15% and standard deviation of 20%. The Y-axis is the Expected Portfolio Returns & the X-axis is the standard deviation of portfolio returns. The slope of the CML is 0.5. Allocations of 0%, 25%, 75% and 100% in the market portfolio are indicated along the CML.\n\n• Mr. Miles is also interested in determining the exact risk and return at each point.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 42,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Return with 0 percent invested in the market = 5 percent, which is the risk-free return.\n\nStandard deviation with 0 percent invested in the market = 0 percent because T-bills are not risky.\n\nReturn with 25 percent invested in the market = (0.75 × 5%) + (0.25 × 15%) = 7.5%.\n\nStandard deviation with 25 percent invested in the market = 0.25 × 20% = 5%.\n\nReturn with 75 percent invested in the market = (0.25 × 5%) + (0.75 × 15%) = 12.50%.\n\nStandard deviation with 75 percent invested in the market = 0.75 × 20% = 15%.\n\nReturn with 100 percent invested in the market = 15 percent, which is the return on the S&P 500.\n\nStandard deviation with 100 percent invested in the market = 20 percent, which is the risk of the S&P 500.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 43,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 44,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the capital allocation line (CAL) and the capital market line (CML)\nIn the previous example, Mr. Miles evaluated an investment of between 0 percent and 100 percent in the market and the balance in T-bills. The line connecting Rf and M (market portfolio) in  Exhibit 4 illustrates these portfolios with their respective levels of investment. At Rf, an investor is investing all of his or her wealth into risk-free securities, which is equivalent to lending 100 percent at the risk-free rate. At Point M he or she is holding the market portfolio and not lending any money at the risk-free rate. The combinations of the risk-free asset and the market portfolio, which may be achieved by the points between these two limits, are termed “lending” portfolios. In effect, the investor is lending part of his or her wealth at the risk-free rate.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 45,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ing” portfolios. In effect, the investor is lending part of his or her wealth at the risk-free rate.\n\nIf Mr. Miles is willing to take more risk, he may be able to move to the right of the market portfolio (Point M in  Exhibit 4) by borrowing money and purchasing more of Portfolio M. Assume that he is able to borrow money at the same risk-free rate of interest, Rf, at which he can invest. He can then supplement his available wealth with borrowed money and construct a borrowing portfolio. If the straight line joining Rf and M is extended to the right of Point M, this extended section of the line represents borrowing portfolios. As one moves further to the right of Point M, an increasing amount of borrowed money is being invested in the market. This means that there is negative investment in the risk-free asset, which is referred to as a leveraged position in the risky portfolio. The particular point chosen on the CML will depend on the individual’s utility function, which, in turn, will be determined by his risk and return preferences.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 46,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ndividual’s utility function, which, in turn, will be determined by his risk and return preferences.\n\n[Figure: Example 2]",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 47,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Mr. Miles decides to set aside a small part of his wealth for investment in a portfolio that has greater risk than his previous investments because he anticipates that the overall market will generate attractive returns in the future. He assumes that he can borrow money at 5 percent and achieve the same return on the S&P 500 as before: an expected return of 15 percent with a standard deviation of 20 percent.\n\nCalculate his expected risk and return if he borrows 25 percent, 50 percent, and 100 percent of his initial investment amount.",
+    "sectionPath": "Learning Outcome > Risk and Return of a Leveraged Portfolio with Equal Lending and Borrowing Rates",
+    "chunkIndex": 48,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The leveraged portfolio’s standard deviation and return can be calculated in the same manner as before with the following equations:\n\nE(Rp) = w1Rf + (1 – w1)E(Rm)\n\nand\n\nσp = (1 – w1)σm\n\nThe proportion invested in T-bills becomes negative instead of positive because Mr. Miles is borrowing money. If 25 percent of the initial investment is borrowed, w1 = –0.25, and (1 – w1) = 1.25, etc.\n\nReturn with w1 = –0.25 = (–0.25 × 5%) + (1.25 × 15%) = 17.5%.\n\nStandard deviation with w1 = –0.25 = 1.25 × 20% = 25%.\n\nReturn with w1 = –0.50 = (–0.50 × 5%) + (1.50 × 15%) = 20.0%.\n\nStandard deviation with w1 = –0.50 = 1.50 × 20% = 30%.\n\nReturn with w1 = –1.00 = (–1.00 × 5%) + (2.00 × 15%) = 25.0%.\n\nStandard deviation with w1 = –1.00 = 2.00 × 20% = 40%.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 49,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "–1.00 = (–1.00 × 5%) + (2.00 × 15%) = 25.0%.\n\nStandard deviation with w1 = –1.00 = 2.00 × 20% = 40%.\n\nNote that negative investment (borrowing) in the risk-free asset provides a higher expected return for the portfolio but that higher return is also associated with higher risk.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 50,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Although we assumed that Mr. Miles can borrow at the same rate as the US government, it is more likely that he will have to pay a higher interest rate than the government because his ability to repay is not as certain as that of the government. Now consider that although Mr. Miles can invest (lend) at Rf, he can borrow at only Rb, a rate that is higher than the risk-free rate.\n\nWith different lending and borrowing rates, the CML will no longer be a single straight line. The line will have a slope of [E(Rm) – Rf]/σm between Points Rf and M, where the lending rate is Rf, but will have a smaller slope of [E(Rm) – Rb]/σm at points to the right of M, where the borrowing rate is Rb. Exhibit 5 illustrates the CML with different lending and borrowing rates.",
+    "sectionPath": "Learning Outcome > 4.1. Leveraged Portfolios with Different Lending and Borrowing Rates",
+    "chunkIndex": 51,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "the borrowing rate is Rb. Exhibit 5 illustrates the CML with different lending and borrowing rates.\n\n[Figure: Exhibit 5: CML with Different Lending and Borrowing\n                  Rates]\n [Figure: The graph shown is the CML when the borrowing rate is higher than the lending rate. The CML is no longer a straight line.]",
+    "sectionPath": "Learning Outcome > 4.1. Leveraged Portfolios with Different Lending and Borrowing Rates",
+    "chunkIndex": 52,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "CML when the borrowing rate is higher than the lending rate. The CML is no longer a straight line.]\n\nExpand / Collapse Extended DescriptionThe CML is drawn with unequal borrowing & lending rates. The Y-axis is the expected portfolio return & the X-axis is the portfolio standard deviation. When the 2 rates are equal, the CML is a straight line from the risk free asset through the point M, which is the tangency portfolio to the Markowitz efficient frontier of risky assets. The higher borrowing rate causes a kink in the CML at the Market portfolio, resulting in a lower slope for borrowing portfolios, i.e., those to the right of MThe equations for the two lines are given below.\n\n $w_1 ≥ 0 : E ( R_p ) = R_f + ( (E ( R_m ) − R_f)/(σ_m) ) × σ_p$ \n\nand",
+    "sectionPath": "Learning Outcome > 4.1. Leveraged Portfolios with Different Lending and Borrowing Rates",
+    "chunkIndex": 53,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e two lines are given below.\n\n $w_1 ≥ 0 : E ( R_p ) = R_f + ( (E ( R_m ) − R_f)/(σ_m) ) × σ_p$ \n\nand\n\n $w_1 < 0 : E ( R_p ) = R_b + ( (E ( R_m ) − R_b)/(σ_m) ) × σ_p$ \n\nThe first equation is for the line where the investment in the risk-free asset is zero or positive—that is, at M or to the left of M in Exhibit 5. The second equation is for the line where borrowing, or negative investment in the risk-free asset, occurs. Note that the only difference between the two equations is in the interest rates used for borrowing and lending.",
+    "sectionPath": "Learning Outcome > 4.1. Leveraged Portfolios with Different Lending and Borrowing Rates",
+    "chunkIndex": 54,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e only difference between the two equations is in the interest rates used for borrowing and lending.\n\nAll passive portfolios will lie on the kinked CML, although the investment in the risk-free asset may be positive (lending), zero (no lending or borrowing), or negative (borrowing). Leverage allows less risk-averse investors to increase the amount of risk they take by borrowing money and investing more than 100 percent in the passive portfolio.\n\n[Figure: Example 3]",
+    "sectionPath": "Learning Outcome > 4.1. Leveraged Portfolios with Different Lending and Borrowing Rates",
+    "chunkIndex": 55,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Mr. Miles approaches his broker to borrow money against securities held in his portfolio. Even though Mr. Miles’ loan will be secured by the securities in his portfolio, the broker’s rate for lending to customers is 7 percent. Assuming a risk-free rate of 5 percent and a market return of 15 percent with a standard deviation of 20 percent, estimate Mr. Miles’ expected return and risk if he invests 25 percent and 75 percent in the market and if he decides to borrow 25 percent and 75 percent of his initial investment and invest the money in the market.",
+    "sectionPath": "Learning Outcome > 4.1. Leveraged Portfolios with Different Lending and Borrowing Rates > Leveraged Portfolio with Different Lending and Borrowing Rates",
+    "chunkIndex": 56,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The unleveraged portfolio’s standard deviation and return are calculated using the same equations as before:\n\nE(Rp) = w1Rf + (1 – w1)E(Rm),\n\nand\n\nσp = (1 – w1)σm\n\nThe results are unchanged. The slope of the line for the unleveraged portfolio is 0.50, just as before:\n\nReturn with 25 percent invested in the market = (0.75 × 5%) + (0.25 × 15%) = 7.5%.\n\nStandard deviation with 25 percent invested in the market = 0.25 × 20% = 5%.\n\nReturn with 75 percent invested in the market = (0.25 × 5%) + (0.75 × 15%) = 12.5%.\n\nStandard deviation with 75 percent invested in the market = 0.75 × 20% = 15%.\n\nFor the leveraged portfolio, everything remains the same except that Rf is replaced with Rb.\n\nE(Rp) = w1Rb + (1 – w1)E(Rm),\n\nand\n\nσp = (1 – w1)σm.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 57,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "s the same except that Rf is replaced with Rb.\n\nE(Rp) = w1Rb + (1 – w1)E(Rm),\n\nand\n\nσp = (1 – w1)σm.\n\nReturn with w1 = –0.25 = (–0.25 × 7%) + (1.25 × 15%) = 17.0%.\n\nStandard deviation with w1 = –0.25 = 1.25 × 20% = 25%.\n\nReturn with w1 = –0.75 = (–0.75 × 7%) + (1.75 × 15%) = 21.0%.\n\nStandard deviation with w1 = –0.75 = 1.75 × 20% = 35%.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 58,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "–0.75 = (–0.75 × 7%) + (1.75 × 15%) = 21.0%.\n\nStandard deviation with w1 = –0.75 = 1.75 × 20% = 35%.\n\nThe risk and return of the leveraged portfolio is higher than that of the unleveraged portfolio. As Mr. Miles borrows more money to invest in the market, the expected return increases but so does the standard deviation of the portfolio. The slope of the line for the leveraged portfolio is 0.40, compared with 0.50 for the unleveraged portfolio, which means that for every 1 percent increase in risk, the investor gets a 0.40 percent increase in expected return in the leveraged part of the portfolio, compared with a 0.50 percent increase in expected return in the unleveraged part of the portfolio. Only investors who are less risk averse will choose leveraged portfolios.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 59,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 60,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain systematic and nonsystematic risk, including why an investor should not expect to receive additional return for bearing nonsystematic risk\nIn constructing a portfolio, it is important to understand the concept of correlation and how less than perfect correlation can diversify the risk of a portfolio. As a consequence, the risk of an asset held alone may be greater than the risk of that same asset when it is part of a portfolio. Because the risk of an asset varies from one environment to another, which kind of risk should an investor consider and how should that risk be priced? This section addresses the question of pricing of risk by decomposing the total risk of a security or a portfolio into systematic and nonsystematic risk. The meaning of these risks, how they are computed, and their relevance to the pricing of assets are also discussed.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 61,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Systematic risk, also known as non-diversifiable or market risk, is the risk that affects the entire market or economy. In contrast, nonsystematic risk is the risk that pertains to a single company or industry and is also known as company-specific, industry-specific, diversifiable, or idiosyncratic risk.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk",
+    "chunkIndex": 62,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "stry and is also known as company-specific, industry-specific, diversifiable, or idiosyncratic risk.\n\nSystematic risk is risk that cannot be avoided and is inherent in the overall market. It is non-diversifiable because it includes risk factors that are innate within the market and affect the market as a whole. Examples of factors that constitute systematic risk include interest rates, inflation, economic cycles, political uncertainty, and widespread natural disasters. These events affect the entire market, and there is no way to avoid their effect. Systematic risk can be magnified through selection or by using leverage, or diminished by including securities that have a low correlation with the portfolio, assuming they are not already part of the portfolio.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk",
+    "chunkIndex": 63,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "that have a low correlation with the portfolio, assuming they are not already part of the portfolio.\n\nNonsystematic risk is risk that is local or limited to a particular asset or industry that need not affect assets outside of that asset class. Examples of nonsystematic risk could include the failure of a drug trial or an airliner crash. All these events will directly affect their respective companies and possibly industries, but have no effect on assets that are far removed from these industries. Investors can avoid nonsystematic risk through diversification by forming a portfolio of assets that are not highly correlated with one another.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk",
+    "chunkIndex": 64,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "gh diversification by forming a portfolio of assets that are not highly correlated with one another.\n\nWe will derive expressions for each kind of risk later in this reading. You will see that the sum of systematic variance and nonsystematic variance equals the total variance of the security or portfolio:\n\nTotal variance = Systematic variance + Nonsystematic variance\n\nAlthough the equality relationship is between variances, you will find frequent references to total risk as the sum of systematic risk and nonsystematic risk. In those cases, the statements refer to variance, not standard deviation.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk",
+    "chunkIndex": 65,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Pricing or valuing an asset is equivalent to estimating its expected rate of return. If an asset has a known terminal value, such as the face value of a bond, then a lower current price implies a higher future return and a higher current price implies a lower future return. The relationship between price and return can also be observed in the valuation expression shown in Section 2.1.2. Therefore, we will occasionally use price and return interchangeably when discussing the price of risk.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk > 5.1.1. Pricing of Risk",
+    "chunkIndex": 66,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "refore, we will occasionally use price and return interchangeably when discussing the price of risk.\n\nConsider an asset with both systematic and nonsystematic risk. Assume that both kinds of risk are priced—that is, you receive a return for both systematic risk and nonsystematic risk. What will you do? Realizing that nonsystematic risk can be diversified away, you would buy assets that have a large amount of nonsystematic risk. Once you have bought those assets with nonsystematic risk, you would diversify, or reduce that risk, by including other assets that are not highly correlated. In the process, you will minimize nonsystematic risk and eventually eliminate it altogether from your portfolio. You would now have a diversified portfolio with only systematic risk, yet you would be compensated for nonsystematic risk that you no longer have. Just like everyone else, you would have an incentive to take on more and more diversifiable risk because you are compensated for it even though you can get rid of it. The demand for diversifiable risk would keep increasing until its price becomes infinite and its expected return falls to zero. This means that our initial assumption of a non-zero return for diversifiable risk was incorrect and that the correct assumption is zero return for diversifiable risk. Therefore, according to theory, in an efficient market no incremental reward is earned for taking on diversifiable risk.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk > 5.1.1. Pricing of Risk",
+    "chunkIndex": 67,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "to theory, in an efficient market no incremental reward is earned for taking on diversifiable risk.\n\nWe have argued that investors should not be compensated for taking on nonsystematic risk. Therefore, investors who have nonsystematic risk must diversify it away by investing in many industries, many countries, and many asset classes. Because future returns are unknown and it is not possible to pick only winners, diversification helps in offsetting poor returns in one asset class by garnering good returns in another asset class, thereby reducing the overall risk of the portfolio. In contrast, investors must be compensated for accepting systematic risk because that risk cannot be diversified away. If investors do not receive a return commensurate with the amount of systematic risk they are taking, they will refuse to accept systematic risk.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk > 5.1.1. Pricing of Risk",
+    "chunkIndex": 68,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "rate with the amount of systematic risk they are taking, they will refuse to accept systematic risk.\n\nIn summary, according to theory, systematic or non-diversifiable risk is priced and investors are compensated for holding assets or portfolios based only on that investment’s systematic risk. Investors do not receive any return for accepting nonsystematic or diversifiable risk. Therefore, it is in the interest of risk-averse investors to hold only well-diversified portfolios.\n\n[Figure: Example 4]\nSystematic and Nonsystematic Risk\n• Describe the systematic and nonsystematic risk components of the following assets:\n\n• A risk-free asset, such as a three-month Treasury bill\n\n• The market portfolio, such as the S&P 500.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk > 5.1.1. Pricing of Risk",
+    "chunkIndex": 69,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "A risk-free asset, such as a three-month Treasury bill\n\n• The market portfolio, such as the S&P 500.\n\n• Consider two assets, A and B. Asset A has twice the amount of total risk as Asset B. For Asset A, systematic risk comprises two-thirds of total risk. For Asset B, all of total risk is systematic risk. Which asset should have a higher expected rate of return?",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk > 5.1.1. Pricing of Risk",
+    "chunkIndex": 70,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "By definition, a risk-free asset has no risk. Therefore, a risk-free asset has zero systematic risk and zero nonsystematic risk.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk > 5.1.1. Pricing of Risk > Solution to 1A:",
+    "chunkIndex": 71,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "As we mentioned earlier, a market portfolio is a diversified portfolio, one in which no more risk can be diversified away. We have also described it as an efficient portfolio. Therefore, a market portfolio does not contain any nonsystematic risk.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk > 5.1.1. Pricing of Risk > Solution to 1B:",
+    "chunkIndex": 72,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Based on the facts given, Asset A’s systematic risk is one-third greater than Asset B’s systematic risk. Because only systematic risk is priced or receives a return, the expected rate of return must be higher for Asset A.",
+    "sectionPath": "Learning Outcome > 5.1. Systematic Risk and Nonsystematic Risk > 5.1.1. Pricing of Risk > Solution to 2:",
+    "chunkIndex": 73,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 74,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain return generating models (including the market model) and their uses\nAs previously mentioned, in order to form the market portfolio, you should combine all available risky assets. Knowledge of the correlations among those assets allows us to estimate portfolio risk. You also learned that a fully diversified portfolio will include all asset classes and essentially all assets in those asset classes. The work required for construction of the market portfolio is formidable. For example, for a portfolio of 1,000 assets, we will need 1,000 return estimates, 1,000 standard deviation estimates, and 499,500 (1,000 × 999 ÷ 2) correlations. Other related questions that arise with this analysis are whether we really need all 1,000 assets and what happens if there are errors in these estimates.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 75,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "are whether we really need all 1,000 assets and what happens if there are errors in these estimates.\n\nAn alternate method of constructing an optimal portfolio is simpler and easier to implement. An investor begins with a known portfolio, such as the S&P 500, and then adds other assets one at a time on the basis of the asset’s standard deviation, expected return, and impact on the portfolio’s risk and return. This process continues until the addition of another asset does not have a significant impact on the performance of the portfolio. The process requires only estimates of systematic risk for each asset because investors will not be compensated for nonsystematic risk. Expected returns can be calculated by using return-generating models, as we will discuss in this section. In addition to using return-generating models, we will also decompose total variance into systematic variance and nonsystematic variance and establish a formal relationship between systematic risk and return. In the next section, we will expand on this discussion and introduce the CAPM as the preferred return-generating model.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 76,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "A return-generating model is a model that can provide an estimate of the expected return of a security given certain parameters. If systematic risk is the only relevant parameter for return, then the return-generating model will estimate the expected return for any asset given the level of systematic risk.",
+    "sectionPath": "Learning Outcome > 6.1. Return-Generating Models",
+    "chunkIndex": 77,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "generating model will estimate the expected return for any asset given the level of systematic risk.\n\nAs with any model, the quality of estimates of expected return will depend on the quality of input estimates and the accuracy of the model. Because it is difficult to decide which factors are appropriate for generating returns, the most general form of a return-generating model is a multi-factor model. A multi-factor model allows more than one variable to be considered in estimating returns and can be built using different kinds of factors, such as macroeconomic, fundamental, and statistical factors.",
+    "sectionPath": "Learning Outcome > 6.1. Return-Generating Models",
+    "chunkIndex": 78,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "built using different kinds of factors, such as macroeconomic, fundamental, and statistical factors.\n\nMacroeconomic factor models use economic factors that are correlated with security returns. These factors may include economic growth, the interest rate, the inflation rate, productivity, employment, and consumer confidence. Past relationships with returns are estimated to obtain parameter estimates, which are, in turn, used for computing expected returns. Fundamental factor models analyze and use relationships between security returns and the company’s underlying fundamentals, such as, for example, earnings, earnings growth, cash flow generation, investment in research, advertising, and number of patents. Finally, in a statistical factor model, historical and cross-sectional return data are analyzed to identify factors that explain variance or covariance in observed returns. These statistical factors, however, may or may not have an economic or fundamental connection to returns. For example, the conference to which the American football Super Bowl winner belongs, whether the American Football Conference or the National Football Conference, may be a factor in US stock returns, but no obvious economic connection seems to exist between the winner’s conference and US stock returns. Moreover, data mining may generate many spurious factors that are devoid of any economic meaning. Because of this limitation, analysts prefer the macroeconomic and fundamental factor models for specifying and estimating return-generating models.",
+    "sectionPath": "Learning Outcome > 6.1. Return-Generating Models",
+    "chunkIndex": 79,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "macroeconomic and fundamental factor models for specifying and estimating return-generating models.\n\nA general return-generating model is expressed in the following manner:\n\n $E ( R_i ) − R_f = ∑_j = 1^k β_i j E ( F_j ) = β_i 1 [ E ( R_m ) − R_f ] + ∑_j = 2^k β_i j E ( F_j )$",
+    "sectionPath": "Learning Outcome > 6.1. Return-Generating Models",
+    "chunkIndex": 80,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "( R_i ) − R_f = ∑_j = 1^k β_i j E ( F_j ) = β_i 1 [ E ( R_m ) − R_f ] + ∑_j = 2^k β_i j E ( F_j )$\n\nThe model has k factors, E(F1), E(F2), ... E(Fk). The coefficients, βij, are the factor weights (sometimes called factor loadings) associated with each factor. The left-hand side of the model has the expected excess return (i.e., the expected return over the risk-free rate). The right-hand side provides the risk factors that would generate the return or premium required to assume that risk. We have separated out one factor, E(Rm), which represents the market return. All models contain return on the market portfolio as a key factor.",
+    "sectionPath": "Learning Outcome > 6.1. Return-Generating Models",
+    "chunkIndex": 81,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Eugene Fama and Kenneth French1 suggested that a return-generating model for stock returns should include relative market capitalization of the company (“size”) relative book-to-market value of the company in addition to beta. Fama and French found that past returns could be explained better with their model than with other models available at that time, most notably, the capital asset pricing model. Mark Carhart (1997) extended the Fama and French model by adding another factor: momentum, defined as relative past stock returns.",
+    "sectionPath": "Learning Outcome > 6.1. Return-Generating Models > 6.1.1. Three-Factor and Four-Factor Models",
+    "chunkIndex": 82,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The simplest form of a return-generating model is a single-factor linear model, in which only one factor is considered. The most common implementation is a single-index model, which uses the market factor in the following form: E(Ri) – Rf = βi[E(Rm) – Rf].\n\nAlthough the single-index model is simple, it fits nicely with the capital market line. Recall that the CML is linear, with an intercept of Rf and a slope of [E(Rm) – Rf]/σm. We can rewrite the CML by moving the intercept to the left-hand side of the equation, rearranging the terms, and generalizing the subscript from p to i, for any security:\n\n $E ( R_i ) − R_f = ( (σ_i)/(σ_m) ) [ E ( R_m ) − R_f ]$",
+    "sectionPath": "Learning Outcome > 6.1. Return-Generating Models > 6.1.2. The Single-Index Model",
+    "chunkIndex": 83,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "subscript from p to i, for any security:\n\n $E ( R_i ) − R_f = ( (σ_i)/(σ_m) ) [ E ( R_m ) − R_f ]$\n\nThe factor loading or factor weight, σi/σm, refers to the ratio of total security risk to total market risk. To obtain a better understanding of factor loading and to illustrate that the CML reduces to a single-index model, we decompose total risk into its components.",
+    "sectionPath": "Learning Outcome > 6.1. Return-Generating Models > 6.1.2. The Single-Index Model",
+    "chunkIndex": 84,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "With the introduction of return-generating models, particularly the single-index model, we are able to decompose total variance into systematic and nonsystematic variances. Instead of using expected returns in the single index, let us use realized returns. The difference between expected returns and realized returns is attributable to non-market changes, as an error term, ei, in the second equation below:\n\nE(Ri) – Rf = βi[E(Rm) – Rf]\n\nand\n\nRi – Rf = βi(Rm – Rf) + ei",
+    "sectionPath": "Learning Outcome > 6.2. Decomposition of Total Risk for a Single-Index Model",
+    "chunkIndex": 85,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "erm, ei, in the second equation below:\n\nE(Ri) – Rf = βi[E(Rm) – Rf]\n\nand\n\nRi – Rf = βi(Rm – Rf) + ei\n\nThe variance of realized returns can be expressed in the equation below (note that Rf is a constant). We can further drop the covariance term in this equation because, by definition, any non-market return is uncorrelated with the market. Thus, we are able to decompose total variance into systematic and nonsystematic variances in the second equation below:\n\n $σ_i^2 = β_i^2 σ_m^2 + σ_e^2 + 2 C o v ( R_m , e_i )$ \n\nTotal variance = Systematic variance + Nonsystematic variance, which can be written as\n\n $σ_i^2 = β_i^2 σ_m^2 + σ_e^2$ \n\nTotal risk can be expressed as\n\n $σ_i = sqrt(β_i^2 σ_m^2 + σ_e^2)$",
+    "sectionPath": "Learning Outcome > 6.2. Decomposition of Total Risk for a Single-Index Model",
+    "chunkIndex": 86,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "$σ_i^2 = β_i^2 σ_m^2 + σ_e^2$ \n\nTotal risk can be expressed as\n\n $σ_i = sqrt(β_i^2 σ_m^2 + σ_e^2)$\n\nBecause nonsystematic risk is zero for well-diversified portfolios, such as the market portfolio, the total risk of a market portfolio and other similar portfolios is only systematic risk, which is βiσm. We can now return to the CML discussed in the previous subsection and replace σi with βiσm because the CML assumes that the market is a diversified portfolio. By making this substitution for the above equation, we get the following single-index model:\n\n $E ( R_i ) − R_f = ( (σ_i)/(σ_m) ) × [ E ( R_m ) − R_f ] = ( (β_i σ_m)/(σ_m) ) × [ E ( R_m ) − R_f ] ,$ \n\nE(Ri) – Rf = βi[E(Rm) – Rf]",
+    "sectionPath": "Learning Outcome > 6.2. Decomposition of Total Risk for a Single-Index Model",
+    "chunkIndex": 87,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": ") × [ E ( R_m ) − R_f ] = ( (β_i σ_m)/(σ_m) ) × [ E ( R_m ) − R_f ] ,$ \n\nE(Ri) – Rf = βi[E(Rm) – Rf]\n\nThus, the CML, which holds only for well-diversified portfolios, is fully consistent with a single-index model.\n\nIn summary, total variance may be decomposed into systematic and nonsystematic variances and the CML is the same as a single-index model for diversified portfolios.",
+    "sectionPath": "Learning Outcome > 6.2. Decomposition of Total Risk for a Single-Index Model",
+    "chunkIndex": 88,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The most common implementation of a single-index model is the market model, in which the market return is the single factor or single index. In principle, the market model and the single-index model are similar. The difference is that the market model is easier to work with and is normally used for estimating beta risk and computing abnormal returns. The market model is\n\nRi = αi + βiRm + ei",
+    "sectionPath": "Learning Outcome > 6.3. Return-Generating Models: The Market Model",
+    "chunkIndex": 89,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ed for estimating beta risk and computing abnormal returns. The market model is\n\nRi = αi + βiRm + ei\n\nTo be consistent with the previous section, αi = Rf(1 – β). The intercept, αi, and slope coefficient, βi, can be estimated by using historical security and market returns. These parameter estimates are then used to predict company-specific returns that a security may earn in a future period. Assume that a regression of Wal-Mart’s historical daily returns on S&P 500 daily returns gives an αi of 0.0001 and a βi of 0.9. Thus, Wal-Mart’s expected daily return = 0.0001 + 0.90 × Rm. If, on a given day the market rises by 1 percent and Wal-Mart’s stock rises by 2 percent, then Wal-Mart’s company-specific return (ei) for that day = Ri − E(Ri) = Ri – (αi + βiRm) = 0.02 – (0.0001 + 0.90 × 0.01) = 0.0109, or 1.09%. In other words, Wal-Mart earned an abnormal return of 1.09 percent on that day.",
+    "sectionPath": "Learning Outcome > 6.3. Return-Generating Models: The Market Model",
+    "chunkIndex": 90,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret beta\nWe begin with the single-index model introduced earlier using realized returns and rewrite it as\n\nRi = (1 – βi)Rf + βi × Rm + ei\n\nBecause systematic risk depends on the correlation between the asset and the market, we can arrive at a measure of systematic risk from the covariance between Ri and Rm, where Ri is defined using the above equation. Note that the risk-free rate is a constant, so the first term in Ri drops out.\n\n $[(Cov( R_i , R_m )=Cov( β_i × R_m + e_i , R_m )); (=β_iCov( R_m , R_m )+Cov( e_i , R_m )); (=β_iσ_m^2+0)]$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 91,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "R_i , R_m )=Cov( β_i × R_m + e_i , R_m )); (=β_iCov( R_m , R_m )+Cov( e_i , R_m )); (=β_iσ_m^2+0)]$\n\nThe first term is beta multiplied by the variance of Rm. Because the error term is uncorrelated with the market, the second term drops out. Then, we can rewrite the equation in terms of beta as follows:\n\n $β_i = (C o v ( R_i , R_m ))/(σ_m^2) = (ρ_i , m σ_i σ_m)/(σ_m^2) = (ρ_i , m σ_i)/(σ_m)$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 92,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "follows:\n\n $β_i = (C o v ( R_i , R_m ))/(σ_m^2) = (ρ_i , m σ_i σ_m)/(σ_m^2) = (ρ_i , m σ_i)/(σ_m)$\n\nThe above formula shows the expression for beta, βi, which is similar to the factor loading in the single-index model presented earlier. For example, if the correlation between an asset and the market is 0.70 and the asset and market have standard deviations of return of 0.25 and 0.15, respectively, the asset’s beta would be (0.70)(0.25)/0.15 = 1.17. If the asset’s covariance with the market and market variance were given as 0.026250 and 0.02250, respectively, the calculation would be 0.026250/0.02250 = 1.17. The beta in the market model includes an adjustment for the correlation between asset i and the market because the market model covers all assets whereas the CML works only for fully diversified portfolios.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 93,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ause the market model covers all assets whereas the CML works only for fully diversified portfolios.\n\nAs shown in the above equation, beta is a measure of how sensitive an asset’s return is to the market as a whole and is calculated as the covariance of the return on i and the return on the market divided by the variance of the market return; that expression is equivalent to the product of the asset’s correlation with the market with a ratio of standard deviations of return (i.e., the ratio of the asset’s standard deviation to the market’s). As we have shown, beta captures an asset’s systematic risk, or the portion of an asset’s risk that cannot be eliminated by diversification. The variances and correlations required for the calculation of beta are usually based on historical returns.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 94,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ances and correlations required for the calculation of beta are usually based on historical returns.\n\nA positive beta indicates that the return of an asset follows the general market trend, whereas a negative beta shows that the return of an asset generally follows a trend that is opposite to that of the market. In other words, a positive beta indicates that the return of an asset moves in the same direction of the market, whereas a negative beta indicates that the return of an asset moves in the opposite direction of the market. A risk-free asset’s beta is zero because its covariance with other assets is zero. In other words, a beta of zero indicates that the asset’s return has no correlation with movements in the market. The market’s beta can be calculated by substituting σm for σi in the numerator. Also, any asset’s correlation with itself is 1, so the beta of the market is 1:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 95,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "σi in the numerator. Also, any asset’s correlation with itself is 1, so the beta of the market is 1:\n\n $β_i = (ρ_i , m σ_i)/(σ_m) = (ρ_m , m σ_m)/(σ_m) = 1$",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 96,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "tself is 1, so the beta of the market is 1:\n\n $β_i = (ρ_i , m σ_i)/(σ_m) = (ρ_m , m σ_m)/(σ_m) = 1$\n\nBecause the market’s beta is 1, the average beta of stocks in the market, by definition, is 1. In terms of correlation, most stocks, especially in developed markets, tend to be highly correlated with the market, with correlations in excess of 0.70. Some US broad market indexes, such as the S&P 500, the Dow Jones 30, and the NASDAQ 100, have even higher correlations that are in excess of 0.90. The correlations among different sectors are also high, which shows that companies have similar reactions to the same economic and market changes. As a consequence and as a practical matter, finding assets that have a consistently negative beta is unusual because of the market’s broad effects on all assets.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 97,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "at have a consistently negative beta is unusual because of the market’s broad effects on all assets.\n\n[Figure: Example 5]\nCalculation of BetaAssuming that the risk (standard deviation) of the market is 25 percent, calculate the beta for the following assets:\n\nWe use the formula for beta in answering the above questions:  $β_i = (ρ_i , m σ_i)/(σ_m)$ \n\n• A short-term US Treasury bill.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 98,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "By definition, a short-term US Treasury bill has zero risk. Therefore, its beta is zero.\n\n• Gold, which has a standard deviation equal to the standard deviation of the market but a zero correlation with the market.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 99,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Because the correlation of gold with the market is zero, its beta is zero.\n\n• A new emerging market that is not currently included in the definition of “market”—the emerging market’s standard deviation is 60 percent, and the correlation with the market is –0.1.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 100,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Beta of the emerging market is –0.1 × 0.60 ÷ 0.25 = –0.24.\n\n• An initial public offering or new issue of stock with a standard deviation of 40 percent and a correlation with the market of 0.7 (IPOs are usually very risky but have a relatively low correlation with the market).",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 101,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Beta of the initial public offering is 0.7 × 0.40 ÷ 0.25 = 1.12.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 102,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "An alternative and more practical approach is to estimate beta directly by using the market model described above. The market model, Ri = αi + βiRm + ei, is estimated by using regression analysis, which is a statistical process that evaluates the relationship between a given variable (the dependent variable) and one or more other (independent) variables. Historical security returns (Ri) and historical market returns (Rm) are inputs used for estimating the two parameters αi and βi.",
+    "sectionPath": "Learning Outcome > 7.1. Estimation of Beta",
+    "chunkIndex": 103,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "(Ri) and historical market returns (Rm) are inputs used for estimating the two parameters αi and βi.\n\nRegression analysis is similar to plotting all combinations of the asset’s return and the market return (Ri, Rm) and then drawing a line through all points such that it minimizes the sum of squared linear deviations from the line. Exhibit 6 illustrates the market model and the estimated parameters. The intercept, αi (sometimes referred to as the constant), and the slope term, βi, are all that is needed to define the security characteristic line and obtain beta estimates.",
+    "sectionPath": "Learning Outcome > 7.1. Estimation of Beta",
+    "chunkIndex": 104,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "rm, βi, are all that is needed to define the security characteristic line and obtain beta estimates.\n\n[Figure: Exhibit 6: Beta Estimation Using a Plot of Security and Market\n                  Returns]\n [Figure: The graph is  a least squares regression line through the points representing the long-term returns on a stock & the market]",
+    "sectionPath": "Learning Outcome > 7.1. Estimation of Beta",
+    "chunkIndex": 105,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ares regression line through the points representing the long-term returns on a stock & the market]\n\nExpand / Collapse Extended DescriptionThe graph is a least squares regression line through the many scattered points representing the long-term returns on a security & the market. The Y-axis is the returns on the security. The X-axis is the corresponding returns on the market. The regression line is called the security's characteristic line; its slope is an estimate of the security's beta which represents the long run sensitiviy of the stock's return to that of the market. The intercept of the line is called the security's alpha Although beta estimates are important for forecasting future levels of risk, there is much concern about their accuracy. In general, shorter periods of estimation (e.g., 12 months) represent betas that are closer to the asset’s current level of systematic risk. Shorter period beta estimates, however, are also less accurate than beta estimates measured over three to five years because they may be affected by special events in that short period. Although longer period beta estimates are more accurate, they may be a poor representation of future expectations, especially if major changes in the asset have occurred. Therefore, it is necessary to recognize that estimates of beta, whether obtained through calculation or regression analysis, may or may not represent current or future levels of an asset’s systematic risk.",
+    "sectionPath": "Learning Outcome > 7.1. Estimation of Beta",
+    "chunkIndex": 106,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Although the single-index model, also called the capital asset pricing model (CAPM), will be discussed in greater detail in the next section, we will use the CAPM in this section to estimate returns, given asset betas. The CAPM is usually written with the risk-free rate on the right-hand side:\n\nE(Ri) = Rf + βi[E(Rm) – Rf]\n\nThe model shows that the primary determinant of expected return for a security is its beta, or how well the security correlates with the market. The higher the beta of an asset, the higher its expected return will be. Assets with a beta greater than 1 have an expected return that is higher than the market return, whereas assets with a beta of less than 1 have an expected return that is less than the market return.",
+    "sectionPath": "Learning Outcome > 7.2. Beta and Expected Return",
+    "chunkIndex": 107,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ereas assets with a beta of less than 1 have an expected return that is less than the market return.\n\nIn certain cases, assets may require a return less than the risk-free return. For example, if an asset’s beta is negative, the required return will be less than the risk-free rate. When combined with the market, the asset reduces the risk of the overall portfolio, which makes the asset very valuable. Insurance is one such asset. Insurance gives a positive return when the insured’s wealth is reduced because of a catastrophic loss. In the absence of such a loss or when the insured’s wealth is growing, the insured is required to pay an insurance premium. Thus, insurance has a negative beta and a negative expected return, but helps in reducing overall risk.",
+    "sectionPath": "Learning Outcome > 7.2. Beta and Expected Return",
+    "chunkIndex": 108,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "s, insurance has a negative beta and a negative expected return, but helps in reducing overall risk.\n\n[Figure: Example 6]\nCalculation of Expected ReturnAlpha Natural Resources (ANR), a coal producer, buys a large but privately held coal producer in China. As a result of the cross-border acquisition of a private company, ANR’s standard deviation of returns is reduced from 50 percent to 30 percent and its correlation with the market falls from 0.95 to 0.75. Assume that the standard deviation and return of the market remain unchanged at 25 percent and 10 percent, respectively, and that the risk-free rate is 3 percent.\n\n• Calculate the beta of ANR stock and its expected return before the acquisition.",
+    "sectionPath": "Learning Outcome > 7.2. Beta and Expected Return",
+    "chunkIndex": 109,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Using the formula for βi, we can calculate βi and then the return.\n\n $β_i = (ρ_i , m σ_i)/(σ_m) = (0.95 × 0.50)/(0.25) = 1.90$ \n\nE(Ri) = Rf + βi[E(Rm) – Rf] = 0.03 + 1.90 × (0.10 – 0.03) = 0.163 = 16.3%\n\n• Calculate the expected return after the acquisition.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 110,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "We follow the same procedure but with the after-acquisition correlation and risk.\n\n $β_i = (ρ_i , m σ_i)/(σ_m) = (0.75 × 0.30)/(0.25) = 0.90$ \n\nE(Ri) = Rf + βi[E(Rm) – Rf] = 0.03 + 0.90 × (0.10 – 0.03) = 0.093 = 9.3%\n\nThe market risk premium is 7 percent (10% – 3%). As the beta changes, the change in the security’s expected return is the market risk premium multiplied by the change in beta. In this scenario, ANR’s beta decreased by 1.0, so the new expected return for ANR is 7 percentage points lower.\n\nMr. Miles observes the strong demand for iPods and iPhones and wants to invest in Apple stock. Unfortunately, Mr. Miles doesn’t know the return he should expect from his investment. He has been given a risk-free rate of 3 percent, a market return of 10 percent, and Apple’s beta of 1.5.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 111,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "as been given a risk-free rate of 3 percent, a market return of 10 percent, and Apple’s beta of 1.5.\n\n• Calculate Apple’s expected return.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 112,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "E(Ri) = Rf + βi[E(Rm) – Rf] = 0.03 + 1.5 × (0.10 – 0.03) = 0.135 = 13.5%\n\n• An analyst looking at the same information decides that the past performance of Apple is not representative of its future performance. He decides that, given the increase in Apple’s market capitalization, Apple acts much more like the market than before and thinks Apple’s beta should be closer to 1.1. What is the analyst’s expected return for Apple stock?",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 113,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "E(Ri) = Rf + βi[E(Rm) – Rf] = 0.03 + 1.1 × (0.10 – 0.03) = 0.107 = 10.7%\n\nThis example illustrates the lack of connection between estimation of past returns and projection into the future. Investors should be aware of the limitations of using past returns for estimating future returns.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 114,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ explain the capital asset pricing model (CAPM), including its assumptions, and the security market line (SML)",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 115,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "he capital asset pricing model (CAPM), including its assumptions, and the security market line (SML)\n\n• ☐ calculate and interpret the expected return of an asset using the CAPM\nThe capital asset pricing model is one of the most significant innovations in portfolio theory. The model is simple, yet powerful; is intuitive, yet profound. The CAPM was introduced independently by William Sharpe, John Lintner, Jack Treynor, and Jan Mossin and builds on Harry Markowitz’s earlier work on diversification and modern portfolio theory.2 The model provides a linear expected return–beta relationship that precisely determines the expected return given the beta of an asset. In doing so, it makes the transition from total risk to systematic risk, the primary determinant of expected return. Recall the following equation:",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 116,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "risk to systematic risk, the primary determinant of expected return. Recall the following equation:\n\nE(Ri) = Rf + βi[E(Rm) – Rf]\n\nThe CAPM asserts that the expected returns of assets vary only by their systematic risk as measured by beta. Two assets with the same beta will have the same expected return irrespective of the nature of those assets. Given the relationship between risk and return, all assets are defined only by their beta risk, which we will explain as the assumptions are described.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 117,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "assets are defined only by their beta risk, which we will explain as the assumptions are described.\n\nIn the remainder of this section, we will examine the assumptions made in arriving at the CAPM and the limitations those assumptions entail. Second, we will implement the CAPM through the security market line to price any portfolio or asset, both efficient and inefficient. Finally, we will discuss ways in which the CAPM can be applied to investments, valuation, and capital budgeting.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 118,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Similar to all other models, the CAPM ignores many of the complexities of financial markets by making simplifying assumptions. These assumptions allow us to gain important insights into how assets are priced without complicating the analysis. Once the basic relationships are established, we can relax the assumptions and examine how our insights need to be altered. Some of these assumptions are constraining, whereas others are benign. And other assumptions affect only a particular set of assets or only marginally affect the hypothesized relationships.\n\n• Investors are risk-averse, utility-maximizing, rational individuals.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 119,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "hypothesized relationships.\n\n• Investors are risk-averse, utility-maximizing, rational individuals.\n\nRisk aversion means that investors expect to be compensated for accepting risk. Note that the assumption does not require investors to have the same degree of risk aversion; it only requires that they are averse to risk. Utility maximization implies that investors want higher returns, not lower returns, and that investors always want more wealth (i.e., investors are never satisfied). Investors are understood to be rational in that they correctly evaluate and analyze available information to arrive at rational decisions. Although rational investors may use the same information to arrive at different estimates of expected risk and expected returns, homogeneity among investors (see Assumption 4) requires that investors be rational individuals.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 120,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ns, homogeneity among investors (see Assumption 4) requires that investors be rational individuals.\n\nRisk aversion and utility maximization are generally accepted as reflecting a realistic view of the world. Yet, rationality among investors has been questioned because investors may allow their personal biases and experiences to disrupt their decision making, resulting in suboptimal investments. Nonetheless, the model’s results are unaffected by such irrational behavior as long as it does not affect prices in a significant manner (i.e., the trades of irrational investors cancel each other or are dominated by the trades of rational investors).\n\n• Markets are frictionless, including no transaction costs and no taxes.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 121,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "es of rational investors).\n\n• Markets are frictionless, including no transaction costs and no taxes.\n\nFrictionless markets allow us to abstract the analysis from the operational characteristics of markets. In doing so, we do not allow the risk–return relationship to be affected by, for example, the trading volume on the New York Stock Exchange or the difference between buying and selling prices. Specifically, frictionless markets do not have transaction costs, taxes, or any costs or restrictions on short selling. We also assume that borrowing and lending at the risk-free rate is possible.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 122,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ions on short selling. We also assume that borrowing and lending at the risk-free rate is possible.\n\nThe transaction costs of many large institutions are negligible, and many institutions do not pay taxes. Even the presence of non-zero transaction costs, taxes, or the inability to borrow at the risk-free rate does not materially affect the general conclusions of the CAPM. Costs of short selling or restrictions on short selling, however, can introduce an upward bias in asset prices, potentially jeopardizing important conclusions of the CAPM.\n\n• Investors plan for the same single holding period.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 123,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "eopardizing important conclusions of the CAPM.\n\n• Investors plan for the same single holding period.\n\nThe CAPM is a single-period model, and all investor decisions are made on the basis of that one period. The assumption of a single period is applied for convenience because working with multi-period models is more difficult. A single-period model, however, does not allow learning to occur, and bad decisions can persist. In addition, maximizing utility at the end of a multi-period horizon may require decisions in certain periods that may seem suboptimal when examined from a single-period perspective. Nonetheless, the single holding period does not severely limit the applicability of the CAPM to multi-period settings. \n\n• Investors have homogeneous expectations or beliefs.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 124,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "bility of the CAPM to multi-period settings. \n\n• Investors have homogeneous expectations or beliefs.\n\nThis assumption means that all investors analyze securities in the same way using the same probability distributions and the same inputs for future cash flows. In addition, given that they are rational individuals, the investors will arrive at the same valuations. Because their valuations of all assets are identical, they will generate the same optimal risky portfolio, which we call the market portfolio. \n\nThe assumption of homogeneous beliefs can be relaxed as long as the differences in expectations do not generate significantly different optimal risky portfolios.\n\n• All investments are infinitely divisible.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 125,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "erate significantly different optimal risky portfolios.\n\n• All investments are infinitely divisible.\n\nThis assumption implies that an individual can invest as little or as much as he or she wishes in an asset. This supposition allows the model to rely on continuous functions rather than on discrete jump functions. The assumption is made for convenience only and has an inconsequential impact on the conclusions of the model. \n\n• Investors are price takers.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 126,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "y and has an inconsequential impact on the conclusions of the model. \n\n• Investors are price takers.\n\nThe CAPM assumes that there are many investors and that no investor is large enough to influence prices. Thus, investors are price takers, and we assume that security prices are unaffected by investor trades. This assumption is generally true because even though investors may be able to affect prices of small stocks, those stocks are not large enough to affect the primary results of the CAPM.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 127,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "rices of small stocks, those stocks are not large enough to affect the primary results of the CAPM.\n\nThe main objective of these assumptions is to create a marginal investor who rationally chooses a mean–variance-efficient portfolio in a predictable fashion. We assume away any inefficiency in the market from both operational and informational perspectives. Although some of these assumptions may seem unrealistic, relaxing most of them will have only a minor influence on the model and its results. Moreover, the CAPM, with all its limitations and weaknesses, provides a benchmark for comparison and for generating initial return estimates.",
+    "sectionPath": "Learning Outcomes > 8.1. Assumptions of the CAPM",
+    "chunkIndex": 128,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "In this subsection, we apply the CAPM to the pricing of securities. The security market line (SML) is a graphical representation of the capital asset pricing model with beta, reflecting systematic risk, on the x-axis and expected return on the y-axis. Using the same concept as the capital market line, the SML intersects the y-axis at the risk-free rate of return, and the slope of this line is the market risk premium, Rm – Rf. Recall that the capital market line (CML) does not apply to all securities or assets but only to portfolios on the efficient frontier. The efficient frontier gives optimal combinations of expected return and total risk. In contrast, the security market line applies to any security, efficient or not. Total risk and systematic risk are equal only for efficient portfolios because those portfolios have no diversifiable risk remaining.",
+    "sectionPath": "Learning Outcomes > 8.2. The Security Market Line",
+    "chunkIndex": 129,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "equal only for efficient portfolios because those portfolios have no diversifiable risk remaining.\n\nExhibit 7 is a graphical representation of the CAPM, the security market line. As shown earlier in this reading, the beta of the market is 1 (x-axis) and the market earns an expected return of Rm (y-axis). Using this line, it is possible to calculate the expected return of an asset. The next example illustrates the beta and return calculations.\n\n[Figure: Exhibit 7: The Security Market Line]\n [Figure: The graph shown Is the Security Market Line, which is a graphical depiction of the CAPM]",
+    "sectionPath": "Learning Outcomes > 8.2. The Security Market Line",
+    "chunkIndex": 130,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "[Figure: The graph shown Is the Security Market Line, which is a graphical depiction of the CAPM]\n\nExpand / Collapse Extended DescriptionThe graph shown Is the Security Market Line (SML), a graphical depiction of the CAPM. The Y-axis is expected return of a security & the X-axis is Beta. The SML is a straight line starting at the risk-free asset through the market portfolio, which has a beta of 1. The slope of the SML is RM minus RF. \n[Figure: Example 7]\nSecurity Market Line and Expected Return\n• Suppose the risk-free rate is 3 percent, the expected return on the market portfolio is 13 percent, and its standard deviation is 23 percent. An Indian company, Bajaj Auto, has a standard deviation of 50 percent but is uncorrelated with the market. Calculate Bajaj Auto’s beta and expected return.",
+    "sectionPath": "Learning Outcomes > 8.2. The Security Market Line",
+    "chunkIndex": 131,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Using the formula for βi, we can calculate βi and then the return.\n\n $β_i = (ρ_i , m σ_i)/(σ_m) = (0.0 × 0.50)/(0.23) = 0$ \n\nE(Ri) = Rf + βi[E(Rm) – Rf] = 0.03 + 0 × (0.13 – 0.03) = 0.03 = 3.0%\n\nBecause of its zero correlation with the market portfolio, Bajaj Auto’s beta is zero. Because the beta is zero, the expected return for Bajaj Auto is the risk-free rate, which is 3 percent.\n\n• Suppose the risk-free rate is 3 percent, the expected return on the market portfolio is 13 percent, and its standard deviation is 23 percent. A German company, Mueller Metals, has a standard deviation of 50 percent and a correlation of 0.65 with the market. Calculate Mueller Metal’s beta and expected return.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 132,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Using the formula for βi, we can calculate βi and then the return.\n\n $β_i = (ρ_i , m σ_i)/(σ_m) = (0.65 × 0.50)/(0.23) = 1.41$ \n\nE(Ri) = Rf + βi[E(Rm) – Rf] = 0.03 + 1.41× (0.13 – 0.03) = 0.171 = 17.1%\n\nBecause of the high degree of correlation with the market, the beta for Mueller Metals is 1.41 and the expected return is 17.1 percent. Because Mueller Metals has systematic risk that is greater than that of the market, it has an expected return that exceeds the expected return of the market.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 133,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "As we stated above, the security market line applies to all securities. But what about a combination of securities, such as a portfolio? Consider two securities, 1 and 2, with a weight of wi in Security 1 and the balance in Security 2. The return for the two securities and return of the portfolio can be written as:\n\n $[(E( R_1 )=R_f+β_1[ E ( R_m ) − R_f ]); (E( R_2 )=R_f+β_2[ E ( R_m ) − R_f ]); (E( R_p )=w_1E( R_1 )+w_2E( R_2 )); (=w_1R_f+w_1β_1[ E ( R_m ) − R_f ]+w_2R_f+w_2β_2[ E ( R_m ) − R_f ]); (=R_f+( w_1 β_1 + w_2 β_2 )[ E ( R_m ) − R_f ])]$",
+    "sectionPath": "Learning Outcomes > Solution: > 8.2.1. Portfolio Beta",
+    "chunkIndex": 134,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "R_m ) − R_f ]+w_2R_f+w_2β_2[ E ( R_m ) − R_f ]); (=R_f+( w_1 β_1 + w_2 β_2 )[ E ( R_m ) − R_f ])]$\n\nThe last equation gives the expression for the portfolio’s expected return. From this equation, we can conclude that the portfolio’s beta = w1β1 + w2β2. In general, the portfolio beta is a weighted sum of the betas of the component securities and is given by:\n\n $β_p = ∑_i = 1^n w_i β_i ; ∑_i = 1^n w_i = 1$ \n\nThe portfolio’s return given by the CAPM is\n\nE(Rp) = Rf + βp[E(Rm) – Rf]\n\nThis equation shows that a linear relationship exists between the expected return of a portfolio and the systematic risk of the portfolio as measured by βp.\n\n[Figure: Example 8]",
+    "sectionPath": "Learning Outcomes > Solution: > 8.2.1. Portfolio Beta",
+    "chunkIndex": 135,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "You invest 20 percent of your money in the risk-free asset, 30 percent in the market portfolio, and 50 percent in RedHat, a US stock that has a beta of 2.0. Given that the risk-free rate is 4 percent and the market return is 16 percent, what are the portfolio’s beta and expected return?",
+    "sectionPath": "Learning Outcomes > Solution: > 8.2.1. Portfolio Beta > Portfolio Beta and Return",
+    "chunkIndex": 136,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The beta of the risk-free asset = 0, the beta of the market = 1, and the beta of RedHat is 2.0. The portfolio beta is\n\nβp = w1β1 + w2β2 + w3β3 = (0.20 × 0.0) + (0.30 × 1.0) + (0.50 × 2.0) = 1.30\n\nE(Rp) = Rf + βp[E(Rm) – Rf] = 0.04 + 1.30 × (0.16 – 0.04) = 0.196 = 19.6%\n\nThe portfolio beta is 1.30, and its expected return is 19.6 percent.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 137,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Another method for calculating the portfolio’s return is to calculate individual security returns and then use the portfolio return formula (i.e., weighted average of security returns) to calculate the overall portfolio return.\n\nReturn of the risk-free asset = 4 percent; return of the market = 16 percent\n\nRedHat’s return based on its beta = 0.04 + 2.0 × (0.16 – 0.04) = 0.28\n\nPortfolio return = (0.20 × 0.04) + (0.30 × 0.16) + (0.50 × 0.28) = 0.196 = 19.6%\n\nNot surprisingly, the portfolio return is 19.6 percent, as calculated in the first method.",
+    "sectionPath": "Learning Outcomes > Alternate Method:",
+    "chunkIndex": 138,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the expected return of an asset using the CAPM\n\n• ☐ describe and demonstrate applications of the CAPM and the SML\nThe CAPM offers powerful and intuitively appealing predictions about risk and the relationship between risk and return. The CAPM is not only important from a theoretical perspective but is also used extensively in practice. In this section, we will discuss some common applications of the model. When applying these tools to different scenarios, it is important to understand that the CAPM and the SML are functions that give an indication of what the return in the market should be, given a certain level of risk. The actual return may be quite different from the expected return.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 139,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e, given a certain level of risk. The actual return may be quite different from the expected return.\n\nApplications of the CAPM include estimates of the expected return for capital budgeting, comparison of the actual return of a portfolio or portfolio manager with the CAPM return for performance appraisal, and the analysis of alternate return estimates and the CAPM returns as the basis for security selection. The applications are discussed in more detail in this section.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 140,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Given an asset’s systematic risk, the expected return can be calculated using the CAPM. Recall that the price of an asset is the sum of all future cash flows discounted at the required rate of return, where the discount rate or the required rate of return is commensurate with the asset’s risk. The expected rate of return obtained from the CAPM is normally the first estimate that investors use for valuing assets, such as stocks, bonds, real estate, and other similar assets. The required rate of return from the CAPM is also used for capital budgeting and determining the economic feasibility of projects. Again, recall that when computing the net present value of a project, investments and net revenues are considered cash flows and are discounted at the required rate of return. The required rate of return, based on the project’s risk, is calculated using the CAPM.",
+    "sectionPath": "Learning Outcomes > 9.1. Estimate of Expected Return",
+    "chunkIndex": 141,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e of return. The required rate of return, based on the project’s risk, is calculated using the CAPM.\n\nBecause risk and return underlie almost all aspects of investment decision making, it is not surprising that the CAPM is used for estimating expected return in many scenarios. Other examples include calculating the cost of capital for regulated companies by regulatory commissions and setting fair insurance premiums. The next example shows an application of the CAPM to capital budgeting.",
+    "sectionPath": "Learning Outcomes > 9.1. Estimate of Expected Return",
+    "chunkIndex": 142,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ing fair insurance premiums. The next example shows an application of the CAPM to capital budgeting.\n\n[Figure: Example 9]\nApplication of the CAPM to Capital BudgetingGlaxoSmithKline Plc is examining the economic feasibility of developing a new medicine. The initial investment in Year 1 is $500 million. The investment in Year 2 is $200 million. There is a 50 percent chance that the medicine will be developed and will be successful. If that happens, GlaxoSmithKline must spend another $100 million in Year 3, but its income from the project in Year 3 will be $500 million, not including the third-year investment. In Years 4, 5, and 6, it will earn $400 million a year if the medicine is successful. At the end of Year 6, it intends to sell all rights to the medicine for $600 million. If the medicine is unsuccessful, none of GlaxoSmithKline’s investments can be salvaged. Assume that the market return is 12 percent, the risk-free rate is 2 percent, and the beta risk of the project is 2.3. All cash flows occur at the end of each year.",
+    "sectionPath": "Learning Outcomes > 9.1. Estimate of Expected Return",
+    "chunkIndex": 143,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "is 2 percent, and the beta risk of the project is 2.3. All cash flows occur at the end of each year.\n\n• Calculate the expected annual cash flows using the probability of success.",
+    "sectionPath": "Learning Outcomes > 9.1. Estimate of Expected Return",
+    "chunkIndex": 144,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "There is a 50 percent chance that the cash flows in Years 3–6 will occur. Taking that into account, the expected annual cash flows are:\n\nYear 1: –$500 million (outflow)\n\nYear 2: –$200 million (outflow)\n\nYear 3: 50% of –$100 million (outflow) + 50% of $500 million = $200 million\n\nYear 4: 50% of $400 million = $200 million\n\nYear 5: 50% of $400 million = $200 million\n\nYear 6: 50% of $400 million + 50% of $600 million = $500 million\n\n• Calculate the expected return.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 145,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The expected or required return for the project can be calculated using the CAPM, which is = 0.02 + 2.3 × (0.12 – 0.02) = 0.25.\n\n• Calculate the net present value.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 146,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The net present value is the discounted value of all cash flows:\n\n $[(NPV=∑_t = 0^T (C F_t)/(( 1 + r_t )^t)); (=(− 500)/(( 1 + 0.25 ))+(− 200)/(( 1 + 0.25 )^2)+(200)/(( 1 + 0.25 )^3)+(200)/(( 1 + 0.25 )^4)); (+(200)/(( 1 + 0.25 )^5)+(500)/(( 1 + 0.25 )^6)); (=−400−128+102.40+81.92+65.54+131.07=−147.07.)]$ \n\nBecause the net present value is negative (–$147.07 million), the project should not be accepted by GlaxoSmithKline.",
+    "sectionPath": "Learning Outcomes > Solution:",
+    "chunkIndex": 147,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ describe and demonstrate applications of the CAPM and the SML\nIn general, return-generating models allow us to estimate an asset’s return given its characteristics, where the asset characteristics required for estimating the return are specified in the model. Estimating an asset’s return is important for investment decision making. These models are also important as a benchmark for evaluating portfolio, security, or manager performance. The return-generating models were briefly introduced in Section 3.2.1, and one of those models, the capital asset pricing model, was discussed in detail in Section 4.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 148,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "2.1, and one of those models, the capital asset pricing model, was discussed in detail in Section 4.\n\nThe purpose of this section is to make readers aware that, although the CAPM is an important concept and model, the CAPM is not the only return-generating model. In this section, we revisit and highlight the limitations of the CAPM and preview return-generating models that address some of those limitations.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 149,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The CAPM is subject to theoretical and practical limitations. Theoretical limitations are inherent in the structure of the model, whereas practical limitations are those that arise in implementing the model.",
+    "sectionPath": "Learning Outcome > 10.1. Limitations of the CAPM",
+    "chunkIndex": 150,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "• Single-factor model: Only systematic risk or beta risk is priced in the CAPM. Thus, the CAPM states that no other investment characteristics should be considered in estimating returns. As a consequence, it is prescriptive and easy to understand and apply, although it is very restrictive and inflexible.\n\n• Single-period model: The CAPM is a single-period model that does not consider multi-period implications or investment objectives of future periods, which can lead to myopic and suboptimal investment decisions. For example, it may be optimal to default on interest payments in the current period to maximize current returns, but the consequences may be negative in the next period. A single-period model like the CAPM is unable to capture factors that vary over time and span several periods.",
+    "sectionPath": "Learning Outcome > 10.1. Limitations of the CAPM > 10.1.1. Theoretical Limitations of the CAPM",
+    "chunkIndex": 151,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "In addition to the theoretical limitations, implementation of the CAPM raises several practical concerns, some of which are listed below.\n\n• Market portfolio: The true market portfolio according to the CAPM includes all assets, financial and nonfinancial, which means that it also includes many assets that are not investable, such as human capital and assets in closed economies. Richard Roll3 noted that one reason the CAPM is not testable is that the true market portfolio is unobservable.\n\n• Proxy for a market portfolio: In the absence of a true market portfolio, market participants generally use proxies. These proxies, however, vary among analysts, the country of the investor, etc. and generate different return estimates for the same asset, which is impermissible in the CAPM.",
+    "sectionPath": "Learning Outcome > 10.1. Limitations of the CAPM > 10.1.2. Practical Limitations of the CAPM",
+    "chunkIndex": 152,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "etc. and generate different return estimates for the same asset, which is impermissible in the CAPM.\n\n• Estimation of beta risk: A long history of returns (three to five years) is required to estimate beta risk. The historical state of the company, however, may not be an accurate representation of the current or future state of the company. More generally, the CAPM is an ex ante model, yet it is usually applied using ex post data. In addition, using different periods for estimation results in different estimates of beta. For example, a three-year beta is unlikely to be the same as a five-year beta, and a beta estimated with daily returns is unlikely to be the same as the beta estimated with monthly returns. Thus, we are likely to estimate different returns for the same asset depending on the estimate of beta risk used in the model.",
+    "sectionPath": "Learning Outcome > 10.1. Limitations of the CAPM > 10.1.2. Practical Limitations of the CAPM",
+    "chunkIndex": 153,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "imate different returns for the same asset depending on the estimate of beta risk used in the model.\n\n• The CAPM is a poor predictor of returns: If the CAPM is a good model, its estimate of asset returns should be closely associated with realized returns. However, empirical support for the CAPM is weak.4 In other words, tests of the CAPM show that asset returns are not determined only by systematic risk. Poor predictability of returns when using the CAPM is a serious limitation because return-generating models are used to estimate future returns.",
+    "sectionPath": "Learning Outcome > 10.1. Limitations of the CAPM > 10.1.2. Practical Limitations of the CAPM",
+    "chunkIndex": 154,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e CAPM is a serious limitation because return-generating models are used to estimate future returns.\n\n• Homogeneity in investor expectations: The CAPM assumes that homogeneity exists in investor expectations for the model to generate a single optimal risky portfolio (the market) and a single security market line. Without this assumption, there will be numerous optimal risky portfolios and numerous security market lines. Clearly, investors can process the same information in a rational manner and arrive at different optimal risky portfolios.",
+    "sectionPath": "Learning Outcome > 10.1. Limitations of the CAPM > 10.1.2. Practical Limitations of the CAPM",
+    "chunkIndex": 155,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Given the limitations of the CAPM, it is not surprising that other models have been proposed to address some of these limitations. These new models are not without limitations of their own, which we will mention while discussing the models. We divide the models into two categories—theoretical models and practical models—and provide one example of each type.",
+    "sectionPath": "Learning Outcome > 10.2. Extensions to the CAPM",
+    "chunkIndex": 156,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Theoretical models are based on the same principle as the CAPM but expand the number of risk factors. The best example of a theoretical model is the arbitrage pricing theory (APT), which was developed by Stephen Ross.5 Like the CAPM, APT proposes a linear relationship between expected return and risk:\n\nE(Rp) = RF + λ1βp,1 + ... + λKβp,K\n\nwhere\n\nE(Rp) = the expected return of portfolio p\n\nRF = the risk-free rate\n\nλj = the risk premium (expected return in excess of the risk-free rate) for factor j\n\nβp,j = the sensitivity of the portfolio to factor j\n\nK = the number of risk factors",
+    "sectionPath": "Learning Outcome > 10.2. Extensions to the CAPM > 10.2.1. Theoretical Models",
+    "chunkIndex": 157,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e) for factor j\n\nβp,j = the sensitivity of the portfolio to factor j\n\nK = the number of risk factors\n\nUnlike the CAPM, however, APT allows numerous risk factors—as many as are relevant to a particular asset. Moreover, other than the risk-free rate, the risk factors need not be common and may vary from one asset to another. A no-arbitrage condition in asset markets is used to determine the risk factors and estimate betas for the risk factors.\n\nAlthough it is theoretically elegant, flexible, and superior to the CAPM, APT is not commonly used in practice because it does not specify any of the risk factors and it becomes difficult to identify risk factors and estimate betas for each asset in a portfolio. So from a practical standpoint, the CAPM is preferred to APT.",
+    "sectionPath": "Learning Outcome > 10.2. Extensions to the CAPM > 10.2.1. Theoretical Models",
+    "chunkIndex": 158,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "If beta risk in the CAPM does not explain returns, which factors do? Practical models seek to answer this question through extensive research. As mentioned in Section 3.2.1, the best example of such a model is the four-factor model proposed by Fama and French (1992) and Carhart (1997).\n\nBased on an analysis of the relationship between past returns and a variety of different factors, Fama and French (1992) proposed that three factors seem to explain asset returns better than just systematic risk. Those three factors are relative size, relative book-to-market value, and beta of the asset. With Carhart’s (1997) addition of relative past stock returns, the model can be written as follows:",
+    "sectionPath": "Learning Outcome > 10.2. Extensions to the CAPM > 10.2.2. Practical Models",
+    "chunkIndex": 159,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "With Carhart’s (1997) addition of relative past stock returns, the model can be written as follows:\n\n $E ( R_i t ) = α_i + β_i , M K T M K T_t + β_i , S M B S M B_t + β_i , H M L H M L_t + β_i , U M D U M D_t$ \n\nwhere\n\nE(Ri) = the return on an asset in excess of the one-month T-bill return\n\nMKT = the excess return on the market portfolio\n\nSMB = the difference in returns between small-capitalization stocks and large-capitalization stocks (size)\n\nHML = the difference in returns between high-book-to-market stocks and low-book-to-market stocks (value versus growth)\n\nUMD = the difference in returns of the prior year’s winners and losers (momentum)",
+    "sectionPath": "Learning Outcome > 10.2. Extensions to the CAPM > 10.2.2. Practical Models",
+    "chunkIndex": 160,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ue versus growth)\n\nUMD = the difference in returns of the prior year’s winners and losers (momentum)\n\nHistorical analysis shows that the coefficient on MKT is not significantly different from zero, which implies that stock return is unrelated to the market. The factors that explain stock returns are size (smaller companies outperform larger companies), book-to-market ratio (value companies outperform glamour companies), and momentum (past winners outperform past losers).\n\nThe four-factor model has been found to predict asset returns much better than the CAPM and is extensively used in estimating returns for US stocks.",
+    "sectionPath": "Learning Outcome > 10.2. Extensions to the CAPM > 10.2.2. Practical Models",
+    "chunkIndex": 161,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "sset returns much better than the CAPM and is extensively used in estimating returns for US stocks.\n\nTwo observations are in order. First, the model is not underpinned by a theory of market equilibrium, as is the case for the CAPM. Second, there is no assurance that the model will continue to work well in the future.",
+    "sectionPath": "Learning Outcome > 10.2. Extensions to the CAPM > 10.2.2. Practical Models",
+    "chunkIndex": 162,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 163,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the Sharpe ratio, Treynor ratio, M2, and Jensen’s alpha\nIn the investment industry, performance evaluation refers to the measurement, attribution, and appraisal of investment results. In particular, performance evaluation provides information about the return and risk of investment portfolios over specified investment period(s). By providing accurate data and analysis on investment decisions and their consequences, performance evaluation allows portfolio managers to take corrective measures to improve investment decision-making and management processes. Performance evaluation information helps in understanding and controlling investment risk and should, therefore, lead to improved risk management. Performance evaluation seeks to answer the following questions:",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 164,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e, lead to improved risk management. Performance evaluation seeks to answer the following questions:\n\n• What was the investment portfolio’s past performance, and what may be expected in the future?\n\nAnswering this question is the subject of performance measurement. Performance measurement is concerned with the measurement of return and risk.\n\n• How did the investment portfolio produce its observed performance, and what are the expected sources of expected future performance?\n\nAnswering this question is the subject of performance attribution. Performance attribution is concerned with identifying and quantifying the sources of performance of a portfolio.\n\n• Was the observed investment portfolio’s performance the result of investment skill or luck?",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 165,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "olio.\n\n• Was the observed investment portfolio’s performance the result of investment skill or luck?\n\nAnswering this question is the subject of performance appraisal. Performance appraisal is concerned with identifying and measuring investment skill.\n\nThe information provided by performance evaluation is of great interest to all stakeholders in the investment management process because of its value in evaluating the overall quality of the investment management process as well as individual investment decisions.\n\nIn this reading, performance appraisal is based only on the CAPM. However, it is easy to extend this analysis to multi-factor models that may include industry or other special factors. Four ratios are commonly used in performance appraisal.",
+    "sectionPath": "Learning Outcome",
+    "chunkIndex": 166,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Performance has two components, risk and return. Although return maximization is a laudable objective, comparing just the return of a portfolio with that of the market is not sufficient. Because investors are risk averse, they will require compensation for higher risk in the form of higher returns. A commonly used measure of performance is the Sharpe ratio, which is defined as the portfolio’s risk premium divided by its risk. An appealing feature of the Sharpe ratio is that its use can be justified on a theoretical ex ante (before the fact) basis and ex post (after the fact) values can easily be determined by using readily available market data. The Sharpe ratio is also easy to interpret, essentially being an efficiency ratio relating reward to risks taken. It is the most widely recognized and used appraisal measure.",
+    "sectionPath": "Learning Outcome > 11.1. The Sharpe Ratio",
+    "chunkIndex": 167,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "y ratio relating reward to risks taken. It is the most widely recognized and used appraisal measure.\n\nThe equation below defines the ex ante Sharpe ratio in terms of three inputs: (1) the portfolio’s expected return, E(Rp); (2) the risk-free rate of interest, Rf; and (3) the portfolio’s ex ante standard deviation of returns (return volatility), σp, a quantitative measure of total risk.\n\n $SR = (E ( R_p ) − R_F)/(σ_p)$",
+    "sectionPath": "Learning Outcome > 11.1. The Sharpe Ratio",
+    "chunkIndex": 168,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "rns (return volatility), σp, a quantitative measure of total risk.\n\n $SR = (E ( R_p ) − R_F)/(σ_p)$\n\nThe Sharpe ratio can also be used on an ex post basis to evaluate historical risk-adjusted returns. Assume we have a sample of historical data that can be used to determine the sample mean portfolio return,  $Rbar_p$ ; the standard deviation of the sample returns, here denoted by  $σ^^_p$  (sp is a familiar notation in other contexts); and the sample mean risk-free rate,  $Rbar_f$ . The ex post (or realized or historical) Sharpe ratio can then be determined by using the following:\n\n $S R^^ = (Rbar_p − Rbar_F)/(σ^^_p)$",
+    "sectionPath": "Learning Outcome > 11.1. The Sharpe Ratio",
+    "chunkIndex": 169,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": ") Sharpe ratio can then be determined by using the following:\n\n $S R^^ = (Rbar_p − Rbar_F)/(σ^^_p)$\n\nRecalling the CAL from earlier in the reading, one can see that the Sharpe ratio, also called the reward-to-variability ratio, is simply the slope of the capital allocation line. Note, however, that the ratio uses the total risk of the portfolio, not its systematic risk. The use of total risk is appropriate if the portfolio is an investor’s total portfolio—that is, the investor does not own any other assets. Sharpe ratios of the market and other portfolios can also be calculated in a similar manner. The portfolio with the highest Sharpe ratio has the best risk-adjusted performance, and the one with the lowest Sharpe ratio has the worst risk-adjusted performance, provided that the numerator is positive for all comparison portfolios. If the numerator is negative, the ratio will be less negative for riskier portfolios, resulting in incorrect rankings.",
+    "sectionPath": "Learning Outcome > 11.1. The Sharpe Ratio",
+    "chunkIndex": 170,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "s negative, the ratio will be less negative for riskier portfolios, resulting in incorrect rankings.\n\nThe Sharpe ratio, however, suffers from two limitations. First, it uses total risk as a measure of risk when only systematic risk is priced. Second, the ratio itself (e.g., 0.2 or 0.3) is not informative. To rank portfolios, the Sharpe ratio of one portfolio must be compared with the Sharpe ratio of another portfolio. Nonetheless, the ease of computation makes the Sharpe ratio a popular tool.",
+    "sectionPath": "Learning Outcome > 11.1. The Sharpe Ratio",
+    "chunkIndex": 171,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The Treynor ratio is a simple extension of the Sharpe ratio and resolves the Sharpe ratio’s first limitation by substituting beta (systematic risk) for total risk. The ex ante and ex post Treynor ratios are provided below.\n\n $T R = (E ( R_p ) − R_f)/(β_p)$ \n\n $T R^^ = (Rbar_p − Rbar_f)/(β^^_p)$",
+    "sectionPath": "Learning Outcome > 11.2. The Treynor Ratio",
+    "chunkIndex": 172,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ratios are provided below.\n\n $T R = (E ( R_p ) − R_f)/(β_p)$ \n\n $T R^^ = (Rbar_p − Rbar_f)/(β^^_p)$\n\nJust like the Sharpe ratio, the numerators must be positive for the Treynor ratio to give meaningful results. In addition, the Treynor ratio does not work for negative-beta assets—that is, the denominator must also be positive for obtaining correct estimates and rankings. Although both the Sharpe and Treynor ratios allow for ranking of portfolios, neither ratio gives any information about the economic significance of differences in performance. For example, assume the Sharpe ratio of one portfolio is 0.75 and the Sharpe ratio for another portfolio is 0.80. The second portfolio is superior, but is that difference meaningful? In addition, we do not know whether either of the portfolios is better than the passive market portfolio. The remaining two measures, M2 and Jensen’s alpha, attempt to address that problem by comparing portfolios while also providing information about the extent of the overperformance or underperformance.",
+    "sectionPath": "Learning Outcome > 11.2. The Treynor Ratio",
+    "chunkIndex": 173,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "M2 provides a measure of portfolio return that is adjusted for the total risk of the portfolio relative to that of some benchmark. In 1997, Nobel Prize winner Franco Modigliani and his granddaughter, Leah Modigliani, developed what they called a risk-adjusted performance measure, or RAP. The RAP measure has since become more commonly known as M2 reflecting the Modigliani names. It is related to the Sharpe ratio and ranks portfolios identically, but it has the useful advantage of being denominated in familiar terms of percentage return advantage assuming the same level of total risk as the market.",
+    "sectionPath": "Learning Outcome > 11.3. M2: Risk-Adjusted Performance (RAP)",
+    "chunkIndex": 174,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "n familiar terms of percentage return advantage assuming the same level of total risk as the market.\n\nM2 borrows from capital market theory by assuming a portfolio is leveraged or de-leveraged until its volatility (as measured by standard deviation) matches that of the market. This adjustment produces a portfolio-specific leverage ratio that equates the portfolio’s risk to that of the market. The portfolio’s excess return times the leverage ratio plus the risk-free rate is then compared with the markets actual return to determine whether the portfolio has outperformed or underperformed the market on a risk-adjusted basis.",
+    "sectionPath": "Learning Outcome > 11.3. M2: Risk-Adjusted Performance (RAP)",
+    "chunkIndex": 175,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ermine whether the portfolio has outperformed or underperformed the market on a risk-adjusted basis.\n\nThe equations below provide the ex ante and ex post formulas for M2, where σm is the standard deviation of the market portfolio and σm/σp is the portfolio-specific leverage ratio. Because the Sharpe ratio is defined as\n\n $(E ( R_p ) − R_f)/(σ_p)$ \n\nthe equation shows that M2 can be thought of as a rescaling of the Sharpe ratio that allows for easier comparisons among different portfolios. The reason that M2 and Sharpe ratios rank portfolios identically is because, in a given time period—and for any given comparison of the market portfolio—both the risk-free rate and the market volatility are constant across all comparisons. Only the Sharpe ratio differs, so it determines all rankings.",
+    "sectionPath": "Learning Outcome > 11.3. M2: Risk-Adjusted Performance (RAP)",
+    "chunkIndex": 176,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "are constant across all comparisons. Only the Sharpe ratio differs, so it determines all rankings.\n\n $M^2 = [ E ( R_p ) − R_f ] (σ_m)/(σ_p) + R_f = SR × σ_m + R_f$  (ex ante)\n\n $M^2^^ = ( Rbar_p − Rbar_f ) (σ^^_m)/(σ^^_p) + R_f = SR^^ × σ^^_m + R_f$  (ex post)\n\nFor example, assume that  $Rbar_f$  = 4.0%,  $Rbar_p$  = 14.0%,  $σ^^_p$  = 25.0% and  $σ^^_m$  = 20.0%. The Sharpe ratio is 0.4, \n\n $SR^^ = (0.14 − 0.04)/(0.25)$  = 0.4, \n\nand  $M^2^^$  is 12.0%,  $M^2^^$  = 0.4(0.2) + 0.04 = 0.12 = 12.0%. If the market return was 10%, then the portfolio outperformed the market on a risk-adjusted basis by 12.0% − 10.0% = 2.0%. This difference between the risk-adjusted performance of the portfolio and the performance of the market is frequently referred to as M2 alpha.",
+    "sectionPath": "Learning Outcome > 11.3. M2: Risk-Adjusted Performance (RAP)",
+    "chunkIndex": 177,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "erformance of the portfolio and the performance of the market is frequently referred to as M2 alpha.\n\nThe Sharpe ratio of the market portfolio is \n\n $SR^^ = (0.10 − 0.04)/(0.20)$ \n\n = 0.3. Comparing the Sharpe ratio of the portfolio with the Sharpe ratio of the market portfolio shows that the fund outperformed the market. But the 2.0% difference between M2 and the market’s return tells us the risk-adjusted outperformance as a percentage return.",
+    "sectionPath": "Learning Outcome > 11.3. M2: Risk-Adjusted Performance (RAP)",
+    "chunkIndex": 178,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Like the Treynor ratio, Jensen’s alpha is based on systematic risk. We can measure a portfolio’s systematic risk by estimating the market model, which is done by regressing the portfolio’s daily return on the market’s daily return. The coefficient on the market return is an estimate of the beta risk of the portfolio. We can calculate the risk-adjusted return of the portfolio using the beta of the portfolio and the CAPM. The difference between the actual portfolio return and the calculated risk-adjusted return is a measure of the portfolio’s performance relative to the market portfolio and is called Jensen’s alpha. By definition, αm of the market is zero. Jensen’s alpha is also the vertical distance from the SML measuring the excess return for the same risk as that of the market and is given by",
+    "sectionPath": "Learning Outcome > 11.4. Jensen’s Alpha",
+    "chunkIndex": 179,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "nce from the SML measuring the excess return for the same risk as that of the market and is given by\n\nαp = Rp – {Rf + βp[E(Rm)– Rf]}",
+    "sectionPath": "Learning Outcome > 11.4. Jensen’s Alpha",
+    "chunkIndex": 180,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "xcess return for the same risk as that of the market and is given by\n\nαp = Rp – {Rf + βp[E(Rm)– Rf]}\n\nIf the period is long, it may contain different risk-free rates, in which case Rf represents the average risk-free rate. Furthermore, the returns in the equation are all realized, actual returns. The sign of αp indicates whether the portfolio has outperformed the market. If αp is positive, then the portfolio has outperformed the market; if αp is negative, the portfolio has underperformed the market. Jensen’s alpha is commonly used for evaluating most institutional managers, pension funds, and mutual funds. Values of alpha can be used to rank different managers and the performance of their portfolios, as well as the magnitude of underperformance or overperformance. For example, if a portfolio’s alpha is 2 percent and another portfolio’s alpha is 5 percent, the second portfolio has outperformed the first portfolio by 3 percentage points and the market by 5 percentage points. Jensen’s alpha is the maximum amount that you should be willing to pay the manager to manage your money. As with other performance appraisal measures, Jensen’s alpha has ex ante and ex post forms. The use context usually clarifies which one is being referred to. Where we want to underscore a reference to ex post Jensen’s alpha based on an estimated beta,  $β^^_p$ , and an average market return, the notation  $α^^_p$  is used.",
+    "sectionPath": "Learning Outcome > 11.4. Jensen’s Alpha",
+    "chunkIndex": 181,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "based on an estimated beta,  $β^^_p$ , and an average market return, the notation  $α^^_p$  is used.\n\n[Figure: Example 10]",
+    "sectionPath": "Learning Outcome > 11.4. Jensen’s Alpha",
+    "chunkIndex": 182,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "A British pension fund has employed three investment managers, each of whom is responsible for investing in one-third of all asset classes so that the pension fund has a well-diversified portfolio. Information about the managers is given below. \n\n| Manager | Average Return | $σ^^$ | $β^^$ |\n| --- | --- | --- | --- |\n| X | 10% | 20% | 1.1 |\n| Y | 11 | 10 | 0.7 |\n| Z | 12 | 25 | 0.6 |\n| Market (M) | 9 | 19 |  |\n| Risk-free rate (Rf ) | 3 |  |  |\nCalculate the expected return for each manager, based on using the average market return and the CAPM. Then also calculate for the managers (ex post) Sharpe ratio, Treynor ratio, M2 alpha, and Jensen’s alpha. Analyze your results and plot the returns and betas of these portfolios.",
+    "sectionPath": "Learning Outcome > 11.4. Jensen’s Alpha > Portfolio Performance Evaluation",
+    "chunkIndex": 183,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "In each case, the calculations are shown only for Manager X. All answers are tabulated below. Note that the β of the market is 1 and the σ and β of the risk-free rate are both zero.\n\n $[(Expected return:E( R_X )=R_f+β_X[ E ( R_m ) − R_f ]=0.03+1.10); (×( 0.09 − 0.03 )=0.096=9.6%); (SR^^=(Rbar_x − Rbar_f)/(σ^^_x)=(0.10 − 0.03)/(0.20)=0.35); (TR^^=(Rbar_x − Rbar_f)/(β^^_x)=(0.10 − 0.03)/(1.1)=0.064)]$ \n\n $[(M^2^^=( Rbar_x − Rbar_f )(σ^^_m)/(σ^^_x)+Rbar_f=S R^^×σ^^_m+Rbar_f); (=0.35×0.19+0.03=0.0965=9.65%)]$ \n\nSince the market return is 9%, M2 alpha is 0.65% (9.65% – 9%).\n\n $[(α^^_X=R_X−[ Rbar_f + β^^_X ( Rbar_m − Rbar_f ) ]=0.10−( 0.03 + 1.1 × 0.06 )); (=0.004=0.40%)]$ \n\n[Figure: Exhibit 8: Measures of Portfolio Performance\n                              Evaluation]",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 184,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "]$ \n\n[Figure: Exhibit 8: Measures of Portfolio Performance\n                              Evaluation]\n\n| Manager | $Rbar_i$ | $σ^^_i$ | $β^^_i$ | E(Ri ) | Sharpe Ratio | Treynor Ratio | M2 alpha | $α^^_i$ |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| X | 10.0% | 20.0% | 1.10 | 9.6% | 0.35 | 0.064 | 0.65% | 0.40% |\n| Y | 11.0 | 10.0 | 0.70 | 7.2 | 0.80 | 0.114 | 9.20 | 3.80 |\n| Z | 12.0 | 25.0 | 0.60 | 6.6 | 0.36 | 0.150 | 0.84 | 5.40 |\n| M | 9.0 | 19.0 | 1.00 | 9.0 | 0.32 | 0.060 | 0.00 | 0.00 |\n| Rf | 3.0 | 0.0 | 0.00 | 3.0 | – | – | – | 0.00 |\nLet us begin with an analysis of the risk-free asset. Because the risk-free asset has zero risk and a beta of zero, calculating the Sharpe ratio, Treynor ratio, or M2 is not possible because they all require the portfolio risk in the denominator. The risk-free asset’s alpha, however, is zero. Turning to the market portfolio, we see that the absolute measures of performance, the Sharpe ratio and the Treynor ratio, are positive for the market portfolio. These ratios are positive as long as the portfolio earns a return that is in excess of that of the risk-free asset.  $M^^^2$  alpha and  $α^^_i$  are performance measures relative to the market, so they are both equal to zero for the market portfolio.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 185,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "erformance measures relative to the market, so they are both equal to zero for the market portfolio.\n\nAll three managers have Sharpe and Treynor ratios greater than those of the market, and all three managers’ M2 alpha and αi are positive; therefore, the pension fund should be satisfied with their performance. Among the three managers, Manager X has the worst performance, irrespective of whether total risk or systematic risk is considered for measuring performance. The relative rankings are depicted in Exhibit 9.\n\n[Figure: Exhibit 9: Ranking of Portfolios by Performance\n                              Measure]",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 186,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "9.\n\n[Figure: Exhibit 9: Ranking of Portfolios by Performance\n                              Measure]\n\n| Rank | Sharpe Ratio | Treynor Ratio | M2 alpha | α i |\n| --- | --- | --- | --- | --- |\n| 1 | Y | Z | Y | Z |\n| 2 | Z | Y | Z | Y |\n| 3 | X | X | X | X |\n| 4 | M | M | M | M |\n| 5 | – | – | – | Rf |\nComparing Y and Z, we can observe that Y performs much better than Z when total risk is considered. Y has a Sharpe ratio of 0.80, compared with a Sharpe ratio of 0.36 for Z. Similarly, M2 alpha is higher for Y (9.20 percent) than for Z (0.84 percent). In contrast, when systematic risk is used, Z outperforms Y. The Treynor ratio is higher for Z (0.150) than for Y (0.114), and Jensen’s alpha is also higher for Z (5.40 percent) than for Y (3.80 percent), which indicates that Z has done a better job of generating excess return relative to systematic risk than Y.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 187,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "dicates that Z has done a better job of generating excess return relative to systematic risk than Y.\n\nExhibit 10 confirms these observations in that all three managers outperform the benchmark because all three points lie above the SML. Among the three portfolios, Z performs the best when we consider risk-adjusted returns because it is the point in Exhibit 10 that is located northwest relative to the portfolios X and Y.\n\n[Figure: Exhibit 10: Portfolios Along the SML]\n [Figure: The Security Market Line is shown along with 3 portfolio managers outperforming their benchmarks by plotting above the SML.]",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 188,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "is shown along with 3 portfolio managers outperforming their benchmarks by plotting above the SML.]\n\nExpand / Collapse Extended DescriptionThe SML is shown. The Y-Axis is Return on Investment & the X-Axis is Beta. 3 managers, X, Y & Z, are shown to outperform their benchmarks since they all plot above the SML indicating higher return for their level of Beta-risk exposure. The market portfolio plots on the SML at a Beta of 1.0 and a Market Return of about 8%. Manager X's beta is higher than the market while Managers Y & Z are exposed to lower than market risk. Manager Z is the best performer with highest return and lowest risk.When do we use total risk performance measures like the Sharpe ratio and M2, and when do we use beta risk performance measures like the Treynor ratio and Jensen’s alpha? Total risk is relevant for an investor when he or she holds a portfolio that is not fully diversified, which is not a desirable portfolio. In such cases, the Sharpe ratio and M2 are appropriate performance measures. Thus, if the pension fund were to choose only one fund manager to manage all its assets, it should choose Manager Y. Performance measures relative to beta risk—Treynor ratio and Jensen’s alpha—are relevant when the investor holds a well-diversified portfolio with negligible diversifiable risk. In other words, if the pension fund is well diversified and only the systematic risk of the portfolio matters, the fund should choose Manager Z.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 189,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "diversified and only the systematic risk of the portfolio matters, the fund should choose Manager Z.\n\nThe measures of performance evaluation assume that the market portfolio is the correct benchmark. As a result, an error in the benchmark may cause the results to be misleading. For example, evaluating a real estate fund against the S&P 500 is incorrect because real estate has different characteristics than equity. In addition to errors in benchmarking, errors could occur in the measurement of risk and return of the market portfolio and the portfolios being evaluated. Finally, many estimates are based on historical data. Any projections based on such estimates assume that this level of performance will continue in the future.",
+    "sectionPath": "Learning Outcome > Solution:",
+    "chunkIndex": 190,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "The candidate should be able to:\n\n• ☐ calculate and interpret the expected return of an asset using the CAPM\n\n• ☐ describe and demonstrate applications of the CAPM and the SML\nThis section introduces applications of the CAPM in portfolio construction. First, the security characteristic line, which graphically indicates ex post Jensen’s alpha, is described. If we relax the assumption that investors have the same expectations about risk and return, a positive Jensen’s alpha can be interpreted as an indication of superior information or investment ability. The section on security selection covers that possibility. The last section summarizes how the CAPM and related concepts can be applied to portfolio construction.",
+    "sectionPath": "Learning Outcomes",
+    "chunkIndex": 191,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Similar to the SML, we can draw a security characteristic line (SCL) for a security. The SCL is a plot of the excess return of the security on the excess return of the market. In  Exhibit 8, Jensen’s alpha is the intercept and the beta is the slope. The equation of the line can be obtained by rearranging the terms in the expression for Jensen’s alpha and replacing the subscript p with i:\n\nRi – Rf = αi + βi(Rm – Rf)\n\nAs an example, the SCL is drawn in Exhibit 11 using Manager X’s portfolio from  Exhibit 8. The security characteristic line can also be estimated by regressing the excess security return, Ri – Rf, on the excess market return, Rm – Rf.",
+    "sectionPath": "Learning Outcomes > 12.1. Security Characteristic Line",
+    "chunkIndex": 192,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "e estimated by regressing the excess security return, Ri – Rf, on the excess market return, Rm – Rf.\n\n[Figure: Exhibit 11: The Security Characteristic Line]\n [Figure: The SCL is the regression line with slope β and intercept α through the scattergram of excess returns & excess market returns] \n\nExpand / Collapse Extended DescriptionThe Security Characteristic Line (SCL) is shown. The Y-Axis is the excess security returns, Ri minus Rf & the X-Axis is the excess market return, Rm minus RF. The SCL is the regression line through the scattergram of excess security returns & excess market returns. The SCL has a slope of β and an intercept of α.",
+    "sectionPath": "Learning Outcomes > 12.1. Security Characteristic Line",
+    "chunkIndex": 193,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "When discussing the CAPM, we assumed that investors have homogeneous expectations and are rational, risk-averse, utility-maximizing investors. With these assumptions, we were able to state that all investors assign the same value to all assets and, therefore, have the same optimal risky portfolio, which is the market portfolio. In other words, we assumed that there is commonality among beliefs about an asset’s future cash flows and the required rate of return. Given the required rate of return, we can discount the future cash flows of the asset to arrive at its current value, or price, which is agreed upon by all or most investors.",
+    "sectionPath": "Learning Outcomes > 12.2. Security Selection",
+    "chunkIndex": 194,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "f the asset to arrive at its current value, or price, which is agreed upon by all or most investors.\n\nIn this section, we introduce heterogeneity in beliefs of investors. Because investors are price takers, it is assumed that such heterogeneity does not significantly affect the market price of an asset. The difference in beliefs can relate to future cash flows, the systematic risk of the asset, or both. Because the current price of an asset is the discounted value of the future cash flows, the difference in beliefs could result in an investor-estimated price that is different from the CAPM-calculated price. The CAPM-calculated price is the current market price because it reflects the beliefs of all other investors in the market. If the investor-estimated current price is higher (lower) than the market price, the asset is considered undervalued (overvalued). Therefore, the CAPM is an effective tool for determining whether an asset is undervalued or overvalued and whether an investor should buy or sell the asset.",
+    "sectionPath": "Learning Outcomes > 12.2. Security Selection",
+    "chunkIndex": 195,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "whether an asset is undervalued or overvalued and whether an investor should buy or sell the asset.\n\nAlthough portfolio performance evaluation is backward looking and security selection is forward looking, we can apply the concepts of portfolio evaluation to security selection. The best measure to apply is Jensen’s alpha because it uses systematic risk and is meaningful even on an absolute basis. A positive Jensen’s alpha indicates a superior security, whereas a negative Jensen’s alpha indicates a security that is likely to underperform the market when adjusted for risk.",
+    "sectionPath": "Learning Outcomes > 12.2. Security Selection",
+    "chunkIndex": 196,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ensen’s alpha indicates a security that is likely to underperform the market when adjusted for risk.\n\nAnother way of presenting the same information is with the security market line. Potential investors can plot a security’s expected return and beta against the SML and use this relationship to decide whether the security is overvalued or undervalued in the market.6Exhibit 12 shows a number of securities along with the SML. All securities that reflect the consensus market view are points directly on the SML (i.e., properly valued). If a point representing the estimated return of an asset is above the SML (Points A and C), the asset has a low level of risk relative to the amount of expected return and would be a good choice for investment. In contrast, if the point representing a particular asset is below the SML (Point B), the stock is considered overvalued. Its return does not compensate for the level of risk and should not be considered for investment. Of course, a short position in Asset B can be taken if short selling is permitted.",
+    "sectionPath": "Learning Outcomes > 12.2. Security Selection",
+    "chunkIndex": 197,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "d for investment. Of course, a short position in Asset B can be taken if short selling is permitted.\n\n[Figure: Exhibit 12: Security Selection Using SML]\n [Figure: 3 securities are plotted relative to the SML. Plotting above it indicates undervalue while plotting below indicates overvalue]",
+    "sectionPath": "Learning Outcomes > 12.2. Security Selection",
+    "chunkIndex": 198,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "lative to the SML. Plotting above it indicates undervalue while plotting below indicates overvalue]\n\nExpand / Collapse Extended DescriptionThe SML is shown. The Y-Axis is the Return on Investment & the X-Axis is beta. The beta of the market is 1.0 & the market return is about 15%. 3 securities are plotted relative to the SML. Securities A & C plot above the SML indicating undervaluation since they have higher return for their betas compared to the SML. Security B plots below the SML indicating overvaluation since it provides less return for its beta than indicated by the SML. Properly priced securities plot exactly on the SML",
+    "sectionPath": "Learning Outcomes > 12.2. Security Selection",
+    "chunkIndex": 199,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "Based on the CAPM, investors should hold a combination of the risk-free asset and the market portfolio. The true market portfolio consists of a large number of securities, and an investor would have to own all of them in order to be completely diversified. Because owning all existing securities is not practical, in this section, we will consider an alternate method of constructing a portfolio that may not require a large number of securities and will still be sufficiently diversified. Exhibit 13 shows the reduction in risk as we add more and more securities to a portfolio. As can be seen from the exhibit, much of the nonsystematic risk can be diversified away in as few as 30 securities. These securities, however, should be randomly selected and represent different asset classes for the portfolio to effectively diversify risk. Otherwise, one may be better off using an index (e.g., the S&P 500 for a diversified large-cap equity portfolio and other indexes for other asset classes).",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction",
+    "chunkIndex": 200,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "the S&P 500 for a diversified large-cap equity portfolio and other indexes for other asset classes).\n\n[Figure: Exhibit 13: Diversification with Number of Stocks]\n [Figure: A graph shows total risk falling as the number of stocks in a portfolio increase. By 30 stocks mainly systematic risk remains]",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction",
+    "chunkIndex": 201,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "lling as the number of stocks in a portfolio increase. By 30 stocks mainly systematic risk remains]\n\nExpand / Collapse Extended DescriptionThe graph shows the reduction in total risk of a portfolio as the number of randomly chosen stocks in the portfolio are increased. The Y-axis is the portfolio variance & the X-axis is the number of stocks in the portfolio. Total risk is the sum of non-systematic risk & systematic risk. As the number of stocks in the porfolio approaches 25 to 30, most of the non-systematic risk is diversified away leaving mainly systematic risk which is not reduced by adding more stocks to the portfolioLet’s begin constructing the optimal portfolio with a portfolio of securities like the S&P 500. Although the S&P 500 is a portfolio of 500 securities, it is a good starting point because it is readily available as a single security for trading. In contrast, it represents only the large corporations that are traded on the US stock markets and, therefore, does not encompass the global market entirely. Because the S&P 500 is the base portfolio, however, we treat it is as the market for the CAPM.",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction",
+    "chunkIndex": 202,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "rely. Because the S&P 500 is the base portfolio, however, we treat it is as the market for the CAPM.\n\nAny security not included in the S&P 500 can be evaluated to determine whether it should be integrated into the portfolio. That decision is based on the αi of the security, which is calculated using the CAPM with the S&P 500 as the market portfolio. Note that security i may not necessarily be priced incorrectly for it to have a non-zero αi; αi can be positive merely because it is not well correlated with the S&P 500 and its return is sufficient for the amount of systematic risk it contains. For example, assume a new stock market, ABC, opens to foreign investors only and is being considered for inclusion in the portfolio. We estimate ABC’s model parameters relative to the S&P 500 and find an αi of approximately 3 percent, with a βi of 0.60. Because αi is positive, ABC should be added to the portfolio. Securities with a significantly negative αi may be short sold to maximize risk-adjusted return. For convenience, however, we will assume that negative positions are not permitted in the portfolio.",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction",
+    "chunkIndex": 203,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "For convenience, however, we will assume that negative positions are not permitted in the portfolio.\n\nIn addition to the securities that are correctly priced but enter the portfolio because of their risk–return superiority, securities already in the portfolio (S&P 500) may be undervalued or overvalued based on investor expectations that are incongruent with the market. Securities in the S&P 500 that are overvalued (negative αi) should be dropped from the S&P 500 portfolio, if it is possible to exclude individual securities, and positions in securities in the S&P 500 that are undervalued (positive αi) should be increased.",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction",
+    "chunkIndex": 204,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": ", and positions in securities in the S&P 500 that are undervalued (positive αi) should be increased.\n\nThis brings us to the next question: What should the relative weight of securities in the portfolio be? Because we are concerned with maximizing risk-adjusted return, securities with a higher αi should have a higher weight, and securities with greater nonsystematic risk should be given less weight in the portfolio. A complete analysis of portfolio optimization is beyond the scope of this reading, but the following principles are helpful. The weight in each nonmarket security should be proportional to  $(α_i)/(σ_e i^2)$ , where the denominator is the nonsystematic variance of security i. The total weight of nonmarket securities in the portfolio is proportional to",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction",
+    "chunkIndex": 205,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ariance of security i. The total weight of nonmarket securities in the portfolio is proportional to\n\n $(∑_i = 1^N w_i α_i)/(∑_i = 1^N w_i^2 σ_e i^2)$  . \n\nThe weight in the market portfolio is a function of \n\n $(E ( R_m ))/(σ_m^2)$  . \n\nThe information ratio,  $(α_i)/(σe i)$  (i.e., alpha divided by nonsystematic risk), measures the abnormal return per unit of risk added by the security to a well-diversified portfolio. The larger the information ratio is, the more valuable the security.\n\n[Figure: Example 11]",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction",
+    "chunkIndex": 206,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "A Japanese investor is holding the Nikkei 225 index, which is her version of the market. She thinks that three stocks, P, Q, and R, which are not in the Nikkei 225, are undervalued and should form a part of her portfolio. She has the following information about the stocks, the Nikkei 225, and the risk-free rate (the information is given as expected return, standard deviation, and beta):\n\n• P: 15%, 30%, 1.5\n\n• Q: 18%, 25%, 1.2\n\n• R: 16%, 23%, 1.1\n\n• Nikkei 225: 12%, 18%, 1.0\n\n• Risk-free rate: 2%, 0%, 0.0\n\n• Calculate Jensen’s alpha for P, Q, and R.\n\n Solution: Stock P’s α: Ri – [Rf + βi(Rm – Rf)] = 0.15 – (0.02 + 1.5 × 0.10) = –0.02\n\nStock Q’s α: Ri – [Rf + βi(Rm – Rf)] = 0.18 – (0.02 + 1.2 × 0.10) = 0.04\n\nStock R’s α: Ri – [Rf + βi(Rm – Rf)] = 0.16 – (0.02 + 1.1 × 0.10) = 0.03",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction > Optimal Investor Portfolio with Heterogeneous Beliefs",
+    "chunkIndex": 207,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "(0.02 + 1.2 × 0.10) = 0.04\n\nStock R’s α: Ri – [Rf + βi(Rm – Rf)] = 0.16 – (0.02 + 1.1 × 0.10) = 0.03\n\n• Calculate nonsystematic variance for P, Q, and R.\n\n Solution: Total variance = Systematic variance + Nonsystematic variance. From Section 3.2.2, we write the equation as  $σ_e i^2 = σ_i^2 − β_i^2 σ_m^2$ .\n\nStock P’s nonsystematic variance = (0.30 × 0.30) – (1.5 × 1.5 × 0.18 × 0.18) = 0.09 – 0.0729 = 0.0171\n\nStock Q’s nonsystematic variance = (0.25 × 0.25) – (1.2 × 1.2 × 0.18 × 0.18) = 0.0625 – 0.0467 = 0.0158\n\nStock R’s nonsystematic variance = (0.23 × 0.23) – (1.1 × 1.1 × 0.18 × 0.18) = 0.0529 – 0.0392 = 0.0137\n\n• Should any of the three stocks be included in the portfolio? If so, which stock should have the highest weight in the portfolio?",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction > Optimal Investor Portfolio with Heterogeneous Beliefs",
+    "chunkIndex": 208,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "ks be included in the portfolio? If so, which stock should have the highest weight in the portfolio?\n\n Solution: Stock P has a negative α and should not be included in the portfolio, unless a negative position can be assumed through short selling. Stocks Q and R have a positive α; therefore, they should be included in the portfolio with positive weights.\n\n• The relative weight of Q is 0.04/0.0158 = 2.53.\n\n• The relative weight of R is 0.03/0.0137 = 2.19.",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction > Optimal Investor Portfolio with Heterogeneous Beliefs",
+    "chunkIndex": 209,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "• The relative weight of Q is 0.04/0.0158 = 2.53.\n\n• The relative weight of R is 0.03/0.0137 = 2.19.\n\nStock Q will have the largest weight among the nonmarket securities to be added to the portfolio. In relative terms, the weight of Q will be 15.5 percent greater than the weight of R (2.53/2.19 = 1.155). As the number of securities increases, the analysis becomes more complex. However, the contribution of each additional security toward improvement in the risk–return trade-off will decrease and eventually disappear, resulting in a well-diversified portfolio.",
+    "sectionPath": "Learning Outcomes > 12.3. Implications of the CAPM for Portfolio Construction > Optimal Investor Portfolio with Heterogeneous Beliefs",
+    "chunkIndex": 210,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "In this reading, we discussed the capital asset pricing model in detail and covered related topics such as the capital market line. The reading began with an interpretation of the CML, uses of the market portfolio as a passive management strategy, and leveraging of the market portfolio to obtain a higher expected return. Next, we discussed systematic and nonsystematic risk and why one should not expect to be compensated for taking on nonsystematic risk. The discussion of systematic and nonsystematic risk was followed by an introduction to beta and return-generating models. This broad topic was then broken down into a discussion of the CAPM and, more specifically, the relationship between beta and expected return. The final section included applications of the CAPM to capital budgeting, portfolio performance evaluation, and security selection. The highlights of the reading are as follows:",
+    "sectionPath": "Summary",
+    "chunkIndex": 211,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "tfolio performance evaluation, and security selection. The highlights of the reading are as follows:\n\n• The capital market line is a special case of the capital allocation line, where the efficient portfolio is the market portfolio.\n\n• Obtaining a unique optimal risky portfolio is not possible if investors are permitted to have heterogeneous beliefs because such beliefs will result in heterogeneous asset prices.\n\n• Investors can leverage their portfolios by borrowing money and investing in the market.\n\n• Systematic risk is the risk that affects the entire market or economy and is not diversifiable.\n\n• Nonsystematic risk is local and can be diversified away by combining assets with low correlations.",
+    "sectionPath": "Summary",
+    "chunkIndex": 212,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "• Nonsystematic risk is local and can be diversified away by combining assets with low correlations.\n\n• Beta risk, or systematic risk, is priced and earns a return, whereas nonsystematic risk is not priced.\n\n• The expected return of an asset depends on its beta risk and can be computed using the CAPM, which is given by E(Ri) = Rf + βi[E(Rm) – Rf].\n\n• The security market line is an implementation of the CAPM and applies to all securities, whether they are efficient or not.\n\n• Expected return from the CAPM can be used for making capital budgeting decisions.\n\n• Portfolios can be evaluated by several CAPM-based measures, such as the Sharpe ratio, the Treynor ratio, M2, and Jensen’s alpha.\n\n• The SML can assist in security selection and optimal portfolio construction.",
+    "sectionPath": "Summary",
+    "chunkIndex": 213,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  },
+  {
+    "text": "and Jensen’s alpha.\n\n• The SML can assist in security selection and optimal portfolio construction.\n\nBy successfully understanding the content of this reading, you should feel comfortable decomposing total variance into systematic and nonsystematic variance, analyzing beta risk, using the CAPM, and evaluating portfolios and individual securities.",
+    "sectionPath": "Summary",
+    "chunkIndex": 214,
+    "volume": 9,
+    "volume_name": "Portfolio Management",
+    "module_code": "CFA0160",
+    "module_name": "Portfolio Risk and Return: Part II"
+  }
+]
