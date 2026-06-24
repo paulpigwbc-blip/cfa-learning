@@ -1,0 +1,8 @@
+{
+  "zhipu_api_key": "YOUR_ZHIPU_API_KEY",
+  "zhipu_model": "glm-4-flash",
+  "zhipu_base_url": "https://open.bigmodel.cn/api/coding/paas/v4",
+  "embedding_api_key": "YOUR_DASHSCOPE_API_KEY",
+  "embedding_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "embedding_model": "text-embedding-v3"
+}

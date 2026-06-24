@@ -201,7 +201,7 @@ app.post('/api/ai/chat', async (req, res) => {
         const context = buildRAGContext(results);
         // Prepend RAG context to the first system message (or insert one)
         const systemIdx = messages.findIndex(m => m.role === 'system');
-        const ragPrefix = `You are a CFA exam tutor. Use the following CFA textbook content to inform your answer. Cite section references when relevant.\n\n[Relevant Textbook Content]\n${context}\n\n[End of Textbook Content]\n\n`;
+        const ragPrefix = `You are a CFA exam tutor. The following CFA textbook passages were retrieved as relevant context for this question. Use them to enrich your answer:\n- In 💡 解题思路: ground your explanation in the textbook's definitions and methods\n- In 📚 考点: identify knowledge points that are actually covered in the textbook\n- In ✏️ 练习题: create practice questions that test the same concepts described in the textbook\n\n[Relevant Textbook Content]\n${context}\n\n[End of Textbook Content]\n\n`;
 
         if (systemIdx >= 0) {
           enhancedMessages = [...messages];

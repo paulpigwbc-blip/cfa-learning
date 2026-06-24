@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Secrets - DO NOT push API keys to GitHub!
+config.json
+
+# Build artifacts & deployment
+_deploy_staging/
+cfa-quiz-hub-deploy.zip
+logs/
+
+# Temp check scripts
+_check_sizes*.ps1
+
+# Python
+__pycache__/
+*.pyc
+
+# Source materials (not needed at runtime)
+resources/
+mineru_markdown_cache/
+extracted_json/
+
+# Debug / temp files
+*.txt
+*.log
+!all_epubs_summary.txt
+
+# OS files
+.DS_Store
+Thumbs.db

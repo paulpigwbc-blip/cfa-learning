@@ -1638,6 +1638,43 @@ function getCurrentQuestionText() {
   return text;
 }
 
+// Strip HTML tags from a string and return plain text
+function stripHtml(html) {
+  if (!html) return '';
+  const tmp = document.createElement('div');
+  tmp.innerHTML = html;
+  return (tmp.textContent || '').trim();
+}
+
+// Build a rich RAG query from question context + optional user follow-up text.
+// Includes module_name, question_stem, background_info, and solution
+// to find the most relevant textbook passages for 解题思路, 考点, and 练习题.
+function buildRagQuery(q, extraText) {
+  if (!q) return extraText || '';
+
+  const parts = [];
+
+  // Module name provides topical context
+  if (q.module_name) parts.push(q.module_name);
+
+  // Question stem — the core of what's being asked
+  const stemText = stripHtml(q.question_stem);
+  if (stemText) parts.push(stemText.substring(0, 200));
+
+  // Background info — shared scenario/context that the question builds on
+  const bgText = stripHtml(q.background_info);
+  if (bgText) parts.push(bgText.substring(0, 300));
+
+  // Solution — the correct answer explanation helps find the exact knowledge point
+  const solText = stripHtml(q.solution);
+  if (solText) parts.push(solText.substring(0, 300));
+
+  // User's follow-up text (for aiSend)
+  if (extraText) parts.push(extraText);
+
+  return parts.filter(Boolean).join(' ');
+}
+
 function buildAnalysisPrompt(questionText, hasBackground) {
   const bgSection = hasBackground ? `
 **Background:**
@@ -1734,17 +1771,8 @@ async function aiAnalyzeCurrent() {
   let fullResponse = '';
 
   try {
-    // Build RAG query from question text + module context
-    const ragQueryParts = [];
-    if (aiContext.module_name) ragQueryParts.push(aiContext.module_name);
-    // Extract first ~150 chars of question stem for RAG query
-    if (aiContext.question_stem) {
-      const tmp = document.createElement('div');
-      tmp.innerHTML = aiContext.question_stem;
-      const stemText = (tmp.textContent || '').trim().substring(0, 150);
-      if (stemText) ragQueryParts.push(stemText);
-    }
-    const ragQuery = ragQueryParts.join(' ');
+    // Build RAG query: module_name + question_stem + background_info + solution
+    const ragQuery = buildRagQuery(aiContext);
 
     const resp = await fetch('/api/ai/chat', {
       method: 'POST',
@@ -1856,10 +1884,8 @@ async function aiSend() {
   let fullResponse = '';
 
   try {
-    // Build RAG query from user's follow-up + module context
-    const ragQuery = aiContext
-      ? [aiContext.module_name, userText].filter(Boolean).join(' ')
-      : userText;
+    // Build RAG query: module_name + question_stem + background_info + solution + user's follow-up
+    const ragQuery = buildRagQuery(aiContext, userText);
 
     const resp = await fetch('/api/ai/chat', {
       method: 'POST',
